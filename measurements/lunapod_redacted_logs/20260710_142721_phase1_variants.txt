@@ -1,0 +1,21 @@
+==== com.apple.mobile.insecure_notification_proxy ====
+HIT: /System/Library/PrivateFrameworks/MobileDevice.framework/Versions/A/MobileDevice
+com.apple.mobile.insecure_notification_proxy
+==== com.apple.mobile.notification_proxy ====
+HIT: /System/Library/PrivateFrameworks/MobileDevice.framework/Versions/A/MobileDevice
+com.apple.mobile.notification_proxy
+HIT: /Library/Developer/PrivateFrameworks/CoreDevice.framework/Versions/A/CoreDevice
+com.apple.mobile.notification_proxy
+HIT: /System/Library/PrivateFrameworks/AMPDevices.framework/Versions/A/Support/AMPDevicesAgent
+com.apple.mobile.notification_proxy
+==== com.apple.osanalytics.logTransfer ====
+==== com.apple.osanalytics.logRelay ====
+==== com.apple.internal.dt.coredevice.untrusted.tunnelservice ====
+HIT: /System/Library/PrivateFrameworks/RemotePairingDevice.framework/Versions/A/RemotePairingDevice
+com.apple.internal.dt.coredevice.untrusted.tunnelservice
+==== com.apple.mobile.lockdown.remote.untrusted ====
+HIT: /System/Library/PrivateFrameworks/MobileDevice.framework/Versions/A/MobileDevice
+com.apple.mobile.lockdown.remote.untrusted
+==== com.apple.mobile.lockdown.remote.trusted ====
+HIT: /System/Library/PrivateFrameworks/MobileDevice.framework/Versions/A/MobileDevice
+com.apple.mobile.lockdown.remote.trusted

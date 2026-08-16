@@ -1,0 +1,24 @@
+[
+  {
+    "utc": "2026-08-07T16:23:50.943670Z",
+    "event": "ibec_refreshed",
+    "nonce": "<REDACTED_NONCE>",
+    "build-version": "iBoot-13822.120.5"
+  },
+  {
+    "utc": "2026-08-07T16:24:06.701013Z",
+    "event": "cmd_pipe",
+    "cmd": "devicetree",
+    "error": "[Errno 32] Pipe error"
+  },
+  {
+    "utc": "2026-08-07T16:24:07.483151Z",
+    "event": "boot-args_before_bootx",
+    "value": "rd=md0 nand-enable-reformat=1 -progress"
+  },
+  {
+    "utc": "2026-08-07T16:24:07.489564Z",
+    "event": "BOOTX",
+    "b_request": 1
+  }
+]

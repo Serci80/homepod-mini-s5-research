@@ -1,0 +1,27 @@
+{
+  "payload_len": 1120895,
+  "packet_size": 32768,
+  "num_packets": 35,
+  "first_chunk_utc": "2026-08-08T11:12:48.262573Z",
+  "end_utc": "2026-08-08T11:12:48.292742Z",
+  "chunks": [
+    {
+      "index": 0,
+      "offset": 0,
+      "len": 32768
+    },
+    {
+      "index": 17,
+      "offset": 557056,
+      "len": 32768
+    },
+    {
+      "index": 34,
+      "offset": 1114112,
+      "len": 6783
+    }
+  ],
+  "first_chunk_mono": 0.249712291,
+  "end_mono": 0.279882375,
+  "upload_duration_s": 0.030170084000000014
+}

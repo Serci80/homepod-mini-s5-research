@@ -1,0 +1,15 @@
+=== ProductVersion ===
+remotectl: No such property "ProductVersion" on ncm-1
+exit:66
+=== HardwareModel ===
+remotectl: No such property "HardwareModel" on ncm-1
+exit:66
+=== PasswordProtected ===
+remotectl: No such property "PasswordProtected" on ncm-1
+exit:66
+=== DeviceName ===
+remotectl: No such property "DeviceName" on ncm-1
+exit:66
+=== ProtocolVersion ===
+remotectl: No such property "ProtocolVersion" on ncm-1
+exit:66

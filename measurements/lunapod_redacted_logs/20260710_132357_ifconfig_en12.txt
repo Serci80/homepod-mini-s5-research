@@ -1,0 +1,7 @@
+en12: flags=8863<UP,BROADCAST,SMART,RUNNING,SIMPLEX,MULTICAST> mtu 1500
+	options=404<VLAN_MTU,CHANNEL_IO>
+	ether [REDACTED-MAC]
+	inet6 [REDACTED-IPV6-LL]%en12 prefixlen 64 scopeid 0x16 
+	nd6 options=201<PERFORMNUD,DAD>
+	media: autoselect
+	status: active

@@ -1,0 +1,4 @@
+source /Users/<USER>/Desktop/LunaPod_Export/LUNA-HW-001_live/raw/ioreg_homepod_20260715_172857.txt
++-o HomePod@01100000  <class IOUSBHostDevice, id 0x100000f48, registered, matched, active, busy 0 (323 ms), retain 53>
+
+=== IOUSBHostInterface nodes mentioning HomePod path or AppleUSB DeviceNCM near 01100000 ===

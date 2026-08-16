@@ -1,0 +1,1 @@
+0:94: execution error: Mac type: J713APLooking for HPM devices...Found: IOService:/AppleARMPE/arm-io@10F00000/AppleH16GFamilyIO/nub-spmi-a0@88908000/AppleSPMIController/hpm0@C/AppleHPMARMSPMIConnection: NoneExiting DBMa mode... OKNo connection detected (255)

@@ -1,0 +1,18 @@
+{
+  "mode": "Mode.RECOVERY_MODE_2",
+  "device_info": {
+    "SDOM": "01",
+    "CPID": "8006",
+    "CPRV": "11",
+    "CPFM": "03",
+    "SCEP": "01",
+    "BDID": "22",
+    "ECID": "<REDACTED_DEVICE_ID>",
+    "IBFL": "3C",
+    "SRNM": "<REDACTED_DEVICE_ID>"
+  },
+  "ap_nonce": "<REDACTED_NONCE>",
+  "sep_nonce": "<REDACTED_NONCE>",
+  "product_type": "AudioAccessory5,1",
+  "hardware_model": "b520ap"
+}

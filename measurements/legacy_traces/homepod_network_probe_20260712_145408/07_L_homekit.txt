@@ -1,0 +1,5 @@
+Lookup <UUID>._homekit._tcp.local.
+DATE: ---Sun 12 Jul 2026---
+14:59:01.658  ...STARTING...
+14:59:01.659  <UUID>._homekit._tcp.local. can be reached at Samuel.local.:57666 (interface 11)
+ si=<UUID>

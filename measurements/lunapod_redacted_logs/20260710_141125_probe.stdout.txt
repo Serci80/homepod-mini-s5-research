@@ -1,0 +1,74 @@
+PROBE_START	lockdown_domains
+TARGET_PRODUCT_TYPE	AudioAccessory5,1
+TARGET_UDID	[REDACTED-UDID]
+SOURCE	Lockdown GetValue via MobileDevice
+SUBSCRIBE_WITH_OPTIONS	err=0
+AMDeviceIsPaired	1
+INTERFACE_TYPE	1
+AMDeviceConnect	0
+AMDeviceStartSession	0
+SESSION_BUILT	yes
+PAIRING_ACCEPTED	ja
+RESULT	domain=(global)	key=ProductType	status=OK	type=CFString	value=AudioAccessory5,1	api=AMDeviceCopyValue	err_code=0	detail=-
+SECTION	global_keys
+RESULT	domain=(global)	key=ProductVersion	status=OK	type=CFString	value=26.5	api=AMDeviceCopyValue	err_code=0	detail=-
+RESULT	domain=(global)	key=BuildVersion	status=OK	type=CFString	value=23L471	api=AMDeviceCopyValue	err_code=0	detail=-
+RESULT	domain=(global)	key=DeviceClass	status=OK	type=CFString	value=AudioAccessory	api=AMDeviceCopyValue	err_code=0	detail=-
+RESULT	domain=(global)	key=HardwareModel	status=OK	type=CFString	value=B520AP	api=AMDeviceCopyValue	err_code=0	detail=-
+RESULT	domain=(global)	key=ProtocolVersion	status=OK	type=CFString	value=2	api=AMDeviceCopyValue	err_code=0	detail=-
+RESULT	domain=(global)	key=DeviceName	status=OK	type=CFString	value=<REDACTED_NAME>	api=AMDeviceCopyValue	err_code=0	detail=-
+RESULT	domain=(global)	key=PasswordProtected	status=OK	type=CFBoolean	value=false	api=AMDeviceCopyValue	err_code=0	detail=-
+RESULT	domain=(global)	key=BoardId	status=OK	type=CFNumber	value=34	api=AMDeviceCopyValue	err_code=0	detail=-
+RESULT	domain=(global)	key=ChipID	status=OK	type=CFNumber	value=32774	api=AMDeviceCopyValue	err_code=0	detail=-
+RESULT	domain=(global)	key=MobileDeviceMinimumVersion	status=OK	type=CFString	value=1827.100.14	api=AMDeviceCopyValue	err_code=0	detail=-
+SECTION	named_domains
+DOMAIN_BEGIN	com.apple.disk_usage
+RESULT	domain=com.apple.disk_usage	key=(null-key)	status=OK	type=CFDictionary	value=<CFDictionary count=10>	api=AMDeviceCopyValue	err_code=0	detail=-
+DICT_ENTRY	domain=com.apple.disk_usage	key=AmountRestoreAvailable	status=OK	type=CFNumber	value=29371445248	api=dict-expand	err_code=0	detail=-
+DICT_ENTRY	domain=com.apple.disk_usage	key=AmountDataAvailable	status=OK	type=CFNumber	value=22860468224	api=dict-expand	err_code=0	detail=-
+DICT_ENTRY	domain=com.apple.disk_usage	key=TotalDataCapacity	status=OK	type=CFNumber	value=25434796032	api=dict-expand	err_code=0	detail=-
+DICT_ENTRY	domain=com.apple.disk_usage	key=AmountDataReserved	status=OK	type=CFNumber	value=209715200	api=dict-expand	err_code=0	detail=-
+DICT_ENTRY	domain=com.apple.disk_usage	key=TotalDataAvailable	status=OK	type=CFNumber	value=23796277248	api=dict-expand	err_code=0	detail=-
+DICT_ENTRY	domain=com.apple.disk_usage	key=TotalSystemAvailable	status=OK	type=CFNumber	value=0	api=dict-expand	err_code=0	detail=-
+DICT_ENTRY	domain=com.apple.disk_usage	key=CalculateDiskUsage	status=OK	type=CFString	value=OkilyDokily	api=dict-expand	err_code=0	detail=-
+DICT_ENTRY	domain=com.apple.disk_usage	key=TotalDiskCapacity	status=OK	type=CFNumber	value=32000000000	api=dict-expand	err_code=0	detail=-
+DICT_ENTRY	domain=com.apple.disk_usage	key=TotalSystemCapacity	status=OK	type=CFNumber	value=6301261824	api=dict-expand	err_code=0	detail=-
+DICT_ENTRY	domain=com.apple.disk_usage	key=NANDInfo	status=OK	type=CFData	value=<CFData length=35216>	api=dict-expand	err_code=0	detail=-
+RESULT	domain=com.apple.disk_usage	key=TotalDiskCapacity	status=OK	type=CFNumber	value=32000000000	api=AMDeviceCopyValue	err_code=0	detail=-
+RESULT	domain=com.apple.disk_usage	key=TotalDataCapacity	status=OK	type=CFNumber	value=25434796032	api=AMDeviceCopyValue	err_code=0	detail=-
+RESULT	domain=com.apple.disk_usage	key=TotalDataAvailable	status=OK	type=CFNumber	value=23796277248	api=AMDeviceCopyValue	err_code=0	detail=-
+RESULT	domain=com.apple.disk_usage	key=AmountRestoreAvailable	status=OK	type=CFNumber	value=29371445248	api=AMDeviceCopyValue	err_code=0	detail=-
+DOMAIN_END	com.apple.disk_usage
+DOMAIN_BEGIN	com.apple.mobile.battery
+RESULT	domain=com.apple.mobile.battery	key=(null-key)	status=OK	type=CFDictionary	value=<CFDictionary count=6>	api=AMDeviceCopyValue	err_code=0	detail=-
+DICT_ENTRY	domain=com.apple.mobile.battery	key=HasBattery	status=OK	type=CFBoolean	value=false	api=dict-expand	err_code=0	detail=-
+DICT_ENTRY	domain=com.apple.mobile.battery	key=BatteryIsCharging	status=OK	type=CFBoolean	value=false	api=dict-expand	err_code=0	detail=-
+DICT_ENTRY	domain=com.apple.mobile.battery	key=ExternalChargeCapable	status=OK	type=CFBoolean	value=true	api=dict-expand	err_code=0	detail=-
+DICT_ENTRY	domain=com.apple.mobile.battery	key=BatteryCurrentCapacity	status=OK	type=CFNumber	value=100	api=dict-expand	err_code=0	detail=-
+DICT_ENTRY	domain=com.apple.mobile.battery	key=GasGaugeCapability	status=OK	type=CFBoolean	value=false	api=dict-expand	err_code=0	detail=-
+DICT_ENTRY	domain=com.apple.mobile.battery	key=ExternalConnected	status=OK	type=CFBoolean	value=true	api=dict-expand	err_code=0	detail=-
+DOMAIN_END	com.apple.mobile.battery
+DOMAIN_BEGIN	com.apple.mobile.iTunes
+RESULT	domain=com.apple.mobile.iTunes	key=(null-key)	status=OK	type=CFDictionary	value=<CFDictionary count=2>	api=AMDeviceCopyValue	err_code=0	detail=-
+DICT_ENTRY	domain=com.apple.mobile.iTunes	key=FairPlayID	status=OK	type=CFData	value=<CFData length=25>	api=dict-expand	err_code=0	detail=-
+DICT_ENTRY	domain=com.apple.mobile.iTunes	key=FairPlayGUID	status=OK	type=CFString	value=[REDACTED-UDID]	api=dict-expand	err_code=0	detail=-
+DOMAIN_END	com.apple.mobile.iTunes
+DOMAIN_BEGIN	com.apple.international
+RESULT	domain=com.apple.international	key=(null-key)	status=OK	type=CFDictionary	value=<CFDictionary count=4>	api=AMDeviceCopyValue	err_code=0	detail=-
+DICT_ENTRY	domain=com.apple.international	key=SupportedLocales	status=OK	type=CFArray	value=<CFArray count=354>	api=dict-expand	err_code=0	detail=-
+DICT_ENTRY	domain=com.apple.international	key=Language	status=OK	type=CFString	value=de-AT	api=dict-expand	err_code=0	detail=-
+DICT_ENTRY	domain=com.apple.international	key=Locale	status=OK	type=CFString	value=de_AT	api=dict-expand	err_code=0	detail=-
+DICT_ENTRY	domain=com.apple.international	key=SupportedLanguages	status=OK	type=CFArray	value=<CFArray count=44>	api=dict-expand	err_code=0	detail=-
+DOMAIN_END	com.apple.international
+DOMAIN_BEGIN	com.apple.fairplay
+RESULT	domain=com.apple.fairplay	key=(null-key)	status=OK	type=CFDictionary	value=<CFDictionary count=0>	api=AMDeviceCopyValue	err_code=0	detail=-
+DOMAIN_END	com.apple.fairplay
+DOMAIN_BEGIN	com.apple.mobile.internal
+RESULT	domain=com.apple.mobile.internal	key=(null-key)	status=OK	type=CFDictionary	value=<CFDictionary count=3>	api=AMDeviceCopyValue	err_code=0	detail=-
+DICT_ENTRY	domain=com.apple.mobile.internal	key=IsInternal	status=OK	type=CFBoolean	value=false	api=dict-expand	err_code=0	detail=-
+DICT_ENTRY	domain=com.apple.mobile.internal	key=CarrierBuild	status=OK	type=CFBoolean	value=false	api=dict-expand	err_code=0	detail=-
+DICT_ENTRY	domain=com.apple.mobile.internal	key=UIBuild	status=OK	type=CFBoolean	value=true	api=dict-expand	err_code=0	detail=-
+DOMAIN_END	com.apple.mobile.internal
+AMDeviceStopSession	0
+AMDeviceDisconnect	0
+PROBE_END	unexpected=no

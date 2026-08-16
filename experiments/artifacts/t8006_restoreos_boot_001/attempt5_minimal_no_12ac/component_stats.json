@@ -1,0 +1,37 @@
+[
+  {
+    "name": "RestoreTrustCache",
+    "len": 13084,
+    "sha256": "944f781ae751b5e05427487bf80302e4a8e826fa9495799a38889c5b15d06a93",
+    "command": "firmware",
+    "command_ok": false
+  },
+  {
+    "name": "RestoreRamDisk",
+    "len": 121641370,
+    "sha256": "f04b18e819af412435df2057090a3b61944fa062468bec943605145baae4fe3a",
+    "command": "ramdisk",
+    "command_ok": false
+  },
+  {
+    "name": "RestoreDeviceTree",
+    "len": 28406,
+    "sha256": "29f7c51b9fdb14b6559b8b061d9c3cc4f09edb45aec0e5d8282dcb7c4320ef6c",
+    "command": "devicetree",
+    "command_ok": false
+  },
+  {
+    "name": "RestoreSEP",
+    "len": 3398272,
+    "sha256": "3bc7eb6bb29578ed7b50e3ae774122144fcd28b10a0761cf675a7b100c614fc6",
+    "command": "rsepfirmware",
+    "command_ok": true
+  },
+  {
+    "name": "RestoreKernelCache",
+    "len": 16970452,
+    "sha256": "70c7b3e72316823aab12c9ad2212f9c308d197e6972ad350953856dccc4f7f48",
+    "command": null,
+    "command_ok": null
+  }
+]

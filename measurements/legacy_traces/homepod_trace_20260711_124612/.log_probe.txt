@@ -1,0 +1,351 @@
+Timestamp               Ty Process[PID:TID]
+2026-07-11 14:46:13.689 I  bluetoothd[161:d74] [com.apple.bluetooth:Stack.SMP]  No resolving cache defined.
+2026-07-11 14:46:13.689 I  bluetoothd[161:d74] [com.apple.bluetooth:Server.LE.Scan] Setting mfgr data:<private> len:13 id:4C
+2026-07-11 14:46:13.689 I  bluetoothd[161:21a5] [com.apple.bluetooth:CBStackBLEScanner] Device found changed: CBDevice D7D2DD50-D7A6-9710-FF51-5B7AD6DBA6C3, BDA <private>, Nm <private> , DsFl 0x80040 < NearbyInfo NearbyAction >, DvF 0x40000000000 < Connectable >, RSSI -38, Ch 39, AdTsMC <953252674>, AMfD <4c 00 0f 05 90 00 df 6f ea 10 02 20 04>, nbAF 0x90 < DeviceClose HasAuthTag >, nbAa <df 6f ea>, nbIF 0x102 < Ranging WiFiP2P >, CF 0x200000000 < RSSI >
+2026-07-11 14:46:13.689 I  bluetoothd[161:1542] [com.apple.bluetooth:WirelessProximity] WPDScanManager - Notifying Client About Discovered Device: Client (<private>) - UUID (<private>)
+2026-07-11 14:46:13.689 I  bluetoothd[161:1542] [com.apple.bluetooth:WirelessProximity] WPDScanManager - Notifying Client About Discovered Device: Client (<private>) - UUID (<private>)
+2026-07-11 14:46:13.689 I  bluetoothd[161:1542] [com.apple.bluetooth:WirelessProximity] Telling process <private> (<private>) about discovered device (<private>) of type 15 with data <private>
+2026-07-11 14:46:13.690 I  bluetoothd[161:1542] [com.apple.bluetooth:WirelessProximity] Telling process <private> (<private>) about discovered device (<private>) of type 16 with data <private>
+2026-07-11 14:46:13.690 I  nearbyd[538:17c4] [com.apple.bluetooth:CBDiscovery] Device found: CBDevice D7D2DD50-D7A6-9710-FF51-5B7AD6DBA6C3, BDA <private>, Nm <private> , DsFl 0x80040 < NearbyInfo NearbyAction >, DvF 0x40000000000 < Connectable >, RSSI -38, Ch 39, AdTsMC <953252674>, AMfD <4c 00 0f 05 90 00 df 6f ea 10 02 20 04>, nbAF 0x90 < DeviceClose HasAuthTag >, nbAa <df 6f ea>, nbIF 0x102 < Ranging WiFiP2P >, CF 0x200000000 < RSSI >
+2026-07-11 14:46:13.690 I  sharingd[463:1377] [com.apple.bluetooth:WirelessProximity] Nearby didDiscoverType 0 UUID <private> info <private>
+2026-07-11 14:46:13.690 I  sharingd[463:1377] [com.apple.sharing:BLEAdv] BLE NearbyAction changed SFBLEDevice ID <UUID>, RSSI -38 (-37)t*I, Ch 39, insideMed, AdvD <9000df6fea>, Nm 'BBaUaXzM', Paired no, Cnx no, WiFiP2P, OBC=?
+2026-07-11 14:46:13.691 I  sharingd[463:1377] [com.apple.bluetooth:WirelessProximity] Nearby didDiscoverType 1 UUID <private> info <private>
+2026-07-11 14:46:13.931 Df kernel[0:ff2] tcp connect incoming: [<IPv4-redacted>:7000<-><IPv4-redacted>:49628] interface: en0 (skipped: 0)
+so_gencnt: 19066 t_state: SYN_RCVD process: ControlCenter:510 SYN in/out: 1/0 bytes in/out: 0/0 pkts in/out: 0/0 rtt: 0.0 ms rttvar: 250.0 ms base_rtt: 5 ms error: 0 so_error: 0 svc/tc: 0 flow: 0x9dc139ee
+so_qlimit: 128 so_qlen: 1 so_incqlen: 1
+2026-07-11 14:46:13.931 Df kernel[0:ff2] SK[1]: flow_entry_alloc               fe "0 proc kernel_task(0)ControlCenter nx_port 1 flow_uuid <UUID> flags 0x14120<CONNECTED,QOS_MARKING,EXT_PORT,EXT_FLOWID> ipver=4,src=<IPv4-redacted>.7000,dst=<IPv4-redacted>.49628,proto=0x06 mask=0x0000003f,hash=0xce59f549 tp_proto=0x06"
+2026-07-11 14:46:13.932 I  launchservicesd[139:111299] [com.apple.launchservices:cas] CLIENT: 0xbbcca4600/246 Need to lookup or create kLSDefaultSessionID for client.
+2026-07-11 14:46:13.932 I  launchservicesd[139:111299] [com.apple.launchservices:cas] CLIENT: 0xbbcca4600/246 Need to lookup or create kLSDefaultSessionID for client.
+2026-07-11 14:46:13.933 I  launchservicesd[139:111299] [com.apple.launchservices:cas] CLIENT: 0xbbcca4600/246 Need to lookup or create kLSDefaultSessionID for client.
+2026-07-11 14:46:13.933 I  launchservicesd[139:111299] [com.apple.launchservices:cas] CLIENT: 0xbbcca4600/246 Need to lookup or create kLSDefaultSessionID for client.
+2026-07-11 14:46:13.933 I  launchservicesd[139:111299] [com.apple.launchservices:cas] CLIENT: 0xbbcca4600/246 Need to lookup or create kLSDefaultSessionID for client.
+2026-07-11 14:46:13.933 Df socketfilterfw[246:1115b7] [com.apple.ALF.ApplicationFirewall:fw] Handle flow with processPID: 510 and bundleid: com.apple.controlcenter
+2026-07-11 14:46:13.935 Df socketfilterfw[246:1115b7] [com.apple.ALF.ApplicationFirewall:fw] Found matching app, but no need to update the effective policy
+2026-07-11 14:46:13.935 Df socketfilterfw[246:1115b7] [com.apple.ALF.ApplicationFirewall:fw] KNOWN APP FLOW: /System/Library/CoreServices/ControlCenter.app/Contents/MacOS/ControlCenter, return known verdict: 1
+2026-07-11 14:46:13.939 Df kernel[0:ff2] tcp connected: [<IPv4-redacted>:7000<-><IPv4-redacted>:49628] interface: en0 (skipped: 0)
+so_gencnt: 19066 t_state: ESTABLISHED process: ControlCenter:510 SYN in/out: 1/1 bytes in/out: 0/0 pkts in/out: 0/0 rtt: 0.0 ms rttvar: 250.0 ms base_rtt: 5 ms error: 0 so_error: 0 svc/tc: 0 flow: 0x9dc139ee
+so_qlimit: 128 so_qlen: 1 so_incqlen: 1
+2026-07-11 14:46:13.939 Df ControlCenter[510:110bdf] [com.apple.CoreUtils:HTTPServerCore] <private>
+2026-07-11 14:46:13.939 Df ControlCenter[510:110bdf] [com.apple.airplay:AirPlayReceiverServer] [AirPlay] *** [0xA1E7] HTTP connection from <PRIVATE_IP>:49628 to <PRIVATE_IP>:7000 created [0xFBC8]
+2026-07-11 14:46:13.939 Df ControlCenter[510:110bdf] [com.apple.xpc:connection] [0xb7d2bd400] activating connection: mach=true listener=false peer=false name=com.apple.AirPlayXPCHelper
+2026-07-11 14:46:13.939 Df kernel[0:110bdf] tcp accept: [<IPv4-redacted>:7000<-><IPv4-redacted>:49628] interface: en0 (skipped: 0)
+so_gencnt: 19066 t_state: ESTABLISHED process: ControlCenter:510 SYN in/out: 1/1 bytes in/out: 57/0 pkts in/out: 1/0 rtt: 7.0 ms rttvar: 3.500 ms base_rtt: 5 ms error: 0 so_error: 0 svc/tc: 0 flow: 0x9dc139ee
+2026-07-11 14:46:13.940 I  ControlCenter[510:110bdf] [com.apple.CoreUtils:XPCUtils] xpc_send_message_sync start: service=com.apple.AirPlayXPCHelper
+2026-07-11 14:46:13.940 Df AirPlayXPCHelper[165:1115cb] [com.apple.xpc:connection] [0x9090f0f00] activating connection: mach=false listener=false peer=true name=com.apple.AirPlayXPCHelper.peer[510].0x9090f0f00
+2026-07-11 14:46:13.940 I  ControlCenter[510:110bdf] [com.apple.CoreUtils:XPCUtils] xpc_send_message_sync completed: service=com.apple.AirPlayXPCHelper, reply=<xpc object>
+2026-07-11 14:46:13.940 Df ControlCenter[510:110bdf] [com.apple.xpc:connection] [0xb7d2bd400] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()
+2026-07-11 14:46:13.940 Df ControlCenter[510:110bdf] [com.apple.airplay:AirPlayReceiverKit] [AirPlayReceiverKit] Created UI controller: 0xD6F7
+2026-07-11 14:46:13.940 Df ControlCenter[510:110bdf] [com.apple.airplay:AirPlayReceiverServer] [AirPlay] [0xA1E7] Connection [0xFBC8] created UI controller [0xD6F7]
+2026-07-11 14:46:13.940 Df AirPlayXPCHelper[165:1113ec] [com.apple.xpc:connection] [0x9090f0f00] invalidated because the client process (pid 510) either cancelled the connection or exited
+2026-07-11 14:46:13.940 Df ControlCenter[510:110bdf] [com.apple.CoreUtils:HTTPServerCore] <private>
+2026-07-11 14:46:13.940 Df ControlCenter[510:110bdf] [com.apple.CoreUtils:HTTPServerCore] <private>
+2026-07-11 14:46:13.940 Df ControlCenter[510:110bdf] [com.apple.airplay:AirPlayReceiverServerHTTP] [AirPlay] Request received from <PRIVATE_IP>:49628 on connection [0xFBC8], Header 57 bytes, Body 0 bytes, ID 0x0001, queryReason=BT
+2026-07-11 14:46:13.943 Df ControlCenter[510:110bdf] [com.apple.airplay:APReceiverRequestProcessorAirPlay] [APReceiverRequestProcessorAirPlay] RequestProcessor [0x6254] created with connection [0xFBC8]
+2026-07-11 14:46:13.943 Df ControlCenter[510:110bdf] [com.apple.xpc:connection] [0xb7d2bd400] activating connection: mach=true listener=false peer=false name=com.apple.AirPlayXPCHelper
+2026-07-11 14:46:13.943 I  ControlCenter[510:110bdf] [com.apple.CoreUtils:XPCUtils] xpc_send_message_sync start: service=com.apple.AirPlayXPCHelper
+2026-07-11 14:46:13.943 Df AirPlayXPCHelper[165:1115cb] [com.apple.xpc:connection] [0x9090f0f00] activating connection: mach=false listener=false peer=true name=com.apple.AirPlayXPCHelper.peer[510].0x9090f0f00
+2026-07-11 14:46:13.943 I  ControlCenter[510:110bdf] [com.apple.CoreUtils:XPCUtils] xpc_send_message_sync completed: service=com.apple.AirPlayXPCHelper, reply=<xpc object>
+2026-07-11 14:46:13.943 Df ControlCenter[510:110bdf] [com.apple.xpc:connection] [0xb7d2bd400] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()
+2026-07-11 14:46:13.943 Df ControlCenter[510:110bdf] [com.apple.xpc:connection] [0xb7d2bcf00] activating connection: mach=true listener=false peer=false name=com.apple.AirPlayXPCHelper
+2026-07-11 14:46:13.943 Df AirPlayXPCHelper[165:1113ec] [com.apple.xpc:connection] [0x9090f0f00] invalidated because the client process (pid 510) either cancelled the connection or exited
+2026-07-11 14:46:13.944 I  ControlCenter[510:110bdf] [com.apple.CoreUtils:XPCUtils] xpc_send_message_sync start: service=com.apple.AirPlayXPCHelper
+2026-07-11 14:46:13.944 Df AirPlayXPCHelper[165:1115cb] [com.apple.xpc:connection] [0x9090f0f00] activating connection: mach=false listener=false peer=true name=com.apple.AirPlayXPCHelper.peer[510].0x9090f0f00
+2026-07-11 14:46:13.944 I  ControlCenter[510:110bdf] [com.apple.CoreUtils:XPCUtils] xpc_send_message_sync completed: service=com.apple.AirPlayXPCHelper, reply=<xpc object>
+2026-07-11 14:46:13.944 Df ControlCenter[510:110bdf] [com.apple.xpc:connection] [0xb7d2bcf00] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()
+2026-07-11 14:46:13.944 Df ControlCenter[510:110bdf] [com.apple.xpc:connection] [0xb7d2bd400] activating connection: mach=true listener=false peer=false name=com.apple.AirPlayXPCHelper
+2026-07-11 14:46:13.944 Df AirPlayXPCHelper[165:1115cb] [com.apple.xpc:connection] [0x9090f0f00] invalidated because the client process (pid 510) either cancelled the connection or exited
+2026-07-11 14:46:13.944 I  ControlCenter[510:110bdf] [com.apple.CoreUtils:XPCUtils] xpc_send_message_sync start: service=com.apple.AirPlayXPCHelper
+2026-07-11 14:46:13.944 Df AirPlayXPCHelper[165:1113ec] [com.apple.xpc:connection] [0x9090f0f00] activating connection: mach=false listener=false peer=true name=com.apple.AirPlayXPCHelper.peer[510].0x9090f0f00
+2026-07-11 14:46:13.944 I  ControlCenter[510:110bdf] [com.apple.CoreUtils:XPCUtils] xpc_send_message_sync completed: service=com.apple.AirPlayXPCHelper, reply=<xpc object>
+2026-07-11 14:46:13.944 Df ControlCenter[510:110bdf] [com.apple.xpc:connection] [0xb7d2bd400] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()
+2026-07-11 14:46:13.944 Df ControlCenter[510:110bdf] [com.apple.xpc:connection] [0xb7d2bcf00] activating connection: mach=true listener=false peer=false name=com.apple.AirPlayXPCHelper
+2026-07-11 14:46:13.944 Df AirPlayXPCHelper[165:1113ec] [com.apple.xpc:connection] [0x9090f0f00] invalidated because the client process (pid 510) either cancelled the connection or exited
+2026-07-11 14:46:13.944 I  ControlCenter[510:110bdf] [com.apple.CoreUtils:XPCUtils] xpc_send_message_sync start: service=com.apple.AirPlayXPCHelper
+2026-07-11 14:46:13.944 Df AirPlayXPCHelper[165:1115cb] [com.apple.xpc:connection] [0x9090f0f00] activating connection: mach=false listener=false peer=true name=com.apple.AirPlayXPCHelper.peer[510].0x9090f0f00
+2026-07-11 14:46:13.944 I  ControlCenter[510:110bdf] [com.apple.CoreUtils:XPCUtils] xpc_send_message_sync completed: service=com.apple.AirPlayXPCHelper, reply=<xpc object>
+2026-07-11 14:46:13.944 Df ControlCenter[510:110bdf] [com.apple.xpc:connection] [0xb7d2bcf00] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()
+2026-07-11 14:46:13.944 Df ControlCenter[510:110bdf] [com.apple.xpc:connection] [0xb7d2bd400] activating connection: mach=true listener=false peer=false name=com.apple.AirPlayXPCHelper
+2026-07-11 14:46:13.944 Df AirPlayXPCHelper[165:1115cb] [com.apple.xpc:connection] [0x9090f0f00] invalidated because the client process (pid 510) either cancelled the connection or exited
+2026-07-11 14:46:13.944 I  ControlCenter[510:110bdf] [com.apple.CoreUtils:XPCUtils] xpc_send_message_sync start: service=com.apple.AirPlayXPCHelper
+2026-07-11 14:46:13.944 Df AirPlayXPCHelper[165:1115cb] [com.apple.xpc:connection] [0x9090f0f00] activating connection: mach=false listener=false peer=true name=com.apple.AirPlayXPCHelper.peer[510].0x9090f0f00
+2026-07-11 14:46:13.944 I  ControlCenter[510:110bdf] [com.apple.CoreUtils:XPCUtils] xpc_send_message_sync completed: service=com.apple.AirPlayXPCHelper, reply=<xpc object>
+2026-07-11 14:46:13.944 Df ControlCenter[510:110bdf] [com.apple.xpc:connection] [0xb7d2bd400] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()
+2026-07-11 14:46:13.944 Df ControlCenter[510:110bdf] [com.apple.xpc:connection] [0xb7d2bcf00] activating connection: mach=true listener=false peer=false name=com.apple.AirPlayXPCHelper
+2026-07-11 14:46:13.944 Df AirPlayXPCHelper[165:1115cb] [com.apple.xpc:connection] [0x9090f0f00] invalidated because the client process (pid 510) either cancelled the connection or exited
+2026-07-11 14:46:13.944 I  ControlCenter[510:110bdf] [com.apple.CoreUtils:XPCUtils] xpc_send_message_sync start: service=com.apple.AirPlayXPCHelper
+2026-07-11 14:46:13.944 Df AirPlayXPCHelper[165:1113ec] [com.apple.xpc:connection] [0x9090f0f00] activating connection: mach=false listener=false peer=true name=com.apple.AirPlayXPCHelper.peer[510].0x9090f0f00
+2026-07-11 14:46:13.944 I  ControlCenter[510:110bdf] [com.apple.CoreUtils:XPCUtils] xpc_send_message_sync completed: service=com.apple.AirPlayXPCHelper, reply=<xpc object>
+2026-07-11 14:46:13.944 Df ControlCenter[510:110bdf] [com.apple.xpc:connection] [0xb7d2bcf00] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()
+2026-07-11 14:46:13.944 Df ControlCenter[510:110bdf] [com.apple.xpc:connection] [0xb7d2bcf00] activating connection: mach=true listener=false peer=false name=com.apple.AirPlayXPCHelper
+2026-07-11 14:46:13.944 Df AirPlayXPCHelper[165:1113ec] [com.apple.xpc:connection] [0x9090f0f00] invalidated because the client process (pid 510) either cancelled the connection or exited
+2026-07-11 14:46:13.945 I  ControlCenter[510:110bdf] [com.apple.CoreUtils:XPCUtils] xpc_send_message_sync start: service=com.apple.AirPlayXPCHelper
+2026-07-11 14:46:13.945 Df AirPlayXPCHelper[165:1113ec] [com.apple.xpc:connection] [0x9090f0f00] activating connection: mach=false listener=false peer=true name=com.apple.AirPlayXPCHelper.peer[510].0x9090f0f00
+2026-07-11 14:46:13.945 I  ControlCenter[510:110bdf] [com.apple.CoreUtils:XPCUtils] xpc_send_message_sync completed: service=com.apple.AirPlayXPCHelper, reply=<xpc object>
+2026-07-11 14:46:13.945 Df ControlCenter[510:110bdf] [com.apple.xpc:connection] [0xb7d2bcf00] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()
+2026-07-11 14:46:13.945 Df AirPlayXPCHelper[165:1113ec] [com.apple.xpc:connection] [0x9090f0f00] invalidated because the client process (pid 510) either cancelled the connection or exited
+2026-07-11 14:46:13.945 A  ControlCenter[510:110bdf] (Security) SecItemCopyMatching
+2026-07-11 14:46:13.945 A  ControlCenter[510:110bdf] (Security) SecItemCopyMatching_ios
+2026-07-11 14:46:13.947 Df ControlCenter[510:110bdf] [com.apple.securityd:MDSStaticDatabase] [updateDataBases]: Databases already exist; Nothing to Update
+2026-07-11 14:46:13.951 Df ControlCenter[510:110bdf] [com.apple.xpc:connection] [0xb7d2bcf00] activating connection: mach=true listener=false peer=false name=com.apple.AirPlayXPCHelper
+2026-07-11 14:46:13.951 I  ControlCenter[510:110bdf] [com.apple.CoreUtils:XPCUtils] xpc_send_message_sync start: service=com.apple.AirPlayXPCHelper
+2026-07-11 14:46:13.951 Df AirPlayXPCHelper[165:1115cb] [com.apple.xpc:connection] [0x9090f0f00] activating connection: mach=false listener=false peer=true name=com.apple.AirPlayXPCHelper.peer[510].0x9090f0f00
+2026-07-11 14:46:13.951 I  ControlCenter[510:110bdf] [com.apple.CoreUtils:XPCUtils] xpc_send_message_sync completed: service=com.apple.AirPlayXPCHelper, reply=<xpc object>
+2026-07-11 14:46:13.951 Df ControlCenter[510:110bdf] [com.apple.xpc:connection] [0xb7d2bcf00] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()
+2026-07-11 14:46:13.951 Df AirPlayXPCHelper[165:1113ec] [com.apple.xpc:connection] [0x9090f0f00] invalidated because the client process (pid 510) either cancelled the connection or exited
+2026-07-11 14:46:13.951 Df ControlCenter[510:110bdf] [com.apple.xpc:connection] [0xb7d2bcf00] activating connection: mach=true listener=false peer=false name=com.apple.AirPlayXPCHelper
+2026-07-11 14:46:13.951 I  ControlCenter[510:110bdf] [com.apple.CoreUtils:XPCUtils] xpc_send_message_sync start: service=com.apple.AirPlayXPCHelper
+2026-07-11 14:46:13.951 Df AirPlayXPCHelper[165:1115cb] [com.apple.xpc:connection] [0x9090f0f00] activating connection: mach=false listener=false peer=true name=com.apple.AirPlayXPCHelper.peer[510].0x9090f0f00
+2026-07-11 14:46:13.951 I  ControlCenter[510:110bdf] [com.apple.CoreUtils:XPCUtils] xpc_send_message_sync completed: service=com.apple.AirPlayXPCHelper, reply=<xpc object>
+2026-07-11 14:46:13.951 Df ControlCenter[510:110bdf] [com.apple.xpc:connection] [0xb7d2bcf00] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()
+2026-07-11 14:46:13.951 Df ControlCenter[510:110bdf] [com.apple.xpc:connection] [0xb7d2bcf00] activating connection: mach=true listener=false peer=false name=com.apple.AirPlayXPCHelper
+2026-07-11 14:46:13.951 Df AirPlayXPCHelper[165:1115cb] [com.apple.xpc:connection] [0x9090f0f00] invalidated because the client process (pid 510) either cancelled the connection or exited
+2026-07-11 14:46:13.952 I  ControlCenter[510:110bdf] [com.apple.CoreUtils:XPCUtils] xpc_send_message_sync start: service=com.apple.AirPlayXPCHelper
+2026-07-11 14:46:13.952 Df AirPlayXPCHelper[165:1113ec] [com.apple.xpc:connection] [0x9090f0f00] activating connection: mach=false listener=false peer=true name=com.apple.AirPlayXPCHelper.peer[510].0x9090f0f00
+2026-07-11 14:46:13.952 I  ControlCenter[510:110bdf] [com.apple.CoreUtils:XPCUtils] xpc_send_message_sync completed: service=com.apple.AirPlayXPCHelper, reply=<xpc object>
+2026-07-11 14:46:13.952 Df ControlCenter[510:110bdf] [com.apple.xpc:connection] [0xb7d2bcf00] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()
+2026-07-11 14:46:13.952 Df AirPlayXPCHelper[165:1113ec] [com.apple.xpc:connection] [0x9090f0f00] invalidated because the client process (pid 510) either cancelled the connection or exited
+2026-07-11 14:46:13.952 Df ControlCenter[510:110bdf] [com.apple.airplay:AirPlayReceiverServerHTTP] [AirPlay] Sending response to <PRIVATE_IP>:49628 on connection [0xFBC8], Header 150 bytes, Body 1721 bytes, ID 0x0001, status 200
+2026-07-11 14:46:13.952 Df ControlCenter[510:110bdf] [com.apple.CoreUtils:HTTPServerCore] <private>
+2026-07-11 14:46:13.961 Df ControlCenter[510:110bdf] [com.apple.CoreUtils:HTTPServerCore] <private>
+2026-07-11 14:46:13.961 Df kernel[0:110bdf] tcp_connection_summary (tcp_usrclosed:3220)[<IPv4-redacted>:7000<-><IPv4-redacted>:49628] interface: en0 (skipped: 0)
+so_gencnt: 19066 t_state: LAST_ACK process: ControlCenter:510 Duration: 0.030 sec Conn_Time: 0.007 sec bytes in/out: 57/1943 pkts in/out: 2/2 pkt rxmit: 0 ooo pkts: 0 dup bytes in: 0 ACKs delayed: 0 delayed ACKs sent: 0
+rtt: 7.250 ms rttvar: 3.125 ms base rtt: 5 ms so_error: 0 svc/tc: 0 flow: 0x9dc139ee
+2026-07-11 14:46:13.962 Df ControlCenter[510:110bdf] [com.apple.airplay:AirPlayReceiverServer] [AirPlay] *** [0xA1E7] HTTP connection from <PRIVATE_IP>:49628 to <PRIVATE_IP>:7000 closed [0xFBC8], last request ID 0x0001/0x0001
+2026-07-11 14:46:13.962 Df kernel[0:110bdf] tcp_connection_summary [<IPv4-redacted>:7000<-><IPv4-redacted>:49628] interface: en0 (skipped: 0)
+so_gencnt: 19066 t_state: LAST_ACK process: ControlCenter:510 flowctl: 0us (0x) SYN in/out: 1/1 FIN in/out: 1/0 RST in/out: 0/0 AccECN (client/server): Disabled/Classic ECN requested
+2026-07-11 14:46:13.962 Df ControlCenter[510:110bdf] [com.apple.airplay:APReceiverRequestProcessorAirPlay] [APReceiverRequestProcessorAirPlay] [0x6254] Stop due to HTTPConnectionClose, connection [0xFBC8]
+2026-07-11 14:46:13.962 Df ControlCenter[510:110bdf] [com.apple.CoreUtils:HTTPServerCore] <private>
+2026-07-11 14:46:13.962 Df ControlCenter[510:110bdf] [com.apple.airplay:APReceiverRequestProcessorAirPlay] [APReceiverRequestProcessorAirPlay] [0x6254] Stop due to NULL, connection [0xFBC8]
+2026-07-11 14:46:13.962 Df ControlCenter[510:110bdf] [com.apple.airplay:AirPlayReceiverKit] [AirPlayReceiverKit] Finalizing UI controller: 0xD6F7
+2026-07-11 14:46:13.962 I  socketfilterfw[246:1115b7] [com.apple.networkextension:] <FilterDataProvider: 0x72cc64e80>: handleReport <NEFilterReport: 0x72d004d20>
+2026-07-11 14:46:13.964 Df kernel[0:110d8f] () wlan0:com.apple.p2p: isInfraRealtimePacketThresholdAllowed allowed:1 option:32 threshold:50 noRegistrations:1 cachedPeerCount:0 fastDiscoveryInactive:1 fastDiscoveryOnSince:953528
+2026-07-11 14:46:13.964 Df kernel[0:110d8f] () wlan0:com.apple.p2p: currentInfraTrafficType:9239 checking if realtime upgrade required with inputPackets:9 outputPackets:16 packetThreshold:50
+2026-07-11 14:46:13.964 Df kernel[0:110d8f] () wlan0:com.apple.p2p: peerChannelSteer: PEER_CHANNEL_STEER isSteeringRequired 0 Attempt Count 0
+2026-07-11 14:46:13.964 Df kernel[0:110d8f] () wlan0:com.apple.p2p: peerChannelSteer: PEER_CHANNEL_STEER isRestartSteeringRequired is false
+2026-07-11 14:46:13.964 Df kernel[0:110d8f] () wlan0:com.apple.p2p: monitorAWDLDataMode[9630] : In AW: Tx:0 Rx:0 Prev Tx:0 Rx:0 time since 953528 indatamode 1 infraPriority 1 cpc 0
+2026-07-11 14:46:13.964 Df kernel[0:110d8f] () wlan0:com.apple.p2p: monitorAWDLDataMode[9635] : Ignore changing the state as infraPriority 1 P2P-CPC 0
+2026-07-11 14:46:13.971 I  symptomsd[264:1114b6] [com.apple.symptomsd:analytics] Data Usage for com.apple.controlcenter on flow 5525 - WiFi in/out: 750862/11920642, WiFi delta_in/delta_out: 137/2023, total duration: 0.039
+2026-07-11 14:46:14.001 Df kernel[0:11037c] () wlan0:com.apple.p2p: monitorAWDLState[10102] : Active Sockets false ValidSvc 10 NumAirplay 6 AFHandlePending 0 TimeOfLastAFHandleRequest 7731 ms
+2026-07-11 14:46:14.001 Df kernel[0:11037c] () wlan0:com.apple.p2p: monitorAWDLState[10200]: BonJourTrig 1 ValidSvc 10 RTApp 0 TSReq 0 HasActAirDrop 0 SocketsActive 0
+2026-07-11 14:46:14.001 Df kernel[0:11037c] () wlan0:com.apple.p2p: setScheduleState[10952]: reason:unknown sc:Infra Priority and force:NO, AWDL-restore:No
+2026-07-11 14:46:14.035 I  bluetoothd[161:d74] [com.apple.bluetooth:Stack.SMP]  No resolving cache defined.
+2026-07-11 14:46:14.035 I  bluetoothd[161:d74] [com.apple.bluetooth:Server.LE.Scan] Setting mfgr data:<private> len:13 id:4C
+2026-07-11 14:46:14.035 I  bluetoothd[161:21a5] [com.apple.bluetooth:CBStackBLEScanner] Device found changed: CBDevice D7D2DD50-D7A6-9710-FF51-5B7AD6DBA6C3, BDA <private>, Nm <private> , DsFl 0x80040 < NearbyInfo NearbyAction >, DvF 0x40000000000 < Connectable >, RSSI -46, Ch 38, AdTsMC <953598752>, AMfD <4c 00 0f 05 90 00 df 6f ea 10 02 20 04>, nbAF 0x90 < DeviceClose HasAuthTag >, nbAa <df 6f ea>, nbIF 0x102 < Ranging WiFiP2P >, CF 0x200000000 < RSSI >
+2026-07-11 14:46:14.036 I  bluetoothd[161:21a4] [com.apple.bluetooth:WirelessProximity] WPDScanManager - Notifying Client About Discovered Device: Client (<private>) - UUID (<private>)
+2026-07-11 14:46:14.036 I  bluetoothd[161:21a4] [com.apple.bluetooth:WirelessProximity] WPDScanManager - Notifying Client About Discovered Device: Client (<private>) - UUID (<private>)
+2026-07-11 14:46:14.036 I  bluetoothd[161:21a4] [com.apple.bluetooth:WirelessProximity] Telling process <private> (<private>) about discovered device (<private>) of type 15 with data <private>
+2026-07-11 14:46:14.036 I  nearbyd[538:17cf] [com.apple.bluetooth:CBDiscovery] Device found: CBDevice D7D2DD50-D7A6-9710-FF51-5B7AD6DBA6C3, BDA <private>, Nm <private> , DsFl 0x80040 < NearbyInfo NearbyAction >, DvF 0x40000000000 < Connectable >, RSSI -46, Ch 38, AdTsMC <953598752>, AMfD <4c 00 0f 05 90 00 df 6f ea 10 02 20 04>, nbAF 0x90 < DeviceClose HasAuthTag >, nbAa <df 6f ea>, nbIF 0x102 < Ranging WiFiP2P >, CF 0x200000000 < RSSI >
+2026-07-11 14:46:14.036 I  bluetoothd[161:21a4] [com.apple.bluetooth:WirelessProximity] Telling process <private> (<private>) about discovered device (<private>) of type 16 with data <private>
+2026-07-11 14:46:14.036 I  sharingd[463:1377] [com.apple.bluetooth:WirelessProximity] Nearby didDiscoverType 0 UUID <private> info <private>
+2026-07-11 14:46:14.037 I  sharingd[463:1377] [com.apple.sharing:BLEAdv] BLE NearbyAction changed SFBLEDevice ID <UUID>, RSSI -46 (-38)t*I, Ch 38, insideMed, AdvD <9000df6fea>, Nm 'BBaUaXzM', Paired no, Cnx no, WiFiP2P, OBC=?
+2026-07-11 14:46:14.037 I  sharingd[463:1377] [com.apple.bluetooth:WirelessProximity] Nearby didDiscoverType 1 UUID <private> info <private>
+2026-07-11 14:46:14.289 I  bluetoothd[161:d74] [com.apple.bluetooth:Stack.SMP]  No resolving cache defined.
+2026-07-11 14:46:14.289 I  bluetoothd[161:d74] [com.apple.bluetooth:Server.LE.Scan] Setting mfgr data:<private> len:13 id:4C
+2026-07-11 14:46:14.290 I  bluetoothd[161:21a5] [com.apple.bluetooth:CBStackBLEScanner] Device found changed: CBDevice D7D2DD50-D7A6-9710-FF51-5B7AD6DBA6C3, BDA <private>, Nm <private> , DsFl 0x80040 < NearbyInfo NearbyAction >, DvF 0x40000000000 < Connectable >, RSSI -46, Ch 38, AdTsMC <953852836>, AMfD <4c 00 0f 05 90 00 df 6f ea 10 02 20 04>, nbAF 0x90 < DeviceClose HasAuthTag >, nbAa <df 6f ea>, nbIF 0x102 < Ranging WiFiP2P >, CF 0x200000000 < RSSI >
+2026-07-11 14:46:14.290 I  bluetoothd[161:bac] [com.apple.bluetooth:WirelessProximity] WPDScanManager - Notifying Client About Discovered Device: Client (<private>) - UUID (<private>)
+2026-07-11 14:46:14.290 I  bluetoothd[161:bac] [com.apple.bluetooth:WirelessProximity] WPDScanManager - Notifying Client About Discovered Device: Client (<private>) - UUID (<private>)
+2026-07-11 14:46:14.290 I  bluetoothd[161:bac] [com.apple.bluetooth:WirelessProximity] Telling process <private> (<private>) about discovered device (<private>) of type 15 with data <private>
+2026-07-11 14:46:14.290 I  nearbyd[538:17cf] [com.apple.bluetooth:CBDiscovery] Device found: CBDevice D7D2DD50-D7A6-9710-FF51-5B7AD6DBA6C3, BDA <private>, Nm <private> , DsFl 0x80040 < NearbyInfo NearbyAction >, DvF 0x40000000000 < Connectable >, RSSI -46, Ch 38, AdTsMC <953852836>, AMfD <4c 00 0f 05 90 00 df 6f ea 10 02 20 04>, nbAF 0x90 < DeviceClose HasAuthTag >, nbAa <df 6f ea>, nbIF 0x102 < Ranging WiFiP2P >, CF 0x200000000 < RSSI >
+2026-07-11 14:46:14.290 I  bluetoothd[161:bac] [com.apple.bluetooth:WirelessProximity] Telling process <private> (<private>) about discovered device (<private>) of type 16 with data <private>
+2026-07-11 14:46:14.290 I  sharingd[463:1377] [com.apple.bluetooth:WirelessProximity] Nearby didDiscoverType 0 UUID <private> info <private>
+2026-07-11 14:46:14.291 I  sharingd[463:1377] [com.apple.sharing:BLEAdv] BLE NearbyAction changed SFBLEDevice ID <UUID>, RSSI -46 (-38)t*I, Ch 38, insideMed, AdvD <9000df6fea>, Nm 'BBaUaXzM', Paired no, Cnx no, WiFiP2P, OBC=?
+2026-07-11 14:46:14.291 I  sharingd[463:1377] [com.apple.bluetooth:WirelessProximity] Nearby didDiscoverType 1 UUID <private> info <private>
+2026-07-11 14:46:14.325 I  bluetoothd[161:d74] [com.apple.bluetooth:Stack.SMP]  No resolving cache defined.
+2026-07-11 14:46:14.326 I  bluetoothd[161:d74] [com.apple.bluetooth:Server.LE.Scan] Setting mfgr data:<private> len:13 id:4C
+2026-07-11 14:46:14.326 I  bluetoothd[161:1542] [com.apple.bluetooth:CBStackBLEScanner] Device found changed: CBDevice D7D2DD50-D7A6-9710-FF51-5B7AD6DBA6C3, BDA <private>, Nm <private> , DsFl 0x80040 < NearbyInfo NearbyAction >, DvF 0x40000000000 < Connectable >, RSSI -38, Ch 39, AdTsMC <953889439>, AMfD <4c 00 0f 05 90 00 df 6f ea 10 02 20 04>, nbAF 0x90 < DeviceClose HasAuthTag >, nbAa <df 6f ea>, nbIF 0x102 < Ranging WiFiP2P >, CF 0x200000000 < RSSI >
+2026-07-11 14:46:14.326 I  bluetoothd[161:21a5] [com.apple.bluetooth:WirelessProximity] WPDScanManager - Notifying Client About Discovered Device: Client (<private>) - UUID (<private>)
+2026-07-11 14:46:14.326 I  bluetoothd[161:21a5] [com.apple.bluetooth:WirelessProximity] WPDScanManager - Notifying Client About Discovered Device: Client (<private>) - UUID (<private>)
+2026-07-11 14:46:14.326 I  bluetoothd[161:21a5] [com.apple.bluetooth:WirelessProximity] Telling process <private> (<private>) about discovered device (<private>) of type 15 with data <private>
+2026-07-11 14:46:14.327 I  bluetoothd[161:21a5] [com.apple.bluetooth:WirelessProximity] Telling process <private> (<private>) about discovered device (<private>) of type 16 with data <private>
+2026-07-11 14:46:14.327 I  nearbyd[538:17c4] [com.apple.bluetooth:CBDiscovery] Device found: CBDevice D7D2DD50-D7A6-9710-FF51-5B7AD6DBA6C3, BDA <private>, Nm <private> , DsFl 0x80040 < NearbyInfo NearbyAction >, DvF 0x40000000000 < Connectable >, RSSI -38, Ch 39, AdTsMC <953889439>, AMfD <4c 00 0f 05 90 00 df 6f ea 10 02 20 04>, nbAF 0x90 < DeviceClose HasAuthTag >, nbAa <df 6f ea>, nbIF 0x102 < Ranging WiFiP2P >, CF 0x200000000 < RSSI >
+2026-07-11 14:46:14.327 I  sharingd[463:1377] [com.apple.bluetooth:WirelessProximity] Nearby didDiscoverType 0 UUID <private> info <private>
+2026-07-11 14:46:14.327 I  sharingd[463:1377] [com.apple.sharing:BLEAdv] BLE NearbyAction changed SFBLEDevice ID <UUID>, RSSI -38 (-38)t*I, Ch 39, insideMed, AdvD <9000df6fea>, Nm 'BBaUaXzM', Paired no, Cnx no, WiFiP2P, OBC=?
+2026-07-11 14:46:14.328 I  sharingd[463:1377] [com.apple.bluetooth:WirelessProximity] Nearby didDiscoverType 1 UUID <private> info <private>
+2026-07-11 14:46:14.357 I  bluetoothd[161:d74] [com.apple.bluetooth:Stack.SMP]  No resolving cache defined.
+2026-07-11 14:46:14.357 I  bluetoothd[161:d74] [com.apple.bluetooth:Server.LE.Scan] Setting mfgr data:<private> len:13 id:4C
+2026-07-11 14:46:14.357 I  bluetoothd[161:1542] [com.apple.bluetooth:CBStackBLEScanner] Device found changed: CBDevice D7D2DD50-D7A6-9710-FF51-5B7AD6DBA6C3, BDA <private>, Nm <private> , DsFl 0x80040 < NearbyInfo NearbyAction >, DvF 0x40000000000 < Connectable >, RSSI -38, Ch 39, AdTsMC <953920887>, AMfD <4c 00 0f 05 90 00 df 6f ea 10 02 20 04>, nbAF 0x90 < DeviceClose HasAuthTag >, nbAa <df 6f ea>, nbIF 0x102 < Ranging WiFiP2P >, CF 0x200000000 < RSSI >
+2026-07-11 14:46:14.358 I  bluetoothd[161:21a4] [com.apple.bluetooth:WirelessProximity] WPDScanManager - Notifying Client About Discovered Device: Client (<private>) - UUID (<private>)
+2026-07-11 14:46:14.358 I  bluetoothd[161:21a4] [com.apple.bluetooth:WirelessProximity] WPDScanManager - Notifying Client About Discovered Device: Client (<private>) - UUID (<private>)
+2026-07-11 14:46:14.358 I  bluetoothd[161:21a4] [com.apple.bluetooth:WirelessProximity] Telling process <private> (<private>) about discovered device (<private>) of type 15 with data <private>
+2026-07-11 14:46:14.358 I  bluetoothd[161:21a4] [com.apple.bluetooth:WirelessProximity] Telling process <private> (<private>) about discovered device (<private>) of type 16 with data <private>
+2026-07-11 14:46:14.358 I  nearbyd[538:178d] [com.apple.bluetooth:CBDiscovery] Device found: CBDevice D7D2DD50-D7A6-9710-FF51-5B7AD6DBA6C3, BDA <private>, Nm <private> , DsFl 0x80040 < NearbyInfo NearbyAction >, DvF 0x40000000000 < Connectable >, RSSI -38, Ch 39, AdTsMC <953920887>, AMfD <4c 00 0f 05 90 00 df 6f ea 10 02 20 04>, nbAF 0x90 < DeviceClose HasAuthTag >, nbAa <df 6f ea>, nbIF 0x102 < Ranging WiFiP2P >, CF 0x200000000 < RSSI >
+2026-07-11 14:46:14.358 I  sharingd[463:1377] [com.apple.bluetooth:WirelessProximity] Nearby didDiscoverType 0 UUID <private> info <private>
+2026-07-11 14:46:14.358 I  sharingd[463:1377] [com.apple.sharing:BLEAdv] BLE NearbyAction changed SFBLEDevice ID <UUID>, RSSI -38 (-38)t*I, Ch 39, insideMed, AdvD <9000df6fea>, Nm 'BBaUaXzM', Paired no, Cnx no, WiFiP2P, OBC=?
+2026-07-11 14:46:14.358 I  sharingd[463:1377] [com.apple.bluetooth:WirelessProximity] Nearby didDiscoverType 1 UUID <private> info <private>
+2026-07-11 14:46:14.487 Df kernel[0:110d8e] () wlan0:com.apple.p2p: monitorAWDLDataMode[9630] : In AW: Tx:0 Rx:0 Prev Tx:0 Rx:0 time since 954051 indatamode 1 infraPriority 1 cpc 0
+2026-07-11 14:46:14.487 Df kernel[0:110d8e] () wlan0:com.apple.p2p: monitorAWDLDataMode[9635] : Ignore changing the state as infraPriority 1 P2P-CPC 0
+2026-07-11 14:46:14.493 Df kernel[0:f1a] () 000954.056664 wlan0.A[2890] [dk] parsePHYEcounterV5@31006: Version = 5, ChanSpec=0xe03a, noise_req=861, noise_crsbit=0, cal_counter=6, rxchain=15, chiptemp=35, femtemp=-50, btcx_mode=0,  ltecx_mode=0, weakest_rssi=-64, chan_switch_cnt=48,
+2026-07-11 14:46:14.493 Df kernel[0:f1a] () 000954.056705 wlan0.A[2891] [dk] parsePHYEcounterV5@31011: gbd_ofdm_desense=0, gbd_bphy_desense=0, featureflag=1120, crsmin_pwr_apply_cnt=3366, preempt_status2=699, ed_crs_status=0, measurehold=0, ocl_disable_reqs=0,  gci_rst_tx= 6, gci_rs
+2026-07-11 14:46:14.493 Df kernel[0:f1a] () 000954.056719 wlan0.A[2892] [dk] parsePHYEcounterV5@31016: asym_intf_avg_noise[0/1]= [-97, -98], asym_intf_latest_noise[0/1]=[-98, -99], pwridx_init[0/1]=[43, 41], baseindxval[0/1]=[41, 40]
+2026-07-11 14:46:14.493 Df kernel[0:f1a] () 000954.056732 wlan0.A[2893] [dk] parsePHYEcounterV5@31022: estpwradj[0/1]=[61, 62], ed_threshold[0/1]=[-76, -76], crsmin_pwr_idx[0/1]=[3, 1], crsmin_pwr[0/1]=[-96, -97], noise_level_inst[0/1]=[-98, -99]
+2026-07-11 14:46:14.493 Df kernel[0:f1a] () 000954.056756 wlan0.A[2894] [dk] updateChanSeqCommonStats@3593:P2P chan 52: dur 818872, entry 1673, crsglitch 11463, start 449852, badplcp 4310, badfcs 6720, f0ov 1, f1ov 0, anyerr 43238, resptout 1618, frmtooln 0, frmtoosh 333
+2026-07-11 14:46:14.493 Df kernel[0:f1a] () 000954.056770 wlan0.A[2895] [dk] updateChanSeqCommonStats@3593:P2P chan 6: dur 917983, entry 11, crsglitch 180538, start 17492, badplcp 7525, badfcs 6531, f0ov 0, f1ov 0, anyerr 8823, resptout 0, frmtooln 0, frmtoosh 1382
+2026-07-11 14:46:14.493 Df kernel[0:f1a] () 000954.056782 wlan0.A[2896] [dk] updateChanSeqCommonStats@3593:P2P chan 44: dur 110693, entry 1575, crsglitch 2418, start 5647, badplcp 168, badfcs 13, f0ov 0, f1ov 0, anyerr 7633, resptout 0, frmtooln 0, frmtoosh 5
+2026-07-11 14:46:14.504 Df airportd[267:b69] [com.apple.WiFiManager:] Driver Event: <airport[267]> _bsd_80211_event_callback: APPLE80211_M_BT_COEX_MODE_STATS_EVENT/190 (en0)
+2026-07-11 14:46:14.506 Df bluetoothd[161:21a4] [com.apple.bluetooth:Server.MacCoex] Posting Bluetooth Status Notification <private>
+2026-07-11 14:46:14.596 I  bluetoothd[161:d74] [com.apple.bluetooth:Stack.SMP]  No resolving cache defined.
+2026-07-11 14:46:14.596 I  bluetoothd[161:d74] [com.apple.bluetooth:Server.LE.Scan] Setting mfgr data:<private> len:13 id:4C
+2026-07-11 14:46:14.597 I  bluetoothd[161:21a5] [com.apple.bluetooth:CBStackBLEScanner] Device found changed: CBDevice D7D2DD50-D7A6-9710-FF51-5B7AD6DBA6C3, BDA <private>, Nm <private> , DsFl 0x80040 < NearbyInfo NearbyAction >, DvF 0x40000000000 < Connectable >, RSSI -38, Ch 39, AdTsMC <954160360>, AMfD <4c 00 0f 05 90 00 df 6f ea 10 02 20 04>, nbAF 0x90 < DeviceClose HasAuthTag >, nbAa <df 6f ea>, nbIF 0x102 < Ranging WiFiP2P >, CF 0x200000000 < RSSI >
+2026-07-11 14:46:14.597 I  bluetoothd[161:1542] [com.apple.bluetooth:WirelessProximity] WPDScanManager - Notifying Client About Discovered Device: Client (<private>) - UUID (<private>)
+2026-07-11 14:46:14.597 I  bluetoothd[161:1542] [com.apple.bluetooth:WirelessProximity] WPDScanManager - Notifying Client About Discovered Device: Client (<private>) - UUID (<private>)
+2026-07-11 14:46:14.597 I  bluetoothd[161:1542] [com.apple.bluetooth:WirelessProximity] Telling process <private> (<private>) about discovered device (<private>) of type 15 with data <private>
+2026-07-11 14:46:14.597 I  nearbyd[538:178d] [com.apple.bluetooth:CBDiscovery] Device found: CBDevice D7D2DD50-D7A6-9710-FF51-5B7AD6DBA6C3, BDA <private>, Nm <private> , DsFl 0x80040 < NearbyInfo NearbyAction >, DvF 0x40000000000 < Connectable >, RSSI -38, Ch 39, AdTsMC <954160360>, AMfD <4c 00 0f 05 90 00 df 6f ea 10 02 20 04>, nbAF 0x90 < DeviceClose HasAuthTag >, nbAa <df 6f ea>, nbIF 0x102 < Ranging WiFiP2P >, CF 0x200000000 < RSSI >
+2026-07-11 14:46:14.598 I  bluetoothd[161:1542] [com.apple.bluetooth:WirelessProximity] Telling process <private> (<private>) about discovered device (<private>) of type 16 with data <private>
+2026-07-11 14:46:14.598 I  sharingd[463:1377] [com.apple.bluetooth:WirelessProximity] Nearby didDiscoverType 0 UUID <private> info <private>
+2026-07-11 14:46:14.598 I  sharingd[463:1377] [com.apple.sharing:BLEAdv] BLE NearbyAction changed SFBLEDevice ID <UUID>, RSSI -38 (-38)t*I, Ch 39, insideMed, AdvD <9000df6fea>, Nm 'BBaUaXzM', Paired no, Cnx no, WiFiP2P, OBC=?
+2026-07-11 14:46:14.599 I  sharingd[463:1377] [com.apple.bluetooth:WirelessProximity] Nearby didDiscoverType 1 UUID <private> info <private>
+2026-07-11 14:46:14.637 I  bluetoothd[161:d74] [com.apple.bluetooth:Stack.SMP]  No resolving cache defined.
+2026-07-11 14:46:14.637 I  bluetoothd[161:d74] [com.apple.bluetooth:Server.LE.Scan] Setting mfgr data:<private> len:13 id:4C
+2026-07-11 14:46:14.637 I  bluetoothd[161:bac] [com.apple.bluetooth:CBStackBLEScanner] Device found changed: CBDevice D7D2DD50-D7A6-9710-FF51-5B7AD6DBA6C3, BDA <private>, Nm <private> , DsFl 0x80040 < NearbyInfo NearbyAction >, DvF 0x40000000000 < Connectable >, RSSI -39, Ch 37, AdTsMC <954200677>, AMfD <4c 00 0f 05 90 00 df 6f ea 10 02 20 04>, nbAF 0x90 < DeviceClose HasAuthTag >, nbAa <df 6f ea>, nbIF 0x102 < Ranging WiFiP2P >, CF 0x200000000 < RSSI >
+2026-07-11 14:46:14.637 I  bluetoothd[161:21a5] [com.apple.bluetooth:WirelessProximity] WPDScanManager - Notifying Client About Discovered Device: Client (<private>) - UUID (<private>)
+2026-07-11 14:46:14.638 I  bluetoothd[161:21a5] [com.apple.bluetooth:WirelessProximity] WPDScanManager - Notifying Client About Discovered Device: Client (<private>) - UUID (<private>)
+2026-07-11 14:46:14.638 I  bluetoothd[161:21a5] [com.apple.bluetooth:WirelessProximity] Telling process <private> (<private>) about discovered device (<private>) of type 15 with data <private>
+2026-07-11 14:46:14.638 I  nearbyd[538:17cf] [com.apple.bluetooth:CBDiscovery] Device found: CBDevice D7D2DD50-D7A6-9710-FF51-5B7AD6DBA6C3, BDA <private>, Nm <private> , DsFl 0x80040 < NearbyInfo NearbyAction >, DvF 0x40000000000 < Connectable >, RSSI -39, Ch 37, AdTsMC <954200677>, AMfD <4c 00 0f 05 90 00 df 6f ea 10 02 20 04>, nbAF 0x90 < DeviceClose HasAuthTag >, nbAa <df 6f ea>, nbIF 0x102 < Ranging WiFiP2P >, CF 0x200000000 < RSSI >
+2026-07-11 14:46:14.638 I  bluetoothd[161:21a5] [com.apple.bluetooth:WirelessProximity] Telling process <private> (<private>) about discovered device (<private>) of type 16 with data <private>
+2026-07-11 14:46:14.638 I  sharingd[463:1377] [com.apple.bluetooth:WirelessProximity] Nearby didDiscoverType 0 UUID <private> info <private>
+2026-07-11 14:46:14.638 I  sharingd[463:1377] [com.apple.sharing:BLEAdv] BLE NearbyAction changed SFBLEDevice ID <UUID>, RSSI -39 (-38)t*I, Ch 37, insideMed, AdvD <9000df6fea>, Nm 'BBaUaXzM', Paired no, Cnx no, WiFiP2P, OBC=?
+2026-07-11 14:46:14.638 I  sharingd[463:1377] [com.apple.bluetooth:WirelessProximity] Nearby didDiscoverType 1 UUID <private> info <private>
+2026-07-11 14:46:14.739 Df sharingd[463:1377] [com.apple.sharing:SFBLEScanner] NearbyInfo: Clearing duplicate cache
+2026-07-11 14:46:14.739 Df sharingd[463:1377] [com.apple.bluetooth:WirelessProximity] Nearby clear duplicate filter cache type 1
+2026-07-11 14:46:14.739 Df sharingd[463:1377] [com.apple.sharing:SFBLEScanner] NearbyAction: Clearing duplicate cache
+2026-07-11 14:46:14.739 Df sharingd[463:1377] [com.apple.bluetooth:WirelessProximity] Nearby clear duplicate filter cache type 0
+2026-07-11 14:46:14.740 Df bluetoothd[161:21a5] [com.apple.bluetooth:WirelessProximity] clear dup filter cache for process sharingd (463) with scan request of type 16, blob: {length = 0, bytes = 0x}, mask {length = 0, bytes = 0x}, active: 0, duplicates: 0, screen on: No Scan, screen off: No Scan, locked: 1,  rssi: -90, peers: (
+) nearby scan mode: 10, advbuf: 0, priority critical: 0, range: 0, usecases:
+2026-07-11 14:46:14.740 Df bluetoothd[161:21a5] [com.apple.bluetooth:WirelessProximity] About to clearDuplicateFilterCache for type: 16
+2026-07-11 14:46:14.740 Df bluetoothd[161:21a4] [com.apple.bluetooth:Server.XPC] Received XPC message "CBMsgIdClearDuplicateFilterCache" from session "com.apple.bluetoothd-central-161-1"
+2026-07-11 14:46:14.740 I  bluetoothd[161:21a4] [com.apple.bluetooth:Server.Core] Sending: BD_VSC_LE_META_REMV_MULTIPLE_DUPLICATE_ENTRIE_ADV_MATCHING_RULE
+2026-07-11 14:46:14.740 Df bluetoothd[161:21a5] [com.apple.bluetooth:WirelessProximity] clear dup filter cache for process sharingd (463) with scan request of type 15, blob: {length = 0, bytes = 0x}, mask {length = 0, bytes = 0x}, active: 0, duplicates: 0, screen on: No Scan, screen off: No Scan, locked: 1,  rssi: -90, peers: (
+) nearby scan mode: 10, advbuf: 0, priority critical: 0, range: 0, usecases:
+2026-07-11 14:46:14.740 Df bluetoothd[161:21a5] [com.apple.bluetooth:WirelessProximity] About to clearDuplicateFilterCache for type: 15
+2026-07-11 14:46:14.745 Df bluetoothd[161:21a4] [com.apple.bluetooth:Server.App] clearDuplicateFilterCache for session "com.apple.bluetoothd" type 16
+2026-07-11 14:46:14.745 Df bluetoothd[161:21a4] [com.apple.bluetooth:Server.XPC] Received XPC message "CBMsgIdClearDuplicateFilterCache" from session "com.apple.bluetoothd-central-161-1"
+2026-07-11 14:46:14.745 I  bluetoothd[161:21a4] [com.apple.bluetooth:Server.Core] Sending: BD_VSC_LE_META_REMV_MULTIPLE_DUPLICATE_ENTRIE_ADV_MATCHING_RULE
+2026-07-11 14:46:14.749 Df bluetoothd[161:21a4] [com.apple.bluetooth:Server.App] clearDuplicateFilterCache for session "com.apple.bluetoothd" type 15
+2026-07-11 14:46:14.816 Df symptomsd[264:1114b6] [com.apple.symptomsd:bbh] TCP metrics iteration:181 since 30.00 secs: allflows=0/C=0/R=0/W=0/flows=0/unacked=0/rxbytes=0/txbytes=0/rxooo=0/rxdup=0/retx=0
+2026-07-11 14:46:14.816 Df symptomsd[264:1114b6] [com.apple.symptomsd:bbh] TCP progress metrics score: 0, problem ratio: 0.00 (baseline: 0.00)
+2026-07-11 14:46:14.896 I  bluetoothd[161:d74] [com.apple.bluetooth:Stack.SMP]  No resolving cache defined.
+2026-07-11 14:46:14.896 I  bluetoothd[161:d74] [com.apple.bluetooth:Server.LE.Scan] Setting mfgr data:<private> len:10 id:4C
+2026-07-11 14:46:14.897 I  bluetoothd[161:21a5] [com.apple.bluetooth:CBStackBLEScanner] Device found changed: CBDevice BCB71061-3058-A452-98FB-DB7E88122237, BDA <private>, Nm <private> , DsFl 0x40 < NearbyInfo >, DvF 0x40000000000 < Connectable >, RSSI -68, Ch 37, AdTsMC <954460305>, AMfD <4c 00 10 06 01 1d 78 8d 5c 08>, nbIAT <78 8d 5c>, nbIF 0x1C0 < AT Duet WiFiP2P >, CF 0x200000000 < RSSI >
+2026-07-11 14:46:14.897 I  bluetoothd[161:1542] [com.apple.bluetooth:WirelessProximity] WPDScanManager - Notifying Client About Discovered Device: Client (<private>) - UUID (<private>)
+2026-07-11 14:46:14.897 I  bluetoothd[161:1542] [com.apple.bluetooth:WirelessProximity] Telling process <private> (<private>) about discovered device (<private>) of type 16 with data <private>
+2026-07-11 14:46:14.898 I  nearbyd[538:17cf] [com.apple.bluetooth:CBDiscovery] Device found: CBDevice BCB71061-3058-A452-98FB-DB7E88122237, BDA <private>, Nm <private> , DsFl 0x40 < NearbyInfo >, DvF 0x40000000000 < Connectable >, RSSI -68, Ch 37, AdTsMC <954460305>, AMfD <4c 00 10 06 01 1d 78 8d 5c 08>, nbIAT <78 8d 5c>, nbIF 0x1C0 < AT Duet WiFiP2P >, CF 0x200000000 < RSSI >
+2026-07-11 14:46:14.898 I  sharingd[463:1377] [com.apple.bluetooth:WirelessProximity] Nearby didDiscoverType 1 UUID <private> info <private>
+2026-07-11 14:46:14.922 I  bluetoothd[161:d74] [com.apple.bluetooth:Stack.SMP]  No resolving cache defined.
+2026-07-11 14:46:14.922 I  bluetoothd[161:d74] [com.apple.bluetooth:Server.LE.Scan] Setting mfgr data:<private> len:13 id:4C
+2026-07-11 14:46:14.922 I  bluetoothd[161:21a5] [com.apple.bluetooth:CBStackBLEScanner] Device found changed: CBDevice D7D2DD50-D7A6-9710-FF51-5B7AD6DBA6C3, BDA <private>, Nm <private> , DsFl 0x80040 < NearbyInfo NearbyAction >, DvF 0x40000000000 < Connectable >, RSSI -45, Ch 38, AdTsMC <954485716>, AMfD <4c 00 0f 05 90 00 df 6f ea 10 02 20 04>, nbAF 0x90 < DeviceClose HasAuthTag >, nbAa <df 6f ea>, nbIF 0x102 < Ranging WiFiP2P >, CF 0x200000000 < RSSI >
+2026-07-11 14:46:14.923 I  bluetoothd[161:bac] [com.apple.bluetooth:WirelessProximity] WPDScanManager - Notifying Client About Discovered Device: Client (<private>) - UUID (<private>)
+2026-07-11 14:46:14.923 I  bluetoothd[161:bac] [com.apple.bluetooth:WirelessProximity] WPDScanManager - Notifying Client About Discovered Device: Client (<private>) - UUID (<private>)
+2026-07-11 14:46:14.923 I  bluetoothd[161:bac] [com.apple.bluetooth:WirelessProximity] Telling process <private> (<private>) about discovered device (<private>) of type 15 with data <private>
+2026-07-11 14:46:14.923 I  nearbyd[538:17c4] [com.apple.bluetooth:CBDiscovery] Device found: CBDevice D7D2DD50-D7A6-9710-FF51-5B7AD6DBA6C3, BDA <private>, Nm <private> , DsFl 0x80040 < NearbyInfo NearbyAction >, DvF 0x40000000000 < Connectable >, RSSI -45, Ch 38, AdTsMC <954485716>, AMfD <4c 00 0f 05 90 00 df 6f ea 10 02 20 04>, nbAF 0x90 < DeviceClose HasAuthTag >, nbAa <df 6f ea>, nbIF 0x102 < Ranging WiFiP2P >, CF 0x200000000 < RSSI >
+2026-07-11 14:46:14.923 I  bluetoothd[161:bac] [com.apple.bluetooth:WirelessProximity] Telling process <private> (<private>) about discovered device (<private>) of type 16 with data <private>
+2026-07-11 14:46:14.923 I  sharingd[463:1377] [com.apple.bluetooth:WirelessProximity] Nearby didDiscoverType 0 UUID <private> info <private>
+2026-07-11 14:46:14.923 I  sharingd[463:1377] [com.apple.sharing:BLEAdv] BLE NearbyAction changed SFBLEDevice ID <UUID>, RSSI -45 (-38)t*I, Ch 38, insideMed, AdvD <9000df6fea>, Nm 'BBaUaXzM', Paired no, Cnx no, WiFiP2P, OBC=?
+2026-07-11 14:46:14.924 I  sharingd[463:1377] [com.apple.bluetooth:WirelessProximity] Nearby didDiscoverType 1 UUID <private> info <private>
+2026-07-11 14:46:14.933 I  bluetoothd[161:d74] [com.apple.bluetooth:Stack.SMP]  No resolving cache defined.
+2026-07-11 14:46:14.933 I  bluetoothd[161:d74] [com.apple.bluetooth:Server.LE.Scan] Setting mfgr data:<private> len:11 id:4C
+2026-07-11 14:46:14.933 I  bluetoothd[161:21a4] [com.apple.bluetooth:CBStackBLEScanner] Device found changed: CBDevice 98CBFD11-EB23-9FD4-713E-86AD2D6E6F9D, BDA <private>, Nm <private> , DsFl 0x40 < NearbyInfo >, DvF 0x40000000000 < Connectable >, RSSI -53, Ch 38, AdTsMC <954496683>, AMfD <4c 00 10 07 3a 1f 4c 6d d6 e0 28>, nbIAT <4c 6d d6>, nbIF 0x7C6 < Ranging Me AT Duet WiFiP2P HtSp ShAu >, CF 0x200000000 < RSSI >
+2026-07-11 14:46:14.934 I  bluetoothd[161:1542] [com.apple.bluetooth:WirelessProximity] WPDScanManager - Notifying Client About Discovered Device: Client (<private>) - UUID (<private>)
+2026-07-11 14:46:14.934 I  bluetoothd[161:1542] [com.apple.bluetooth:WirelessProximity] Telling process <private> (<private>) about discovered device (<private>) of type 16 with data <private>
+2026-07-11 14:46:14.934 I  nearbyd[538:17c4] [com.apple.bluetooth:CBDiscovery] Device found: CBDevice 98CBFD11-EB23-9FD4-713E-86AD2D6E6F9D, BDA <private>, Nm <private> , Md iPhone17,1, IDS <UUID>, stID <UUID>, DsFl 0x40 < NearbyInfo >, DvF 0x40000000800 < SystemPaired Connectable >, RSSI -53, Ch 38, AdTsMC <954496683>, AMfD <4c 00 10 07 3a 1f 4c 6d d6 e0 28>, nbIAT <4c 6d d6>, nbIF 0x7C6 < Ranging Me AT Duet WiFiP2P HtSp ShAu >, CF 0x200000000 < RSSI >
+2026-07-11 14:46:14.934 I  sharingd[463:1377] [com.apple.bluetooth:WirelessProximity] Nearby didDiscoverType 1 UUID <private> info <private>
+2026-07-11 14:46:14.943 I  bluetoothd[161:d74] [com.apple.bluetooth:Stack.SMP]  No resolving cache defined.
+2026-07-11 14:46:14.943 I  bluetoothd[161:d74] [com.apple.bluetooth:Server.LE.Scan] Setting mfgr data:<private> len:9 id:4C
+2026-07-11 14:46:14.944 I  bluetoothd[161:bac] [com.apple.bluetooth:CBStackBLEScanner] Device found changed: CBDevice AC744F8C-E1C3-9B87-9D96-936FD4D380D5, BDA <private>, Nm <private> , DsFl 0x40 < NearbyInfo >, DvF 0x40000000000 < Connectable >, RSSI -76, Ch 38, AdTsMC <954506875>, AMfD <4c 00 10 05 3c 1c 94 9e 06>, nbIAT <94 9e 06>, nbIF 0x1C6 < Ranging Me AT Duet WiFiP2P >, CF 0x200000000 < RSSI >
+2026-07-11 14:46:14.944 I  bluetoothd[161:21a4] [com.apple.bluetooth:WirelessProximity] WPDScanManager - Notifying Client About Discovered Device: Client (<private>) - UUID (<private>)
+2026-07-11 14:46:14.944 I  bluetoothd[161:21a4] [com.apple.bluetooth:WirelessProximity] Telling process <private> (<private>) about discovered device (<private>) of type 16 with data <private>
+2026-07-11 14:46:14.944 I  nearbyd[538:17c4] [com.apple.bluetooth:CBDiscovery] Device found: CBDevice AC744F8C-E1C3-9B87-9D96-936FD4D380D5, BDA <private>, Nm <private> , DsFl 0x40 < NearbyInfo >, DvF 0x40000000000 < Connectable >, RSSI -76, Ch 38, AdTsMC <954506875>, AMfD <4c 00 10 05 3c 1c 94 9e 06>, nbIAT <94 9e 06>, nbIF 0x1C6 < Ranging Me AT Duet WiFiP2P >, CF 0x200000000 < RSSI >
+2026-07-11 14:46:14.944 I  sharingd[463:1377] [com.apple.bluetooth:WirelessProximity] Nearby didDiscoverType 1 UUID <private> info <private>
+2026-07-11 14:46:14.950 I  bluetoothd[161:d74] [com.apple.bluetooth:Stack.SMP]  No resolving cache defined.
+2026-07-11 14:46:14.950 I  bluetoothd[161:d74] [com.apple.bluetooth:Server.LE.Scan] Setting mfgr data:<private> len:9 id:4C
+2026-07-11 14:46:14.950 I  bluetoothd[161:1542] [com.apple.bluetooth:CBStackBLEScanner] Device found changed: CBDevice 436EAA50-B42F-BD6D-C5E0-67FF95FBF1E9, BDA <private>, Nm <private> , DsFl 0x40 < NearbyInfo >, DvF 0x40000000000 < Connectable >, RSSI -78, Ch 38, AdTsMC <954513867>, AMfD <4c 00 10 05 30 1c a3 54 2f>, nbIAT <a3 54 2f>, nbIF 0x1C6 < Ranging Me AT Duet WiFiP2P >, CF 0x200000000 < RSSI >
+2026-07-11 14:46:14.951 I  bluetoothd[161:bac] [com.apple.bluetooth:WirelessProximity] WPDScanManager - Notifying Client About Discovered Device: Client (<private>) - UUID (<private>)
+2026-07-11 14:46:14.951 I  bluetoothd[161:bac] [com.apple.bluetooth:WirelessProximity] Telling process <private> (<private>) about discovered device (<private>) of type 16 with data <private>
+2026-07-11 14:46:14.951 I  nearbyd[538:17cf] [com.apple.bluetooth:CBDiscovery] Device found: CBDevice 436EAA50-B42F-BD6D-C5E0-67FF95FBF1E9, BDA <private>, Nm <private> , DsFl 0x40 < NearbyInfo >, DvF 0x40000000000 < Connectable >, RSSI -78, Ch 38, AdTsMC <954513867>, AMfD <4c 00 10 05 30 1c a3 54 2f>, nbIAT <a3 54 2f>, nbIF 0x1C6 < Ranging Me AT Duet WiFiP2P >, CF 0x200000000 < RSSI >
+2026-07-11 14:46:14.951 I  sharingd[463:1377] [com.apple.bluetooth:WirelessProximity] Nearby didDiscoverType 1 UUID <private> info <private>
+2026-07-11 14:46:14.957 I  bluetoothd[161:d74] [com.apple.bluetooth:Stack.SMP]  No resolving cache defined.
+2026-07-11 14:46:14.957 I  bluetoothd[161:d74] [com.apple.bluetooth:Server.LE.Scan] Setting mfgr data:<private> len:13 id:4C
+2026-07-11 14:46:14.957 I  bluetoothd[161:21a4] [com.apple.bluetooth:CBStackBLEScanner] Device found changed: CBDevice D7D2DD50-D7A6-9710-FF51-5B7AD6DBA6C3, BDA <private>, Nm <private> , DsFl 0x80040 < NearbyInfo NearbyAction >, DvF 0x40000000000 < Connectable >, RSSI -45, Ch 38, AdTsMC <954520648>, AMfD <4c 00 0f 05 90 00 df 6f ea 10 02 20 04>, nbAF 0x90 < DeviceClose HasAuthTag >, nbAa <df 6f ea>, nbIF 0x102 < Ranging WiFiP2P >, CF 0x200000000 < RSSI >
+2026-07-11 14:46:14.957 I  bluetoothd[161:1542] [com.apple.bluetooth:WirelessProximity] WPDScanManager - Notifying Client About Discovered Device: Client (<private>) - UUID (<private>)
+2026-07-11 14:46:14.958 I  bluetoothd[161:1542] [com.apple.bluetooth:WirelessProximity] WPDScanManager - Notifying Client About Discovered Device: Client (<private>) - UUID (<private>)
+2026-07-11 14:46:14.958 I  bluetoothd[161:1542] [com.apple.bluetooth:WirelessProximity] Telling process <private> (<private>) about discovered device (<private>) of type 15 with data <private>
+2026-07-11 14:46:14.958 I  nearbyd[538:17c4] [com.apple.bluetooth:CBDiscovery] Device found: CBDevice D7D2DD50-D7A6-9710-FF51-5B7AD6DBA6C3, BDA <private>, Nm <private> , DsFl 0x80040 < NearbyInfo NearbyAction >, DvF 0x40000000000 < Connectable >, RSSI -45, Ch 38, AdTsMC <954520648>, AMfD <4c 00 0f 05 90 00 df 6f ea 10 02 20 04>, nbAF 0x90 < DeviceClose HasAuthTag >, nbAa <df 6f ea>, nbIF 0x102 < Ranging WiFiP2P >, CF 0x200000000 < RSSI >
+2026-07-11 14:46:14.958 I  bluetoothd[161:1542] [com.apple.bluetooth:WirelessProximity] Telling process <private> (<private>) about discovered device (<private>) of type 16 with data <private>
+2026-07-11 14:46:14.958 I  sharingd[463:1377] [com.apple.bluetooth:WirelessProximity] Nearby didDiscoverType 0 UUID <private> info <private>
+2026-07-11 14:46:14.958 I  sharingd[463:1377] [com.apple.sharing:BLEAdv] BLE NearbyAction changed SFBLEDevice ID <UUID>, RSSI -45 (-38)t*I, Ch 38, insideMed, AdvD <9000df6fea>, Nm 'BBaUaXzM', Paired no, Cnx no, WiFiP2P, OBC=?
+2026-07-11 14:46:14.959 I  sharingd[463:1377] [com.apple.bluetooth:WirelessProximity] Nearby didDiscoverType 1 UUID <private> info <private>
+2026-07-11 14:46:15.000 Df kernel[0:110d8e] () wlan0:com.apple.p2p: monitorAWDLState[10102] : Active Sockets false ValidSvc 10 NumAirplay 6 AFHandlePending 0 TimeOfLastAFHandleRequest 8730 ms
+2026-07-11 14:46:15.000 Df kernel[0:110d8e] () wlan0:com.apple.p2p: monitorAWDLState[10200]: BonJourTrig 1 ValidSvc 10 RTApp 0 TSReq 0 HasActAirDrop 0 SocketsActive 0
+2026-07-11 14:46:15.000 Df kernel[0:110d8e] () wlan0:com.apple.p2p: setScheduleState[10952]: reason:unknown sc:Infra Priority and force:NO, AWDL-restore:No
+2026-07-11 14:46:15.000 Df kernel[0:110e1e] () IO80211PeerMonitor::checkForDPS()  Enter
+2026-07-11 14:46:15.000 Df kernel[0:110e1e] () LQM-WiFi: BE : Count: 64 avgLatencyMs:4 maxLatencyMs:87
+2026-07-11 14:46:15.000 Df kernel[0:110e1e] () LQM-WiFi: BK : Count: 0 avgLatencyMs:0 maxLatencyMs:0
+2026-07-11 14:46:15.000 Df kernel[0:110e1e] () LQM-WiFi: VI : Count: 0 avgLatencyMs:0 maxLatencyMs:0
+2026-07-11 14:46:15.000 Df kernel[0:110e1e] () LQM-WiFi: VO : Count: 0 avgLatencyMs:0 maxLatencyMs:0
+2026-07-11 14:46:15.014 Df kernel[0:110d8e] () wlan0:com.apple.p2p: isInfraRealtimePacketThresholdAllowed allowed:1 option:32 threshold:50 noRegistrations:1 cachedPeerCount:0 fastDiscoveryInactive:1 fastDiscoveryOnSince:954577
+2026-07-11 14:46:15.014 Df kernel[0:110d8e] () wlan0:com.apple.p2p: currentInfraTrafficType:9239 checking if realtime upgrade required with inputPackets:17 outputPackets:16 packetThreshold:50
+2026-07-11 14:46:15.014 Df kernel[0:110d8e] () wlan0:com.apple.p2p: peerChannelSteer: PEER_CHANNEL_STEER isSteeringRequired 0 Attempt Count 0
+2026-07-11 14:46:15.014 Df kernel[0:110d8e] () wlan0:com.apple.p2p: peerChannelSteer: PEER_CHANNEL_STEER isRestartSteeringRequired is false
+2026-07-11 14:46:15.014 Df kernel[0:110d8e] () wlan0:com.apple.p2p: monitorAWDLDataMode[9630] : In AW: Tx:0 Rx:0 Prev Tx:0 Rx:0 time since 954578 indatamode 1 infraPriority 1 cpc 0
+2026-07-11 14:46:15.014 Df kernel[0:110d8e] () wlan0:com.apple.p2p: monitorAWDLDataMode[9635] : Ignore changing the state as infraPriority 1 P2P-CPC 0
+2026-07-11 14:46:15.124 I  locationd[144:c8a] [com.apple.locationd.Motion:Motion] Type,<private>,motionStateUpdate:Motion,1,conf,2,Mounted,0,MountedConf,0,exitState,<private>,turn,<private>,isVehicular,<private>,isMoving,<private>,seq,<private>,motionTypeString,<private>,startTime,805466775.113486,timestamp,<private>,startTimeUL,<private>,nowUL,<private> -- caltype,<private>,vm,<private>,standing,<private>,machinefrequency,<private>,strokefrequency,<private>,strokeAmplitude,<private>,strokepower,<private>,meanAngleX,<private>,pushVectorMagnitude,<private>,rawMotionType,1,rawConf,2,rawMotionTypeString,<private>,vehicularFlags:0,motionHint,<private>,gpsHint,<private>,basebandHint,<private>,wifiHint,<private>,btHint,<private>,workoutDetectionType,0,workoutDetectionTime,0.000000,vehicularConfidence,0,workoutDetectionTimeUL,<private>,workoutEscalationTime,<private>,MotionYouth,0,YouthClassificationReason,0,averageALSLux,-1,vehicleType,0,vehicleShortTermMean,<private>
+2026-07-11 14:46:15.124 I  locationd[144:c8a] [com.apple.locationd.Motion:AOP] {"msg":"received AOP log", "log":{"flags":1,"seq":428,"data":[1,16779776]}}
+2026-07-11 14:46:15.128 Df Cursor Helper (Plugin)[4578:4c7c] [com.apple.network:path] nw_path_libinfo_path_check [<UUID> Hostname#07a36e36:0 tcp, legacy-socket, attribution: developer]
+	libinfo check path: <private>
+2026-07-11 14:46:15.128 Df mDNSResponder[278:d2d] [com.apple.mDNSResponder:Default] [R1470] DNSServiceQueryRecord START -- qname: <mask.hash: 'hKdWnBuUjRfzicwhIAK4LQ=='>, qtype: A, flags: 0x1D000, interface index: 0, client pid: 4578 (Cursor Helper (), name hash: a080b53c
+2026-07-11 14:46:15.128 Df mDNSResponder[278:d2d] [com.apple.mDNSResponder:Default] [R1470->Q28673] Question for <mask.hash: 'hKdWnBuUjRfzicwhIAK4LQ=='> (Addr) assigned DNS service -- id: 7, type: Do53, source: sc, scope: none, interface: /0, servers: {<IPv4:BBjqrWIF>:53}, domains: {.}, attributes: {a-ok}, interface properties: {ipv4}, use count: 1
+2026-07-11 14:46:15.128 Df mDNSResponder[278:d2d] [com.apple.mDNSResponder:Default] [R1470->Q28673] DNSServiceQueryRecord result -- event: add, expired: no, ifindex: 0, name hash: a080b53c, type: CNAME, rdata: <mask.hash: '7EivPxBgNTcNmTsPPM675Q=='>
+2026-07-11 14:46:15.128 Df mDNSResponder[278:d2d] [com.apple.mDNSResponder:Default] [Q28673] AnswerQuestionByFollowingCNAME: following CNAME referral -- CNAME: <mask.hash: '91PVJTx09XsdZmUIA19M0A=='>, referral count: 0
+2026-07-11 14:46:15.128 Df mDNSResponder[278:d2d] [com.apple.mDNSResponder:Default] [R1470->Q48611] Question assigned DNS service 7
+2026-07-11 14:46:15.128 Df mDNSResponder[278:d2d] [com.apple.mDNSResponder:Default] [R1470->Q48611] DNSServiceQueryRecord result -- event: add, expired: no, ifindex: 0, name hash: 55a7a360, type: CNAME, rdata: <mask.hash: 'kQLbU+Ae1SHb3MiHT2qwRA=='>
+2026-07-11 14:46:15.128 Df mDNSResponder[278:d2d] [com.apple.mDNSResponder:Default] [Q48611] AnswerQuestionByFollowingCNAME: following CNAME referral -- CNAME: <mask.hash: 'w+lQOsgaRayfXq/bIPHrYg=='>, referral count: 1
+2026-07-11 14:46:15.129 Df mDNSResponder[278:d2d] [com.apple.mDNSResponder:Default] [R1470->Q63407] Question assigned DNS service 7
+2026-07-11 14:46:15.129 Df mDNSResponder[278:d2d] [com.apple.mDNSResponder:Default] [R1470->Q63407] DNSServiceQueryRecord result -- event: add, expired: no, ifindex: 0, name hash: 162b4871, type: A, rdata: <mask.hash: 'fseRFB7U/mYjOyDGgwqw5g=='>
+2026-07-11 14:46:15.129 Df mDNSResponder[278:d2d] [com.apple.mDNSResponder:Default] [R1470->Q63407] DNSServiceQueryRecord result -- event: add, expired: no, ifindex: 0, name hash: 162b4871, type: A, rdata: <mask.hash: 'CXEz77Ny4JgrJe/CcyhZ2Q=='>
+2026-07-11 14:46:15.129 Df mDNSResponder[278:d2d] [com.apple.mDNSResponder:Default] [R1470->Q63407] DNSServiceQueryRecord result -- event: add, expired: no, ifindex: 0, name hash: 162b4871, type: A, rdata: <mask.hash: 'l55StMlgxvl1+nLZHF6H1Q=='>
+2026-07-11 14:46:15.129 Df mDNSResponder[278:d2d] [com.apple.mDNSResponder:Default] [R1470->Q63407] DNSServiceQueryRecord result -- event: add, expired: no, ifindex: 0, name hash: 162b4871, type: A, rdata: <mask.hash: 'xDGgEtxh8tdp0VUwxFpawA=='>
+2026-07-11 14:46:15.129 Df mDNSResponder[278:d2d] [com.apple.mDNSResponder:Default] [R1470->Q63407] DNSServiceQueryRecord result -- event: add, expired: no, ifindex: 0, name hash: 162b4871, type: A, rdata: <mask.hash: 'KEoo4uTT+cKQfDxOi+662w=='>
+2026-07-11 14:46:15.129 Df mDNSResponder[278:d2d] [com.apple.mDNSResponder:Default] [R1470->Q63407] DNSServiceQueryRecord result -- event: add, expired: no, ifindex: 0, name hash: 162b4871, type: A, rdata: <mask.hash: 'mSG5mCaFRgfepfzfHVVBAg=='>
+2026-07-11 14:46:15.129 Df mDNSResponder[278:d2d] [com.apple.mDNSResponder:Default] [R1470->Q63407] DNSServiceQueryRecord result -- event: add, expired: no, ifindex: 0, name hash: 162b4871, type: A, rdata: <mask.hash: 'FzTBG6LAsia/qfq0yurctA=='>
+2026-07-11 14:46:15.129 Df mDNSResponder[278:d2d] [com.apple.mDNSResponder:Default] [R1470->Q63407] DNSServiceQueryRecord result -- event: add, expired: no, ifindex: 0, name hash: 162b4871, type: A, rdata: <mask.hash: 'S7iLCgCqbFJxH2Yy5GkXbw=='>
+2026-07-11 14:46:15.129 Df mDNSResponder[278:d2d] [com.apple.mDNSResponder:Default] [R1471] DNSServiceQueryRecord START -- qname: <mask.hash: 'hKdWnBuUjRfzicwhIAK4LQ=='>, qtype: AAAA, flags: 0x1D000, interface index: 0, client pid: 4578 (Cursor Helper (), name hash: a080b53c
+2026-07-11 14:46:15.129 Df mDNSResponder[278:d2d] [com.apple.mDNSResponder:Default] [R1471->Q59275] Question assigned DNS service 7
+2026-07-11 14:46:15.129 Df mDNSResponder[278:d2d] [com.apple.mDNSResponder:Default] [Q59275] DetermineUnicastQuerySuppression: Query suppressed for <mask.hash: 'hKdWnBuUjRfzicwhIAK4LQ=='> AAAA (AAAA records are unusable)
+2026-07-11 14:46:15.129 Df mDNSResponder[278:d2d] [com.apple.mDNSResponder:Default] [Q59275] GenerateNegativeResponse: Generating negative response for question
+2026-07-11 14:46:15.129 Df mDNSResponder[278:d2d] [com.apple.mDNSResponder:Default] [R1471->Q59275] DNSServiceQueryRecord result -- event: add, expired: no, ifindex: 0, name hash: a080b53c, type: AAAA, rdata: <none>
+2026-07-11 14:46:15.129 Df mDNSResponder[278:d2d] [com.apple.mDNSResponder:Default] [R1470] DNSServiceQueryRecord STOP -- name hash: 162b4871, duration: 0s
+2026-07-11 14:46:15.129 Df mDNSResponder[278:d2d] [com.apple.mDNSResponder:Default] [R1471] DNSServiceQueryRecord STOP -- name hash: a080b53c, duration: 0s
+2026-07-11 14:46:15.130 Df kernel[0:4c56] tcp connect outgoing: [<IPv4-redacted>:49917<-><IPv4-redacted>:443] interface: utun0 (skipped: 0)
+so_gencnt: 19078 t_state: SYN_SENT process: Cursor Helper (P:4578 SYN in/out: 0/1 bytes in/out: 0/0 pkts in/out: 0/0 rtt: 0.0 ms rttvar: 250.0 ms base_rtt: 0 ms error: 0 so_error: 0 svc/tc: 0 flow: 0xa2557874
+2026-07-11 14:46:15.219 I  bluetoothd[161:d74] [com.apple.bluetooth:Server.LE.Scan] Setting mfgr data:<private> len:9 id:4C
+2026-07-11 14:46:15.220 I  bluetoothd[161:21a5] [com.apple.bluetooth:CBStackBLEScanner] Device found changed: CBDevice 9C3866C1-A43E-A1CB-073E-B83C14297C54, BDA <private>, Nm <private> , DsFl 0x40 < NearbyInfo >, DvF 0x40000000000 < Connectable >, RSSI -56, Ch 39, AdTsMC <954783049>, AMfD <4c 00 10 05 0f 14 92 5c c7>, nbIAT <92 5c c7>, nbIF 0x140 < AT WiFiP2P >, CF 0x200000000 < RSSI >
+2026-07-11 14:46:15.220 I  bluetoothd[161:21a4] [com.apple.bluetooth:WirelessProximity] WPDScanManager - Notifying Client About Discovered Device: Client (<private>) - UUID (<private>)
+2026-07-11 14:46:15.220 I  bluetoothd[161:21a4] [com.apple.bluetooth:WirelessProximity] Telling process <private> (<private>) about discovered device (<private>) of type 16 with data <private>
+2026-07-11 14:46:15.220 I  nearbyd[538:17c4] [com.apple.bluetooth:CBDiscovery] Device found: CBDevice 9C3866C1-A43E-A1CB-073E-B83C14297C54, BDA <private>, Nm <private> , DsFl 0x40 < NearbyInfo >, DvF 0x40000000000 < Connectable >, RSSI -56, Ch 39, AdTsMC <954783049>, AMfD <4c 00 10 05 0f 14 92 5c c7>, nbIAT <92 5c c7>, nbIF 0x140 < AT WiFiP2P >, CF 0x200000000 < RSSI >
+2026-07-11 14:46:15.220 I  sharingd[463:1377] [com.apple.bluetooth:WirelessProximity] Nearby didDiscoverType 1 UUID <private> info <private>
+2026-07-11 14:46:15.235 I  bluetoothd[161:d74] [com.apple.bluetooth:Stack.SMP]  No resolving cache defined.
+2026-07-11 14:46:15.235 I  bluetoothd[161:d74] [com.apple.bluetooth:Server.LE.Scan] Setting mfgr data:<private> len:13 id:4C
+2026-07-11 14:46:15.235 I  bluetoothd[161:bac] [com.apple.bluetooth:CBStackBLEScanner] Device found changed: CBDevice D7D2DD50-D7A6-9710-FF51-5B7AD6DBA6C3, BDA <private>, Nm <private> , DsFl 0x80040 < NearbyInfo NearbyAction >, DvF 0x40000000000 < Connectable >, RSSI -38, Ch 39, AdTsMC <954798807>, AMfD <4c 00 0f 05 90 00 df 6f ea 10 02 20 04>, nbAF 0x90 < DeviceClose HasAuthTag >, nbAa <df 6f ea>, nbIF 0x102 < Ranging WiFiP2P >, CF 0x200000000 < RSSI >
+2026-07-11 14:46:15.236 I  bluetoothd[161:21a5] [com.apple.bluetooth:WirelessProximity] WPDScanManager - Notifying Client About Discovered Device: Client (<private>) - UUID (<private>)
+2026-07-11 14:46:15.236 I  bluetoothd[161:21a5] [com.apple.bluetooth:WirelessProximity] WPDScanManager - Notifying Client About Discovered Device: Client (<private>) - UUID (<private>)
+2026-07-11 14:46:15.236 I  bluetoothd[161:21a5] [com.apple.bluetooth:WirelessProximity] Telling process <private> (<private>) about discovered device (<private>) of type 15 with data <private>
+2026-07-11 14:46:15.236 I  bluetoothd[161:21a5] [com.apple.bluetooth:WirelessProximity] Telling process <private> (<private>) about discovered device (<private>) of type 16 with data <private>
+2026-07-11 14:46:15.236 I  nearbyd[538:17c4] [com.apple.bluetooth:CBDiscovery] Device found: CBDevice D7D2DD50-D7A6-9710-FF51-5B7AD6DBA6C3, BDA <private>, Nm <private> , DsFl 0x80040 < NearbyInfo NearbyAction >, DvF 0x40000000000 < Connectable >, RSSI -38, Ch 39, AdTsMC <954798807>, AMfD <4c 00 0f 05 90 00 df 6f ea 10 02 20 04>, nbAF 0x90 < DeviceClose HasAuthTag >, nbAa <df 6f ea>, nbIF 0x102 < Ranging WiFiP2P >, CF 0x200000000 < RSSI >
+2026-07-11 14:46:15.236 I  sharingd[463:1377] [com.apple.bluetooth:WirelessProximity] Nearby didDiscoverType 0 UUID <private> info <private>
+2026-07-11 14:46:15.236 I  sharingd[463:1377] [com.apple.sharing:BLEAdv] BLE NearbyAction changed SFBLEDevice ID <UUID>, RSSI -38 (-38)t*I, Ch 39, insideMed, AdvD <9000df6fea>, Nm 'BBaUaXzM', Paired no, Cnx no, WiFiP2P, OBC=?
+2026-07-11 14:46:15.236 I  sharingd[463:1377] [com.apple.bluetooth:WirelessProximity] Nearby didDiscoverType 1 UUID <private> info <private>
+2026-07-11 14:46:15.265 I  bluetoothd[161:d74] [com.apple.bluetooth:Stack.SMP]  No resolving cache defined.
+2026-07-11 14:46:15.265 I  bluetoothd[161:d74] [com.apple.bluetooth:Server.LE.Scan] Setting mfgr data:<private> len:13 id:4C
+2026-07-11 14:46:15.266 I  bluetoothd[161:1542] [com.apple.bluetooth:CBStackBLEScanner] Device found changed: CBDevice D7D2DD50-D7A6-9710-FF51-5B7AD6DBA6C3, BDA <private>, Nm <private> , DsFl 0x80040 < NearbyInfo NearbyAction >, DvF 0x40000000000 < Connectable >, RSSI -38, Ch 39, AdTsMC <954829264>, AMfD <4c 00 0f 05 90 00 df 6f ea 10 02 20 04>, nbAF 0x90 < DeviceClose HasAuthTag >, nbAa <df 6f ea>, nbIF 0x102 < Ranging WiFiP2P >, CF 0x200000000 < RSSI >
+2026-07-11 14:46:15.266 I  bluetoothd[161:21a5] [com.apple.bluetooth:WirelessProximity] WPDScanManager - Notifying Client About Discovered Device: Client (<private>) - UUID (<private>)
+2026-07-11 14:46:15.266 I  bluetoothd[161:21a5] [com.apple.bluetooth:WirelessProximity] WPDScanManager - Notifying Client About Discovered Device: Client (<private>) - UUID (<private>)
+2026-07-11 14:46:15.266 I  bluetoothd[161:21a5] [com.apple.bluetooth:WirelessProximity] Telling process <private> (<private>) about discovered device (<private>) of type 15 with data <private>
+2026-07-11 14:46:15.267 I  bluetoothd[161:21a5] [com.apple.bluetooth:WirelessProximity] Telling process <private> (<private>) about discovered device (<private>) of type 16 with data <private>
+2026-07-11 14:46:15.267 I  nearbyd[538:17cf] [com.apple.bluetooth:CBDiscovery] Device found: CBDevice D7D2DD50-D7A6-9710-FF51-5B7AD6DBA6C3, BDA <private>, Nm <private> , DsFl 0x80040 < NearbyInfo NearbyAction >, DvF 0x40000000000 < Connectable >, RSSI -38, Ch 39, AdTsMC <954829264>, AMfD <4c 00 0f 05 90 00 df 6f ea 10 02 20 04>, nbAF 0x90 < DeviceClose HasAuthTag >, nbAa <df 6f ea>, nbIF 0x102 < Ranging WiFiP2P >, CF 0x200000000 < RSSI >
+2026-07-11 14:46:15.267 I  sharingd[463:1377] [com.apple.bluetooth:WirelessProximity] Nearby didDiscoverType 0 UUID <private> info <private>
+2026-07-11 14:46:15.267 I  sharingd[463:1377] [com.apple.sharing:BLEAdv] BLE NearbyAction changed SFBLEDevice ID <UUID>, RSSI -38 (-38)t*I, Ch 39, insideMed, AdvD <9000df6fea>, Nm 'BBaUaXzM', Paired no, Cnx no, WiFiP2P, OBC=?
+2026-07-11 14:46:15.268 I  sharingd[463:1377] [com.apple.bluetooth:WirelessProximity] Nearby didDiscoverType 1 UUID <private> info <private>
+2026-07-11 14:46:15.290 E  PerfPowerServices[153:1113d7] [com.apple.PerfPowerServices:smcmetrics] SMCGetKeyInfo error: -3
+2026-07-11 14:46:15.355 Df kernel[0:10e8] tcp connected: [<IPv4-redacted>:49917<-><IPv4-redacted>:443] interface: utun0 (skipped: 0)
+so_gencnt: 19078 t_state: ESTABLISHED process: Cursor Helper (P:4578 SYN in/out: 1/1 bytes in/out: 0/0 pkts in/out: 0/0 rtt: 0.0 ms rttvar: 250.0 ms base_rtt: 0 ms error: 0 so_error: 0 svc/tc: 0 flow: 0xa2557874
+2026-07-11 14:46:15.373 A  mds[125:111178] (CoreDuetContext) CoreDuet: ClientContext objectForContextualKeyPath:
+2026-07-11 14:46:15.373 I  mds[125:111178] [com.apple.coreduet:context] Fetching uncached value for <private>

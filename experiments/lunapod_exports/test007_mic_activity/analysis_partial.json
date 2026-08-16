@@ -1,0 +1,453 @@
+{
+  "meta": "START_LOCAL=2026-07-12T16:58:50+0200\nmac_ip=<PRIVATE_IP>\nhomepod=<PRIVATE_IP>\nmode=passive_observe_only\nnote=rerun_after_wait_hang_fix\ntcpdump=admin\nBASELINE_START=2026-07-12T16:58:51+0200\nBASELINE_END=2026-07-12T16:59:13+0200\nACTIVITY_START=2026-07-12T16:59:13+0200\nACTIVITY_END=2026-07-12T16:59:52+0200\nEND_LOCAL=2026-07-12T16:59:57+0200\n",
+  "snapshots": [
+    {
+      "tag": "baseline_start",
+      "time": "16:58:51",
+      "phase": "baseline",
+      "companion": {
+        "host": "Wohnzimmer-2.local.",
+        "port": 49153,
+        "txt": {
+          "rpMac": "2",
+          "rpHN": "9cc7e357f058",
+          "rpFl": "0x62792",
+          "rpHA": "6a3350f86bfa",
+          "rpMd": "AudioAccessory5,1",
+          "rpVr": "715.2",
+          "rpAD": "5e1fbef0a1a0",
+          "rpHI": "012b88dcca26",
+          "rpBA": "<MAC_ADDRESS>"
+        },
+        "raw": "rpMac=2 rpHN=9cc7e357f058 rpFl=0x62792 rpHA=6a3350f86bfa rpMd=AudioAccessory5,1 rpVr=715.2 rpAD=5e1fbef0a1a0 rpHI=012b88dcca26 rpBA=<MAC_ADDRESS>"
+      },
+      "airplay": {
+        "host": "Wohnzimmer-2.local.",
+        "port": 7000,
+        "txt": {
+          "acl": "0",
+          "btaddr": "<MAC_ADDRESS>",
+          "deviceid": "<MAC_ADDRESS>",
+          "c": "1",
+          "fex": "AMp/StBrNTwQoS54",
+          "features": "0x4A7FCA00,0x3C356BD0",
+          "flags": "0x80404",
+          "gid": "<UUID>+<UUID>",
+          "igl": "1",
+          "gcgl": "1",
+          "model": "AudioAccessory5,1",
+          "protovers": "1.1",
+          "pi": "<UUID>",
+          "psi": "<UUID>",
+          "pk": "24d15c8c6ae6a7dcb1e47054041b5fb6d9cd2fdee87ab93fb92dd2b3ba98ac13",
+          "srcvers": "950.7.1",
+          "osvers": "26.5",
+          "vv": "1"
+        },
+        "raw": "acl=0 btaddr=<MAC_ADDRESS> deviceid=<MAC_ADDRESS> c=1 fex=AMp/StBrNTwQoS54 features=0x4A7FCA00,0x3C356BD0 flags=0x80404 gid=<UUID>+<UUID> igl=1 gcgl=1 model=AudioAccessory5,1 protovers=1.1 pi=<UUID> psi=<UUID> pk=24d15c8c6ae6a7dcb1e47054041b5fb6d9cd2fdee87ab93fb92dd2b3ba98ac13 srcvers=950.7.1 osvers=26.5 vv=1"
+      },
+      "hap": {
+        "host": "Wohnzimmer-2.local.",
+        "port": 49396,
+        "txt": {
+          "c#": "2",
+          "ff": "2",
+          "id": "<MAC_ADDRESS>",
+          "md": "HomePod",
+          "pv": "1.1",
+          "s#": "7",
+          "sf": "0",
+          "ci": "10",
+          "sh": "apeO7Q=="
+        },
+        "raw": "c#=2 ff=2 id=<MAC_ADDRESS> md=HomePod pv=1.1 s#=7 sf=0 ci=10 sh=apeO7Q=="
+      },
+      "netstat_count": 0,
+      "netstat": []
+    },
+    {
+      "tag": "baseline_mid",
+      "time": "16:59:01",
+      "phase": "baseline",
+      "companion": {
+        "host": "Wohnzimmer-2.local.",
+        "port": 49153,
+        "txt": {
+          "rpMac": "2",
+          "rpHN": "9cc7e357f058",
+          "rpFl": "0x62792",
+          "rpHA": "6a3350f86bfa",
+          "rpMd": "AudioAccessory5,1",
+          "rpVr": "715.2",
+          "rpAD": "5e1fbef0a1a0",
+          "rpHI": "012b88dcca26",
+          "rpBA": "<MAC_ADDRESS>"
+        },
+        "raw": "rpMac=2 rpHN=9cc7e357f058 rpFl=0x62792 rpHA=6a3350f86bfa rpMd=AudioAccessory5,1 rpVr=715.2 rpAD=5e1fbef0a1a0 rpHI=012b88dcca26 rpBA=<MAC_ADDRESS>"
+      },
+      "airplay": {
+        "host": "Wohnzimmer-2.local.",
+        "port": 7000,
+        "txt": {
+          "acl": "0",
+          "btaddr": "<MAC_ADDRESS>",
+          "deviceid": "<MAC_ADDRESS>",
+          "c": "1",
+          "fex": "AMp/StBrNTwQoS54",
+          "features": "0x4A7FCA00,0x3C356BD0",
+          "flags": "0x80404",
+          "gid": "<UUID>+<UUID>",
+          "igl": "1",
+          "gcgl": "1",
+          "model": "AudioAccessory5,1",
+          "protovers": "1.1",
+          "pi": "<UUID>",
+          "psi": "<UUID>",
+          "pk": "24d15c8c6ae6a7dcb1e47054041b5fb6d9cd2fdee87ab93fb92dd2b3ba98ac13",
+          "srcvers": "950.7.1",
+          "osvers": "26.5",
+          "vv": "1"
+        },
+        "raw": "acl=0 btaddr=<MAC_ADDRESS> deviceid=<MAC_ADDRESS> c=1 fex=AMp/StBrNTwQoS54 features=0x4A7FCA00,0x3C356BD0 flags=0x80404 gid=<UUID>+<UUID> igl=1 gcgl=1 model=AudioAccessory5,1 protovers=1.1 pi=<UUID> psi=<UUID> pk=24d15c8c6ae6a7dcb1e47054041b5fb6d9cd2fdee87ab93fb92dd2b3ba98ac13 srcvers=950.7.1 osvers=26.5 vv=1"
+      },
+      "hap": {
+        "host": "Wohnzimmer-2.local.",
+        "port": 49396,
+        "txt": {
+          "c#": "2",
+          "ff": "2",
+          "id": "<MAC_ADDRESS>",
+          "md": "HomePod",
+          "pv": "1.1",
+          "s#": "7",
+          "sf": "0",
+          "ci": "10",
+          "sh": "apeO7Q=="
+        },
+        "raw": "c#=2 ff=2 id=<MAC_ADDRESS> md=HomePod pv=1.1 s#=7 sf=0 ci=10 sh=apeO7Q=="
+      },
+      "netstat_count": 0,
+      "netstat": []
+    },
+    {
+      "tag": "baseline_end",
+      "time": "16:59:11",
+      "phase": "baseline",
+      "companion": {
+        "host": "Wohnzimmer-2.local.",
+        "port": 49153,
+        "txt": {
+          "rpMac": "2",
+          "rpHN": "9cc7e357f058",
+          "rpFl": "0x62792",
+          "rpHA": "6a3350f86bfa",
+          "rpMd": "AudioAccessory5,1",
+          "rpVr": "715.2",
+          "rpAD": "5e1fbef0a1a0",
+          "rpHI": "012b88dcca26",
+          "rpBA": "<MAC_ADDRESS>"
+        },
+        "raw": "rpMac=2 rpHN=9cc7e357f058 rpFl=0x62792 rpHA=6a3350f86bfa rpMd=AudioAccessory5,1 rpVr=715.2 rpAD=5e1fbef0a1a0 rpHI=012b88dcca26 rpBA=<MAC_ADDRESS>"
+      },
+      "airplay": {
+        "host": "Wohnzimmer-2.local.",
+        "port": 7000,
+        "txt": {
+          "acl": "0",
+          "btaddr": "<MAC_ADDRESS>",
+          "deviceid": "<MAC_ADDRESS>",
+          "c": "1",
+          "fex": "AMp/StBrNTwQoS54",
+          "features": "0x4A7FCA00,0x3C356BD0",
+          "flags": "0x80404",
+          "gid": "<UUID>+<UUID>",
+          "igl": "1",
+          "gcgl": "1",
+          "model": "AudioAccessory5,1",
+          "protovers": "1.1",
+          "pi": "<UUID>",
+          "psi": "<UUID>",
+          "pk": "24d15c8c6ae6a7dcb1e47054041b5fb6d9cd2fdee87ab93fb92dd2b3ba98ac13",
+          "srcvers": "950.7.1",
+          "osvers": "26.5",
+          "vv": "1"
+        },
+        "raw": "acl=0 btaddr=<MAC_ADDRESS> deviceid=<MAC_ADDRESS> c=1 fex=AMp/StBrNTwQoS54 features=0x4A7FCA00,0x3C356BD0 flags=0x80404 gid=<UUID>+<UUID> igl=1 gcgl=1 model=AudioAccessory5,1 protovers=1.1 pi=<UUID> psi=<UUID> pk=24d15c8c6ae6a7dcb1e47054041b5fb6d9cd2fdee87ab93fb92dd2b3ba98ac13 srcvers=950.7.1 osvers=26.5 vv=1"
+      },
+      "hap": {
+        "host": "Wohnzimmer-2.local.",
+        "port": 49396,
+        "txt": {
+          "c#": "2",
+          "ff": "2",
+          "id": "<MAC_ADDRESS>",
+          "md": "HomePod",
+          "pv": "1.1",
+          "s#": "7",
+          "sf": "0",
+          "ci": "10",
+          "sh": "apeO7Q=="
+        },
+        "raw": "c#=2 ff=2 id=<MAC_ADDRESS> md=HomePod pv=1.1 s#=7 sf=0 ci=10 sh=apeO7Q=="
+      },
+      "netstat_count": 0,
+      "netstat": []
+    },
+    {
+      "tag": "activity_t3",
+      "time": "16:59:16",
+      "phase": "activity",
+      "companion": {
+        "host": "Wohnzimmer-2.local.",
+        "port": 49153,
+        "txt": {
+          "rpMac": "2",
+          "rpHN": "9cc7e357f058",
+          "rpFl": "0x62792",
+          "rpHA": "6a3350f86bfa",
+          "rpMd": "AudioAccessory5,1",
+          "rpVr": "715.2",
+          "rpAD": "5e1fbef0a1a0",
+          "rpHI": "012b88dcca26",
+          "rpBA": "<MAC_ADDRESS>"
+        },
+        "raw": "rpMac=2 rpHN=9cc7e357f058 rpFl=0x62792 rpHA=6a3350f86bfa rpMd=AudioAccessory5,1 rpVr=715.2 rpAD=5e1fbef0a1a0 rpHI=012b88dcca26 rpBA=<MAC_ADDRESS>"
+      },
+      "airplay": {
+        "host": "Wohnzimmer-2.local.",
+        "port": 7000,
+        "txt": {
+          "acl": "0",
+          "btaddr": "<MAC_ADDRESS>",
+          "deviceid": "<MAC_ADDRESS>",
+          "c": "1",
+          "fex": "AMp/StBrNTwQoS54",
+          "features": "0x4A7FCA00,0x3C356BD0",
+          "flags": "0x80404",
+          "gid": "<UUID>+<UUID>",
+          "igl": "1",
+          "gcgl": "1",
+          "model": "AudioAccessory5,1",
+          "protovers": "1.1",
+          "pi": "<UUID>",
+          "psi": "<UUID>",
+          "pk": "24d15c8c6ae6a7dcb1e47054041b5fb6d9cd2fdee87ab93fb92dd2b3ba98ac13",
+          "srcvers": "950.7.1",
+          "osvers": "26.5",
+          "vv": "1"
+        },
+        "raw": "acl=0 btaddr=<MAC_ADDRESS> deviceid=<MAC_ADDRESS> c=1 fex=AMp/StBrNTwQoS54 features=0x4A7FCA00,0x3C356BD0 flags=0x80404 gid=<UUID>+<UUID> igl=1 gcgl=1 model=AudioAccessory5,1 protovers=1.1 pi=<UUID> psi=<UUID> pk=24d15c8c6ae6a7dcb1e47054041b5fb6d9cd2fdee87ab93fb92dd2b3ba98ac13 srcvers=950.7.1 osvers=26.5 vv=1"
+      },
+      "hap": {
+        "host": "Wohnzimmer-2.local.",
+        "port": 49396,
+        "txt": {
+          "c#": "2",
+          "ff": "2",
+          "id": "<MAC_ADDRESS>",
+          "md": "HomePod",
+          "pv": "1.1",
+          "s#": "7",
+          "sf": "0",
+          "ci": "10",
+          "sh": "apeO7Q=="
+        },
+        "raw": "c#=2 ff=2 id=<MAC_ADDRESS> md=HomePod pv=1.1 s#=7 sf=0 ci=10 sh=apeO7Q=="
+      },
+      "netstat_count": 0,
+      "netstat": []
+    },
+    {
+      "tag": "activity_t10",
+      "time": "16:59:25",
+      "phase": "activity",
+      "companion": {
+        "host": "Wohnzimmer-2.local.",
+        "port": 49153,
+        "txt": {
+          "rpMac": "2",
+          "rpHN": "9cc7e357f058",
+          "rpFl": "0x62792",
+          "rpHA": "6a3350f86bfa",
+          "rpMd": "AudioAccessory5,1",
+          "rpVr": "715.2",
+          "rpAD": "5e1fbef0a1a0",
+          "rpHI": "012b88dcca26",
+          "rpBA": "<MAC_ADDRESS>"
+        },
+        "raw": "rpMac=2 rpHN=9cc7e357f058 rpFl=0x62792 rpHA=6a3350f86bfa rpMd=AudioAccessory5,1 rpVr=715.2 rpAD=5e1fbef0a1a0 rpHI=012b88dcca26 rpBA=<MAC_ADDRESS>"
+      },
+      "airplay": {
+        "host": "Wohnzimmer-2.local.",
+        "port": 7000,
+        "txt": {
+          "acl": "0",
+          "btaddr": "<MAC_ADDRESS>",
+          "deviceid": "<MAC_ADDRESS>",
+          "c": "1",
+          "fex": "AMp/StBrNTwQoS54",
+          "features": "0x4A7FCA00,0x3C356BD0",
+          "flags": "0x80404",
+          "gid": "<UUID>+<UUID>",
+          "igl": "1",
+          "gcgl": "1",
+          "model": "AudioAccessory5,1",
+          "protovers": "1.1",
+          "pi": "<UUID>",
+          "psi": "<UUID>",
+          "pk": "24d15c8c6ae6a7dcb1e47054041b5fb6d9cd2fdee87ab93fb92dd2b3ba98ac13",
+          "srcvers": "950.7.1",
+          "osvers": "26.5",
+          "vv": "1"
+        },
+        "raw": "acl=0 btaddr=<MAC_ADDRESS> deviceid=<MAC_ADDRESS> c=1 fex=AMp/StBrNTwQoS54 features=0x4A7FCA00,0x3C356BD0 flags=0x80404 gid=<UUID>+<UUID> igl=1 gcgl=1 model=AudioAccessory5,1 protovers=1.1 pi=<UUID> psi=<UUID> pk=24d15c8c6ae6a7dcb1e47054041b5fb6d9cd2fdee87ab93fb92dd2b3ba98ac13 srcvers=950.7.1 osvers=26.5 vv=1"
+      },
+      "hap": {
+        "host": "Wohnzimmer-2.local.",
+        "port": 49396,
+        "txt": {
+          "c#": "2",
+          "ff": "2",
+          "id": "<MAC_ADDRESS>",
+          "md": "HomePod",
+          "pv": "1.1",
+          "s#": "7",
+          "sf": "0",
+          "ci": "10",
+          "sh": "apeO7Q=="
+        },
+        "raw": "c#=2 ff=2 id=<MAC_ADDRESS> md=HomePod pv=1.1 s#=7 sf=0 ci=10 sh=apeO7Q=="
+      },
+      "netstat_count": 0,
+      "netstat": []
+    },
+    {
+      "tag": "activity_t20",
+      "time": "16:59:37",
+      "phase": "activity",
+      "companion": {
+        "host": "Wohnzimmer-2.local.",
+        "port": 49153,
+        "txt": {
+          "rpMac": "2",
+          "rpHN": "9cc7e357f058",
+          "rpFl": "0x62792",
+          "rpHA": "6a3350f86bfa",
+          "rpMd": "AudioAccessory5,1",
+          "rpVr": "715.2",
+          "rpAD": "5e1fbef0a1a0",
+          "rpHI": "012b88dcca26",
+          "rpBA": "<MAC_ADDRESS>"
+        },
+        "raw": "rpMac=2 rpHN=9cc7e357f058 rpFl=0x62792 rpHA=6a3350f86bfa rpMd=AudioAccessory5,1 rpVr=715.2 rpAD=5e1fbef0a1a0 rpHI=012b88dcca26 rpBA=<MAC_ADDRESS>"
+      },
+      "airplay": {
+        "host": "Wohnzimmer-2.local.",
+        "port": 7000,
+        "txt": {
+          "acl": "0",
+          "btaddr": "<MAC_ADDRESS>",
+          "deviceid": "<MAC_ADDRESS>",
+          "c": "1",
+          "fex": "AMp/StBrNTwQoS54",
+          "features": "0x4A7FCA00,0x3C356BD0",
+          "flags": "0x80404",
+          "gid": "<UUID>+<UUID>",
+          "igl": "1",
+          "gcgl": "1",
+          "model": "AudioAccessory5,1",
+          "protovers": "1.1",
+          "pi": "<UUID>",
+          "psi": "<UUID>",
+          "pk": "24d15c8c6ae6a7dcb1e47054041b5fb6d9cd2fdee87ab93fb92dd2b3ba98ac13",
+          "srcvers": "950.7.1",
+          "osvers": "26.5",
+          "vv": "1"
+        },
+        "raw": "acl=0 btaddr=<MAC_ADDRESS> deviceid=<MAC_ADDRESS> c=1 fex=AMp/StBrNTwQoS54 features=0x4A7FCA00,0x3C356BD0 flags=0x80404 gid=<UUID>+<UUID> igl=1 gcgl=1 model=AudioAccessory5,1 protovers=1.1 pi=<UUID> psi=<UUID> pk=24d15c8c6ae6a7dcb1e47054041b5fb6d9cd2fdee87ab93fb92dd2b3ba98ac13 srcvers=950.7.1 osvers=26.5 vv=1"
+      },
+      "hap": {
+        "host": "Wohnzimmer-2.local.",
+        "port": 49396,
+        "txt": {
+          "c#": "2",
+          "ff": "2",
+          "id": "<MAC_ADDRESS>",
+          "md": "HomePod",
+          "pv": "1.1",
+          "s#": "7",
+          "sf": "0",
+          "ci": "10",
+          "sh": "apeO7Q=="
+        },
+        "raw": "c#=2 ff=2 id=<MAC_ADDRESS> md=HomePod pv=1.1 s#=7 sf=0 ci=10 sh=apeO7Q=="
+      },
+      "netstat_count": 0,
+      "netstat": []
+    },
+    {
+      "tag": "activity_t30",
+      "time": "16:59:50",
+      "phase": "activity",
+      "companion": {
+        "host": "Wohnzimmer-2.local.",
+        "port": 49153,
+        "txt": {
+          "rpMac": "2",
+          "rpHN": "9cc7e357f058",
+          "rpFl": "0x62792",
+          "rpHA": "6a3350f86bfa",
+          "rpMd": "AudioAccessory5,1",
+          "rpVr": "715.2",
+          "rpAD": "5e1fbef0a1a0",
+          "rpHI": "012b88dcca26",
+          "rpBA": "<MAC_ADDRESS>"
+        },
+        "raw": "rpMac=2 rpHN=9cc7e357f058 rpFl=0x62792 rpHA=6a3350f86bfa rpMd=AudioAccessory5,1 rpVr=715.2 rpAD=5e1fbef0a1a0 rpHI=012b88dcca26 rpBA=<MAC_ADDRESS>"
+      },
+      "airplay": {
+        "host": "Wohnzimmer-2.local.",
+        "port": 7000,
+        "txt": {
+          "acl": "0",
+          "btaddr": "<MAC_ADDRESS>",
+          "deviceid": "<MAC_ADDRESS>",
+          "c": "1",
+          "fex": "AMp/StBrNTwQoS54",
+          "features": "0x4A7FCA00,0x3C356BD0",
+          "flags": "0x80404",
+          "gid": "<UUID>+<UUID>",
+          "igl": "1",
+          "gcgl": "1",
+          "model": "AudioAccessory5,1",
+          "protovers": "1.1",
+          "pi": "<UUID>",
+          "psi": "<UUID>",
+          "pk": "24d15c8c6ae6a7dcb1e47054041b5fb6d9cd2fdee87ab93fb92dd2b3ba98ac13",
+          "srcvers": "950.7.1",
+          "osvers": "26.5",
+          "vv": "1"
+        },
+        "raw": "acl=0 btaddr=<MAC_ADDRESS> deviceid=<MAC_ADDRESS> c=1 fex=AMp/StBrNTwQoS54 features=0x4A7FCA00,0x3C356BD0 flags=0x80404 gid=<UUID>+<UUID> igl=1 gcgl=1 model=AudioAccessory5,1 protovers=1.1 pi=<UUID> psi=<UUID> pk=24d15c8c6ae6a7dcb1e47054041b5fb6d9cd2fdee87ab93fb92dd2b3ba98ac13 srcvers=950.7.1 osvers=26.5 vv=1"
+      },
+      "hap": {
+        "host": "Wohnzimmer-2.local.",
+        "port": 49396,
+        "txt": {
+          "c#": "2",
+          "ff": "2",
+          "id": "<MAC_ADDRESS>",
+          "md": "HomePod",
+          "pv": "1.1",
+          "s#": "7",
+          "sf": "0",
+          "ci": "10",
+          "sh": "apeO7Q=="
+        },
+        "raw": "c#=2 ff=2 id=<MAC_ADDRESS> md=HomePod pv=1.1 s#=7 sf=0 ci=10 sh=apeO7Q=="
+      },
+      "netstat_count": 0,
+      "netstat": []
+    }
+  ]
+}

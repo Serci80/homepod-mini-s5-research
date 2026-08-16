@@ -1,0 +1,84 @@
+[
+  {
+    "utc": "2026-08-07T16:17:53.632875Z",
+    "event": "UPLOAD_START",
+    "name": "RestoreTrustCache",
+    "len": 13084
+  },
+  {
+    "utc": "2026-08-07T16:17:53.640983Z",
+    "event": "UPLOAD_END",
+    "name": "RestoreTrustCache"
+  },
+  {
+    "utc": "2026-08-07T16:17:53.643202Z",
+    "event": "COMMAND_USBError",
+    "cmd": "firmware",
+    "error": "[Errno 32] Pipe error"
+  },
+  {
+    "utc": "2026-08-07T16:17:53.827768Z",
+    "event": "UPLOAD_START",
+    "name": "RestoreRamDisk",
+    "len": 121641370
+  },
+  {
+    "utc": "2026-08-07T16:17:57.325611Z",
+    "event": "UPLOAD_END",
+    "name": "RestoreRamDisk"
+  },
+  {
+    "utc": "2026-08-07T16:17:57.328033Z",
+    "event": "COMMAND_USBError",
+    "cmd": "ramdisk",
+    "error": "[Errno 32] Pipe error"
+  },
+  {
+    "utc": "2026-08-07T16:18:05.329064Z",
+    "event": "ramdisk_settle_8s"
+  },
+  {
+    "utc": "2026-08-07T16:18:05.348333Z",
+    "event": "UPLOAD_START",
+    "name": "RestoreDeviceTree",
+    "len": 28406
+  },
+  {
+    "utc": "2026-08-07T16:18:05.350177Z",
+    "event": "UPLOAD_END",
+    "name": "RestoreDeviceTree"
+  },
+  {
+    "utc": "2026-08-07T16:18:05.352406Z",
+    "event": "COMMAND_USBError",
+    "cmd": "devicetree",
+    "error": "[Errno 32] Pipe error"
+  },
+  {
+    "utc": "2026-08-07T16:18:05.372279Z",
+    "event": "UPLOAD_START",
+    "name": "RestoreSEP",
+    "len": 3398272
+  },
+  {
+    "utc": "2026-08-07T16:18:05.469168Z",
+    "event": "UPLOAD_END",
+    "name": "RestoreSEP"
+  },
+  {
+    "utc": "2026-08-07T16:18:05.653400Z",
+    "event": "UPLOAD_START",
+    "name": "RestoreKernelCache",
+    "len": 16970452
+  },
+  {
+    "utc": "2026-08-07T16:18:06.139536Z",
+    "event": "UPLOAD_END",
+    "name": "RestoreKernelCache"
+  },
+  {
+    "utc": "2026-08-07T16:18:06.151841Z",
+    "event": "BOOTX",
+    "b_request": 1
+  }
+]

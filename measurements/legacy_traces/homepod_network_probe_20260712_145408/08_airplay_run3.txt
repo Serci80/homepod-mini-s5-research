@@ -1,0 +1,10 @@
+=== AirPlay RUN3 14:59:24 ===
+Browsing for _airplay._tcp.local.
+DATE: ---Sun 12 Jul 2026---
+14:59:24.990  ...STARTING...
+Timestamp     A/R    Flags  if Domain               Service Type         Instance Name
+14:59:24.992  Add        3  11 local.               _airplay._tcp.       Wohnzimmer (2)
+14:59:24.992  Add        3   1 local.               _airplay._tcp.       MacBook Air von <USER>
+14:59:24.992  Add        3  11 local.               _airplay._tcp.       Wohnzimmer
+14:59:24.992  Add        3  11 local.               _airplay._tcp.       MacBook Air von <USER>
+14:59:24.992  Add        2  11 local.               _airplay._tcp.       Samuel

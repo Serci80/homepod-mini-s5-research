@@ -1,0 +1,5 @@
+Lookup Wohnzimmer (2)._airplay._tcp.local.
+DATE: ---Sun 12 Jul 2026---
+14:56:44.371  ...STARTING...
+14:56:44.372  Wohnzimmer\032(2)._airplay._tcp.local. can be reached at Wohnzimmer-F434F0779F9A.local.:7000 (interface 11)
+ acl=0 btaddr=<MAC_ADDRESS> deviceid=<MAC_ADDRESS> c=1 fex=AMp/StBrNTwQoS54 features=0x4A7FCA00,0x3C356BD0 flags=0x80404 gid=<UUID>+<UUID> igl=1 gcgl=1 model=AudioAccessory5,1 protovers=1.1 pi=<UUID> psi=<UUID> pk=24d15c8c6ae6a7dcb1e47054041b5fb6d9cd2fdee87ab93fb92dd2b3ba98ac13 srcvers=950.7.1 osvers=26.5 vv=1

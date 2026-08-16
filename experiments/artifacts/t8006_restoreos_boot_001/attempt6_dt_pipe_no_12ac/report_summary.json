@@ -1,0 +1,262 @@
+{
+  "result": "NO_0x12AC",
+  "attempt": 6,
+  "stopped_on_0x12ac": false,
+  "no_asr_ramrod_session": true,
+  "components": [
+    {
+      "name": "ACIBT",
+      "len": 2071315,
+      "sha256": "3f7fa6704617205d0b254f03a3116b2ef382324a9f3d7e58526d37e3543249e9",
+      "command": "firmware",
+      "command_ok": true
+    },
+    {
+      "name": "ACIWIFI",
+      "len": 2465475,
+      "sha256": "34184c9dc6a688a64356101d3729db6281e17f06a27d7dd96ddd21f15dcf1399",
+      "command": "firmware",
+      "command_ok": true
+    },
+    {
+      "name": "ANE",
+      "len": 1759639,
+      "sha256": "e0ddc630ef130820da098a2cf55769c5c09162afe36d3d7addf97bfba57589b5",
+      "command": "firmware",
+      "command_ok": true
+    },
+    {
+      "name": "AOP",
+      "len": 1079703,
+      "sha256": "079794c440079d9abf44a20ae71c3696980b6621d22e4e4a4e2236a071a8f78a",
+      "command": "firmware",
+      "command_ok": true
+    },
+    {
+      "name": "GFX",
+      "len": 1158799,
+      "sha256": "9832b32a60cca914af6d463f868d236348a93fdbb9c619f2bcd565f19a540e56",
+      "command": "firmware",
+      "command_ok": true
+    },
+    {
+      "name": "RestoreRTP",
+      "len": 901357,
+      "sha256": "e46ce34472ed9b7f0e47eacbf7c8d012ee7c8596582a10c495ec832aa50f93cd",
+      "command": "firmware",
+      "command_ok": true
+    },
+    {
+      "name": "RestoreTrustCache",
+      "len": 13084,
+      "sha256": "b361ae5cc89cf0b7db35ca03e70a35f710cd3fc46b9d882c3e5214a37438b0e3",
+      "command": "firmware",
+      "command_ok": true
+    },
+    {
+      "name": "SIO",
+      "len": 1159371,
+      "sha256": "2c94b552d2c4e739f69cd26b28b3787d12a9189029ba0d4523341b3c3cd56db1",
+      "command": "firmware",
+      "command_ok": true
+    },
+    {
+      "name": "RestoreRamDisk",
+      "len": 121641370,
+      "sha256": "9b34b659f3e2dbd3c3625b191c1f6d2f0dd8bbbba49a91c05df83111e795c719",
+      "command": "ramdisk",
+      "command_ok": true
+    },
+    {
+      "name": "RestoreDeviceTree",
+      "len": 28406,
+      "sha256": "cd7116fb235874c19a4700e7cc10fc0d49efdff5f0f644fb04202003d153c3db",
+      "command": "devicetree",
+      "command_ok": false,
+      "command_err": "[Errno 32] Pipe error"
+    },
+    {
+      "name": "RestoreSEP",
+      "len": 3398272,
+      "sha256": "59c8b3e8ad95e74dab10d09025a2f4fb060c1e68ae92b9a500fe8ff09df9f585",
+      "command": "rsepfirmware",
+      "command_ok": true
+    },
+    {
+      "name": "RestoreKernelCache",
+      "len": 16970452,
+      "sha256": "50b8a5ded928e5d91450efb383fb7db5a37ec221275917af71a306f9a83387b9",
+      "command": null
+    }
+  ],
+  "upload_order": [
+    {
+      "utc": "2026-08-07T16:23:51.810941Z",
+      "step": "upload",
+      "name": "ACIBT",
+      "len": 2071315
+    },
+    {
+      "utc": "2026-08-07T16:23:51.867962Z",
+      "step": "command",
+      "command": "firmware"
+    },
+    {
+      "utc": "2026-08-07T16:23:51.945854Z",
+      "step": "upload",
+      "name": "ACIWIFI",
+      "len": 2465475
+    },
+    {
+      "utc": "2026-08-07T16:23:52.014580Z",
+      "step": "command",
+      "command": "firmware"
+    },
+    {
+      "utc": "2026-08-07T16:23:52.107702Z",
+      "step": "upload",
+      "name": "ANE",
+      "len": 1759639
+    },
+    {
+      "utc": "2026-08-07T16:23:52.157677Z",
+      "step": "command",
+      "command": "firmware"
+    },
+    {
+      "utc": "2026-08-07T16:23:52.234733Z",
+      "step": "upload",
+      "name": "AOP",
+      "len": 1079703
+    },
+    {
+      "utc": "2026-08-07T16:23:52.265439Z",
+      "step": "command",
+      "command": "firmware"
+    },
+    {
+      "utc": "2026-08-07T16:23:52.329307Z",
+      "step": "upload",
+      "name": "GFX",
+      "len": 1158799
+    },
+    {
+      "utc": "2026-08-07T16:23:52.361851Z",
+      "step": "command",
+      "command": "firmware"
+    },
+    {
+      "utc": "2026-08-07T16:23:52.425161Z",
+      "step": "upload",
+      "name": "RestoreRTP",
+      "len": 901357
+    },
+    {
+      "utc": "2026-08-07T16:23:52.451003Z",
+      "step": "command",
+      "command": "firmware"
+    },
+    {
+      "utc": "2026-08-07T16:23:52.501631Z",
+      "step": "upload",
+      "name": "RestoreTrustCache",
+      "len": 13084
+    },
+    {
+      "utc": "2026-08-07T16:23:52.502526Z",
+      "step": "command",
+      "command": "firmware"
+    },
+    {
+      "utc": "2026-08-07T16:23:52.537155Z",
+      "step": "upload",
+      "name": "SIO",
+      "len": 1159371
+    },
+    {
+      "utc": "2026-08-07T16:23:52.569774Z",
+      "step": "command",
+      "command": "firmware"
+    },
+    {
+      "utc": "2026-08-07T16:23:52.834977Z",
+      "step": "upload",
+      "name": "RestoreRamDisk",
+      "len": 121641370
+    },
+    {
+      "utc": "2026-08-07T16:23:56.313523Z",
+      "step": "command",
+      "command": "ramdisk"
+    },
+    {
+      "utc": "2026-08-07T16:24:06.681880Z",
+      "step": "upload",
+      "name": "RestoreDeviceTree",
+      "len": 28406
+    },
+    {
+      "utc": "2026-08-07T16:24:06.683635Z",
+      "step": "command",
+      "command": "devicetree"
+    },
+    {
+      "utc": "2026-08-07T16:24:06.718219Z",
+      "step": "upload",
+      "name": "RestoreSEP",
+      "len": 3398272
+    },
+    {
+      "utc": "2026-08-07T16:24:06.814798Z",
+      "step": "command",
+      "command": "rsepfirmware"
+    },
+    {
+      "utc": "2026-08-07T16:24:06.994550Z",
+      "step": "upload",
+      "name": "RestoreKernelCache",
+      "len": 16970452
+    },
+    {
+      "utc": "2026-08-07T16:24:07.489564Z",
+      "step": "bootx",
+      "b_request": 1
+    }
+  ],
+  "timing": {
+    "bootx_utc": "2026-08-07T16:24:07.489564Z",
+    "first_12ac": null,
+    "watch": {
+      "events": [
+        {
+          "t_mono": 0.013650917,
+          "utc": "2026-08-07T16:24:07.525812Z",
+          "apple_pids": [
+            "0x1281"
+          ]
+        }
+      ],
+      "hit": null
+    },
+    "last_1281": {
+      "t_mono": 0.013650917,
+      "utc": "2026-08-07T16:24:07.525812Z",
+      "apple_pids": [
+        "0x1281"
+      ]
+    },
+    "first_empty": null,
+    "first_12ac_watch": null
+  },
+  "post_usb": [
+    {
+      "idProduct": 4737,
+      "idProduct_hex": "0x1281"
+    }
+  ],
+  "post_12ac_descriptors": null,
+  "nonce_path": {
+    "before_ibec": "37fa0eb19d8776212f6481ed740403d1047e4c38700a65681ef0b19638a5fd2e",
+    "after_ibec_tss2": "37fa0eb19d8776212f6481ed740403d1047e4c38700a65681ef0b19638a5fd2e"
+  }
+}

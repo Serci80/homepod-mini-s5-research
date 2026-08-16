@@ -1,0 +1,14 @@
+{
+  "dryRun" : false,
+  "errorKind" : "unbekannt",
+  "irecoveryModeDFU" : false,
+  "logDirectory" : "\/Users\/<USER>\/Desktop\/HomePod_DFU_Logs\/20260812_210736",
+  "macModel" : "Mac16,12",
+  "macOSVersion" : "26.2 (25C56)",
+  "overallSuccess" : false,
+  "plannedCommand" : "\/Users\/<USER>\/Desktop\/macvdmtool\/macvdmtool dfu",
+  "productTypeBefore" : "AudioAccessory5,1",
+  "timestamp" : "2026-08-12T19:08:11Z",
+  "udidBefore" : "<REDACTED_DEVICE_ID>",
+  "vdmAck" : false
+}

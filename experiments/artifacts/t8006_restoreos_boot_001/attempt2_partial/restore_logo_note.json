@@ -1,0 +1,5 @@
+{
+  "RestoreLogo_present": false,
+  "action": "document_only_skip_send",
+  "reason": "Manifest has no RestoreLogo for this Erase identity"
+}

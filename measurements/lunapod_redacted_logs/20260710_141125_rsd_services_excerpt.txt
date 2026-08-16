@@ -1,0 +1,10 @@
+	Services:
+		com.apple.mobile.insecure_notification_proxy.remote
+		com.apple.mobile.lockdown.remote.untrusted
+		com.apple.osanalytics.logTransfer
+		com.apple.internal.dt.coredevice.untrusted.tunnelservice
+		com.apple.mobile.insecure_notification_proxy.shim.remote
+	Local Services:
+		com.apple.osanalytics.logTransfer
+		com.apple.osanalytics.logRelay
+

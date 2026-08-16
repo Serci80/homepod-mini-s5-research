@@ -1,0 +1,25 @@
+{
+  "utc": "2026-08-08T11:03:56.939960Z",
+  "mode": "Mode.DFU_MODE",
+  "device_info": {
+    "CPID": "8006",
+    "CPRV": "11",
+    "CPFM": "03",
+    "SCEP": "01",
+    "BDID": "22",
+    "ECID": "<REDACTED_DEVICE_ID>",
+    "IBFL": "3C",
+    "SRTG": "iBoot-3988.0.0.2.12"
+  },
+  "ap_nonce": "<REDACTED_NONCE>",
+  "sep_nonce": "<REDACTED_NONCE>",
+  "usb_apple": [
+    {
+      "bus": 0,
+      "address": 1,
+      "idProduct": 4647,
+      "idProduct_hex": "0x1227"
+    }
+  ],
+  "ibss_sha256": "82c7a69680cf2000822136ab166696d41b75db53ddbd18633b5d31e787ee2973"
+}

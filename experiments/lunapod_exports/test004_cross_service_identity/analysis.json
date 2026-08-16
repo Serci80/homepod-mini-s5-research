@@ -1,0 +1,810 @@
+{
+  "pass1": [
+    {
+      "service": "_airplay._tcp",
+      "kind": "airplay",
+      "instance": "Wohnzimmer (2)",
+      "host": "Wohnzimmer-2.local",
+      "ip": "<PRIVATE_IP>",
+      "port": 7000,
+      "interface": "11/en0",
+      "srv_priority": 0,
+      "srv_weight": 0,
+      "a_ttl": 4500,
+      "srv_txt_ttl": null,
+      "txt_order": [
+        "acl",
+        "btaddr",
+        "deviceid",
+        "c",
+        "fex",
+        "features",
+        "flags",
+        "gid",
+        "igl",
+        "gcgl",
+        "model",
+        "protovers",
+        "pi",
+        "psi",
+        "pk",
+        "srcvers",
+        "osvers",
+        "vv"
+      ],
+      "txt": {
+        "acl": "0",
+        "btaddr": "<MAC_ADDRESS>",
+        "deviceid": "<MAC_ADDRESS>",
+        "c": "1",
+        "fex": "AMp/StBrNTwQoS54",
+        "features": "0x4A7FCA00,0x3C356BD0",
+        "flags": "0x80404",
+        "gid": "<UUID>+<UUID>",
+        "igl": "1",
+        "gcgl": "1",
+        "model": "AudioAccessory5,1",
+        "protovers": "1.1",
+        "pi": "<UUID>",
+        "psi": "<UUID>",
+        "pk": "24d15c8c6ae6a7dcb1e47054041b5fb6d9cd2fdee87ab93fb92dd2b3ba98ac13",
+        "srcvers": "950.7.1",
+        "osvers": "26.5",
+        "vv": "1"
+      },
+      "txt_raw": "acl=0 btaddr=<MAC_ADDRESS> deviceid=<MAC_ADDRESS> c=1 fex=AMp/StBrNTwQoS54 features=0x4A7FCA00,0x3C356BD0 flags=0x80404 gid=<UUID>+<UUID> igl=1 gcgl=1 model=AudioAccessory5,1 protovers=1.1 pi=<UUID> psi=<UUID> pk=24d15c8c6ae6a7dcb1e47054041b5fb6d9cd2fdee87ab93fb92dd2b3ba98ac13 srcvers=950.7.1 osvers=26.5 vv=1",
+      "txt_bytes": 438,
+      "source": "L_airplay_Wohnzimmer_2_.txt"
+    },
+    {
+      "service": "_companion-link._tcp",
+      "kind": "companion",
+      "instance": "Wohnzimmer (2)",
+      "host": "Wohnzimmer-2.local",
+      "ip": "<PRIVATE_IP>",
+      "port": 49153,
+      "interface": "11/en0",
+      "srv_priority": 0,
+      "srv_weight": 0,
+      "a_ttl": 4500,
+      "srv_txt_ttl": null,
+      "txt_order": [
+        "rpMac",
+        "rpHN",
+        "rpFl",
+        "rpHA",
+        "rpMd",
+        "rpVr",
+        "rpAD",
+        "rpHI",
+        "rpBA"
+      ],
+      "txt": {
+        "rpMac": "2",
+        "rpHN": "46fd14d221e1",
+        "rpFl": "0x62792",
+        "rpHA": "5d6d6b7ced41",
+        "rpMd": "AudioAccessory5,1",
+        "rpVr": "715.2",
+        "rpAD": "d5999d40d219",
+        "rpHI": "bf9740af4829",
+        "rpBA": "<MAC_ADDRESS>"
+      },
+      "txt_raw": "rpMac=2 rpHN=46fd14d221e1 rpFl=0x62792 rpHA=5d6d6b7ced41 rpMd=AudioAccessory5,1 rpVr=715.2 rpAD=d5999d40d219 rpHI=bf9740af4829 rpBA=<MAC_ADDRESS>",
+      "txt_bytes": 149,
+      "source": "L_companion_Wohnzimmer_2_.txt"
+    },
+    {
+      "service": "_hap._tcp",
+      "kind": "hap",
+      "instance": "HomePodSensor 138543",
+      "host": "Wohnzimmer-2.local",
+      "ip": "<PRIVATE_IP>",
+      "port": 49396,
+      "interface": "11/en0",
+      "srv_priority": 0,
+      "srv_weight": 0,
+      "a_ttl": 4500,
+      "srv_txt_ttl": null,
+      "txt_order": [
+        "c#",
+        "ff",
+        "id",
+        "md",
+        "pv",
+        "s#",
+        "sf",
+        "ci",
+        "sh"
+      ],
+      "txt": {
+        "c#": "2",
+        "ff": "2",
+        "id": "<MAC_ADDRESS>",
+        "md": "HomePod",
+        "pv": "1.1",
+        "s#": "7",
+        "sf": "0",
+        "ci": "10",
+        "sh": "apeO7Q=="
+      },
+      "txt_raw": "c#=2 ff=2 id=<MAC_ADDRESS> md=HomePod pv=1.1 s#=7 sf=0 ci=10 sh=apeO7Q==",
+      "txt_bytes": 76,
+      "source": "L_hap_HomePodSensor_138543.txt"
+    },
+    {
+      "service": "_raop._tcp",
+      "kind": "raop",
+      "instance": "E66BF76214D9@Wohnzimmer (2)",
+      "host": "Wohnzimmer-2.local",
+      "ip": "<PRIVATE_IP>",
+      "port": 7000,
+      "interface": "11/en0",
+      "srv_priority": 0,
+      "srv_weight": 0,
+      "a_ttl": 4500,
+      "srv_txt_ttl": null,
+      "txt_order": [
+        "cn",
+        "da",
+        "et",
+        "ft",
+        "sf",
+        "md",
+        "am",
+        "pk",
+        "tp",
+        "vn",
+        "vs",
+        "ov",
+        "vv"
+      ],
+      "txt": {
+        "cn": "0,1,2,3",
+        "da": "true",
+        "et": "0,3,5",
+        "ft": "0x4A7FCA00,0x3C356BD0",
+        "sf": "0x80404",
+        "md": "0,1,2",
+        "am": "AudioAccessory5,1",
+        "pk": "24d15c8c6ae6a7dcb1e47054041b5fb6d9cd2fdee87ab93fb92dd2b3ba98ac13",
+        "tp": "UDP",
+        "vn": "65537",
+        "vs": "950.7.1",
+        "ov": "26.5",
+        "vv": "1"
+      },
+      "txt_raw": "cn=0,1,2,3 da=true et=0,3,5 ft=0x4A7FCA00,0x3C356BD0 sf=0x80404 md=0,1,2 am=AudioAccessory5,1 pk=24d15c8c6ae6a7dcb1e47054041b5fb6d9cd2fdee87ab93fb92dd2b3ba98ac13 tp=UDP vn=65537 vs=950.7.1 ov=26.5 vv=1",
+      "txt_bytes": 201,
+      "source": "L_raop_E66BF76214D9_Wohnzimmer_2_.txt"
+    }
+  ],
+  "pass2": [
+    {
+      "service": "_airplay._tcp",
+      "kind": "airplay",
+      "instance": "Wohnzimmer (2)",
+      "host": "Wohnzimmer-2.local",
+      "ip": "<PRIVATE_IP>",
+      "port": 7000,
+      "interface": "11/en0",
+      "srv_priority": 0,
+      "srv_weight": 0,
+      "a_ttl": 4500,
+      "srv_txt_ttl": null,
+      "txt_order": [
+        "acl",
+        "btaddr",
+        "deviceid",
+        "c",
+        "fex",
+        "features",
+        "flags",
+        "gid",
+        "igl",
+        "gcgl",
+        "model",
+        "protovers",
+        "pi",
+        "psi",
+        "pk",
+        "srcvers",
+        "osvers",
+        "vv"
+      ],
+      "txt": {
+        "acl": "0",
+        "btaddr": "<MAC_ADDRESS>",
+        "deviceid": "<MAC_ADDRESS>",
+        "c": "1",
+        "fex": "AMp/StBrNTwQoS54",
+        "features": "0x4A7FCA00,0x3C356BD0",
+        "flags": "0x80404",
+        "gid": "<UUID>+<UUID>",
+        "igl": "1",
+        "gcgl": "1",
+        "model": "AudioAccessory5,1",
+        "protovers": "1.1",
+        "pi": "<UUID>",
+        "psi": "<UUID>",
+        "pk": "24d15c8c6ae6a7dcb1e47054041b5fb6d9cd2fdee87ab93fb92dd2b3ba98ac13",
+        "srcvers": "950.7.1",
+        "osvers": "26.5",
+        "vv": "1"
+      },
+      "txt_raw": "acl=0 btaddr=<MAC_ADDRESS> deviceid=<MAC_ADDRESS> c=1 fex=AMp/StBrNTwQoS54 features=0x4A7FCA00,0x3C356BD0 flags=0x80404 gid=<UUID>+<UUID> igl=1 gcgl=1 model=AudioAccessory5,1 protovers=1.1 pi=<UUID> psi=<UUID> pk=24d15c8c6ae6a7dcb1e47054041b5fb6d9cd2fdee87ab93fb92dd2b3ba98ac13 srcvers=950.7.1 osvers=26.5 vv=1",
+      "txt_bytes": 438,
+      "source": "L_airplay_Wohnzimmer_2_.txt"
+    },
+    {
+      "service": "_companion-link._tcp",
+      "kind": "companion",
+      "instance": "Wohnzimmer (2)",
+      "host": "Wohnzimmer-2.local",
+      "ip": "<PRIVATE_IP>",
+      "port": 49153,
+      "interface": "11/en0",
+      "srv_priority": 0,
+      "srv_weight": 0,
+      "a_ttl": 4500,
+      "srv_txt_ttl": null,
+      "txt_order": [
+        "rpMac",
+        "rpHN",
+        "rpFl",
+        "rpHA",
+        "rpMd",
+        "rpVr",
+        "rpAD",
+        "rpHI",
+        "rpBA"
+      ],
+      "txt": {
+        "rpMac": "2",
+        "rpHN": "46fd14d221e1",
+        "rpFl": "0x62792",
+        "rpHA": "5d6d6b7ced41",
+        "rpMd": "AudioAccessory5,1",
+        "rpVr": "715.2",
+        "rpAD": "d5999d40d219",
+        "rpHI": "bf9740af4829",
+        "rpBA": "<MAC_ADDRESS>"
+      },
+      "txt_raw": "rpMac=2 rpHN=46fd14d221e1 rpFl=0x62792 rpHA=5d6d6b7ced41 rpMd=AudioAccessory5,1 rpVr=715.2 rpAD=d5999d40d219 rpHI=bf9740af4829 rpBA=<MAC_ADDRESS>",
+      "txt_bytes": 149,
+      "source": "L_companion_Wohnzimmer_2_.txt"
+    },
+    {
+      "service": "_hap._tcp",
+      "kind": "hap",
+      "instance": "HomePodSensor 138543",
+      "host": "Wohnzimmer-2.local",
+      "ip": "<PRIVATE_IP>",
+      "port": 49396,
+      "interface": "11/en0",
+      "srv_priority": 0,
+      "srv_weight": 0,
+      "a_ttl": 4500,
+      "srv_txt_ttl": null,
+      "txt_order": [
+        "c#",
+        "ff",
+        "id",
+        "md",
+        "pv",
+        "s#",
+        "sf",
+        "ci",
+        "sh"
+      ],
+      "txt": {
+        "c#": "2",
+        "ff": "2",
+        "id": "<MAC_ADDRESS>",
+        "md": "HomePod",
+        "pv": "1.1",
+        "s#": "7",
+        "sf": "0",
+        "ci": "10",
+        "sh": "apeO7Q=="
+      },
+      "txt_raw": "c#=2 ff=2 id=<MAC_ADDRESS> md=HomePod pv=1.1 s#=7 sf=0 ci=10 sh=apeO7Q==",
+      "txt_bytes": 76,
+      "source": "L_hap_HomePodSensor_138543.txt"
+    },
+    {
+      "service": "_raop._tcp",
+      "kind": "raop",
+      "instance": "E66BF76214D9@Wohnzimmer (2)",
+      "host": "Wohnzimmer-2.local",
+      "ip": "<PRIVATE_IP>",
+      "port": 7000,
+      "interface": "11/en0",
+      "srv_priority": 0,
+      "srv_weight": 0,
+      "a_ttl": 4500,
+      "srv_txt_ttl": null,
+      "txt_order": [
+        "cn",
+        "da",
+        "et",
+        "ft",
+        "sf",
+        "md",
+        "am",
+        "pk",
+        "tp",
+        "vn",
+        "vs",
+        "ov",
+        "vv"
+      ],
+      "txt": {
+        "cn": "0,1,2,3",
+        "da": "true",
+        "et": "0,3,5",
+        "ft": "0x4A7FCA00,0x3C356BD0",
+        "sf": "0x80404",
+        "md": "0,1,2",
+        "am": "AudioAccessory5,1",
+        "pk": "24d15c8c6ae6a7dcb1e47054041b5fb6d9cd2fdee87ab93fb92dd2b3ba98ac13",
+        "tp": "UDP",
+        "vn": "65537",
+        "vs": "950.7.1",
+        "ov": "26.5",
+        "vv": "1"
+      },
+      "txt_raw": "cn=0,1,2,3 da=true et=0,3,5 ft=0x4A7FCA00,0x3C356BD0 sf=0x80404 md=0,1,2 am=AudioAccessory5,1 pk=24d15c8c6ae6a7dcb1e47054041b5fb6d9cd2fdee87ab93fb92dd2b3ba98ac13 tp=UDP vn=65537 vs=950.7.1 ov=26.5 vv=1",
+      "txt_bytes": 201,
+      "source": "L_raop_E66BF76214D9_Wohnzimmer_2_.txt"
+    }
+  ],
+  "matrix": [
+    {
+      "field": "deviceid",
+      "companion": null,
+      "airplay": "<MAC_ADDRESS>",
+      "raop": null,
+      "hap": null,
+      "beziehung": "nur in einem Dienst",
+      "stabilitaet": "innerhalb des Tests stabil"
+    },
+    {
+      "field": "pi",
+      "companion": null,
+      "airplay": "<UUID>",
+      "raop": null,
+      "hap": null,
+      "beziehung": "nur in einem Dienst",
+      "stabilitaet": "innerhalb des Tests stabil"
+    },
+    {
+      "field": "psi",
+      "companion": null,
+      "airplay": "<UUID>",
+      "raop": null,
+      "hap": null,
+      "beziehung": "nur in einem Dienst",
+      "stabilitaet": "innerhalb des Tests stabil"
+    },
+    {
+      "field": "gid",
+      "companion": null,
+      "airplay": "<UUID>+<UUID>",
+      "raop": null,
+      "hap": null,
+      "beziehung": "nur in einem Dienst",
+      "stabilitaet": "innerhalb des Tests stabil; sessionspezifisch (TEST-001/003)"
+    },
+    {
+      "field": "btaddr",
+      "companion": null,
+      "airplay": "<MAC_ADDRESS>",
+      "raop": null,
+      "hap": null,
+      "beziehung": "nur in einem Dienst",
+      "stabilitaet": "innerhalb des Tests stabil; sessionspezifisch (TEST-001/003)"
+    },
+    {
+      "field": "rpBA",
+      "companion": "<MAC_ADDRESS>",
+      "airplay": null,
+      "raop": null,
+      "hap": null,
+      "beziehung": "nur in einem Dienst",
+      "stabilitaet": "innerhalb des Tests stabil; sessionspezifisch (TEST-001/003)"
+    },
+    {
+      "field": "rpHN",
+      "companion": "46fd14d221e1",
+      "airplay": null,
+      "raop": null,
+      "hap": null,
+      "beziehung": "nur in einem Dienst",
+      "stabilitaet": "innerhalb des Tests stabil; sessionspezifisch (TEST-001/003)"
+    },
+    {
+      "field": "rpHA",
+      "companion": "5d6d6b7ced41",
+      "airplay": null,
+      "raop": null,
+      "hap": null,
+      "beziehung": "nur in einem Dienst",
+      "stabilitaet": "innerhalb des Tests stabil; sessionspezifisch (TEST-001/003)"
+    },
+    {
+      "field": "rpAD",
+      "companion": "d5999d40d219",
+      "airplay": null,
+      "raop": null,
+      "hap": null,
+      "beziehung": "nur in einem Dienst",
+      "stabilitaet": "innerhalb des Tests stabil; sessionspezifisch (TEST-001/003)"
+    },
+    {
+      "field": "rpHI",
+      "companion": "bf9740af4829",
+      "airplay": null,
+      "raop": null,
+      "hap": null,
+      "beziehung": "nur in einem Dienst",
+      "stabilitaet": "innerhalb des Tests stabil; sessionspezifisch (TEST-001/003)"
+    },
+    {
+      "field": "pk",
+      "companion": null,
+      "airplay": "24d15c8c6ae6a7dcb1e47054041b5fb6d9cd2fdee87ab93fb92dd2b3ba98ac13",
+      "raop": "24d15c8c6ae6a7dcb1e47054041b5fb6d9cd2fdee87ab93fb92dd2b3ba98ac13",
+      "hap": null,
+      "beziehung": "identisch in mehreren Diensten",
+      "stabilitaet": "innerhalb des Tests stabil"
+    },
+    {
+      "field": "id",
+      "companion": null,
+      "airplay": null,
+      "raop": null,
+      "hap": "<MAC_ADDRESS>",
+      "beziehung": "nur in einem Dienst",
+      "stabilitaet": "innerhalb des Tests stabil"
+    },
+    {
+      "field": "c#",
+      "companion": null,
+      "airplay": null,
+      "raop": null,
+      "hap": "2",
+      "beziehung": "nur in einem Dienst",
+      "stabilitaet": "innerhalb des Tests stabil"
+    },
+    {
+      "field": "ff",
+      "companion": null,
+      "airplay": null,
+      "raop": null,
+      "hap": "2",
+      "beziehung": "nur in einem Dienst",
+      "stabilitaet": "innerhalb des Tests stabil"
+    },
+    {
+      "field": "flags",
+      "companion": null,
+      "airplay": "0x80404",
+      "raop": null,
+      "hap": null,
+      "beziehung": "nur in einem Dienst",
+      "stabilitaet": "innerhalb des Tests stabil"
+    },
+    {
+      "field": "features",
+      "companion": null,
+      "airplay": "0x4A7FCA00,0x3C356BD0",
+      "raop": null,
+      "hap": null,
+      "beziehung": "nur in einem Dienst",
+      "stabilitaet": "innerhalb des Tests stabil"
+    },
+    {
+      "field": "model",
+      "companion": null,
+      "airplay": "AudioAccessory5,1",
+      "raop": null,
+      "hap": null,
+      "beziehung": "nur in einem Dienst",
+      "stabilitaet": "innerhalb des Tests stabil"
+    },
+    {
+      "field": "rpMd",
+      "companion": "AudioAccessory5,1",
+      "airplay": null,
+      "raop": null,
+      "hap": null,
+      "beziehung": "nur in einem Dienst",
+      "stabilitaet": "innerhalb des Tests stabil"
+    },
+    {
+      "field": "srcvers",
+      "companion": null,
+      "airplay": "950.7.1",
+      "raop": null,
+      "hap": null,
+      "beziehung": "nur in einem Dienst",
+      "stabilitaet": "innerhalb des Tests stabil"
+    },
+    {
+      "field": "osvers",
+      "companion": null,
+      "airplay": "26.5",
+      "raop": null,
+      "hap": null,
+      "beziehung": "nur in einem Dienst",
+      "stabilitaet": "innerhalb des Tests stabil"
+    },
+    {
+      "field": "rpVr",
+      "companion": "715.2",
+      "airplay": null,
+      "raop": null,
+      "hap": null,
+      "beziehung": "nur in einem Dienst",
+      "stabilitaet": "innerhalb des Tests stabil"
+    },
+    {
+      "field": "md",
+      "companion": null,
+      "airplay": null,
+      "raop": "0,1,2",
+      "hap": "HomePod",
+      "beziehung": "ähnlich formatiert, aber anderer Wert",
+      "stabilitaet": "innerhalb des Tests stabil"
+    },
+    {
+      "field": "am",
+      "companion": null,
+      "airplay": null,
+      "raop": "AudioAccessory5,1",
+      "hap": null,
+      "beziehung": "nur in einem Dienst",
+      "stabilitaet": "innerhalb des Tests stabil"
+    }
+  ],
+  "pass_diff": [
+    {
+      "kind": "raop",
+      "new_keys": [],
+      "missing_keys": [],
+      "changed": {},
+      "host_p1": "Wohnzimmer-2.local",
+      "host_p2": "Wohnzimmer-2.local",
+      "port_p1": 7000,
+      "port_p2": 7000,
+      "txt_bytes_p1": 201,
+      "txt_bytes_p2": 201
+    },
+    {
+      "kind": "airplay",
+      "new_keys": [],
+      "missing_keys": [],
+      "changed": {},
+      "host_p1": "Wohnzimmer-2.local",
+      "host_p2": "Wohnzimmer-2.local",
+      "port_p1": 7000,
+      "port_p2": 7000,
+      "txt_bytes_p1": 438,
+      "txt_bytes_p2": 438
+    },
+    {
+      "kind": "companion",
+      "new_keys": [],
+      "missing_keys": [],
+      "changed": {},
+      "host_p1": "Wohnzimmer-2.local",
+      "host_p2": "Wohnzimmer-2.local",
+      "port_p1": 49153,
+      "port_p2": 49153,
+      "txt_bytes_p1": 149,
+      "txt_bytes_p2": 149
+    },
+    {
+      "kind": "hap",
+      "new_keys": [],
+      "missing_keys": [],
+      "changed": {},
+      "host_p1": "Wohnzimmer-2.local",
+      "host_p2": "Wohnzimmer-2.local",
+      "port_p1": 49396,
+      "port_p2": 49396,
+      "txt_bytes_p1": 76,
+      "txt_bytes_p2": 76
+    }
+  ],
+  "history": {
+    "companion_vs_003": {
+      "new_keys": [],
+      "missing_keys": [],
+      "changed": {},
+      "unchanged": [
+        "rpAD",
+        "rpBA",
+        "rpFl",
+        "rpHA",
+        "rpHI",
+        "rpHN",
+        "rpMac",
+        "rpMd",
+        "rpVr"
+      ]
+    },
+    "companion_vs_001": {
+      "new_keys": [],
+      "missing_keys": [],
+      "changed": {
+        "rpAD": {
+          "old": "b32dbc95174b",
+          "new": "d5999d40d219"
+        },
+        "rpBA": {
+          "old": "<MAC_ADDRESS>",
+          "new": "<MAC_ADDRESS>"
+        },
+        "rpHA": {
+          "old": "7aee3281d43d",
+          "new": "5d6d6b7ced41"
+        },
+        "rpHI": {
+          "old": "15bc28f4b3de",
+          "new": "bf9740af4829"
+        },
+        "rpHN": {
+          "old": "2afd0511998d",
+          "new": "46fd14d221e1"
+        }
+      },
+      "unchanged": [
+        "rpFl",
+        "rpMac",
+        "rpMd",
+        "rpVr"
+      ]
+    },
+    "airplay_vs_001": {
+      "new_keys": [],
+      "missing_keys": [],
+      "changed": {
+        "btaddr": {
+          "old": "<MAC_ADDRESS>",
+          "new": "<MAC_ADDRESS>"
+        }
+      },
+      "unchanged": [
+        "acl",
+        "c",
+        "deviceid",
+        "features",
+        "fex",
+        "flags",
+        "gcgl",
+        "gid",
+        "igl",
+        "model",
+        "osvers",
+        "pi",
+        "pk",
+        "protovers",
+        "psi",
+        "srcvers",
+        "vv"
+      ]
+    }
+  },
+  "checks": {
+    "rpBA_vs_others": {
+      "rpBA": "<MAC_ADDRESS>",
+      "deviceid": "<MAC_ADDRESS>",
+      "btaddr": "<MAC_ADDRESS>",
+      "raop_instance_id": "E66BF76214D9",
+      "hap_id": "<MAC_ADDRESS>",
+      "match_deviceid": false,
+      "match_btaddr": false,
+      "match_raop_id_fmt": false
+    },
+    "overlap_rpHN": [],
+    "overlap_rpHA": [],
+    "overlap_rpAD": [],
+    "overlap_rpHI": [],
+    "gid_overlap": [
+      [
+        "gid",
+        "1F4306FD"
+      ],
+      [
+        "gid",
+        "F9DC201A8A85"
+      ],
+      [
+        "gid",
+        "4DD3956E"
+      ],
+      [
+        "gid",
+        "863648B49CF9"
+      ]
+    ],
+    "btaddr_vs": {
+      "btaddr": "<MAC_ADDRESS>",
+      "eq_deviceid": false,
+      "eq_rpBA": false,
+      "eq_raop_id": false
+    },
+    "same_hostname": true,
+    "hosts": {
+      "airplay": "Wohnzimmer-2.local",
+      "companion": "Wohnzimmer-2.local",
+      "hap": "Wohnzimmer-2.local",
+      "raop": "Wohnzimmer-2.local"
+    },
+    "same_ip": true,
+    "ips": {
+      "airplay": "<PRIVATE_IP>",
+      "companion": "<PRIVATE_IP>",
+      "hap": "<PRIVATE_IP>",
+      "raop": "<PRIVATE_IP>"
+    },
+    "models": {
+      "airplay_model": "AudioAccessory5,1",
+      "companion_rpMd": "AudioAccessory5,1",
+      "raop_am": "AudioAccessory5,1",
+      "hap_md": "HomePod"
+    }
+  },
+  "classification": {
+    "feste_geraeteinformation": [
+      "model",
+      "rpMd",
+      "md",
+      "am",
+      "deviceid",
+      "pi",
+      "psi",
+      "pk"
+    ],
+    "dienst_protokollinformation": [
+      "srcvers",
+      "osvers",
+      "rpVr",
+      "features",
+      "flags",
+      "ff",
+      "c#",
+      "sf",
+      "s#",
+      "ci",
+      "pv",
+      "protovers",
+      "vv",
+      "rpMac",
+      "rpFl",
+      "acl",
+      "fex",
+      "igl",
+      "gcgl",
+      "cn",
+      "da",
+      "et",
+      "ft",
+      "tp",
+      "vn",
+      "vs"
+    ],
+    "wahrscheinlich_temporaere_sitzungskennung": [
+      "rpHN",
+      "rpHA",
+      "rpAD",
+      "rpHI",
+      "rpBA",
+      "btaddr",
+      "gid"
+    ]
+  },
+  "hap001_keys": []
+}

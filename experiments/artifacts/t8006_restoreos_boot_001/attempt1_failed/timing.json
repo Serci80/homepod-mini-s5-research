@@ -1,0 +1,15 @@
+{
+  "bootx_utc": "2026-08-07T15:56:48.037097Z",
+  "first_12ac": null,
+  "empty_gap_s": null,
+  "watcher_last_1281": {
+    "t_mono": 0.0004983750000000509,
+    "utc": "2026-08-07T15:56:38.348161Z",
+    "apple_pids": [
+      "0x1281"
+    ]
+  },
+  "watcher_first_empty": null,
+  "watcher_first_12ac": null,
+  "duration_bootx_to_12ac_s": null
+}

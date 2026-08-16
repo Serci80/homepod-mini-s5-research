@@ -1,0 +1,12 @@
+==== strings exact ops in MobileDevice ====
+GetValue
+Pair
+QueryType
+RemoveValue
+SetValue
+StartService
+StartSession
+StopSession
+Unpair
+==== substring SSL/Validate in MobileDevice ====
+AMDeviceRemoteValidatePairingRecord

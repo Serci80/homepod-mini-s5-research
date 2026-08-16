@@ -1,0 +1,44 @@
+[
+  {
+    "port": "Port-USB-C@1",
+    "SOPMfgString": "HomePod",
+    "SOPVID": "05ac",
+    "SOPPID": "\"w\"",
+    "ConnectionActive": "Yes",
+    "TransportsProvisioned": "(\"CC\",\"USB3\",\"USB2\")",
+    "TransportsActive": "(\"CC\")",
+    "TransportsSupported": "(\"CC\",\"USB2\",\"USB3\",\"CIO\",\"DisplayPort\")",
+    "TransportsUnauthorized": "()",
+    "IOAccessoryUSBActive": "Yes",
+    "IOAccessoryUSBConnectString": "Device",
+    "IOAccessoryUSBModeType": "2",
+    "IOAccessoryUSBSuperSpeedActive": "Yes",
+    "UserAuthorizationStatusDescription": "No Action",
+    "USB2_present": false,
+    "USB3_present": false,
+    "AppleUVDM": false,
+    "CC_protocols": [
+      "Port-USB-C@1/CC/SOP/AppleUVDM"
+    ]
+  },
+  {
+    "port": "Port-USB-C@2",
+    "SOPMfgString": "HomePod",
+    "SOPVID": "05ac",
+    "SOPPID": "\"w\"",
+    "ConnectionActive": "No",
+    "TransportsProvisioned": "(\"CC\")",
+    "TransportsActive": "()",
+    "TransportsSupported": "(\"CC\",\"USB2\",\"USB3\",\"CIO\",\"DisplayPort\")",
+    "TransportsUnauthorized": "()",
+    "IOAccessoryUSBActive": "Yes",
+    "IOAccessoryUSBConnectString": "None",
+    "IOAccessoryUSBModeType": "4",
+    "IOAccessoryUSBSuperSpeedActive": "No",
+    "UserAuthorizationStatusDescription": "Not Required",
+    "USB2_present": false,
+    "USB3_present": false,
+    "AppleUVDM": false,
+    "CC_protocols": []
+  }
+]

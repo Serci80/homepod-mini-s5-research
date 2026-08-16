@@ -1,0 +1,2140 @@
+{
+  "test": "TEST-006",
+  "mode": "offline_exports_only",
+  "generated_at": "2026-07-12T14:43:40.173142+00:00",
+  "target": {
+    "ip": "<PRIVATE_IP>",
+    "model": "AudioAccessory5,1",
+    "preferred_host": "Wohnzimmer-2.local"
+  },
+  "sources_used": [
+    "exports/ota_test001_baseline_20260712_155717/L_airplay_wz2.txt",
+    "exports/ota_test001_baseline_20260712_155717/L_companion_wz2.txt",
+    "exports/test003_companion_inventory/L_airplay_Wohnzimmer_2_pass1.txt",
+    "exports/test003_companion_inventory/inventory.json",
+    "exports/test004_cross_service_identity/analysis.json#pass1",
+    "exports/test004_cross_service_identity/analysis.json#pass2",
+    "exports/test005_pod_probe_response/"
+  ],
+  "snapshots": [
+    {
+      "label": "test004_pass1",
+      "services": [
+        "airplay",
+        "companion",
+        "hap",
+        "raop"
+      ],
+      "meta": {
+        "from": "test004"
+      }
+    },
+    {
+      "label": "test004_pass2",
+      "services": [
+        "airplay",
+        "companion",
+        "hap",
+        "raop"
+      ],
+      "meta": {
+        "from": "test004"
+      }
+    },
+    {
+      "label": "test003",
+      "services": [
+        "companion",
+        "airplay"
+      ],
+      "meta": {
+        "from": "test003"
+      }
+    },
+    {
+      "label": "test001",
+      "services": [
+        "companion",
+        "airplay"
+      ],
+      "meta": {
+        "from": "test001"
+      }
+    },
+    {
+      "label": "test005_probe",
+      "services": [
+        "_meta"
+      ],
+      "meta": {
+        "from": "test005"
+      }
+    }
+  ],
+  "identifiers": {
+    "am": {
+      "stability": "konstant",
+      "scope": "dienstspezifisch",
+      "unique_value_count": 1,
+      "values_seen": [
+        "AudioAccessory5,1"
+      ],
+      "services": [
+        "raop"
+      ],
+      "classification": "konstant + dienstspezifisch"
+    },
+    "btaddr": {
+      "stability": "temporär",
+      "scope": "dienstspezifisch",
+      "unique_value_count": 3,
+      "values_seen": [
+        "<MAC_ADDRESS>",
+        "<MAC_ADDRESS>",
+        "<MAC_ADDRESS>"
+      ],
+      "services": [
+        "airplay"
+      ],
+      "classification": "temporär + dienstspezifisch"
+    },
+    "c#": {
+      "stability": "konstant",
+      "scope": "dienstspezifisch",
+      "unique_value_count": 1,
+      "values_seen": [
+        "2"
+      ],
+      "services": [
+        "hap"
+      ],
+      "classification": "konstant + dienstspezifisch"
+    },
+    "ci": {
+      "stability": "konstant",
+      "scope": "dienstspezifisch",
+      "unique_value_count": 1,
+      "values_seen": [
+        "10"
+      ],
+      "services": [
+        "hap"
+      ],
+      "classification": "konstant + dienstspezifisch"
+    },
+    "deviceid": {
+      "stability": "konstant",
+      "scope": "dienstspezifisch",
+      "unique_value_count": 1,
+      "values_seen": [
+        "<MAC_ADDRESS>"
+      ],
+      "services": [
+        "airplay"
+      ],
+      "classification": "konstant + dienstspezifisch"
+    },
+    "dnssd_cert_cn": {
+      "stability": "konstant",
+      "scope": "dienstspezifisch",
+      "unique_value_count": 1,
+      "values_seen": [
+        "com.apple.dnssd-proxy …` self-signed"
+      ],
+      "services": [
+        "probe"
+      ],
+      "classification": "konstant + dienstspezifisch"
+    },
+    "features": {
+      "stability": "konstant",
+      "scope": "dienstspezifisch",
+      "unique_value_count": 1,
+      "values_seen": [
+        "0x4A7FCA00,0x3C356BD0"
+      ],
+      "services": [
+        "airplay"
+      ],
+      "classification": "konstant + dienstspezifisch"
+    },
+    "fex": {
+      "stability": "konstant",
+      "scope": "dienstspezifisch",
+      "unique_value_count": 1,
+      "values_seen": [
+        "AMp/StBrNTwQoS54"
+      ],
+      "services": [
+        "airplay"
+      ],
+      "classification": "konstant + dienstspezifisch"
+    },
+    "ff": {
+      "stability": "konstant",
+      "scope": "dienstspezifisch",
+      "unique_value_count": 1,
+      "values_seen": [
+        "2"
+      ],
+      "services": [
+        "hap"
+      ],
+      "classification": "konstant + dienstspezifisch"
+    },
+    "flags": {
+      "stability": "konstant",
+      "scope": "dienstspezifisch",
+      "unique_value_count": 1,
+      "values_seen": [
+        "0x80404"
+      ],
+      "services": [
+        "airplay"
+      ],
+      "classification": "konstant + dienstspezifisch"
+    },
+    "ft": {
+      "stability": "konstant",
+      "scope": "dienstspezifisch",
+      "unique_value_count": 1,
+      "values_seen": [
+        "0x4A7FCA00,0x3C356BD0"
+      ],
+      "services": [
+        "raop"
+      ],
+      "classification": "konstant + dienstspezifisch"
+    },
+    "gid": {
+      "stability": "temporär",
+      "scope": "dienstspezifisch",
+      "unique_value_count": 1,
+      "values_seen": [
+        "<UUID>+<UUID>"
+      ],
+      "services": [
+        "airplay"
+      ],
+      "classification": "temporär + dienstspezifisch"
+    },
+    "hostname": {
+      "stability": "konstant",
+      "scope": "dienstübergreifend_identisch",
+      "unique_value_count": 1,
+      "values_seen": [
+        "Wohnzimmer-2.local"
+      ],
+      "services": [
+        "airplay",
+        "companion",
+        "hap",
+        "raop"
+      ],
+      "classification": "konstant + dienstübergreifend"
+    },
+    "id": {
+      "stability": "konstant",
+      "scope": "dienstspezifisch",
+      "unique_value_count": 1,
+      "values_seen": [
+        "<MAC_ADDRESS>"
+      ],
+      "services": [
+        "hap"
+      ],
+      "classification": "konstant + dienstspezifisch"
+    },
+    "instance_name": {
+      "stability": "temporär",
+      "scope": "dienstübergreifend",
+      "unique_value_count": 3,
+      "values_seen": [
+        "E66BF76214D9@Wohnzimmer (2)",
+        "HomePodSensor 138543",
+        "Wohnzimmer (2)"
+      ],
+      "services": [
+        "airplay",
+        "companion",
+        "hap",
+        "raop"
+      ],
+      "classification": "temporär + dienstübergreifend"
+    },
+    "ip": {
+      "stability": "konstant",
+      "scope": "dienstübergreifend_identisch",
+      "unique_value_count": 1,
+      "values_seen": [
+        "<PRIVATE_IP>"
+      ],
+      "services": [
+        "airplay",
+        "companion",
+        "hap",
+        "raop"
+      ],
+      "classification": "konstant + dienstübergreifend"
+    },
+    "md": {
+      "stability": "temporär",
+      "scope": "dienstübergreifend",
+      "unique_value_count": 2,
+      "values_seen": [
+        "0,1,2",
+        "HomePod"
+      ],
+      "services": [
+        "hap",
+        "raop"
+      ],
+      "classification": "temporär + dienstübergreifend"
+    },
+    "model": {
+      "stability": "konstant",
+      "scope": "dienstspezifisch",
+      "unique_value_count": 1,
+      "values_seen": [
+        "AudioAccessory5,1"
+      ],
+      "services": [
+        "airplay"
+      ],
+      "classification": "konstant + dienstspezifisch"
+    },
+    "osvers": {
+      "stability": "konstant",
+      "scope": "dienstspezifisch",
+      "unique_value_count": 1,
+      "values_seen": [
+        "26.5"
+      ],
+      "services": [
+        "airplay"
+      ],
+      "classification": "konstant + dienstspezifisch"
+    },
+    "ov": {
+      "stability": "konstant",
+      "scope": "dienstspezifisch",
+      "unique_value_count": 1,
+      "values_seen": [
+        "26.5"
+      ],
+      "services": [
+        "raop"
+      ],
+      "classification": "konstant + dienstspezifisch"
+    },
+    "pi": {
+      "stability": "konstant",
+      "scope": "dienstspezifisch",
+      "unique_value_count": 1,
+      "values_seen": [
+        "<UUID>"
+      ],
+      "services": [
+        "airplay"
+      ],
+      "classification": "konstant + dienstspezifisch"
+    },
+    "pk": {
+      "stability": "konstant",
+      "scope": "dienstübergreifend_identisch",
+      "unique_value_count": 1,
+      "values_seen": [
+        "24d15c8c6ae6a7dcb1e47054041b5fb6d9cd2fdee87ab93fb92dd2b3ba98ac13"
+      ],
+      "services": [
+        "airplay",
+        "raop"
+      ],
+      "classification": "konstant + dienstübergreifend"
+    },
+    "protovers": {
+      "stability": "konstant",
+      "scope": "dienstspezifisch",
+      "unique_value_count": 1,
+      "values_seen": [
+        "1.1"
+      ],
+      "services": [
+        "airplay"
+      ],
+      "classification": "konstant + dienstspezifisch"
+    },
+    "psi": {
+      "stability": "konstant",
+      "scope": "dienstspezifisch",
+      "unique_value_count": 1,
+      "values_seen": [
+        "<UUID>"
+      ],
+      "services": [
+        "airplay"
+      ],
+      "classification": "konstant + dienstspezifisch"
+    },
+    "pv": {
+      "stability": "konstant",
+      "scope": "dienstspezifisch",
+      "unique_value_count": 1,
+      "values_seen": [
+        "1.1"
+      ],
+      "services": [
+        "hap"
+      ],
+      "classification": "konstant + dienstspezifisch"
+    },
+    "raop_instance_id": {
+      "stability": "konstant",
+      "scope": "dienstspezifisch",
+      "unique_value_count": 1,
+      "values_seen": [
+        "E66BF76214D9"
+      ],
+      "services": [
+        "raop"
+      ],
+      "classification": "konstant + dienstspezifisch"
+    },
+    "rpAD": {
+      "stability": "temporär",
+      "scope": "dienstspezifisch",
+      "unique_value_count": 2,
+      "values_seen": [
+        "b32dbc95174b",
+        "d5999d40d219"
+      ],
+      "services": [
+        "companion"
+      ],
+      "classification": "temporär + dienstspezifisch"
+    },
+    "rpBA": {
+      "stability": "temporär",
+      "scope": "dienstspezifisch",
+      "unique_value_count": 2,
+      "values_seen": [
+        "<MAC_ADDRESS>",
+        "<MAC_ADDRESS>"
+      ],
+      "services": [
+        "companion"
+      ],
+      "classification": "temporär + dienstspezifisch"
+    },
+    "rpFl": {
+      "stability": "konstant",
+      "scope": "dienstspezifisch",
+      "unique_value_count": 1,
+      "values_seen": [
+        "0x62792"
+      ],
+      "services": [
+        "companion"
+      ],
+      "classification": "konstant + dienstspezifisch"
+    },
+    "rpHA": {
+      "stability": "temporär",
+      "scope": "dienstspezifisch",
+      "unique_value_count": 2,
+      "values_seen": [
+        "5d6d6b7ced41",
+        "7aee3281d43d"
+      ],
+      "services": [
+        "companion"
+      ],
+      "classification": "temporär + dienstspezifisch"
+    },
+    "rpHI": {
+      "stability": "temporär",
+      "scope": "dienstspezifisch",
+      "unique_value_count": 2,
+      "values_seen": [
+        "15bc28f4b3de",
+        "bf9740af4829"
+      ],
+      "services": [
+        "companion"
+      ],
+      "classification": "temporär + dienstspezifisch"
+    },
+    "rpHN": {
+      "stability": "temporär",
+      "scope": "dienstspezifisch",
+      "unique_value_count": 2,
+      "values_seen": [
+        "2afd0511998d",
+        "46fd14d221e1"
+      ],
+      "services": [
+        "companion"
+      ],
+      "classification": "temporär + dienstspezifisch"
+    },
+    "rpMac": {
+      "stability": "konstant",
+      "scope": "dienstspezifisch",
+      "unique_value_count": 1,
+      "values_seen": [
+        "2"
+      ],
+      "services": [
+        "companion"
+      ],
+      "classification": "konstant + dienstspezifisch"
+    },
+    "rpMd": {
+      "stability": "konstant",
+      "scope": "dienstspezifisch",
+      "unique_value_count": 1,
+      "values_seen": [
+        "AudioAccessory5,1"
+      ],
+      "services": [
+        "companion"
+      ],
+      "classification": "konstant + dienstspezifisch"
+    },
+    "rpVr": {
+      "stability": "konstant",
+      "scope": "dienstspezifisch",
+      "unique_value_count": 1,
+      "values_seen": [
+        "715.2"
+      ],
+      "services": [
+        "companion"
+      ],
+      "classification": "konstant + dienstspezifisch"
+    },
+    "s#": {
+      "stability": "konstant",
+      "scope": "dienstspezifisch",
+      "unique_value_count": 1,
+      "values_seen": [
+        "7"
+      ],
+      "services": [
+        "hap"
+      ],
+      "classification": "konstant + dienstspezifisch"
+    },
+    "server_banner": {
+      "stability": "konstant",
+      "scope": "dienstspezifisch",
+      "unique_value_count": 1,
+      "values_seen": [
+        "AirTunes/950.7.1"
+      ],
+      "services": [
+        "probe"
+      ],
+      "classification": "konstant + dienstspezifisch"
+    },
+    "sf": {
+      "stability": "temporär",
+      "scope": "dienstübergreifend",
+      "unique_value_count": 2,
+      "values_seen": [
+        "0",
+        "0x80404"
+      ],
+      "services": [
+        "hap",
+        "raop"
+      ],
+      "classification": "temporär + dienstübergreifend"
+    },
+    "sh": {
+      "stability": "konstant",
+      "scope": "dienstspezifisch",
+      "unique_value_count": 1,
+      "values_seen": [
+        "apeO7Q=="
+      ],
+      "services": [
+        "hap"
+      ],
+      "classification": "konstant + dienstspezifisch"
+    },
+    "srcvers": {
+      "stability": "konstant",
+      "scope": "dienstspezifisch",
+      "unique_value_count": 1,
+      "values_seen": [
+        "950.7.1"
+      ],
+      "services": [
+        "airplay"
+      ],
+      "classification": "konstant + dienstspezifisch"
+    },
+    "vs": {
+      "stability": "konstant",
+      "scope": "dienstspezifisch",
+      "unique_value_count": 1,
+      "values_seen": [
+        "950.7.1"
+      ],
+      "services": [
+        "raop"
+      ],
+      "classification": "konstant + dienstspezifisch"
+    },
+    "vv": {
+      "stability": "konstant",
+      "scope": "dienstübergreifend_identisch",
+      "unique_value_count": 1,
+      "values_seen": [
+        "1"
+      ],
+      "services": [
+        "airplay",
+        "raop"
+      ],
+      "classification": "konstant + dienstübergreifend"
+    }
+  },
+  "deviceid_graph": {
+    "value": "<MAC_ADDRESS>",
+    "AirPlay": {
+      "field": "deviceid",
+      "relation": "direkt",
+      "match": true
+    },
+    "RAOP": {
+      "field": "raop_instance_id",
+      "value": "E66BF76214D9",
+      "relation": "deviceid ohne Doppelpunkte",
+      "match": true
+    },
+    "Companion": {
+      "field": null,
+      "relation": "kein deviceid-Feld; Modell rpMd parallel",
+      "match": false
+    },
+    "HAP": {
+      "field": "id",
+      "relation": "eigenes MAC-Format, ungleich deviceid",
+      "match": false,
+      "hap_id": "<MAC_ADDRESS>"
+    }
+  },
+  "relations": {
+    "deviceid": {
+      "value": "<MAC_ADDRESS>",
+      "AirPlay": {
+        "field": "deviceid",
+        "relation": "direkt",
+        "match": true
+      },
+      "RAOP": {
+        "field": "raop_instance_id",
+        "value": "E66BF76214D9",
+        "relation": "deviceid ohne Doppelpunkte",
+        "match": true
+      },
+      "Companion": {
+        "field": null,
+        "relation": "kein deviceid-Feld; Modell rpMd parallel",
+        "match": false
+      },
+      "HAP": {
+        "field": "id",
+        "relation": "eigenes MAC-Format, ungleich deviceid",
+        "match": false,
+        "hap_id": "<MAC_ADDRESS>"
+      }
+    },
+    "pk_shared": {
+      "AirPlay.pk": true,
+      "RAOP.pk": true,
+      "identical": true,
+      "value": "24d15c8c6ae6a7dcb1e47054041b5fb6d9cd2fdee87ab93fb92dd2b3ba98ac13"
+    },
+    "features_flags_shared": {
+      "AirPlay.features": "0x4A7FCA00,0x3C356BD0",
+      "RAOP.ft": "0x4A7FCA00,0x3C356BD0",
+      "AirPlay.flags": "0x80404",
+      "RAOP.sf": "0",
+      "features_eq_ft": true,
+      "flags_eq_sf": false
+    },
+    "model_cluster": {
+      "AirPlay.model": "AudioAccessory5,1",
+      "Companion.rpMd": "AudioAccessory5,1",
+      "RAOP.am": "AudioAccessory5,1",
+      "HAP.md": "0,1,2",
+      "note": "AudioAccessory5,1 in AirPlay/Companion/RAOP; HAP md=HomePod (Produktname)"
+    },
+    "version_cluster": {
+      "AirPlay.srcvers": "950.7.1",
+      "RAOP.vs": "950.7.1",
+      "AirPlay.osvers": "26.5",
+      "RAOP.ov": "26.5",
+      "Companion.rpVr": "715.2",
+      "probe.Server": "AirTunes/950.7.1"
+    }
+  },
+  "rotating_fields": {
+    "rpHN": {
+      "services": [
+        "companion"
+      ],
+      "unique_value_count": 2,
+      "values_chronological": [
+        {
+          "snapshot": "test004_pass1",
+          "value": "46fd14d221e1"
+        },
+        {
+          "snapshot": "test001",
+          "value": "2afd0511998d"
+        }
+      ]
+    },
+    "rpHA": {
+      "services": [
+        "companion"
+      ],
+      "unique_value_count": 2,
+      "values_chronological": [
+        {
+          "snapshot": "test004_pass1",
+          "value": "5d6d6b7ced41"
+        },
+        {
+          "snapshot": "test001",
+          "value": "7aee3281d43d"
+        }
+      ]
+    },
+    "rpAD": {
+      "services": [
+        "companion"
+      ],
+      "unique_value_count": 2,
+      "values_chronological": [
+        {
+          "snapshot": "test004_pass1",
+          "value": "d5999d40d219"
+        },
+        {
+          "snapshot": "test001",
+          "value": "b32dbc95174b"
+        }
+      ]
+    },
+    "rpHI": {
+      "services": [
+        "companion"
+      ],
+      "unique_value_count": 2,
+      "values_chronological": [
+        {
+          "snapshot": "test004_pass1",
+          "value": "bf9740af4829"
+        },
+        {
+          "snapshot": "test001",
+          "value": "15bc28f4b3de"
+        }
+      ]
+    },
+    "rpBA": {
+      "services": [
+        "companion"
+      ],
+      "unique_value_count": 2,
+      "values_chronological": [
+        {
+          "snapshot": "test004_pass1",
+          "value": "<MAC_ADDRESS>"
+        },
+        {
+          "snapshot": "test001",
+          "value": "<MAC_ADDRESS>"
+        }
+      ]
+    },
+    "gid": {
+      "services": [
+        "airplay"
+      ],
+      "unique_value_count": 1,
+      "values_chronological": [
+        {
+          "snapshot": "test004_pass1",
+          "value": "<UUID>+<UUID>"
+        }
+      ]
+    },
+    "btaddr": {
+      "services": [
+        "airplay"
+      ],
+      "unique_value_count": 3,
+      "values_chronological": [
+        {
+          "snapshot": "test004_pass1",
+          "value": "<MAC_ADDRESS>"
+        },
+        {
+          "snapshot": "test003",
+          "value": "<MAC_ADDRESS>"
+        },
+        {
+          "snapshot": "test001",
+          "value": "<MAC_ADDRESS>"
+        }
+      ]
+    }
+  },
+  "logical_groups": [
+    {
+      "name": "AirPlay↔RAOP Identität",
+      "fields": [
+        "deviceid",
+        "raop_instance_id",
+        "pk",
+        "features/ft",
+        "flags/sf",
+        "srcvers/vs",
+        "osvers/ov",
+        "model/am"
+      ],
+      "basis": "gleiche oder abgeleitete Werte in AirPlay und RAOP"
+    },
+    {
+      "name": "Companion Continuity-Set",
+      "fields": [
+        "rpHN",
+        "rpHA",
+        "rpAD",
+        "rpHI",
+        "rpBA"
+      ],
+      "basis": "rotieren gemeinsam zwischen Sessions; rpMac/rpFl/rpMd/rpVr konstant"
+    },
+    {
+      "name": "AirPlay Session-Set",
+      "fields": [
+        "gid",
+        "btaddr"
+      ],
+      "basis": "ändern zwischen Sessions; nicht in Companion/RAOP/HAP"
+    },
+    {
+      "name": "HAP Accessory-Set",
+      "fields": [
+        "id",
+        "c#",
+        "ff",
+        "md",
+        "sh",
+        "ci",
+        "s#",
+        "pv"
+      ],
+      "basis": "nur _hap._tcp; id ≠ deviceid/rpBA/btaddr"
+    },
+    {
+      "name": "Geräte-Konstanten",
+      "fields": [
+        "deviceid",
+        "pi",
+        "psi",
+        "pk",
+        "model/rpMd/am",
+        "ip"
+      ],
+      "basis": "über Snapshots unverändert (im erfassten Zeitraum)"
+    }
+  ],
+  "only_one_service": [
+    {
+      "field": "am",
+      "service": "raop"
+    },
+    {
+      "field": "btaddr",
+      "service": "airplay"
+    },
+    {
+      "field": "c#",
+      "service": "hap"
+    },
+    {
+      "field": "ci",
+      "service": "hap"
+    },
+    {
+      "field": "deviceid",
+      "service": "airplay"
+    },
+    {
+      "field": "features",
+      "service": "airplay"
+    },
+    {
+      "field": "fex",
+      "service": "airplay"
+    },
+    {
+      "field": "ff",
+      "service": "hap"
+    },
+    {
+      "field": "flags",
+      "service": "airplay"
+    },
+    {
+      "field": "ft",
+      "service": "raop"
+    },
+    {
+      "field": "gid",
+      "service": "airplay"
+    },
+    {
+      "field": "id",
+      "service": "hap"
+    },
+    {
+      "field": "model",
+      "service": "airplay"
+    },
+    {
+      "field": "osvers",
+      "service": "airplay"
+    },
+    {
+      "field": "ov",
+      "service": "raop"
+    },
+    {
+      "field": "pi",
+      "service": "airplay"
+    },
+    {
+      "field": "protovers",
+      "service": "airplay"
+    },
+    {
+      "field": "psi",
+      "service": "airplay"
+    },
+    {
+      "field": "pv",
+      "service": "hap"
+    },
+    {
+      "field": "raop_instance_id",
+      "service": "raop"
+    },
+    {
+      "field": "rpAD",
+      "service": "companion"
+    },
+    {
+      "field": "rpBA",
+      "service": "companion"
+    },
+    {
+      "field": "rpFl",
+      "service": "companion"
+    },
+    {
+      "field": "rpHA",
+      "service": "companion"
+    },
+    {
+      "field": "rpHI",
+      "service": "companion"
+    },
+    {
+      "field": "rpHN",
+      "service": "companion"
+    },
+    {
+      "field": "rpMac",
+      "service": "companion"
+    },
+    {
+      "field": "rpMd",
+      "service": "companion"
+    },
+    {
+      "field": "rpVr",
+      "service": "companion"
+    },
+    {
+      "field": "s#",
+      "service": "hap"
+    },
+    {
+      "field": "sh",
+      "service": "hap"
+    },
+    {
+      "field": "srcvers",
+      "service": "airplay"
+    },
+    {
+      "field": "vs",
+      "service": "raop"
+    }
+  ],
+  "multiple_services": [
+    {
+      "field": "hostname",
+      "services": [
+        "airplay",
+        "companion",
+        "hap",
+        "raop"
+      ],
+      "identical_across": true
+    },
+    {
+      "field": "instance_name",
+      "services": [
+        "airplay",
+        "companion",
+        "hap",
+        "raop"
+      ],
+      "identical_across": false
+    },
+    {
+      "field": "ip",
+      "services": [
+        "airplay",
+        "companion",
+        "hap",
+        "raop"
+      ],
+      "identical_across": true
+    },
+    {
+      "field": "md",
+      "services": [
+        "hap",
+        "raop"
+      ],
+      "identical_across": false
+    },
+    {
+      "field": "pk",
+      "services": [
+        "airplay",
+        "raop"
+      ],
+      "identical_across": true
+    },
+    {
+      "field": "sf",
+      "services": [
+        "hap",
+        "raop"
+      ],
+      "identical_across": false
+    },
+    {
+      "field": "vv",
+      "services": [
+        "airplay",
+        "raop"
+      ],
+      "identical_across": true
+    }
+  ],
+  "observations_full": {
+    "am": [
+      {
+        "value": "AudioAccessory5,1",
+        "service": "raop",
+        "snapshot": "test004_pass1",
+        "source": "exports/test004_cross_service_identity/analysis.json#pass1"
+      },
+      {
+        "value": "AudioAccessory5,1",
+        "service": "raop",
+        "snapshot": "test004_pass2",
+        "source": "exports/test004_cross_service_identity/analysis.json#pass2"
+      }
+    ],
+    "btaddr": [
+      {
+        "value": "<MAC_ADDRESS>",
+        "service": "airplay",
+        "snapshot": "test004_pass1",
+        "source": "exports/test004_cross_service_identity/analysis.json#pass1"
+      },
+      {
+        "value": "<MAC_ADDRESS>",
+        "service": "airplay",
+        "snapshot": "test004_pass2",
+        "source": "exports/test004_cross_service_identity/analysis.json#pass2"
+      },
+      {
+        "value": "<MAC_ADDRESS>",
+        "service": "airplay",
+        "snapshot": "test003",
+        "source": "exports/test003_companion_inventory/L_airplay_Wohnzimmer_2_pass1.txt"
+      },
+      {
+        "value": "<MAC_ADDRESS>",
+        "service": "airplay",
+        "snapshot": "test001",
+        "source": "exports/ota_test001_baseline_20260712_155717/L_airplay_wz2.txt"
+      }
+    ],
+    "c#": [
+      {
+        "value": "2",
+        "service": "hap",
+        "snapshot": "test004_pass1",
+        "source": "exports/test004_cross_service_identity/analysis.json#pass1"
+      },
+      {
+        "value": "2",
+        "service": "hap",
+        "snapshot": "test004_pass2",
+        "source": "exports/test004_cross_service_identity/analysis.json#pass2"
+      }
+    ],
+    "ci": [
+      {
+        "value": "10",
+        "service": "hap",
+        "snapshot": "test004_pass1",
+        "source": "exports/test004_cross_service_identity/analysis.json#pass1"
+      },
+      {
+        "value": "10",
+        "service": "hap",
+        "snapshot": "test004_pass2",
+        "source": "exports/test004_cross_service_identity/analysis.json#pass2"
+      }
+    ],
+    "deviceid": [
+      {
+        "value": "<MAC_ADDRESS>",
+        "service": "airplay",
+        "snapshot": "test004_pass1",
+        "source": "exports/test004_cross_service_identity/analysis.json#pass1"
+      },
+      {
+        "value": "<MAC_ADDRESS>",
+        "service": "airplay",
+        "snapshot": "test004_pass2",
+        "source": "exports/test004_cross_service_identity/analysis.json#pass2"
+      },
+      {
+        "value": "<MAC_ADDRESS>",
+        "service": "airplay",
+        "snapshot": "test003",
+        "source": "exports/test003_companion_inventory/L_airplay_Wohnzimmer_2_pass1.txt"
+      },
+      {
+        "value": "<MAC_ADDRESS>",
+        "service": "airplay",
+        "snapshot": "test001",
+        "source": "exports/ota_test001_baseline_20260712_155717/L_airplay_wz2.txt"
+      }
+    ],
+    "dnssd_cert_cn": [
+      {
+        "value": "com.apple.dnssd-proxy …` self-signed",
+        "service": "probe",
+        "snapshot": "test005_probe",
+        "source": "exports/test005_pod_probe_response/"
+      }
+    ],
+    "features": [
+      {
+        "value": "0x4A7FCA00,0x3C356BD0",
+        "service": "airplay",
+        "snapshot": "test004_pass1",
+        "source": "exports/test004_cross_service_identity/analysis.json#pass1"
+      },
+      {
+        "value": "0x4A7FCA00,0x3C356BD0",
+        "service": "airplay",
+        "snapshot": "test004_pass2",
+        "source": "exports/test004_cross_service_identity/analysis.json#pass2"
+      },
+      {
+        "value": "0x4A7FCA00,0x3C356BD0",
+        "service": "airplay",
+        "snapshot": "test003",
+        "source": "exports/test003_companion_inventory/L_airplay_Wohnzimmer_2_pass1.txt"
+      },
+      {
+        "value": "0x4A7FCA00,0x3C356BD0",
+        "service": "airplay",
+        "snapshot": "test001",
+        "source": "exports/ota_test001_baseline_20260712_155717/L_airplay_wz2.txt"
+      }
+    ],
+    "fex": [
+      {
+        "value": "AMp/StBrNTwQoS54",
+        "service": "airplay",
+        "snapshot": "test004_pass1",
+        "source": "exports/test004_cross_service_identity/analysis.json#pass1"
+      },
+      {
+        "value": "AMp/StBrNTwQoS54",
+        "service": "airplay",
+        "snapshot": "test004_pass2",
+        "source": "exports/test004_cross_service_identity/analysis.json#pass2"
+      },
+      {
+        "value": "AMp/StBrNTwQoS54",
+        "service": "airplay",
+        "snapshot": "test003",
+        "source": "exports/test003_companion_inventory/L_airplay_Wohnzimmer_2_pass1.txt"
+      },
+      {
+        "value": "AMp/StBrNTwQoS54",
+        "service": "airplay",
+        "snapshot": "test001",
+        "source": "exports/ota_test001_baseline_20260712_155717/L_airplay_wz2.txt"
+      }
+    ],
+    "ff": [
+      {
+        "value": "2",
+        "service": "hap",
+        "snapshot": "test004_pass1",
+        "source": "exports/test004_cross_service_identity/analysis.json#pass1"
+      },
+      {
+        "value": "2",
+        "service": "hap",
+        "snapshot": "test004_pass2",
+        "source": "exports/test004_cross_service_identity/analysis.json#pass2"
+      }
+    ],
+    "flags": [
+      {
+        "value": "0x80404",
+        "service": "airplay",
+        "snapshot": "test004_pass1",
+        "source": "exports/test004_cross_service_identity/analysis.json#pass1"
+      },
+      {
+        "value": "0x80404",
+        "service": "airplay",
+        "snapshot": "test004_pass2",
+        "source": "exports/test004_cross_service_identity/analysis.json#pass2"
+      },
+      {
+        "value": "0x80404",
+        "service": "airplay",
+        "snapshot": "test003",
+        "source": "exports/test003_companion_inventory/L_airplay_Wohnzimmer_2_pass1.txt"
+      },
+      {
+        "value": "0x80404",
+        "service": "airplay",
+        "snapshot": "test001",
+        "source": "exports/ota_test001_baseline_20260712_155717/L_airplay_wz2.txt"
+      }
+    ],
+    "ft": [
+      {
+        "value": "0x4A7FCA00,0x3C356BD0",
+        "service": "raop",
+        "snapshot": "test004_pass1",
+        "source": "exports/test004_cross_service_identity/analysis.json#pass1"
+      },
+      {
+        "value": "0x4A7FCA00,0x3C356BD0",
+        "service": "raop",
+        "snapshot": "test004_pass2",
+        "source": "exports/test004_cross_service_identity/analysis.json#pass2"
+      }
+    ],
+    "gid": [
+      {
+        "value": "<UUID>+<UUID>",
+        "service": "airplay",
+        "snapshot": "test004_pass1",
+        "source": "exports/test004_cross_service_identity/analysis.json#pass1"
+      },
+      {
+        "value": "<UUID>+<UUID>",
+        "service": "airplay",
+        "snapshot": "test004_pass2",
+        "source": "exports/test004_cross_service_identity/analysis.json#pass2"
+      },
+      {
+        "value": "<UUID>+<UUID>",
+        "service": "airplay",
+        "snapshot": "test003",
+        "source": "exports/test003_companion_inventory/L_airplay_Wohnzimmer_2_pass1.txt"
+      },
+      {
+        "value": "<UUID>+<UUID>",
+        "service": "airplay",
+        "snapshot": "test001",
+        "source": "exports/ota_test001_baseline_20260712_155717/L_airplay_wz2.txt"
+      }
+    ],
+    "hostname": [
+      {
+        "value": "Wohnzimmer-2.local",
+        "service": "airplay",
+        "snapshot": "test004_pass1",
+        "source": "exports/test004_cross_service_identity/analysis.json#pass1"
+      },
+      {
+        "value": "Wohnzimmer-2.local",
+        "service": "companion",
+        "snapshot": "test004_pass1",
+        "source": "exports/test004_cross_service_identity/analysis.json#pass1"
+      },
+      {
+        "value": "Wohnzimmer-2.local",
+        "service": "hap",
+        "snapshot": "test004_pass1",
+        "source": "exports/test004_cross_service_identity/analysis.json#pass1"
+      },
+      {
+        "value": "Wohnzimmer-2.local",
+        "service": "raop",
+        "snapshot": "test004_pass1",
+        "source": "exports/test004_cross_service_identity/analysis.json#pass1"
+      },
+      {
+        "value": "Wohnzimmer-2.local",
+        "service": "airplay",
+        "snapshot": "test004_pass2",
+        "source": "exports/test004_cross_service_identity/analysis.json#pass2"
+      },
+      {
+        "value": "Wohnzimmer-2.local",
+        "service": "companion",
+        "snapshot": "test004_pass2",
+        "source": "exports/test004_cross_service_identity/analysis.json#pass2"
+      },
+      {
+        "value": "Wohnzimmer-2.local",
+        "service": "hap",
+        "snapshot": "test004_pass2",
+        "source": "exports/test004_cross_service_identity/analysis.json#pass2"
+      },
+      {
+        "value": "Wohnzimmer-2.local",
+        "service": "raop",
+        "snapshot": "test004_pass2",
+        "source": "exports/test004_cross_service_identity/analysis.json#pass2"
+      },
+      {
+        "value": "Wohnzimmer-2.local",
+        "service": "companion",
+        "snapshot": "test003",
+        "source": "exports/test003_companion_inventory/inventory.json"
+      },
+      {
+        "value": "Wohnzimmer-2.local",
+        "service": "airplay",
+        "snapshot": "test003",
+        "source": "exports/test003_companion_inventory/L_airplay_Wohnzimmer_2_pass1.txt"
+      },
+      {
+        "value": "Wohnzimmer-2.local",
+        "service": "companion",
+        "snapshot": "test001",
+        "source": "exports/ota_test001_baseline_20260712_155717/L_companion_wz2.txt"
+      },
+      {
+        "value": "Wohnzimmer-2.local",
+        "service": "airplay",
+        "snapshot": "test001",
+        "source": "exports/ota_test001_baseline_20260712_155717/L_airplay_wz2.txt"
+      }
+    ],
+    "id": [
+      {
+        "value": "<MAC_ADDRESS>",
+        "service": "hap",
+        "snapshot": "test004_pass1",
+        "source": "exports/test004_cross_service_identity/analysis.json#pass1"
+      },
+      {
+        "value": "<MAC_ADDRESS>",
+        "service": "hap",
+        "snapshot": "test004_pass2",
+        "source": "exports/test004_cross_service_identity/analysis.json#pass2"
+      }
+    ],
+    "instance_name": [
+      {
+        "value": "Wohnzimmer (2)",
+        "service": "airplay",
+        "snapshot": "test004_pass1",
+        "source": "exports/test004_cross_service_identity/analysis.json#pass1"
+      },
+      {
+        "value": "Wohnzimmer (2)",
+        "service": "companion",
+        "snapshot": "test004_pass1",
+        "source": "exports/test004_cross_service_identity/analysis.json#pass1"
+      },
+      {
+        "value": "HomePodSensor 138543",
+        "service": "hap",
+        "snapshot": "test004_pass1",
+        "source": "exports/test004_cross_service_identity/analysis.json#pass1"
+      },
+      {
+        "value": "E66BF76214D9@Wohnzimmer (2)",
+        "service": "raop",
+        "snapshot": "test004_pass1",
+        "source": "exports/test004_cross_service_identity/analysis.json#pass1"
+      },
+      {
+        "value": "Wohnzimmer (2)",
+        "service": "airplay",
+        "snapshot": "test004_pass2",
+        "source": "exports/test004_cross_service_identity/analysis.json#pass2"
+      },
+      {
+        "value": "Wohnzimmer (2)",
+        "service": "companion",
+        "snapshot": "test004_pass2",
+        "source": "exports/test004_cross_service_identity/analysis.json#pass2"
+      },
+      {
+        "value": "HomePodSensor 138543",
+        "service": "hap",
+        "snapshot": "test004_pass2",
+        "source": "exports/test004_cross_service_identity/analysis.json#pass2"
+      },
+      {
+        "value": "E66BF76214D9@Wohnzimmer (2)",
+        "service": "raop",
+        "snapshot": "test004_pass2",
+        "source": "exports/test004_cross_service_identity/analysis.json#pass2"
+      },
+      {
+        "value": "Wohnzimmer (2)",
+        "service": "companion",
+        "snapshot": "test003",
+        "source": "exports/test003_companion_inventory/inventory.json"
+      },
+      {
+        "value": "Wohnzimmer (2)",
+        "service": "airplay",
+        "snapshot": "test003",
+        "source": "exports/test003_companion_inventory/L_airplay_Wohnzimmer_2_pass1.txt"
+      },
+      {
+        "value": "Wohnzimmer (2)",
+        "service": "companion",
+        "snapshot": "test001",
+        "source": "exports/ota_test001_baseline_20260712_155717/L_companion_wz2.txt"
+      },
+      {
+        "value": "Wohnzimmer (2)",
+        "service": "airplay",
+        "snapshot": "test001",
+        "source": "exports/ota_test001_baseline_20260712_155717/L_airplay_wz2.txt"
+      }
+    ],
+    "ip": [
+      {
+        "value": "<PRIVATE_IP>",
+        "service": "airplay",
+        "snapshot": "test004_pass1",
+        "source": "exports/test004_cross_service_identity/analysis.json#pass1"
+      },
+      {
+        "value": "<PRIVATE_IP>",
+        "service": "companion",
+        "snapshot": "test004_pass1",
+        "source": "exports/test004_cross_service_identity/analysis.json#pass1"
+      },
+      {
+        "value": "<PRIVATE_IP>",
+        "service": "hap",
+        "snapshot": "test004_pass1",
+        "source": "exports/test004_cross_service_identity/analysis.json#pass1"
+      },
+      {
+        "value": "<PRIVATE_IP>",
+        "service": "raop",
+        "snapshot": "test004_pass1",
+        "source": "exports/test004_cross_service_identity/analysis.json#pass1"
+      },
+      {
+        "value": "<PRIVATE_IP>",
+        "service": "airplay",
+        "snapshot": "test004_pass2",
+        "source": "exports/test004_cross_service_identity/analysis.json#pass2"
+      },
+      {
+        "value": "<PRIVATE_IP>",
+        "service": "companion",
+        "snapshot": "test004_pass2",
+        "source": "exports/test004_cross_service_identity/analysis.json#pass2"
+      },
+      {
+        "value": "<PRIVATE_IP>",
+        "service": "hap",
+        "snapshot": "test004_pass2",
+        "source": "exports/test004_cross_service_identity/analysis.json#pass2"
+      },
+      {
+        "value": "<PRIVATE_IP>",
+        "service": "raop",
+        "snapshot": "test004_pass2",
+        "source": "exports/test004_cross_service_identity/analysis.json#pass2"
+      },
+      {
+        "value": "<PRIVATE_IP>",
+        "service": "companion",
+        "snapshot": "test003",
+        "source": "exports/test003_companion_inventory/inventory.json"
+      },
+      {
+        "value": "<PRIVATE_IP>",
+        "service": "airplay",
+        "snapshot": "test003",
+        "source": "exports/test003_companion_inventory/L_airplay_Wohnzimmer_2_pass1.txt"
+      },
+      {
+        "value": "<PRIVATE_IP>",
+        "service": "companion",
+        "snapshot": "test001",
+        "source": "exports/ota_test001_baseline_20260712_155717/L_companion_wz2.txt"
+      },
+      {
+        "value": "<PRIVATE_IP>",
+        "service": "airplay",
+        "snapshot": "test001",
+        "source": "exports/ota_test001_baseline_20260712_155717/L_airplay_wz2.txt"
+      }
+    ],
+    "md": [
+      {
+        "value": "HomePod",
+        "service": "hap",
+        "snapshot": "test004_pass1",
+        "source": "exports/test004_cross_service_identity/analysis.json#pass1"
+      },
+      {
+        "value": "0,1,2",
+        "service": "raop",
+        "snapshot": "test004_pass1",
+        "source": "exports/test004_cross_service_identity/analysis.json#pass1"
+      },
+      {
+        "value": "HomePod",
+        "service": "hap",
+        "snapshot": "test004_pass2",
+        "source": "exports/test004_cross_service_identity/analysis.json#pass2"
+      },
+      {
+        "value": "0,1,2",
+        "service": "raop",
+        "snapshot": "test004_pass2",
+        "source": "exports/test004_cross_service_identity/analysis.json#pass2"
+      }
+    ],
+    "model": [
+      {
+        "value": "AudioAccessory5,1",
+        "service": "airplay",
+        "snapshot": "test004_pass1",
+        "source": "exports/test004_cross_service_identity/analysis.json#pass1"
+      },
+      {
+        "value": "AudioAccessory5,1",
+        "service": "airplay",
+        "snapshot": "test004_pass2",
+        "source": "exports/test004_cross_service_identity/analysis.json#pass2"
+      },
+      {
+        "value": "AudioAccessory5,1",
+        "service": "airplay",
+        "snapshot": "test003",
+        "source": "exports/test003_companion_inventory/L_airplay_Wohnzimmer_2_pass1.txt"
+      },
+      {
+        "value": "AudioAccessory5,1",
+        "service": "airplay",
+        "snapshot": "test001",
+        "source": "exports/ota_test001_baseline_20260712_155717/L_airplay_wz2.txt"
+      }
+    ],
+    "osvers": [
+      {
+        "value": "26.5",
+        "service": "airplay",
+        "snapshot": "test004_pass1",
+        "source": "exports/test004_cross_service_identity/analysis.json#pass1"
+      },
+      {
+        "value": "26.5",
+        "service": "airplay",
+        "snapshot": "test004_pass2",
+        "source": "exports/test004_cross_service_identity/analysis.json#pass2"
+      },
+      {
+        "value": "26.5",
+        "service": "airplay",
+        "snapshot": "test003",
+        "source": "exports/test003_companion_inventory/L_airplay_Wohnzimmer_2_pass1.txt"
+      },
+      {
+        "value": "26.5",
+        "service": "airplay",
+        "snapshot": "test001",
+        "source": "exports/ota_test001_baseline_20260712_155717/L_airplay_wz2.txt"
+      }
+    ],
+    "ov": [
+      {
+        "value": "26.5",
+        "service": "raop",
+        "snapshot": "test004_pass1",
+        "source": "exports/test004_cross_service_identity/analysis.json#pass1"
+      },
+      {
+        "value": "26.5",
+        "service": "raop",
+        "snapshot": "test004_pass2",
+        "source": "exports/test004_cross_service_identity/analysis.json#pass2"
+      }
+    ],
+    "pi": [
+      {
+        "value": "<UUID>",
+        "service": "airplay",
+        "snapshot": "test004_pass1",
+        "source": "exports/test004_cross_service_identity/analysis.json#pass1"
+      },
+      {
+        "value": "<UUID>",
+        "service": "airplay",
+        "snapshot": "test004_pass2",
+        "source": "exports/test004_cross_service_identity/analysis.json#pass2"
+      },
+      {
+        "value": "<UUID>",
+        "service": "airplay",
+        "snapshot": "test003",
+        "source": "exports/test003_companion_inventory/L_airplay_Wohnzimmer_2_pass1.txt"
+      },
+      {
+        "value": "<UUID>",
+        "service": "airplay",
+        "snapshot": "test001",
+        "source": "exports/ota_test001_baseline_20260712_155717/L_airplay_wz2.txt"
+      }
+    ],
+    "pk": [
+      {
+        "value": "24d15c8c6ae6a7dcb1e47054041b5fb6d9cd2fdee87ab93fb92dd2b3ba98ac13",
+        "service": "airplay",
+        "snapshot": "test004_pass1",
+        "source": "exports/test004_cross_service_identity/analysis.json#pass1"
+      },
+      {
+        "value": "24d15c8c6ae6a7dcb1e47054041b5fb6d9cd2fdee87ab93fb92dd2b3ba98ac13",
+        "service": "raop",
+        "snapshot": "test004_pass1",
+        "source": "exports/test004_cross_service_identity/analysis.json#pass1"
+      },
+      {
+        "value": "24d15c8c6ae6a7dcb1e47054041b5fb6d9cd2fdee87ab93fb92dd2b3ba98ac13",
+        "service": "airplay",
+        "snapshot": "test004_pass2",
+        "source": "exports/test004_cross_service_identity/analysis.json#pass2"
+      },
+      {
+        "value": "24d15c8c6ae6a7dcb1e47054041b5fb6d9cd2fdee87ab93fb92dd2b3ba98ac13",
+        "service": "raop",
+        "snapshot": "test004_pass2",
+        "source": "exports/test004_cross_service_identity/analysis.json#pass2"
+      },
+      {
+        "value": "24d15c8c6ae6a7dcb1e47054041b5fb6d9cd2fdee87ab93fb92dd2b3ba98ac13",
+        "service": "airplay",
+        "snapshot": "test003",
+        "source": "exports/test003_companion_inventory/L_airplay_Wohnzimmer_2_pass1.txt"
+      },
+      {
+        "value": "24d15c8c6ae6a7dcb1e47054041b5fb6d9cd2fdee87ab93fb92dd2b3ba98ac13",
+        "service": "airplay",
+        "snapshot": "test001",
+        "source": "exports/ota_test001_baseline_20260712_155717/L_airplay_wz2.txt"
+      }
+    ],
+    "protovers": [
+      {
+        "value": "1.1",
+        "service": "airplay",
+        "snapshot": "test004_pass1",
+        "source": "exports/test004_cross_service_identity/analysis.json#pass1"
+      },
+      {
+        "value": "1.1",
+        "service": "airplay",
+        "snapshot": "test004_pass2",
+        "source": "exports/test004_cross_service_identity/analysis.json#pass2"
+      },
+      {
+        "value": "1.1",
+        "service": "airplay",
+        "snapshot": "test003",
+        "source": "exports/test003_companion_inventory/L_airplay_Wohnzimmer_2_pass1.txt"
+      },
+      {
+        "value": "1.1",
+        "service": "airplay",
+        "snapshot": "test001",
+        "source": "exports/ota_test001_baseline_20260712_155717/L_airplay_wz2.txt"
+      }
+    ],
+    "psi": [
+      {
+        "value": "<UUID>",
+        "service": "airplay",
+        "snapshot": "test004_pass1",
+        "source": "exports/test004_cross_service_identity/analysis.json#pass1"
+      },
+      {
+        "value": "<UUID>",
+        "service": "airplay",
+        "snapshot": "test004_pass2",
+        "source": "exports/test004_cross_service_identity/analysis.json#pass2"
+      },
+      {
+        "value": "<UUID>",
+        "service": "airplay",
+        "snapshot": "test003",
+        "source": "exports/test003_companion_inventory/L_airplay_Wohnzimmer_2_pass1.txt"
+      },
+      {
+        "value": "<UUID>",
+        "service": "airplay",
+        "snapshot": "test001",
+        "source": "exports/ota_test001_baseline_20260712_155717/L_airplay_wz2.txt"
+      }
+    ],
+    "pv": [
+      {
+        "value": "1.1",
+        "service": "hap",
+        "snapshot": "test004_pass1",
+        "source": "exports/test004_cross_service_identity/analysis.json#pass1"
+      },
+      {
+        "value": "1.1",
+        "service": "hap",
+        "snapshot": "test004_pass2",
+        "source": "exports/test004_cross_service_identity/analysis.json#pass2"
+      }
+    ],
+    "raop_instance_id": [
+      {
+        "value": "E66BF76214D9",
+        "service": "raop",
+        "snapshot": "test004_pass1",
+        "source": "exports/test004_cross_service_identity/analysis.json#pass1"
+      },
+      {
+        "value": "E66BF76214D9",
+        "service": "raop",
+        "snapshot": "test004_pass2",
+        "source": "exports/test004_cross_service_identity/analysis.json#pass2"
+      }
+    ],
+    "rpAD": [
+      {
+        "value": "d5999d40d219",
+        "service": "companion",
+        "snapshot": "test004_pass1",
+        "source": "exports/test004_cross_service_identity/analysis.json#pass1"
+      },
+      {
+        "value": "d5999d40d219",
+        "service": "companion",
+        "snapshot": "test004_pass2",
+        "source": "exports/test004_cross_service_identity/analysis.json#pass2"
+      },
+      {
+        "value": "d5999d40d219",
+        "service": "companion",
+        "snapshot": "test003",
+        "source": "exports/test003_companion_inventory/inventory.json"
+      },
+      {
+        "value": "b32dbc95174b",
+        "service": "companion",
+        "snapshot": "test001",
+        "source": "exports/ota_test001_baseline_20260712_155717/L_companion_wz2.txt"
+      }
+    ],
+    "rpBA": [
+      {
+        "value": "<MAC_ADDRESS>",
+        "service": "companion",
+        "snapshot": "test004_pass1",
+        "source": "exports/test004_cross_service_identity/analysis.json#pass1"
+      },
+      {
+        "value": "<MAC_ADDRESS>",
+        "service": "companion",
+        "snapshot": "test004_pass2",
+        "source": "exports/test004_cross_service_identity/analysis.json#pass2"
+      },
+      {
+        "value": "<MAC_ADDRESS>",
+        "service": "companion",
+        "snapshot": "test003",
+        "source": "exports/test003_companion_inventory/inventory.json"
+      },
+      {
+        "value": "<MAC_ADDRESS>",
+        "service": "companion",
+        "snapshot": "test001",
+        "source": "exports/ota_test001_baseline_20260712_155717/L_companion_wz2.txt"
+      }
+    ],
+    "rpFl": [
+      {
+        "value": "0x62792",
+        "service": "companion",
+        "snapshot": "test004_pass1",
+        "source": "exports/test004_cross_service_identity/analysis.json#pass1"
+      },
+      {
+        "value": "0x62792",
+        "service": "companion",
+        "snapshot": "test004_pass2",
+        "source": "exports/test004_cross_service_identity/analysis.json#pass2"
+      },
+      {
+        "value": "0x62792",
+        "service": "companion",
+        "snapshot": "test003",
+        "source": "exports/test003_companion_inventory/inventory.json"
+      },
+      {
+        "value": "0x62792",
+        "service": "companion",
+        "snapshot": "test001",
+        "source": "exports/ota_test001_baseline_20260712_155717/L_companion_wz2.txt"
+      }
+    ],
+    "rpHA": [
+      {
+        "value": "5d6d6b7ced41",
+        "service": "companion",
+        "snapshot": "test004_pass1",
+        "source": "exports/test004_cross_service_identity/analysis.json#pass1"
+      },
+      {
+        "value": "5d6d6b7ced41",
+        "service": "companion",
+        "snapshot": "test004_pass2",
+        "source": "exports/test004_cross_service_identity/analysis.json#pass2"
+      },
+      {
+        "value": "5d6d6b7ced41",
+        "service": "companion",
+        "snapshot": "test003",
+        "source": "exports/test003_companion_inventory/inventory.json"
+      },
+      {
+        "value": "7aee3281d43d",
+        "service": "companion",
+        "snapshot": "test001",
+        "source": "exports/ota_test001_baseline_20260712_155717/L_companion_wz2.txt"
+      }
+    ],
+    "rpHI": [
+      {
+        "value": "bf9740af4829",
+        "service": "companion",
+        "snapshot": "test004_pass1",
+        "source": "exports/test004_cross_service_identity/analysis.json#pass1"
+      },
+      {
+        "value": "bf9740af4829",
+        "service": "companion",
+        "snapshot": "test004_pass2",
+        "source": "exports/test004_cross_service_identity/analysis.json#pass2"
+      },
+      {
+        "value": "bf9740af4829",
+        "service": "companion",
+        "snapshot": "test003",
+        "source": "exports/test003_companion_inventory/inventory.json"
+      },
+      {
+        "value": "15bc28f4b3de",
+        "service": "companion",
+        "snapshot": "test001",
+        "source": "exports/ota_test001_baseline_20260712_155717/L_companion_wz2.txt"
+      }
+    ],
+    "rpHN": [
+      {
+        "value": "46fd14d221e1",
+        "service": "companion",
+        "snapshot": "test004_pass1",
+        "source": "exports/test004_cross_service_identity/analysis.json#pass1"
+      },
+      {
+        "value": "46fd14d221e1",
+        "service": "companion",
+        "snapshot": "test004_pass2",
+        "source": "exports/test004_cross_service_identity/analysis.json#pass2"
+      },
+      {
+        "value": "46fd14d221e1",
+        "service": "companion",
+        "snapshot": "test003",
+        "source": "exports/test003_companion_inventory/inventory.json"
+      },
+      {
+        "value": "2afd0511998d",
+        "service": "companion",
+        "snapshot": "test001",
+        "source": "exports/ota_test001_baseline_20260712_155717/L_companion_wz2.txt"
+      }
+    ],
+    "rpMac": [
+      {
+        "value": "2",
+        "service": "companion",
+        "snapshot": "test004_pass1",
+        "source": "exports/test004_cross_service_identity/analysis.json#pass1"
+      },
+      {
+        "value": "2",
+        "service": "companion",
+        "snapshot": "test004_pass2",
+        "source": "exports/test004_cross_service_identity/analysis.json#pass2"
+      },
+      {
+        "value": "2",
+        "service": "companion",
+        "snapshot": "test003",
+        "source": "exports/test003_companion_inventory/inventory.json"
+      },
+      {
+        "value": "2",
+        "service": "companion",
+        "snapshot": "test001",
+        "source": "exports/ota_test001_baseline_20260712_155717/L_companion_wz2.txt"
+      }
+    ],
+    "rpMd": [
+      {
+        "value": "AudioAccessory5,1",
+        "service": "companion",
+        "snapshot": "test004_pass1",
+        "source": "exports/test004_cross_service_identity/analysis.json#pass1"
+      },
+      {
+        "value": "AudioAccessory5,1",
+        "service": "companion",
+        "snapshot": "test004_pass2",
+        "source": "exports/test004_cross_service_identity/analysis.json#pass2"
+      },
+      {
+        "value": "AudioAccessory5,1",
+        "service": "companion",
+        "snapshot": "test003",
+        "source": "exports/test003_companion_inventory/inventory.json"
+      },
+      {
+        "value": "AudioAccessory5,1",
+        "service": "companion",
+        "snapshot": "test001",
+        "source": "exports/ota_test001_baseline_20260712_155717/L_companion_wz2.txt"
+      }
+    ],
+    "rpVr": [
+      {
+        "value": "715.2",
+        "service": "companion",
+        "snapshot": "test004_pass1",
+        "source": "exports/test004_cross_service_identity/analysis.json#pass1"
+      },
+      {
+        "value": "715.2",
+        "service": "companion",
+        "snapshot": "test004_pass2",
+        "source": "exports/test004_cross_service_identity/analysis.json#pass2"
+      },
+      {
+        "value": "715.2",
+        "service": "companion",
+        "snapshot": "test003",
+        "source": "exports/test003_companion_inventory/inventory.json"
+      },
+      {
+        "value": "715.2",
+        "service": "companion",
+        "snapshot": "test001",
+        "source": "exports/ota_test001_baseline_20260712_155717/L_companion_wz2.txt"
+      }
+    ],
+    "s#": [
+      {
+        "value": "7",
+        "service": "hap",
+        "snapshot": "test004_pass1",
+        "source": "exports/test004_cross_service_identity/analysis.json#pass1"
+      },
+      {
+        "value": "7",
+        "service": "hap",
+        "snapshot": "test004_pass2",
+        "source": "exports/test004_cross_service_identity/analysis.json#pass2"
+      }
+    ],
+    "server_banner": [
+      {
+        "value": "AirTunes/950.7.1",
+        "service": "probe",
+        "snapshot": "test005_probe",
+        "source": "exports/test005_pod_probe_response/"
+      }
+    ],
+    "sf": [
+      {
+        "value": "0",
+        "service": "hap",
+        "snapshot": "test004_pass1",
+        "source": "exports/test004_cross_service_identity/analysis.json#pass1"
+      },
+      {
+        "value": "0x80404",
+        "service": "raop",
+        "snapshot": "test004_pass1",
+        "source": "exports/test004_cross_service_identity/analysis.json#pass1"
+      },
+      {
+        "value": "0",
+        "service": "hap",
+        "snapshot": "test004_pass2",
+        "source": "exports/test004_cross_service_identity/analysis.json#pass2"
+      },
+      {
+        "value": "0x80404",
+        "service": "raop",
+        "snapshot": "test004_pass2",
+        "source": "exports/test004_cross_service_identity/analysis.json#pass2"
+      }
+    ],
+    "sh": [
+      {
+        "value": "apeO7Q==",
+        "service": "hap",
+        "snapshot": "test004_pass1",
+        "source": "exports/test004_cross_service_identity/analysis.json#pass1"
+      },
+      {
+        "value": "apeO7Q==",
+        "service": "hap",
+        "snapshot": "test004_pass2",
+        "source": "exports/test004_cross_service_identity/analysis.json#pass2"
+      }
+    ],
+    "srcvers": [
+      {
+        "value": "950.7.1",
+        "service": "airplay",
+        "snapshot": "test004_pass1",
+        "source": "exports/test004_cross_service_identity/analysis.json#pass1"
+      },
+      {
+        "value": "950.7.1",
+        "service": "airplay",
+        "snapshot": "test004_pass2",
+        "source": "exports/test004_cross_service_identity/analysis.json#pass2"
+      },
+      {
+        "value": "950.7.1",
+        "service": "airplay",
+        "snapshot": "test003",
+        "source": "exports/test003_companion_inventory/L_airplay_Wohnzimmer_2_pass1.txt"
+      },
+      {
+        "value": "950.7.1",
+        "service": "airplay",
+        "snapshot": "test001",
+        "source": "exports/ota_test001_baseline_20260712_155717/L_airplay_wz2.txt"
+      }
+    ],
+    "vs": [
+      {
+        "value": "950.7.1",
+        "service": "raop",
+        "snapshot": "test004_pass1",
+        "source": "exports/test004_cross_service_identity/analysis.json#pass1"
+      },
+      {
+        "value": "950.7.1",
+        "service": "raop",
+        "snapshot": "test004_pass2",
+        "source": "exports/test004_cross_service_identity/analysis.json#pass2"
+      }
+    ],
+    "vv": [
+      {
+        "value": "1",
+        "service": "airplay",
+        "snapshot": "test004_pass1",
+        "source": "exports/test004_cross_service_identity/analysis.json#pass1"
+      },
+      {
+        "value": "1",
+        "service": "raop",
+        "snapshot": "test004_pass1",
+        "source": "exports/test004_cross_service_identity/analysis.json#pass1"
+      },
+      {
+        "value": "1",
+        "service": "airplay",
+        "snapshot": "test004_pass2",
+        "source": "exports/test004_cross_service_identity/analysis.json#pass2"
+      },
+      {
+        "value": "1",
+        "service": "raop",
+        "snapshot": "test004_pass2",
+        "source": "exports/test004_cross_service_identity/analysis.json#pass2"
+      },
+      {
+        "value": "1",
+        "service": "airplay",
+        "snapshot": "test003",
+        "source": "exports/test003_companion_inventory/L_airplay_Wohnzimmer_2_pass1.txt"
+      },
+      {
+        "value": "1",
+        "service": "airplay",
+        "snapshot": "test001",
+        "source": "exports/ota_test001_baseline_20260712_155717/L_airplay_wz2.txt"
+      }
+    ]
+  }
+}

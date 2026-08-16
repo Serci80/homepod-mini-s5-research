@@ -1,0 +1,5 @@
+struct_name,size_bytes,field_offset,field_width,field_type_inferred,known_value_example,meaning_status,evidence
+AppleUVDMTransportParameters,4,0,2,uint16_t,0x40,STARKE INFERENZ max message/payload related,AppleUVDMAceInterface::getTransportParameters stores 0x40 at +0; string mentions message length max via getTransportParameters
+AppleUVDMTransportParameters,4,2,1,uint8_t,0x10,UNBEKANNT,AceInterface writes 0x10 at +2
+AppleUVDMTransportParameters,4,3,1,uint8_t,0x14,UNBEKANNT,AceInterface writes 0x14 at +3
+AppleUVDMTransportParameters,4,,,entire struct,,BELEGT size 4 from dispatch checkStructureOutputSize + Lib initial outSize + Ace writes exactly 4 bytes,dispatchArray[6]; UVDM_LIB getTransportParameters; AceInterface@0xfffffe000a84eff4

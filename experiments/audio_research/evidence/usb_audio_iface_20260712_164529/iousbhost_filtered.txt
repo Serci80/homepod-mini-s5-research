@@ -1,0 +1,68 @@
+1:+-o HomePod@00100000  <class IOUSBHostDevice, id 0x100001724, registered, matched, active, busy 0 (280 ms), retain 53>
+15:  |   "kUSBProductString" = "HomePod"
+17:  |   "USB Product Name" = "HomePod"
+22:  |   "idProduct" = 4784
+43:  |     "idProductArray" = (4752,4768,4784)
+54:  +-o Apple USB Multiplexor@0  <class IOUSBHostInterface, id 0x10000172e, registered, matched, active, busy 0 (22 ms), retain 11>
+60:  | |   "idProduct" = 4784
+62:  | |   "USB Product Name" = "HomePod"
+64:  | |   "bInterfaceClass" = 255
+69:  | |   "kUSBString" = "Apple USB Multiplexor"
+88:  +-o NCM Control@1  <class IOUSBHostInterface, id 0x10000172f, registered, matched, active, busy 0 (72 ms), retain 10>
+94:  | |   "idProduct" = 4784
+96:  | |   "USB Product Name" = "HomePod"
+98:  | |   "bInterfaceClass" = 2
+101:  | |   "UsbExclusiveOwner" = "AppleUSBNCMControl"
+103:  | |   "kUSBString" = "NCM Control"
+113:  | +-o AppleUSBNCMControl  <class AppleUSBNCMControl, id 0x100001733, registered, matched, active, busy 0 (1 ms), retain 7>
+116:  |       "CFBundleIdentifier" = "com.apple.driver.usb.cdc.ncm"
+118:  |       "IOClass" = "AppleUSBNCMControl"
+119:  |       "IOPersonalityPublisher" = "com.apple.driver.usb.cdc.ncm"
+120:  |       "bInterfaceClass" = 2
+121:  |       "CFBundleIdentifierKernel" = "com.apple.driver.usb.cdc.ncm"
+128:  +-o NCM Data@2  <class IOUSBHostInterface, id 0x100001730, registered, matched, active, busy 0 (236 ms), retain 11>
+134:  | |   "idProduct" = 4784
+136:  | |   "USB Product Name" = "HomePod"
+138:  | |   "Product Name" = "HomePod"
+139:  | |   "bInterfaceClass" = 10
+142:  | |   "UsbExclusiveOwner" = "AppleUSBNCMData"
+144:  | |   "kUSBString" = "NCM Data"
+154:  | +-o AppleUSBNCMData  <class AppleUSBNCMData, id 0x100001736, registered, matched, active, busy 0 (10 ms), retain 11>
+158:  |   |   "AppleNCMEnvironment" = 0
+162:  |   |   "AppleNCMVersion" = 6480
+170:  |   |   "IOPersonalityPublisher" = "com.apple.driver.usb.cdc.ncm"
+176:  |   |   "idProduct" = 4784
+180:  |   |   "CFBundleIdentifier" = "com.apple.driver.usb.cdc.ncm"
+186:  |   |   "IOVendor" = "USB NCM"
+188:  |   |   "IOClass" = "AppleUSBNCMData"
+189:  |   |   "CFBundleIdentifierKernel" = "com.apple.driver.usb.cdc.ncm"
+198:  |   |   "bInterfaceClass" = 10
+245:  +-o NCM Control@3  <class IOUSBHostInterface, id 0x100001731, registered, matched, active, busy 0 (27 ms), retain 9>
+251:  | |   "idProduct" = 4784
+253:  | |   "USB Product Name" = "HomePod"
+255:  | |   "bInterfaceClass" = 2
+258:  | |   "UsbExclusiveOwner" = "AppleUSBNCMControl"
+260:  | |   "kUSBString" = "NCM Control"
+270:  | +-o AppleUSBNCMControl  <class AppleUSBNCMControl, id 0x100001734, registered, matched, active, busy 0 (0 ms), retain 6>
+273:  |       "CFBundleIdentifier" = "com.apple.driver.usb.cdc.ncm"
+275:  |       "IOClass" = "AppleUSBNCMControl"
+276:  |       "IOPersonalityPublisher" = "com.apple.driver.usb.cdc.ncm"
+277:  |       "bInterfaceClass" = 2
+278:  |       "CFBundleIdentifierKernel" = "com.apple.driver.usb.cdc.ncm"
+285:  +-o NCM Data@4  <class IOUSBHostInterface, id 0x100001732, registered, matched, active, busy 0 (244 ms), retain 11>
+291:    |   "idProduct" = 4784
+293:    |   "USB Product Name" = "HomePod"
+295:    |   "Product Name" = "HomePod"
+296:    |   "bInterfaceClass" = 10
+299:    |   "UsbExclusiveOwner" = "AppleUSBNCMData"
+301:    |   "kUSBString" = "NCM Data"
+311:    +-o AppleUSBNCMData  <class AppleUSBNCMData, id 0x100001735, registered, matched, active, busy 0 (18 ms), retain 11>
+316:      |   "AppleNCMEnvironment" = 0
+320:      |   "AppleNCMVersion" = 6480
+329:      |   "IOPersonalityPublisher" = "com.apple.driver.usb.cdc.ncm"
+335:      |   "idProduct" = 4784
+339:      |   "CFBundleIdentifier" = "com.apple.driver.usb.cdc.ncm"
+341:      |   "IOVendor" = "USB NCM"
+347:      |   "IOClass" = "AppleUSBNCMData"
+348:      |   "CFBundleIdentifierKernel" = "com.apple.driver.usb.cdc.ncm"
+357:      |   "bInterfaceClass" = 10

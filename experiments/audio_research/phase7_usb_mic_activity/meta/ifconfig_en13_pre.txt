@@ -1,0 +1,8 @@
+en13: flags=8863<UP,BROADCAST,SMART,RUNNING,SIMPLEX,MULTICAST> mtu 1500
+	options=404<VLAN_MTU,CHANNEL_IO>
+	ether <MAC_ADDRESS>
+	inet6 fe80::18a2:1e80:774f:2d6e%en13 prefixlen 64 secured scopeid 0x15 
+	inet 169.254.8.89 netmask 0xffff0000 broadcast 169.254.255.255
+	nd6 options=201<PERFORMNUD,DAD>
+	media: autoselect (100baseTX <full-duplex>)
+	status: active

@@ -1,0 +1,12 @@
+{
+  "dryRun" : true,
+  "errorKind" : "dry_run",
+  "irecoveryModeDFU" : false,
+  "logDirectory" : "\/Users\/<USER>\/Desktop\/HomePod_DFU_Logs\/20260806_202136",
+  "macModel" : "Mac16,12",
+  "macOSVersion" : "26.2 (25C56)",
+  "overallSuccess" : false,
+  "plannedCommand" : "\/Users\/<USER>\/Desktop\/macvdmtool\/macvdmtool dfu",
+  "timestamp" : "2026-08-06T18:21:36Z",
+  "vdmAck" : false
+}

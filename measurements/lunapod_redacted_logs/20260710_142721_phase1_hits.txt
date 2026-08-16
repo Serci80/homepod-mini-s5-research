@@ -1,0 +1,10 @@
+==== SERVICE: com.apple.mobile.lockdown.remote.untrusted ====
+HIT: /System/Library/PrivateFrameworks/MobileDevice.framework/Versions/A/MobileDevice
+
+==== SERVICE: com.apple.mobile.insecure_notification_proxy.remote ====
+
+==== SERVICE: com.apple.internal.dt.coredevice.untrusted.tunnelservice ====
+HIT: /System/Library/PrivateFrameworks/RemotePairingDevice.framework/Versions/A/RemotePairingDevice
+
+==== SERVICE: com.apple.osanalytics.logTransfer ====
+

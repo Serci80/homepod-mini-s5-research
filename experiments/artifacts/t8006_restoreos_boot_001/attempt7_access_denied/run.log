@@ -1,0 +1,92 @@
+/Users/<USER>/Desktop/HomePod_Recovery_Research/.venv_mobile/lib/python3.9/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+2026-08-07 18:29:51,199 INFO connected device: <Device ecid: async hardware_model: async image4-support: async>
+2026-08-07 18:29:51,199 INFO TSS1 iBEC NONC=<REDACTED_NONCE>
+2026-08-07 18:29:51,199 INFO Sending TSS request...
+2026-08-07 18:29:51,679 INFO response successfully received
+2026-08-07 18:29:51,680 INFO Sending TSS request...
+2026-08-07 18:29:52,055 INFO response successfully received
+2026-08-07 18:29:52,059 INFO Personalizing IMG4 component iBEC...
+  0%|          | 0/35 [00:00<?, ?it/s]100%|██████████| 35/35 [00:00<00:00, 1137.17it/s]
+2026-08-07 18:29:56,389 INFO iBEC ok NONC=<REDACTED_NONCE> changed=True
+2026-08-07 18:29:56,389 INFO Sending TSS request...
+2026-08-07 18:29:56,782 INFO response successfully received
+2026-08-07 18:29:56,783 INFO Sending TSS request...
+2026-08-07 18:29:57,127 INFO response successfully received
+2026-08-07 18:29:57,142 INFO Personalizing IMG4 component ACIBT...
+2026-08-07 18:29:57,157 INFO UPLOAD ACIBT (2071315)
+  0%|          | 0/64 [00:00<?, ?it/s]100%|██████████| 64/64 [00:00<00:00, 1079.04it/s]
+2026-08-07 18:29:57,218 INFO CMD firmware
+2026-08-07 18:29:57,220 WARNING CMD firmware: [Errno 32] Pipe error
+2026-08-07 18:29:57,225 INFO Personalizing IMG4 component ACIWIFI...
+2026-08-07 18:29:57,236 INFO UPLOAD ACIWIFI (2465475)
+  0%|          | 0/76 [00:00<?, ?it/s]100%|██████████| 76/76 [00:00<00:00, 1093.16it/s]
+2026-08-07 18:29:57,306 INFO CMD firmware
+2026-08-07 18:29:57,309 WARNING CMD firmware: [Errno 32] Pipe error
+2026-08-07 18:29:57,311 INFO Personalizing IMG4 component ANE...
+2026-08-07 18:29:57,322 INFO UPLOAD ANE (1759639)
+  0%|          | 0/54 [00:00<?, ?it/s]100%|██████████| 54/54 [00:00<00:00, 1091.46it/s]
+2026-08-07 18:29:57,372 INFO CMD firmware
+2026-08-07 18:29:57,375 WARNING CMD firmware: [Errno 32] Pipe error
+2026-08-07 18:29:57,377 INFO Personalizing IMG4 component AOP...
+2026-08-07 18:29:57,388 INFO UPLOAD AOP (1079703)
+  0%|          | 0/33 [00:00<?, ?it/s]100%|██████████| 33/33 [00:00<00:00, 1086.17it/s]
+2026-08-07 18:29:57,418 INFO CMD firmware
+2026-08-07 18:29:57,421 WARNING CMD firmware: [Errno 32] Pipe error
+2026-08-07 18:29:57,422 INFO Personalizing IMG4 component GFX...
+2026-08-07 18:29:57,432 INFO UPLOAD GFX (1158799)
+  0%|          | 0/36 [00:00<?, ?it/s]100%|██████████| 36/36 [00:00<00:00, 1108.27it/s]
+2026-08-07 18:29:57,465 INFO CMD firmware
+2026-08-07 18:29:57,467 WARNING CMD firmware: [Errno 32] Pipe error
+2026-08-07 18:29:57,468 INFO Personalizing IMG4 component RestoreRTP...
+2026-08-07 18:29:57,478 INFO UPLOAD RestoreRTP (901357)
+  0%|          | 0/28 [00:00<?, ?it/s]100%|██████████| 28/28 [00:00<00:00, 1101.89it/s]
+2026-08-07 18:29:57,504 INFO CMD firmware
+2026-08-07 18:29:57,506 WARNING CMD firmware: [Errno 32] Pipe error
+2026-08-07 18:29:57,506 INFO Personalizing IMG4 component RestoreTrustCache...
+2026-08-07 18:29:57,514 INFO UPLOAD RestoreTrustCache (13084)
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 2309.64it/s]
+2026-08-07 18:29:57,515 INFO CMD firmware
+2026-08-07 18:29:57,517 WARNING CMD firmware: [Errno 32] Pipe error
+2026-08-07 18:29:57,518 INFO Personalizing IMG4 component SIO...
+2026-08-07 18:29:57,527 INFO UPLOAD SIO (1159371)
+  0%|          | 0/36 [00:00<?, ?it/s]100%|██████████| 36/36 [00:00<00:00, 1107.42it/s]
+2026-08-07 18:29:57,560 INFO CMD firmware
+2026-08-07 18:29:57,562 WARNING CMD firmware: [Errno 32] Pipe error
+2026-08-07 18:29:57,659 INFO Personalizing IMG4 component RestoreRamDisk...
+2026-08-07 18:29:57,765 INFO UPLOAD RestoreRamDisk (121641370)
+  0%|          | 0/3713 [00:00<?, ?it/s]  3%|▎         | 108/3713 [00:00<00:03, 1071.75it/s]  6%|▌         | 216/3713 [00:00<00:03, 1074.70it/s]  9%|▉         | 326/3713 [00:00<00:03, 1084.66it/s] 12%|█▏        | 435/3713 [00:00<00:03, 1072.52it/s] 15%|█▍        | 543/3713 [00:00<00:02, 1066.73it/s] 18%|█▊        | 650/3713 [00:00<00:02, 1061.14it/s] 20%|██        | 758/3713 [00:00<00:02, 1064.47it/s] 23%|██▎       | 865/3713 [00:00<00:02, 1061.71it/s] 26%|██▌       | 972/3713 [00:00<00:02, 1057.87it/s] 29%|██▉       | 1079/3713 [00:01<00:02, 1059.68it/s] 32%|███▏      | 1185/3713 [00:01<00:02, 1056.55it/s] 35%|███▍      | 1291/3713 [00:01<00:02, 1055.57it/s] 38%|███▊      | 1398/3713 [00:01<00:02, 1057.06it/s] 41%|████      | 1504/3713 [00:01<00:02, 1054.66it/s] 43%|████▎     | 1611/3713 [00:01<00:01, 1057.32it/s] 46%|████▌     | 1717/3713 [00:01<00:01, 1056.09it/s] 49%|████▉     | 1824/3713 [00:01<00:01, 1058.68it/s] 52%|█████▏    | 1930/3713 [00:01<00:01, 1058.65it/s] 55%|█████▍    | 2036/3713 [00:01<00:01, 1056.29it/s] 58%|█████▊    | 2142/3713 [00:02<00:01, 1051.42it/s] 61%|██████    | 2248/3713 [00:02<00:01, 1050.71it/s] 63%|██████▎   | 2355/3713 [00:02<00:01, 1055.52it/s] 66%|██████▋   | 2461/3713 [00:02<00:01, 1049.23it/s] 69%|██████▉   | 2566/3713 [00:02<00:01, 1031.87it/s] 72%|███████▏  | 2671/3713 [00:02<00:01, 1035.60it/s] 75%|███████▍  | 2779/3713 [00:02<00:00, 1046.85it/s] 78%|███████▊  | 2886/3713 [00:02<00:00, 1053.17it/s] 81%|████████  | 2993/3713 [00:02<00:00, 1057.98it/s] 83%|████████▎ | 3099/3713 [00:02<00:00, 1056.92it/s] 86%|████████▋ | 3206/3713 [00:03<00:00, 1058.51it/s] 89%|████████▉ | 3312/3713 [00:03<00:00, 1056.03it/s] 92%|█████████▏| 3420/3713 [00:03<00:00, 1062.36it/s] 95%|█████████▍| 3527/3713 [00:03<00:00, 1061.98it/s] 98%|█████████▊| 3634/3713 [00:03<00:00, 1063.96it/s]100%|██████████| 3713/3713 [00:03<00:00, 1057.97it/s]
+2026-08-07 18:30:01,276 INFO CMD ramdisk
+2026-08-07 18:30:01,278 WARNING CMD ramdisk: [Errno 32] Pipe error
+2026-08-07 18:30:09,279 INFO DeviceTree attempt 1/5
+2026-08-07 18:30:09,282 INFO Personalizing IMG4 component RestoreDeviceTree...
+2026-08-07 18:30:09,298 INFO UPLOAD RestoreDeviceTree (28406)
+  0%|          | 0/1 [00:00<?, ?it/s]  0%|          | 0/1 [00:00<?, ?it/s]
+Traceback (most recent call last):
+  File "/Users/<USER>/Desktop/HomePod_Recovery_Research/tools/t8006_restoreos_boot_001_attempt7.py", line 316, in <module>
+    sys.exit(asyncio.run(amain()))
+  File "/Applications/Xcode.app/Contents/Developer/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/asyncio/runners.py", line 44, in run
+    return loop.run_until_complete(main)
+  File "/Applications/Xcode.app/Contents/Developer/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/asyncio/base_events.py", line 642, in run_until_complete
+    return future.result()
+  File "/Users/<USER>/Desktop/HomePod_Recovery_Research/tools/t8006_restoreos_boot_001_attempt7.py", line 192, in amain
+    meta = await send("RestoreDeviceTree", "devicetree", cmd_timeout=30000)
+  File "/Users/<USER>/Desktop/HomePod_Recovery_Research/tools/t8006_restoreos_boot_001_attempt7.py", line 158, in send
+    recovery.device.irecv.send_buffer(data)
+  File "/Users/<USER>/Desktop/HomePod_Recovery_Research/.venv_mobile/lib/python3.9/site-packages/pymobiledevice3/irecv.py", line 167, in send_buffer
+    n = self._device.write(0x04, chunk, timeout=USB_TIMEOUT)
+  File "/Users/<USER>/Desktop/HomePod_Recovery_Research/.venv_mobile/lib/python3.9/site-packages/usb/core.py", line 1000, in write
+    intf, ep = self._ctx.setup_request(self, endpoint)
+  File "/Users/<USER>/Desktop/HomePod_Recovery_Research/.venv_mobile/lib/python3.9/site-packages/usb/core.py", line 113, in wrapper
+    return f(self, *args, **kwargs)
+  File "/Users/<USER>/Desktop/HomePod_Recovery_Research/.venv_mobile/lib/python3.9/site-packages/usb/core.py", line 234, in setup_request
+    self.managed_claim_interface(device, intf)
+  File "/Users/<USER>/Desktop/HomePod_Recovery_Research/.venv_mobile/lib/python3.9/site-packages/usb/core.py", line 113, in wrapper
+    return f(self, *args, **kwargs)
+  File "/Users/<USER>/Desktop/HomePod_Recovery_Research/.venv_mobile/lib/python3.9/site-packages/usb/core.py", line 180, in managed_claim_interface
+    self.backend.claim_interface(self.handle, i)
+  File "/Users/<USER>/Desktop/HomePod_Recovery_Research/.venv_mobile/lib/python3.9/site-packages/usb/backend/libusb1.py", line 833, in claim_interface
+    _check(self.lib.libusb_claim_interface(dev_handle.handle, intf))
+  File "/Users/<USER>/Desktop/HomePod_Recovery_Research/.venv_mobile/lib/python3.9/site-packages/usb/backend/libusb1.py", line 604, in _check
+    raise USBError(_strerror(ret), ret, _libusb_errno[ret])
+usb.core.USBError: [Errno 13] Access denied (insufficient permissions)

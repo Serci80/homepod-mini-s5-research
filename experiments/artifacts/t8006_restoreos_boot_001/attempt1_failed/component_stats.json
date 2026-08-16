@@ -1,0 +1,427 @@
+[
+  {
+    "name": "ACIBT",
+    "len": 2071315,
+    "sha256": "dd1f12cf6bccbe4559e52334669160401aa5840ef4516eab1b14ab5a29dee8c0",
+    "personalize_s": 0.026776750000000016,
+    "command": "firmware",
+    "path": "Firmware/ACIBTFirmware/BT_FW_m9.im4p",
+    "send": {
+      "label": "ACIBT",
+      "payload_len": 2071315,
+      "sha256": "dd1f12cf6bccbe4559e52334669160401aa5840ef4516eab1b14ab5a29dee8c0",
+      "packet_size": 32768,
+      "num_packets": 64,
+      "first_chunk_utc": "2026-08-07T15:56:38.388686Z",
+      "end_utc": "2026-08-07T15:56:38.446291Z",
+      "first_chunk_mono": 1.222515416,
+      "end_mono": 1.280062416,
+      "upload_duration_s": 0.057547000000000015,
+      "chunks_sample": [
+        {
+          "index": 0,
+          "offset": 0,
+          "len": 32768
+        },
+        {
+          "index": 32,
+          "offset": 1048576,
+          "len": 32768
+        },
+        {
+          "index": 63,
+          "offset": 2064384,
+          "len": 6931
+        }
+      ]
+    }
+  },
+  {
+    "name": "ACIWIFI",
+    "len": 2465475,
+    "sha256": "975e425fc26ffe842fbf72718d2058b7f9c3595c2a71ad19326498bb8db53b4c",
+    "personalize_s": 0.015703416999999886,
+    "command": "firmware",
+    "path": "Firmware/aciwififirmware/wifi_armv7r_m9_rtkit_image.im4p",
+    "send": {
+      "label": "ACIWIFI",
+      "payload_len": 2465475,
+      "sha256": "975e425fc26ffe842fbf72718d2058b7f9c3595c2a71ad19326498bb8db53b4c",
+      "packet_size": 32768,
+      "num_packets": 76,
+      "first_chunk_utc": "2026-08-07T15:56:38.520273Z",
+      "end_utc": "2026-08-07T15:56:38.589462Z",
+      "first_chunk_mono": 1.354032458,
+      "end_mono": 1.423234166,
+      "upload_duration_s": 0.06920170800000003,
+      "chunks_sample": [
+        {
+          "index": 0,
+          "offset": 0,
+          "len": 32768
+        },
+        {
+          "index": 38,
+          "offset": 1245184,
+          "len": 32768
+        },
+        {
+          "index": 75,
+          "offset": 2457600,
+          "len": 7875
+        }
+      ]
+    }
+  },
+  {
+    "name": "ANE",
+    "len": 1759639,
+    "sha256": "d864d2667c59309b266bec31200a22fb7cb255eaeaa642d172bf290f01680673",
+    "personalize_s": 0.016706957999999883,
+    "command": "firmware",
+    "path": "Firmware/ane/h11_ane_fw_mercury.im4p",
+    "send": {
+      "label": "ANE",
+      "payload_len": 1759639,
+      "sha256": "d864d2667c59309b266bec31200a22fb7cb255eaeaa642d172bf290f01680673",
+      "packet_size": 32768,
+      "num_packets": 54,
+      "first_chunk_utc": "2026-08-07T15:56:38.671502Z",
+      "end_utc": "2026-08-07T15:56:38.720674Z",
+      "first_chunk_mono": 1.505260083,
+      "end_mono": 1.554450458,
+      "upload_duration_s": 0.04919037500000001,
+      "chunks_sample": [
+        {
+          "index": 0,
+          "offset": 0,
+          "len": 32768
+        },
+        {
+          "index": 27,
+          "offset": 884736,
+          "len": 32768
+        },
+        {
+          "index": 53,
+          "offset": 1736704,
+          "len": 22935
+        }
+      ]
+    }
+  },
+  {
+    "name": "AOP",
+    "len": 1079703,
+    "sha256": "55a75921b6f1f95803bc2269e657d7b0f29aa46a43d1df4f829cb8034d397916",
+    "personalize_s": 0.016031874999999918,
+    "command": "firmware",
+    "path": "Firmware/AOP/aopfw-b520aop.RELEASE.im4p",
+    "send": {
+      "label": "AOP",
+      "payload_len": 1079703,
+      "sha256": "55a75921b6f1f95803bc2269e657d7b0f29aa46a43d1df4f829cb8034d397916",
+      "packet_size": 32768,
+      "num_packets": 33,
+      "first_chunk_utc": "2026-08-07T15:56:38.787702Z",
+      "end_utc": "2026-08-07T15:56:38.818217Z",
+      "first_chunk_mono": 1.621458416,
+      "end_mono": 1.651995458,
+      "upload_duration_s": 0.03053704199999996,
+      "chunks_sample": [
+        {
+          "index": 0,
+          "offset": 0,
+          "len": 32768
+        },
+        {
+          "index": 16,
+          "offset": 524288,
+          "len": 32768
+        },
+        {
+          "index": 32,
+          "offset": 1048576,
+          "len": 31127
+        }
+      ]
+    }
+  },
+  {
+    "name": "GFX",
+    "len": 1158799,
+    "sha256": "fbccd4ac23dce449f963d2a08140dee7618ef9c6de71cca94d01e6d7aef993b7",
+    "personalize_s": 0.013332250000000156,
+    "command": "firmware",
+    "path": "Firmware/agx/armfw_g11m.im4p",
+    "send": {
+      "label": "GFX",
+      "payload_len": 1158799,
+      "sha256": "fbccd4ac23dce449f963d2a08140dee7618ef9c6de71cca94d01e6d7aef993b7",
+      "packet_size": 32768,
+      "num_packets": 36,
+      "first_chunk_utc": "2026-08-07T15:56:38.869998Z",
+      "end_utc": "2026-08-07T15:56:38.902452Z",
+      "first_chunk_mono": 1.703755333,
+      "end_mono": 1.73623875,
+      "upload_duration_s": 0.032483417000000125,
+      "chunks_sample": [
+        {
+          "index": 0,
+          "offset": 0,
+          "len": 32768
+        },
+        {
+          "index": 18,
+          "offset": 589824,
+          "len": 32768
+        },
+        {
+          "index": 35,
+          "offset": 1146880,
+          "len": 11919
+        }
+      ]
+    }
+  },
+  {
+    "name": "RestoreRTP",
+    "len": 901357,
+    "sha256": "411e9bf0040897d4e7e0e1e2b2c9e88830e92e9fe67283c039dfb1dc89d8c9a3",
+    "personalize_s": 0.013817957999999964,
+    "command": "firmware",
+    "path": "Firmware/rtpfw.im4p",
+    "send": {
+      "label": "RestoreRTP",
+      "payload_len": 901357,
+      "sha256": "411e9bf0040897d4e7e0e1e2b2c9e88830e92e9fe67283c039dfb1dc89d8c9a3",
+      "packet_size": 32768,
+      "num_packets": 28,
+      "first_chunk_utc": "2026-08-07T15:56:38.955895Z",
+      "end_utc": "2026-08-07T15:56:38.981316Z",
+      "first_chunk_mono": 1.789653291,
+      "end_mono": 1.815083583,
+      "upload_duration_s": 0.02543029200000002,
+      "chunks_sample": [
+        {
+          "index": 0,
+          "offset": 0,
+          "len": 32768
+        },
+        {
+          "index": 14,
+          "offset": 458752,
+          "len": 32768
+        },
+        {
+          "index": 27,
+          "offset": 884736,
+          "len": 16621
+        }
+      ]
+    }
+  },
+  {
+    "name": "RestoreTrustCache",
+    "len": 13084,
+    "sha256": "2adb0430ae21611fcf2d2b3b4405589451adc68b666b076a544741b886b8e3f2",
+    "personalize_s": 0.011742083999999986,
+    "command": "firmware",
+    "path": "Firmware/094-97887-085.dmg.trustcache",
+    "send": {
+      "label": "RestoreTrustCache",
+      "payload_len": 13084,
+      "sha256": "2adb0430ae21611fcf2d2b3b4405589451adc68b666b076a544741b886b8e3f2",
+      "packet_size": 32768,
+      "num_packets": 1,
+      "first_chunk_utc": "2026-08-07T15:56:39.026283Z",
+      "end_utc": "2026-08-07T15:56:39.026768Z",
+      "first_chunk_mono": 1.860039625,
+      "end_mono": 1.860524666,
+      "upload_duration_s": 0.0004850410000001304,
+      "chunks_sample": [
+        {
+          "index": 0,
+          "offset": 0,
+          "len": 13084
+        }
+      ]
+    }
+  },
+  {
+    "name": "SIO",
+    "len": 1159371,
+    "sha256": "f855ccdad817597306962f9d414b208184b3056590e32f1a15db132133216718",
+    "personalize_s": 0.011326249999999982,
+    "command": "firmware",
+    "path": "Firmware/SmartIOFirmware_ASCv2.im4p",
+    "send": {
+      "label": "SIO",
+      "payload_len": 1159371,
+      "sha256": "f855ccdad817597306962f9d414b208184b3056590e32f1a15db132133216718",
+      "packet_size": 32768,
+      "num_packets": 36,
+      "first_chunk_utc": "2026-08-07T15:56:39.055880Z",
+      "end_utc": "2026-08-07T15:56:39.088158Z",
+      "first_chunk_mono": 1.889636041,
+      "end_mono": 1.921930208,
+      "upload_duration_s": 0.032294167000000096,
+      "chunks_sample": [
+        {
+          "index": 0,
+          "offset": 0,
+          "len": 32768
+        },
+        {
+          "index": 18,
+          "offset": 589824,
+          "len": 32768
+        },
+        {
+          "index": 35,
+          "offset": 1146880,
+          "len": 12491
+        }
+      ]
+    }
+  },
+  {
+    "name": "RestoreRamDisk",
+    "len": 121641370,
+    "sha256": "2dcf2a3ba109c1744f4e3a30a4293c7ea15672d961486c0a3dabaab7284a7872",
+    "personalize_s": 0.175673333,
+    "command": "ramdisk",
+    "path": "094-97887-085.dmg",
+    "saved_blob": false,
+    "send": {
+      "label": "RestoreRamDisk",
+      "payload_len": 121641370,
+      "sha256": "2dcf2a3ba109c1744f4e3a30a4293c7ea15672d961486c0a3dabaab7284a7872",
+      "packet_size": 32768,
+      "num_packets": 3713,
+      "first_chunk_utc": "2026-08-07T15:56:39.376251Z",
+      "end_utc": "2026-08-07T15:56:42.878907Z",
+      "first_chunk_mono": 2.210007125,
+      "end_mono": 5.712693291,
+      "upload_duration_s": 3.5026861659999997,
+      "chunks_sample": [
+        {
+          "index": 0,
+          "offset": 0,
+          "len": 32768
+        },
+        {
+          "index": 1856,
+          "offset": 60817408,
+          "len": 32768
+        },
+        {
+          "index": 3712,
+          "offset": 121634816,
+          "len": 6554
+        }
+      ]
+    }
+  },
+  {
+    "name": "RestoreDeviceTree",
+    "len": 28406,
+    "sha256": "b0b6398ab1f68ec176a5f1234da1f2f4c61b7fc838fd83144f5ff42f40636a96",
+    "personalize_s": 0.01569187499999991,
+    "command": "devicetree",
+    "path": "Firmware/all_flash/DeviceTree.b520ap.im4p",
+    "send": {
+      "label": "RestoreDeviceTree",
+      "payload_len": 28406,
+      "sha256": "b0b6398ab1f68ec176a5f1234da1f2f4c61b7fc838fd83144f5ff42f40636a96",
+      "packet_size": 32768,
+      "num_packets": 1,
+      "first_chunk_utc": "2026-08-07T15:56:47.233048Z",
+      "end_utc": "2026-08-07T15:56:47.234106Z",
+      "first_chunk_mono": 10.066808375,
+      "end_mono": 10.067866833,
+      "upload_duration_s": 0.0010584579999992627,
+      "chunks_sample": [
+        {
+          "index": 0,
+          "offset": 0,
+          "len": 28406
+        }
+      ]
+    }
+  },
+  {
+    "name": "RestoreSEP",
+    "len": 3398272,
+    "sha256": "e277abebc3a559783e613fd593d150b84f320e0ad57b810ddefc06fbb33896a2",
+    "personalize_s": 0.01604737499999942,
+    "command": "rsepfirmware",
+    "path": "Firmware/all_flash/sep-firmware.b520.RELEASE.im4p",
+    "send": {
+      "label": "RestoreSEP",
+      "payload_len": 3398272,
+      "sha256": "e277abebc3a559783e613fd593d150b84f320e0ad57b810ddefc06fbb33896a2",
+      "packet_size": 32768,
+      "num_packets": 104,
+      "first_chunk_utc": "2026-08-07T15:56:47.264841Z",
+      "end_utc": "2026-08-07T15:56:47.359364Z",
+      "first_chunk_mono": 10.098598041,
+      "end_mono": 10.193145208,
+      "upload_duration_s": 0.09454716699999999,
+      "chunks_sample": [
+        {
+          "index": 0,
+          "offset": 0,
+          "len": 32768
+        },
+        {
+          "index": 52,
+          "offset": 1703936,
+          "len": 32768
+        },
+        {
+          "index": 103,
+          "offset": 3375104,
+          "len": 23168
+        }
+      ]
+    }
+  },
+  {
+    "name": "RestoreKernelCache",
+    "len": 16970452,
+    "sha256": "9987c03e7af8aab9151a21c5c4101f714fc152835b3b100b2bc0916e27bfe0c3",
+    "personalize_s": 0.10978091600000006,
+    "command": null,
+    "path": "kernelcache.release.b520",
+    "send": {
+      "label": "RestoreKernelCache",
+      "payload_len": 16970452,
+      "sha256": "9987c03e7af8aab9151a21c5c4101f714fc152835b3b100b2bc0916e27bfe0c3",
+      "packet_size": 32768,
+      "num_packets": 518,
+      "first_chunk_utc": "2026-08-07T15:56:47.554912Z",
+      "end_utc": "2026-08-07T15:56:48.034462Z",
+      "first_chunk_mono": 10.388668416,
+      "end_mono": 10.868243625,
+      "upload_duration_s": 0.47957520900000006,
+      "chunks_sample": [
+        {
+          "index": 0,
+          "offset": 0,
+          "len": 32768
+        },
+        {
+          "index": 259,
+          "offset": 8486912,
+          "len": 32768
+        },
+        {
+          "index": 517,
+          "offset": 16941056,
+          "len": 29396
+        }
+      ]
+    }
+  }
+]

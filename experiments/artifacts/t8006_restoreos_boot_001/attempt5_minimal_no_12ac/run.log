@@ -1,0 +1,33 @@
+/Users/<USER>/Desktop/HomePod_Recovery_Research/.venv_mobile/lib/python3.9/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+2026-08-07 18:17:52,634 INFO connected device: <Device ecid: async hardware_model: async image4-support: async>
+2026-08-07 18:17:52,634 INFO TSS for NONC=<REDACTED_NONCE>
+2026-08-07 18:17:52,635 INFO Sending TSS request...
+2026-08-07 18:17:53,162 INFO response successfully received
+2026-08-07 18:17:53,163 INFO Sending TSS request...
+2026-08-07 18:17:53,611 INFO response successfully received
+2026-08-07 18:17:53,618 INFO Personalizing IMG4 component RestoreTrustCache...
+2026-08-07 18:17:53,632 INFO Sending RestoreTrustCache (13084 bytes)...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 938.95it/s]
+2026-08-07 18:17:53,641 INFO CMD firmware timeout=10000ms
+2026-08-07 18:17:53,643 WARNING CMD firmware USBError: [Errno 32] Pipe error
+2026-08-07 18:17:53,735 INFO Personalizing IMG4 component RestoreRamDisk...
+2026-08-07 18:17:53,827 INFO Sending RestoreRamDisk (121641370 bytes)...
+  0%|          | 0/3713 [00:00<?, ?it/s]  3%|▎         | 107/3713 [00:00<00:03, 1060.38it/s]  6%|▌         | 215/3713 [00:00<00:03, 1068.68it/s]  9%|▊         | 323/3713 [00:00<00:03, 1071.54it/s] 12%|█▏        | 431/3713 [00:00<00:03, 1064.53it/s] 14%|█▍        | 538/3713 [00:00<00:03, 1058.16it/s] 17%|█▋        | 644/3713 [00:00<00:02, 1057.98it/s] 20%|██        | 751/3713 [00:00<00:02, 1061.27it/s] 23%|██▎       | 858/3713 [00:00<00:02, 1061.29it/s] 26%|██▌       | 965/3713 [00:00<00:02, 1061.65it/s] 29%|██▉       | 1072/3713 [00:01<00:02, 1059.62it/s] 32%|███▏      | 1178/3713 [00:01<00:02, 1058.65it/s] 35%|███▍      | 1284/3713 [00:01<00:02, 1058.30it/s] 37%|███▋      | 1391/3713 [00:01<00:02, 1058.82it/s] 40%|████      | 1497/3713 [00:01<00:02, 1052.66it/s] 43%|████▎     | 1604/3713 [00:01<00:01, 1055.11it/s] 46%|████▌     | 1711/3713 [00:01<00:01, 1057.81it/s] 49%|████▉     | 1817/3713 [00:01<00:01, 1057.36it/s] 52%|█████▏    | 1923/3713 [00:01<00:01, 1056.84it/s] 55%|█████▍    | 2029/3713 [00:01<00:01, 1056.08it/s] 58%|█████▊    | 2137/3713 [00:02<00:01, 1060.73it/s] 60%|██████    | 2245/3713 [00:02<00:01, 1065.00it/s] 63%|██████▎   | 2352/3713 [00:02<00:01, 1064.23it/s] 66%|██████▌   | 2459/3713 [00:02<00:01, 1062.11it/s] 69%|██████▉   | 2566/3713 [00:02<00:01, 1062.79it/s] 72%|███████▏  | 2673/3713 [00:02<00:00, 1062.38it/s] 75%|███████▍  | 2781/3713 [00:02<00:00, 1066.81it/s] 78%|███████▊  | 2888/3713 [00:02<00:00, 1067.68it/s] 81%|████████  | 2995/3713 [00:02<00:00, 1064.93it/s] 84%|████████▎ | 3102/3713 [00:02<00:00, 1065.59it/s] 86%|████████▋ | 3209/3713 [00:03<00:00, 1064.54it/s] 89%|████████▉ | 3316/3713 [00:03<00:00, 1063.01it/s] 92%|█████████▏| 3423/3713 [00:03<00:00, 1064.44it/s] 95%|█████████▌| 3530/3713 [00:03<00:00, 1065.42it/s] 98%|█████████▊| 3637/3713 [00:03<00:00, 1065.14it/s]100%|██████████| 3713/3713 [00:03<00:00, 1061.67it/s]
+2026-08-07 18:17:57,325 INFO CMD ramdisk timeout=120000ms
+2026-08-07 18:17:57,328 WARNING CMD ramdisk USBError: [Errno 32] Pipe error
+2026-08-07 18:17:57,328 INFO ramdisk settle 8s...
+2026-08-07 18:18:05,329 INFO Personalizing IMG4 component RestoreDeviceTree...
+2026-08-07 18:18:05,348 INFO Sending RestoreDeviceTree (28406 bytes)...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 916.79it/s]
+2026-08-07 18:18:05,350 INFO CMD devicetree timeout=30000ms
+2026-08-07 18:18:05,352 WARNING CMD devicetree USBError: [Errno 32] Pipe error
+2026-08-07 18:18:05,354 INFO Personalizing IMG4 component RestoreSEP...
+2026-08-07 18:18:05,372 INFO Sending RestoreSEP (3398272 bytes)...
+  0%|          | 0/104 [00:00<?, ?it/s]100%|██████████| 104/104 [00:00<00:00, 1080.60it/s]
+2026-08-07 18:18:05,469 INFO CMD rsepfirmware timeout=60000ms
+2026-08-07 18:18:05,561 INFO Personalizing IMG4 component RestoreKernelCache...
+2026-08-07 18:18:05,653 INFO Sending RestoreKernelCache (16970452 bytes)...
+  0%|          | 0/518 [00:00<?, ?it/s] 21%|██        | 108/518 [00:00<00:00, 1073.98it/s] 42%|████▏     | 216/518 [00:00<00:00, 1075.41it/s] 63%|██████▎   | 324/518 [00:00<00:00, 1072.64it/s] 83%|████████▎ | 432/518 [00:00<00:00, 1066.33it/s]100%|██████████| 518/518 [00:00<00:00, 1066.57it/s]
+2026-08-07 18:18:06,152 INFO bootx once...
+2026-08-07 18:21:42,498 INFO DONE NO_0x12AC

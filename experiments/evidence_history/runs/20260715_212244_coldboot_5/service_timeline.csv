@@ -1,0 +1,6 @@
+label,utc,usb_pid,sink,cd_state,ncm_ifaces,ncm_ioreg,airplay_browse,airplay_resolve,airplay_flags,raop_browse,raop_resolve,raop_sf,companion_resolve,companion_port,hap_resolve,hap_port,rtsp_ok
+00_before_operator,2026-07-15T19:22:44Z,0x12B0,500,connected,2,1,0,1,0x180404,0,1,0x180404,1,49153,1,61541,0
+01_immediate_after_power,2026-07-15T19:25:14Z,none,na,available,0,0,1,1,0x180404,1,1,0x180404,1,49153,1,51445,1
+02_settle_mid,2026-07-15T19:26:20Z,none,na,available,0,0,1,1,0x180404,1,1,0x180404,1,49153,1,51445,1
+03_settle_end,2026-07-15T19:27:25Z,none,na,available,0,0,1,1,0x180404,1,1,0x180404,1,49153,1,51445,1
+04_after_sampler,2026-07-15T19:30:30Z,none,na,available,0,0,1,1,0x180404,1,1,0x180404,1,49153,1,51445,1

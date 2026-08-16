@@ -1,0 +1,5 @@
+		       0      - 	com.apple.CoreDevice.remotepairingd
+		       0    M   D   com.apple.RemoteDesktop.agent
+		       0    M   D   com.apple.CoreDevice.remotepairingd
+		 0x7d803    M   A   com.apple.dock.remotedesktoppicture
+		 0x51803    M   A   com.apple.RemoteDisplay

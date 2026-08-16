@@ -1,0 +1,16 @@
+[
+  {
+    "utc": 1786188650.945067,
+    "event": "KERNEL_UPLOAD_START",
+    "len": 16970452
+  },
+  {
+    "utc": 1786188651.435544,
+    "event": "KERNEL_UPLOAD_END"
+  },
+  {
+    "utc": 1786188651.4355462,
+    "event": "BOOTX",
+    "b_request": 1
+  }
+]

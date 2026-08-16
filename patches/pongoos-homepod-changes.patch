@@ -1,0 +1,350 @@
+# External project: PongoOS
+# Upstream: https://github.com/palera1n/PongoOS.git
+# Base commit: e98323f8a09abd80fc4cbcd74dee023b91a1ec22
+# Contains only our local changes; upstream source is not included.
+
+diff --git a/src/drivers/aes/aes.c b/src/drivers/aes/aes.c
+index 0af2e03..d3ab104 100644
+--- a/src/drivers/aes/aes.c
++++ b/src/drivers/aes/aes.c
+@@ -166,6 +166,9 @@ void aes_init(void)
+             aes_a9_init();
+             aes_impl = &aes_a9;
+             break;
++        case 0x8006:
++            /* Minimal USB-console profile: no AES MMIO or command. */
++            return;
+         default:
+             panic("AES: Unsupported SoC");
+     }
+diff --git a/src/drivers/fuse/fuse.c b/src/drivers/fuse/fuse.c
+index d50f15e..1f922be 100644
+--- a/src/drivers/fuse/fuse.c
++++ b/src/drivers/fuse/fuse.c
+@@ -172,6 +172,10 @@ void fuse_init(void)
+             gFuseBase = 0x2352bc000;
+             break;
+ 
++        case 0x8006:
++            /* Minimal USB-console profile: no fuse MMIO or command. */
++            return;
++
+         default:
+             panic("Fuse: Unsupported SoC");
+     }
+diff --git a/src/drivers/recfg/recfg_soc.c b/src/drivers/recfg/recfg_soc.c
+index 9e56cca..2a8d776 100644
+--- a/src/drivers/recfg/recfg_soc.c
++++ b/src/drivers/recfg/recfg_soc.c
+@@ -161,6 +161,11 @@ static bool recfg_supported(void)
+     {
+         return false;
+     }
++    /* t8006 AOP wrap/SRAM are in DT, but aop_cfg_table is not yet mapped. */
++    if(socnum == 0x8006)
++    {
++        return false;
++    }
+     return true;
+ }
+ 
+diff --git a/src/drivers/sep/sep.c b/src/drivers/sep/sep.c
+index 6c7f599..425dc40 100644
+--- a/src/drivers/sep/sep.c
++++ b/src/drivers/sep/sep.c
+@@ -1179,6 +1179,9 @@ void sep_cmd(const char* cmd, char* args) {
+ 
+ void sep_setup(void)
+ {
++    if (socnum == 0x8006)
++        return;
++
+     gSEPDev = dt_get("/arm-io/sep");
+ 
+     size_t len = 0;
+@@ -1232,6 +1235,9 @@ void sep_setup(void)
+ }
+ 
+ void sep_teardown(void) {
++    if (socnum == 0x8006)
++        return;
++
+     if (is_sep64) {
+         mailboxregs64->dis_int = 0x1000;
+     } else {
+diff --git a/src/drivers/uart/uart.c b/src/drivers/uart/uart.c
+index dfd72e9..d7b6e27 100644
+--- a/src/drivers/uart/uart.c
++++ b/src/drivers/uart/uart.c
+@@ -95,7 +95,7 @@ static dt_node_t* serial_dt_node(void)
+     if(!uart)
+     {
+         dt_node_t *console = dt_find(gDeviceTree, "debug-console");
+-        uart = console ? dt_node_parent(console) : dt_get("uart0");
++        uart = console ? dt_node_parent(console) : dt_find(gDeviceTree, "uart0");
+     }
+     return uart;
+ }
+@@ -104,8 +104,15 @@ uint32_t orig_rUCON0, orig_rULCON0, orig_rUFCON0, orig_rUMCON0;
+ uint64_t gUartBase;
+ extern uint32_t gLogoBitmap[32];
+ void serial_early_init(void) {
++    dt_node_t *uart = serial_dt_node();
++    if(!uart)
++    {
++        gUartBase = 0;
++        return;
++    }
++
+     disable_interrupts();
+-    gUartBase = gIOBase + dt_node_u64(serial_dt_node(), "reg", 0);
++    gUartBase = gIOBase + dt_node_u64(uart, "reg", 0);
+     orig_rUCON0  = rUCON0;
+     orig_rULCON0 = rULCON0;
+     orig_rUFCON0 = rUFCON0;
+@@ -153,6 +160,9 @@ void serial_enable_rx(void) {
+     uart_should_drop_rx = 0;
+ }
+ void serial_init(void) {
++    if(!gUartBase)
++        return;
++
+     struct task* irq_task = task_create_extended("uart", uart_main, TASK_IRQ_HANDLER|TASK_PREEMPT, 0);
+ 
+     disable_interrupts();
+@@ -163,6 +173,9 @@ void serial_init(void) {
+     enable_interrupts();
+ }
+ void serial_teardown(void) {
++    if(!gUartBase)
++        return;
++
+     // Restore state set by iBoot
+     rUCON0  = orig_rUCON0;
+     rULCON0 = orig_rULCON0;
+diff --git a/src/drivers/usb/synopsys_otg.c b/src/drivers/usb/synopsys_otg.c
+index a9aa0a7..9d495a4 100644
+--- a/src/drivers/usb/synopsys_otg.c
++++ b/src/drivers/usb/synopsys_otg.c
+@@ -1815,19 +1815,45 @@ void usb_main(void) {
+ 
+ static uint64_t reg1=0, reg2=0, reg3=0;
+ 
+-static void usb_bringup(dt_node_t *otgphyctrl)
++#define T8006_USB_CLOCK_GATE_TIMEOUT_TICKS (10 * TICKS_IN_1MS)
++
++static bool usb_clock_gate_checked(uint64_t addr, char val)
++{
++    if(socnum != 0x8006)
++    {
++        clock_gate(addr, val);
++        return true;
++    }
++
++    if(val)
++        *(volatile uint32_t*)addr |= 0xf;
++    else
++        *(volatile uint32_t*)addr &= ~0xf;
++
++    uint64_t start = get_ticks();
++    while((get_ticks() - start) < T8006_USB_CLOCK_GATE_TIMEOUT_TICKS)
++    {
++        uint32_t state = *(volatile uint32_t*)addr;
++        if((state & 0xf) == ((state >> 4) & 0xf))
++            return true;
++    }
++    return false;
++}
++
++static int usb_bringup(dt_node_t *otgphyctrl)
+ {
+     // Get these before we touch HW
+     uint32_t cfg0 = dt_node_u32(otgphyctrl, "cfg0-device", 0);
+     uint32_t cfg1 = dt_node_u32(otgphyctrl, "cfg1-device", 0);
+ 
+-    clock_gate(reg1, 0);
+-    clock_gate(reg2, 0);
+-    clock_gate(reg3, 0);
++    if(!usb_clock_gate_checked(reg1, 0)) return 1;
++    if(!usb_clock_gate_checked(reg2, 0)) return 2;
++    if(!usb_clock_gate_checked(reg3, 0)) return 3;
+     spin(1000);
+-    clock_gate(reg1, 1);
+-    clock_gate(reg2, 1);
+-    clock_gate(reg3, 1);
++    if(!usb_clock_gate_checked(reg1, 1)) return 4;
++    if(!usb_clock_gate_checked(reg2, 1)) return 5;
++    if(!usb_clock_gate_checked(reg3, 1)) return 6;
++
+     // A10X and A11 are cursed, but ofc not in the same way
+     switch(socnum)
+     {
+@@ -1856,9 +1882,10 @@ static void usb_bringup(dt_node_t *otgphyctrl)
+     spin(20);
+     *(volatile uint32_t*)(gSynopsysOTGBase + 0x4) &= ~2;
+     spin(1500);
++    return 0;
+ }
+ 
+-void usb_init(void)
++int usb_init(void)
+ {
+     dt_node_t *chosen = dt_get("/chosen");
+     char *srnm = NULL;
+@@ -1921,7 +1948,18 @@ void usb_init(void)
+     usb_done = false;
+     usb_irq_mode = 1;
+     usb_usbtask_handoff_mode = 0;
+-    usb_bringup(otgphyctrl);
++    int bringup_error = usb_bringup(otgphyctrl);
++    if(bringup_error)
++    {
++        enable_interrupts();
++        free_contig((void*)dma_page_v, 4 * DMA_BUFFER_SIZE);
++        gSynopsysOTGBase = 0;
++        gSynopsysBase = 0;
++        gSynopsysComplexBase = 0;
++        reg1 = reg2 = reg3 = 0;
++        iprintf("USB clock gate %d timed out\n", bringup_error);
++        return -bringup_error;
++    }
+ 
+     gSynopsysCoreVersion = reg_read(rGSNPSID) & 0xffff;
+     USB_DEBUG(USB_DEBUG_STANDARD, "gSynopsysCoreVersion: 0x%x", gSynopsysCoreVersion);
+@@ -1970,6 +2008,7 @@ void usb_init(void)
+     else task_register(&usb_task, usb_main);
+     enable_interrupts();
+     command_register("synopsys", "prints a synopsysotg register dump", (void*)USB_DEBUG_PRINT_REGISTERS);
++    return 0;
+ }
+ 
+ static void usb_reap(void)
+diff --git a/src/drivers/usb/usb.h b/src/drivers/usb/usb.h
+index 106ed9b..7762f40 100644
+--- a/src/drivers/usb/usb.h
++++ b/src/drivers/usb/usb.h
+@@ -138,7 +138,7 @@ enum {
+     iSerialNumber = 3,
+ };
+ 
+-extern void usb_init(void);
++extern int usb_init(void);
+ extern void usb_teardown(void);
+ extern void ep0_begin_data_in_stage(const void *data, uint32_t size, void (*callback)(void));
+ extern void ep0_begin_data_out_stage(bool (*callback)(const void *data, uint32_t size));
+diff --git a/src/kernel/entry.c b/src/kernel/entry.c
+index 81508e5..002ed9f 100644
+--- a/src/kernel/entry.c
++++ b/src/kernel/entry.c
+@@ -151,6 +151,7 @@ __attribute__((noinline)) void pongo_entry_cached(void)
+     else if(strcmp(soc_name, "t8011") == 0) socnum = 0x8011;
+     else if(strcmp(soc_name, "t8012") == 0) socnum = 0x8012;
+     else if(strcmp(soc_name, "t8015") == 0) socnum = 0x8015;
++    else if(strcmp(soc_name, "t8006") == 0) socnum = 0x8006;
+     else if(strcmp(soc_name, "s8000") == 0)
+     {
+         const char *sgx = dt_get_prop("/arm-io/sgx", "compatible", NULL);
+diff --git a/src/shell/main.c b/src/shell/main.c
+index 588dc18..94952cc 100644
+--- a/src/shell/main.c
++++ b/src/shell/main.c
+@@ -123,10 +123,16 @@ void pongo_spin(const char *cmd, char *args) {
+ void start_host_shell(const char *cmd, char *args) {
+     task_current()->flags |= TASK_CAN_EXIT;
+ 
+-    command_unregister("shell");
+     serial_enable_rx();
+     screen_puts("Enabling USB");
+-    usb_init();
++    int usb_error = usb_init();
++    if(usb_error)
++    {
++        iprintf("USB initialization failed: %d\n", usb_error);
++        screen_puts("USB failed");
++        return;
++    }
++    command_unregister("shell");
+     screen_puts("Done!");
+ }
+ #define HEXDUMP_COLS 16
+
+diff --git a/src/drivers/plat/t8006.c b/src/drivers/plat/t8006.c
+new file mode 100644
+--- /dev/null
++++ b/src/drivers/plat/t8006.c
+@@ -0,0 +1,75 @@
++/*
++ * pongoOS - https://checkra.in
++ *
++ * Copyright (C) 2019-2023 checkra1n team
++ *
++ * This file is part of pongoOS.
++ *
++ * Permission is hereby granted, free of charge, to any person obtaining a copy
++ * of this software and associated documentation files (the "Software"), to deal
++ * in the Software without restriction, including without limitation the rights
++ * to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
++ * copies of the Software, and to permit persons to whom the Software is
++ * furnished to do so, subject to the following conditions:
++ *
++ * The above copyright notice and this permission notice shall be included in all
++ * copies or substantial portions of the Software.
++ *
++ * THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
++ * IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
++ * FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
++ * AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
++ * LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
++ * OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
++ * SOFTWARE.
++ *
++ */
++#include <pongo.h>
++
++/*
++ * HomePod mini / AudioAccessory5,1 / b520ap DeviceTree (DeviceTree.b520ap.bin):
++ *   /arm-io/usb-complex clock-gates = {42, 43, 44}
++ *     42 SUE       pmgr map7 idx7 → gIOBase + 0x2d100238
++ *     43 USB2HOST0 pmgr map7 idx8 → gIOBase + 0x2d100240
++ *     44 USB2DEV   pmgr map7 idx9 → gIOBase + 0x2d100248
++ *   /arm-io/usb-complex/usb-device interrupts = 314
++ *
++ * usb-complex also lists compatible "usb-complex,t8011", while otgphyctrl
++ * falls back to "otgphyctrl,t8002". This mixed compatibility is not proof for
++ * either PongoOS bring-up sequence. The current experimental path uses the
++ * existing PongoOS default sequence after the bounded gates.
++ */
++static bool t8006_probe(struct hal_platform_driver* device_driver, struct hal_platform* device) {
++    if (device->cpid == 0x8006) {
++        return true;
++    }
++    return false;
++}
++
++static struct usb_regs t8006_usb_regs = {
++    .reg1 = 0x2d100238,
++    .reg2 = 0x2d100240,
++    .reg3 = 0x2d100248,
++    .otg_irq = 314
++};
++
++static bool t8006_get_platform_value(const char* name, void* value, size_t* size) {
++    if (strcmp(name, "usb_regs") == 0 && *size == sizeof(struct usb_regs)) {
++        memcpy(value, &t8006_usb_regs, sizeof(struct usb_regs));
++        return true;
++    }
++    return false;
++}
++
++static struct hal_platform_driver t8006_plat = {
++    .name = "Apple S5 (T8006)",
++    .context = NULL,
++    .probe = t8006_probe,
++    .get_platform_value = t8006_get_platform_value
++};
++
++static void t8006_init(struct driver* driver) {
++    hal_register_platform_driver(&t8006_plat);
++}
++
++REGISTER_DRIVER(t8006, t8006_init, NULL, DRIVER_FLAGS_PLATFORM);

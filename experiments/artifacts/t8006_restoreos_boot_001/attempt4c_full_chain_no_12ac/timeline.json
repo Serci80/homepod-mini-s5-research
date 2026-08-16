@@ -1,0 +1,11 @@
+[
+  {
+    "utc": "2026-08-07T16:11:43.046264Z",
+    "event": "BOOTX",
+    "b_request": 1
+  },
+  {
+    "utc": "2026-08-07T16:14:43.158532Z",
+    "event": "enter_restore_returned"
+  }
+]

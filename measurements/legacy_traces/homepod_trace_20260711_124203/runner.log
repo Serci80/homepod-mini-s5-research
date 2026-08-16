@@ -1,0 +1,23 @@
+[2026-07-11T12:42:03Z] Preflight: Systembefehle prüfen…
+[2026-07-11T12:42:05Z] Preflight OK: /usr/bin/log und Unified Logger erreichbar.
+[2026-07-11T12:42:05Z] Snapshot (before) → /Users/<USER>/Desktop/homepod_trace_20260711_124203/before
+[2026-07-11T12:42:06Z] Starte Hintergrund-Monitore…
+[2026-07-11T12:42:06Z]   log stream (filtered) pid=52491
+[2026-07-11T12:42:06Z]   log stream (raw) pid=52496
+[2026-07-11T12:42:06Z]   usb poll pid=52501
+[2026-07-11T12:42:06Z]   ps poll pid=52509
+[2026-07-11T12:42:06Z]   ioreg poll pid=52521
+[2026-07-11T12:42:09Z] Prüfe, ob Hintergrundprozesse noch laufen…
+[2026-07-11T12:42:09Z]   OK:  pid=52491
+[2026-07-11T12:42:09Z]   OK:  pid=52496
+[2026-07-11T12:42:09Z]   OK:  pid=52501
+[2026-07-11T12:42:09Z]   OK:  pid=52509
+[2026-07-11T12:42:09Z]   OK:  pid=52521
+[2026-07-11T12:42:09Z] Alle Monitor-Prozesse laufen.
+[2026-07-11T12:42:09Z] Prüfe, ob Hintergrundprozesse noch laufen…
+[2026-07-11T12:42:09Z]   OK:  pid=52491
+[2026-07-11T12:42:09Z]   OK:  pid=52496
+[2026-07-11T12:42:09Z]   OK:  pid=52501
+[2026-07-11T12:42:09Z]   OK:  pid=52509
+[2026-07-11T12:42:09Z]   OK:  pid=52521
+[2026-07-11T12:42:09Z] Alle Monitor-Prozesse laufen.

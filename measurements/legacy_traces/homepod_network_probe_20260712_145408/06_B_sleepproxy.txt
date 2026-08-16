@@ -1,0 +1,9 @@
+Browsing for _sleep-proxy._udp.local.
+DATE: ---Sun 12 Jul 2026---
+14:59:37.006  ...STARTING...
+Timestamp     A/R    Flags  if Domain               Service Type         Instance Name
+14:59:37.102  Add        3  11 local.               _sleep-proxy._udp.   70-35-60-63.1 Wohnzimmer
+14:59:37.102  Add        2  11 local.               _sleep-proxy._udp.   70-35-60-63.1 Wohnzimmer (2)
+14:59:38.253  Add        2  11 local.               _sleep-proxy._udp.   70-35-60-63.1 Samuel
+14:59:44.063  Rmv        0  11 local.               _sleep-proxy._udp.   70-35-60-63.1 Samuel
+14:59:45.136  Add        2  11 local.               _sleep-proxy._udp.   70-35-60-63.1 Samuel

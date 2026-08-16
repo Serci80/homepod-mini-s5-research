@@ -1,0 +1,36 @@
+Browsing for _services._dns-sd._udp.local.
+DATE: ---Fri 10 Jul 2026---
+13:26:39.131  ...STARTING...
+Timestamp     A/R    Flags  if Domain               Service Type         Instance Name
+13:26:39.132  Add        3  22 .                    _tcp.local.          _remoted
+13:26:39.132  Add        3  22 .                    _udp.local.          _sleep-proxy
+13:26:39.132  Add        3  22 .                    _tcp.local.          _companion-link
+13:26:39.132  Add        3  22 .                    _tcp.local.          _hap
+13:26:39.132  Add        3  21 .                    _udp.local.          _sleep-proxy
+13:26:39.132  Add        3  21 .                    _tcp.local.          _companion-link
+13:26:39.132  Add        3  21 .                    _tcp.local.          _hap
+13:26:39.132  Add        3  11 .                    _tcp.local.          _hap
+13:26:39.132  Add        3   1 .                    _tcp.local.          _raop
+13:26:39.132  Add        3   1 .                    _tcp.local.          _airplay
+13:26:39.132  Add        3  22 .                    _tcp.local.          _raop
+13:26:39.132  Add        3  22 .                    _tcp.local.          _airplay
+13:26:39.132  Add        3  21 .                    _tcp.local.          _raop
+13:26:39.132  Add        3  21 .                    _tcp.local.          _airplay
+13:26:39.132  Add        3  22 .                    _udp.local.          _trel
+13:26:39.132  Add        3  22 .                    _udp.local.          _meshcop
+13:26:39.132  Add        3  21 .                    _udp.local.          _trel
+13:26:39.132  Add        3  21 .                    _udp.local.          _meshcop
+13:26:39.132  Add        3  11 .                    _udp.local.          _trel
+13:26:39.132  Add        3  11 .                    _udp.local.          _meshcop
+13:26:39.132  Add        3  22 .                    _tcp.local.          _srpl-tls
+13:26:39.132  Add        3  21 .                    _tcp.local.          _srpl-tls
+13:26:39.132  Add        3  11 .                    _tcp.local.          _srpl-tls
+13:26:39.132  Add        3  11 .                    _tcp.local.          _apple-mobdev2
+13:26:39.132  Add        3  11 .                    _tcp.local.          _companion-link
+13:26:39.132  Add        3  11 .                    _tcp.local.          _airplay
+13:26:39.132  Add        3  11 .                    _tcp.local.          _raop
+13:26:39.132  Add        3  11 .                    _tcp.local.          _homekit
+13:26:39.132  Add        2  11 .                    _udp.local.          _sleep-proxy
+13:26:39.340  Add        3  11 .                    _tcp.local.          _ssh
+13:26:39.340  Add        2  11 .                    _tcp.local.          _sftp-ssh
+13:26:39.493  Add        2  11 .                    _tcp.local.          _nrd

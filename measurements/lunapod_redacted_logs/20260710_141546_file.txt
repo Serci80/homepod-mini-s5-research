@@ -1,0 +1,1 @@
+/Users/<USER>/Desktop/LunaPod_Export/private/nand/NANDInfo.bin: data

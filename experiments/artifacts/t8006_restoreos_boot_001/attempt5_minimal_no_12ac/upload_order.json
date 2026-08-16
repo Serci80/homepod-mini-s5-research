@@ -1,0 +1,66 @@
+[
+  {
+    "utc": "2026-08-07T16:17:53.618174Z",
+    "step": "set_autoboot",
+    "enable": false
+  },
+  {
+    "utc": "2026-08-07T16:17:53.632855Z",
+    "step": "upload",
+    "name": "RestoreTrustCache",
+    "len": 13084
+  },
+  {
+    "utc": "2026-08-07T16:17:53.641005Z",
+    "step": "command",
+    "command": "firmware",
+    "timeout_ms": 10000
+  },
+  {
+    "utc": "2026-08-07T16:17:53.827758Z",
+    "step": "upload",
+    "name": "RestoreRamDisk",
+    "len": 121641370
+  },
+  {
+    "utc": "2026-08-07T16:17:57.325665Z",
+    "step": "command",
+    "command": "ramdisk",
+    "timeout_ms": 120000
+  },
+  {
+    "utc": "2026-08-07T16:18:05.348291Z",
+    "step": "upload",
+    "name": "RestoreDeviceTree",
+    "len": 28406
+  },
+  {
+    "utc": "2026-08-07T16:18:05.350192Z",
+    "step": "command",
+    "command": "devicetree",
+    "timeout_ms": 30000
+  },
+  {
+    "utc": "2026-08-07T16:18:05.372264Z",
+    "step": "upload",
+    "name": "RestoreSEP",
+    "len": 3398272
+  },
+  {
+    "utc": "2026-08-07T16:18:05.469214Z",
+    "step": "command",
+    "command": "rsepfirmware",
+    "timeout_ms": 60000
+  },
+  {
+    "utc": "2026-08-07T16:18:05.653388Z",
+    "step": "upload",
+    "name": "RestoreKernelCache",
+    "len": 16970452
+  },
+  {
+    "utc": "2026-08-07T16:18:06.142103Z",
+    "step": "setenv",
+    "boot-args": "rd=md0 nand-enable-reformat=1 -progress"
+  }
+]

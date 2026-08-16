@@ -1,0 +1,21 @@
+UsbIOPort IOService:/AppleARMPE/arm-io@10F00000/AppleH16GFamilyIO/nub-spmi-a0@88908000/AppleSPMIController/hpm1@A/AppleHPMARMSPMI/AppleHPMDeviceHALType3@A/Port-USB-C@2
+PORT Port-USB-C@1 extras 8
+  IOAccessoryActivePowerMode=1
+  IOAccessoryPowerMode=1
+  IOAccessoryPowerCurrentLimits=(0,0,0,0,0)
+  Overcurrent Count=0
+  IOAccessorySleepPowerCurrentLimit=0
+  IOAccessorySupportedPowerModes=(1,3)
+  IOAccessoryManagerSleepPower=No
+  IOPowerManagement={"DevicePowerState"=1,"CurrentPowerState"=1,"CapabilityFlags"=32768,"MaxPowerState"=1}
+PORT Port-USB-C@2 extras 8
+  IOAccessoryActivePowerMode=1
+  IOAccessoryPowerMode=1
+  IOAccessoryPowerCurrentLimits=(0,0,0,0,0)
+  Overcurrent Count=0
+  IOAccessorySleepPowerCurrentLimit=0
+  IOAccessorySupportedPowerModes=(1,3)
+  IOAccessoryManagerSleepPower=No
+  IOPowerManagement={"ChildrenPowerState"=1,"DevicePowerState"=1,"CurrentPowerState"=1,"CapabilityFlags"=32768,"MaxPowerState"=1}
+device UsbPowerSinkAllocation=500 mA
+host kUSBBusCurrentAllocation=500; port limits 3000mA sleep/wake

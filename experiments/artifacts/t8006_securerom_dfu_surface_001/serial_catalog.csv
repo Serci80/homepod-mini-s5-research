@@ -1,0 +1,19 @@
+field,value_soft_dfu_20260806_181933,source,label
+CPID,0x8006,irecovery_verify.txt,FAKT
+CPRV,0x11,irecovery_verify.txt,FAKT
+BDID,0x22,irecovery_verify.txt,FAKT
+ECID,<REDACTED_DEVICE_ID>,irecovery_verify.txt,FAKT
+CPFM,0x03,irecovery_verify.txt,FAKT
+SCEP,0x01,irecovery_verify.txt,FAKT
+IBFL,0x3c,irecovery_verify.txt,FAKT
+SRTG,iBoot-3988.0.0.2.12,irecovery_verify.txt,FAKT
+SRNM,N/A,irecovery_verify.txt,FAKT
+IMEI,N/A,irecovery_verify.txt,FAKT
+NONC,<REDACTED_NONCE>,irecovery_verify.txt,FAKT
+SNON,<REDACTED_NONCE>,irecovery_verify.txt,FAKT
+MODE,DFU,irecovery_verify.txt,FAKT
+PRODUCT,AudioAccessory5,1,irecovery host DB,FAKT
+MODEL,b520ap,irecovery host DB,FAKT
+NAME,HomePod mini,irecovery host DB,FAKT
+PWND,(absent),irecovery_verify.txt,FAKT
+raw_usb_serial_string,(not captured),—,UNBEKANNT

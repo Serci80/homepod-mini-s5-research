@@ -1,0 +1,27 @@
+{
+  "mode": "Mode.DFU_MODE",
+  "mode_name": "DFU_MODE",
+  "device_info": {
+    "CPID": "8006",
+    "CPRV": "11",
+    "CPFM": "03",
+    "SCEP": "01",
+    "BDID": "22",
+    "ECID": "<REDACTED_DEVICE_ID>",
+    "IBFL": "3C",
+    "SRTG": "iBoot-3988.0.0.2.12"
+  },
+  "ap_nonce": "<REDACTED_NONCE>",
+  "sep_nonce": "<REDACTED_NONCE>",
+  "product_type": "AudioAccessory5,1",
+  "hardware_model": "b520ap",
+  "usb_apple": [
+    {
+      "bus": 0,
+      "address": 1,
+      "idProduct": 4647,
+      "idProduct_hex": "0x1227"
+    }
+  ],
+  "utc": "2026-08-07T15:24:06.711328Z"
+}

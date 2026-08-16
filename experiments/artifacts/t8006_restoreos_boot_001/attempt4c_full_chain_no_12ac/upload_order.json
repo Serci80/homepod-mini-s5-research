@@ -1,0 +1,82 @@
+[
+  {
+    "utc": "2026-08-07T16:11:36.135893Z",
+    "step": "send_component_and_command",
+    "name": "ACIBT",
+    "command": "firmware"
+  },
+  {
+    "utc": "2026-08-07T16:11:36.236403Z",
+    "step": "send_component_and_command",
+    "name": "ACIWIFI",
+    "command": "firmware"
+  },
+  {
+    "utc": "2026-08-07T16:11:36.320352Z",
+    "step": "send_component_and_command",
+    "name": "ANE",
+    "command": "firmware"
+  },
+  {
+    "utc": "2026-08-07T16:11:36.382161Z",
+    "step": "send_component_and_command",
+    "name": "AOP",
+    "command": "firmware"
+  },
+  {
+    "utc": "2026-08-07T16:11:36.424968Z",
+    "step": "send_component_and_command",
+    "name": "GFX",
+    "command": "firmware"
+  },
+  {
+    "utc": "2026-08-07T16:11:36.470764Z",
+    "step": "send_component_and_command",
+    "name": "RestoreRTP",
+    "command": "firmware"
+  },
+  {
+    "utc": "2026-08-07T16:11:36.523656Z",
+    "step": "send_component_and_command",
+    "name": "RestoreTrustCache",
+    "command": "firmware"
+  },
+  {
+    "utc": "2026-08-07T16:11:36.533754Z",
+    "step": "send_component_and_command",
+    "name": "SIO",
+    "command": "firmware"
+  },
+  {
+    "utc": "2026-08-07T16:11:36.578420Z",
+    "step": "send_component",
+    "name": "RestoreRamDisk"
+  },
+  {
+    "utc": "2026-08-07T16:11:40.227052Z",
+    "step": "command",
+    "command": "ramdisk"
+  },
+  {
+    "utc": "2026-08-07T16:11:42.230623Z",
+    "step": "send_component_and_command",
+    "name": "RestoreDeviceTree",
+    "command": "devicetree"
+  },
+  {
+    "utc": "2026-08-07T16:11:42.251576Z",
+    "step": "send_component_and_command",
+    "name": "RestoreSEP",
+    "command": "rsepfirmware"
+  },
+  {
+    "utc": "2026-08-07T16:11:42.436132Z",
+    "step": "send_component",
+    "name": "RestoreKernelCache"
+  },
+  {
+    "utc": "2026-08-07T16:11:43.046264Z",
+    "step": "bootx",
+    "b_request": 1
+  }
+]

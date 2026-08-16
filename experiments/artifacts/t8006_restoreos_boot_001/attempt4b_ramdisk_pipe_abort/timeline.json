@@ -1,0 +1,7 @@
+[
+  {
+    "utc": "2026-08-07T16:10:26.130195Z",
+    "event": "enter_restore_exc",
+    "error": "[Errno 32] Pipe error"
+  }
+]

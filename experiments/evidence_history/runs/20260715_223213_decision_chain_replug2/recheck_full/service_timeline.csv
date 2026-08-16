@@ -1,0 +1,2 @@
+label,utc,usb_pid,sink,cd_state,ncm_ifaces,ncm_ioreg,airplay_browse,airplay_resolve,airplay_flags,raop_browse,raop_resolve,raop_sf,companion_resolve,companion_port,hap_resolve,hap_port,rtsp_ok
+replug2_recheck,2026-07-15T20:40:44Z,0x12B0,500,connected,2,1,0,1,0x5a0c04,0,1,0x5a0c04,1,49153,1,63200,0

@@ -1,0 +1,68 @@
+[
+  {
+    "event": "preflight",
+    "utc": "2026-08-08T11:03:56.939960Z",
+    "mode": "Mode.DFU_MODE",
+    "device_info": {
+      "CPID": "8006",
+      "CPRV": "11",
+      "CPFM": "03",
+      "SCEP": "01",
+      "BDID": "22",
+      "ECID": "<REDACTED_DEVICE_ID>",
+      "IBFL": "3C",
+      "SRTG": "iBoot-3988.0.0.2.12"
+    },
+    "ap_nonce": "<REDACTED_NONCE>",
+    "sep_nonce": "<REDACTED_NONCE>",
+    "usb_apple": [
+      {
+        "bus": 0,
+        "address": 1,
+        "idProduct": 4647,
+        "idProduct_hex": "0x1227"
+      }
+    ],
+    "ibss_sha256": "82c7a69680cf2000822136ab166696d41b75db53ddbd18633b5d31e787ee2973"
+  },
+  {
+    "utc": "2026-08-08T11:03:56.940658Z",
+    "mono": 0.2625395,
+    "event": "GETSTATE_pre",
+    "bState": 2
+  },
+  {
+    "utc": "2026-08-08T11:03:56.949072Z",
+    "mono": 0.27126125,
+    "event": "DNLOAD_first",
+    "wValue": 0,
+    "len": 2048
+  },
+  {
+    "utc": "2026-08-08T11:03:57.678208Z",
+    "mono": 1.000406166,
+    "event": "wait_status_5_begin"
+  },
+  {
+    "utc": "2026-08-08T11:03:57.678436Z",
+    "mono": 1.000639791,
+    "event": "status_5_reached",
+    "status": 5
+  },
+  {
+    "utc": "2026-08-08T11:03:57.678656Z",
+    "mono": 1.000852041,
+    "event": "DNLOAD_FINISH_ZLP",
+    "wValue": 548
+  },
+  {
+    "utc": "2026-08-08T11:03:57.679182Z",
+    "mono": 1.00137875,
+    "event": "USB_RESET"
+  },
+  {
+    "utc": "2026-08-08T11:04:00.182603Z",
+    "event": "USB_RESET_exc",
+    "error": "[Errno 2] Entity not found"
+  }
+]

@@ -1,0 +1,9 @@
+LOGGER LÄUFT.
+USB-Überwachung LÄUFT.
+Prozess-Überwachung LÄUFT.
+JETZT im Apple-Fenster auf „Installieren“ klicken.
+
+Wenn die Installation fertig ist: ENTER in diesem Terminal drücken.
+STOP_FILE=/Users/<USER>/Desktop/homepod_trace_20260711_124904/STOP
+Zum Stoppen:  touch "/Users/<USER>/Desktop/homepod_trace_20260711_124904/STOP"
+Oder:         /bin/echo stop > "/Users/<USER>/Desktop/homepod_trace_20260711_124904/STOP"

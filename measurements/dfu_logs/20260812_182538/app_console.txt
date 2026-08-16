@@ -1,0 +1,25 @@
+[2026-08-12T16:17:12Z] Status aktualisieren…
+[2026-08-12T16:17:38Z] macvdmtool: OK
+[2026-08-12T16:17:38Z] idevice_id: (leer)
+[2026-08-12T16:17:38Z] AppleUVDM HomePod: false
+[2026-08-12T16:17:38Z] Status: Kein HomePod erkannt
+[2026-08-12T16:17:38Z] Geplanter Befehl (einziger Perform-Pfad): /Users/<USER>/Desktop/macvdmtool/macvdmtool dfu
+[2026-08-12T16:24:33Z] Status aktualisieren…
+[2026-08-12T16:24:59Z] macvdmtool: OK
+[2026-08-12T16:24:59Z] idevice_id: (leer)
+[2026-08-12T16:24:59Z] AppleUVDM HomePod: false
+[2026-08-12T16:24:59Z] Status: Kein HomePod erkannt
+[2026-08-12T16:24:59Z] Geplanter Befehl (einziger Perform-Pfad): /Users/<USER>/Desktop/macvdmtool/macvdmtool dfu
+[2026-08-12T16:25:07Z] Status aktualisieren…
+[2026-08-12T16:25:33Z] macvdmtool: OK
+[2026-08-12T16:25:33Z] idevice_id: (leer)
+[2026-08-12T16:25:33Z] AppleUVDM HomePod: false
+[2026-08-12T16:25:33Z] Status: Kein HomePod erkannt
+[2026-08-12T16:25:33Z] Geplanter Befehl (einziger Perform-Pfad): /Users/<USER>/Desktop/macvdmtool/macvdmtool dfu
+[2026-08-12T16:25:33Z] Warnung: kein BootedOS/idevice — Fortsetzen nur wenn HPM/Source trotzdem passt
+[2026-08-12T16:25:38Z] === DFU-Lauf (genau einmal) ===
+[2026-08-12T16:26:05Z] Starte Administrator-Dialog für: /Users/<USER>/Desktop/macvdmtool/macvdmtool dfu
+[2026-08-12T16:26:17Z] --- macvdmtool stdout/stderr ---
+[2026-08-12T16:26:17Z] 0:94: execution error: Mac type: J713APLooking for HPM devices...Found: IOService:/AppleARMPE/arm-io@10F00000/AppleH16GFamilyIO/nub-spmi-a0@88908000/AppleSPMIController/hpm0@C/AppleHPMARMSPMIConnection: NoneExiting DBMa mode... OKNo connection detected (255)
+[2026-08-12T16:26:17Z] --- end macvdmtool ---
+[2026-08-12T16:26:17Z] result.json → /Users/<USER>/Desktop/HomePod_DFU_Logs/20260812_182538

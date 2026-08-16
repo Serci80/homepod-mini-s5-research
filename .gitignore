@@ -1,0 +1,75 @@
+# macOS / editor noise
+.DS_Store
+*.swp
+*.tmp
+*.bak
+.vscode/
+.idea/
+
+# Secrets / local env
+.env
+.env.*
+*.pem
+*.p12
+*.key
+id_rsa
+id_ed25519
+credentials.json
+secrets.json
+
+# Python / local tooling
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+.venv*/
+venv/
+site-packages/
+
+# Build / generated
+build/
+cmake-build-*/
+DerivedData/
+*.o
+*.a
+*.dylib
+*.so
+*.dSYM/
+
+# Firmware / Apple restore artifacts (policy: never publish)
+*.ipsw
+*.im4p
+*.img4
+*.im4m
+*.im4r
+*.aea
+*.kernelcache
+*.ramdisk
+*.dmg
+*.uf2
+*.elf
+*.bin
+*.img
+
+# Host-wide / high-risk raw dumps
+**/unified_log_raw.txt
+**/unified_log_filtered.txt
+**/ps_aux.txt
+**/ps_relevant.txt
+**/environment.txt
+**/ioreg_full.txt
+**/ioreg_before.txt
+**/ioreg_after.txt
+
+# Third-party source trees / SDKs (reference only via THIRD_PARTY.md + patches/)
+vendor/
+pico-sdk/
+Pico-PIO-USB/
+node_modules/
+toolchain/
+sdk/
+
+# Local private notes / configs
+PRIVATE_NOTES.md
+**/homepod_local.json
+**/private/

@@ -1,0 +1,2 @@
+exists /System/Library/PrivateFrameworks/MediaRemote.framework/MediaRemote False
+Attempting defaults/MR destinations via `system_profiler` already empty airplay

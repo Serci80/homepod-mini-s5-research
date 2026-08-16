@@ -1,0 +1,5 @@
+ts=2026-07-12T16:33:24Z
+idProduct_dec=4784
+idProduct_hex=0x12B0
+product=HomePod
+mode_interpretation=BootedOS

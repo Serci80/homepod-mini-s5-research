@@ -1,0 +1,21 @@
+Executable=/usr/libexec/remotectl
+Identifier=com.apple.remotectl
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=2156 flags=0x0(none) hashes=57+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=3dab45152417fbb995dc17f97cef981a134cbf97
+CandidateCDHashFull sha256=3dab45152417fbb995dc17f97cef981a134cbf977d044ef4b7a5c5346f516851
+Hash choices=sha256
+CMSDigest=3dab45152417fbb995dc17f97cef981a134cbf977d044ef4b7a5c5346f516851
+CMSDigestType=2
+CDHash=3dab45152417fbb995dc17f97cef981a134cbf97
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=09.11.2025 at 05:38:34
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=68

@@ -1,0 +1,37 @@
+{
+  "BuildMachineOSBuild" => "23A344014"
+  "CFBundleDevelopmentRegion" => "en"
+  "CFBundleExecutable" => "AppleUVDMLib"
+  "CFBundleIdentifier" => "com.apple.driver.AppleUVDMLib"
+  "CFBundleInfoDictionaryVersion" => "6.0"
+  "CFBundleName" => "AppleUVDMLib"
+  "CFBundlePackageType" => "BNDL"
+  "CFBundleShortVersionString" => "1.0"
+  "CFBundleSignature" => "????"
+  "CFBundleSupportedPlatforms" => [
+    0 => "MacOSX"
+  ]
+  "CFBundleVersion" => "1"
+  "CFPlugInFactories" => {
+    "<UUID>" => "AppleUVDMLibFactory"
+  }
+  "CFPlugInTypes" => {
+    "<UUID>" => [
+      0 => "<UUID>"
+    ]
+  }
+  "CSResourcesFileMapped" => "yes"
+  "DTCompiler" => "com.apple.compilers.llvm.clang.1_0"
+  "DTPlatformBuild" => "25C52"
+  "DTPlatformName" => "macosx"
+  "DTPlatformVersion" => "26.2"
+  "DTSDKBuild" => "25C52"
+  "DTSDKName" => "macosx26.2.internal"
+  "DTXcode" => "2600"
+  "DTXcodeBuild" => "17A6264l"
+  "LSMinimumSystemVersion" => "26.2"
+  "NSHumanReadableCopyright" => "Copyright © 2022 Apple Inc. All rights reserved."
+  "Personality" => {
+    "IOProviderClass" => "AppleUVDMEndpointInterface"
+  }
+}

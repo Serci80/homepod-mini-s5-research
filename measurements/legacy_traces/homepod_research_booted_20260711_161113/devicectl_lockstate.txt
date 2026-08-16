@@ -1,0 +1,10 @@
+# CoreDevice Lock State
+# Zeitpunkt: Sa. 11 Juli 2026 16:11:14 CEST
+# Befehl: xcrun devicectl device info lockState --device <REDACTED_NAME>
+
+16:11:14  Acquired tunnel connection to device.
+16:11:14  Acquired usage assertion.
+Current device lock state:
+• deviceIdentifier: <UUID>
+• passcodeRequired: false
+• unlockedSinceBoot: true

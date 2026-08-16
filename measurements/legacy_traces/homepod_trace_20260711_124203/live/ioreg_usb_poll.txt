@@ -1,0 +1,18 @@
+===== IOREG USB 2026-07-11T12:42:06Z =====
++-o Root  <class IORegistryEntry, id 0x100000100, retain 30>
+  +-o AppleT8132USBXHCI@00000000  <class AppleT8132USBXHCI, id 0x100000424, registered, matched, active, busy 0 (5 ms), retain 36>
+  +-o AppleT8132USBXHCI@01000000  <class AppleT8132USBXHCI, id 0x1000004a3, registered, matched, active, busy 0 (275 ms), retain 88>
+    +-o HomePod@01100000  <class IOUSBHostDevice, id 0x100000fa0, registered, matched, active, busy 0 (273 ms), retain 53>
+
+===== IOREG USB 2026-07-11T12:42:11Z =====
++-o Root  <class IORegistryEntry, id 0x100000100, retain 30>
+  +-o AppleT8132USBXHCI@00000000  <class AppleT8132USBXHCI, id 0x100000424, registered, matched, active, busy 0 (5 ms), retain 36>
+  +-o AppleT8132USBXHCI@01000000  <class AppleT8132USBXHCI, id 0x1000004a3, registered, matched, active, busy 0 (275 ms), retain 88>
+    +-o HomePod@01100000  <class IOUSBHostDevice, id 0x100000fa0, registered, matched, active, busy 0 (273 ms), retain 53>
+
+===== IOREG USB 2026-07-11T12:42:16Z =====
++-o Root  <class IORegistryEntry, id 0x100000100, retain 30>
+  +-o AppleT8132USBXHCI@00000000  <class AppleT8132USBXHCI, id 0x100000424, registered, matched, active, busy 0 (5 ms), retain 36>
+  +-o AppleT8132USBXHCI@01000000  <class AppleT8132USBXHCI, id 0x1000004a3, registered, matched, active, busy 0 (275 ms), retain 88>
+    +-o HomePod@01100000  <class IOUSBHostDevice, id 0x100000fa0, registered, matched, active, busy 0 (273 ms), retain 53>
+

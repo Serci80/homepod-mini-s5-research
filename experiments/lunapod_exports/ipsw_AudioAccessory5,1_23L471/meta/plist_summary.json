@@ -1,0 +1,59 @@
+{
+  "SystemVersion": {
+    "BuildID": "<UUID>",
+    "ProductBuildVersion": "23L471",
+    "ProductCopyright": "1983-2026 Apple Inc.",
+    "ProductName": "Apple TVOS",
+    "ProductVersion": "26.5"
+  },
+  "RestoreVersion": {
+    "RestoreBuildGroup": "0",
+    "RestoreLongVersion": "23.12.471.0.0,0",
+    "RestoreVersion": "23.12.471.0.0"
+  },
+  "Restore_plist": {
+    "DeviceMap": [
+      {
+        "BDID": 34,
+        "BoardConfig": "b520ap",
+        "CPID": 32774,
+        "Platform": "t8006",
+        "SCEP": 0,
+        "SDOM": 1
+      }
+    ],
+    "ProductBuildVersion": "23L471",
+    "ProductVersion": "26.5",
+    "SupportedProductTypeIDs": {
+      "DFU": [
+        570458118
+      ],
+      "Recovery": [
+        570458118
+      ]
+    },
+    "SupportedProductTypes": [
+      "AudioAccessory5,1"
+    ],
+    "SystemRestoreImageFileSystems": {
+      "094-55306-084.dmg.aea": "APFS",
+      "094-55588-081.dmg.aea": "APFS"
+    }
+  },
+  "BuildManifest_meta": {
+    "ProductVersion": "26.5",
+    "ProductBuildVersion": "23L471",
+    "SupportedProductTypes": [
+      "AudioAccessory5,1"
+    ],
+    "ManifestVersion": 0
+  },
+  "SEP_plist": {
+    "rsep": {
+      "Digest": "b'\\x04\\xcb6K\\xf9\",\\x9cP;%\\xad6\\xc9y\\x10\\xdf\\x92\\xcd\\x19\\xb0\\xd8#\\xbf=r\\x14\\x9f\\x1b\\xc7!KQ@D\\x02\\xed\\x8d\\xbf\\r\\x15e\\x88\\xd8\\x11\\xa4o '"
+    },
+    "sepi": {
+      "Digest": "b\"\\xcc\\x8a\\x80\\xda\\xa4\\x88\\xd5\\xc1\\xad/q\\xfe\\xb6|\\x0b\\x8c\\xd9\\x0e\\xad\\xfa:3\\xf6E\\xd4\\xa2'\\xb87\\x81\\x84\\x80\\xb6\\\\\\xe5.\\xbe\\x95\\xd8rx\\x83\\xfc<L#~\\xe1\""
+    }
+  }
+}

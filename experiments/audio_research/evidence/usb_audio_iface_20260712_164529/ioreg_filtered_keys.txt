@@ -1,0 +1,14 @@
+  | |   "IOClass" = "AppleT8132USBXHCI"
+  | |   "locationID" = 0
+  | |   "CFBundleIdentifierKernel" = "com.apple.driver.usb.AppleSynopsysUSB40XHCI"
+  | |   "CFBundleIdentifier" = "com.apple.driver.usb.AppleSynopsysUSB40XHCI"
+  |       "bDeviceClass" = 0
+  |       "bDeviceSubClass" = 0
+  |       "kUSBProductString" = "HomePod"
+  |       "USB Product Name" = "HomePod"
+  |       "idVendor" = 1452
+  |       "idProduct" = 4784
+  |       "bcdDevice" = 1281
+  |       "IOCFPlugInTypes" = {"<UUID>"="IOUSBHostFamily.kext/Contents/PlugIns/IOUSBLib.bundle"}
+  |       "bDeviceProtocol" = 0
+  |       "locationID" = 1048576

@@ -1,0 +1,76 @@
+[
+  {
+    "utc": "2026-08-08T10:58:40.967865Z",
+    "event": "preflight",
+    "pre": {
+      "mode": "Mode.DFU_MODE",
+      "mode_name": "DFU_MODE",
+      "device_info": {
+        "CPID": "8006",
+        "CPRV": "11",
+        "CPFM": "03",
+        "SCEP": "01",
+        "BDID": "22",
+        "ECID": "<REDACTED_DEVICE_ID>",
+        "IBFL": "3C",
+        "SRTG": "iBoot-3988.0.0.2.12"
+      },
+      "ap_nonce": "<REDACTED_NONCE>",
+      "sep_nonce": "<REDACTED_NONCE>",
+      "product_type": "AudioAccessory5,1",
+      "hardware_model": "b520ap",
+      "usb_apple": [
+        {
+          "bus": 0,
+          "address": 1,
+          "idProduct": 4647,
+          "idProduct_hex": "0x1227"
+        }
+      ],
+      "utc": "2026-08-08T10:58:40.967750Z"
+    }
+  },
+  {
+    "utc": "2026-08-08T10:58:40.975447Z",
+    "event": "build_identity",
+    "identity": {
+      "ipsw": "/Users/<USER>/Library/iTunes/HomePod Software Updates/AudioAccessory5,1_26.6_23L773_Restore.ipsw",
+      "ProductVersion": "26.6",
+      "ProductBuildVersion": "23L773",
+      "DeviceClass": "b520ap",
+      "RestoreBehavior": "Erase",
+      "Variant": "Customer Erase Install (IPSW)",
+      "iBSS_Path": "Firmware/dfu/iBSS.b520.RELEASE.im4p",
+      "iBSS_Personalize": true,
+      "iBSS_BuildString": "iBoot-13822.120.5~2081"
+    }
+  },
+  {
+    "utc": "2026-08-08T10:58:41.888712Z",
+    "event": "tss_ok",
+    "meta": {
+      "ipsw": "/Users/<USER>/Library/iTunes/HomePod Software Updates/AudioAccessory5,1_26.6_23L773_Restore.ipsw",
+      "behavior": "Behavior.Erase",
+      "duration_s": 0.912761833,
+      "has_ApImg4Ticket": true,
+      "ApImg4Ticket_len": 6511,
+      "keys": [
+        "@ServerVersion",
+        "ApImg4Ticket"
+      ]
+    }
+  },
+  {
+    "utc": "2026-08-08T10:58:41.889351Z",
+    "event": "personalized_ibss",
+    "meta": {
+      "len": 1120886,
+      "head_hex": "3083111a711604494d473430831100f3",
+      "contains_IM4P": true
+    }
+  },
+  {
+    "utc": "2026-08-08T10:58:41.889463Z",
+    "event": "prepare_only_stop_before_usb_send"
+  }
+]

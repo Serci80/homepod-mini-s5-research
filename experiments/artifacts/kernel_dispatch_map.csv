@@ -1,0 +1,9 @@
+selector,call_type,scalar_in,scalar_out,struct_in,struct_out,handler,classification,kernel_symbol_addr,notes
+0,scalar,0,0,0,0,_open,STATE CHANGE,AppleUVDMUserClient::_open @0xfffffe000a84a850,in dispatchArray[0]
+1,scalar,0,0,0,0,_close,STATE CHANGE,AppleUVDMUserClient::_close @0xfffffe000a84a9c8,in dispatchArray[1]
+2,scalar,3,2,0,0,readAccess,READ-ONLY,AppleUVDMUserClient::readAccess @0xfffffe000a84ab44,dispatch checkScalarIn=3 Out=2
+3,scalar,4,2,0,0,readStream,READ-ONLY,AppleUVDMUserClient::readStream @0xfffffe000a84aea4,dispatch In=4 Out=2
+4,scalar,3,1,0,0,writeAccess,WRITE,AppleUVDMUserClient::writeAccess @0xfffffe000a84b454,dispatch In=3 Out=1
+5,scalar,3,1,0,0,writeStream,WRITE,AppleUVDMUserClient::writeStream @0xfffffe000a84b788,dispatch In=3 Out=1
+6,struct,0,0,0,4,getTransportParameters,READ-ONLY,AppleUVDMUserClient::getTransportParameters @0xfffffe000a84baf8,dispatch structOut=4
+7,scalar,1/0,0,0,0,lockBus/unlockBus (Lib),UNKNOWN,handlers exist @0xfffffe000a84bbb4/0xfffffe000a84bcbc but NOT in dispatchArray; externalMethod count=7,BELEGT mismatch Lib sel7 vs kernel dispatch 0-6

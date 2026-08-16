@@ -1,0 +1,13 @@
+aspect,iPhone_BootedOS,HomePod_BootedOS_full,HomePod_live_20260802,label
+USB plane,IOUSB HostDevice composite,IOUSB HostDevice 0x12B0 composite,kein IOUSB-Gerät; nur CC/UVDM,BELEGT
+PD/UVDM plane,typisch nicht HomePod-UVDM,kann parallel existieren,AppleUVDM Product=HomePod VID=0x05AC PID=0x7700 Serial=<REDACTED_DEVICE_ID>,BELEGT
+idProduct USB,modellabhängig (z.B. 0x12A8),0x12B0,n/a (kein USB HostDevice),BELEGT
+IF0,Apple USB Multiplexor 255/254/2 → usbmuxd,gleich IF0 Mux → usbmuxd,fehlt,BELEGT
+Weitere IFs,oft PTP/NCM/variabel,2× NCM (en12/en13),fehlen,BELEGT
+usbmux list,Gerät gelistet,ProductID 4784 USB,idevice_id: No device,BELEGT
+Lockdown,lockdownd via Mux Port,ideviceinfo OK; TrustedHostAttached,kein Kanal,BELEGT
+Pairing,Pair-Record nötig für Session,paired (CoreDevice); TrustedHost true,sekundär — ohne Mux kein Connect,STARKE INFERENZ
+RSD / CoreDevice,RSD oft über NCM/Tunnel,remotectl ncm-1 + coredevice-1,devicectl timeout / kein Gerät,BELEGT
+AMDeviceEnterRecovery,nach Connect+Session,belegt → 0x1281,nicht aufrufbar (kein Device),BELEGT
+Recovery 0x1281,irecovery,irecovery MODE Recovery,nicht aktiv,BELEGT
+DFU 0x1227,modellabhängig Soft/Force,nie beobachtet,nein,BELEGT

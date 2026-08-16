@@ -1,0 +1,13 @@
+# Live connect-only (einmalig, stdin=/dev/null, max 3s)
+
+exact_command=/usr/libexec/remotectl netcat ncm-1 com.apple.mobile.insecure_notification_proxy.shim.remote
+stdin=/dev/null
+timeout_sec=3
+
+exit_code=69
+timed_out=false
+duration_sec=0.004
+stdout_bytes=0
+stderr_text=remotectl: Unable to connect to ncm-1/com.apple.mobile.insecure_notification_proxy.shim.remote
+
+UsesRemoteXPC=false  (get-property, exit 0)

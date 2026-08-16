@@ -1,0 +1,16 @@
+label,utc,usb_pid,sink,cd_state,ncm_ifaces,ncm_ioreg,airplay_browse,airplay_resolve,airplay_flags,raop_browse,raop_resolve,raop_sf,companion_resolve,companion_port,hap_resolve,hap_port,rtsp_ok
+01_mac_baseline,2026-07-15T20:18:54Z,0x12B0,500,connected,2,1,0,1,0x180404,0,1,0x180404,1,49153,1,65188,0
+02_power_01,2026-07-15T20:21:43Z,none,na,available,0,0,1,1,0x5a0c04,1,1,0x5a0c04,1,49153,1,62861,1
+02_power_02,2026-07-15T20:22:08Z,none,na,available,0,0,1,1,0x5a0c04,1,1,0x5a0c04,1,49153,1,62861,1
+02_power_03,2026-07-15T20:22:34Z,none,na,available,0,0,1,1,0x5a0c04,1,1,0x5a0c04,1,49153,1,62861,1
+02_power_04,2026-07-15T20:22:59Z,none,na,available,0,0,1,1,0x5a0c04,1,1,0x5a0c04,1,49153,1,62861,1
+02_power_05,2026-07-15T20:23:24Z,none,na,available,0,0,1,1,0x5a0c04,1,1,0x5a0c04,1,49153,1,62861,1
+02_power_06,2026-07-15T20:23:50Z,none,na,available,0,0,1,1,0x5a0c04,1,1,0x5a0c04,1,49153,1,62861,1
+03_replug_01,2026-07-15T20:24:18Z,none,na,available,0,0,1,1,0x5a0c04,1,1,0x5a0c04,1,49153,1,62861,1
+03_replug_02,2026-07-15T20:24:44Z,none,na,available,0,0,1,1,0x4a0c04,1,1,0x5a0c04,1,49153,1,62861,1
+03_replug_03,2026-07-15T20:25:09Z,none,na,available,0,0,1,1,0x5a0c04,1,1,0x5a0c04,1,49153,1,62861,1
+03_replug_04,2026-07-15T20:25:35Z,none,na,available,0,0,1,1,0x5a0c04,1,1,0x5a0c04,1,49153,1,62861,1
+03_replug_05,2026-07-15T20:26:00Z,none,na,available,0,0,1,1,0x5a0c04,1,1,0x5a0c04,1,49153,1,62861,1
+03_replug_06,2026-07-15T20:26:26Z,none,na,available,0,0,1,1,0x5a0c04,1,1,0x5a0c04,1,49153,1,62861,1
+03_replug_07,2026-07-15T20:26:57Z,none,na,available,0,0,1,1,0x5a0c04,1,1,0x5a0c04,1,49153,1,62861,1
+03_replug_08,2026-07-15T20:27:25Z,none,na,available,0,0,1,1,0x5a0c04,1,1,0x5a0c04,1,49153,1,62861,1

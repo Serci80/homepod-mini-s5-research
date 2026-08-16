@@ -1,0 +1,11 @@
+{
+  "ProductBuildVersion": "23L773",
+  "RestoreBehavior": "Erase",
+  "minimal_components": [
+    "RestoreTrustCache",
+    "RestoreRamDisk",
+    "RestoreDeviceTree",
+    "RestoreSEP",
+    "RestoreKernelCache"
+  ]
+}

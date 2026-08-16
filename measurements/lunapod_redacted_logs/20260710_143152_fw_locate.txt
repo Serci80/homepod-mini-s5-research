@@ -1,0 +1,12 @@
+==== locate RemoteServiceDiscovery ====
+ls: /System/Library/PrivateFrameworks/RemoteServiceDiscovery.framework/Versions/A/RemoteServiceDiscovery: No such file or directory
+ls: /Library/Developer/PrivateFrameworks/RemoteServiceDiscovery.framework/Versions/A/RemoteServiceDiscovery: No such file or directory
+==== locate RemoteXPC ====
+ls: /System/Library/PrivateFrameworks/RemoteXPC.framework/Versions/A/RemoteXPC: No such file or directory
+ls: /Library/Developer/PrivateFrameworks/RemoteXPC.framework/Versions/A/RemoteXPC: No such file or directory
+==== locate RemotePairingDevice ====
+-rwxr-xr-x  1 root  wheel  3597680 Nov 22  2025 /System/Library/PrivateFrameworks/RemotePairingDevice.framework/Versions/A/RemotePairingDevice
+ls: /Library/Developer/PrivateFrameworks/RemotePairingDevice.framework/Versions/A/RemotePairingDevice: No such file or directory
+==== locate CoreDevice ====
+ls: /System/Library/PrivateFrameworks/CoreDevice.framework/Versions/A/CoreDevice: No such file or directory
+-rwxr-xr-x  1 root  wheel  12278160 Oct 18  2025 /Library/Developer/PrivateFrameworks/CoreDevice.framework/Versions/A/CoreDevice

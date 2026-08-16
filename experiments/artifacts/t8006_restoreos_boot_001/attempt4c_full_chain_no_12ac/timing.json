@@ -1,0 +1,17 @@
+{
+  "bootx": {
+    "watch_pid": 3852,
+    "bootx_utc": "2026-08-07T16:11:43.046264Z",
+    "watch_exit": 4
+  },
+  "first_12ac": null,
+  "last_1281": {
+    "t_mono": 0.013099542000000002,
+    "utc": "2026-08-07T16:11:43.092652Z",
+    "apple_pids": [
+      "0x1281"
+    ]
+  },
+  "first_empty": null,
+  "first_12ac_watch": null
+}

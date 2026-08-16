@@ -1,0 +1,95 @@
+{
+  "result": "NO_0x12AC",
+  "attempt": 4,
+  "stopped_on_0x12ac": false,
+  "no_asr_ramrod_session": true,
+  "tss": {
+    "ApImg4Ticket_len": 6511,
+    "nonce_ap_used": "<REDACTED_NONCE>",
+    "nonce_sep_used": "<REDACTED_NONCE>",
+    "matches_preflight": true
+  },
+  "logo": {
+    "RestoreLogo_present": false,
+    "action": "document_only_skip_send"
+  },
+  "components": [
+    {
+      "name": "ACIBT",
+      "len": 2071315,
+      "sha256": "2ac412e3c51ba3748d62a4575c161577067855606b731193f27566cc40f2fecb"
+    },
+    {
+      "name": "ACIWIFI",
+      "len": 2465475,
+      "sha256": "5da4122bc4f43b3707c46613d72c2dd78d07923a13861df7f71d14b2117dd446"
+    },
+    {
+      "name": "ANE",
+      "len": 1759639,
+      "sha256": "576a9edb16c52546e3fcded7ed21add8e7afe1a52c73b24a6c7f931d25a5bcea"
+    },
+    {
+      "name": "AOP",
+      "len": 1079703,
+      "sha256": "00ac69eae1af0b111fd02f8ed0c90c46a096a1c31b31cd3f0b8fdcae237c95db"
+    },
+    {
+      "name": "GFX",
+      "len": 1158799,
+      "sha256": "b9fb11014d83e59d6585b6d19e44cee3c3013de66379765b508474ff8685cf0e"
+    },
+    {
+      "name": "RestoreRTP",
+      "len": 901357,
+      "sha256": "3d2a8526b26ede6308877f4d4ca33ded3be9a31c31362141df173d0184a55ea8"
+    },
+    {
+      "name": "RestoreTrustCache",
+      "len": 13084,
+      "sha256": "09fa1b83a047c11f9afc5ac42692f39bca7615baef806af43cae440371871c9e"
+    },
+    {
+      "name": "SIO",
+      "len": 1159371,
+      "sha256": "b59b70a0eb49aae3661c097def45292d84cb36b975586ad4db8f8686c30a09ba"
+    },
+    {
+      "name": "RestoreRamDisk",
+      "len": 121641370,
+      "sha256": "bc0c564ff6d25ad149841598cdfa24bc00ea9e76b37f14194ddde50b39232a99"
+    },
+    {
+      "name": "RestoreDeviceTree",
+      "len": 28406,
+      "sha256": "f07198deea7876b44369435895249be150eb941348dd4e00da85fd5c4d133277"
+    },
+    {
+      "name": "RestoreSEP",
+      "len": 3398272,
+      "sha256": "56736829e59319a0a7f87c1de1faa217051c4c973df47d1af9c0c6953109dbfb"
+    },
+    {
+      "name": "RestoreKernelCache",
+      "len": 16970452,
+      "sha256": "a195346b4ecbc546434f38ccd5af79a034d16f09c29704bab62f15bd785373de"
+    }
+  ],
+  "upload_order": [],
+  "timing": {
+    "bootx": {},
+    "first_12ac": null
+  },
+  "post_usb": [
+    {
+      "idProduct": 4737,
+      "idProduct_hex": "0x1281"
+    }
+  ],
+  "post_12ac_descriptors": null,
+  "identity": {
+    "ProductBuildVersion": "23L773",
+    "RestoreBehavior": "Erase"
+  },
+  "pre_nonce": "<REDACTED_NONCE>"
+}

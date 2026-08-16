@@ -1,0 +1,26 @@
+Browsing for _services._dns-sd._udp.local.
+DATE: ---Sun 12 Jul 2026---
+14:56:12.610  ...STARTING...
+Timestamp     A/R    Flags  if Domain               Service Type         Instance Name
+14:56:12.612  Add        3  11 .                    _tcp.local.          _spotify-connect
+14:56:12.612  Add        3  11 .                    _tcp.local.          _bonjourtest
+14:56:12.612  Add        3  11 .                    _tcp.local.          _hap
+14:56:12.612  Add        3  11 .                    _udp.local.          _trel
+14:56:12.612  Add        3  11 .                    _udp.local.          _meshcop
+14:56:12.612  Add        3  11 .                    _tcp.local.          _srpl-tls
+14:56:12.612  Add        3   1 .                    _udp.local.          _asquic
+14:56:12.612  Add        3  11 .                    _udp.local.          _asquic
+14:56:12.612  Add        3  11 .                    _tcp.local.          _philipstv_s_rpc
+14:56:12.612  Add        3  11 .                    _tcp.local.          _apple-mobdev2
+14:56:12.612  Add        3  11 .                    _tcp.local.          _companion-link
+14:56:12.612  Add        3  11 .                    _tcp.local.          _airplay
+14:56:12.612  Add        3  11 .                    _tcp.local.          _raop
+14:56:12.612  Add        3  11 .                    _tcp.local.          _homekit
+14:56:12.612  Add        2  11 .                    _udp.local.          _sleep-proxy
+14:56:12.754  Add        3   1 .                    _tcp.local.          _airplay
+14:56:12.754  Add        3   1 .                    _tcp.local.          _raop
+14:56:12.754  Add        2   1 .                    _tcp.local.          _companion-link
+14:56:12.880  Add        3  11 .                    _tcp.local.          _nrd
+14:56:12.880  Add        3  11 .                    _tcp.local.          _ssh
+14:56:12.880  Add        2  11 .                    _tcp.local.          _sftp-ssh
+14:56:13.007  Add        2  11 .                    _tcp.local.          _secure-mqtt

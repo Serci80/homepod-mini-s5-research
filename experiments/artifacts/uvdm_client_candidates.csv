@@ -1,0 +1,6 @@
+path,bundle_id,signature,has_uvdm_entitlement,uvdm_strings,relevant_imports,relevance,confidence
+/System/Library/Extensions/AppleUVDM.kext/Contents/PlugIns/AppleUVDMLib.plugin/Contents/MacOS/AppleUVDMLib,com.apple.driver.AppleUVDMLib,Software Signing / Apple Root CA / TeamIdentifier=not set / Platform=26,no (plugin itself),AppleUVDMEndpoint;Factory;VTables,IOServiceOpen;IOConnectCallScalarMethod;IOConnectCallStructMethod;CFPlugIn*,Userspace CFPlugIn implementing Endpoint API,BELEGT
+(none found on customer OS),,,,,,"ipsw dyld str DSC: no hits; codesign entitlement walk ≈97373 files under libexec/CoreServices/PrivateFrameworks/sbin/Frameworks: 0 holders of AppleUVDM*",BELEGT-no-consumer-client
+/usr/libexec/usbctelemetryd,com.apple.usbctelemetryd,Apple platform binary TeamIdentifier=not set,NO (no AppleUVDM in entitlements dump),none in strings,n/a,Name/role matches kernel protocol 'Charger Telemetry Update' (ID 3) — no static UVDM ref on this build,HYPOTHESE
+/usr/libexec/usbcupdater,com.apple.usbcupdater,Apple platform binary TeamIdentifier=not set,NO,none,n/a,Name/role matches 'Charger FW Update Protocol' (ID 2) — no static UVDM ref on this build,HYPOTHESE
+/usr/libexec/usbpowerd,com.apple.usbpowerd,Apple platform binary TeamIdentifier=not set,NO,none,n/a,USB-C power daemon adjacency only,HYPOTHESE

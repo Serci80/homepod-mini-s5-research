@@ -1,0 +1,134 @@
+[
+  {
+    "utc": "2026-08-07T16:23:51.810941Z",
+    "step": "upload",
+    "name": "ACIBT",
+    "len": 2071315
+  },
+  {
+    "utc": "2026-08-07T16:23:51.867962Z",
+    "step": "command",
+    "command": "firmware"
+  },
+  {
+    "utc": "2026-08-07T16:23:51.945854Z",
+    "step": "upload",
+    "name": "ACIWIFI",
+    "len": 2465475
+  },
+  {
+    "utc": "2026-08-07T16:23:52.014580Z",
+    "step": "command",
+    "command": "firmware"
+  },
+  {
+    "utc": "2026-08-07T16:23:52.107702Z",
+    "step": "upload",
+    "name": "ANE",
+    "len": 1759639
+  },
+  {
+    "utc": "2026-08-07T16:23:52.157677Z",
+    "step": "command",
+    "command": "firmware"
+  },
+  {
+    "utc": "2026-08-07T16:23:52.234733Z",
+    "step": "upload",
+    "name": "AOP",
+    "len": 1079703
+  },
+  {
+    "utc": "2026-08-07T16:23:52.265439Z",
+    "step": "command",
+    "command": "firmware"
+  },
+  {
+    "utc": "2026-08-07T16:23:52.329307Z",
+    "step": "upload",
+    "name": "GFX",
+    "len": 1158799
+  },
+  {
+    "utc": "2026-08-07T16:23:52.361851Z",
+    "step": "command",
+    "command": "firmware"
+  },
+  {
+    "utc": "2026-08-07T16:23:52.425161Z",
+    "step": "upload",
+    "name": "RestoreRTP",
+    "len": 901357
+  },
+  {
+    "utc": "2026-08-07T16:23:52.451003Z",
+    "step": "command",
+    "command": "firmware"
+  },
+  {
+    "utc": "2026-08-07T16:23:52.501631Z",
+    "step": "upload",
+    "name": "RestoreTrustCache",
+    "len": 13084
+  },
+  {
+    "utc": "2026-08-07T16:23:52.502526Z",
+    "step": "command",
+    "command": "firmware"
+  },
+  {
+    "utc": "2026-08-07T16:23:52.537155Z",
+    "step": "upload",
+    "name": "SIO",
+    "len": 1159371
+  },
+  {
+    "utc": "2026-08-07T16:23:52.569774Z",
+    "step": "command",
+    "command": "firmware"
+  },
+  {
+    "utc": "2026-08-07T16:23:52.834977Z",
+    "step": "upload",
+    "name": "RestoreRamDisk",
+    "len": 121641370
+  },
+  {
+    "utc": "2026-08-07T16:23:56.313523Z",
+    "step": "command",
+    "command": "ramdisk"
+  },
+  {
+    "utc": "2026-08-07T16:24:06.681880Z",
+    "step": "upload",
+    "name": "RestoreDeviceTree",
+    "len": 28406
+  },
+  {
+    "utc": "2026-08-07T16:24:06.683635Z",
+    "step": "command",
+    "command": "devicetree"
+  },
+  {
+    "utc": "2026-08-07T16:24:06.718219Z",
+    "step": "upload",
+    "name": "RestoreSEP",
+    "len": 3398272
+  },
+  {
+    "utc": "2026-08-07T16:24:06.814798Z",
+    "step": "command",
+    "command": "rsepfirmware"
+  },
+  {
+    "utc": "2026-08-07T16:24:06.994550Z",
+    "step": "upload",
+    "name": "RestoreKernelCache",
+    "len": 16970452
+  },
+  {
+    "utc": "2026-08-07T16:24:07.489564Z",
+    "step": "bootx",
+    "b_request": 1
+  }
+]

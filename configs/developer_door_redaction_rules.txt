@@ -1,0 +1,12 @@
+# Redaction rules for public docs/evidence/redacted
+UDID -> <REDACTED_UDID>
+CoreDevice UUID -> <REDACTED_UUID>
+ECID -> <REDACTED_ECID>
+Serial -> <REDACTED_SERIAL>
+Local IPs -> <REDACTED_LOCAL_IP>
+User home paths -> <REDACTED_USER_PATH>
+Username -> <REDACTED_USER>
+Device display names -> <REDACTED_DEVICE_NAME>
+AirPlay names -> <REDACTED_AIRPLAY_NAME>
+MAC addresses -> <REDACTED_MAC>
+Never publish: pairing material, certificates, PRIVATE_NOTES.md, evidence/raw/

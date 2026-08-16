@@ -1,0 +1,64 @@
+/Users/<USER>/Desktop/HomePod_Recovery_Research/.venv_mobile/lib/python3.9/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+2026-08-07 18:10:19,751 INFO connected device: <Device ecid: async hardware_model: async image4-support: async>
+2026-08-07 18:10:19,751 INFO Fetching TSS for current NONC=<REDACTED_NONCE>...
+2026-08-07 18:10:19,751 INFO Sending TSS request...
+2026-08-07 18:10:20,275 INFO response successfully received
+2026-08-07 18:10:20,276 INFO Sending TSS request...
+2026-08-07 18:10:20,625 INFO response successfully received
+2026-08-07 18:10:20,633 INFO Personalizing IMG4 component ACIBT...
+2026-08-07 18:10:20,657 INFO Personalizing IMG4 component ACIWIFI...
+2026-08-07 18:10:20,670 INFO Personalizing IMG4 component ANE...
+2026-08-07 18:10:20,680 INFO Personalizing IMG4 component AOP...
+2026-08-07 18:10:20,689 INFO Personalizing IMG4 component GFX...
+2026-08-07 18:10:20,697 INFO Personalizing IMG4 component RestoreRTP...
+2026-08-07 18:10:20,704 INFO Personalizing IMG4 component RestoreTrustCache...
+2026-08-07 18:10:20,711 INFO Personalizing IMG4 component SIO...
+2026-08-07 18:10:20,808 INFO Personalizing IMG4 component RestoreRamDisk...
+2026-08-07 18:10:20,899 INFO Personalizing IMG4 component RestoreDeviceTree...
+2026-08-07 18:10:20,906 INFO Personalizing IMG4 component RestoreSEP...
+2026-08-07 18:10:20,921 INFO Personalizing IMG4 component RestoreKernelCache...
+2026-08-07 18:10:21,002 INFO stock enter_restore()...
+2026-08-07 18:10:22,007 INFO iBoot build-version=bytearray(b'iBoot-13822.120.5\x00')
+2026-08-07 18:10:22,010 INFO iBoot build-style=bytearray(b'RELEASE\x00')
+2026-08-07 18:10:22,015 WARNING build_identity has no RestoreLogo
+2026-08-07 18:10:22,015 INFO send ACIBT → firmware
+2026-08-07 18:10:22,022 INFO Personalizing IMG4 component ACIBT...
+2026-08-07 18:10:22,037 INFO Sending ACIBT (2071315 bytes)...
+  0%|          | 0/64 [00:00<?, ?it/s]100%|██████████| 64/64 [00:00<00:00, 1120.92it/s]
+2026-08-07 18:10:22,110 INFO send ACIWIFI → firmware
+2026-08-07 18:10:22,114 INFO Personalizing IMG4 component ACIWIFI...
+2026-08-07 18:10:22,122 INFO Sending ACIWIFI (2465475 bytes)...
+  0%|          | 0/76 [00:00<?, ?it/s]100%|██████████| 76/76 [00:00<00:00, 1112.31it/s]
+2026-08-07 18:10:22,193 INFO send ANE → firmware
+2026-08-07 18:10:22,194 INFO Personalizing IMG4 component ANE...
+2026-08-07 18:10:22,203 INFO Sending ANE (1759639 bytes)...
+  0%|          | 0/54 [00:00<?, ?it/s]100%|██████████| 54/54 [00:00<00:00, 1109.97it/s]
+2026-08-07 18:10:22,254 INFO send AOP → firmware
+2026-08-07 18:10:22,256 INFO Personalizing IMG4 component AOP...
+2026-08-07 18:10:22,264 INFO Sending AOP (1079703 bytes)...
+  0%|          | 0/33 [00:00<?, ?it/s]100%|██████████| 33/33 [00:00<00:00, 1094.82it/s]
+2026-08-07 18:10:22,297 INFO send GFX → firmware
+2026-08-07 18:10:22,299 INFO Personalizing IMG4 component GFX...
+2026-08-07 18:10:22,307 INFO Sending GFX (1158799 bytes)...
+  0%|          | 0/36 [00:00<?, ?it/s]100%|██████████| 36/36 [00:00<00:00, 1118.29it/s]
+2026-08-07 18:10:22,342 INFO send RestoreRTP → firmware
+2026-08-07 18:10:22,343 INFO Personalizing IMG4 component RestoreRTP...
+2026-08-07 18:10:22,366 INFO Sending RestoreRTP (901357 bytes)...
+  0%|          | 0/28 [00:00<?, ?it/s]100%|██████████| 28/28 [00:00<00:00, 1115.27it/s]
+2026-08-07 18:10:22,394 INFO send RestoreTrustCache → firmware
+2026-08-07 18:10:22,394 INFO Personalizing IMG4 component RestoreTrustCache...
+2026-08-07 18:10:22,401 INFO Sending RestoreTrustCache (13084 bytes)...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 2288.22it/s]
+2026-08-07 18:10:22,404 INFO send SIO → firmware
+2026-08-07 18:10:22,405 INFO Personalizing IMG4 component SIO...
+2026-08-07 18:10:22,412 INFO Sending SIO (1159371 bytes)...
+  0%|          | 0/36 [00:00<?, ?it/s]100%|██████████| 36/36 [00:00<00:00, 1124.19it/s]
+2026-08-07 18:10:22,448 INFO ramdisk-size: bytearray(b'0x10000000\x00')
+2026-08-07 18:10:22,448 INFO send_component RestoreRamDisk
+2026-08-07 18:10:22,579 INFO Personalizing IMG4 component RestoreRamDisk...
+2026-08-07 18:10:22,648 INFO Sending RestoreRamDisk (121641370 bytes)...
+  0%|          | 0/3713 [00:00<?, ?it/s]  3%|▎         | 109/3713 [00:00<00:03, 1088.86it/s]  6%|▌         | 219/3713 [00:00<00:03, 1089.28it/s]  9%|▉         | 328/3713 [00:00<00:03, 1089.40it/s] 12%|█▏        | 438/3713 [00:00<00:03, 1091.51it/s] 15%|█▍        | 548/3713 [00:00<00:02, 1055.96it/s] 18%|█▊        | 654/3713 [00:00<00:02, 1039.38it/s] 21%|██        | 764/3713 [00:00<00:02, 1056.16it/s] 24%|██▎       | 874/3713 [00:00<00:02, 1068.25it/s] 26%|██▋       | 983/3713 [00:00<00:02, 1074.64it/s] 29%|██▉       | 1091/3713 [00:01<00:02, 1070.28it/s] 32%|███▏      | 1199/3713 [00:01<00:02, 1071.93it/s] 35%|███▌      | 1310/3713 [00:01<00:02, 1082.26it/s] 38%|███▊      | 1419/3713 [00:01<00:02, 1081.46it/s] 41%|████      | 1530/3713 [00:01<00:02, 1088.08it/s] 44%|████▍     | 1639/3713 [00:01<00:01, 1077.54it/s] 47%|████▋     | 1747/3713 [00:01<00:01, 1077.50it/s] 50%|████▉     | 1855/3713 [00:01<00:01, 1074.09it/s] 53%|█████▎    | 1963/3713 [00:01<00:01, 1068.54it/s] 56%|█████▌    | 2070/3713 [00:01<00:01, 1061.22it/s] 59%|█████▊    | 2177/3713 [00:02<00:01, 1054.97it/s] 62%|██████▏   | 2284/3713 [00:02<00:01, 1057.48it/s] 64%|██████▍   | 2390/3713 [00:02<00:01, 1057.24it/s] 67%|██████▋   | 2497/3713 [00:02<00:01, 1059.33it/s] 70%|███████   | 2604/3713 [00:02<00:01, 1060.07it/s] 73%|███████▎  | 2711/3713 [00:02<00:00, 1062.41it/s] 76%|███████▌  | 2818/3713 [00:02<00:00, 1061.70it/s] 79%|███████▉  | 2925/3713 [00:02<00:00, 1060.88it/s] 82%|████████▏ | 3032/3713 [00:02<00:00, 1061.89it/s] 85%|████████▍ | 3139/3713 [00:02<00:00, 1064.18it/s] 87%|████████▋ | 3246/3713 [00:03<00:00, 1062.58it/s] 90%|█████████ | 3354/3713 [00:03<00:00, 1067.25it/s] 93%|█████████▎| 3461/3713 [00:03<00:00, 1062.41it/s] 96%|█████████▌| 3570/3713 [00:03<00:00, 1068.52it/s] 99%|█████████▉| 3679/3713 [00:03<00:00, 1073.48it/s]100%|██████████| 3713/3713 [00:03<00:00, 1068.27it/s]
+2026-08-07 18:10:26,127 INFO ramdisk-delay: None
+2026-08-07 18:10:26,130 WARNING enter_restore: [Errno 32] Pipe error
+2026-08-07 18:11:17,406 INFO DONE result=NO_0x12AC

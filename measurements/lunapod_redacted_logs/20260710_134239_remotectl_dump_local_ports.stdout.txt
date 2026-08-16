@@ -1,0 +1,14 @@
+{
+  "ncm-1" : {
+    "interface-name" : "en12",
+    "local-services" : {
+      "com.apple.osanalytics.logRelay" : {
+        "port" : "54060"
+      },
+      "com.apple.osanalytics.logTransfer" : {
+        "port" : "54059"
+      }
+    },
+    "udid" : "[REDACTED-UDID]"
+  }
+}

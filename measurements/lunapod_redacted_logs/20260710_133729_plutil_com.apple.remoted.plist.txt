@@ -1,0 +1,40 @@
+{
+  "_PanicOnCrash" => {
+    "AutomationOnly" => true
+    "PanicOnConsecutiveCrash" => true
+  }
+  "EnableTransactions" => true
+  "EnvironmentVariables" => {
+    "MallocStackLoggingDirectory" => "/private/var/tmp/com.apple.remoted"
+    "PRODUCT_INFO_FILTER_DISABLE" => ""
+  }
+  "HardResourceLimits" => {
+    "NumberOfFiles" => 8192
+  }
+  "KeepAlive" => true
+  "Label" => "com.apple.remoted"
+  "MachServices" => {
+    "com.apple.remoted" => true
+    "com.apple.remoted.compute-platform" => true
+    "com.apple.remoted.control" => true
+    "com.apple.remoted.coredevice" => true
+    "com.apple.remoted.virtualization" => true
+    "com.apple.remoted.watchdog" => true
+  }
+  "ProcessType" => "Interactive"
+  "ProgramArguments" => [
+    0 => "/usr/libexec/remoted"
+  ]
+  "PublishesEvents" => {
+    "com.apple.remoted.compute-platform" => {
+      "DomainInternal" => true
+    }
+    "com.apple.remoted.service" => {
+      "DomainInternal" => true
+    }
+    "com.apple.remoteservicediscovery.events" => true
+  }
+  "SoftResourceLimits" => {
+    "NumberOfFiles" => 8192
+  }
+}

@@ -1,0 +1,20 @@
+InvalidService
+MissingService
+ServiceProhibited
+kAMDInvalidServiceError
+kAMDMissingServiceError
+kAMDRemoteServicesUnsupportedByHostError
+kAMDServiceLimitError
+kAMDServiceProhibitedError
+kAMDStartServiceError
+validateProjectVersion:crashInvalidService:withReply:
+Dynamically allocated AMDError 0x%x corresponds to unknown error message '%@'.
+Fatal connection error 0x%x
+PKI: decoding cert failed with error 0x%08X
+PKI: decoding top-level server cert failed with error 0x%08X
+PKI: decoding trusted root %d failed with error 0x%08X
+PKI: verify cert was issued by trusted root %d failed with error 0x%08X
+Received error 0x%x from GAID, silencing
+_OurErrorStringToAMDError
+kAMDErrorError
+unhandled error 0x%x returned as %d

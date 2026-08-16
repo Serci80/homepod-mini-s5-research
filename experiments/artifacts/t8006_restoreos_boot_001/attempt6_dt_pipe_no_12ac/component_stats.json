@@ -1,0 +1,86 @@
+[
+  {
+    "name": "ACIBT",
+    "len": 2071315,
+    "sha256": "3f7fa6704617205d0b254f03a3116b2ef382324a9f3d7e58526d37e3543249e9",
+    "command": "firmware",
+    "command_ok": true
+  },
+  {
+    "name": "ACIWIFI",
+    "len": 2465475,
+    "sha256": "34184c9dc6a688a64356101d3729db6281e17f06a27d7dd96ddd21f15dcf1399",
+    "command": "firmware",
+    "command_ok": true
+  },
+  {
+    "name": "ANE",
+    "len": 1759639,
+    "sha256": "e0ddc630ef130820da098a2cf55769c5c09162afe36d3d7addf97bfba57589b5",
+    "command": "firmware",
+    "command_ok": true
+  },
+  {
+    "name": "AOP",
+    "len": 1079703,
+    "sha256": "079794c440079d9abf44a20ae71c3696980b6621d22e4e4a4e2236a071a8f78a",
+    "command": "firmware",
+    "command_ok": true
+  },
+  {
+    "name": "GFX",
+    "len": 1158799,
+    "sha256": "9832b32a60cca914af6d463f868d236348a93fdbb9c619f2bcd565f19a540e56",
+    "command": "firmware",
+    "command_ok": true
+  },
+  {
+    "name": "RestoreRTP",
+    "len": 901357,
+    "sha256": "e46ce34472ed9b7f0e47eacbf7c8d012ee7c8596582a10c495ec832aa50f93cd",
+    "command": "firmware",
+    "command_ok": true
+  },
+  {
+    "name": "RestoreTrustCache",
+    "len": 13084,
+    "sha256": "b361ae5cc89cf0b7db35ca03e70a35f710cd3fc46b9d882c3e5214a37438b0e3",
+    "command": "firmware",
+    "command_ok": true
+  },
+  {
+    "name": "SIO",
+    "len": 1159371,
+    "sha256": "2c94b552d2c4e739f69cd26b28b3787d12a9189029ba0d4523341b3c3cd56db1",
+    "command": "firmware",
+    "command_ok": true
+  },
+  {
+    "name": "RestoreRamDisk",
+    "len": 121641370,
+    "sha256": "9b34b659f3e2dbd3c3625b191c1f6d2f0dd8bbbba49a91c05df83111e795c719",
+    "command": "ramdisk",
+    "command_ok": true
+  },
+  {
+    "name": "RestoreDeviceTree",
+    "len": 28406,
+    "sha256": "cd7116fb235874c19a4700e7cc10fc0d49efdff5f0f644fb04202003d153c3db",
+    "command": "devicetree",
+    "command_ok": false,
+    "command_err": "[Errno 32] Pipe error"
+  },
+  {
+    "name": "RestoreSEP",
+    "len": 3398272,
+    "sha256": "59c8b3e8ad95e74dab10d09025a2f4fb060c1e68ae92b9a500fe8ff09df9f585",
+    "command": "rsepfirmware",
+    "command_ok": true
+  },
+  {
+    "name": "RestoreKernelCache",
+    "len": 16970452,
+    "sha256": "50b8a5ded928e5d91450efb383fb7db5a37ec221275917af71a306f9a83387b9",
+    "command": null
+  }
+]

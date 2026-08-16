@@ -1,0 +1,334 @@
+{
+  "result": "NO_0x12AC",
+  "attempt": 10,
+  "strategy": "irecovery_prechain_then_same_IRecv_kernel_immediate_bootx",
+  "devicetree_ok": true,
+  "stopped_on_0x12ac": false,
+  "no_asr_ramrod_session": true,
+  "timing": {
+    "bootx_utc": "2026-08-07T16:41:33.764521Z",
+    "first_12ac": null,
+    "watch_events": [
+      {
+        "t_mono": 0.013977208000000019,
+        "utc": "2026-08-07T16:41:33.271347Z",
+        "apple_pids": [
+          "0x1281"
+        ]
+      }
+    ],
+    "last_1281": {
+      "t_mono": 0.013977208000000019,
+      "utc": "2026-08-07T16:41:33.271347Z",
+      "apple_pids": [
+        "0x1281"
+      ]
+    },
+    "first_empty": null,
+    "first_12ac_watch": null
+  },
+  "post_usb": [
+    "0x1281"
+  ],
+  "post_12ac_descriptors": null,
+  "upload_order": [
+    {
+      "utc": "2026-08-07T16:41:21.210992Z",
+      "args": [
+        "-c",
+        "setenv auto-boot false"
+      ],
+      "rc": 0
+    },
+    {
+      "utc": "2026-08-07T16:41:21.219619Z",
+      "args": [
+        "-c",
+        "saveenv"
+      ],
+      "rc": 0
+    },
+    {
+      "utc": "2026-08-07T16:41:21.284137Z",
+      "args": [
+        "-f",
+        "artifacts/t8006_restoreos_boot_001/ACIBT.personalized.img4"
+      ],
+      "rc": 0
+    },
+    {
+      "utc": "2026-08-07T16:41:21.293266Z",
+      "args": [
+        "-c",
+        "firmware"
+      ],
+      "rc": 0
+    },
+    {
+      "utc": "2026-08-07T16:41:21.367027Z",
+      "args": [
+        "-f",
+        "artifacts/t8006_restoreos_boot_001/ACIWIFI.personalized.img4"
+      ],
+      "rc": 0
+    },
+    {
+      "utc": "2026-08-07T16:41:21.376244Z",
+      "args": [
+        "-c",
+        "firmware"
+      ],
+      "rc": 0
+    },
+    {
+      "utc": "2026-08-07T16:41:21.430291Z",
+      "args": [
+        "-f",
+        "artifacts/t8006_restoreos_boot_001/ANE.personalized.img4"
+      ],
+      "rc": 0
+    },
+    {
+      "utc": "2026-08-07T16:41:21.438583Z",
+      "args": [
+        "-c",
+        "firmware"
+      ],
+      "rc": 0
+    },
+    {
+      "utc": "2026-08-07T16:41:21.475344Z",
+      "args": [
+        "-f",
+        "artifacts/t8006_restoreos_boot_001/AOP.personalized.img4"
+      ],
+      "rc": 0
+    },
+    {
+      "utc": "2026-08-07T16:41:21.483518Z",
+      "args": [
+        "-c",
+        "firmware"
+      ],
+      "rc": 0
+    },
+    {
+      "utc": "2026-08-07T16:41:21.521647Z",
+      "args": [
+        "-f",
+        "artifacts/t8006_restoreos_boot_001/GFX.personalized.img4"
+      ],
+      "rc": 0
+    },
+    {
+      "utc": "2026-08-07T16:41:21.530231Z",
+      "args": [
+        "-c",
+        "firmware"
+      ],
+      "rc": 0
+    },
+    {
+      "utc": "2026-08-07T16:41:21.561663Z",
+      "args": [
+        "-f",
+        "artifacts/t8006_restoreos_boot_001/RestoreRTP.personalized.img4"
+      ],
+      "rc": 0
+    },
+    {
+      "utc": "2026-08-07T16:41:21.570134Z",
+      "args": [
+        "-c",
+        "firmware"
+      ],
+      "rc": 0
+    },
+    {
+      "utc": "2026-08-07T16:41:21.576677Z",
+      "args": [
+        "-f",
+        "artifacts/t8006_restoreos_boot_001/RestoreTrustCache.personalized.img4"
+      ],
+      "rc": 0
+    },
+    {
+      "utc": "2026-08-07T16:41:21.584434Z",
+      "args": [
+        "-c",
+        "firmware"
+      ],
+      "rc": 0
+    },
+    {
+      "utc": "2026-08-07T16:41:21.623051Z",
+      "args": [
+        "-f",
+        "artifacts/t8006_restoreos_boot_001/SIO.personalized.img4"
+      ],
+      "rc": 0
+    },
+    {
+      "utc": "2026-08-07T16:41:21.631844Z",
+      "args": [
+        "-c",
+        "firmware"
+      ],
+      "rc": 0
+    },
+    {
+      "utc": "2026-08-07T16:41:24.990924Z",
+      "args": [
+        "-f",
+        "artifacts/t8006_restoreos_boot_001/RestoreRamDisk.personalized.img4"
+      ],
+      "rc": 0
+    },
+    {
+      "utc": "2026-08-07T16:41:25.007026Z",
+      "args": [
+        "-c",
+        "ramdisk"
+      ],
+      "rc": 0
+    },
+    {
+      "utc": "2026-08-07T16:41:33.033339Z",
+      "args": [
+        "-f",
+        "artifacts/t8006_restoreos_boot_001/RestoreDeviceTree.personalized.img4"
+      ],
+      "rc": 0
+    },
+    {
+      "utc": "2026-08-07T16:41:33.049082Z",
+      "args": [
+        "-c",
+        "devicetree"
+      ],
+      "rc": 0
+    },
+    {
+      "utc": "2026-08-07T16:41:33.154263Z",
+      "args": [
+        "-f",
+        "artifacts/t8006_restoreos_boot_001/RestoreSEP.personalized.img4"
+      ],
+      "rc": 0
+    },
+    {
+      "utc": "2026-08-07T16:41:33.241093Z",
+      "args": [
+        "-c",
+        "rsepfirmware"
+      ],
+      "rc": 0
+    },
+    {
+      "utc": "2026-08-07T16:41:33.257074Z",
+      "args": [
+        "-c",
+        "setenv boot-args rd=md0 nand-enable-reformat=1 -progress"
+      ],
+      "rc": 0
+    },
+    {
+      "utc": "2026-08-07T16:41:33.276199Z",
+      "step": "upload_kernel",
+      "len": 16970452
+    },
+    {
+      "utc": "2026-08-07T16:41:33.764521Z",
+      "step": "bootx",
+      "b_request": 1
+    }
+  ],
+  "components": [
+    {
+      "name": "ACIBT",
+      "len": 2071315,
+      "sha256": "d38b99fa7eac8efae8175ff4b46ab8aa9e44a9a668b7f9ab85a156f83093480e",
+      "path": "/Users/<USER>/Desktop/HomePod_Recovery_Research/artifacts/t8006_restoreos_boot_001/ACIBT.personalized.img4"
+    },
+    {
+      "name": "ACIWIFI",
+      "len": 2465475,
+      "sha256": "0c3bd36c8148a392d62a6708100a73dad49f8f4d27c40b3330ef4f483de40d7d",
+      "path": "/Users/<USER>/Desktop/HomePod_Recovery_Research/artifacts/t8006_restoreos_boot_001/ACIWIFI.personalized.img4"
+    },
+    {
+      "name": "ANE",
+      "len": 1759639,
+      "sha256": "622d0faf8a135380d1cad32711bd199a21b3496799fd0b74965d2273f009a824",
+      "path": "/Users/<USER>/Desktop/HomePod_Recovery_Research/artifacts/t8006_restoreos_boot_001/ANE.personalized.img4"
+    },
+    {
+      "name": "AOP",
+      "len": 1079703,
+      "sha256": "51ed72e91887507281d58a1292c923499e26f8f8f45459c69f766257f03825bb",
+      "path": "/Users/<USER>/Desktop/HomePod_Recovery_Research/artifacts/t8006_restoreos_boot_001/AOP.personalized.img4"
+    },
+    {
+      "name": "GFX",
+      "len": 1158799,
+      "sha256": "17957817fac2393eae1b035e06ebf77acd87ac31fd290943291e3da16e5ac752",
+      "path": "/Users/<USER>/Desktop/HomePod_Recovery_Research/artifacts/t8006_restoreos_boot_001/GFX.personalized.img4"
+    },
+    {
+      "name": "RestoreDeviceTree",
+      "len": 28406,
+      "sha256": "6dce34b2b622e518ee2deb91840b1f43a3fbd9988329c67781722591a0e63d8d",
+      "path": "/Users/<USER>/Desktop/HomePod_Recovery_Research/artifacts/t8006_restoreos_boot_001/RestoreDeviceTree.personalized.img4"
+    },
+    {
+      "name": "RestoreKernelCache",
+      "len": 16970452,
+      "sha256": "f7142ee957f82c9b04ab7d571a86ca3e3d6e70029011bf647057d9c7eef2f24f",
+      "path": "/Users/<USER>/Desktop/HomePod_Recovery_Research/artifacts/t8006_restoreos_boot_001/RestoreKernelCache.personalized.img4"
+    },
+    {
+      "name": "RestoreRTP",
+      "len": 901357,
+      "sha256": "05436d50d3b334a16007c692c37c6ac4709ec866207377ca93dbc4bdbbbf75c9",
+      "path": "/Users/<USER>/Desktop/HomePod_Recovery_Research/artifacts/t8006_restoreos_boot_001/RestoreRTP.personalized.img4"
+    },
+    {
+      "name": "RestoreRamDisk",
+      "len": 121641370,
+      "sha256": "fba5d2d82fb7da807a326d16b02f8573f81cf37fb19830cbda6977f6ab193a29",
+      "path": "/Users/<USER>/Desktop/HomePod_Recovery_Research/artifacts/t8006_restoreos_boot_001/RestoreRamDisk.personalized.img4"
+    },
+    {
+      "name": "RestoreSEP",
+      "len": 3398272,
+      "sha256": "eb6f4a01881655fe6f1ae228ed2ae8f2dce030ec0c3b89c75700c5ca4091be47",
+      "path": "/Users/<USER>/Desktop/HomePod_Recovery_Research/artifacts/t8006_restoreos_boot_001/RestoreSEP.personalized.img4"
+    },
+    {
+      "name": "RestoreTrustCache",
+      "len": 13084,
+      "sha256": "3e9fb4064b330d0ede0dc1c0be48dfb7d5cd9577ac472e6122b5871dfcf7df30",
+      "path": "/Users/<USER>/Desktop/HomePod_Recovery_Research/artifacts/t8006_restoreos_boot_001/RestoreTrustCache.personalized.img4"
+    },
+    {
+      "name": "SIO",
+      "len": 1159371,
+      "sha256": "b9f01a11323c3de0de99893851c9aba8710a5556c22b2cba42e804bfb1aaee41",
+      "path": "/Users/<USER>/Desktop/HomePod_Recovery_Research/artifacts/t8006_restoreos_boot_001/SIO.personalized.img4"
+    }
+  ],
+  "tss": {
+    "nonce_ap": "<REDACTED_NONCE>",
+    "nonce_sep": "<REDACTED_NONCE>",
+    "ApImg4Ticket_len": 6511
+  },
+  "build": {
+    "ipsw": "AudioAccessory5,1_26.6_23L773_Restore.ipsw",
+    "ProductBuildVersion": "23L773",
+    "RestoreBehavior": "Erase"
+  },
+  "RestoreLogo": {
+    "present": false,
+    "action": "document_only_skip_send"
+  }
+}

@@ -1,0 +1,134 @@
+{
+    "info": {
+        "arguments": [
+            "devicectl",
+            "device",
+            "info",
+            "details",
+            "--device",
+            "<REDACTED_NAME>",
+            "--json-output",
+            "/Users/<USER>/Desktop/homepod_research_booted_20260711_161113/devicectl_details.json"
+        ],
+        "commandType": "devicectl.device.info.details",
+        "environment": {
+            "TERM": "xterm-256color"
+        },
+        "jsonVersion": 2,
+        "outcome": "success",
+        "version": "477.39"
+    },
+    "result": {
+        "capabilities": [
+            {
+                "featureIdentifier": "com.apple.coredevice.feature.acquireusageassertion",
+                "name": "Acquire Usage Assertion"
+            },
+            {
+                "featureIdentifier": "com.apple.dt.serviceconnection.create",
+                "name": "Create Service Connection"
+            },
+            {
+                "featureIdentifier": "com.apple.dt.servicesocket.create",
+                "name": "Create Service Socket"
+            },
+            {
+                "featureIdentifier": "com.apple.coredevice.feature.disconnectdevice",
+                "name": "Disconnect from Device"
+            },
+            {
+                "featureIdentifier": "com.apple.coredevice.feature.enableddiservices",
+                "name": "Enable Developer Disk Image Services"
+            },
+            {
+                "featureIdentifier": "com.apple.coredevice.feature.getlockstate",
+                "name": "Get Lock State"
+            },
+            {
+                "featureIdentifier": "com.apple.coredevice.feature.tags",
+                "name": "Modify Tags"
+            },
+            {
+                "featureIdentifier": "com.apple.coredevice.feature.default.user.credentials",
+                "name": "Modify credentials for default users for a device"
+            },
+            {
+                "featureIdentifier": "com.apple.dt.customer.postdarwinnotification",
+                "name": "Post Darwin Notification"
+            },
+            {
+                "featureIdentifier": "com.apple.dt.profile",
+                "name": "Service Hub Profile"
+            },
+            {
+                "featureIdentifier": "com.apple.coredevice.feature.unpairdevice",
+                "name": "Unpair Device"
+            }
+        ],
+        "connectionProperties": {
+            "authenticationType": "manualPairing",
+            "isMobileDeviceOnly": false,
+            "lastConnectionDate": "2026-07-11T14:11:14.548Z",
+            "localHostnames": [
+                "<REDACTED_NAME>.coredevice.local",
+                "<UUID>.coredevice.local",
+                "<REDACTED_DEVICE_ID>.coredevice.local"
+            ],
+            "pairingState": "paired",
+            "potentialHostnames": [
+                "<REDACTED_NAME>.coredevice.local",
+                "<UUID>.coredevice.local",
+                "<REDACTED_DEVICE_ID>.coredevice.local"
+            ],
+            "transportType": "wired",
+            "tunnelIPAddress": "fd2a:9cdc:cbc3::1",
+            "tunnelState": "connected",
+            "tunnelTransportProtocol": "tcp"
+        },
+        "deviceProperties": {
+            "bootState": "booted",
+            "ddiServicesAvailable": false,
+            "developerModeStatus": "enabled",
+            "hasInternalOSBuild": false,
+            "name": "<REDACTED_NAME>",
+            "osBuildUpdate": "23L471",
+            "osVersionNumber": "26.5"
+        },
+        "hardwareProperties": {
+            "cpuType": {
+                "name": "arm64e",
+                "subType": 2,
+                "type": 16777228
+            },
+            "deviceType": "homePod",
+            "ecid": <REDACTED_DEVICE_ID>,
+            "hardwareModel": "B520AP",
+            "isProductionFused": true,
+            "marketingName": "HomePod mini",
+            "platform": "tvOS",
+            "productType": "AudioAccessory5,1",
+            "reality": "physical",
+            "serialNumber": "<REDACTED_DEVICE_ID>",
+            "supportedCPUTypes": [
+                {
+                    "name": "arm64e",
+                    "subType": 2,
+                    "type": 16777228
+                },
+                {
+                    "name": "arm64",
+                    "subType": 0,
+                    "type": 16777228
+                }
+            ],
+            "supportedDeviceFamilies": [
+                5
+            ],
+            "thinningProductType": "AudioAccessory5,1",
+            "udid": "<REDACTED_DEVICE_ID>"
+        },
+        "identifier": "<UUID>",
+        "tags": [],
+        "visibilityClass": "default"
+    }
+}

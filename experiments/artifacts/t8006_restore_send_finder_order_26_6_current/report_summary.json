@@ -1,0 +1,21 @@
+{
+  "result": "NO_0x12AC",
+  "hit": null,
+  "sent_components": [
+    "ACIWIFI",
+    "SIO",
+    "AOP",
+    "RestoreRTP",
+    "ANE",
+    "ACIBT",
+    "GFX",
+    "RestoreTrustCache",
+    "RestoreRamDisk",
+    "RestoreDeviceTree",
+    "RestoreSEP",
+    "RestoreKernelCache"
+  ],
+  "bootx_b_request": 1,
+  "no_asr_or_ramrod": true,
+  "nvram_modified": false
+}

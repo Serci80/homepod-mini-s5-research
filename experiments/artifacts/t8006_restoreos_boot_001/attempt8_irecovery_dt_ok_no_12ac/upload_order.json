@@ -1,0 +1,168 @@
+[
+  {
+    "utc": "2026-08-07T16:31:44.127681Z",
+    "step": "irecovery_c",
+    "command": "setenv auto-boot false",
+    "rc": 0
+  },
+  {
+    "utc": "2026-08-07T16:31:44.143550Z",
+    "step": "irecovery_c",
+    "command": "saveenv",
+    "rc": 0
+  },
+  {
+    "utc": "2026-08-07T16:31:44.210812Z",
+    "step": "irecovery_f",
+    "file": "ACIBT.personalized.img4",
+    "rc": 0
+  },
+  {
+    "utc": "2026-08-07T16:31:44.222707Z",
+    "step": "irecovery_c",
+    "command": "firmware",
+    "rc": 0
+  },
+  {
+    "utc": "2026-08-07T16:31:44.300595Z",
+    "step": "irecovery_f",
+    "file": "ACIWIFI.personalized.img4",
+    "rc": 0
+  },
+  {
+    "utc": "2026-08-07T16:31:44.314010Z",
+    "step": "irecovery_c",
+    "command": "firmware",
+    "rc": 0
+  },
+  {
+    "utc": "2026-08-07T16:31:44.372962Z",
+    "step": "irecovery_f",
+    "file": "ANE.personalized.img4",
+    "rc": 0
+  },
+  {
+    "utc": "2026-08-07T16:31:44.386463Z",
+    "step": "irecovery_c",
+    "command": "firmware",
+    "rc": 0
+  },
+  {
+    "utc": "2026-08-07T16:31:44.426050Z",
+    "step": "irecovery_f",
+    "file": "AOP.personalized.img4",
+    "rc": 0
+  },
+  {
+    "utc": "2026-08-07T16:31:44.437784Z",
+    "step": "irecovery_c",
+    "command": "firmware",
+    "rc": 0
+  },
+  {
+    "utc": "2026-08-07T16:31:44.479159Z",
+    "step": "irecovery_f",
+    "file": "GFX.personalized.img4",
+    "rc": 0
+  },
+  {
+    "utc": "2026-08-07T16:31:44.490535Z",
+    "step": "irecovery_c",
+    "command": "firmware",
+    "rc": 0
+  },
+  {
+    "utc": "2026-08-07T16:31:44.524832Z",
+    "step": "irecovery_f",
+    "file": "RestoreRTP.personalized.img4",
+    "rc": 0
+  },
+  {
+    "utc": "2026-08-07T16:31:44.536092Z",
+    "step": "irecovery_c",
+    "command": "firmware",
+    "rc": 0
+  },
+  {
+    "utc": "2026-08-07T16:31:44.545140Z",
+    "step": "irecovery_f",
+    "file": "RestoreTrustCache.personalized.img4",
+    "rc": 0
+  },
+  {
+    "utc": "2026-08-07T16:31:44.554693Z",
+    "step": "irecovery_c",
+    "command": "firmware",
+    "rc": 0
+  },
+  {
+    "utc": "2026-08-07T16:31:44.595216Z",
+    "step": "irecovery_f",
+    "file": "SIO.personalized.img4",
+    "rc": 0
+  },
+  {
+    "utc": "2026-08-07T16:31:44.605611Z",
+    "step": "irecovery_c",
+    "command": "firmware",
+    "rc": 0
+  },
+  {
+    "utc": "2026-08-07T16:31:47.956285Z",
+    "step": "irecovery_f",
+    "file": "RestoreRamDisk.personalized.img4",
+    "rc": 0
+  },
+  {
+    "utc": "2026-08-07T16:31:47.973678Z",
+    "step": "irecovery_c",
+    "command": "ramdisk",
+    "rc": 0
+  },
+  {
+    "utc": "2026-08-07T16:31:56.001487Z",
+    "step": "irecovery_f",
+    "file": "RestoreDeviceTree.personalized.img4",
+    "rc": 0
+  },
+  {
+    "utc": "2026-08-07T16:31:56.017633Z",
+    "step": "irecovery_c",
+    "command": "devicetree",
+    "rc": 0
+  },
+  {
+    "utc": "2026-08-07T16:31:56.125045Z",
+    "step": "irecovery_f",
+    "file": "RestoreSEP.personalized.img4",
+    "rc": 0
+  },
+  {
+    "utc": "2026-08-07T16:31:56.209527Z",
+    "step": "irecovery_c",
+    "command": "rsepfirmware",
+    "rc": 0
+  },
+  {
+    "utc": "2026-08-07T16:31:56.695410Z",
+    "step": "irecovery_f",
+    "file": "RestoreKernelCache.personalized.img4",
+    "rc": 0
+  },
+  {
+    "utc": "2026-08-07T16:31:56.713560Z",
+    "step": "irecovery_c",
+    "command": "setenv boot-args rd=md0 nand-enable-reformat=1 -progress",
+    "rc": 0
+  },
+  {
+    "utc": "2026-08-07T16:31:56.716305Z",
+    "step": "bootx"
+  },
+  {
+    "utc": "2026-08-07T16:31:56.726524Z",
+    "step": "irecovery_c",
+    "command": "bootx",
+    "rc": 0
+  }
+]

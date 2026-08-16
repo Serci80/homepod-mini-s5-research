@@ -1,0 +1,2 @@
+    -exports:
+        0x000050BC  _remote_service_supports_feature

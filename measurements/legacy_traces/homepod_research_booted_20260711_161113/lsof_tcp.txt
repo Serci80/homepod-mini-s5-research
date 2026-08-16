@@ -1,0 +1,9 @@
+# Offene TCP-Sockets relevanter Prozesse
+# Zeitpunkt: Sa. 11 Juli 2026 16:11:15 CEST
+# Befehl: sh -c 
+        lsof -nP -iTCP 2>/dev/null \
+        | grep -Ei \
+        "coredevice|mobiledevice|usbmux|remoted|homepod|fdea:" \
+        || true
+    
+

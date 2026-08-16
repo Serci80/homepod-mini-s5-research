@@ -1,0 +1,19 @@
+{
+  "utc": "2026-08-12T19:29:35.946068Z",
+  "attempt": 11,
+  "strategy": "irecovery_cli_io",
+  "ap_nonce": "<REDACTED_NONCE>",
+  "sep_nonce": "<REDACTED_NONCE>",
+  "device_info": {
+    "SDOM": "01",
+    "CPID": "8006",
+    "CPRV": "11",
+    "CPFM": "03",
+    "SCEP": "01",
+    "BDID": "22",
+    "ECID": "<REDACTED_DEVICE_ID>",
+    "IBFL": "3D",
+    "SRNM": "<REDACTED_DEVICE_ID>"
+  },
+  "build-version": "iBoot-13822.120.5"
+}

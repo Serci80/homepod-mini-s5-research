@@ -1,0 +1,8 @@
+role,path,symbol,mechanism,leads_to,uvdm
+primary_transition_api,/System/Library/PrivateFrameworks/MobileDevice.framework/Versions/A/MobileDevice,AMDeviceEnterRecovery,usbmux lockdown Request=EnterRecovery,USB 0x1281,NO
+alternate_reboot_api,same MobileDevice,AMRestorableDeviceRebootToRecovery -> MDRemoteServiceRebootToRecoveryWithError,XPC rebootDeviceToRecoveryForUUID:type:,Recovery (device-side reboot path),NO
+finder_restore_agent,/System/Library/PrivateFrameworks/AMPDevices.framework/Versions/A/Support/AMPDevicesAgent,imports AMDeviceEnterRecovery + AMRestorableDeviceRestore,LaunchAgent com.apple.AMPDevicesAgent / mach com.apple.amp.devicesd,0x12B0->0x1281->0x12AC,NO
+configurator,Apple Configurator / MobileDeviceKit / DeviceService,AMDeviceEnterRecovery / ACUEnterRecoveryServiceRequest,Configurator UI/XPC,0x1281,NO
+uvdm_mode_only,kernel AppleUVDMAceInterface,setUVDMMode / mUFC,PD UVDM FourCC enable/disable,NOT USB Recovery PID,YES (kernel only)
+uvdm_reset_only,kernel AppleUVDMAceInterface,resetAccess / aUFC|2,Endpoint access reset flag,NOT USB Recovery PID,YES (kernel only)
+uvdm_userspace_api,AppleUVDMLib.plugin,open/close/access/stream/lockBus/transport,CFPlugIn IOKit,no setUVDMMode export; no recovery,API only

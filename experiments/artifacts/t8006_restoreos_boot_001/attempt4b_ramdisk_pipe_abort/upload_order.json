@@ -1,0 +1,55 @@
+[
+  {
+    "utc": "2026-08-07T16:10:22.015829Z",
+    "step": "send_component_and_command",
+    "name": "ACIBT",
+    "command": "firmware"
+  },
+  {
+    "utc": "2026-08-07T16:10:22.110610Z",
+    "step": "send_component_and_command",
+    "name": "ACIWIFI",
+    "command": "firmware"
+  },
+  {
+    "utc": "2026-08-07T16:10:22.193348Z",
+    "step": "send_component_and_command",
+    "name": "ANE",
+    "command": "firmware"
+  },
+  {
+    "utc": "2026-08-07T16:10:22.254661Z",
+    "step": "send_component_and_command",
+    "name": "AOP",
+    "command": "firmware"
+  },
+  {
+    "utc": "2026-08-07T16:10:22.297682Z",
+    "step": "send_component_and_command",
+    "name": "GFX",
+    "command": "firmware"
+  },
+  {
+    "utc": "2026-08-07T16:10:22.342214Z",
+    "step": "send_component_and_command",
+    "name": "RestoreRTP",
+    "command": "firmware"
+  },
+  {
+    "utc": "2026-08-07T16:10:22.394560Z",
+    "step": "send_component_and_command",
+    "name": "RestoreTrustCache",
+    "command": "firmware"
+  },
+  {
+    "utc": "2026-08-07T16:10:22.404672Z",
+    "step": "send_component_and_command",
+    "name": "SIO",
+    "command": "firmware"
+  },
+  {
+    "utc": "2026-08-07T16:10:22.448884Z",
+    "step": "send_component",
+    "name": "RestoreRamDisk"
+  }
+]

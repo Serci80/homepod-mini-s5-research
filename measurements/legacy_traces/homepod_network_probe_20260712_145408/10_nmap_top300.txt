@@ -1,0 +1,18 @@
+Starting Nmap 7.99 ( https://nmap.org ) at 2026-07-12 14:59 +0200
+Nmap scan report for <PRIVATE_IP>
+Host is up (0.0083s latency).
+Not shown: 295 closed tcp ports (conn-refused)
+PORT      STATE SERVICE       VERSION
+5000/tcp  open  rtsp
+7000/tcp  open  rtsp
+7100/tcp  open  font-service?
+49152/tcp open  tcpwrapped
+49153/tcp open  unknown
+1 service unrecognized despite returning data. If you know the service/version, please submit the following fingerprint at https://nmap.org/cgi-bin/submit.cgi?new-service :
+SF-Port7100-TCP:V=7.99%I=2%D=7/12%Time=6A538FC2%P=arm-apple-darwin25.3.0%r
+SF:(GetRequest,8D,"HTTP/1\.1\x20403\x20Forbidden\r\nContent-Length:\x200\r
+SF:\nServer:\x20AirTunes/950\.7\.1\r\nX-Apple-ProcessingTime:\x200\r\nX-Ap
+SF:ple-RequestReceivedTimestamp:\x201319591\r\n\r\n");
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+Nmap done: 1 IP address (1 host up) scanned in 32.33 seconds

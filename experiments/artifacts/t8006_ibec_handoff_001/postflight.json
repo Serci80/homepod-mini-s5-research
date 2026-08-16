@@ -1,0 +1,30 @@
+{
+  "utc": "2026-08-07T15:42:59.802205Z",
+  "usb_apple": [
+    {
+      "bus": 0,
+      "address": 1,
+      "idProduct": 4737,
+      "idProduct_hex": "0x1281"
+    }
+  ],
+  "error": null,
+  "mode": "Mode.RECOVERY_MODE_2",
+  "mode_name": "RECOVERY_MODE_2",
+  "device_info": {
+    "SDOM": "01",
+    "CPID": "8006",
+    "CPRV": "11",
+    "CPFM": "03",
+    "SCEP": "01",
+    "BDID": "22",
+    "ECID": "<REDACTED_DEVICE_ID>",
+    "IBFL": "3C",
+    "SRNM": "<REDACTED_DEVICE_ID>"
+  },
+  "ap_nonce": "<REDACTED_NONCE>",
+  "sep_nonce": "<REDACTED_NONCE>",
+  "hardware_model": "b520ap",
+  "serial_string": "<REDACTED_DEVICE_ID>",
+  "product_string": "Apple Mobile Device (Recovery Mode)"
+}

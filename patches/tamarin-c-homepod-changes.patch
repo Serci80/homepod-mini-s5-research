@@ -1,0 +1,257 @@
+# External project: tamarin-c
+# Upstream: https://github.com/stacksmashing/tamarin-c.git
+# Base commit: f8309af2d733e23cb9e7a154dad8322a8239ab00
+# Contains only our local changes; upstream source is not included.
+
+diff --git a/README.md b/README.md
+index 0814958..63d0104 100644
+--- a/README.md
++++ b/README.md
+@@ -1,19 +1,25 @@
+-# Tamarin-C
++# Tamarin-C (HomePod mini fork)
+ 
+-A tool to explore USB-C on Apple devices using the [Tamarin C Hardware](https://github.com/stacksmashing/tamarin-c-hw).
++Fork of [stacksmashing/tamarin-c](https://github.com/stacksmashing/tamarin-c) for use with the [Tamarin C Hardware](https://github.com/stacksmashing/tamarin-c-hw).
++
++**HomePod changes:** see [`HOMEPOD.md`](HOMEPOD.md). Perform packing for `0x0606` / `0x0306` / `0x4606` follows macvdmtool info-pack style proven on AudioAccessory5,1. This does **not** invent SecureROM `0x1227`.
+ 
+ With the firmware flashed you should get two serial ports: One for control, and one for UART. On the control port you should be able to see the following menu:
+ 
+ ```
+ 1: JTAG Mode (with Tamarin Probe support)
+ !: JTAG Mode (For external debugger)
+-2: DCSD Mode (with UART in Tamarin)
++2: DCSD Mode (with UART in Tamarin) [iPhone PinMap]
+ @: DCSD Mode (For external probe)
+ 3: Reboot device
+ A: Map internal bus 1 (ACE SPMI on iPhone 15, I2C on macs)
+ B: Map internal bus 2 (Unknown on iPhone 15, I2C ACE communication on macs)
+-D: Enter DFU (Debug USB)
+-F: Fetch supported VDM actions
++D: DFU/Hold 0x0106 (HomePod ACK; NOT SecureROM 0x1227)
++H: DFU USB 0x0606 HomePod packing (info→0x12 once)
++I: DFU USB 0x0606 iPhone legacy PinMap (stock Tamarin)
++G: Debug USB 0x4606 HomePod packing (often NAK)
++S: UART 0x0306 HomePod packing (info→0x12)
++F: Fetch supported VDM actions (query only)
+ M: Set pin mapping
+ ```
+ 
+diff --git a/main.c b/main.c
+index b4d5a76..823ca6c 100644
+--- a/main.c
++++ b/main.c
+@@ -283,32 +283,83 @@ void vdm_send_reboot(tamarin_configuration *config)
+ 
+ void vdm_dfu_hold(tamarin_configuration *config)
+ {
+-    uint32_t arg = 0x8001UL << 16;
++    /* Same 3-word form as macvdmtool dfu — HomePod mini ACK'd this (LED off, no USB enum). */
+     uint32_t vdm[] = { 0x5ac8012, 0x0106, 0x80010000};
+     vdm_send_msg(config->usb_pd, vdm, ARRAY_SIZE(vdm));
+-    uprintf(">VDM DFU (0x0106)\r\n");
++    uprintf(">VDM DFU/Hold 0x0106 (NOT SecureROM 0x1227)\r\n");
++}
++
++/*
++ * HomePod / Ace2 (cd3217) style Perform: list-info packing as macvdmtool dfuusb.
++ * Live HomePod: info 0x0606 → 0x01820000 → Perform {0x5ac8012, 0x01820606} → ACK,
++ * still CC-only (no host USB enum). Stock Tamarin used PinMap<<16|id + extra arg — wrong for mini.
++ */
++static int vdm_fetch_action_info_payload(tamarin_usb_pd *usb_pd, uint16_t action_id, uint32_t *payload_out)
++{
++    uint32_t out[16];
++    size_t out_len = 0;
++    uint32_t vdm[] = {0x5ac8011, action_id};
++
++    vdm_send_msg_blocking(usb_pd, vdm, 2, out, &out_len, 1000);
++    if (out_len < 2) {
++        uprintf("action-info 0x%04X: not enough data (len=%u)\r\n", action_id, (unsigned)out_len);
++        return -1;
++    }
++    /* out[0]=ACK header (e.g. 0x05ac8051), out[1]=info payload word */
++    *payload_out = out[1];
++    uprintf("action-info 0x%04X: hdr=0x%08X payload=0x%08X\r\n",
++            action_id, out[0], out[1]);
++    return 0;
++}
++
++/* Gated Perform: 0x11 → pack (info & 0xffff0000)|id → one 0x12 (macvdmtool generic). */
++static void vdm_perform_info_packed(tamarin_configuration *config, uint16_t action_id)
++{
++    uint32_t info_payload = 0;
++    if (vdm_fetch_action_info_payload(config->usb_pd, action_id, &info_payload) != 0) {
++        uprintf("Abort Perform: no action-info.\r\n");
++        return;
++    }
++    uint32_t packed = (info_payload & 0xffff0000u) | (uint32_t)action_id;
++    uint32_t vdm[] = {0x5ac8012, packed};
++    uprintf("Perform HomePod-style: {0x%08X, 0x%08X}\r\n", vdm[0], vdm[1]);
++    vdm_send_msg(config->usb_pd, vdm, ARRAY_SIZE(vdm));
+ }
+ 
+ void vdm_dfu_usb(tamarin_configuration *config)
++{
++    /* Default = HomePod/macvdmtool packing (replaces stock iPhone PinMap path). */
++    uprintf(">VDM DFU USB 0x0606 (HomePod info-packed)\r\n");
++    vdm_perform_info_packed(config, 0x0606);
++}
++
++void vdm_dfu_usb_iphone_legacy(tamarin_configuration *config)
+ {
+     uint32_t arg = 0x8001UL << 16;
+-    vdm_apple_perform_action(config->usb_pd, 0,0, 0, PIN_MAPPING_DPDN2, 0x606, &arg, 1);
+-    uprintf(">VDM DFU USB (0x606)\r\n");
++    vdm_apple_perform_action(config->usb_pd, 0, 0, 0, PIN_MAPPING_DPDN2, 0x606, &arg, 1);
++    uprintf(">VDM DFU USB 0x606 (iPhone legacy PinMap path)\r\n");
+ }
+ 
+ void vdm_debug_usb(tamarin_configuration *config)
+ {
+-    uint32_t arg = 0x8001UL << 16;
+-    vdm_apple_perform_action(config->usb_pd, 0, 0, 0, PIN_MAPPING_DPDN2, 0x4606, &arg, 1);
+-    uprintf(">VDM Debug USB (0x4606)\r\n");
++    /* HomePod mini: Perform 0x4606 was NAK with macvdmtool — expect same. */
++    uprintf(">VDM Debug USB 0x4606 (HomePod often NAK — sending info-packed once)\r\n");
++    vdm_perform_info_packed(config, 0x4606);
++}
++
++void vdm_send_uart_homepod(tamarin_configuration *config)
++{
++    uprintf(">VDM UART 0x0306 (HomePod info-packed)\r\n");
++    vdm_perform_info_packed(config, 0x0306);
+ }
+ 
+ 
+ 
+ void vdm_send_uart(tamarin_configuration *config)
+ {
++    /* iPhone/Mac stock path (PinMap in Perform word). Prefer 'S' on HomePod mini. */
+     vdm_apple_perform_action(config->usb_pd, 0, 0, 0, config->uart_pins, 0x306, NULL, 0);
+-    uprintf(">VDM serial on %s\r\n", MAPPING_TO_STRING[config->uart_pins]);
++    uprintf(">VDM serial on %s (legacy PinMap)\r\n", MAPPING_TO_STRING[config->uart_pins]);
+ }
+ void vdm_send_swd(tamarin_configuration *config)
+ {
+@@ -422,9 +473,9 @@ typedef struct menu {
+ 
+     // Used during mapping select to keep the selected bus selection.
+     int mapping_selected_bus;
+-};
++} menu_t;
+ 
+-struct menu menu = {
++menu_t menu = {
+     .state = MENU_STATE_MAIN
+ };
+ 
+@@ -519,7 +570,22 @@ void cmd_map_410(tamarin_configuration *config) {
+ 
+ void cmd_dfu(tamarin_configuration *config) {
+     vdm_dfu_hold(config);
++}
++
++void cmd_dfu_usb_homepod(tamarin_configuration *config) {
++    vdm_dfu_usb(config);
++}
++
++void cmd_dfu_usb_iphone_legacy(tamarin_configuration *config) {
++    vdm_dfu_usb_iphone_legacy(config);
++}
++
++void cmd_debug_usb_homepod(tamarin_configuration *config) {
++    vdm_debug_usb(config);
++}
+ 
++void cmd_uart_homepod(tamarin_configuration *config) {
++    vdm_send_uart_homepod(config);
+ }
+ 
+ void cmd_fetch_actions(tamarin_configuration *config) {
+@@ -554,15 +620,17 @@ typedef struct tamarin_command {
+ tamarin_command commands[] = {
+     {.key = '1', .description = "JTAG Mode (with Tamarin Probe support)", .implementation = cmd_jtag_mode},
+     {.key = '!', .description = "JTAG Mode (For external debugger)", .implementation = cmd_jtag_mode_no_probe},
+-    {.key = '2', .description = "DCSD Mode (with UART in Tamarin)", .implementation = cmd_uart_mode},
++    {.key = '2', .description = "DCSD Mode (with UART in Tamarin) [iPhone PinMap]", .implementation = cmd_uart_mode},
+     {.key = '@', .description = "DCSD Mode (For external probe)", .implementation = cmd_uart_mode_no_probe},
+     {.key = '3', .description = "Reboot device", .implementation = cmd_reboot_device},
+     {.key = 'A', .description = "Map internal bus 1 (ACE SPMI on iPhone 15, I2C on macs)", .implementation = cmd_map_bus1},
+     {.key = 'B', .description = "Map internal bus 2 (Unknown on iPhone 15, I2C ACE communication on macs)", .implementation = cmd_map_bus2},
+-    // {.key = 'W', .description = "Map weird UART (iPhone 15) on SBU", .implementation = cmd_map_weird_uart},
+-    {.key = 'D', .description = "Enter DFU (Debug USB)", .implementation = cmd_dfu},
+-    {.key = 'F', .description = "Fetch supported VDM actions", .implementation = cmd_fetch_actions},
+-    // {.key = '4', .description = "Send 0x410 mode (on SBU)", .implementation = cmd_map_410},
++    {.key = 'D', .description = "DFU/Hold 0x0106 (HomePod ACK; NOT SecureROM 0x1227)", .implementation = cmd_dfu},
++    {.key = 'H', .description = "DFU USB 0x0606 HomePod packing (info→0x12 once)", .implementation = cmd_dfu_usb_homepod},
++    {.key = 'I', .description = "DFU USB 0x0606 iPhone legacy PinMap (stock Tamarin)", .implementation = cmd_dfu_usb_iphone_legacy},
++    {.key = 'G', .description = "Debug USB 0x4606 HomePod packing (often NAK)", .implementation = cmd_debug_usb_homepod},
++    {.key = 'S', .description = "UART 0x0306 HomePod packing (info→0x12)", .implementation = cmd_uart_homepod},
++    {.key = 'F', .description = "Fetch supported VDM actions (query only)", .implementation = cmd_fetch_actions},
+     {.key = 'M', .description = "Set pin mapping\r\n", .implementation = cmd_set_pin_mapping},
+     {.key = 'R', .description = "Reset Tamarin Cable", .implementation = cmd_reset_tamarin},
+     {.key = 'U', .description = "Tamarin firmware update mode", .implementation = cmd_firmware_update},
+@@ -570,7 +638,8 @@ tamarin_command commands[] = {
+ 
+ 
+ void print_menu() {
+-    uprintf("\r\nTamarin-C\r\n\r\nHello 37c3!\r\n\r\n");
++    uprintf("\r\nTamarin-C (HomePod mini fork)\r\n");
++    uprintf("Stock PDO=5V only. Start with F. H/D do not create 0x1227 alone.\r\n\r\n");
+     for(int i = 0; i < sizeof(commands)/sizeof(tamarin_command); i++) {
+         uprintf("%c: %s\r\n", commands[i].key, commands[i].description);
+     }
+diff --git a/usb_pd.h b/usb_pd.h
+index 9f1f430..1fcab7f 100644
+--- a/usb_pd.h
++++ b/usb_pd.h
+@@ -57,8 +57,8 @@ typedef struct tamarin_usb_pd {
+ 
+ 
+ 
+-void vbus_on();
+-void vbus_off();
++void vbus_on(tamarin_usb_pd *usb_pd);
++void vbus_off(tamarin_usb_pd *usb_pd);
+ 
+ bool usb_pd_init(tamarin_usb_pd *usb_pd, uint32_t pin_scl, uint32_t pin_sda, uint32_t pin_int);
+ void usb_pd_enable_interrupt(tamarin_usb_pd *usb_pd);
+
+diff --git a/HOMEPOD.md b/HOMEPOD.md
+new file mode 100644
+--- /dev/null
++++ b/HOMEPOD.md
+@@ -0,0 +1,32 @@
++# Tamarin-C — HomePod mini fork notes
++
++Upstream: [stacksmashing/tamarin-c](https://github.com/stacksmashing/tamarin-c) (iPhone 15 / Mac).  
++This tree adapts **Perform packing** to what was live-proven on **AudioAccessory5,1** via macvdmtool.
++
++## What this changes
++
++| Key | Behavior |
++|-----|----------|
++| `F` | Action list (query) — start here |
++| `D` | DFU/**Hold** `0x0106` (3-word) — label fixed; **not** SecureROM `0x1227` |
++| `H` | DFU USB `0x0606`: action-info → pack `(info&0xffff0000)\|id` → one Perform (macvdmtool `dfuusb`) |
++| `I` | Stock iPhone PinMap path for `0x0606` (legacy) |
++| `G` | Debug USB `0x4606` info-packed (HomePod often **NAK**) |
++| `S` | UART `0x0306` info-packed |
++
++## What this does **not** do
++
++- Does **not** create SecureROM DFU / `0x1227` / usbliter8 by itself.
++- On HomePod, `0x0106` / `0x0606` already **ACK’d** with macvdmtool while USB stayed **CC-only**.
++- Stock Tamarin PDO remains **5 V** (`usb_pd.c`). HomePod often wants **9 V** PD for a clean BootedOS — hardware supply must support any PDO change.
++
++## Expected first live test (board required)
++
++1. Flash this firmware UF2 to Tamarin-C hardware.  
++2. Pod on Tamarin USB-C (no case open).  
++3. Serial control port → `F` → confirm list includes `0x0106` / `0x0606` / `0x0306`.  
++4. Optional: `H` once — expect ACK words similar to `{0x05ac8012, 0x01820606}` path; still no host `0x1227` alone.
++
++## License
++
++GPLv3 as upstream. HomePod adaptations are research notes for private lab use.

@@ -1,0 +1,28 @@
+{
+  "phase7_captures_dir": "/Users/<USER>/Desktop/HomePod_Audio_Research_Working/phase7_usb_mic_activity/captures",
+  "phase7_pcap_count": 0,
+  "phase7_pcaps": [],
+  "required": [
+    "baseline ~20s on en12 and/or en13",
+    "confirmed Siri timestamp",
+    "active ~30s window"
+  ],
+  "out_of_scope_nearby": [
+    {
+      "path": "/private/tmp/test007_homepod.pcap",
+      "bytes": 2973696,
+      "mtime": "2026-07-12T17:05:30Z",
+      "empty": false,
+      "why_not_phase7": "tcpdump -i en0 host <LAN-IP> (WLAN path), not USB en12/en13; not labeled baseline/active Phase-7 artifacts",
+      "readable_packet_lines": 14552,
+      "file_bytes": 2973696
+    },
+    {
+      "path": "/Users/<USER>/Desktop/LunaPod_Export/exports/test007_mic_activity/raw/homepod.pcap",
+      "bytes": 0,
+      "mtime": "2026-07-12T15:00:47Z",
+      "empty": true,
+      "why_not_phase7": "0-byte file in older test007 export; not en12/en13 baseline/active split"
+    }
+  ]
+}

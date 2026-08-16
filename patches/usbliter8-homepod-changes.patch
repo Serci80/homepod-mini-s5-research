@@ -1,0 +1,967 @@
+# External project: usbliter8
+# Upstream: https://github.com/prdgmshift/usbliter8.git
+# Base commit: afe8b5c8998fce63e76c0b2a88c606c61e2950c7
+# Contains only our local changes; upstream source is not included.
+
+diff --git a/CMakeLists.txt b/CMakeLists.txt
+index 8233bb6..91d68f5 100644
+--- a/CMakeLists.txt
++++ b/CMakeLists.txt
+@@ -42,6 +42,16 @@ target_compile_definitions(usbliter8 PRIVATE
+     PICO_PRINTF_SUPPORT_PTRDIFF_T=0
+ )
+ 
++option(USBLITER8_DIAG "CDC diagnose logging (wait for host, status lines)" OFF)
++if (USBLITER8_DIAG)
++    target_compile_definitions(usbliter8 PRIVATE USBLITER8_DIAG=1)
++endif()
++
++option(USBLITER8_GPIO_DIAG "GPIO heartbeat to prove firmware is running" OFF)
++if (USBLITER8_GPIO_DIAG)
++    target_compile_definitions(usbliter8 PRIVATE USBLITER8_GPIO_DIAG=1)
++endif()
++
+ pico_enable_stdio_uart(usbliter8 0)
+ pico_enable_stdio_usb(usbliter8 1)
+ 
+diff --git a/README.md b/README.md
+deleted file mode 100644
+index 4d7d904..0000000
+--- a/README.md
++++ /dev/null
+@@ -1,139 +0,0 @@
+-# usbliter8
+-
+-Tethered bootrom exploit for Apple A12, S4/S5 & A13 SoCs (A12X/Z can theoretically be supported as well, but it's not implemented yet).
+-
+-## Bug & exploit write-up
+-
+-Available in [our blogpost](https://ps.tc/pages/blog-usbliter8.html).
+-
+-## Usage
+-
+-### Hardware requirements
+-
+-The exploit abuses a very low level bug of the USB controller. This means that default Mac/PC USB stack can't normally reach it. So instead we use Raspberry Pi's RP2350-based microcontroller boards.
+-
+-The board we use is [**Waveshare RP2350 USB-A**](https://www.waveshare.com/wiki/RP2350-USB-A) with Lightning to USB-A cable and R13 resistor *optionally* [removed](https://qsantos.fr/2025/11/21/fixing-the-rp2350-usb-a-not-working-as-usb-host/).
+-
+-Other RP2350-based boards can be used as well if you cut a Lightning cable and solder it directly to corresponding pins.
+-
+-Typically GPIO12 & 13 are used for D+ & D- signals respectively, but that's configurable. Do NOT use USB-C cables, as those often have a very different pinout. And keep the remaining cable (with the Lightning end) relatively short.
+-
+-Here is a list of the boards we tested the exploit on:
+-
+-* Waveshare RP2350 USB-A
+-* Waveshare RP2350 Zero
+-* Pimoroni TINY2350
+-* Raspberry Pi Pico 2
+-
+-RP2040 can be theoretically used as well, but this is currently **NOT** very stable and Apple A13 SoC does **NOT** work at all.
+-
+-### Flashing firmware
+-
+-Compiled **UF2** images for the boards mentioned above are available in Releases section. They can be flashed either via mass storage protocol of RP2350 bootrom or via [picotool](https://github.com/raspberrypi/picotool).
+-
+-If your board is not among supported ones, you can create your own board configuaration file (in `/boards` folder) and refer to building instructions that come later in this README.
+-
+-### Exploiting
+-
+-1. Enter [DFU mode](https://theapplewiki.com/wiki/DFU_Mode#A11_and_newer_devices_without_clickable_home_buttons_(iPhone_8_and_above,_iPad_Pro_2018_and_above,_iPad_Mini_2021,_iPad_Air_2020_and_above,_iPad_10th_generation)). Do this while device is connected to your Mac/PC
+-    * Do NOT enter DFU by breaking LLB - this will not work
+-
+-2. Unplug it from Mac/PC and replug it into your RP2350 board
+-
+-3. In a few seconds, the exploit will finish
+-
+-There are 2 ways you can watch the process:
+-
+-1. RP2350 appears as a virtual COM-port - the exploit logs will be printed there
+-
+-2. Via on-board LED
+-
+-If LED is RGB:
+-
+-1. Blinking orange - RP2350 is booting (takes ~2 second)
+-2. Steady orange - idle, ready to exploit
+-3. Blue - exploit in progress
+-4. Green - exploit succeeded!
+-5. Red - exploit failed
+-
+-If LED is single-color:
+-
+-1. Slow blinking (200ms period) - RP2350 is booting (takes ~2 second)
+-2. Breathing - idle, ready to exploit
+-3. Rapid blinking (100 ms) - exploit in progress
+-4. Steady - exploit succeeded!
+-5. Off - exploit failed
+-
+-The exploit takes 0.7 - 1.2 seconds to run. After either success or failure, you need to reboot the microcontroller board - via on-board button, or via `picotool`, or just by replugging power.
+-
+-### After exploiting
+-
+-Replug the device back to your Mac/PC.
+-
+-In USB serial number you shall see PWND string in the end, for instance:
+-
+-```
+-CPID:8020 CPRV:11 CPFM:03 SCEP:01 BDID:0E ECID:<REDACTED_DEVICE_ID> IBFL:3C SRTG:[iBoot-3865.0.0.4.7] PWND:[usbliter8]
+-```
+-
+-There is a Python control tool (`usbliter8ctl`) in the repo which allows you to demote production mode or boot raw iBoot ("raw" as in decrypted and free of any container).
+-
+-The control tool depends on `pyusb` that you can get from **pip**.
+-
+-```
+-➜  usbliter8 git:(main) ✗ ./usbliter8ctl
+-usage: usbliter8ctl [-h] {boot,demote} ...
+-
+-Love is Control
+-
+-positional arguments:
+-  {boot,demote}
+-    boot         boot raw iBoot
+-    demote       demote production mode
+-
+-options:
+-  -h, --help     show this help message and exit
+-```
+-
+-## Building
+-
+-If you want to compile the firmware yourself, you need to get CMake, [Pico SDK](https://github.com/raspberrypi/pico-sdk), [picotool](https://github.com/raspberrypi/picotool) (depends on `libusb`) and [ARM toolchain](https://developer.arm.com/downloads/-/arm-gnu-toolchain-downloads).
+-
+-Due to the racy nature of the exploit, code changes (even seemingly unrelated) might decrease reliability. We believe this is due to RP2350 executing code from external QSPI flash. The actual instructions can go to a little cache, and then evictions from that cache break timings and then the entire thing breaks.
+-
+-Here are the exact versions of Pico SDK and ARM toolchain that we used:
+-
+-* Pico SDK - SDK Release 2.2.0 (commit `a1438dff1d38bd9c65dbd693f0e5db4b9ae91779`)
+-* ARM toolchain - 15.2.Rel1
+-
+-```
+-cd usbliter8
+-cmake -S . -B build -DPICO_BOARD=$PICO_BOARD -DPICO_SDK_PATH=$PICO_SDK_PATH -DPICO_TOOLCHAIN_PATH=$PICO_TOOLCHAIN_PATH
+-cmake --build build
+-```
+-
+-Change `$PICO_SDK_PATH` and `$PICO_TOOLCHAIN_PATH` to your paths. `$PICO_BOARD` is one of the following:
+-
+-* waveshare_rp2350_usb_a
+-* waveshare_rp2350_zero
+-* pimoroni_tiny2350
+-* pico2
+-
+-Even though usage of RP2040 is discouraged, you can still try:
+-
+-* adafruit_feather_rp2040
+-* pico
+-
+-You can also add your own board definition file to `/board` catalog. The board name must match board name in Pico SDK.
+-
+-Or use the "unknown" one (picked by default for not supported boards). It uses GPIO12/13 for USB data signals and disables LED.
+-
+-## Authors
+-
+-* [@__gsch](https://x.com/__gsch) of Paradigm Shift - bug & exploitation
+-* [@<EMAIL>](https://infosec.exchange/@hdesk/) of Paradigm Shift - exploitation
+-* **REDACTED** of Paradigm Shift - post-exploitation & development
+-
+-## Credits
+-
+-* **sekigon-gonnoc** - for the [PIO USB library](https://github.com/sekigon-gonnoc/Pico-PIO-USB)
+diff --git a/boards/waveshare_rp2350_base.cmake b/boards/waveshare_rp2350_base.cmake
+index 2b54adb..70115aa 100644
+--- a/boards/waveshare_rp2350_base.cmake
++++ b/boards/waveshare_rp2350_base.cmake
+@@ -1,5 +1,10 @@
++# Waveshare RP2350 Zero / USB-A family: onboard WS2812 (PICO_DEFAULT_WS2812_PIN
++# from pico-sdk board header, e.g. GPIO16 on waveshare_rp2350_zero).
++# PIO-USB host data: D+=GP12, D-=GP13 (DP_PIN_DEFAULT and DP+1).
++#
++# LED_RED_GREEN_SWAPPED removed: led.c now uses colored_status_led_* which
++# expects RRGGBB; R/G swap was only for the old private set_ws2812() call.
+ add_compile_definitions(
+     PIO_USB_DP_PIN_DEFAULT=12
+     LED_NEOPIXEL=1
+-    LED_RED_GREEN_SWAPPED=1
+ )
+diff --git a/bus.c b/bus.c
+index ca456f0..ce9c620 100644
+--- a/bus.c
++++ b/bus.c
+@@ -11,6 +11,20 @@
+ #include "pio_usb_ll.h"
+ #include "usb_definitions.h"
+ 
++#if defined(HOST_ENUM_PROBE_DIAG) && HOST_ENUM_PROBE_DIAG
++#include "ep0_diag.h"
++#endif
++
++__attribute__((weak)) void bus_idle_hook(void) {}
++
++static void sleep_ms_idle(uint32_t ms) {
++    absolute_time_t deadline = make_timeout_time_ms(ms);
++    while (!time_reached(deadline)) {
++        bus_idle_hook();
++        sleep_us(200);
++    }
++}
++
+ void bus_init(bus_t *b, bool skip_alarm_pool) {
+     pio_usb_configuration_t cfg = PIO_USB_DEFAULT_CONFIG;
+     cfg.skip_alarm_pool = skip_alarm_pool;
+@@ -22,7 +36,7 @@ void bus_init(bus_t *b, bool skip_alarm_pool) {
+ 
+ bool bus_wait_for_connect(bus_t *b) {
+     while (!b->root->connected) {
+-        sleep_ms(10);
++        sleep_ms_idle(10);
+         tight_loop_contents();
+     }
+ 
+@@ -35,10 +49,10 @@ void bus_close_all(bus_t *b) {
+ 
+ void bus_reset(bus_t *b, uint32_t hold_ms) {
+     pio_usb_host_port_reset_start(0);
+-    sleep_ms(hold_ms);
++    sleep_ms_idle(hold_ms);
+ 
+     pio_usb_host_port_reset_end(0);
+-    sleep_ms(50);  // recovery + slack
++    sleep_ms_idle(50);  // recovery + slack
+ 
+     b->dev->connected    = true;
+     b->dev->is_fullspeed = b->root->is_fullspeed;
+@@ -75,6 +89,10 @@ void bus_reset_ep0_reopen(bus_t *b) {
+ int bus_control_xfer(bus_t *b, const uint8_t setup[8], uint8_t *data, uint16_t data_len, bool data_in, uint32_t timeout_ms) {
+     bool has_data = (data != NULL) && (data_len > 0);
+ 
++#if defined(HOST_ENUM_PROBE_DIAG) && HOST_ENUM_PROBE_DIAG
++    ep0_diag_clear();
++#endif
++
+     b->dev->control_pipe.stage          = STAGE_SETUP;
+     b->dev->control_pipe.operation      = data_in ? CONTROL_IN : CONTROL_OUT;
+     b->dev->control_pipe.rx_buffer      = data_in ? data : NULL;
+@@ -83,16 +101,84 @@ int bus_control_xfer(bus_t *b, const uint8_t setup[8], uint8_t *data, uint16_t d
+     b->dev->control_pipe.out_data_packet.tx_length  = (!data_in && has_data) ? data_len : 0;
+ 
+     if (!pio_usb_host_send_setup(0, b->dev->address, setup)) {
+-        return -1;
++#if defined(HOST_ENUM_PROBE_DIAG) && HOST_ENUM_PROBE_DIAG
++        g_ep0_diag.send_setup_ok = 0;
++#endif
++        return -1; /* send_setup failed */
+     }
++#if defined(HOST_ENUM_PROBE_DIAG) && HOST_ENUM_PROBE_DIAG
++    g_ep0_diag.send_setup_ok = 1;
++    printf("EP0 SETUP TX queued (send_setup OK) — wait control_pipe op=%u\r\n",
++           (unsigned)b->dev->control_pipe.operation);
++#endif
+ 
+     absolute_time_t deadline = make_timeout_time_ms(timeout_ms);
++#if defined(HOST_ENUM_PROBE_DIAG) && HOST_ENUM_PROBE_DIAG
++    absolute_time_t next_wait_log = make_timeout_time_ms(250);
++    bool hang_dumped = false;
++#endif
+     while (b->dev->control_pipe.operation != CONTROL_COMPLETE && b->dev->control_pipe.operation != CONTROL_ERROR) {
+         if (time_reached(deadline)) {
+-            return -2;
++#if defined(HOST_ENUM_PROBE_DIAG) && HOST_ENUM_PROBE_DIAG
++            printf("EP0 WAIT TIMEOUT: op=%u stage=%u hang_point=%u hang_us=%lu "
++                   "handshake=0x%02X last_res=%d irq c/e/s=%u/%u/%u\r\n",
++                   (unsigned)b->dev->control_pipe.operation,
++                   (unsigned)b->dev->control_pipe.stage,
++                   g_ep0_diag.hang_point, (unsigned long)g_ep0_diag.hang_wait_us,
++                   g_ep0_diag.setup_handshake, (int)g_ep0_diag.setup_last_res,
++                   g_ep0_diag.irq_complete, g_ep0_diag.irq_error, g_ep0_diag.irq_stall);
++            if (b->root) {
++                port_pin_status_t ls = pio_usb_bus_get_line_state(b->root);
++                printf("EP0 WAIT TIMEOUT LINE: ls=%u GP%u=%d GP%u=%d\r\n", (unsigned)ls,
++                       b->root->pin_dp, gpio_get(b->root->pin_dp) ? 1 : 0, b->root->pin_dm,
++                       gpio_get(b->root->pin_dm) ? 1 : 0);
++            }
++#endif
++            return -2; /* timeout */
+         }
++        bus_idle_hook();
++#if defined(HOST_ENUM_PROBE_DIAG) && HOST_ENUM_PROBE_DIAG
++        if (g_ep0_diag.hang_point && !hang_dumped) {
++            hang_dumped = true;
++            printf("EP0 BUSY-WAIT TIMEOUT: hang_point=%u wait_us=%lu "
++                   "(1=TX_irq 2=TX_pc 3=RX_irq 4=PRE_irq 5=PRE_stall)\r\n",
++                   g_ep0_diag.hang_point, (unsigned long)g_ep0_diag.hang_wait_us);
++            printf("EP0 SNAP: op=%u stage=%u handshake=0x%02X last_res=%d "
++                   "irq c/e/s=%u/%u/%u setup_att=%u\r\n",
++                   (unsigned)b->dev->control_pipe.operation,
++                   (unsigned)b->dev->control_pipe.stage, g_ep0_diag.setup_handshake,
++                   (int)g_ep0_diag.setup_last_res, g_ep0_diag.irq_complete,
++                   g_ep0_diag.irq_error, g_ep0_diag.irq_stall, g_ep0_diag.setup_attempts);
++            if (b->root) {
++                port_pin_status_t ls = pio_usb_bus_get_line_state(b->root);
++                printf("EP0 SNAP LINE: ls=%u GP%u=%d GP%u=%d\r\n", (unsigned)ls,
++                       b->root->pin_dp, gpio_get(b->root->pin_dp) ? 1 : 0, b->root->pin_dm,
++                       gpio_get(b->root->pin_dm) ? 1 : 0);
++            }
++            if (b->pp) {
++                printf("EP0 SNAP TX/RX irq: tx=0x%08lx rx=0x%08lx\r\n",
++                       (unsigned long)b->pp->pio_usb_tx->irq,
++                       (unsigned long)b->pp->pio_usb_rx->irq);
++            }
++        }
++        if (time_reached(next_wait_log)) {
++            next_wait_log = make_timeout_time_ms(250);
++            printf("EP0 waiting: op=%u stage=%u hang=%u frames via idle_hook\r\n",
++                   (unsigned)b->dev->control_pipe.operation,
++                   (unsigned)b->dev->control_pipe.stage, g_ep0_diag.hang_point);
++        }
++#endif
+         tight_loop_contents();
+     }
+ 
+-    return (b->dev->control_pipe.operation == CONTROL_COMPLETE) ? 0 : -1;
++    if (b->dev->control_pipe.operation == CONTROL_COMPLETE) {
++        return 0;
++    }
++
++#if defined(HOST_ENUM_PROBE_DIAG) && HOST_ENUM_PROBE_DIAG
++    if (g_ep0_diag.irq_stall) {
++        return -4; /* STALL */
++    }
++#endif
++    return -3; /* CONTROL_ERROR */
+ }
+diff --git a/bus.h b/bus.h
+index 46ef2af..f4373a8 100644
+--- a/bus.h
++++ b/bus.h
+@@ -13,6 +13,9 @@ typedef struct {
+     uint8_t       maxpacket0;
+ } bus_t;
+ 
++/* Optional: keep TinyUSB CDC alive during blocking bus waits (weak no-op). */
++void bus_idle_hook(void);
++
+ void bus_init(bus_t *b, bool skip_alarm_pool);
+ 
+ bool bus_wait_for_connect(bus_t *b);
+@@ -28,3 +31,11 @@ bool bus_open_ep0(bus_t *b, uint8_t maxpacket);
+ int bus_control_xfer(bus_t *b, const uint8_t setup[8],
+                      uint8_t *data, uint16_t data_len, bool data_in,
+                      uint32_t timeout_ms);
++
++/* bus_control_xfer return codes:
++ *  0  CONTROL_COMPLETE
++ * -1  pio_usb_host_send_setup() failed (EP0 not found / already busy)
++ * -2  timeout waiting for CONTROL_COMPLETE/ERROR
++ * -3  CONTROL_ERROR (SETUP/IN/OUT failed after retries, or STALL→error path)
++ * -4  CONTROL_ERROR with STALL irq
++ */
+diff --git a/led.c b/led.c
+index ee9a5f3..1ae34eb 100644
+--- a/led.c
++++ b/led.c
+@@ -6,14 +6,16 @@
+ 
+ #include "pico/status_led.h"
+ 
+-#if LED_RED_GREEN_SWAPPED
+-#define NEOPIXEL_RGB(r, g, b) \
+-    ((g << 16) | (r << 8) | (b))
+-
+-#else
+-#define NEOPIXEL_RGB(r, g, b) \
+-    ((g << 8) | (r << 16) | (b))
+-#endif
++/*
++ * Use the public pico_status_led API.
++ * set_ws2812() exists only as a static helper inside the SDK (status_led.c)
++ * and is not linkable — calling it via extern caused undefined reference.
++ *
++ * colored_status_led_set_on_with_color() expects 0xWWRRGGBB; the SDK converts
++ * to WS2812 wire order. Do not pre-swap R/G here (LED_RED_GREEN_SWAPPED was
++ * only meaningful for the old direct set_ws2812 call).
++ */
++#define NEOPIXEL_RGB(r, g, b) PICO_COLORED_STATUS_LED_COLOR_FROM_RGB((r), (g), (b))
+ 
+ #define DISABLED    NEOPIXEL_RGB(0, 0, 0)
+ #define GREEN       NEOPIXEL_RGB(1, 18, 2)
+@@ -21,10 +23,12 @@
+ #define AMBER       NEOPIXEL_RGB(18, 2, 0)
+ #define RED         NEOPIXEL_RGB(24, 0, 0)
+ 
+-extern void set_ws2812(uint32_t value);
+-
+ void led_switch_color(uint32_t color) {
+-    set_ws2812(color);
++    if (color == DISABLED) {
++        colored_status_led_set_state(false);
++    } else {
++        colored_status_led_set_on_with_color(color);
++    }
+ }
+ 
+ void led_init(void) {
+diff --git a/main.c b/main.c
+index 8f1154c..6d29cda 100644
+--- a/main.c
++++ b/main.c
+@@ -15,6 +15,14 @@
+ #include "usb.h"
+ #include "log.h"
+ 
++#ifndef USBLITER8_DIAG
++#define USBLITER8_DIAG 0
++#endif
++
++#ifndef USBLITER8_GPIO_DIAG
++#define USBLITER8_GPIO_DIAG 0
++#endif
++
+ #if WITH_AUTO_MODE
+ 
+ #define WITH_AUTO_REBOOT            (0)
+@@ -48,6 +56,10 @@ __attribute__((noreturn))
+ void do_auto(void) {
+     while (true) {
+         int ret = exploit_run();
++#if USBLITER8_DIAG
++        printf("Fehlercode exploit_run=%d\n", ret);
++        fflush(stdout);
++#endif
+ 
+         /*
+          * This case means not even device descriptor
+@@ -158,6 +170,57 @@ void do_shell(void) {
+ 
+ #endif
+ 
++#if USBLITER8_GPIO_DIAG
++#include "hardware/gpio.h"
++
++/*
++ * PiZero has no GPIO-driven status LED (power LED is hardwired).
++ * Heartbeat on GP2: toggle every 500 ms (continues via timer during USB wait).
++ * If a board defines PICO_DEFAULT_LED_PIN, use that at 2 Hz (250 ms half-period).
++ */
++#if defined(PICO_DEFAULT_LED_PIN)
++#define USBLITER8_HB_PIN   PICO_DEFAULT_LED_PIN
++#define USBLITER8_HB_MS    250
++#else
++#define USBLITER8_HB_PIN   2
++#define USBLITER8_HB_MS    500
++#endif
++
++static repeating_timer_t gpio_diag_timer;
++static bool gpio_diag_level;
++
++static bool gpio_diag_timer_cb(__unused repeating_timer_t *rt) {
++    gpio_diag_level = !gpio_diag_level;
++    gpio_put(USBLITER8_HB_PIN, gpio_diag_level);
++    return true;
++}
++
++static void gpio_diag_start(void) {
++    gpio_init(USBLITER8_HB_PIN);
++    gpio_set_dir(USBLITER8_HB_PIN, GPIO_OUT);
++    gpio_put(USBLITER8_HB_PIN, 1);
++    gpio_diag_level = true;
++    add_repeating_timer_ms(USBLITER8_HB_MS, gpio_diag_timer_cb, NULL, &gpio_diag_timer);
++}
++#endif
++
++#if USBLITER8_DIAG
++#include "pico/stdio_usb.h"
++
++static void diag_wait_cdc(void) {
++    /* Logging only: wait so early printf is not lost before host opens CDC. */
++    absolute_time_t deadline = make_timeout_time_ms(15000);
++    while (!stdio_usb_connected() && !time_reached(deadline)) {
++        sleep_ms(50);
++    }
++    sleep_ms(200);
++}
++
++#define DIAG(fmt, ...) do { printf(fmt "\n", ##__VA_ARGS__); fflush(stdout); } while (0)
++#else
++#define DIAG(fmt, ...) (void)0
++#endif
++
+ int main(void) {
+     // PIO USB needs sys_clk to be a multiple of 12 MHz
+ #if PICO_RP2350
+@@ -168,11 +231,25 @@ int main(void) {
+ #error What is this MCU even?
+ #endif
+ 
++#if USBLITER8_GPIO_DIAG
++    /* Prove firmware is alive before any USB/CDC work. */
++    gpio_diag_start();
++#endif
++
+     led_init();
+     led_set_state(LED_STATE_BOOTING);
+ 
+     stdio_init_all();
+ 
++#if USBLITER8_DIAG
++    diag_wait_cdc();
++    DIAG("Firmware gestartet");
++    DIAG("Board: %s", BOARD_NAME);
++#if USBLITER8_GPIO_DIAG
++    DIAG("GPIO heartbeat on GP%d every %d ms", USBLITER8_HB_PIN, USBLITER8_HB_MS);
++#endif
++#endif
++
+     // this delay being long enough, seems to have
+     // a HUGE impact on the exploit reliability
+     sleep_ms(2000);
+@@ -181,6 +258,9 @@ int main(void) {
+ 
+     printf("\n============ %s v%s ============\n", PICO_PROGRAM_NAME, PICO_PROGRAM_VERSION_STRING);
+     printf("built for %s, PIO USB @ GP%d/%d (D+/D-)\n\n", BOARD_NAME, PIO_USB_DP_PIN_DEFAULT, PIO_USB_DP_PIN_DEFAULT + 1);
++#if USBLITER8_DIAG
++    fflush(stdout);
++#endif
+ 
+ #if PICO_RP2040
+     printf("==========================================================\n");
+@@ -191,9 +271,18 @@ int main(void) {
+ #endif
+ 
+     usb_start();
+-    usb_bus_init();
+-    usb_bus_wait_for_device();
+-    usb_bus_reset_open_ep0();
++
++    int rc_init = usb_bus_init();
++    DIAG("Fehlercode bus_init=%d", rc_init);
++    if (rc_init == 0) {
++        DIAG("PIO USB GP%d/GP%d initialisiert", PIO_USB_DP_PIN_DEFAULT, PIO_USB_DP_PIN_DEFAULT + 1);
++    }
++
++    int rc_wait = usb_bus_wait_for_device();
++    DIAG("Fehlercode wait_for_device=%d", rc_wait);
++
++    int rc_ep0 = usb_bus_reset_open_ep0();
++    DIAG("Fehlercode reset_open_ep0=%d", rc_ep0);
+ 
+ #if WITH_AUTO_MODE
+     do_auto();
+diff --git a/pio_usb/src/pio_usb.c b/pio_usb/src/pio_usb.c
+index 05dce39..9504eb7 100644
+--- a/pio_usb/src/pio_usb.c
++++ b/pio_usb/src/pio_usb.c
+@@ -24,8 +24,28 @@
+ #include "pio_usb_ll.h"
+ #include "usb_crc.h"
+ 
++#if defined(HOST_ENUM_PROBE_DIAG) && HOST_ENUM_PROBE_DIAG
++#include "ep0_diag.h"
++#endif
++
+ #define UNUSED_PARAMETER(x) (void)x
+ 
++/* Hard cap on PIO TX/RX busy-waits. Success path exits in <<1 ms; stuck waits
++ * previously hung forever inside pio_usb_host_frame() and starved CDC/tud_task. */
++#define PIO_USB_BUSY_WAIT_TIMEOUT_US 1000u
++static inline bool pio_usb_busy_wait_timeout(uint32_t start_us, uint8_t hang_code) {
++  if ((get_time_us_32() - start_us) > PIO_USB_BUSY_WAIT_TIMEOUT_US) {
++#if defined(HOST_ENUM_PROBE_DIAG) && HOST_ENUM_PROBE_DIAG
++    g_ep0_diag.hang_point = hang_code;
++    g_ep0_diag.hang_wait_us = get_time_us_32() - start_us;
++#else
++    (void)hang_code;
++#endif
++    return true;
++  }
++  return false;
++}
++
+ usb_device_t pio_usb_device[PIO_USB_DEVICE_CNT];
+ pio_port_t pio_port[1];
+ root_port_t pio_usb_root_port[PIO_USB_ROOT_PORT_CNT];
+@@ -53,16 +73,26 @@ static void __no_inline_not_in_flash_func(send_pre)(pio_port_t *pp) {
+   dma_channel_transfer_from_buffer_now(pp->tx_ch, pre_encoded,
+                                        sizeof(pre_encoded));
+ 
+-  while ((pp->pio_usb_tx->irq & IRQ_TX_EOP_MASK) == 0) {
+-    continue;
++  {
++    uint32_t t0 = get_time_us_32();
++    while ((pp->pio_usb_tx->irq & IRQ_TX_EOP_MASK) == 0) {
++      if (pio_usb_busy_wait_timeout(t0, 4)) {
++        break;
++      }
++    }
+   }
+   // Wait for complete transmission of the PRE packet. We don't want to
+   // accidentally send trailing Ks in low speed mode due to an early start
+   // instruction that re-enables the outputs.
+   uint32_t stall_mask = 1 << (PIO_FDEBUG_TXSTALL_LSB + pp->sm_tx);
+   pp->pio_usb_tx->fdebug = stall_mask; // clear sticky stall mask bit
+-  while (!(pp->pio_usb_tx->fdebug & stall_mask)) {
+-    continue;
++  {
++    uint32_t t0 = get_time_us_32();
++    while (!(pp->pio_usb_tx->fdebug & stall_mask)) {
++      if (pio_usb_busy_wait_timeout(t0, 5)) {
++        break;
++      }
++    }
+   }
+ 
+   // change bus speed to low-speed
+@@ -92,22 +122,28 @@ void __not_in_flash_func(pio_usb_bus_usb_transfer)(pio_port_t *pp,
+   dma_channel_transfer_from_buffer_now(pp->tx_ch, data, len);
+   pp->pio_usb_tx->irq = IRQ_TX_ALL_MASK; // clear complete flag
+ 
+-  io_ro_32 *pc = &pp->pio_usb_tx->sm[pp->sm_tx].addr;
+-  while ((pp->pio_usb_tx->irq & IRQ_TX_ALL_MASK) == 0) {
+-    continue;
++  {
++    uint32_t t0 = get_time_us_32();
++    while ((pp->pio_usb_tx->irq & IRQ_TX_ALL_MASK) == 0) {
++      if (pio_usb_busy_wait_timeout(t0, 1)) {
++        return; /* do not spin forever — caller will see failed handshake */
++      }
++    }
+   }
+   pp->pio_usb_tx->irq = IRQ_TX_ALL_MASK; // clear complete flag
+ 
+-  if (pp->low_speed) {
+-    // For Low speed host, wait until EOP is fully sent. Otherwise, we can send another packet
+-    // before inter-packet delay timeout, which is 2-bit time by USB specs.
+-    // For Full speed, our overhead is probably enough without this additional wait.
+-    while (*pc <= PIO_USB_TX_ENCODED_DATA_COMP) {
+-      continue;
+-    }
+-  } else {
+-    while (*pc < PIO_USB_TX_ENCODED_DATA_COMP) {
+-      continue;
++  /* After IRQ_TX_EOP the SM still drains COMP (set pindirs=0 / Hi-Z) and
++   * padding. Polling sm.addr for COMP is racy on fast CPUs (RP2350).
++   * TXSTALL fires only when FIFO+OSR are empty — i.e. after OE release.
++   * Keep the wait bounded; do NOT add a long blind delay that can miss ACK. */
++  {
++    uint32_t stall_mask = 1u << (PIO_FDEBUG_TXSTALL_LSB + pp->sm_tx);
++    pp->pio_usb_tx->fdebug = stall_mask;
++    uint32_t t0 = get_time_us_32();
++    while (!(pp->pio_usb_tx->fdebug & stall_mask)) {
++      if (pio_usb_busy_wait_timeout(t0, 2)) {
++        break;
++      }
+     }
+   }
+ }
+diff --git a/pio_usb/src/pio_usb_host.c b/pio_usb/src/pio_usb_host.c
+index 7c18e5f..01b4a37 100644
+--- a/pio_usb/src/pio_usb_host.c
++++ b/pio_usb/src/pio_usb_host.c
+@@ -19,6 +19,10 @@
+ #include "pio_usb_ll.h"
+ #include "usb_crc.h"
+ 
++#if defined(HOST_ENUM_PROBE_DIAG) && HOST_ENUM_PROBE_DIAG
++#include "ep0_diag.h"
++#endif
++
+ enum {
+   TRANSACTION_MAX_RETRY = 3, // Number of times to retry a failed transaction
+ };
+@@ -546,6 +550,15 @@ static int __no_inline_not_in_flash_func(usb_in_transaction)(pio_port_t *pp,
+   int receive_len = pio_usb_bus_receive_packet_and_handshake(pp, USB_PID_ACK);
+   uint8_t const receive_pid = pp->usb_rx_buffer[1];
+ 
++#if defined(HOST_ENUM_PROBE_DIAG) && HOST_ENUM_PROBE_DIAG
++  if ((ep->ep_num & 0x7f) == 0) {
++    g_ep0_diag.in_attempts++;
++    g_ep0_diag.in_expect_pid = expect_pid;
++    g_ep0_diag.in_rx_pid = receive_pid;
++    g_ep0_diag.in_rx_len = (int16_t)receive_len;
++  }
++#endif
++
+   if (receive_len >= 0) {
+     if (receive_pid == expect_pid) {
+       memcpy(ep->app_buf, &pp->usb_rx_buffer[2], receive_len);
+@@ -568,6 +581,12 @@ static int __no_inline_not_in_flash_func(usb_in_transaction)(pio_port_t *pp,
+     }
+   }
+ 
++#if defined(HOST_ENUM_PROBE_DIAG) && HOST_ENUM_PROBE_DIAG
++  if ((ep->ep_num & 0x7f) == 0) {
++    g_ep0_diag.in_last_res = (int8_t)res;
++  }
++#endif
++
+   if (res == 0) {
+     ep->failed_count = 0; // reset failed count if we got a sound response
+   }
+@@ -623,19 +642,77 @@ static int __no_inline_not_in_flash_func(usb_out_transaction)(pio_port_t *pp,
+ static int __no_inline_not_in_flash_func(usb_setup_transaction)(
+     pio_port_t *pp,  endpoint_t *ep) {
+   int res = 0;
++  uint8_t handshake = 0;
++
++#if defined(HOST_ENUM_PROBE_DIAG) && HOST_ENUM_PROBE_DIAG
++  {
++    uint16_t dat = 0; /* addr=0 ep=0 */
++    uint8_t crc5 = calc_usb_crc5(dat);
++    g_ep0_diag.ta_crc5 = crc5;
++    g_ep0_diag.ta_token0 = USB_SYNC;
++    g_ep0_diag.ta_token1 = USB_PID_SETUP;
++    g_ep0_diag.ta_token2 = 0x00;
++    g_ep0_diag.ta_token3 = (uint8_t)((crc5 << 3) | ((dat >> 8) & 0x1f));
++    if (ep->app_buf && ep->total_len >= 8) {
++      g_ep0_diag.ta_crc16 = calc_usb_crc16(ep->app_buf, 8);
++    }
++  }
++  uint32_t t_eop = 0;
++  uint32_t t_arm = 0;
++#endif
++
++  /* Match exploit.c::pb_transfer: IRQ-off for the µs-critical TX→RX turnaround.
++   * host_enum_probe shares Core0 with TinyUSB CDC; without this, USB-device IRQs
++   * can steal the ACK window (rx_start=0). usbliter8 runs host on Core1 instead. */
++  uint32_t irq = save_and_disable_interrupts();
++  {
++    pio_usb_bus_prepare_receive(pp);
++    pio_usb_bus_send_token(pp, USB_PID_SETUP, ep->dev_addr, 0);
++
++    /* ≥2 bit-times IPG token→DATA0 (RP2350 is fast enough to violate otherwise). */
++    {
++      uint32_t bit_cycles =
++          4u * (pp->low_speed ? pp->clk_div_ls_tx.div_int : pp->clk_div_fs_tx.div_int);
++      busy_wait_at_least_cycles(2u * bit_cycles);
++    }
+ 
+-  // Setup token
+-  pio_usb_bus_prepare_receive(pp);
+-  pio_usb_bus_send_token(pp, USB_PID_SETUP, ep->dev_addr, 0);
+-
+-  // Data
+-  ep->data_id = 0; // set to DATA0
+-  pio_usb_bus_usb_transfer(pp, ep->buffer, ep->encoded_data_len);
+-
+-  // Handshake
+-  pio_usb_bus_start_receive(pp);
+-  const uint8_t handshake = pio_usb_bus_wait_handshake(pp);
+-  pio_sm_set_enabled(pp->pio_usb_rx, pp->sm_rx, false);
++    ep->data_id = 0; // DATA0
++    pio_usb_bus_usb_transfer(pp, ep->buffer, ep->encoded_data_len);
++#if defined(HOST_ENUM_PROBE_DIAG) && HOST_ENUM_PROBE_DIAG
++    t_eop = get_time_us_32();
++#endif
++
++    /* Original usbliter8 / pb_transfer path: arm RX with start_receive only.
++     * Do NOT insert CDC/line diagnostics between arm and wait_handshake. */
++    pio_usb_bus_start_receive(pp);
++#if defined(HOST_ENUM_PROBE_DIAG) && HOST_ENUM_PROBE_DIAG
++    t_arm = get_time_us_32();
++#endif
++    handshake = pio_usb_bus_wait_handshake(pp);
++    pio_sm_set_enabled(pp->pio_usb_rx, pp->sm_rx, false);
++  }
++  restore_interrupts(irq);
++
++#if defined(HOST_ENUM_PROBE_DIAG) && HOST_ENUM_PROBE_DIAG
++  g_ep0_diag.ta_tx_eop_seen = 1;
++  g_ep0_diag.ta_tx_stall_ok = (g_ep0_diag.hang_point != 2) ? 1 : 0;
++  g_ep0_diag.ta_eop_to_arm_us = (uint16_t)(t_arm - t_eop);
++  g_ep0_diag.ta_arm_to_edge_us = (uint16_t)(get_time_us_32() - t_arm);
++  g_ep0_diag.ta_rx_irq_at_arm = 0; /* not sampled mid-turnaround (would miss ACK) */
++  g_ep0_diag.ta_rx_irq_at_wait = (uint8_t)(pp->pio_usb_rx->irq & 0xff);
++  g_ep0_diag.ta_rx_start_seen =
++      (handshake != 0 || (pp->pio_usb_rx->irq & IRQ_RX_START_MASK)) ? 1 : 0;
++  g_ep0_diag.ta_rx_b0 = pp->usb_rx_buffer[0];
++  g_ep0_diag.ta_rx_b1 = pp->usb_rx_buffer[1];
++  {
++    root_port_t *root = PIO_USB_ROOT_PORT(ep->root_idx);
++    g_ep0_diag.ta_line_at_arm = (uint8_t)pio_usb_bus_get_line_state(root);
++    g_ep0_diag.ta_phys_dp_arm = gpio_get(root->pin_dp) ? 1 : 0;
++    g_ep0_diag.ta_phys_dm_arm = gpio_get(root->pin_dm) ? 1 : 0;
++  }
++  g_ep0_diag.setup_attempts++;
++  g_ep0_diag.setup_handshake = handshake;
++#endif
+ 
+   if (handshake == USB_PID_ACK) {
+     ep->actual_len = 8;
+@@ -648,11 +725,15 @@ static int __no_inline_not_in_flash_func(usb_setup_transaction)(
+     }
+   }
+ 
++#if defined(HOST_ENUM_PROBE_DIAG) && HOST_ENUM_PROBE_DIAG
++  g_ep0_diag.setup_last_res = (int8_t)res;
++#endif
++
+   if (res == 0) {
+-    ep->failed_count = 0;// reset failed count if we got a sound response
++    ep->failed_count = 0;
+   }
+ 
+-  pp->usb_rx_buffer[1] = 0; // reset buffer
++  pp->usb_rx_buffer[1] = 0;
+ 
+   return res;
+ }
+@@ -683,9 +764,22 @@ static void __no_inline_not_in_flash_func(handle_endpoint_irq)(
+           control_pipe_t *pipe = &device->control_pipe;
+ 
+           if (flag != PIO_USB_INTS_ENDPOINT_COMPLETE_BITS) {
++#if defined(HOST_ENUM_PROBE_DIAG) && HOST_ENUM_PROBE_DIAG
++            g_ep0_diag.ctrl_stage = (uint8_t)pipe->stage;
++            g_ep0_diag.ctrl_op = (uint8_t)pipe->operation;
++            if (flag == PIO_USB_INTS_ENDPOINT_STALLED_BITS) {
++              g_ep0_diag.irq_stall = 1;
++            }
++            if (flag == PIO_USB_INTS_ENDPOINT_ERROR_BITS) {
++              g_ep0_diag.irq_error = 1;
++            }
++#endif
+             pipe->stage = STAGE_SETUP;
+             pipe->operation = CONTROL_ERROR;
+           } else {
++#if defined(HOST_ENUM_PROBE_DIAG) && HOST_ENUM_PROBE_DIAG
++            g_ep0_diag.irq_complete = 1;
++#endif
+             ep->data_id = 1; // both data and status have DATA1
+             if (pipe->stage == STAGE_SETUP) {
+               if (pipe->operation == CONTROL_IN) {
+diff --git a/pio_usb/src/pio_usb_ll.h b/pio_usb/src/pio_usb_ll.h
+index c649def..a09d630 100644
+--- a/pio_usb/src/pio_usb_ll.h
++++ b/pio_usb/src/pio_usb_ll.h
+@@ -7,6 +7,7 @@
+ 
+ #include "hardware/pio.h"
+ #include "hardware/regs/sysinfo.h"
++#include "hardware/timer.h"
+ #include "pio_usb_configuration.h"
+ #include "usb_definitions.h"
+ #include <stdint.h>
+@@ -14,6 +15,10 @@
+ #include "usb_tx.pio.h"
+ #include "usb_rx.pio.h"
+ 
++#if defined(HOST_ENUM_PROBE_DIAG) && HOST_ENUM_PROBE_DIAG
++#include "ep0_diag.h"
++#endif
++
+ enum {
+   PIO_USB_INTS_CONNECT_POS = 0,
+   PIO_USB_INTS_DISCONNECT_POS,
+@@ -167,8 +172,16 @@ pio_usb_bus_get_line_state(root_port_t *root) {
+ 
+ static __always_inline void pio_usb_bus_start_receive(const pio_port_t *pp) {
+   pp->pio_usb_rx->irq = IRQ_RX_ALL_MASK;
++  /* Never spin forever: sticky RX IRQ previously hung host_frame() forever. */
++  uint32_t t0 = timer_hw->timerawl;
+   while ((pp->pio_usb_rx->irq & IRQ_RX_ALL_MASK) != 0) {
+-    continue;
++    if ((timer_hw->timerawl - t0) > 1000u) {
++#if defined(HOST_ENUM_PROBE_DIAG) && HOST_ENUM_PROBE_DIAG
++      g_ep0_diag.hang_point = 3;
++      g_ep0_diag.hang_wait_us = timer_hw->timerawl - t0;
++#endif
++      break;
++    }
+   }
+ }
+ 
+diff --git a/usb.c b/usb.c
+index 4ea256e..833967a 100644
+--- a/usb.c
++++ b/usb.c
+@@ -6,6 +6,10 @@
+ #include "bus.h"
+ #include "log.h"
+ 
++#ifndef USBLITER8_DIAG
++#define USBLITER8_DIAG 0
++#endif
++
+ enum {
+     USB_CMD_BUS_INIT = 0,
+     USB_CMD_WAIT_FOR_DEVICE,
+@@ -83,11 +87,26 @@ int usb_bus_init(void) {
+ 
+ int usb_bus_wait_for_device(void) {
+     INFO("waiting for device...");
++#if USBLITER8_DIAG
++    printf("waiting for device\n");
++    fflush(stdout);
++#endif
+ 
+     int ret = _usb_task_execute_cmd(USB_CMD_WAIT_FOR_DEVICE, 0);
+     if (ret == 0) {
+         INFO("connected, speed = %s", gBus.root->is_fullspeed ? "FS" : "LS");
++#if USBLITER8_DIAG
++        printf("device connected\n");
++        printf("speed=%s\n", gBus.root->is_fullspeed ? "FS" : "LS");
++        fflush(stdout);
++#endif
++    }
++#if USBLITER8_DIAG
++    else {
++        printf("Fehlercode wait_for_device=%d\n", ret);
++        fflush(stdout);
+     }
++#endif
+ 
+     return ret;
+ }
+@@ -96,7 +115,17 @@ int usb_bus_reset_open_ep0(void) {
+     int ret = _usb_task_execute_cmd(USB_CMD_RESET_OPEN_EP0, DEFAULT_TIMEOUT_US);
+     if (ret == 0) {
+         INFO("opened EP0");
++#if USBLITER8_DIAG
++        printf("EP0 geöffnet\n");
++        fflush(stdout);
++#endif
++    }
++#if USBLITER8_DIAG
++    else {
++        printf("Fehlercode reset_open_ep0=%d\n", ret);
++        fflush(stdout);
+     }
++#endif
+ 
+     return ret;
+ }
+
+diff --git a/boards/waveshare_rp2040_pizero.cmake b/boards/waveshare_rp2040_pizero.cmake
+new file mode 100644
+--- /dev/null
++++ b/boards/waveshare_rp2040_pizero.cmake
+@@ -0,0 +1,13 @@
++# Waveshare RP2040-PiZero (RP2040B1, 16MB flash, onboard PIO-USB).
++#
++# PIO-USB host port (Schematic / family netlist): D+=GP6, D-=GP7 (adjacent).
++# Do NOT use boards/pico.cmake (that forces DP=12 for a plain Pico).
++#
++# No onboard WS2812 — leave LED_* undefined so led.c stubs apply if linked.
++add_compile_definitions(
++    BOARD_NAME="Waveshare RP2040-PiZero"
++    PIO_USB_DP_PIN_DEFAULT=6
++)
++
++# Upstream note in boards/pico.cmake: MinSizeRel can break RP2040 USB task paths.
++set(CMAKE_BUILD_TYPE Release)
+
+diff --git a/boards/waveshare_rp2350_pizero.cmake b/boards/waveshare_rp2350_pizero.cmake
+new file mode 100644
+--- /dev/null
++++ b/boards/waveshare_rp2350_pizero.cmake
+@@ -0,0 +1,10 @@
++# Waveshare RP2350-PiZero (RP2350B, 16MB flash, onboard PIO-USB).
++# Do NOT include waveshare_rp2350_base.cmake (that forces NeoPixel + DP=12
++# for the Zero / USB-A family).
++#
++# PIO-USB host port: D+=GP6, D-=GP7 (adjacent).
++# No onboard WS2812 — leave LED_* undefined so led.c uses the empty stubs.
++add_compile_definitions(
++    BOARD_NAME="Waveshare RP2350-PiZero"
++    PIO_USB_DP_PIN_DEFAULT=6
++)

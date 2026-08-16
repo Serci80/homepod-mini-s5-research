@@ -1,0 +1,232 @@
+{
+  "result": "NO_0x12AC_TIMEOUT",
+  "stopped_on_0x12ac": false,
+  "no_asr_ramrod_session": true,
+  "pre": {
+    "stage": "iBEC",
+    "pid": "0x1281",
+    "build-version": "iBoot-13822.120.5",
+    "NONC": "<REDACTED_NONCE>",
+    "SNON": "<REDACTED_NONCE>"
+  },
+  "tss": {
+    "tss_requested": true,
+    "nonce_used_ap": "<REDACTED_NONCE>",
+    "nonce_used_sep": "<REDACTED_NONCE>",
+    "duration_s": 0.913210125,
+    "ApImg4Ticket_len": 6511
+  },
+  "logo": {
+    "RestoreLogo_present": false,
+    "action": "document_only_skip_send",
+    "reason": "Manifest has no RestoreLogo for this Erase identity"
+  },
+  "upload_order": [
+    {
+      "utc": "2026-08-07T15:56:38.347619Z",
+      "step": "set_autoboot",
+      "enable": false
+    },
+    {
+      "utc": "2026-08-07T15:56:38.348243Z",
+      "step": "policy",
+      "note": "send all Manifest IsLoadedByiBoot (not Stage1) via firmware \u2014 official enter_restore",
+      "keys": [
+        "ACIBT",
+        "ACIWIFI",
+        "ANE",
+        "AOP",
+        "GFX",
+        "RestoreRTP",
+        "RestoreTrustCache",
+        "SIO"
+      ]
+    },
+    {
+      "utc": "2026-08-07T15:56:38.377444Z",
+      "step": "upload",
+      "name": "ACIBT",
+      "command": "firmware"
+    },
+    {
+      "utc": "2026-08-07T15:56:38.518441Z",
+      "step": "upload",
+      "name": "ACIWIFI",
+      "command": "firmware"
+    },
+    {
+      "utc": "2026-08-07T15:56:38.670143Z",
+      "step": "upload",
+      "name": "ANE",
+      "command": "firmware"
+    },
+    {
+      "utc": "2026-08-07T15:56:38.786692Z",
+      "step": "upload",
+      "name": "AOP",
+      "command": "firmware"
+    },
+    {
+      "utc": "2026-08-07T15:56:38.869031Z",
+      "step": "upload",
+      "name": "GFX",
+      "command": "firmware"
+    },
+    {
+      "utc": "2026-08-07T15:56:38.955033Z",
+      "step": "upload",
+      "name": "RestoreRTP",
+      "command": "firmware"
+    },
+    {
+      "utc": "2026-08-07T15:56:39.025952Z",
+      "step": "upload",
+      "name": "RestoreTrustCache",
+      "command": "firmware"
+    },
+    {
+      "utc": "2026-08-07T15:56:39.054963Z",
+      "step": "upload",
+      "name": "SIO",
+      "command": "firmware"
+    },
+    {
+      "utc": "2026-08-07T15:56:39.339330Z",
+      "step": "upload",
+      "name": "RestoreRamDisk",
+      "command": "ramdisk"
+    },
+    {
+      "utc": "2026-08-07T15:56:47.232439Z",
+      "step": "upload",
+      "name": "RestoreDeviceTree",
+      "command": "devicetree"
+    },
+    {
+      "utc": "2026-08-07T15:56:47.244292Z",
+      "step": "RestoreSEP",
+      "command": "rsepfirmware"
+    },
+    {
+      "utc": "2026-08-07T15:56:47.262713Z",
+      "step": "upload",
+      "name": "RestoreSEP",
+      "command": "rsepfirmware"
+    },
+    {
+      "utc": "2026-08-07T15:56:47.549017Z",
+      "step": "upload",
+      "name": "RestoreKernelCache",
+      "command": null
+    },
+    {
+      "utc": "2026-08-07T15:56:48.037097Z",
+      "step": "bootx",
+      "b_request": 1
+    }
+  ],
+  "components": [
+    {
+      "name": "ACIBT",
+      "len": 2071315,
+      "sha256": "dd1f12cf6bccbe4559e52334669160401aa5840ef4516eab1b14ab5a29dee8c0",
+      "command": "firmware"
+    },
+    {
+      "name": "ACIWIFI",
+      "len": 2465475,
+      "sha256": "975e425fc26ffe842fbf72718d2058b7f9c3595c2a71ad19326498bb8db53b4c",
+      "command": "firmware"
+    },
+    {
+      "name": "ANE",
+      "len": 1759639,
+      "sha256": "d864d2667c59309b266bec31200a22fb7cb255eaeaa642d172bf290f01680673",
+      "command": "firmware"
+    },
+    {
+      "name": "AOP",
+      "len": 1079703,
+      "sha256": "55a75921b6f1f95803bc2269e657d7b0f29aa46a43d1df4f829cb8034d397916",
+      "command": "firmware"
+    },
+    {
+      "name": "GFX",
+      "len": 1158799,
+      "sha256": "fbccd4ac23dce449f963d2a08140dee7618ef9c6de71cca94d01e6d7aef993b7",
+      "command": "firmware"
+    },
+    {
+      "name": "RestoreRTP",
+      "len": 901357,
+      "sha256": "411e9bf0040897d4e7e0e1e2b2c9e88830e92e9fe67283c039dfb1dc89d8c9a3",
+      "command": "firmware"
+    },
+    {
+      "name": "RestoreTrustCache",
+      "len": 13084,
+      "sha256": "2adb0430ae21611fcf2d2b3b4405589451adc68b666b076a544741b886b8e3f2",
+      "command": "firmware"
+    },
+    {
+      "name": "SIO",
+      "len": 1159371,
+      "sha256": "f855ccdad817597306962f9d414b208184b3056590e32f1a15db132133216718",
+      "command": "firmware"
+    },
+    {
+      "name": "RestoreRamDisk",
+      "len": 121641370,
+      "sha256": "2dcf2a3ba109c1744f4e3a30a4293c7ea15672d961486c0a3dabaab7284a7872",
+      "command": "ramdisk"
+    },
+    {
+      "name": "RestoreDeviceTree",
+      "len": 28406,
+      "sha256": "b0b6398ab1f68ec176a5f1234da1f2f4c61b7fc838fd83144f5ff42f40636a96",
+      "command": "devicetree"
+    },
+    {
+      "name": "RestoreSEP",
+      "len": 3398272,
+      "sha256": "e277abebc3a559783e613fd593d150b84f320e0ad57b810ddefc06fbb33896a2",
+      "command": "rsepfirmware"
+    },
+    {
+      "name": "RestoreKernelCache",
+      "len": 16970452,
+      "sha256": "9987c03e7af8aab9151a21c5c4101f714fc152835b3b100b2bc0916e27bfe0c3",
+      "command": null
+    }
+  ],
+  "bootx_utc": "2026-08-07T15:56:48.037097Z",
+  "timing": {
+    "bootx_utc": "2026-08-07T15:56:48.037097Z",
+    "first_12ac": null,
+    "empty_gap_s": null,
+    "watcher_last_1281": {
+      "t_mono": 0.0004983750000000509,
+      "utc": "2026-08-07T15:56:38.348161Z",
+      "apple_pids": [
+        "0x1281"
+      ]
+    },
+    "watcher_first_empty": null,
+    "watcher_first_12ac": null,
+    "duration_bootx_to_12ac_s": null
+  },
+  "post_usb": [
+    {
+      "bus": 0,
+      "address": 1,
+      "idProduct": 4737,
+      "idProduct_hex": "0x1281"
+    }
+  ],
+  "post_12ac_descriptors": null,
+  "identity": {
+    "ipsw": "/Users/<USER>/Library/iTunes/HomePod Software Updates/AudioAccessory5,1_26.6_23L773_Restore.ipsw",
+    "ProductBuildVersion": "23L773",
+    "RestoreBehavior": "Erase"
+  }
+}

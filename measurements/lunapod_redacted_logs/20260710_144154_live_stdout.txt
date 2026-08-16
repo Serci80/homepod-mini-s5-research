@@ -1,0 +1,14 @@
+=== rsd_remote_hello ===
+Zielservice: com.apple.mobile.insecure_notification_proxy.remote
+Ziel-ProductType: AudioAccessory5,1
+device_type_parse(ncm-device)=8 (ncm-device)
+copy_device_matching(AvailableService): null
+copy_unique_of_type: Objekt erhalten
+product_type=AudioAccessory5,1 match=ja
+Gerät gefunden: ja
+device_name=ncm-1
+Interface: (nicht gesetzt)
+device_state=2 (connected)
+Dienst gefunden: nein
+copy_service Rückgabe=null errno=3 (No such process)
+LIVE_EXIT:3

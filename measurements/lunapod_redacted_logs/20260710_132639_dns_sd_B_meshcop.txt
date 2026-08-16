@@ -1,0 +1,7 @@
+Browsing for _meshcop._udp.local.
+DATE: ---Fri 10 Jul 2026---
+13:29:42.910  ...STARTING...
+Timestamp     A/R    Flags  if Domain               Service Type         Instance Name
+13:29:42.913  Add        3  22 local.               _meshcop._udp.       <REDACTED_NAME>
+13:29:42.913  Add        3  21 local.               _meshcop._udp.       <REDACTED_NAME>
+13:29:42.913  Add        2  11 local.               _meshcop._udp.       <REDACTED_NAME>

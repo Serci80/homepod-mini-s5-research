@@ -1,0 +1,39 @@
+# IPv4-Routingtabelle
+# Zeitpunkt: Sa. 11 Juli 2026 16:11:14 CEST
+# Befehl: netstat -rn -f inet
+
+Routing tables
+
+Internet:
+Destination        Gateway            Flags               Netif Expire
+default            utun0              UGdScg              utun0       
+default            <PRIVATE_IP>        UGdScIg               en0       
+<PRIVATE_IP>          utun0              UGHdS               utun0       
+23.234.102.127     utun0              UGHdS               utun0       
+127                127.0.0.1          UCS                   lo0       
+127.0.0.1          127.0.0.1          UH                    lo0       
+127.138.122.144    127.138.122.144    UH                    lo0       
+169.254            link#11            UCS                   en0      !
+169.254            link#20            UCSI                 en11      !
+169.254.164.100/32 link#20            UCS                  en11      !
+169.254.192.0      <MAC_ADDRESS>  UHLSW                en11    206
+185.65.135.67/32   <PRIVATE_IP>        UGdSc                 en0       
+192.168.0          link#11            UCS                   en0      !
+<PRIVATE_IP>/32     link#11            UCS                   en0      !
+<PRIVATE_IP>        2:10:18:b7:fa:f8   UHLWIir               en0   1196
+<PRIVATE_IP>        <MAC_ADDRESS>  UHLWI                 en0    421
+<PRIVATE_IP>       <MAC_ADDRESS>  UHLWI                 en0   1182
+<PRIVATE_IP>/32    link#11            UCS                   en0      !
+<PRIVATE_IP>       <MAC_ADDRESS>  UHLWI                 lo0       
+<PRIVATE_IP>      <MAC_ADDRESS>  UHLWIi                en0   1158
+<PRIVATE_IP>      56:4d:7:63:99:38   UHLWI                 en0   1052
+<PRIVATE_IP>      <MAC_ADDRESS>  UHLWI                 en0    400
+<PRIVATE_IP>      <MAC_ADDRESS>  UHLWI                 en0   1180
+<PRIVATE_IP>      f2:8:3:e7:40:d7    UHLWI                 en0   1017
+<PRIVATE_IP>      <MAC_ADDRESS>  UHLWIi                en0   1193
+224.0.0/4          link#11            UmCS                  en0      !
+224.0.0/4          link#20            UmCSI                en11      !
+224.0.0.251        1:0:5e:0:0:fb      UHmLWI                en0       
+224.0.0.251        1:0:5e:0:0:fb      UHmLWI               en11       
+255.255.255.255/32 link#11            UCS                   en0      !
+255.255.255.255/32 link#20            UCSI                 en11      !

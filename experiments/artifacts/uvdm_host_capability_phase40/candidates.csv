@@ -1,0 +1,17 @@
+id,area,component,present,entitled_client,label,notes
+A1,Consumer-macOS,AppleUVDM.kext + AppleUVDMDriver,YES,n/a (kernel),BELEGT,Loaded; Endpoint Protocol ID 4 live
+A2,Consumer-macOS,AppleUVDMLib.plugin,YES,NO,BELEGT,API wrapper; empty entitlements; SDK tag macosx26.2.internal
+A3,Consumer-macOS,Userspace holder of AppleUVDMUserClient.access,NO,NO,BELEGT,Phase 3.1: 0 of 1933 codesign; DSC 0
+A4,Consumer-macOS,FeatureFlags / boot-args UVDM enable,NO,n/a,BELEGT,No UVDM feature flag; boot-args unset; Full Security
+A5,Cryptex,cryptex1 os.dmg / app.dmg,YES,NO,BELEGT,No ENT/Lib/UUID; AudioAccessory+IECS strings only in os.dmg
+B1,RecoveryOS,SystemRecovery browsable root,NO,UNBEKANNT,BELEGT empty on disk,Only SystemVersion/apticket (15.5/15.6); Recovery volume empty; cannot offline-scan Recovery root without boot into Recovery
+B2,RecoveryOS,FieldService* volumes,EMPTY,n/a,BELEGT,Stub mounts
+C1,Restore-Stack,AMPDevicesAgent,YES,NO,BELEGT,EnterRecovery/AMRestorable; HomePod restore via USB Mux
+C2,Restore-Stack,MobileDevice.framework,YES,NO,BELEGT,AMDeviceEnterRecovery; AMRestorableDeviceRebootToRecovery; PutIntoDFU APIs
+C3,Restore-Stack,Apple Configurator + MobileDeviceKit,YES,NO,BELEGT,0 UVDM hits in macho scan
+C4,Restore-Stack,DeviceRecoveryBuiltinBrain,YES,NO,BELEGT,Mac DeviceRecovery; not HomePod UVDM
+D1,HomePod IPSW,kernelcache entitlement string,YES,kernel gate only,BELEGT,Same IOUserClientEntitlements pattern; not Mac host client
+D2,HomePod IPSW,userspace FS/DSC entitlement holder,NO (sampled),NO,STARKE INFERENZ,FS rg empty; dyld.01-.03 count 0
+E1,Alt-Recovery,Lockdown EnterRecovery → 0x1281,YES,n/a,BELEGT,Phase 3.2 + RECOVERY_CONFIRMED
+E2,Alt-Recovery,UVDM setUVDMMode/resetAccess → Recovery,NO path,n/a,BELEGT,Mode/reset only; no PID change
+E3,Alt-DFU,SecureROM 0x1227 / PutIntoDFU,API only,needs MRE+SWD,BELEGT,Never observed on mini without MRE

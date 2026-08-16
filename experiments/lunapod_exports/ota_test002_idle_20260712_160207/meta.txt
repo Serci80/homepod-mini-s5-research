@@ -1,0 +1,5 @@
+CAPTURE_START=2026-07-12T14:02:07Z
+iface=en0 filter=host <PRIVATE_IP> duration=600s
+tcpdump_pid=3249
+tcpdump_text_pid=3253
+CAPTURE_END=2026-07-12T14:12:07Z

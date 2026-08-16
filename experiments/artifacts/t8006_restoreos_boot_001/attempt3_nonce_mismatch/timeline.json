@@ -1,0 +1,17 @@
+[
+  {
+    "utc": "2026-08-07T16:05:26.528998Z",
+    "event": "ibec_refresh_upload",
+    "len": 1120895
+  },
+  {
+    "utc": "2026-08-07T16:05:30.836763Z",
+    "event": "ibec_reconnected",
+    "build-version": "iBoot-13822.120.5"
+  },
+  {
+    "utc": "2026-08-07T16:05:32.321096Z",
+    "event": "enter_restore_exc",
+    "error": "[Errno 32] Pipe error"
+  }
+]

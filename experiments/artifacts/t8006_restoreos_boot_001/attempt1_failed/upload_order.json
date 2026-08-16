@@ -1,0 +1,104 @@
+[
+  {
+    "utc": "2026-08-07T15:56:38.347619Z",
+    "step": "set_autoboot",
+    "enable": false
+  },
+  {
+    "utc": "2026-08-07T15:56:38.348243Z",
+    "step": "policy",
+    "note": "send all Manifest IsLoadedByiBoot (not Stage1) via firmware \u2014 official enter_restore",
+    "keys": [
+      "ACIBT",
+      "ACIWIFI",
+      "ANE",
+      "AOP",
+      "GFX",
+      "RestoreRTP",
+      "RestoreTrustCache",
+      "SIO"
+    ]
+  },
+  {
+    "utc": "2026-08-07T15:56:38.377444Z",
+    "step": "upload",
+    "name": "ACIBT",
+    "command": "firmware"
+  },
+  {
+    "utc": "2026-08-07T15:56:38.518441Z",
+    "step": "upload",
+    "name": "ACIWIFI",
+    "command": "firmware"
+  },
+  {
+    "utc": "2026-08-07T15:56:38.670143Z",
+    "step": "upload",
+    "name": "ANE",
+    "command": "firmware"
+  },
+  {
+    "utc": "2026-08-07T15:56:38.786692Z",
+    "step": "upload",
+    "name": "AOP",
+    "command": "firmware"
+  },
+  {
+    "utc": "2026-08-07T15:56:38.869031Z",
+    "step": "upload",
+    "name": "GFX",
+    "command": "firmware"
+  },
+  {
+    "utc": "2026-08-07T15:56:38.955033Z",
+    "step": "upload",
+    "name": "RestoreRTP",
+    "command": "firmware"
+  },
+  {
+    "utc": "2026-08-07T15:56:39.025952Z",
+    "step": "upload",
+    "name": "RestoreTrustCache",
+    "command": "firmware"
+  },
+  {
+    "utc": "2026-08-07T15:56:39.054963Z",
+    "step": "upload",
+    "name": "SIO",
+    "command": "firmware"
+  },
+  {
+    "utc": "2026-08-07T15:56:39.339330Z",
+    "step": "upload",
+    "name": "RestoreRamDisk",
+    "command": "ramdisk"
+  },
+  {
+    "utc": "2026-08-07T15:56:47.232439Z",
+    "step": "upload",
+    "name": "RestoreDeviceTree",
+    "command": "devicetree"
+  },
+  {
+    "utc": "2026-08-07T15:56:47.244292Z",
+    "step": "RestoreSEP",
+    "command": "rsepfirmware"
+  },
+  {
+    "utc": "2026-08-07T15:56:47.262713Z",
+    "step": "upload",
+    "name": "RestoreSEP",
+    "command": "rsepfirmware"
+  },
+  {
+    "utc": "2026-08-07T15:56:47.549017Z",
+    "step": "upload",
+    "name": "RestoreKernelCache",
+    "command": null
+  },
+  {
+    "utc": "2026-08-07T15:56:48.037097Z",
+    "step": "bootx",
+    "b_request": 1
+  }
+]

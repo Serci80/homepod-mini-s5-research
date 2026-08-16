@@ -1,0 +1,166 @@
+Local device
+	UUID: <UUID>
+	Messaging Protocol Version: 7
+	Product Type: Mac16,12
+	OS Build: 26.2 (25C56)
+	Properties: {
+		AppleInternal => false
+		CPUArchitecture => arm64e
+		ChipID => 33074
+		EffectiveProductionStatusSEP => true
+		HWModel => J713AP
+		HasSEP => true
+		HumanReadableProductVersionString => 26.2
+		ThinningProductType => Mac16,12
+		IsUIBuild => true
+		RegionInfo => D/A
+		RestoreLongVersion => 25.3.56.0.0,0
+		DeviceSupportsLockdown => false
+		EffectiveSecurityModeAp => true
+		SigningFuse => true
+		SupplementalBuildVersion => 25C56
+		BuildVersion => 25C56
+		OSVersion => 26.2
+		BridgeVersion => 23.16.12048.0.0,0
+		SensitivePropertiesVisible => true
+		Image4CryptoHashMethod => sha2-384
+		MobileDeviceMinimumVersion => 1810
+		ProductName => macOS
+		ProductType => Mac16,12
+		SerialNumber => [REDACTED-SERIAL]
+		BootSessionUUID => <UUID>
+		BoardId => 44
+		DeviceColor => unknown
+		EffectiveProductionStatusAp => true
+		EffectiveSecurityModeSEP => true
+		UniqueChipID => [REDACTED-ECID]
+		UniqueDeviceID => [REDACTED-UDID]
+		EncryptedRemoteXPCPopulatedOIDs => [<capacity = 2>
+			0: 1.2.840.113635.100.6.83
+			1: 1.2.840.113635.100.6.84
+		]
+		OSInstallEnvironment => false
+		RemoteXPCVersionFlags => 72057594037927942
+		CertificateProductionStatus => true
+		CertificateSecurityMode => true
+		DeviceClass => Mac
+		DeviceEnclosureColor => 7
+		ModelNumber => MC6C4
+		RegionCode => D
+		SecurityDomain => 1
+		ExtendedSecurityDomain => 0
+		HardwarePlatform => t8132
+		Image4Supported => true
+		IsVirtualDevice => false
+	}
+	Services:
+		com.apple.dt.remoteFetchSymbols
+		com.apple.AppleQEMUGuestAgent
+		com.apple.mobile.storage_mounter_proxy.bridge.macOS
+		com.apple.mobile.notification_proxy.remote
+		com.apple.security.cryptexd.remote
+		com.apple.testmanagerd.remote.automation
+		com.apple.mobile.storage_mounter_proxy.bridge
+		com.apple.CSCSupportd
+		com.apple.sysdiagnose.remote.trusted
+		com.apple.osanalytics.logTransfer
+		com.apple.osanalytics.logRelay
+		com.apple.sysdiagnose.remote
+		com.apple.corecaptured.remoteservice
+		com.apple.modelmanager.remote
+		com.apple.remote.installcoordination_proxy
+		ssh
+	Identity:
+		Public key SHA256: [REDACTED-PUBKEY]
+
+Found ncm-1 (ncm-device)
+	State: connected (connectable)
+	UUID: <UUID>
+	Product Type: AudioAccessory5,1
+	OS Build: 26.5 (23L471)
+	Messaging Protocol Version: 7
+	Encrypted RemoteXPC: disabled
+	Heartbeat:
+		0 heartbeats sent, 0 received
+	Properties: {
+		AppleInternal => false
+		CPUArchitecture => arm64e
+		ChipID => 32774
+		EffectiveProductionStatusSEP => true
+		EthernetMacAddress => [REDACTED-MAC]
+		HWModel => B520AP
+		HasSEP => true
+		HumanReadableProductVersionString => 26.5
+		ThinningProductType => AudioAccessory5,1
+		LocationID => 17825792
+		IsUIBuild => true
+		RegionInfo => D/A
+		HWModelDescriptionForUserVisibility => B520AP
+		RestoreLongVersion => 23.12.471.0.0,0
+		DeviceSupportsLockdown => true
+		EffectiveSecurityModeAp => true
+		SigningFuse => true
+		SupplementalBuildVersion => 23L471
+		InterfaceName => en12
+		BuildVersion => 23L471
+		OSVersion => 26.5
+		SensitivePropertiesVisible => true
+		Image4CryptoHashMethod => sha2-384
+		MobileDeviceMinimumVersion => 1827.100.14
+		ProductName => Apple TVOS
+		ProductType => AudioAccessory5,1
+		SerialNumber => [REDACTED-SERIAL]
+		BootSessionUUID => <UUID>
+		BoardId => 34
+		DeviceColor => 1
+		EffectiveProductionStatusAp => true
+		EffectiveSecurityModeSEP => true
+		StoreDemoMode => false
+		UniqueChipID => [REDACTED-ECID]
+		UniqueDeviceID => [REDACTED-UDID]
+		ProductTypeDescForUserVisibility => AudioAccessory5,1
+		OSInstallEnvironment => false
+		RemoteXPCVersionFlags => 72057594037927942
+		CertificateProductionStatus => true
+		CertificateSecurityMode => true
+		DeviceClass => AudioAccessory
+		DeviceEnclosureColor => 1
+		ModelNumber => MY5G2
+		RegionCode => D
+		SecurityDomain => 1
+		InterfaceIndex => 22
+		HardwarePlatform => t8006
+		Image4Supported => true
+		IsVirtualDevice => false
+	}
+	Services:
+		com.apple.mobile.insecure_notification_proxy.remote
+			Version: 1
+			Properties: {
+				ServiceVersion => 1
+				UsesRemoteXPC => true
+			}
+		com.apple.mobile.lockdown.remote.untrusted
+			Version: 1
+			Properties: {
+				ServiceVersion => 1
+				UsesRemoteXPC => false
+			}
+		com.apple.osanalytics.logTransfer
+			Properties: {
+				UsesRemoteXPC => true
+			}
+		com.apple.internal.dt.coredevice.untrusted.tunnelservice
+			Version: 2
+			Properties: {
+				ServiceVersion => 2
+				UsesRemoteXPC => true
+			}
+		com.apple.mobile.insecure_notification_proxy.shim.remote
+			Properties: {
+				UsesRemoteXPC => false
+			}
+	Local Services:
+		com.apple.osanalytics.logTransfer
+		com.apple.osanalytics.logRelay
+

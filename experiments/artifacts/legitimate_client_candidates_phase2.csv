@@ -1,0 +1,6 @@
+path,bundle_id,team_platform,has_entitlement,uvdm_strings,imports,xpc_mach,relevance,status
+/System/Library/Extensions/AppleUVDM.kext/Contents/PlugIns/AppleUVDMLib.plugin/Contents/MacOS/AppleUVDMLib,com.apple.driver.AppleUVDMLib,Platform=26 Team=not set,no (plugin),AppleUVDMEndpoint;Factory,IOServiceOpen;IOConnect*,n/a,API implementation,BELEGT
+(none),,,,,,"codesign walk ≈97373 + ipsw dyld str DSC + kernel/userspace string hunt: no holder of com.apple.private.AppleUVDMUserClient.access",n/a,No consumer client found,AUSGESCHLOSSEN-as-present
+/usr/libexec/usbctelemetryd,com.apple.usbctelemetryd,Platform binary,NO,none,n/a,n/a,Name≈Charger Telemetry Protocol ID3,KANDIDAT
+/usr/libexec/usbcupdater,com.apple.usbcupdater,Platform binary,NO,none,n/a,n/a,Name≈Charger FW Update Protocol ID2,KANDIDAT
+/usr/libexec/usbpowerd,com.apple.usbpowerd,Platform binary,NO,none,n/a,n/a,USB-C power adjacency,KANDIDAT

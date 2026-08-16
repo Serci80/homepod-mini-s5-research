@@ -1,0 +1,4 @@
+Name       Mtu   Network       Address            Ipkts Ierrs     Ibytes    Opkts Oerrs     Obytes  Coll
+en13       1500  <Link#21>   <MAC_ADDRESS>     5654     0     979715      845     0     323468     0
+en13       1500  macbook-air fe80:15::18a2:1e8     5654     -     979715      845     -     323468     -
+en13       1500  169.254       macbook-air-von     5654     -     979715      845     -     323468     -

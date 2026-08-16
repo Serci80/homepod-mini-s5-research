@@ -1,0 +1,10 @@
+IDENTIFIED_HOMEPOD_MINI
+bonjour=Wohnzimmer (2)
+model=AudioAccessory5,1
+hostname=Wohnzimmer-F434F0779F9A.local
+ipv4=<PRIVATE_IP>
+mac=<MAC_ADDRESS>
+osvers=26.5
+srcvers=950.7.1
+confidence=98
+excluded_atv=Wohnzimmer model=AppleTV14,1 ipv4=<PRIVATE_IP>

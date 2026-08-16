@@ -1,0 +1,31 @@
+symbol,address,size_bytes,kext,notes,evidence
+"AppleUVDMUserClient::MetaClass::MetaClass()",0xfffffe000a84a040,72,AppleUVDM,"ctor",nm+ipsw_disasm
+"AppleUVDMUserClient::start(IOService*)",0xfffffe000a84a2e8,500,AppleUVDM,"sets IOUserClientEntitlements",nm+ipsw_disasm
+"AppleUVDMUserClient::stop(IOService*)",0xfffffe000a84a4dc,136,AppleUVDM,"",nm+ipsw_disasm
+"AppleUVDMUserClient::free()",0xfffffe000a84a564,124,AppleUVDM,"",nm+ipsw_disasm
+"AppleUVDMUserClient::initWithTask(task*,void*,uint32,OSDictionary*)",0xfffffe000a84a5e0,172,AppleUVDM,"clientHasPrivilege root",nm+ipsw_disasm
+"AppleUVDMUserClient::open(IOService*,uint32,void*)",0xfffffe000a84a68c,452,AppleUVDM,"",nm+ipsw_disasm
+"AppleUVDMUserClient::_open(...)",0xfffffe000a84a850,112,AppleUVDM,"sel0",nm+ipsw_disasm
+"AppleUVDMUserClient::close(...)",0xfffffe000a84a8c0,264,AppleUVDM,"",nm+ipsw_disasm
+"AppleUVDMUserClient::_close(...)",0xfffffe000a84a9c8,104,AppleUVDM,"sel1",nm+ipsw_disasm
+"AppleUVDMUserClient::terminate(uint32)",0xfffffe000a84aa30,124,AppleUVDM,"",nm+ipsw_disasm
+"AppleUVDMUserClient::clientClose()",0xfffffe000a84aaac,72,AppleUVDM,"",nm+ipsw_disasm
+"AppleUVDMUserClient::clientDied()",0xfffffe000a84aaf4,52,AppleUVDM,"",nm+ipsw_disasm
+"AppleUVDMUserClient::externalMethod(...)",0xfffffe000a84ab28,28,AppleUVDM,"dispatch count=7",nm+ipsw_disasm
+"AppleUVDMUserClient::readAccess(...)",0xfffffe000a84ab44,864,AppleUVDM,"sel2",nm+ipsw_disasm
+"AppleUVDMUserClient::readStream(...)",0xfffffe000a84aea4,1456,AppleUVDM,"sel3",nm+ipsw_disasm
+"AppleUVDMUserClient::writeAccess(...)",0xfffffe000a84b454,820,AppleUVDM,"sel4",nm+ipsw_disasm
+"AppleUVDMUserClient::writeStream(...)",0xfffffe000a84b788,880,AppleUVDM,"sel5",nm+ipsw_disasm
+"AppleUVDMUserClient::getTransportParameters(...)",0xfffffe000a84baf8,188,AppleUVDM,"sel6",nm+ipsw_disasm
+"AppleUVDMUserClient::lockBus(...)",0xfffffe000a84bbb4,264,AppleUVDM,"NOT in dispatchArray",nm+ipsw_disasm
+"AppleUVDMUserClient::unlockBus(...)",0xfffffe000a84bcbc,264,AppleUVDM,"NOT in dispatchArray",nm+ipsw_disasm
+"AppleUVDMEndpoint::getTransportParameters(...)",0xfffffe000a84db20,56,AppleUVDMDriver,"vtable forward",nm+ipsw_disasm
+"AppleUVDMEndpoint::lockBus(uint64)",0xfffffe000a84db58,56,AppleUVDMDriver,"",nm+ipsw_disasm
+"AppleUVDMEndpoint::unlockBus()",0xfffffe000a84db90,56,AppleUVDMDriver,"",nm+ipsw_disasm
+"AppleUVDMEndpoint::readAccess(...)",0xfffffe000a84d830,380,AppleUVDMDriver,"",nm+ipsw_disasm
+"AppleUVDMEndpoint::writeAccess(...)",0xfffffe000a84d9ac,372,AppleUVDMDriver,"",nm+ipsw_disasm
+"AppleUVDMEndpoint::readStream(...)",0xfffffe000a84d6a4,396,AppleUVDMDriver,"",nm+ipsw_disasm
+"AppleUVDMEndpoint::writeStream(...)",0xfffffe000a84d530,372,AppleUVDMDriver,"",nm+ipsw_disasm
+"AppleUVDMAceInterface::getTransportParameters(...)",0xfffffe000a84eff4,36,AppleUVDMDriver,"writes 4-byte struct",nm+ipsw_disasm
+"AppleHPMIECS::hpmIECSRead(...)",0xfffffe0009dfc9d0,968,AppleHPM,"",nm+ipsw_disasm
+"AppleHPMIECS::hpmIECSWrite(...)",0xfffffe0009dfc630,928,AppleHPM,"",nm+ipsw_disasm

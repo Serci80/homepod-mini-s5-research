@@ -1,0 +1,9 @@
+# HOMEPOD-AUDIO-001 Phase 6 — user-confirmed live result
+# Source: operator-confirmed live run (2026-07-12)
+# Domain under test: com.apple.mobile.audio only
+# Mode: read-only AMDeviceCopyValue
+
+DOMAIN	domain=com.apple.mobile.audio	status=OK	keys=0
+api=AMDeviceCopyValue
+err_code=0
+SWEEP_END	rc=0

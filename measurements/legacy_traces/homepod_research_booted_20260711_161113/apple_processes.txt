@@ -1,0 +1,19 @@
+# Apple- und CoreDevice-Prozesse
+# Zeitpunkt: Sa. 11 Juli 2026 16:11:15 CEST
+# Befehl: sh -c 
+        ps aux | grep -Ei \
+        "coredevice|mobiledevice|usbmux|remoted|tunnel|devicectl|homepod" \
+        | grep -v grep
+    
+
+<USER>            48095  23,5  0,1 435386128  32000   ??  S     3:54     0:00.53 /Library/Developer/PrivateFrameworks/CoreDevice.framework/Versions/A/XPCServices/CoreDeviceService.xpc/Contents/MacOS/CoreDeviceService
+<USER>            48096   3,0  0,0 435322752   5152   ??  Ss    3:54     0:00.04 /Library/Apple/System/Library/PrivateFrameworks/MobileDevice.framework/Versions/A/XPCServices/MDRemoteServiceSupport.xpc/Contents/MacOS/MDRemoteServiceSupport
+root               115   2,9  0,0 435357472  10240   ??  Ss    2:30     0:00.64 /usr/libexec/remoted
+<USER>            50882   0,4  0,0 435303632   2240 s000  S+    4:11     0:00.02 /bin/bash /Users/<USER>/homepod-research/homepod_probe.sh <REDACTED_NAME> booted
+root               101   0,0  0,1 435362432  17392   ??  Ss    2:30     0:00.51 /System/Library/PrivateFrameworks/MediaRemote.framework/Support/mediaremoted
+<USER>            50887   0,0  0,0 435299584   1136 s000  S+    4:11     0:00.00 tee -a /Users/<USER>/Desktop/homepod_research_booted_20260711_161113/probe.log
+<USER>            50885   0,0  0,0 435296256   1472 s000  S+    4:11     0:00.00 /bin/bash /Users/<USER>/homepod-research/homepod_probe.sh <REDACTED_NAME> booted
+<USER>            48090   0,0  0,0 435317008   4048   ??  Ss    3:54     0:00.03 /Library/Apple/System/Library/PrivateFrameworks/MobileDevice.framework/Versions/A/XPCServices/MDRemoteServiceSupport.xpc/Contents/MacOS/MDRemoteServiceSupport
+<USER>            48088   0,0  0,2 435552960  52528   ??  S     3:54     0:00.18 /System/Library/PrivateFrameworks/MobileDevice.framework/Resources/MobileDeviceUpdater.app/Contents/MacOS/MobileDeviceUpdater
+_usbmuxd         56802   0,0  0,0 435316880   4752   ??  Ss    2:51     0:00.03 /Library/Apple/System/Library/PrivateFrameworks/RemotePairing.framework/Versions/A/Resources/bin/RemotePairingDataVaultHelper
+_usbmuxd         56782   0,0  0,0 435366096  10848   ??  Ss    2:51     0:00.31 /System/Library/PrivateFrameworks/MobileDevice.framework/Versions/A/Resources/usbmuxd -launchd

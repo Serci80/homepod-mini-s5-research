@@ -1,0 +1,11 @@
+USB Product: HomePod
+Vendor: Apple Inc. 0x05AC
+idProduct: 0x12B0 (BootedOS / normal Apple mobile device mode)
+bcdDevice: 1281 0x501 (USB device revision field, NOT recovery PID)
+bcdUSB: 0x210 (USB 2.10)
+Serial: <REDACTED_DEVICE_ID>
+CPID from serial[4:8]: 8006 = 0x8006 t8006 / B520AP / HomePod mini SoC
+ECID: <REDACTED_DEVICE_ID> 6969976034639918
+SupportsIPhoneOS: Yes (host treats as iPhoneOS-class accessory)
+irecovery connect: FAIL => not Recovery(0x1281)/DFU(0x1227)
+Orange LED: NOT equivalent to USB Recovery mode in this capture

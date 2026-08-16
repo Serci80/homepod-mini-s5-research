@@ -1,0 +1,9 @@
+Lookup HomePodSensor 138543._hap._tcp.local.
+DATE: ---Fri 10 Jul 2026---
+13:30:50.273  ...STARTING...
+13:30:50.274  HomePodSensor\032138543._hap._tcp.local. can be reached at <REDACTED_NAME>.local.:57552 (interface 11) Flags: 1
+ c#=2 ff=2 id=[REDACTED-MAC] md=HomePod pv=1.1 s#=1375 sf=0 ci=10 sh=UoMR6Q==
+13:30:50.274  HomePodSensor\032138543._hap._tcp.local. can be reached at <REDACTED_NAME>.local.:57552 (interface 11) Flags: 1
+ c#=2 ff=2 id=[REDACTED-MAC] md=HomePod pv=1.1 s#=1375 sf=0 ci=10 sh=UoMR6Q==
+13:30:50.274  HomePodSensor\032138543._hap._tcp.local. can be reached at <REDACTED_NAME>.local.:57552 (interface 11)
+ c#=2 ff=2 id=[REDACTED-MAC] md=HomePod pv=1.1 s#=1375 sf=0 ci=10 sh=UoMR6Q==

@@ -1,0 +1,17 @@
+{
+  "cpid" : "0x8006",
+  "dryRun" : false,
+  "ecid" : "<REDACTED_DEVICE_ID>",
+  "irecoveryModeDFU" : true,
+  "logDirectory" : "\/Users\/<USER>\/Desktop\/HomePod_DFU_Logs\/20260807_170022",
+  "macModel" : "Mac16,12",
+  "macOSVersion" : "26.2 (25C56)",
+  "model" : "b520ap",
+  "overallSuccess" : true,
+  "plannedCommand" : "\/Users\/<USER>\/Desktop\/macvdmtool\/macvdmtool dfu",
+  "product" : "AudioAccessory5,1",
+  "productTypeBefore" : "AudioAccessory5,1",
+  "timestamp" : "2026-08-07T15:00:56Z",
+  "udidBefore" : "<REDACTED_DEVICE_ID>",
+  "vdmAck" : true
+}

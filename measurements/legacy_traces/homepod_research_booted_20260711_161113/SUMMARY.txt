@@ -1,0 +1,46 @@
+HomePod Research Summary
+========================
+
+Zeitpunkt:   Sa. 11 Juli 2026 16:11:15 CEST
+Gerät:       <REDACTED_NAME>
+Modus:       booted
+Ordner:      /Users/<USER>/Desktop/homepod_research_booted_20260711_161113
+
+USB HomePod:
+    +-o HomePod@01100000  <class IOUSBHostDevice, id 0x1000011a2, registered, matched, active, busy 0 (261 ms), retain 55>
+          "UsbAppleDeviceECID" = <REDACTED_DEVICE_ID>
+          "USBSpeed" = 3
+          "USB Product Name" = "HomePod"
+          "idVendor" = 1452
+          "idProduct" = 4784
+          "bcdUSB" = 528
+
+CoreDevice:
+    • hardwareModel: B520AP
+    • isProductionFused: true
+    • platform: tvOS
+    • productType: AudioAccessory5,1
+    • bootState: booted
+    • ddiServicesAvailable: false
+    • developerModeStatus: enabled
+    • transportType: wired
+    • tunnelIPAddress: fd2a:9cdc:cbc3::1
+    • tunnelState: connected
+
+Mögliche USB-/NCM-Interfaces:
+anpi0 	ether <MAC_ADDRESS>
+anpi1 	ether <MAC_ADDRESS>
+en3 	ether <MAC_ADDRESS>
+en4 	ether <MAC_ADDRESS>
+en1 	ether <MAC_ADDRESS>
+en2 	ether <MAC_ADDRESS>
+ap1 	ether <MAC_ADDRESS>
+en0 	ether <MAC_ADDRESS>
+bridge0 	ether <MAC_ADDRESS>
+awdl0 	ether <MAC_ADDRESS>
+llw0 	ether <MAC_ADDRESS>
+en12 	ether <MAC_ADDRESS>
+en11 	ether <MAC_ADDRESS>
+
+HomePod-bezogene Verbindungen:
+        "coredevice|mobiledevice|usbmux|remoted|homepod|fdea:" \

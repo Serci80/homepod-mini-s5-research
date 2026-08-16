@@ -1,0 +1,6 @@
+i,utc,usb_pid,sink,cd_state,airplay_browse_wz2,airplay_resolve_ok,airplay_flags,raop_browse_wz2,raop_resolve_ok,raop_sf,hap_ok,companion_ok
+1,2026-07-15T18:25:13Z,0x12B0,500,connected,0,1,0x180404,0,1,0x180404,1,1
+2,2026-07-15T18:25:39Z,0x12B0,500,connected,0,1,0x180404,0,1,0x180404,1,1
+3,2026-07-15T18:26:05Z,0x12B0,500,connected,0,1,0x180404,0,1,0x180404,1,1
+4,2026-07-15T18:26:31Z,0x12B0,500,connected,0,1,0x180404,0,1,0x180404,1,1
+5,2026-07-15T18:26:57Z,0x12B0,500,connected,0,1,0x180404,0,1,0x180404,1,1

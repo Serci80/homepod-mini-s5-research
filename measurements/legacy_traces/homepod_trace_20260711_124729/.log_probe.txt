@@ -1,0 +1,739 @@
+Timestamp               Ty Process[PID:TID]
+2026-07-11 14:47:29.985 Df kernel[0:11196a] () wlan0:com.apple.p2p: monitorAWDLDataMode[9630] : In AW: Tx:0 Rx:0 Prev Tx:0 Rx:0 time since 1029549 indatamode 1 infraPriority 1 cpc 0
+2026-07-11 14:47:29.985 Df kernel[0:11196a] () wlan0:com.apple.p2p: monitorAWDLDataMode[9635] : Ignore changing the state as infraPriority 1 P2P-CPC 0
+2026-07-11 14:47:30.000 Df kernel[0:11196a] () wlan0:com.apple.p2p: monitorAWDLState[10102] : Active Sockets false ValidSvc 4 NumAirplay 0 AFHandlePending 0 TimeOfLastAFHandleRequest 83730 ms
+2026-07-11 14:47:30.000 Df kernel[0:11196a] () wlan0:com.apple.p2p: monitorAWDLState[10200]: BonJourTrig 1 ValidSvc 4 RTApp 0 TSReq 0 HasActAirDrop 0 SocketsActive 0
+2026-07-11 14:47:30.000 Df kernel[0:11196a] () wlan0:com.apple.p2p: setScheduleState[10952]: reason:unknown sc:Infra Priority and force:NO, AWDL-restore:No
+2026-07-11 14:47:30.000 Df kernel[0:111dda] () IO80211PeerMonitor::checkForDPS()  Enter
+2026-07-11 14:47:30.000 Df kernel[0:111dda] () LQM-WiFi: BE : Count: 360 avgLatencyMs:5 maxLatencyMs:46
+2026-07-11 14:47:30.000 Df kernel[0:111dda] () LQM-WiFi: BK : Count: 0 avgLatencyMs:0 maxLatencyMs:0
+2026-07-11 14:47:30.000 Df kernel[0:111dda] () LQM-WiFi: VI : Count: 0 avgLatencyMs:0 maxLatencyMs:0
+2026-07-11 14:47:30.000 Df kernel[0:111dda] () LQM-WiFi: VO : Count: 0 avgLatencyMs:0 maxLatencyMs:0
+2026-07-11 14:47:30.184 I  bluetoothd[161:d74] [com.apple.bluetooth:Stack.SMP]  No resolving cache defined.
+2026-07-11 14:47:30.185 I  bluetoothd[161:d74] [com.apple.bluetooth:Server.LE.Scan] Setting mfgr data:<private> len:13 id:4C
+2026-07-11 14:47:30.185 I  bluetoothd[161:1541] [com.apple.bluetooth:CBStackBLEScanner] Device found changed: CBDevice D7D2DD50-D7A6-9710-FF51-5B7AD6DBA6C3, BDA <private>, Nm <private> , DsFl 0x80040 < NearbyInfo NearbyAction >, DvF 0x40000000000 < Connectable >, RSSI -41, Ch 39, AdTsMC <1029748499>, AMfD <4c 00 0f 05 90 00 df 6f ea 10 02 20 04>, nbAF 0x90 < DeviceClose HasAuthTag >, nbAa <df 6f ea>, nbIF 0x102 < Ranging WiFiP2P >, CF 0x200000000 < RSSI >
+2026-07-11 14:47:30.185 I  bluetoothd[161:bac] [com.apple.bluetooth:WirelessProximity] WPDScanManager - Notifying Client About Discovered Device: Client (<private>) - UUID (<private>)
+2026-07-11 14:47:30.185 I  bluetoothd[161:bac] [com.apple.bluetooth:WirelessProximity] WPDScanManager - Notifying Client About Discovered Device: Client (<private>) - UUID (<private>)
+2026-07-11 14:47:30.185 I  bluetoothd[161:bac] [com.apple.bluetooth:WirelessProximity] Telling process <private> (<private>) about discovered device (<private>) of type 15 with data <private>
+2026-07-11 14:47:30.186 I  bluetoothd[161:bac] [com.apple.bluetooth:WirelessProximity] Telling process <private> (<private>) about discovered device (<private>) of type 16 with data <private>
+2026-07-11 14:47:30.186 I  sharingd[463:1377] [com.apple.bluetooth:WirelessProximity] Nearby didDiscoverType 0 UUID <private> info <private>
+2026-07-11 14:47:30.186 I  nearbyd[538:178d] [com.apple.bluetooth:CBDiscovery] Device found: CBDevice D7D2DD50-D7A6-9710-FF51-5B7AD6DBA6C3, BDA <private>, Nm <private> , DsFl 0x80040 < NearbyInfo NearbyAction >, DvF 0x40000000000 < Connectable >, RSSI -41, Ch 39, AdTsMC <1029748499>, AMfD <4c 00 0f 05 90 00 df 6f ea 10 02 20 04>, nbAF 0x90 < DeviceClose HasAuthTag >, nbAa <df 6f ea>, nbIF 0x102 < Ranging WiFiP2P >, CF 0x200000000 < RSSI >
+2026-07-11 14:47:30.186 I  sharingd[463:1377] [com.apple.sharing:BLEAdv] BLE NearbyAction changed SFBLEDevice ID <UUID>, RSSI -41 (-36)T*I, Ch 39, insideMed, AdvD <9000df6fea>, Nm 'BBaUaXzM', Paired no, Cnx no, WiFiP2P, OBC=?
+2026-07-11 14:47:30.187 I  sharingd[463:1377] [com.apple.bluetooth:WirelessProximity] Nearby didDiscoverType 1 UUID <private> info <private>
+2026-07-11 14:47:30.222 I  bluetoothd[161:d74] [com.apple.bluetooth:Stack.SMP]  No resolving cache defined.
+2026-07-11 14:47:30.222 I  bluetoothd[161:d74] [com.apple.bluetooth:Server.LE.Scan] Setting mfgr data:<private> len:13 id:4C
+2026-07-11 14:47:30.223 I  bluetoothd[161:1541] [com.apple.bluetooth:CBStackBLEScanner] Device found changed: CBDevice D7D2DD50-D7A6-9710-FF51-5B7AD6DBA6C3, BDA <private>, Nm <private> , DsFl 0x80040 < NearbyInfo NearbyAction >, DvF 0x40000000000 < Connectable >, RSSI -36, Ch 37, AdTsMC <1029786399>, AMfD <4c 00 0f 05 90 00 df 6f ea 10 02 20 04>, nbAF 0x90 < DeviceClose HasAuthTag >, nbAa <df 6f ea>, nbIF 0x102 < Ranging WiFiP2P >, CF 0x200000000 < RSSI >
+2026-07-11 14:47:30.223 I  bluetoothd[161:21a5] [com.apple.bluetooth:WirelessProximity] WPDScanManager - Notifying Client About Discovered Device: Client (<private>) - UUID (<private>)
+2026-07-11 14:47:30.223 I  bluetoothd[161:21a5] [com.apple.bluetooth:WirelessProximity] WPDScanManager - Notifying Client About Discovered Device: Client (<private>) - UUID (<private>)
+2026-07-11 14:47:30.223 I  bluetoothd[161:21a5] [com.apple.bluetooth:WirelessProximity] Telling process <private> (<private>) about discovered device (<private>) of type 15 with data <private>
+2026-07-11 14:47:30.223 I  nearbyd[538:17c4] [com.apple.bluetooth:CBDiscovery] Device found: CBDevice D7D2DD50-D7A6-9710-FF51-5B7AD6DBA6C3, BDA <private>, Nm <private> , DsFl 0x80040 < NearbyInfo NearbyAction >, DvF 0x40000000000 < Connectable >, RSSI -36, Ch 37, AdTsMC <1029786399>, AMfD <4c 00 0f 05 90 00 df 6f ea 10 02 20 04>, nbAF 0x90 < DeviceClose HasAuthTag >, nbAa <df 6f ea>, nbIF 0x102 < Ranging WiFiP2P >, CF 0x200000000 < RSSI >
+2026-07-11 14:47:30.224 I  bluetoothd[161:21a5] [com.apple.bluetooth:WirelessProximity] Telling process <private> (<private>) about discovered device (<private>) of type 16 with data <private>
+2026-07-11 14:47:30.224 I  sharingd[463:1377] [com.apple.bluetooth:WirelessProximity] Nearby didDiscoverType 0 UUID <private> info <private>
+2026-07-11 14:47:30.224 I  sharingd[463:1377] [com.apple.sharing:BLEAdv] BLE NearbyAction changed SFBLEDevice ID <UUID>, RSSI -36 (-36)T*I, Ch 37, insideMed, AdvD <9000df6fea>, Nm 'BBaUaXzM', Paired no, Cnx no, WiFiP2P, OBC=?
+2026-07-11 14:47:30.225 I  sharingd[463:1377] [com.apple.bluetooth:WirelessProximity] Nearby didDiscoverType 1 UUID <private> info <private>
+2026-07-11 14:47:30.343 I  Finder[515:1574] [com.apple.Finder:Thumbnailing] ThumbnailCache (0xb39d041d8, kIconified) -- Should invalidate 'h{27}9' (0xB39FACEE0), Property: 'modd'
+2026-07-11 14:47:30.343 I  Finder[515:1574] [com.apple.Finder:Thumbnailing] ThumbnailCache (0xb39d041d8, kIconified) -- Invalidating  nodes: 'h{27}9' (0xB39FACEE0)
+2026-07-11 14:47:30.450 Df configd[108:111fd6] [com.apple.IPConfiguration:Server] DHCP en11: ARP router: No leases to query for
+2026-07-11 14:47:30.450 I  configd[108:111fd6] [com.apple.IPConfiguration:Server] DHCP en11: symptom failure already reported
+2026-07-11 14:47:30.451 I  configd[108:111fd6] [com.apple.IPConfiguration:Server] [en11] Transmit 300 byte packet xid 0x67ef522f to 255.255.255.255 [scope=0]
+2026-07-11 14:47:30.452 Df kernel[0:111fd6] bpf0 attached to en11 by configd:108
+2026-07-11 14:47:30.452 Df kernel[0:111fd6] bpf0 closed and detached from en11 fcount 0 dcount 0 by configd:108
+2026-07-11 14:47:30.452 Df configd[108:111fd6] [com.apple.IPConfiguration:Server] DHCP en11: INIT waiting at 43.1093 for 8.058508
+2026-07-11 14:47:30.486 I  bluetoothd[161:d74] [com.apple.bluetooth:Stack.SMP]  No resolving cache defined.
+2026-07-11 14:47:30.486 I  bluetoothd[161:d74] [com.apple.bluetooth:Server.LE.Scan] Setting mfgr data:<private> len:13 id:4C
+2026-07-11 14:47:30.487 I  bluetoothd[161:21a4] [com.apple.bluetooth:CBStackBLEScanner] Device found changed: CBDevice 901471F9-E261-16F1-E1E9-A807A7A5F4CD, BDA <private>, Nm <private> , DsFl 0x80040 < NearbyInfo NearbyAction >, DvF 0x40000000000 < Connectable >, RSSI -89, Ch 37, AdTsMC <1030049964>, AMfD <4c 00 0f 05 90 00 27 df 18 10 02 26 04>, nbAF 0x90 < DeviceClose HasAuthTag >, nbAa <27 df 18>, nbIF 0x102 < Ranging WiFiP2P >, CF 0x200000000 < RSSI >
+2026-07-11 14:47:30.487 I  bluetoothd[161:bac] [com.apple.bluetooth:WirelessProximity] WPDScanManager - Notifying Client About Discovered Device: Client (<private>) - UUID (<private>)
+2026-07-11 14:47:30.487 I  bluetoothd[161:bac] [com.apple.bluetooth:WirelessProximity] WPDScanManager - Notifying Client About Discovered Device: Client (<private>) - UUID (<private>)
+2026-07-11 14:47:30.487 I  bluetoothd[161:bac] [com.apple.bluetooth:WirelessProximity] Telling process <private> (<private>) about discovered device (<private>) of type 15 with data <private>
+2026-07-11 14:47:30.487 I  nearbyd[538:178d] [com.apple.bluetooth:CBDiscovery] Device found: CBDevice 901471F9-E261-16F1-E1E9-A807A7A5F4CD, BDA <private>, Nm <private> , DsFl 0x80040 < NearbyInfo NearbyAction >, DvF 0x40000000000 < Connectable >, RSSI -89, Ch 37, AdTsMC <1030049964>, AMfD <4c 00 0f 05 90 00 27 df 18 10 02 26 04>, nbAF 0x90 < DeviceClose HasAuthTag >, nbAa <27 df 18>, nbIF 0x102 < Ranging WiFiP2P >, CF 0x200000000 < RSSI >
+2026-07-11 14:47:30.487 I  bluetoothd[161:bac] [com.apple.bluetooth:WirelessProximity] Telling process <private> (<private>) about discovered device (<private>) of type 16 with data <private>
+2026-07-11 14:47:30.487 I  sharingd[463:1377] [com.apple.bluetooth:WirelessProximity] Nearby didDiscoverType 0 UUID <private> info <private>
+2026-07-11 14:47:30.487 I  sharingd[463:1377] [com.apple.bluetooth:WirelessProximity] Nearby didDiscoverType 1 UUID <private> info <private>
+2026-07-11 14:47:30.506 I  bluetoothd[161:d74] [com.apple.bluetooth:Stack.SMP]  No resolving cache defined.
+2026-07-11 14:47:30.506 I  bluetoothd[161:d74] [com.apple.bluetooth:Server.LE.Scan] Setting mfgr data:<private> len:13 id:4C
+2026-07-11 14:47:30.507 I  bluetoothd[161:21a4] [com.apple.bluetooth:CBStackBLEScanner] Device found changed: CBDevice D7D2DD50-D7A6-9710-FF51-5B7AD6DBA6C3, BDA <private>, Nm <private> , DsFl 0x80040 < NearbyInfo NearbyAction >, DvF 0x40000000000 < Connectable >, RSSI -37, Ch 37, AdTsMC <1030070017>, AMfD <4c 00 0f 05 90 00 df 6f ea 10 02 20 04>, nbAF 0x90 < DeviceClose HasAuthTag >, nbAa <df 6f ea>, nbIF 0x102 < Ranging WiFiP2P >, CF 0x200000000 < RSSI >
+2026-07-11 14:47:30.507 I  bluetoothd[161:21a5] [com.apple.bluetooth:WirelessProximity] WPDScanManager - Notifying Client About Discovered Device: Client (<private>) - UUID (<private>)
+2026-07-11 14:47:30.507 I  bluetoothd[161:21a5] [com.apple.bluetooth:WirelessProximity] WPDScanManager - Notifying Client About Discovered Device: Client (<private>) - UUID (<private>)
+2026-07-11 14:47:30.507 I  bluetoothd[161:21a5] [com.apple.bluetooth:WirelessProximity] Telling process <private> (<private>) about discovered device (<private>) of type 15 with data <private>
+2026-07-11 14:47:30.507 I  bluetoothd[161:21a5] [com.apple.bluetooth:WirelessProximity] Telling process <private> (<private>) about discovered device (<private>) of type 16 with data <private>
+2026-07-11 14:47:30.507 I  nearbyd[538:17c4] [com.apple.bluetooth:CBDiscovery] Device found: CBDevice D7D2DD50-D7A6-9710-FF51-5B7AD6DBA6C3, BDA <private>, Nm <private> , DsFl 0x80040 < NearbyInfo NearbyAction >, DvF 0x40000000000 < Connectable >, RSSI -37, Ch 37, AdTsMC <1030070017>, AMfD <4c 00 0f 05 90 00 df 6f ea 10 02 20 04>, nbAF 0x90 < DeviceClose HasAuthTag >, nbAa <df 6f ea>, nbIF 0x102 < Ranging WiFiP2P >, CF 0x200000000 < RSSI >
+2026-07-11 14:47:30.508 I  sharingd[463:1377] [com.apple.bluetooth:WirelessProximity] Nearby didDiscoverType 0 UUID <private> info <private>
+2026-07-11 14:47:30.508 I  sharingd[463:1377] [com.apple.sharing:BLEAdv] BLE NearbyAction changed SFBLEDevice ID <UUID>, RSSI -37 (-36)T*I, Ch 37, insideMed, AdvD <9000df6fea>, Nm 'BBaUaXzM', Paired no, Cnx no, WiFiP2P, OBC=?
+2026-07-11 14:47:30.508 I  sharingd[463:1377] [com.apple.bluetooth:WirelessProximity] Nearby didDiscoverType 1 UUID <private> info <private>
+2026-07-11 14:47:30.512 Df kernel[0:11196a] () wlan0:com.apple.p2p: isInfraRealtimePacketThresholdAllowed allowed:1 option:32 threshold:50 noRegistrations:1 cachedPeerCount:0 fastDiscoveryInactive:1 fastDiscoveryOnSince:1030075
+2026-07-11 14:47:30.512 Df kernel[0:11196a] () wlan0:com.apple.p2p: currentInfraTrafficType:9239 checking if realtime upgrade required with inputPackets:7 outputPackets:9 packetThreshold:50
+2026-07-11 14:47:30.512 Df kernel[0:11196a] () wlan0:com.apple.p2p: peerChannelSteer: PEER_CHANNEL_STEER isSteeringRequired 0 Attempt Count 0
+2026-07-11 14:47:30.512 Df kernel[0:11196a] () wlan0:com.apple.p2p: peerChannelSteer: PEER_CHANNEL_STEER isRestartSteeringRequired is false
+2026-07-11 14:47:30.512 Df kernel[0:11196a] () wlan0:com.apple.p2p: monitorProModeState[39099]: cannot use ProMode. allowed 0, AirDrop count (legacy 0 6G 0, sender legacy 0 6G 0, cached: 0) has common 6G channel 0 migration 0
+2026-07-11 14:47:30.512 Df kernel[0:11196a] () wlan0:com.apple.p2p: monitorAWDLDataMode[9630] : In AW: Tx:0 Rx:0 Prev Tx:0 Rx:0 time since 1030075 indatamode 1 infraPriority 1 cpc 0
+2026-07-11 14:47:30.512 Df kernel[0:11196a] () wlan0:com.apple.p2p: monitorAWDLDataMode[9635] : Ignore changing the state as infraPriority 1 P2P-CPC 0
+2026-07-11 14:47:30.541 I  bluetoothd[161:d74] [com.apple.bluetooth:Stack.SMP]  No resolving cache defined.
+2026-07-11 14:47:30.541 I  bluetoothd[161:d74] [com.apple.bluetooth:Server.LE.Scan] Setting mfgr data:<private> len:13 id:4C
+2026-07-11 14:47:30.542 I  bluetoothd[161:1541] [com.apple.bluetooth:CBStackBLEScanner] Device found changed: CBDevice D7D2DD50-D7A6-9710-FF51-5B7AD6DBA6C3, BDA <private>, Nm <private> , DsFl 0x80040 < NearbyInfo NearbyAction >, DvF 0x40000000000 < Connectable >, RSSI -42, Ch 39, AdTsMC <1030105111>, AMfD <4c 00 0f 05 90 00 df 6f ea 10 02 20 04>, nbAF 0x90 < DeviceClose HasAuthTag >, nbAa <df 6f ea>, nbIF 0x102 < Ranging WiFiP2P >, CF 0x200000000 < RSSI >
+2026-07-11 14:47:30.542 I  bluetoothd[161:21a4] [com.apple.bluetooth:WirelessProximity] WPDScanManager - Notifying Client About Discovered Device: Client (<private>) - UUID (<private>)
+2026-07-11 14:47:30.542 I  bluetoothd[161:21a4] [com.apple.bluetooth:WirelessProximity] WPDScanManager - Notifying Client About Discovered Device: Client (<private>) - UUID (<private>)
+2026-07-11 14:47:30.542 I  bluetoothd[161:21a4] [com.apple.bluetooth:WirelessProximity] Telling process <private> (<private>) about discovered device (<private>) of type 15 with data <private>
+2026-07-11 14:47:30.542 I  nearbyd[538:17c4] [com.apple.bluetooth:CBDiscovery] Device found: CBDevice D7D2DD50-D7A6-9710-FF51-5B7AD6DBA6C3, BDA <private>, Nm <private> , DsFl 0x80040 < NearbyInfo NearbyAction >, DvF 0x40000000000 < Connectable >, RSSI -42, Ch 39, AdTsMC <1030105111>, AMfD <4c 00 0f 05 90 00 df 6f ea 10 02 20 04>, nbAF 0x90 < DeviceClose HasAuthTag >, nbAa <df 6f ea>, nbIF 0x102 < Ranging WiFiP2P >, CF 0x200000000 < RSSI >
+2026-07-11 14:47:30.542 I  bluetoothd[161:21a4] [com.apple.bluetooth:WirelessProximity] Telling process <private> (<private>) about discovered device (<private>) of type 16 with data <private>
+2026-07-11 14:47:30.542 I  sharingd[463:1377] [com.apple.bluetooth:WirelessProximity] Nearby didDiscoverType 0 UUID <private> info <private>
+2026-07-11 14:47:30.543 I  sharingd[463:1377] [com.apple.sharing:BLEAdv] BLE NearbyAction changed SFBLEDevice ID <UUID>, RSSI -42 (-36)T*I, Ch 39, insideMed, AdvD <9000df6fea>, Nm 'BBaUaXzM', Paired no, Cnx no, WiFiP2P, OBC=?
+2026-07-11 14:47:30.543 I  sharingd[463:1377] [com.apple.bluetooth:WirelessProximity] Nearby didDiscoverType 1 UUID <private> info <private>
+2026-07-11 14:47:30.561 Df bluetoothd[161:8ae] [com.apple.bluetooth:Server.Core] [MacUserClient][NotificationEventHandler] -- Received Heart Beat notification -- HIDShim
+2026-07-11 14:47:30.783 I  bluetoothd[161:d74] [com.apple.bluetooth:Stack.SMP]  No resolving cache defined.
+2026-07-11 14:47:30.783 I  bluetoothd[161:d74] [com.apple.bluetooth:Server.LE.Scan] Setting mfgr data:<private> len:13 id:4C
+2026-07-11 14:47:30.783 I  bluetoothd[161:1541] [com.apple.bluetooth:CBStackBLEScanner] Device found changed: CBDevice D7D2DD50-D7A6-9710-FF51-5B7AD6DBA6C3, BDA <private>, Nm <private> , DsFl 0x80040 < NearbyInfo NearbyAction >, DvF 0x40000000000 < Connectable >, RSSI -45, Ch 38, AdTsMC <1030346721>, AMfD <4c 00 0f 05 90 00 df 6f ea 10 02 20 04>, nbAF 0x90 < DeviceClose HasAuthTag >, nbAa <df 6f ea>, nbIF 0x102 < Ranging WiFiP2P >, CF 0x200000000 < RSSI >
+2026-07-11 14:47:30.784 I  bluetoothd[161:21a5] [com.apple.bluetooth:WirelessProximity] WPDScanManager - Notifying Client About Discovered Device: Client (<private>) - UUID (<private>)
+2026-07-11 14:47:30.784 I  bluetoothd[161:21a5] [com.apple.bluetooth:WirelessProximity] WPDScanManager - Notifying Client About Discovered Device: Client (<private>) - UUID (<private>)
+2026-07-11 14:47:30.784 I  bluetoothd[161:21a5] [com.apple.bluetooth:WirelessProximity] Telling process <private> (<private>) about discovered device (<private>) of type 15 with data <private>
+2026-07-11 14:47:30.784 I  nearbyd[538:17c4] [com.apple.bluetooth:CBDiscovery] Device found: CBDevice D7D2DD50-D7A6-9710-FF51-5B7AD6DBA6C3, BDA <private>, Nm <private> , DsFl 0x80040 < NearbyInfo NearbyAction >, DvF 0x40000000000 < Connectable >, RSSI -45, Ch 38, AdTsMC <1030346721>, AMfD <4c 00 0f 05 90 00 df 6f ea 10 02 20 04>, nbAF 0x90 < DeviceClose HasAuthTag >, nbAa <df 6f ea>, nbIF 0x102 < Ranging WiFiP2P >, CF 0x200000000 < RSSI >
+2026-07-11 14:47:30.784 I  bluetoothd[161:21a5] [com.apple.bluetooth:WirelessProximity] Telling process <private> (<private>) about discovered device (<private>) of type 16 with data <private>
+2026-07-11 14:47:30.784 I  sharingd[463:1377] [com.apple.bluetooth:WirelessProximity] Nearby didDiscoverType 0 UUID <private> info <private>
+2026-07-11 14:47:30.784 I  sharingd[463:1377] [com.apple.sharing:BLEAdv] BLE NearbyAction changed SFBLEDevice ID <UUID>, RSSI -45 (-36)T*I, Ch 38, insideMed, AdvD <9000df6fea>, Nm 'BBaUaXzM', Paired no, Cnx no, WiFiP2P, OBC=?
+2026-07-11 14:47:30.785 I  sharingd[463:1377] [com.apple.bluetooth:WirelessProximity] Nearby didDiscoverType 1 UUID <private> info <private>
+2026-07-11 14:47:30.822 I  bluetoothd[161:d74] [com.apple.bluetooth:Stack.SMP]  No resolving cache defined.
+2026-07-11 14:47:30.822 I  bluetoothd[161:d74] [com.apple.bluetooth:Server.LE.Scan] Setting mfgr data:<private> len:13 id:4C
+2026-07-11 14:47:30.822 I  bluetoothd[161:21a4] [com.apple.bluetooth:CBStackBLEScanner] Device found changed: CBDevice D7D2DD50-D7A6-9710-FF51-5B7AD6DBA6C3, BDA <private>, Nm <private> , DsFl 0x80040 < NearbyInfo NearbyAction >, DvF 0x40000000000 < Connectable >, RSSI -36, Ch 37, AdTsMC <1030385802>, AMfD <4c 00 0f 05 90 00 df 6f ea 10 02 20 04>, nbAF 0x90 < DeviceClose HasAuthTag >, nbAa <df 6f ea>, nbIF 0x102 < Ranging WiFiP2P >, CF 0x200000000 < RSSI >
+2026-07-11 14:47:30.823 I  bluetoothd[161:1541] [com.apple.bluetooth:WirelessProximity] WPDScanManager - Notifying Client About Discovered Device: Client (<private>) - UUID (<private>)
+2026-07-11 14:47:30.823 I  bluetoothd[161:1541] [com.apple.bluetooth:WirelessProximity] WPDScanManager - Notifying Client About Discovered Device: Client (<private>) - UUID (<private>)
+2026-07-11 14:47:30.823 I  bluetoothd[161:1541] [com.apple.bluetooth:WirelessProximity] Telling process <private> (<private>) about discovered device (<private>) of type 15 with data <private>
+2026-07-11 14:47:30.823 I  nearbyd[538:178d] [com.apple.bluetooth:CBDiscovery] Device found: CBDevice D7D2DD50-D7A6-9710-FF51-5B7AD6DBA6C3, BDA <private>, Nm <private> , DsFl 0x80040 < NearbyInfo NearbyAction >, DvF 0x40000000000 < Connectable >, RSSI -36, Ch 37, AdTsMC <1030385802>, AMfD <4c 00 0f 05 90 00 df 6f ea 10 02 20 04>, nbAF 0x90 < DeviceClose HasAuthTag >, nbAa <df 6f ea>, nbIF 0x102 < Ranging WiFiP2P >, CF 0x200000000 < RSSI >
+2026-07-11 14:47:30.823 I  bluetoothd[161:1541] [com.apple.bluetooth:WirelessProximity] Telling process <private> (<private>) about discovered device (<private>) of type 16 with data <private>
+2026-07-11 14:47:30.823 I  sharingd[463:1377] [com.apple.bluetooth:WirelessProximity] Nearby didDiscoverType 0 UUID <private> info <private>
+2026-07-11 14:47:30.823 I  sharingd[463:1377] [com.apple.sharing:BLEAdv] BLE NearbyAction changed SFBLEDevice ID <UUID>, RSSI -36 (-36)T*I, Ch 37, insideMed, AdvD <9000df6fea>, Nm 'BBaUaXzM', Paired no, Cnx no, WiFiP2P, OBC=?
+2026-07-11 14:47:30.824 I  sharingd[463:1377] [com.apple.bluetooth:WirelessProximity] Nearby didDiscoverType 1 UUID <private> info <private>
+2026-07-11 14:47:30.849 Df audioclocksyncd[294:c60] ==========================================
+2026-07-11 14:47:30.849 Df audioclocksyncd[294:c60] Clock Statistics for 0xc6004d3c94aa0001
+2026-07-11 14:47:30.849 Df audioclocksyncd[294:c60]     Clock lock state: Locked
+2026-07-11 14:47:30.849 Df audioclocksyncd[294:c60]     Mach Rate Ratio: 125/3 (41.666666666667)
+2026-07-11 14:47:30.849 Df audioclocksyncd[294:c60]     Mach Anchors: 0, 0
+2026-07-11 14:47:30.849 Df audioclocksyncd[294:c60]     TimeSync Rate Ratio: 1/1 (1.000000000000)
+2026-07-11 14:47:30.849 Df audioclocksyncd[294:c60]     TimeSync Anchors: 0, 0
+2026-07-11 14:47:30.849 Df audioclocksyncd[294:c60] PTP Clock Statistics for 0xc6004d3c94aa0008
+2026-07-11 14:47:30.849 Df audioclocksyncd[294:c60]     Grandmaster Identity: 0xc6004d3c94aa0008
+2026-07-11 14:47:30.849 Df audioclocksyncd[294:c60]     Clock lock state: Locked
+2026-07-11 14:47:30.849 Df audioclocksyncd[294:c60]     Mach Rate Ratio: 125/3 (41.666666666667)
+2026-07-11 14:47:30.849 Df audioclocksyncd[294:c60]     Mach Anchors: 24729894187, 1030412257833
+2026-07-11 14:47:30.849 Df audioclocksyncd[294:c60]     Mach Sync Identity: 0xc6004d3c94aa0008.0
+2026-07-11 14:47:30.849 Df audioclocksyncd[294:c60]     TimeSync Rate Ratio: 2199023255552/2199023255552 (1.000000000000)
+2026-07-11 14:47:30.849 Df audioclocksyncd[294:c60]     TimeSync Anchors: 1030412257833, 1030412257833
+2026-07-11 14:47:30.849 Df audioclocksyncd[294:c60]     TimeSync Sync Identity: 0xc6004d3c94aa0008.0
+2026-07-11 14:47:30.855 Df kernel[0:11196a] () 001030.419010 wlan0.E[3049] [wcl] computeAdvisoryScores@666:LQM-WiFi: WiFi Latency: TxLat-hist  [1(98 %) / 0(0 %) / 46(1 %) / 0(0 %)]	RxLat-hist	[0(0 %) / 0(0 %) / 0(0 %) / 0(0 %)]
+2026-07-11 14:47:30.856 Df airportd[267:b69] [com.apple.WiFiManager:] Driver Event: <airport[267]> _bsd_80211_event_callback: APPLE80211_M_REALTIME_SESSION_NOTIFICATION/156 (en0)
+2026-07-11 14:47:30.856 Df airportd[267:1112f4] [com.apple.WiFiManager:] Info: <airport[267]> 11ax ASR session: new-state = 0x0
+2026-07-11 14:47:30.856 Df airportd[267:1112f4] [com.apple.WiFiManager:] Info: <airport[267]> airportdProcessRealtimeSessionNotificationEvent channel score: chq = 4, tx-lat = 4, rx-lat = 3, tx-loss = 5, rx-loss = 5, p95-lat = 1, RT = 0x0, link-reco = 0x0
+2026-07-11 14:47:31.000 Df kernel[0:110d8e] () wlan0:com.apple.p2p: monitorAWDLState[10102] : Active Sockets false ValidSvc 4 NumAirplay 0 AFHandlePending 0 TimeOfLastAFHandleRequest 84730 ms
+2026-07-11 14:47:31.000 Df kernel[0:110d8e] () wlan0:com.apple.p2p: monitorAWDLState[10200]: BonJourTrig 1 ValidSvc 4 RTApp 0 TSReq 0 HasActAirDrop 0 SocketsActive 0
+2026-07-11 14:47:31.000 Df kernel[0:110d8e] () wlan0:com.apple.p2p: setScheduleState[10952]: reason:unknown sc:Infra Priority and force:NO, AWDL-restore:No
+2026-07-11 14:47:31.034 Df kernel[0:110d8e] () wlan0:com.apple.p2p: monitorAWDLDataMode[9630] : In AW: Tx:0 Rx:0 Prev Tx:0 Rx:0 time since 1030597 indatamode 1 infraPriority 1 cpc 0
+2026-07-11 14:47:31.034 Df kernel[0:110d8e] () wlan0:com.apple.p2p: monitorAWDLDataMode[9635] : Ignore changing the state as infraPriority 1 P2P-CPC 0
+2026-07-11 14:47:31.067 I  runningboardd[175:111f53] [com.apple.runningboard:message] PERF: Received request from [osservice<com.apple.powerd>:110] (euid 0, auid 0) (persona (null)): async_invalidateAssertionWithIdentifier:
+2026-07-11 14:47:31.067 A  runningboardd[175:111f53] (RunningBoard) invalidateAssertionWithIdentifier
+2026-07-11 14:47:31.067 Df runningboardd[175:111f53] [com.apple.runningboard:ttl] Invalidating assertion 175-110-1536 (target:[osservice<com.apple.metadata.mds.index(308)>:298:298]) from originator [osservice<com.apple.powerd>:110]
+2026-07-11 14:47:31.087 Df Safari[506:1d74] [com.apple.WebKit:MemoryPressure] WebContent[4522] Current memory footprint: 7 MB
+2026-07-11 14:47:31.105 I  bluetoothd[161:d74] [com.apple.bluetooth:Stack.SMP]  No resolving cache defined.
+2026-07-11 14:47:31.105 I  bluetoothd[161:d74] [com.apple.bluetooth:Server.LE.Scan] Setting mfgr data:<private> len:13 id:4C
+2026-07-11 14:47:31.106 I  bluetoothd[161:bac] [com.apple.bluetooth:CBStackBLEScanner] Device found changed: CBDevice D7D2DD50-D7A6-9710-FF51-5B7AD6DBA6C3, BDA <private>, Nm <private> , DsFl 0x80040 < NearbyInfo NearbyAction >, DvF 0x40000000000 < Connectable >, RSSI -46, Ch 38, AdTsMC <1030669234>, AMfD <4c 00 0f 05 90 00 df 6f ea 10 02 20 04>, nbAF 0x90 < DeviceClose HasAuthTag >, nbAa <df 6f ea>, nbIF 0x102 < Ranging WiFiP2P >, CF 0x200000000 < RSSI >
+2026-07-11 14:47:31.106 I  bluetoothd[161:21a4] [com.apple.bluetooth:WirelessProximity] WPDScanManager - Notifying Client About Discovered Device: Client (<private>) - UUID (<private>)
+2026-07-11 14:47:31.106 I  bluetoothd[161:21a4] [com.apple.bluetooth:WirelessProximity] WPDScanManager - Notifying Client About Discovered Device: Client (<private>) - UUID (<private>)
+2026-07-11 14:47:31.106 I  bluetoothd[161:21a4] [com.apple.bluetooth:WirelessProximity] Telling process <private> (<private>) about discovered device (<private>) of type 15 with data <private>
+2026-07-11 14:47:31.106 I  nearbyd[538:17c4] [com.apple.bluetooth:CBDiscovery] Device found: CBDevice D7D2DD50-D7A6-9710-FF51-5B7AD6DBA6C3, BDA <private>, Nm <private> , DsFl 0x80040 < NearbyInfo NearbyAction >, DvF 0x40000000000 < Connectable >, RSSI -46, Ch 38, AdTsMC <1030669234>, AMfD <4c 00 0f 05 90 00 df 6f ea 10 02 20 04>, nbAF 0x90 < DeviceClose HasAuthTag >, nbAa <df 6f ea>, nbIF 0x102 < Ranging WiFiP2P >, CF 0x200000000 < RSSI >
+2026-07-11 14:47:31.106 I  bluetoothd[161:21a4] [com.apple.bluetooth:WirelessProximity] Telling process <private> (<private>) about discovered device (<private>) of type 16 with data <private>
+2026-07-11 14:47:31.106 I  sharingd[463:1377] [com.apple.bluetooth:WirelessProximity] Nearby didDiscoverType 0 UUID <private> info <private>
+2026-07-11 14:47:31.107 I  sharingd[463:1377] [com.apple.sharing:BLEAdv] BLE NearbyAction changed SFBLEDevice ID <UUID>, RSSI -46 (-36)T*I, Ch 38, insideMed, AdvD <9000df6fea>, Nm 'BBaUaXzM', Paired no, Cnx no, WiFiP2P, OBC=?
+2026-07-11 14:47:31.107 I  sharingd[463:1377] [com.apple.bluetooth:WirelessProximity] Nearby didDiscoverType 1 UUID <private> info <private>
+2026-07-11 14:47:31.139 I  bluetoothd[161:d74] [com.apple.bluetooth:Stack.SMP]  No resolving cache defined.
+2026-07-11 14:47:31.139 I  bluetoothd[161:d74] [com.apple.bluetooth:Server.LE.Scan] Setting mfgr data:<private> len:13 id:4C
+2026-07-11 14:47:31.140 I  bluetoothd[161:21a5] [com.apple.bluetooth:CBStackBLEScanner] Device found changed: CBDevice D7D2DD50-D7A6-9710-FF51-5B7AD6DBA6C3, BDA <private>, Nm <private> , DsFl 0x80040 < NearbyInfo NearbyAction >, DvF 0x40000000000 < Connectable >, RSSI -46, Ch 38, AdTsMC <1030703256>, AMfD <4c 00 0f 05 90 00 df 6f ea 10 02 20 04>, nbAF 0x90 < DeviceClose HasAuthTag >, nbAa <df 6f ea>, nbIF 0x102 < Ranging WiFiP2P >, CF 0x200000000 < RSSI >
+2026-07-11 14:47:31.140 I  bluetoothd[161:bac] [com.apple.bluetooth:WirelessProximity] WPDScanManager - Notifying Client About Discovered Device: Client (<private>) - UUID (<private>)
+2026-07-11 14:47:31.140 I  bluetoothd[161:bac] [com.apple.bluetooth:WirelessProximity] WPDScanManager - Notifying Client About Discovered Device: Client (<private>) - UUID (<private>)
+2026-07-11 14:47:31.140 I  bluetoothd[161:bac] [com.apple.bluetooth:WirelessProximity] Telling process <private> (<private>) about discovered device (<private>) of type 15 with data <private>
+2026-07-11 14:47:31.140 I  nearbyd[538:17cf] [com.apple.bluetooth:CBDiscovery] Device found: CBDevice D7D2DD50-D7A6-9710-FF51-5B7AD6DBA6C3, BDA <private>, Nm <private> , DsFl 0x80040 < NearbyInfo NearbyAction >, DvF 0x40000000000 < Connectable >, RSSI -46, Ch 38, AdTsMC <1030703256>, AMfD <4c 00 0f 05 90 00 df 6f ea 10 02 20 04>, nbAF 0x90 < DeviceClose HasAuthTag >, nbAa <df 6f ea>, nbIF 0x102 < Ranging WiFiP2P >, CF 0x200000000 < RSSI >
+2026-07-11 14:47:31.141 I  bluetoothd[161:bac] [com.apple.bluetooth:WirelessProximity] Telling process <private> (<private>) about discovered device (<private>) of type 16 with data <private>
+2026-07-11 14:47:31.141 I  sharingd[463:1377] [com.apple.bluetooth:WirelessProximity] Nearby didDiscoverType 0 UUID <private> info <private>
+2026-07-11 14:47:31.141 I  sharingd[463:1377] [com.apple.sharing:BLEAdv] BLE NearbyAction changed SFBLEDevice ID <UUID>, RSSI -46 (-36)T*I, Ch 38, insideMed, AdvD <9000df6fea>, Nm 'BBaUaXzM', Paired no, Cnx no, WiFiP2P, OBC=?
+2026-07-11 14:47:31.142 I  sharingd[463:1377] [com.apple.bluetooth:WirelessProximity] Nearby didDiscoverType 1 UUID <private> info <private>
+2026-07-11 14:47:31.247 I  runningboardd[175:111e70] [com.apple.runningboard:message] PERF: Received request from [osservice<com.apple.WindowServer(88)>:168] (euid 88, auid 88) (persona (null)): async_invalidateAssertionWithIdentifier:
+2026-07-11 14:47:31.247 A  runningboardd[175:111e70] (RunningBoard) invalidateAssertionWithIdentifier
+2026-07-11 14:47:31.247 Df runningboardd[175:111e70] [com.apple.runningboard:ttl] Invalidating assertion 175-168-1526 (target:[osservice<com.apple.controlcenter(501)>:510]) from originator [osservice<com.apple.WindowServer(88)>:168]
+2026-07-11 14:47:31.266 I  runningboardd[175:111e70] [com.apple.runningboard:assertion] Processing invalidation queue with 2 assertions
+2026-07-11 14:47:31.266 I  runningboardd[175:111e70] [com.apple.runningboard:assertion] Removing 2 assertions
+2026-07-11 14:47:31.266 A  runningboardd[175:111e70] (RunningBoard) state update
+2026-07-11 14:47:31.266 I  runningboardd[175:111e70] [com.apple.runningboard:assertion] Removing 0 assertions
+2026-07-11 14:47:31.266 I  runningboardd[175:111e70] [com.apple.runningboard:assertion] osservice<com.apple.controlcenter(501)> is now targeted by 2 assertions
+2026-07-11 14:47:31.267 I  runningboardd[175:111e70] [com.apple.runningboard:assertion] osservice<com.apple.metadata.mds.index(308)>:298 is now targeted by 0 assertions
+2026-07-11 14:47:31.267 A  runningboardd[175:111e70] (RunningBoard) state notification
+2026-07-11 14:47:31.267 Df runningboardd[175:111e6f] [com.apple.runningboard:process] [osservice<com.apple.controlcenter(501)>:510] Ignoring jetsam update because this process is not memory-managed
+2026-07-11 14:47:31.267 Df runningboardd[175:111e6f] [com.apple.runningboard:process] [osservice<com.apple.controlcenter(501)>:510] Ignoring suspend because this process is not lifecycle managed
+2026-07-11 14:47:31.267 Df runningboardd[175:111e6f] [com.apple.runningboard:process] [osservice<com.apple.controlcenter(501)>:510] Ignoring GPU update because this process is not GPU managed
+2026-07-11 14:47:31.267 I  runningboardd[175:111e6f] [com.apple.runningboard:process] [osservice<com.apple.controlcenter(501)>:510] Ignoring CPU limits because this process is not CPU limit managed
+2026-07-11 14:47:31.267 Df runningboardd[175:111e6f] [com.apple.runningboard:process] [osservice<com.apple.controlcenter(501)>:510] Ignoring memory limit update because this process is not memory-managed
+2026-07-11 14:47:31.267 Df runningboardd[175:111e6f] [com.apple.runningboard:process] [osservice<com.apple.controlcenter(501)>:510] Skipping AppNap state - not lifecycle managed
+2026-07-11 14:47:31.267 I  runningboardd[175:111f53] [com.apple.runningboard:state] Process: [osservice<com.apple.controlcenter(501)>:510] has changes in inheritances: {(
+    <RBSInheritance| environment:(none) name:com.apple.launchservices.userfacing origID:175-139-98 0>
+)}
+2026-07-11 14:47:31.267 Df runningboardd[175:111e6f] [com.apple.runningboard:process] [osservice<com.apple.metadata.mds.index(308)>:298:298] Ignoring jetsam update because this process is not memory-managed
+2026-07-11 14:47:31.267 Df runningboardd[175:111e6f] [com.apple.runningboard:process] [osservice<com.apple.metadata.mds.index(308)>:298:298] Ignoring suspend because this process is not lifecycle managed
+2026-07-11 14:47:31.267 Df runningboardd[175:111e6f] [com.apple.runningboard:process] [osservice<com.apple.metadata.mds.index(308)>:298:298] Ignoring role changes because this process is not role managed
+2026-07-11 14:47:31.267 Df runningboardd[175:111e6f] [com.apple.runningboard:process] [osservice<com.apple.metadata.mds.index(308)>:298:298] Ignoring GPU update because this process is not GPU managed
+2026-07-11 14:47:31.267 I  runningboardd[175:111e6f] [com.apple.runningboard:process] [osservice<com.apple.metadata.mds.index(308)>:298:298] Ignoring CPU limits because this process is not CPU limit managed
+2026-07-11 14:47:31.267 Df runningboardd[175:111e6f] [com.apple.runningboard:process] [osservice<com.apple.metadata.mds.index(308)>:298:298] Ignoring memory limit update because this process is not memory-managed
+2026-07-11 14:47:31.267 Df runningboardd[175:111e6f] [com.apple.runningboard:process] [osservice<com.apple.metadata.mds.index(308)>:298:298] Skipping AppNap state - not lifecycle managed
+2026-07-11 14:47:31.269 A  chronod[479:111e65] (RunningBoardServices) observedProcessStatesDidChange
+2026-07-11 14:47:31.269 A  filecoordinationd[339:111f5a] (RunningBoardServices) observedProcessStatesDidChange
+2026-07-11 14:47:31.269 A  gamepolicyd[528:111e71] (RunningBoardServices) observedProcessStatesDidChange
+2026-07-11 14:47:31.269 Df chronod[479:111e65] [com.apple.runningboard:monitor] Received state update for 510 (osservice<com.apple.controlcenter(501)>, running-NotVisible
+2026-07-11 14:47:31.269 A  mediaremoted[101:111e68] (RunningBoardServices) observedProcessStatesDidChange
+2026-07-11 14:47:31.269 Df gamepolicyd[528:111e71] [com.apple.runningboard:monitor] Received state update for 298 (osservice<com.apple.metadata.mds.index(308)>:298, running-NotVisible
+2026-07-11 14:47:31.269 Df filecoordinationd[339:111f5a] [com.apple.runningboard:monitor] Received state update for 510 (osservice<com.apple.controlcenter(501)>, running-NotVisible
+2026-07-11 14:47:31.269 I  chronod[479:112041] [com.apple.runningboard:monitor] Update delivered for [osservice<com.apple.controlcenter(501)>:510] with taskState 2
+2026-07-11 14:47:31.269 I  gamepolicyd[528:111f54] [com.apple.runningboard:monitor] Update delivered for [osservice<com.apple.metadata.mds.index(308)>:298:298] with taskState 2
+2026-07-11 14:47:31.270 Df mediaremoted[101:111e68] [com.apple.runningboard:monitor] Received state update for 510 (osservice<com.apple.controlcenter(501)>, running-NotVisible
+2026-07-11 14:47:31.270 A  gamepolicyd[528:111f54] (RunningBoardServices) observedProcessStatesDidChange
+2026-07-11 14:47:31.270 I  runningboardd[175:111e64] [com.apple.runningboard:message] PERF: Received request from [osservice<com.apple.FileCoordination>:339] (euid 0, auid 0) (persona (null)): statesForPredicate:descriptor:error:
+2026-07-11 14:47:31.270 I  mediaremoted[101:112130] [com.apple.runningboard:monitor] Update delivered for [osservice<com.apple.controlcenter(501)>:510] with taskState 2
+2026-07-11 14:47:31.270 A  runningboardd[175:111e64] (RunningBoard) statesForPredicate
+2026-07-11 14:47:31.270 Df gamepolicyd[528:111f54] [com.apple.runningboard:monitor] Received state update for 510 (osservice<com.apple.controlcenter(501)>, running-NotVisible
+2026-07-11 14:47:31.270 I  gamepolicyd[528:111e71] [com.apple.runningboard:monitor] Update delivered for [osservice<com.apple.controlcenter(501)>:510] with taskState 2
+2026-07-11 14:47:31.270 I  filecoordinationd[339:111f5a] [com.apple.runningboard:monitor] Update delivered for [osservice<com.apple.controlcenter(501)>:510] with taskState 2
+2026-07-11 14:47:31.386 I  bluetoothd[161:d74] [com.apple.bluetooth:Stack.SMP]  No resolving cache defined.
+2026-07-11 14:47:31.387 I  bluetoothd[161:d74] [com.apple.bluetooth:Server.LE.Scan] Setting mfgr data:<private> len:13 id:4C
+2026-07-11 14:47:31.387 I  bluetoothd[161:1541] [com.apple.bluetooth:CBStackBLEScanner] Device found changed: CBDevice D7D2DD50-D7A6-9710-FF51-5B7AD6DBA6C3, BDA <private>, Nm <private> , DsFl 0x80040 < NearbyInfo NearbyAction >, DvF 0x40000000000 < Connectable >, RSSI -36, Ch 37, AdTsMC <1030950520>, AMfD <4c 00 0f 05 90 00 df 6f ea 10 02 20 04>, nbAF 0x90 < DeviceClose HasAuthTag >, nbAa <df 6f ea>, nbIF 0x102 < Ranging WiFiP2P >, CF 0x200000000 < RSSI >
+2026-07-11 14:47:31.387 I  bluetoothd[161:21a4] [com.apple.bluetooth:WirelessProximity] WPDScanManager - Notifying Client About Discovered Device: Client (<private>) - UUID (<private>)
+2026-07-11 14:47:31.387 I  bluetoothd[161:21a4] [com.apple.bluetooth:WirelessProximity] WPDScanManager - Notifying Client About Discovered Device: Client (<private>) - UUID (<private>)
+2026-07-11 14:47:31.387 I  bluetoothd[161:21a4] [com.apple.bluetooth:WirelessProximity] Telling process <private> (<private>) about discovered device (<private>) of type 15 with data <private>
+2026-07-11 14:47:31.387 I  nearbyd[538:17cf] [com.apple.bluetooth:CBDiscovery] Device found: CBDevice D7D2DD50-D7A6-9710-FF51-5B7AD6DBA6C3, BDA <private>, Nm <private> , DsFl 0x80040 < NearbyInfo NearbyAction >, DvF 0x40000000000 < Connectable >, RSSI -36, Ch 37, AdTsMC <1030950520>, AMfD <4c 00 0f 05 90 00 df 6f ea 10 02 20 04>, nbAF 0x90 < DeviceClose HasAuthTag >, nbAa <df 6f ea>, nbIF 0x102 < Ranging WiFiP2P >, CF 0x200000000 < RSSI >
+2026-07-11 14:47:31.387 I  bluetoothd[161:21a4] [com.apple.bluetooth:WirelessProximity] Telling process <private> (<private>) about discovered device (<private>) of type 16 with data <private>
+2026-07-11 14:47:31.388 I  sharingd[463:1377] [com.apple.bluetooth:WirelessProximity] Nearby didDiscoverType 0 UUID <private> info <private>
+2026-07-11 14:47:31.388 I  sharingd[463:1377] [com.apple.sharing:BLEAdv] BLE NearbyAction changed SFBLEDevice ID <UUID>, RSSI -36 (-36)T*I, Ch 37, insideMed, AdvD <9000df6fea>, Nm 'BBaUaXzM', Paired no, Cnx no, WiFiP2P, OBC=?
+2026-07-11 14:47:31.388 I  sharingd[463:1377] [com.apple.bluetooth:WirelessProximity] Nearby didDiscoverType 1 UUID <private> info <private>
+2026-07-11 14:47:31.421 I  bluetoothd[161:d74] [com.apple.bluetooth:Stack.SMP]  No resolving cache defined.
+2026-07-11 14:47:31.421 I  bluetoothd[161:d74] [com.apple.bluetooth:Server.LE.Scan] Setting mfgr data:<private> len:13 id:4C
+2026-07-11 14:47:31.421 I  bluetoothd[161:21a5] [com.apple.bluetooth:CBStackBLEScanner] Device found changed: CBDevice D7D2DD50-D7A6-9710-FF51-5B7AD6DBA6C3, BDA <private>, Nm <private> , DsFl 0x80040 < NearbyInfo NearbyAction >, DvF 0x40000000000 < Connectable >, RSSI -40, Ch 39, AdTsMC <1030984629>, AMfD <4c 00 0f 05 90 00 df 6f ea 10 02 20 04>, nbAF 0x90 < DeviceClose HasAuthTag >, nbAa <df 6f ea>, nbIF 0x102 < Ranging WiFiP2P >, CF 0x200000000 < RSSI >
+2026-07-11 14:47:31.421 I  bluetoothd[161:1541] [com.apple.bluetooth:WirelessProximity] WPDScanManager - Notifying Client About Discovered Device: Client (<private>) - UUID (<private>)
+2026-07-11 14:47:31.421 I  bluetoothd[161:1541] [com.apple.bluetooth:WirelessProximity] WPDScanManager - Notifying Client About Discovered Device: Client (<private>) - UUID (<private>)
+2026-07-11 14:47:31.421 I  bluetoothd[161:1541] [com.apple.bluetooth:WirelessProximity] Telling process <private> (<private>) about discovered device (<private>) of type 15 with data <private>
+2026-07-11 14:47:31.422 I  nearbyd[538:178d] [com.apple.bluetooth:CBDiscovery] Device found: CBDevice D7D2DD50-D7A6-9710-FF51-5B7AD6DBA6C3, BDA <private>, Nm <private> , DsFl 0x80040 < NearbyInfo NearbyAction >, DvF 0x40000000000 < Connectable >, RSSI -40, Ch 39, AdTsMC <1030984629>, AMfD <4c 00 0f 05 90 00 df 6f ea 10 02 20 04>, nbAF 0x90 < DeviceClose HasAuthTag >, nbAa <df 6f ea>, nbIF 0x102 < Ranging WiFiP2P >, CF 0x200000000 < RSSI >
+2026-07-11 14:47:31.422 I  bluetoothd[161:1541] [com.apple.bluetooth:WirelessProximity] Telling process <private> (<private>) about discovered device (<private>) of type 16 with data <private>
+2026-07-11 14:47:31.422 I  sharingd[463:1377] [com.apple.bluetooth:WirelessProximity] Nearby didDiscoverType 0 UUID <private> info <private>
+2026-07-11 14:47:31.422 I  sharingd[463:1377] [com.apple.sharing:BLEAdv] BLE NearbyAction changed SFBLEDevice ID <UUID>, RSSI -40 (-36)T*I, Ch 39, insideMed, AdvD <9000df6fea>, Nm 'BBaUaXzM', Paired no, Cnx no, WiFiP2P, OBC=?
+2026-07-11 14:47:31.422 I  sharingd[463:1377] [com.apple.bluetooth:WirelessProximity] Nearby didDiscoverType 1 UUID <private> info <private>
+2026-07-11 14:47:31.431 I  bluetoothd[161:d74] [com.apple.bluetooth:Stack.SMP]  No resolving cache defined.
+2026-07-11 14:47:31.431 I  bluetoothd[161:d74] [com.apple.bluetooth:Server.LE.Scan] Setting mfgr data:<private> len:10 id:4C
+2026-07-11 14:47:31.432 I  bluetoothd[161:bac] [com.apple.bluetooth:CBStackBLEScanner] Device found changed: CBDevice E62B43D3-917B-86AB-A789-1D00E13C9BC7, BDA <private>, Nm <private> , DsFl 0x40000040 < NearbyInfo BLEAdvertisementData >, DvF 0x40000000000 < Connectable >, RSSI -81, Ch 39, AdTsMC <1030995238>, AMfD <4c 00 10 06 31 1d e2 e2 7e 18>, nbIAT <e2 e2 7e>, nbIF 0x1C6 < Ranging Me AT Duet WiFiP2P >, CF 0xA40000040 < NearbyInfo BLEAdvertisementData RSSI DiscoveryFlags >
+2026-07-11 14:47:31.432 I  bluetoothd[161:1541] [com.apple.bluetooth:WirelessProximity] WPDScanManager - Notifying Client About Discovered Device: Client (<private>) - UUID (<private>)
+2026-07-11 14:47:31.433 I  sharingd[463:1377] [com.apple.bluetooth:WirelessProximity] Nearby didDiscoverType 1 UUID <private> info <private>
+2026-07-11 14:47:31.432 I  bluetoothd[161:1541] [com.apple.bluetooth:WirelessProximity] Telling process <private> (<private>) about discovered device (<private>) of type 16 with data <private>
+2026-07-11 14:47:31.433 I  sharingd[463:1377] [com.apple.sharing:SDNearbyAgentCore] BLE NearbyInfo changed SFBLEDevice ID <UUID>, RSSI -81 (0)t~U, Ch 39, AdvD <311de2e27e18>, Nm 'BBaUaXzM', Paired no, Cnx no, WiFiP2P, OBC=?
+2026-07-11 14:47:31.433 I  nearbyd[538:178d] [com.apple.bluetooth:CBDiscovery] Device found: CBDevice E62B43D3-917B-86AB-A789-1D00E13C9BC7, BDA <private>, Nm <private> , DsFl 0x40000040 < NearbyInfo BLEAdvertisementData >, DvF 0x40000000000 < Connectable >, RSSI -81, Ch 39, AdTsMC <1030995238>, AMfD <4c 00 10 06 31 1d e2 e2 7e 18>, nbIAT <e2 e2 7e>, nbIF 0x1C6 < Ranging Me AT Duet WiFiP2P >, CF 0xA40000040 < NearbyInfo BLEAdvertisementData RSSI DiscoveryFlags >
+2026-07-11 14:47:31.433 I  remotepairingd[860:4eb8] [com.apple.bluetooth:CBDiscovery] Device found: CBDevice E62B43D3-917B-86AB-A789-1D00E13C9BC7, BDA <private>, Nm <private> , DsFl 0x40000040 < NearbyInfo BLEAdvertisementData >, DvF 0x40000000000 < Connectable >, RSSI -81, Ch 39, AdTsMC <1030995238>, AMfD <4c 00 10 06 31 1d e2 e2 7e 18>, nbIAT <e2 e2 7e>, nbIF 0x1C6 < Ranging Me AT Duet WiFiP2P >, CF 0xA40000040 < NearbyInfo BLEAdvertisementData RSSI DiscoveryFlags >
+2026-07-11 14:47:31.433 Df remotepairingd[860:4eb8] [com.apple.dt.remotepairing:remotepairingd] Bluetooth discovery found NearbyInfo (id=E62B43D3-917B-86AB-A789-1D00E13C9BC7, authTag=<e2 e2 7e>, address=<MAC_ADDRESS>)
+2026-07-11 14:47:31.481 Df kernel[0:110d8e] () 001031.045014 wlan0.E[3050] [wcl] checkTrafficCounters@2638:realTime before<0> -> after<0>,  realTimeNumPackets =<1> inactive before<0> -> after<0>,  infraNumPackets =<69> statsIntervalMultiplier=<5>
+2026-07-11 14:47:31.524 Df mDNSResponder[278:d2d] [com.apple.mDNSResponder:Default] Received Goodbye packet for cached record -- name hash: 95c1dba1, type: PTR, last time received: 2026-07-11 14:47:31.524608+0200, interface index: 11, source address: <mask.hash: 'tJ3aYOHXXvM1prF7j204mQ=='>, name hash if PTR: 1cc1b501
+2026-07-11 14:47:31.524 Df mDNSResponder[278:d2d] [com.apple.mDNSResponder:Default] Received Goodbye packet for cached record -- name hash: 6c42e464, type: PTR, last time received: 2026-07-11 14:47:31.524752+0200, interface index: 11, source address: <mask.hash: 'tJ3aYOHXXvM1prF7j204mQ=='>, name hash if PTR: 1cc1b501
+2026-07-11 14:47:31.560 Df kernel[0:110d8e] () wlan0:com.apple.p2p: isInfraRealtimePacketThresholdAllowed allowed:1 option:32 threshold:50 noRegistrations:1 cachedPeerCount:0 fastDiscoveryInactive:1 fastDiscoveryOnSince:1031123
+2026-07-11 14:47:31.560 Df kernel[0:110d8e] () wlan0:com.apple.p2p: currentInfraTrafficType:9239 checking if realtime upgrade required with inputPackets:7 outputPackets:3 packetThreshold:50
+2026-07-11 14:47:31.560 Df kernel[0:110d8e] () wlan0:com.apple.p2p: peerChannelSteer: PEER_CHANNEL_STEER isSteeringRequired 0 Attempt Count 0
+2026-07-11 14:47:31.560 Df kernel[0:110d8e] () wlan0:com.apple.p2p: peerChannelSteer: PEER_CHANNEL_STEER isRestartSteeringRequired is false
+2026-07-11 14:47:31.560 Df kernel[0:110d8e] () wlan0:com.apple.p2p: monitorAWDLDataMode[9630] : In AW: Tx:0 Rx:0 Prev Tx:0 Rx:0 time since 1031123 indatamode 1 infraPriority 1 cpc 0
+2026-07-11 14:47:31.560 Df kernel[0:110d8e] () wlan0:com.apple.p2p: monitorAWDLDataMode[9635] : Ignore changing the state as infraPriority 1 P2P-CPC 0
+2026-07-11 14:47:31.600 I  bluetoothd[161:21a5] [com.apple.bluetooth:CBStackBLEScanner] Rescan timer: 14 device(s)
+2026-07-11 14:47:31.600 I  bluetoothd[161:1541] [com.apple.bluetooth:CBMetricsDaemon] Aggressive Scan Metrics Event reported: appID com.apple.nearbyd, action agsN, screenOnCount 65, screenOffCount 0, client CBDiscovery, CID 0xCF1B0001, DsFl 0x101202000040 < NearbyInfo ScreenOff RSSI Identify Leech >
+2026-07-11 14:47:31.600 Df bluetoothd[161:21a5] [com.apple.bluetooth:CBStackBLEScanner] Rescan - reset rescan timer
+2026-07-11 14:47:31.600 Df bluetoothd[161:bac] [com.apple.bluetooth:CBStackBLEScanner] Scan start: rescan, DsFl 0x1052020080C0 < NearbyInfo AccessoryStatus WxStatus ScreenOff RSSI Identify AirPlaySource Leech >, DsTy <AirDrop, MacMigrate>, ScreenOn yes, 30/300 ms (10%), Filters: {Type 5, Dups no, RSSI -90}, {Type 10, Dups no, RSSI -75}, {Type 15, Dups no, RSSI -45}, {Type 16, Dups no, RSSI -90}, {Type 7, Dups no, RSSI -50}
+2026-07-11 14:47:31.600 Df bluetoothd[161:bac] [com.apple.bluetooth:Server.LE.Scan] Received 'stop scan' request from session "CBDaemon-0x9631000D" (CBDaemon) updateScanParams:YES shouldUpdateState:YES
+2026-07-11 14:47:31.600 Df bluetoothd[161:bac] [com.apple.bluetooth:Server.LE.Scan] ShouldScan=1 AnyValidScanRequests=1 anyValidScanRequestInPaused=0 fObserverState=Active ClientScanPowerAssertRequired=0 fScanFiltersNeedUpdagint=1
+2026-07-11 14:47:31.600 Df bluetoothd[161:bac] [com.apple.bluetooth:Server.LE.Scan] state 32
+2026-07-11 14:47:31.600 Df bluetoothd[161:bac] [com.apple.bluetooth:Server.LE.Scan] Findmy usecase "FindMyNotOptedIn" is asking for duplicates? No
+2026-07-11 14:47:31.600 Df bluetoothd[161:bac] [com.apple.bluetooth:Server.LE.Scan] <private> allowDupes:0, agentAllowDupes:0, active:0
+2026-07-11 14:47:31.600 Df bluetoothd[161:bac] [com.apple.bluetooth:Server.LE.Scan] <private> active 0
+2026-07-11 14:47:31.600 Df bluetoothd[161:bac] [com.apple.bluetooth:Server.LE.Scan] state 32
+2026-07-11 14:47:31.600 Df bluetoothd[161:bac] [com.apple.bluetooth:Server.LE.Scan] <private> allowDupes:0, agentAllowDupes:1, active:0
+2026-07-11 14:47:31.600 Df bluetoothd[161:bac] [com.apple.bluetooth:Server.LE.Scan] <private> active 0
+2026-07-11 14:47:31.600 Df bluetoothd[161:bac] [com.apple.bluetooth:Server.LE.Scan] ScanParams: numScanAgents 2, combined params AD:0 AS:0 MSL:3 (30/300) PSV:1
+2026-07-11 14:47:31.600 Df bluetoothd[161:bac] [com.apple.bluetooth:Server.LE.Scan] ScanParams: [com.apple.locationd-central-144-10] AP:0 AD:0(30/300) AS:0 RAS:0 DMN:1 FG:0 ADVBF:0 pBT:0|[com.apple.bluetoothd-central-161-1] AP:0 AD:1(30/300) AS:0 RAS:0 DMN:1 FG:0 ADVBF:0 pBT:0
+2026-07-11 14:47:31.600 Df bluetoothd[161:bac] [com.apple.bluetooth:Server.LE.Scan] Returning scan parameters: Main:30.00ms/300.00ms LP:0.00ms/300.00ms(supported) SC:0.00ms/50.00ms/non-concurrent(supported) Dm:(m:30/300) Cond:0:1:0 Sc:1 (passive) Dupfilter:Enabled minScanLevel:3 ENAssertion:N Pri:0/0
+2026-07-11 14:47:31.600 Df bluetoothd[161:bac] [com.apple.bluetooth:Server.LE.Scan] needToRestart=1
+2026-07-11 14:47:31.601 I  bluetoothd[161:bac] [com.apple.bluetooth:Server.LE.Scan] Currently in passive scan (300.00ms/30.00ms) with no duplicates - stopping scan...
+2026-07-11 14:47:31.601 I  bluetoothd[161:bac] [com.apple.bluetooth:Server.LE.Scan] Setting the zone lost timeout to -9223372012034825490
+2026-07-11 14:47:31.601 Df bluetoothd[161:bac] [com.apple.bluetooth:Server.LE.Scan] fShouldRetainDupsNextUpdate 0, screen? 1, retaindup? 0, EN scans? 0, created[EN]=0
+2026-07-11 14:47:31.601 Df bluetoothd[161:bac] [com.apple.bluetooth:Server.LE.Scan] EN is not active - new retain dups value 0
+2026-07-11 14:47:31.601 Df bluetoothd[161:bac] [com.apple.bluetooth:Server.LE.Scan] Received 'start UnspecifiedUnspecified SharingAirDrop scan' request  , without duplicates, duration:unlimited, on 1M PHY scan timing 30/300  scanLevel=3 from session "CBDaemon-0x9631000D"
+2026-07-11 14:47:31.601 Df bluetoothd[161:bac] [com.apple.bluetooth:Server.LE.Scan] Waiting for scan state to settle before updating scan
+2026-07-11 14:47:31.601 Df bluetoothd[161:bac] [com.apple.bluetooth:Server.LE.Scan] TryReadMatchAndADVBuffers reason:2 fMatchBufferExpectedEntries:0x255 fScreenState:On fMatchActionTableRulesCount:0 supportedADVBuffers:0 haveAnyHwObjectDiscoveryRequests:0 fADVBufferExpectedEntries:255 readInProgress[Wild]:0 readInProgress[NearOwner]:0 fMatchBufferReadInProgress:0
+2026-07-11 14:47:31.601 I  bluetoothd[161:bac] [com.apple.bluetooth:Server.LE.Scan] ADVBUFF readNextADVBuffer
+2026-07-11 14:47:31.605 I  bluetoothd[161:bac] [com.apple.bluetooth:Server.Core] Sending: BD_VSC_OLYMPIC_GET_EXT_ADV_DROPPED
+2026-07-11 14:47:31.605 I  bluetoothd[161:bac] [com.apple.bluetooth:Server.Core] VSC BD_VSC_OLYMPIC_GET_EXT_ADV_DROPPED, not supported
+2026-07-11 14:47:31.605 Df bluetoothd[161:bac] [com.apple.bluetooth:Server.LE.Scan] Scanning stopped successfully.  188 Advertising Events, 0 dropped pkts
+2026-07-11 14:47:31.605 Df bluetoothd[161:bac] [com.apple.bluetooth:Server.LE.Scan] Trying to remove scan filters with forceRemove=NO fHaveZoneFilters:NO fZoneScansHaveChanged:NO fHaveUUIDFilters:YES fHaveRuleFilters:YES
+2026-07-11 14:47:31.605 I  bluetoothd[161:bac] [com.apple.bluetooth:Server.Core] Sending: BD_VSC_LE_META_ADV_PCF_FEATURE_SEL
+2026-07-11 14:47:31.609 I  bluetoothd[161:bac] [com.apple.bluetooth:Server.Core] Sending: BD_VSC_LE_META_ADV_PCF_SERVICE_UUID
+2026-07-11 14:47:31.613 I  bluetoothd[161:bac] [com.apple.bluetooth:Server.Core] Sending: BD_VSC_LE_META_RESET_ADV_MATCHING_RULES
+2026-07-11 14:47:31.617 I  bluetoothd[161:bac] [com.apple.bluetooth:Server.Core] Sending: BD_VSC_LE_META_CONFIG_ADV_MATCHING_ADDRESS_LIST
+2026-07-11 14:47:31.621 Df bluetoothd[161:bac] [com.apple.bluetooth:Server.LE.Scan] Scan state change:  Stopping(4) --> Idle(1)
+2026-07-11 14:47:31.621 Df bluetoothd[161:bac] [com.apple.bluetooth:Server.LE.Scan] handleScanStoppedEvent state=Idle observerState=Active
+2026-07-11 14:47:31.621 Df bluetoothd[161:bac] [com.apple.bluetooth:Server.LE.Scan] ShouldScan=1 AnyValidScanRequests=1 anyValidScanRequestInPaused=0 fObserverState=Active ClientScanPowerAssertRequired=0 fScanFiltersNeedUpdagint=1
+2026-07-11 14:47:31.621 Df bluetoothd[161:bac] [com.apple.bluetooth:Server.LE.Scan] state 32
+2026-07-11 14:47:31.621 Df bluetoothd[161:bac] [com.apple.bluetooth:Server.LE.Scan] Findmy usecase "FindMyNotOptedIn" is asking for duplicates? No
+2026-07-11 14:47:31.621 Df bluetoothd[161:bac] [com.apple.bluetooth:Server.LE.Scan] <private> allowDupes:0, agentAllowDupes:0, active:0
+2026-07-11 14:47:31.621 Df bluetoothd[161:bac] [com.apple.bluetooth:Server.LE.Scan] <private> active 0
+2026-07-11 14:47:31.621 Df bluetoothd[161:bac] [com.apple.bluetooth:Server.LE.Scan] state 32
+2026-07-11 14:47:31.622 Df bluetoothd[161:bac] [com.apple.bluetooth:Server.LE.Scan] <private> allowDupes:0, agentAllowDupes:0, active:0
+2026-07-11 14:47:31.622 Df bluetoothd[161:bac] [com.apple.bluetooth:Server.LE.Scan] <private> active 0
+2026-07-11 14:47:31.622 Df bluetoothd[161:bac] [com.apple.bluetooth:Server.LE.Scan] state 32
+2026-07-11 14:47:31.622 Df bluetoothd[161:bac] [com.apple.bluetooth:Server.LE.Scan] <private> allowDupes:0, agentAllowDupes:1, active:0
+2026-07-11 14:47:31.622 Df bluetoothd[161:bac] [com.apple.bluetooth:Server.LE.Scan] <private> active 0
+2026-07-11 14:47:31.622 Df bluetoothd[161:bac] [com.apple.bluetooth:Server.LE.Scan] ScanParams: numScanAgents 3, combined params AD:0 AS:0 MSL:3 (30/300) PSV:1
+2026-07-11 14:47:31.622 Df bluetoothd[161:bac] [com.apple.bluetooth:Server.LE.Scan] ScanParams: [com.apple.locationd-central-144-10] AP:0 AD:0(30/300) AS:0 RAS:0 DMN:1 FG:0 ADVBF:0 pBT:0|[CBDaemon-0x9631000D] AP:0 AD:0(30/300) AS:0 RAS:0 DMN:1 FG:0 ADVBF:0 pBT:0|[com.apple.bluetoothd-central-161-1] AP:0 AD:1(30/300) AS:0 RAS:0 DMN:1 FG:0 ADVBF:0 pBT:0
+2026-07-11 14:47:31.622 Df bluetoothd[161:bac] [com.apple.bluetooth:Server.LE.Scan] Returning scan parameters: Main:30.00ms/300.00ms LP:0.00ms/300.00ms(supported) SC:0.00ms/50.00ms/non-concurrent(supported) Dm:(m:30/300) Cond:0:1:0 Sc:1 (passive) Dupfilter:Enabled minScanLevel:3 ENAssertion:N Pri:0/0
+2026-07-11 14:47:31.622 Df bluetoothd[161:bac] [com.apple.bluetooth:Server.LE.Scan] needToRestart=1
+2026-07-11 14:47:31.622 Df bluetoothd[161:bac] [com.apple.bluetooth:Server.LE.Scan] Starting passive scan (300.00ms/30.00ms) with duplicate filter enabled scNeed=1 stateO=0, retainDups=0 fScanFiltersNeedUpdating=YES
+2026-07-11 14:47:31.622 Df bluetoothd[161:bac] [com.apple.bluetooth:Server.LE.Scan] updateADVBufferConfig current:00 new:00 configChanged:00
+2026-07-11 14:47:31.622 I  bluetoothd[161:bac] [com.apple.bluetooth:Server.LE.Scan] enableObjectDiscoveryADVBuffersIfNeeded objectDiscoveryHwAdvBufferOnly:0 fScreenState:1
+2026-07-11 14:47:31.622 I  bluetoothd[161:bac] [com.apple.bluetooth:Server.LE.Scan] enableAOPBTBuffersIfNeeded haveAnyHwAOPBTBufferRequests:0 fScreenState:1 fAOPBTBufferReadInProgress:0 fAOPBTProxCtxBufferReadInProgress:0
+2026-07-11 14:47:31.622 I  bluetoothd[161:bac] [com.apple.bluetooth:Server.LE.Scan] addFilters FG/DMN aUUID:<private> enhancedRules:<private>
+2026-07-11 14:47:31.622 I  bluetoothd[161:bac] [com.apple.bluetooth:Server.LE.Scan] addFilters FG/DMN aUUID:<private> enhancedRules:<private>
+2026-07-11 14:47:31.622 I  bluetoothd[161:bac] [com.apple.bluetooth:Server.LE.Scan] Already have this rule for type 16 consolidate 1 <private> new rule <private>.
+2026-07-11 14:47:31.622 I  bluetoothd[161:bac] [com.apple.bluetooth:Server.LE.Scan] Consolidate rules type 16 old bypassFilterDuplicate 0 rssi -90 new bypassFilterDuplicate 0 rssi -70
+2026-07-11 14:47:31.622 I  bluetoothd[161:bac] [com.apple.bluetooth:Server.LE.Scan] Already have this rule for type 15 consolidate 1 <private> new rule <private>.
+2026-07-11 14:47:31.622 I  bluetoothd[161:bac] [com.apple.bluetooth:Server.LE.Scan] Consolidate rules type 15 old bypassFilterDuplicate 0 rssi -45 new bypassFilterDuplicate 1 rssi -70
+2026-07-11 14:47:31.622 I  bluetoothd[161:1541] [com.apple.bluetooth:Server.Core] Sending: BD_VSC_LE_META_ADD_ADV_MATCHING_RULE_ENHANCED
+2026-07-11 14:47:31.623 Df kernel[0:111f34] () wlan0:com.apple.p2p: setSyncFramePeriod:25763 +++ Configuring the sync params(period, length) {16 16}, extlen = 16
+2026-07-11 14:47:31.623 Df kernel[0:111f34] () wlan0:com.apple.p2p: setSyncFramePeriod::Setting PSF period to 110
+2026-07-11 14:47:31.623 Df kernel[0:111f34] () wlan0:com.apple.p2p: programChipWithNewMaster: Programming new Mst: <MAC_ADDRESS> at 1031.187ms HC 0 met 510 my met 510
+2026-07-11 14:47:31.623 Df kernel[0:111f34] () wlan0:com.apple.p2p: setSyncFramePeriod:25763 +++ Configuring the sync params(period, length) {16 16}, extlen = 16
+2026-07-11 14:47:31.623 Df kernel[0:111f34] () wlan0:com.apple.p2p: setSyncFramePeriod::Setting PSF period to 110
+2026-07-11 14:47:31.623 Df kernel[0:111f34] () wlan0:com.apple.p2p: runElection: ElectionParamsChanged - Prog (F:0, 0) New P:<MAC_ADDRESS> R:<MAC_ADDRESS> [RLFC:304 HC:0 RMet:510 SLFC:304 SMet:510]
+2026-07-11 14:47:31.625 I  bluetoothd[161:1541] [com.apple.bluetooth:Server.Core] Sending: BD_VSC_LE_META_ENA_FEATURES
+2026-07-11 14:47:31.625 I  bluetoothd[161:1541] [com.apple.bluetooth:Server.Core] fEnabledFeatures: 28410ab
+2026-07-11 14:47:31.629 I  bluetoothd[161:1541] [com.apple.bluetooth:Server.Core] Sending: BD_VSC_LE_META_ADD_ADV_MATCHING_RULE_ENHANCED
+2026-07-11 14:47:31.633 I  bluetoothd[161:1541] [com.apple.bluetooth:Server.Core] Sending: BD_VSC_LE_META_ADD_ADV_MATCHING_RULE_ENHANCED
+2026-07-11 14:47:31.637 I  bluetoothd[161:1541] [com.apple.bluetooth:Server.Core] Sending: BD_VSC_LE_META_ADD_ADV_MATCHING_RULE_ENHANCED
+2026-07-11 14:47:31.641 I  bluetoothd[161:1541] [com.apple.bluetooth:Server.Core] Sending: BD_VSC_LE_META_ADD_ADV_MATCHING_RULE_ENHANCED
+2026-07-11 14:47:31.646 I  bluetoothd[161:1541] [com.apple.bluetooth:Server.Core] Sending: BD_VSC_LE_META_ADD_ADV_MATCHING_RULE_ENHANCED
+2026-07-11 14:47:31.650 I  bluetoothd[161:1541] [com.apple.bluetooth:Server.Core] Sending: BD_VSC_OLYMPIC_ADV_DUPLICATE_FILTER_BYPASS_CONFIG
+2026-07-11 14:47:31.650 I  bluetoothd[161:1541] [com.apple.bluetooth:Server.Core] VSC BD_VSC_OLYMPIC_ADV_DUPLICATE_FILTER_BYPASS_CONFIG, not supported
+2026-07-11 14:47:31.650 I  bluetoothd[161:1541] [com.apple.bluetooth:Server.Core] Sending: BD_VSC_LE_META_ADV_PCF_FEATURE_SEL
+2026-07-11 14:47:31.655 I  bluetoothd[161:1541] [com.apple.bluetooth:Server.LE.Scan] addScanFilterByUUID uuidFilterOptions.rssiThreshold -87
+2026-07-11 14:47:31.655 I  bluetoothd[161:1541] [com.apple.bluetooth:Server.Core] Sending: BD_VSC_LE_META_ADV_PCF_SERVICE_UUID
+2026-07-11 14:47:31.660 I  bluetoothd[161:1541] [com.apple.bluetooth:Server.LE.Scan] addScanFilterByUUID uuidFilterOptions.rssiThreshold -87
+2026-07-11 14:47:31.660 I  bluetoothd[161:1541] [com.apple.bluetooth:Server.Core] Sending: BD_VSC_LE_META_ADV_PCF_SERVICE_UUID
+2026-07-11 14:47:31.665 Df bluetoothd[161:bac] [com.apple.bluetooth:Server.LE.Scan] ShouldScan=1 AnyValidScanRequests=1 anyValidScanRequestInPaused=0 fObserverState=Active ClientScanPowerAssertRequired=0 fScanFiltersNeedUpdagint=0
+2026-07-11 14:47:31.665 Df bluetoothd[161:bac] [com.apple.bluetooth:Server.LE.Scan] state 32
+2026-07-11 14:47:31.665 Df bluetoothd[161:bac] [com.apple.bluetooth:Server.LE.Scan] Findmy usecase "FindMyNotOptedIn" is asking for duplicates? No
+2026-07-11 14:47:31.665 Df bluetoothd[161:bac] [com.apple.bluetooth:Server.LE.Scan] <private> allowDupes:0, agentAllowDupes:0, active:0
+2026-07-11 14:47:31.665 Df bluetoothd[161:bac] [com.apple.bluetooth:Server.LE.Scan] <private> active 0
+2026-07-11 14:47:31.665 Df bluetoothd[161:bac] [com.apple.bluetooth:Server.LE.Scan] state 32
+2026-07-11 14:47:31.665 Df bluetoothd[161:bac] [com.apple.bluetooth:Server.LE.Scan] <private> allowDupes:0, agentAllowDupes:0, active:0
+2026-07-11 14:47:31.665 Df bluetoothd[161:bac] [com.apple.bluetooth:Server.LE.Scan] <private> active 0
+2026-07-11 14:47:31.665 Df bluetoothd[161:bac] [com.apple.bluetooth:Server.LE.Scan] state 32
+2026-07-11 14:47:31.666 Df bluetoothd[161:bac] [com.apple.bluetooth:Server.LE.Scan] <private> allowDupes:0, agentAllowDupes:1, active:0
+2026-07-11 14:47:31.666 Df bluetoothd[161:bac] [com.apple.bluetooth:Server.LE.Scan] <private> active 0
+2026-07-11 14:47:31.666 Df bluetoothd[161:bac] [com.apple.bluetooth:Server.LE.Scan] ScanParams: numScanAgents 3, combined params AD:0 AS:0 MSL:3 (30/300) PSV:1
+2026-07-11 14:47:31.666 Df bluetoothd[161:bac] [com.apple.bluetooth:Server.LE.Scan] ScanParams: [com.apple.locationd-central-144-10] AP:0 AD:0(30/300) AS:0 RAS:0 DMN:1 FG:0 ADVBF:0 pBT:0|[CBDaemon-0x9631000D] AP:0 AD:0(30/300) AS:0 RAS:0 DMN:1 FG:0 ADVBF:0 pBT:0|[com.apple.bluetoothd-central-161-1] AP:0 AD:1(30/300) AS:0 RAS:0 DMN:1 FG:0 ADVBF:0 pBT:0
+2026-07-11 14:47:31.666 Df bluetoothd[161:bac] [com.apple.bluetooth:Server.LE.Scan] Returning scan parameters: Main:30.00ms/300.00ms LP:0.00ms/300.00ms(supported) SC:0.00ms/50.00ms/non-concurrent(supported) Dm:(m:30/300) Cond:0:1:0 Sc:1 (passive) Dupfilter:Enabled minScanLevel:3 ENAssertion:N Pri:0/0
+2026-07-11 14:47:31.666 Df bluetoothd[161:bac] [com.apple.bluetooth:Server.LE.Scan] needToRestart=1
+2026-07-11 14:47:31.666 Df bluetoothd[161:bac] [com.apple.bluetooth:Server.LE.Scan] Starting passive scan (300.00ms/30.00ms) with duplicate filter enabled scNeed=0 stateO=0, retainDups=0 fScanFiltersNeedUpdating=NO
+2026-07-11 14:47:31.666 Df bluetoothd[161:bac] [com.apple.bluetooth:Server.LE.Scan] overrideEnableGlobalDupFilter:1
+2026-07-11 14:47:31.666 I  bluetoothd[161:bac] [com.apple.bluetooth:Server.Core] Sending: BT_VSC_OLYMPIC_SET_RETAIN_LE_SCAN_DUPLICATES_ON_START
+2026-07-11 14:47:31.666 I  bluetoothd[161:bac] [com.apple.bluetooth:Server.Core] VSC BT_VSC_OLYMPIC_SET_RETAIN_LE_SCAN_DUPLICATES_ON_START, not supported
+2026-07-11 14:47:31.666 Df bluetoothd[161:bac] [com.apple.bluetooth:Server.LE.Scan] Scan state change:  Idle(1) --> Starting(2)
+2026-07-11 14:47:31.666 Df bluetoothd[161:bac] [com.apple.bluetooth:Server.BTDaemon] <private>
+2026-07-11 14:47:31.667 A  ps[53600:1121d7] (libsystem_info.dylib) Retrieve User by ID
+2026-07-11 14:47:31.669 I  opendirectoryd[136:111823] [com.apple.opendirectoryd:session] UID: 501, EUID: 0, GID: 20, EGID: 20, PID: 53600, PROC: ps RPC: getpwuid, Module: SystemCache, rpc_version: 2, uid: 501
+2026-07-11 14:47:31.669 I  opendirectoryd[136:111823] [com.apple.opendirectoryd:libinfo] Name: <private>, Node: /Local/Default
+2026-07-11 14:47:31.669 I  opendirectoryd[136:111f0b] [com.apple.opendirectoryd:session] getpwuid completed, delivered 1 result
+2026-07-11 14:47:31.670 A  ps[53600:1121d7] (libsystem_info.dylib) Retrieve User by ID
+2026-07-11 14:47:31.670 I  opendirectoryd[136:111f0b] [com.apple.opendirectoryd:session] UID: 501, EUID: 0, GID: 20, EGID: 20, PID: 53600, PROC: ps RPC: getpwuid, Module: SystemCache, rpc_version: 2, uid: 0
+2026-07-11 14:47:31.670 I  opendirectoryd[136:111f0b] [com.apple.opendirectoryd:libinfo] Name: <private>, Node: /Local/Default
+2026-07-11 14:47:31.670 I  opendirectoryd[136:111f0a] [com.apple.opendirectoryd:session] getpwuid completed, delivered 1 result
+2026-07-11 14:47:31.673 A  ps[53600:1121d7] (libsystem_info.dylib) Retrieve User by ID
+2026-07-11 14:47:31.673 I  opendirectoryd[136:111f0a] [com.apple.opendirectoryd:session] UID: 501, EUID: 0, GID: 20, EGID: 20, PID: 53600, PROC: ps RPC: getpwuid, Module: SystemCache, rpc_version: 2, uid: 200
+2026-07-11 14:47:31.673 I  opendirectoryd[136:111f0a] [com.apple.opendirectoryd:libinfo] Name: <private>, Node: /Local/Default
+2026-07-11 14:47:31.673 I  opendirectoryd[136:111823] [com.apple.opendirectoryd:session] getpwuid completed, delivered 1 result
+2026-07-11 14:47:31.674 A  ps[53600:1121d7] (libsystem_info.dylib) Retrieve User by ID
+2026-07-11 14:47:31.674 I  opendirectoryd[136:111823] [com.apple.opendirectoryd:session] UID: 501, EUID: 0, GID: 20, EGID: 20, PID: 53600, PROC: ps RPC: getpwuid, Module: SystemCache, rpc_version: 2, uid: 277
+2026-07-11 14:47:31.674 I  opendirectoryd[136:111823] [com.apple.opendirectoryd:libinfo] Name: <private>, Node: /Local/Default
+2026-07-11 14:47:31.674 I  opendirectoryd[136:111f0b] [com.apple.opendirectoryd:session] getpwuid completed, delivered 1 result
+2026-07-11 14:47:31.677 A  ps[53600:1121d7] (libsystem_info.dylib) Retrieve User by ID
+2026-07-11 14:47:31.677 I  opendirectoryd[136:111f0b] [com.apple.opendirectoryd:session] UID: 501, EUID: 0, GID: 20, EGID: 20, PID: 53600, PROC: ps RPC: getpwuid, Module: SystemCache, rpc_version: 2, uid: 89
+2026-07-11 14:47:31.678 I  opendirectoryd[136:111f0b] [com.apple.opendirectoryd:libinfo] Name: <private>, Node: /Local/Default
+2026-07-11 14:47:31.678 I  opendirectoryd[136:111f0a] [com.apple.opendirectoryd:session] getpwuid completed, delivered 1 result
+2026-07-11 14:47:31.678 Df bluetoothd[161:bac] [com.apple.bluetooth:Server.LE.Scan] Scanning started successfully
+2026-07-11 14:47:31.678 Df bluetoothd[161:bac] [com.apple.bluetooth:Server.LE.Scan] Scan state change:  Starting(2) --> Scanning(3)
+2026-07-11 14:47:31.678 Df bluetoothd[161:bac] [com.apple.bluetooth:Server.LE.Scan] ShouldScan=1 AnyValidScanRequests=1 anyValidScanRequestInPaused=0 fObserverState=Active ClientScanPowerAssertRequired=0 fScanFiltersNeedUpdagint=0
+2026-07-11 14:47:31.678 Df bluetoothd[161:bac] [com.apple.bluetooth:Server.LE.Scan] state 32
+2026-07-11 14:47:31.678 Df bluetoothd[161:bac] [com.apple.bluetooth:Server.LE.Scan] Findmy usecase "FindMyNotOptedIn" is asking for duplicates? No
+2026-07-11 14:47:31.678 Df bluetoothd[161:bac] [com.apple.bluetooth:Server.LE.Scan] <private> allowDupes:0, agentAllowDupes:0, active:0
+2026-07-11 14:47:31.678 Df bluetoothd[161:bac] [com.apple.bluetooth:Server.LE.Scan] <private> active 0
+2026-07-11 14:47:31.678 Df bluetoothd[161:bac] [com.apple.bluetooth:Server.LE.Scan] state 32
+2026-07-11 14:47:31.678 Df bluetoothd[161:bac] [com.apple.bluetooth:Server.LE.Scan] <private> allowDupes:0, agentAllowDupes:0, active:0
+2026-07-11 14:47:31.678 Df bluetoothd[161:bac] [com.apple.bluetooth:Server.LE.Scan] <private> active 0
+2026-07-11 14:47:31.678 Df bluetoothd[161:bac] [com.apple.bluetooth:Server.LE.Scan] state 32
+2026-07-11 14:47:31.679 Df bluetoothd[161:bac] [com.apple.bluetooth:Server.LE.Scan] <private> allowDupes:0, agentAllowDupes:1, active:0
+2026-07-11 14:47:31.679 Df bluetoothd[161:bac] [com.apple.bluetooth:Server.LE.Scan] <private> active 0
+2026-07-11 14:47:31.679 Df bluetoothd[161:bac] [com.apple.bluetooth:Server.LE.Scan] ScanParams: numScanAgents 3, combined params AD:0 AS:0 MSL:3 (30/300) PSV:1
+2026-07-11 14:47:31.679 Df bluetoothd[161:bac] [com.apple.bluetooth:Server.LE.Scan] ScanParams: [com.apple.locationd-central-144-10] AP:0 AD:0(30/300) AS:0 RAS:0 DMN:1 FG:0 ADVBF:0 pBT:0|[CBDaemon-0x9631000D] AP:0 AD:0(30/300) AS:0 RAS:0 DMN:1 FG:0 ADVBF:0 pBT:0|[com.apple.bluetoothd-central-161-1] AP:0 AD:1(30/300) AS:0 RAS:0 DMN:1 FG:0 ADVBF:0 pBT:0
+2026-07-11 14:47:31.679 Df bluetoothd[161:bac] [com.apple.bluetooth:Server.LE.Scan] Returning scan parameters: Main:30.00ms/300.00ms LP:0.00ms/300.00ms(supported) SC:0.00ms/50.00ms/non-concurrent(supported) Dm:(m:30/300) Cond:0:1:0 Sc:1 (passive) Dupfilter:Enabled minScanLevel:3 ENAssertion:N Pri:0/0
+2026-07-11 14:47:31.679 Df bluetoothd[161:bac] [com.apple.bluetooth:Server.LE.Scan] needToRestart=0
+2026-07-11 14:47:31.681 A  ps[53600:1121d7] (libsystem_info.dylib) Retrieve User by ID
+2026-07-11 14:47:31.681 I  opendirectoryd[136:111f0a] [com.apple.opendirectoryd:session] UID: 501, EUID: 0, GID: 20, EGID: 20, PID: 53600, PROC: ps RPC: getpwuid, Module: SystemCache, rpc_version: 2, uid: 271
+2026-07-11 14:47:31.681 I  opendirectoryd[136:111f0a] [com.apple.opendirectoryd:libinfo] Name: <private>, Node: /Local/Default
+2026-07-11 14:47:31.681 I  opendirectoryd[136:111f0b] [com.apple.opendirectoryd:session] getpwuid completed, delivered 1 result
+2026-07-11 14:47:31.681 A  ps[53600:1121d7] (libsystem_info.dylib) Retrieve User by ID
+2026-07-11 14:47:31.681 I  opendirectoryd[136:111f0b] [com.apple.opendirectoryd:session] UID: 501, EUID: 0, GID: 20, EGID: 20, PID: 53600, PROC: ps RPC: getpwuid, Module: SystemCache, rpc_version: 2, uid: 213
+2026-07-11 14:47:31.681 I  opendirectoryd[136:111f0b] [com.apple.opendirectoryd:libinfo] Name: <private>, Node: /Local/Default
+2026-07-11 14:47:31.681 I  opendirectoryd[136:111823] [com.apple.opendirectoryd:session] getpwuid completed, delivered 1 result
+2026-07-11 14:47:31.684 A  ps[53600:1121d7] (libsystem_info.dylib) Retrieve User by ID
+2026-07-11 14:47:31.684 I  opendirectoryd[136:111823] [com.apple.opendirectoryd:session] UID: 501, EUID: 0, GID: 20, EGID: 20, PID: 53600, PROC: ps RPC: getpwuid, Module: SystemCache, rpc_version: 2, uid: 235
+2026-07-11 14:47:31.684 I  opendirectoryd[136:111823] [com.apple.opendirectoryd:libinfo] Name: <private>, Node: /Local/Default
+2026-07-11 14:47:31.684 I  opendirectoryd[136:111f0b] [com.apple.opendirectoryd:session] getpwuid completed, delivered 1 result
+2026-07-11 14:47:31.684 A  ps[53600:1121d7] (libsystem_info.dylib) Retrieve User by ID
+2026-07-11 14:47:31.684 I  opendirectoryd[136:111f0b] [com.apple.opendirectoryd:session] UID: 501, EUID: 0, GID: 20, EGID: 20, PID: 53600, PROC: ps RPC: getpwuid, Module: SystemCache, rpc_version: 2, uid: 265
+2026-07-11 14:47:31.684 I  opendirectoryd[136:111f0b] [com.apple.opendirectoryd:libinfo] Name: <private>, Node: /Local/Default
+2026-07-11 14:47:31.684 I  opendirectoryd[136:111f0a] [com.apple.opendirectoryd:session] getpwuid completed, delivered 1 result
+2026-07-11 14:47:31.684 A  ps[53600:1121d7] (libsystem_info.dylib) Retrieve User by ID
+2026-07-11 14:47:31.685 I  opendirectoryd[136:111f0a] [com.apple.opendirectoryd:session] UID: 501, EUID: 0, GID: 20, EGID: 20, PID: 53600, PROC: ps RPC: getpwuid, Module: SystemCache, rpc_version: 2, uid: 247
+2026-07-11 14:47:31.685 I  opendirectoryd[136:111823] [com.apple.opendirectoryd:libinfo] Name: <private>, Node: /Local/Default
+2026-07-11 14:47:31.685 I  opendirectoryd[136:111823] [com.apple.opendirectoryd:session] getpwuid completed, delivered 1 result
+2026-07-11 14:47:31.685 A  ps[53600:1121d7] (libsystem_info.dylib) Retrieve User by ID
+2026-07-11 14:47:31.685 I  opendirectoryd[136:111823] [com.apple.opendirectoryd:session] UID: 501, EUID: 0, GID: 20, EGID: 20, PID: 53600, PROC: ps RPC: getpwuid, Module: SystemCache, rpc_version: 2, uid: 301
+2026-07-11 14:47:31.685 I  opendirectoryd[136:111823] [com.apple.opendirectoryd:libinfo] Name: <private>, Node: /Local/Default
+2026-07-11 14:47:31.685 I  opendirectoryd[136:111f0b] [com.apple.opendirectoryd:session] getpwuid completed, delivered 1 result
+2026-07-11 14:47:31.685 A  ps[53600:1121d7] (libsystem_info.dylib) Retrieve User by ID
+2026-07-11 14:47:31.685 I  opendirectoryd[136:111f0b] [com.apple.opendirectoryd:session] UID: 501, EUID: 0, GID: 20, EGID: 20, PID: 53600, PROC: ps RPC: getpwuid, Module: SystemCache, rpc_version: 2, uid: 260
+2026-07-11 14:47:31.686 I  opendirectoryd[136:111f0b] [com.apple.opendirectoryd:libinfo] Name: <private>, Node: /Local/Default
+2026-07-11 14:47:31.686 I  opendirectoryd[136:111f0b] [com.apple.opendirectoryd:session] getpwuid completed, delivered 1 result
+2026-07-11 14:47:31.686 A  ps[53600:1121d7] (libsystem_info.dylib) Retrieve User by ID
+2026-07-11 14:47:31.686 I  opendirectoryd[136:111f0b] [com.apple.opendirectoryd:session] UID: 501, EUID: 0, GID: 20, EGID: 20, PID: 53600, PROC: ps RPC: getpwuid, Module: SystemCache, rpc_version: 2, uid: 274
+2026-07-11 14:47:31.686 I  opendirectoryd[136:111f0b] [com.apple.opendirectoryd:libinfo] Name: <private>, Node: /Local/Default
+2026-07-11 14:47:31.686 I  opendirectoryd[136:111f0b] [com.apple.opendirectoryd:session] getpwuid completed, delivered 1 result
+2026-07-11 14:47:31.689 A  ps[53600:1121d7] (libsystem_info.dylib) Retrieve User by ID
+2026-07-11 14:47:31.689 I  opendirectoryd[136:111f0b] [com.apple.opendirectoryd:session] UID: 501, EUID: 0, GID: 20, EGID: 20, PID: 53600, PROC: ps RPC: getpwuid, Module: SystemCache, rpc_version: 2, uid: 441
+2026-07-11 14:47:31.689 I  opendirectoryd[136:111f0b] [com.apple.opendirectoryd:libinfo] Name: <private>, Node: /Local/Default
+2026-07-11 14:47:31.689 I  opendirectoryd[136:111823] [com.apple.opendirectoryd:session] getpwuid completed, delivered 1 result
+2026-07-11 14:47:31.690 A  ps[53600:1121d7] (libsystem_info.dylib) Retrieve User by ID
+2026-07-11 14:47:31.690 I  opendirectoryd[136:111823] [com.apple.opendirectoryd:session] UID: 501, EUID: 0, GID: 20, EGID: 20, PID: 53600, PROC: ps RPC: getpwuid, Module: SystemCache, rpc_version: 2, uid: 268
+2026-07-11 14:47:31.690 I  opendirectoryd[136:111823] [com.apple.opendirectoryd:libinfo] Name: <private>, Node: /Local/Default
+2026-07-11 14:47:31.690 I  opendirectoryd[136:111f0a] [com.apple.opendirectoryd:session] getpwuid completed, delivered 1 result
+2026-07-11 14:47:31.693 A  ps[53600:1121d7] (libsystem_info.dylib) Retrieve User by ID
+2026-07-11 14:47:31.693 I  opendirectoryd[136:111f0a] [com.apple.opendirectoryd:session] UID: 501, EUID: 0, GID: 20, EGID: 20, PID: 53600, PROC: ps RPC: getpwuid, Module: SystemCache, rpc_version: 2, uid: 55
+2026-07-11 14:47:31.693 I  opendirectoryd[136:111823] [com.apple.opendirectoryd:libinfo] Name: <private>, Node: /Local/Default
+2026-07-11 14:47:31.693 I  opendirectoryd[136:111f0a] [com.apple.opendirectoryd:session] getpwuid completed, delivered 1 result
+2026-07-11 14:47:31.695 A  ps[53600:1121d7] (libsystem_info.dylib) Retrieve User by ID
+2026-07-11 14:47:31.695 I  opendirectoryd[136:111f0a] [com.apple.opendirectoryd:session] UID: 501, EUID: 0, GID: 20, EGID: 20, PID: 53600, PROC: ps RPC: getpwuid, Module: SystemCache, rpc_version: 2, uid: 278
+2026-07-11 14:47:31.695 I  opendirectoryd[136:111f0a] [com.apple.opendirectoryd:libinfo] Name: <private>, Node: /Local/Default
+2026-07-11 14:47:31.695 I  opendirectoryd[136:111823] [com.apple.opendirectoryd:session] getpwuid completed, delivered 1 result
+2026-07-11 14:47:31.695 A  ps[53600:1121d7] (libsystem_info.dylib) Retrieve User by ID
+2026-07-11 14:47:31.695 I  opendirectoryd[136:111823] [com.apple.opendirectoryd:session] UID: 501, EUID: 0, GID: 20, EGID: 20, PID: 53600, PROC: ps RPC: getpwuid, Module: SystemCache, rpc_version: 2, uid: 270
+2026-07-11 14:47:31.695 I  opendirectoryd[136:111f0b] [com.apple.opendirectoryd:libinfo] Name: <private>, Node: /Local/Default
+2026-07-11 14:47:31.695 I  opendirectoryd[136:111f0b] [com.apple.opendirectoryd:session] getpwuid completed, delivered 1 result
+2026-07-11 14:47:31.695 A  ps[53600:1121d7] (libsystem_info.dylib) Retrieve User by ID
+2026-07-11 14:47:31.695 I  opendirectoryd[136:111f0b] [com.apple.opendirectoryd:session] UID: 501, EUID: 0, GID: 20, EGID: 20, PID: 53600, PROC: ps RPC: getpwuid, Module: SystemCache, rpc_version: 2, uid: 222
+2026-07-11 14:47:31.695 I  opendirectoryd[136:111f0b] [com.apple.opendirectoryd:libinfo] Name: <private>, Node: /Local/Default
+2026-07-11 14:47:31.696 I  opendirectoryd[136:111823] [com.apple.opendirectoryd:session] getpwuid completed, delivered 1 result
+2026-07-11 14:47:31.696 A  ps[53600:1121d7] (libsystem_info.dylib) Retrieve User by ID
+2026-07-11 14:47:31.696 I  opendirectoryd[136:111823] [com.apple.opendirectoryd:session] UID: 501, EUID: 0, GID: 20, EGID: 20, PID: 53600, PROC: ps RPC: getpwuid, Module: SystemCache, rpc_version: 2, uid: 258
+2026-07-11 14:47:31.696 I  opendirectoryd[136:111823] [com.apple.opendirectoryd:libinfo] Name: <private>, Node: /Local/Default
+2026-07-11 14:47:31.696 I  opendirectoryd[136:111823] [com.apple.opendirectoryd:session] getpwuid completed, delivered 1 result
+2026-07-11 14:47:31.697 A  ps[53600:1121d7] (libsystem_info.dylib) Retrieve User by ID
+2026-07-11 14:47:31.697 I  opendirectoryd[136:111823] [com.apple.opendirectoryd:session] UID: 501, EUID: 0, GID: 20, EGID: 20, PID: 53600, PROC: ps RPC: getpwuid, Module: SystemCache, rpc_version: 2, uid: 259
+2026-07-11 14:47:31.697 I  opendirectoryd[136:111f0a] [com.apple.opendirectoryd:libinfo] Name: <private>, Node: /Local/Default
+2026-07-11 14:47:31.697 I  opendirectoryd[136:111823] [com.apple.opendirectoryd:session] getpwuid completed, delivered 1 result
+2026-07-11 14:47:31.697 A  ps[53600:1121d7] (libsystem_info.dylib) Retrieve User by ID
+2026-07-11 14:47:31.697 I  opendirectoryd[136:111823] [com.apple.opendirectoryd:session] UID: 501, EUID: 0, GID: 20, EGID: 20, PID: 53600, PROC: ps RPC: getpwuid, Module: SystemCache, rpc_version: 2, uid: 262
+2026-07-11 14:47:31.697 I  opendirectoryd[136:111823] [com.apple.opendirectoryd:libinfo] Name: <private>, Node: /Local/Default
+2026-07-11 14:47:31.697 I  opendirectoryd[136:111f0b] [com.apple.opendirectoryd:session] getpwuid completed, delivered 1 result
+2026-07-11 14:47:31.697 A  ps[53600:1121d7] (libsystem_info.dylib) Retrieve User by ID
+2026-07-11 14:47:31.697 I  opendirectoryd[136:111f0b] [com.apple.opendirectoryd:session] UID: 501, EUID: 0, GID: 20, EGID: 20, PID: 53600, PROC: ps RPC: getpwuid, Module: SystemCache, rpc_version: 2, uid: 205
+2026-07-11 14:47:31.697 I  opendirectoryd[136:111f0b] [com.apple.opendirectoryd:libinfo] Name: <private>, Node: /Local/Default
+2026-07-11 14:47:31.697 I  opendirectoryd[136:111f0a] [com.apple.opendirectoryd:session] getpwuid completed, delivered 1 result
+2026-07-11 14:47:31.697 A  ps[53600:1121d7] (libsystem_info.dylib) Retrieve User by ID
+2026-07-11 14:47:31.697 I  opendirectoryd[136:111f0a] [com.apple.opendirectoryd:session] UID: 501, EUID: 0, GID: 20, EGID: 20, PID: 53600, PROC: ps RPC: getpwuid, Module: SystemCache, rpc_version: 2, uid: 0
+2026-07-11 14:47:31.697 I  opendirectoryd[136:111f0a] [com.apple.opendirectoryd:libinfo] Name: <private>, Node: /Local/Default
+2026-07-11 14:47:31.697 I  opendirectoryd[136:111823] [com.apple.opendirectoryd:session] getpwuid completed, delivered 1 result
+2026-07-11 14:47:31.698 A  ps[53600:1121d7] (libsystem_info.dylib) Retrieve User by ID
+2026-07-11 14:47:31.698 I  opendirectoryd[136:111823] [com.apple.opendirectoryd:session] UID: 501, EUID: 0, GID: 20, EGID: 20, PID: 53600, PROC: ps RPC: getpwuid, Module: SystemCache, rpc_version: 2, uid: 294
+2026-07-11 14:47:31.698 I  opendirectoryd[136:111823] [com.apple.opendirectoryd:libinfo] Name: <private>, Node: /Local/Default
+2026-07-11 14:47:31.698 I  opendirectoryd[136:111f0b] [com.apple.opendirectoryd:session] getpwuid completed, delivered 1 result
+2026-07-11 14:47:31.698 A  ps[53600:1121d7] (libsystem_info.dylib) Retrieve User by ID
+2026-07-11 14:47:31.698 I  opendirectoryd[136:111f0b] [com.apple.opendirectoryd:session] UID: 501, EUID: 0, GID: 20, EGID: 20, PID: 53600, PROC: ps RPC: getpwuid, Module: SystemCache, rpc_version: 2, uid: 242
+2026-07-11 14:47:31.698 I  opendirectoryd[136:111f0b] [com.apple.opendirectoryd:libinfo] Name: <private>, Node: /Local/Default
+2026-07-11 14:47:31.698 I  opendirectoryd[136:111823] [com.apple.opendirectoryd:session] getpwuid completed, delivered 1 result
+2026-07-11 14:47:31.699 A  ps[53600:1121d7] (libsystem_info.dylib) Retrieve User by ID
+2026-07-11 14:47:31.699 I  opendirectoryd[136:111823] [com.apple.opendirectoryd:session] UID: 501, EUID: 0, GID: 20, EGID: 20, PID: 53600, PROC: ps RPC: getpwuid, Module: SystemCache, rpc_version: 2, uid: 202
+2026-07-11 14:47:31.699 I  opendirectoryd[136:111f0a] [com.apple.opendirectoryd:libinfo] Name: <private>, Node: /Local/Default
+2026-07-11 14:47:31.699 I  opendirectoryd[136:111f0a] [com.apple.opendirectoryd:session] getpwuid completed, delivered 1 result
+2026-07-11 14:47:31.699 A  ps[53600:1121d7] (libsystem_info.dylib) Retrieve User by ID
+2026-07-11 14:47:31.699 I  opendirectoryd[136:111f0a] [com.apple.opendirectoryd:session] UID: 501, EUID: 0, GID: 20, EGID: 20, PID: 53600, PROC: ps RPC: getpwuid, Module: SystemCache, rpc_version: 2, uid: 308
+2026-07-11 14:47:31.699 I  opendirectoryd[136:111823] [com.apple.opendirectoryd:libinfo] Name: <private>, Node: /Local/Default
+2026-07-11 14:47:31.699 I  opendirectoryd[136:111f0a] [com.apple.opendirectoryd:session] getpwuid completed, delivered 1 result
+2026-07-11 14:47:31.700 A  ps[53600:1121d7] (libsystem_info.dylib) Retrieve User by ID
+2026-07-11 14:47:31.700 I  opendirectoryd[136:111f0a] [com.apple.opendirectoryd:session] UID: 501, EUID: 0, GID: 20, EGID: 20, PID: 53600, PROC: ps RPC: getpwuid, Module: SystemCache, rpc_version: 2, uid: 296
+2026-07-11 14:47:31.700 I  opendirectoryd[136:111f0a] [com.apple.opendirectoryd:libinfo] Name: <private>, Node: /Local/Default
+2026-07-11 14:47:31.700 I  opendirectoryd[136:111f0b] [com.apple.opendirectoryd:session] getpwuid completed, delivered 1 result
+2026-07-11 14:47:31.700 A  ps[53600:1121d7] (libsystem_info.dylib) Retrieve User by ID
+2026-07-11 14:47:31.701 I  opendirectoryd[136:111f0b] [com.apple.opendirectoryd:session] UID: 501, EUID: 0, GID: 20, EGID: 20, PID: 53600, PROC: ps RPC: getpwuid, Module: SystemCache, rpc_version: 2, uid: 65
+2026-07-11 14:47:31.701 I  opendirectoryd[136:111823] [com.apple.opendirectoryd:libinfo] Name: <private>, Node: /Local/Default
+2026-07-11 14:47:31.701 I  opendirectoryd[136:111f0b] [com.apple.opendirectoryd:session] getpwuid completed, delivered 1 result
+2026-07-11 14:47:31.701 A  ps[53600:1121d7] (libsystem_info.dylib) Retrieve User by ID
+2026-07-11 14:47:31.701 I  opendirectoryd[136:111f0b] [com.apple.opendirectoryd:session] UID: 501, EUID: 0, GID: 20, EGID: 20, PID: 53600, PROC: ps RPC: getpwuid, Module: SystemCache, rpc_version: 2, uid: 24
+2026-07-11 14:47:31.701 I  opendirectoryd[136:111f0b] [com.apple.opendirectoryd:libinfo] Name: <private>, Node: /Local/Default
+2026-07-11 14:47:31.701 I  opendirectoryd[136:111823] [com.apple.opendirectoryd:session] getpwuid completed, delivered 1 result
+2026-07-11 14:47:31.701 A  ps[53600:1121d7] (libsystem_info.dylib) Retrieve User by ID
+2026-07-11 14:47:31.701 I  opendirectoryd[136:111823] [com.apple.opendirectoryd:session] UID: 501, EUID: 0, GID: 20, EGID: 20, PID: 53600, PROC: ps RPC: getpwuid, Module: SystemCache, rpc_version: 2, uid: 240
+2026-07-11 14:47:31.702 I  opendirectoryd[136:111f0a] [com.apple.opendirectoryd:libinfo] Name: <private>, Node: /Local/Default
+2026-07-11 14:47:31.702 I  opendirectoryd[136:111823] [com.apple.opendirectoryd:session] getpwuid completed, delivered 1 result
+2026-07-11 14:47:31.702 A  ps[53600:1121d7] (libsystem_info.dylib) Retrieve User by ID
+2026-07-11 14:47:31.702 I  opendirectoryd[136:111823] [com.apple.opendirectoryd:session] UID: 501, EUID: 0, GID: 20, EGID: 20, PID: 53600, PROC: ps RPC: getpwuid, Module: SystemCache, rpc_version: 2, uid: 200
+2026-07-11 14:47:31.702 I  opendirectoryd[136:111f0a] [com.apple.opendirectoryd:libinfo] Name: <private>, Node: /Local/Default
+2026-07-11 14:47:31.702 I  opendirectoryd[136:111f0a] [com.apple.opendirectoryd:session] getpwuid completed, delivered 1 result
+2026-07-11 14:47:31.702 A  ps[53600:1121d7] (libsystem_info.dylib) Retrieve User by ID
+2026-07-11 14:47:31.702 I  opendirectoryd[136:111f0a] [com.apple.opendirectoryd:session] UID: 501, EUID: 0, GID: 20, EGID: 20, PID: 53600, PROC: ps RPC: getpwuid, Module: SystemCache, rpc_version: 2, uid: 289
+2026-07-11 14:47:31.702 I  opendirectoryd[136:111f0a] [com.apple.opendirectoryd:libinfo] Name: <private>, Node: /Local/Default
+2026-07-11 14:47:31.702 I  opendirectoryd[136:111823] [com.apple.opendirectoryd:session] getpwuid completed, delivered 1 result
+2026-07-11 14:47:31.702 A  ps[53600:1121d7] (libsystem_info.dylib) Retrieve User by ID
+2026-07-11 14:47:31.702 I  opendirectoryd[136:111823] [com.apple.opendirectoryd:session] UID: 501, EUID: 0, GID: 20, EGID: 20, PID: 53600, PROC: ps RPC: getpwuid, Module: SystemCache, rpc_version: 2, uid: 88
+2026-07-11 14:47:31.702 I  opendirectoryd[136:111823] [com.apple.opendirectoryd:libinfo] Name: <private>, Node: /Local/Default
+2026-07-11 14:47:31.702 I  opendirectoryd[136:111823] [com.apple.opendirectoryd:session] getpwuid completed, delivered 1 result
+2026-07-11 14:47:31.702 A  ps[53600:1121d7] (libsystem_info.dylib) Retrieve User by ID
+2026-07-11 14:47:31.702 I  opendirectoryd[136:111823] [com.apple.opendirectoryd:session] UID: 501, EUID: 0, GID: 20, EGID: 20, PID: 53600, PROC: ps RPC: getpwuid, Module: SystemCache, rpc_version: 2, uid: 263
+2026-07-11 14:47:31.702 I  opendirectoryd[136:111f0b] [com.apple.opendirectoryd:libinfo] Name: <private>, Node: /Local/Default
+2026-07-11 14:47:31.702 I  opendirectoryd[136:111f0b] [com.apple.opendirectoryd:session] getpwuid completed, delivered 1 result
+2026-07-11 14:47:31.703 A  ps[53600:1121d7] (libsystem_info.dylib) Retrieve User by ID
+2026-07-11 14:47:31.703 I  opendirectoryd[136:111f0b] [com.apple.opendirectoryd:session] UID: 501, EUID: 0, GID: 20, EGID: 20, PID: 53600, PROC: ps RPC: getpwuid, Module: SystemCache, rpc_version: 2, uid: 261
+2026-07-11 14:47:31.703 I  opendirectoryd[136:111f0a] [com.apple.opendirectoryd:libinfo] Name: <private>, Node: /Local/Default
+2026-07-11 14:47:31.703 I  opendirectoryd[136:111f0a] [com.apple.opendirectoryd:session] getpwuid completed, delivered 1 result
+2026-07-11 14:47:31.703 A  ps[53600:1121d7] (libsystem_info.dylib) Retrieve User by ID
+2026-07-11 14:47:31.703 I  opendirectoryd[136:111f0a] [com.apple.opendirectoryd:session] UID: 501, EUID: 0, GID: 20, EGID: 20, PID: 53600, PROC: ps RPC: getpwuid, Module: SystemCache, rpc_version: 2, uid: 282
+2026-07-11 14:47:31.703 I  opendirectoryd[136:111823] [com.apple.opendirectoryd:libinfo] Name: <private>, Node: /Local/Default
+2026-07-11 14:47:31.703 I  opendirectoryd[136:111823] [com.apple.opendirectoryd:session] getpwuid completed, delivered 1 result
+2026-07-11 14:47:31.703 A  ps[53600:1121d7] (libsystem_info.dylib) Retrieve User by ID
+2026-07-11 14:47:31.703 I  opendirectoryd[136:111823] [com.apple.opendirectoryd:session] UID: 501, EUID: 0, GID: 20, EGID: 20, PID: 53600, PROC: ps RPC: getpwuid, Module: SystemCache, rpc_version: 2, uid: 306
+2026-07-11 14:47:31.704 I  opendirectoryd[136:111f0a] [com.apple.opendirectoryd:libinfo] Name: <private>, Node: /Local/Default
+2026-07-11 14:47:31.704 I  opendirectoryd[136:111823] [com.apple.opendirectoryd:session] getpwuid completed, delivered 1 result
+2026-07-11 14:47:31.704 A  ps[53600:1121d7] (libsystem_info.dylib) Retrieve User by ID
+2026-07-11 14:47:31.704 I  opendirectoryd[136:111823] [com.apple.opendirectoryd:session] UID: 501, EUID: 0, GID: 20, EGID: 20, PID: 53600, PROC: ps RPC: getpwuid, Module: SystemCache, rpc_version: 2, uid: 266
+2026-07-11 14:47:31.704 I  opendirectoryd[136:111823] [com.apple.opendirectoryd:libinfo] Name: <private>, Node: /Local/Default
+2026-07-11 14:47:31.704 I  opendirectoryd[136:111823] [com.apple.opendirectoryd:session] getpwuid completed, delivered 1 result
+2026-07-11 14:47:31.704 A  ps[53600:1121d7] (libsystem_info.dylib) Retrieve User by ID
+2026-07-11 14:47:31.704 I  opendirectoryd[136:111823] [com.apple.opendirectoryd:session] UID: 501, EUID: 0, GID: 20, EGID: 20, PID: 53600, PROC: ps RPC: getpwuid, Module: SystemCache, rpc_version: 2, uid: 241
+2026-07-11 14:47:31.704 I  opendirectoryd[136:111823] [com.apple.opendirectoryd:libinfo] Name: <private>, Node: /Local/Default
+2026-07-11 14:47:31.704 I  opendirectoryd[136:111f0b] [com.apple.opendirectoryd:session] getpwuid completed, delivered 1 result
+2026-07-11 14:47:31.704 A  ps[53600:1121d7] (libsystem_info.dylib) Retrieve User by ID
+2026-07-11 14:47:31.704 I  opendirectoryd[136:111f0b] [com.apple.opendirectoryd:session] UID: 501, EUID: 0, GID: 20, EGID: 20, PID: 53600, PROC: ps RPC: getpwuid, Module: SystemCache, rpc_version: 2, uid: 213
+2026-07-11 14:47:31.704 I  opendirectoryd[136:111f0a] [com.apple.opendirectoryd:libinfo] Name: <private>, Node: /Local/Default
+2026-07-11 14:47:31.704 I  opendirectoryd[136:111f0a] [com.apple.opendirectoryd:session] getpwuid completed, delivered 1 result
+2026-07-11 14:47:31.704 A  ps[53600:1121d7] (libsystem_info.dylib) Retrieve User by ID
+2026-07-11 14:47:31.704 I  opendirectoryd[136:111f0a] [com.apple.opendirectoryd:session] UID: 501, EUID: 0, GID: 20, EGID: 20, PID: 53600, PROC: ps RPC: getpwuid, Module: SystemCache, rpc_version: 2, uid: 501
+2026-07-11 14:47:31.704 I  opendirectoryd[136:111f0a] [com.apple.opendirectoryd:libinfo] Name: <private>, Node: /Local/Default
+2026-07-11 14:47:31.704 I  opendirectoryd[136:111f0b] [com.apple.opendirectoryd:session] getpwuid completed, delivered 1 result
+2026-07-11 14:47:31.706 A  ps[53600:1121d7] (libsystem_info.dylib) Retrieve User by ID
+2026-07-11 14:47:31.706 I  opendirectoryd[136:111f0b] [com.apple.opendirectoryd:session] UID: 501, EUID: 0, GID: 20, EGID: 20, PID: 53600, PROC: ps RPC: getpwuid, Module: SystemCache, rpc_version: 2, uid: 270
+2026-07-11 14:47:31.706 I  opendirectoryd[136:111f0a] [com.apple.opendirectoryd:libinfo] Name: <private>, Node: /Local/Default
+2026-07-11 14:47:31.706 I  opendirectoryd[136:111f0a] [com.apple.opendirectoryd:session] getpwuid completed, delivered 1 result
+2026-07-11 14:47:31.706 A  ps[53600:1121d7] (libsystem_info.dylib) Retrieve User by ID
+2026-07-11 14:47:31.706 I  opendirectoryd[136:111f0a] [com.apple.opendirectoryd:session] UID: 501, EUID: 0, GID: 20, EGID: 20, PID: 53600, PROC: ps RPC: getpwuid, Module: SystemCache, rpc_version: 2, uid: 0
+2026-07-11 14:47:31.706 I  opendirectoryd[136:111f0a] [com.apple.opendirectoryd:libinfo] Name: <private>, Node: /Local/Default
+2026-07-11 14:47:31.706 I  opendirectoryd[136:111823] [com.apple.opendirectoryd:session] getpwuid completed, delivered 1 result
+2026-07-11 14:47:31.706 A  ps[53600:1121d7] (libsystem_info.dylib) Retrieve User by ID
+2026-07-11 14:47:31.707 I  opendirectoryd[136:111823] [com.apple.opendirectoryd:session] UID: 501, EUID: 0, GID: 20, EGID: 20, PID: 53600, PROC: ps RPC: getpwuid, Module: SystemCache, rpc_version: 2, uid: 268
+2026-07-11 14:47:31.706 I  bluetoothd[161:d74] [com.apple.bluetooth:Stack.SMP]  No resolving cache defined.
+2026-07-11 14:47:31.707 I  opendirectoryd[136:111f0b] [com.apple.opendirectoryd:libinfo] Name: <private>, Node: /Local/Default
+2026-07-11 14:47:31.707 I  bluetoothd[161:d74] [com.apple.bluetooth:Server.LE.Scan] Setting mfgr data:<private> len:13 id:4C
+2026-07-11 14:47:31.707 I  opendirectoryd[136:111823] [com.apple.opendirectoryd:session] getpwuid completed, delivered 1 result
+2026-07-11 14:47:31.707 I  bluetoothd[161:1541] [com.apple.bluetooth:CBStackBLEScanner] Device found changed: CBDevice D7D2DD50-D7A6-9710-FF51-5B7AD6DBA6C3, BDA <private>, Nm <private> , DsFl 0x80040 < NearbyInfo NearbyAction >, DvF 0x40000000000 < Connectable >, RSSI -36, Ch 37, AdTsMC <1031270515>, AMfD <4c 00 0f 05 90 00 df 6f ea 10 02 20 04>, nbAF 0x90 < DeviceClose HasAuthTag >, nbAa <df 6f ea>, nbIF 0x102 < Ranging WiFiP2P >, CF 0x200000000 < RSSI >
+2026-07-11 14:47:31.707 I  bluetoothd[161:21a5] [com.apple.bluetooth:WirelessProximity] WPDScanManager - Notifying Client About Discovered Device: Client (<private>) - UUID (<private>)
+2026-07-11 14:47:31.707 I  bluetoothd[161:21a5] [com.apple.bluetooth:WirelessProximity] WPDScanManager - Notifying Client About Discovered Device: Client (<private>) - UUID (<private>)
+2026-07-11 14:47:31.707 I  bluetoothd[161:21a5] [com.apple.bluetooth:WirelessProximity] Telling process <private> (<private>) about discovered device (<private>) of type 15 with data <private>
+2026-07-11 14:47:31.708 I  nearbyd[538:17cf] [com.apple.bluetooth:CBDiscovery] Device found: CBDevice D7D2DD50-D7A6-9710-FF51-5B7AD6DBA6C3, BDA <private>, Nm <private> , DsFl 0x80040 < NearbyInfo NearbyAction >, DvF 0x40000000000 < Connectable >, RSSI -36, Ch 37, AdTsMC <1031270515>, AMfD <4c 00 0f 05 90 00 df 6f ea 10 02 20 04>, nbAF 0x90 < DeviceClose HasAuthTag >, nbAa <df 6f ea>, nbIF 0x102 < Ranging WiFiP2P >, CF 0x200000000 < RSSI >
+2026-07-11 14:47:31.708 I  bluetoothd[161:21a5] [com.apple.bluetooth:WirelessProximity] Telling process <private> (<private>) about discovered device (<private>) of type 16 with data <private>
+2026-07-11 14:47:31.708 I  sharingd[463:1377] [com.apple.bluetooth:WirelessProximity] Nearby didDiscoverType 0 UUID <private> info <private>
+2026-07-11 14:47:31.708 I  sharingd[463:1377] [com.apple.sharing:BLEAdv] BLE NearbyAction changed SFBLEDevice ID <UUID>, RSSI -36 (-36)T*I, Ch 37, insideMed, AdvD <9000df6fea>, Nm 'BBaUaXzM', Paired no, Cnx no, WiFiP2P, OBC=?
+2026-07-11 14:47:31.709 I  sharingd[463:1377] [com.apple.bluetooth:WirelessProximity] Nearby didDiscoverType 1 UUID <private> info <private>
+2026-07-11 14:47:31.709 A  ps[53600:1121d7] (libsystem_info.dylib) Retrieve User by ID
+2026-07-11 14:47:31.709 I  opendirectoryd[136:111823] [com.apple.opendirectoryd:session] UID: 501, EUID: 0, GID: 20, EGID: 20, PID: 53600, PROC: ps RPC: getpwuid, Module: SystemCache, rpc_version: 2, uid: 277
+2026-07-11 14:47:31.709 I  opendirectoryd[136:111823] [com.apple.opendirectoryd:libinfo] Name: <private>, Node: /Local/Default
+2026-07-11 14:47:31.709 I  opendirectoryd[136:111823] [com.apple.opendirectoryd:session] getpwuid completed, delivered 1 result
+2026-07-11 14:47:31.710 A  ps[53600:1121d7] (libsystem_info.dylib) Retrieve User by ID
+2026-07-11 14:47:31.710 I  opendirectoryd[136:111823] [com.apple.opendirectoryd:session] UID: 501, EUID: 0, GID: 20, EGID: 20, PID: 53600, PROC: ps RPC: getpwuid, Module: SystemCache, rpc_version: 2, uid: 89
+2026-07-11 14:47:31.710 I  opendirectoryd[136:111823] [com.apple.opendirectoryd:libinfo] Name: <private>, Node: /Local/Default
+2026-07-11 14:47:31.710 I  opendirectoryd[136:111823] [com.apple.opendirectoryd:session] getpwuid completed, delivered 1 result
+2026-07-11 14:47:31.711 A  ps[53600:1121d7] (libsystem_info.dylib) Retrieve User by ID
+2026-07-11 14:47:31.711 I  opendirectoryd[136:111823] [com.apple.opendirectoryd:session] UID: 501, EUID: 0, GID: 20, EGID: 20, PID: 53600, PROC: ps RPC: getpwuid, Module: SystemCache, rpc_version: 2, uid: 271
+2026-07-11 14:47:31.711 I  opendirectoryd[136:111823] [com.apple.opendirectoryd:libinfo] Name: <private>, Node: /Local/Default
+2026-07-11 14:47:31.711 I  opendirectoryd[136:111f0b] [com.apple.opendirectoryd:session] getpwuid completed, delivered 1 result
+2026-07-11 14:47:31.712 A  ps[53600:1121d7] (libsystem_info.dylib) Retrieve User by ID
+2026-07-11 14:47:31.712 I  opendirectoryd[136:111f0b] [com.apple.opendirectoryd:session] UID: 501, EUID: 0, GID: 20, EGID: 20, PID: 53600, PROC: ps RPC: getpwuid, Module: SystemCache, rpc_version: 2, uid: 235
+2026-07-11 14:47:31.712 I  opendirectoryd[136:111f0b] [com.apple.opendirectoryd:libinfo] Name: <private>, Node: /Local/Default
+2026-07-11 14:47:31.712 I  opendirectoryd[136:111f0a] [com.apple.opendirectoryd:session] getpwuid completed, delivered 1 result
+2026-07-11 14:47:31.712 A  ps[53600:1121d7] (libsystem_info.dylib) Retrieve User by ID
+2026-07-11 14:47:31.712 I  opendirectoryd[136:111f0a] [com.apple.opendirectoryd:session] UID: 501, EUID: 0, GID: 20, EGID: 20, PID: 53600, PROC: ps RPC: getpwuid, Module: SystemCache, rpc_version: 2, uid: 265
+2026-07-11 14:47:31.712 I  opendirectoryd[136:111f0a] [com.apple.opendirectoryd:libinfo] Name: <private>, Node: /Local/Default
+2026-07-11 14:47:31.712 I  opendirectoryd[136:111823] [com.apple.opendirectoryd:session] getpwuid completed, delivered 1 result
+2026-07-11 14:47:31.712 A  ps[53600:1121d7] (libsystem_info.dylib) Retrieve User by ID
+2026-07-11 14:47:31.712 I  opendirectoryd[136:111823] [com.apple.opendirectoryd:session] UID: 501, EUID: 0, GID: 20, EGID: 20, PID: 53600, PROC: ps RPC: getpwuid, Module: SystemCache, rpc_version: 2, uid: 247
+2026-07-11 14:47:31.712 I  opendirectoryd[136:111823] [com.apple.opendirectoryd:libinfo] Name: <private>, Node: /Local/Default
+2026-07-11 14:47:31.712 I  opendirectoryd[136:111823] [com.apple.opendirectoryd:session] getpwuid completed, delivered 1 result
+2026-07-11 14:47:31.712 A  ps[53600:1121d7] (libsystem_info.dylib) Retrieve User by ID
+2026-07-11 14:47:31.712 I  opendirectoryd[136:111823] [com.apple.opendirectoryd:session] UID: 501, EUID: 0, GID: 20, EGID: 20, PID: 53600, PROC: ps RPC: getpwuid, Module: SystemCache, rpc_version: 2, uid: 301
+2026-07-11 14:47:31.712 I  opendirectoryd[136:111f0b] [com.apple.opendirectoryd:libinfo] Name: <private>, Node: /Local/Default
+2026-07-11 14:47:31.712 I  opendirectoryd[136:111823] [com.apple.opendirectoryd:session] getpwuid completed, delivered 1 result
+2026-07-11 14:47:31.712 A  ps[53600:1121d7] (libsystem_info.dylib) Retrieve User by ID
+2026-07-11 14:47:31.712 I  opendirectoryd[136:111823] [com.apple.opendirectoryd:session] UID: 501, EUID: 0, GID: 20, EGID: 20, PID: 53600, PROC: ps RPC: getpwuid, Module: SystemCache, rpc_version: 2, uid: 260
+2026-07-11 14:47:31.712 I  opendirectoryd[136:111f0b] [com.apple.opendirectoryd:libinfo] Name: <private>, Node: /Local/Default
+2026-07-11 14:47:31.712 I  opendirectoryd[136:111823] [com.apple.opendirectoryd:session] getpwuid completed, delivered 1 result
+2026-07-11 14:47:31.712 A  ps[53600:1121d7] (libsystem_info.dylib) Retrieve User by ID
+2026-07-11 14:47:31.712 I  opendirectoryd[136:111823] [com.apple.opendirectoryd:session] UID: 501, EUID: 0, GID: 20, EGID: 20, PID: 53600, PROC: ps RPC: getpwuid, Module: SystemCache, rpc_version: 2, uid: 274
+2026-07-11 14:47:31.713 I  opendirectoryd[136:111f0a] [com.apple.opendirectoryd:libinfo] Name: <private>, Node: /Local/Default
+2026-07-11 14:47:31.713 I  opendirectoryd[136:111823] [com.apple.opendirectoryd:session] getpwuid completed, delivered 1 result
+2026-07-11 14:47:31.713 A  ps[53600:1121d7] (libsystem_info.dylib) Retrieve User by ID
+2026-07-11 14:47:31.713 I  opendirectoryd[136:111823] [com.apple.opendirectoryd:session] UID: 501, EUID: 0, GID: 20, EGID: 20, PID: 53600, PROC: ps RPC: getpwuid, Module: SystemCache, rpc_version: 2, uid: 441
+2026-07-11 14:47:31.714 I  opendirectoryd[136:111f0b] [com.apple.opendirectoryd:libinfo] Name: <private>, Node: /Local/Default
+2026-07-11 14:47:31.714 I  opendirectoryd[136:111823] [com.apple.opendirectoryd:session] getpwuid completed, delivered 1 result
+2026-07-11 14:47:31.715 A  ps[53600:1121d7] (libsystem_info.dylib) Retrieve User by ID
+2026-07-11 14:47:31.715 I  opendirectoryd[136:111823] [com.apple.opendirectoryd:session] UID: 501, EUID: 0, GID: 20, EGID: 20, PID: 53600, PROC: ps RPC: getpwuid, Module: SystemCache, rpc_version: 2, uid: 55
+2026-07-11 14:47:31.715 I  opendirectoryd[136:111f0a] [com.apple.opendirectoryd:libinfo] Name: <private>, Node: /Local/Default
+2026-07-11 14:47:31.715 I  opendirectoryd[136:111823] [com.apple.opendirectoryd:session] getpwuid completed, delivered 1 result
+2026-07-11 14:47:31.715 A  ps[53600:1121d7] (libsystem_info.dylib) Retrieve User by ID
+2026-07-11 14:47:31.715 I  opendirectoryd[136:111823] [com.apple.opendirectoryd:session] UID: 501, EUID: 0, GID: 20, EGID: 20, PID: 53600, PROC: ps RPC: getpwuid, Module: SystemCache, rpc_version: 2, uid: 278
+2026-07-11 14:47:31.715 I  opendirectoryd[136:111f0b] [com.apple.opendirectoryd:libinfo] Name: <private>, Node: /Local/Default
+2026-07-11 14:47:31.715 I  opendirectoryd[136:111823] [com.apple.opendirectoryd:session] getpwuid completed, delivered 1 result
+2026-07-11 14:47:31.715 A  ps[53600:1121d7] (libsystem_info.dylib) Retrieve User by ID
+2026-07-11 14:47:31.716 I  opendirectoryd[136:111823] [com.apple.opendirectoryd:session] UID: 501, EUID: 0, GID: 20, EGID: 20, PID: 53600, PROC: ps RPC: getpwuid, Module: SystemCache, rpc_version: 2, uid: 222
+2026-07-11 14:47:31.716 I  opendirectoryd[136:111823] [com.apple.opendirectoryd:libinfo] Name: <private>, Node: /Local/Default
+2026-07-11 14:47:31.716 I  opendirectoryd[136:111f0b] [com.apple.opendirectoryd:session] getpwuid completed, delivered 1 result
+2026-07-11 14:47:31.716 A  ps[53600:1121d7] (libsystem_info.dylib) Retrieve User by ID
+2026-07-11 14:47:31.716 I  opendirectoryd[136:111f0b] [com.apple.opendirectoryd:session] UID: 501, EUID: 0, GID: 20, EGID: 20, PID: 53600, PROC: ps RPC: getpwuid, Module: SystemCache, rpc_version: 2, uid: 258
+2026-07-11 14:47:31.716 I  opendirectoryd[136:111f0a] [com.apple.opendirectoryd:libinfo] Name: <private>, Node: /Local/Default
+2026-07-11 14:47:31.716 I  opendirectoryd[136:111f0b] [com.apple.opendirectoryd:session] getpwuid completed, delivered 1 result
+2026-07-11 14:47:31.716 A  ps[53600:1121d7] (libsystem_info.dylib) Retrieve User by ID
+2026-07-11 14:47:31.716 I  opendirectoryd[136:111f0b] [com.apple.opendirectoryd:session] UID: 501, EUID: 0, GID: 20, EGID: 20, PID: 53600, PROC: ps RPC: getpwuid, Module: SystemCache, rpc_version: 2, uid: 200
+2026-07-11 14:47:31.716 I  opendirectoryd[136:111f0b] [com.apple.opendirectoryd:libinfo] Name: <private>, Node: /Local/Default
+2026-07-11 14:47:31.716 I  opendirectoryd[136:111f0b] [com.apple.opendirectoryd:session] getpwuid completed, delivered 1 result
+2026-07-11 14:47:31.716 A  ps[53600:1121d7] (libsystem_info.dylib) Retrieve User by ID
+2026-07-11 14:47:31.716 I  opendirectoryd[136:111f0b] [com.apple.opendirectoryd:session] UID: 501, EUID: 0, GID: 20, EGID: 20, PID: 53600, PROC: ps RPC: getpwuid, Module: SystemCache, rpc_version: 2, uid: 259
+2026-07-11 14:47:31.716 I  opendirectoryd[136:111f0a] [com.apple.opendirectoryd:libinfo] Name: <private>, Node: /Local/Default
+2026-07-11 14:47:31.716 I  opendirectoryd[136:111f0b] [com.apple.opendirectoryd:session] getpwuid completed, delivered 1 result
+2026-07-11 14:47:31.716 A  ps[53600:1121d7] (libsystem_info.dylib) Retrieve User by ID
+2026-07-11 14:47:31.717 I  opendirectoryd[136:111f0b] [com.apple.opendirectoryd:session] UID: 501, EUID: 0, GID: 20, EGID: 20, PID: 53600, PROC: ps RPC: getpwuid, Module: SystemCache, rpc_version: 2, uid: 262
+2026-07-11 14:47:31.717 I  opendirectoryd[136:111f0a] [com.apple.opendirectoryd:libinfo] Name: <private>, Node: /Local/Default
+2026-07-11 14:47:31.717 I  opendirectoryd[136:111f0b] [com.apple.opendirectoryd:session] getpwuid completed, delivered 1 result
+2026-07-11 14:47:31.717 A  ps[53600:1121d7] (libsystem_info.dylib) Retrieve User by ID
+2026-07-11 14:47:31.717 I  opendirectoryd[136:111f0b] [com.apple.opendirectoryd:session] UID: 501, EUID: 0, GID: 20, EGID: 20, PID: 53600, PROC: ps RPC: getpwuid, Module: SystemCache, rpc_version: 2, uid: 205
+2026-07-11 14:47:31.717 I  opendirectoryd[136:111823] [com.apple.opendirectoryd:libinfo] Name: <private>, Node: /Local/Default
+2026-07-11 14:47:31.717 I  opendirectoryd[136:111f0b] [com.apple.opendirectoryd:session] getpwuid completed, delivered 1 result
+2026-07-11 14:47:31.717 A  ps[53600:1121d7] (libsystem_info.dylib) Retrieve User by ID
+2026-07-11 14:47:31.717 I  opendirectoryd[136:111f0b] [com.apple.opendirectoryd:session] UID: 501, EUID: 0, GID: 20, EGID: 20, PID: 53600, PROC: ps RPC: getpwuid, Module: SystemCache, rpc_version: 2, uid: 270
+2026-07-11 14:47:31.717 I  opendirectoryd[136:111f0a] [com.apple.opendirectoryd:libinfo] Name: <private>, Node: /Local/Default
+2026-07-11 14:47:31.717 I  opendirectoryd[136:111f0b] [com.apple.opendirectoryd:session] getpwuid completed, delivered 1 result
+2026-07-11 14:47:31.717 A  ps[53600:1121d7] (libsystem_info.dylib) Retrieve User by ID
+2026-07-11 14:47:31.717 I  opendirectoryd[136:111f0b] [com.apple.opendirectoryd:session] UID: 501, EUID: 0, GID: 20, EGID: 20, PID: 53600, PROC: ps RPC: getpwuid, Module: SystemCache, rpc_version: 2, uid: 0
+2026-07-11 14:47:31.717 I  opendirectoryd[136:111823] [com.apple.opendirectoryd:libinfo] Name: <private>, Node: /Local/Default
+2026-07-11 14:47:31.717 I  opendirectoryd[136:111f0b] [com.apple.opendirectoryd:session] getpwuid completed, delivered 1 result
+2026-07-11 14:47:31.717 A  ps[53600:1121d7] (libsystem_info.dylib) Retrieve User by ID
+2026-07-11 14:47:31.717 I  opendirectoryd[136:111f0b] [com.apple.opendirectoryd:session] UID: 501, EUID: 0, GID: 20, EGID: 20, PID: 53600, PROC: ps RPC: getpwuid, Module: SystemCache, rpc_version: 2, uid: 294
+2026-07-11 14:47:31.717 I  opendirectoryd[136:111f0a] [com.apple.opendirectoryd:libinfo] Name: <private>, Node: /Local/Default
+2026-07-11 14:47:31.717 I  opendirectoryd[136:111f0b] [com.apple.opendirectoryd:session] getpwuid completed, delivered 1 result
+2026-07-11 14:47:31.717 A  ps[53600:1121d7] (libsystem_info.dylib) Retrieve User by ID
+2026-07-11 14:47:31.717 I  opendirectoryd[136:111f0b] [com.apple.opendirectoryd:session] UID: 501, EUID: 0, GID: 20, EGID: 20, PID: 53600, PROC: ps RPC: getpwuid, Module: SystemCache, rpc_version: 2, uid: 242
+2026-07-11 14:47:31.717 I  opendirectoryd[136:111823] [com.apple.opendirectoryd:libinfo] Name: <private>, Node: /Local/Default
+2026-07-11 14:47:31.717 I  opendirectoryd[136:111823] [com.apple.opendirectoryd:session] getpwuid completed, delivered 1 result
+2026-07-11 14:47:31.717 A  ps[53600:1121d7] (libsystem_info.dylib) Retrieve User by ID
+2026-07-11 14:47:31.718 I  opendirectoryd[136:111823] [com.apple.opendirectoryd:session] UID: 501, EUID: 0, GID: 20, EGID: 20, PID: 53600, PROC: ps RPC: getpwuid, Module: SystemCache, rpc_version: 2, uid: 202
+2026-07-11 14:47:31.718 I  opendirectoryd[136:111823] [com.apple.opendirectoryd:libinfo] Name: <private>, Node: /Local/Default
+2026-07-11 14:47:31.718 I  opendirectoryd[136:111f0b] [com.apple.opendirectoryd:session] getpwuid completed, delivered 1 result
+2026-07-11 14:47:31.718 A  ps[53600:1121d7] (libsystem_info.dylib) Retrieve User by ID
+2026-07-11 14:47:31.718 I  opendirectoryd[136:111f0b] [com.apple.opendirectoryd:session] UID: 501, EUID: 0, GID: 20, EGID: 20, PID: 53600, PROC: ps RPC: getpwuid, Module: SystemCache, rpc_version: 2, uid: 308
+2026-07-11 14:47:31.718 I  opendirectoryd[136:111823] [com.apple.opendirectoryd:libinfo] Name: <private>, Node: /Local/Default
+2026-07-11 14:47:31.718 I  opendirectoryd[136:111f0b] [com.apple.opendirectoryd:session] getpwuid completed, delivered 1 result
+2026-07-11 14:47:31.718 A  ps[53600:1121d7] (libsystem_info.dylib) Retrieve User by ID
+2026-07-11 14:47:31.718 I  opendirectoryd[136:111f0b] [com.apple.opendirectoryd:session] UID: 501, EUID: 0, GID: 20, EGID: 20, PID: 53600, PROC: ps RPC: getpwuid, Module: SystemCache, rpc_version: 2, uid: 296
+2026-07-11 14:47:31.718 I  opendirectoryd[136:111823] [com.apple.opendirectoryd:libinfo] Name: <private>, Node: /Local/Default
+2026-07-11 14:47:31.718 I  opendirectoryd[136:111f0b] [com.apple.opendirectoryd:session] getpwuid completed, delivered 1 result
+2026-07-11 14:47:31.718 A  ps[53600:1121d7] (libsystem_info.dylib) Retrieve User by ID
+2026-07-11 14:47:31.718 I  opendirectoryd[136:111f0b] [com.apple.opendirectoryd:session] UID: 501, EUID: 0, GID: 20, EGID: 20, PID: 53600, PROC: ps RPC: getpwuid, Module: SystemCache, rpc_version: 2, uid: 24
+2026-07-11 14:47:31.718 I  opendirectoryd[136:111f0b] [com.apple.opendirectoryd:libinfo] Name: <private>, Node: /Local/Default
+2026-07-11 14:47:31.718 I  opendirectoryd[136:111f0a] [com.apple.opendirectoryd:session] getpwuid completed, delivered 1 result
+2026-07-11 14:47:31.718 A  ps[53600:1121d7] (libsystem_info.dylib) Retrieve User by ID
+2026-07-11 14:47:31.719 I  opendirectoryd[136:111f0a] [com.apple.opendirectoryd:session] UID: 501, EUID: 0, GID: 20, EGID: 20, PID: 53600, PROC: ps RPC: getpwuid, Module: SystemCache, rpc_version: 2, uid: 240
+2026-07-11 14:47:31.719 I  opendirectoryd[136:111f0a] [com.apple.opendirectoryd:libinfo] Name: <private>, Node: /Local/Default
+2026-07-11 14:47:31.719 I  opendirectoryd[136:111f0b] [com.apple.opendirectoryd:session] getpwuid completed, delivered 1 result
+2026-07-11 14:47:31.719 A  ps[53600:1121d7] (libsystem_info.dylib) Retrieve User by ID
+2026-07-11 14:47:31.719 I  opendirectoryd[136:111f0b] [com.apple.opendirectoryd:session] UID: 501, EUID: 0, GID: 20, EGID: 20, PID: 53600, PROC: ps RPC: getpwuid, Module: SystemCache, rpc_version: 2, uid: 289
+2026-07-11 14:47:31.719 I  opendirectoryd[136:111823] [com.apple.opendirectoryd:libinfo] Name: <private>, Node: /Local/Default
+2026-07-11 14:47:31.719 I  opendirectoryd[136:111823] [com.apple.opendirectoryd:session] getpwuid completed, delivered 1 result
+2026-07-11 14:47:31.719 A  ps[53600:1121d7] (libsystem_info.dylib) Retrieve User by ID
+2026-07-11 14:47:31.719 I  opendirectoryd[136:111823] [com.apple.opendirectoryd:session] UID: 501, EUID: 0, GID: 20, EGID: 20, PID: 53600, PROC: ps RPC: getpwuid, Module: SystemCache, rpc_version: 2, uid: 88
+2026-07-11 14:47:31.719 I  opendirectoryd[136:111823] [com.apple.opendirectoryd:libinfo] Name: <private>, Node: /Local/Default
+2026-07-11 14:47:31.719 I  opendirectoryd[136:111823] [com.apple.opendirectoryd:session] getpwuid completed, delivered 1 result
+2026-07-11 14:47:31.719 A  ps[53600:1121d7] (libsystem_info.dylib) Retrieve User by ID
+2026-07-11 14:47:31.719 I  opendirectoryd[136:111823] [com.apple.opendirectoryd:session] UID: 501, EUID: 0, GID: 20, EGID: 20, PID: 53600, PROC: ps RPC: getpwuid, Module: SystemCache, rpc_version: 2, uid: 263
+2026-07-11 14:47:31.719 I  opendirectoryd[136:111f0b] [com.apple.opendirectoryd:libinfo] Name: <private>, Node: /Local/Default
+2026-07-11 14:47:31.719 I  opendirectoryd[136:111f0b] [com.apple.opendirectoryd:session] getpwuid completed, delivered 1 result
+2026-07-11 14:47:31.719 A  ps[53600:1121d7] (libsystem_info.dylib) Retrieve User by ID
+2026-07-11 14:47:31.719 I  opendirectoryd[136:111f0b] [com.apple.opendirectoryd:session] UID: 501, EUID: 0, GID: 20, EGID: 20, PID: 53600, PROC: ps RPC: getpwuid, Module: SystemCache, rpc_version: 2, uid: 261
+2026-07-11 14:47:31.719 I  opendirectoryd[136:111823] [com.apple.opendirectoryd:libinfo] Name: <private>, Node: /Local/Default
+2026-07-11 14:47:31.719 I  opendirectoryd[136:111f0b] [com.apple.opendirectoryd:session] getpwuid completed, delivered 1 result
+2026-07-11 14:47:31.719 A  ps[53600:1121d7] (libsystem_info.dylib) Retrieve User by ID
+2026-07-11 14:47:31.719 I  opendirectoryd[136:111f0b] [com.apple.opendirectoryd:session] UID: 501, EUID: 0, GID: 20, EGID: 20, PID: 53600, PROC: ps RPC: getpwuid, Module: SystemCache, rpc_version: 2, uid: 282
+2026-07-11 14:47:31.719 I  opendirectoryd[136:111823] [com.apple.opendirectoryd:libinfo] Name: <private>, Node: /Local/Default
+2026-07-11 14:47:31.719 I  opendirectoryd[136:111f0b] [com.apple.opendirectoryd:session] getpwuid completed, delivered 1 result
+2026-07-11 14:47:31.720 A  ps[53600:1121d7] (libsystem_info.dylib) Retrieve User by ID
+2026-07-11 14:47:31.720 I  opendirectoryd[136:111f0b] [com.apple.opendirectoryd:session] UID: 501, EUID: 0, GID: 20, EGID: 20, PID: 53600, PROC: ps RPC: getpwuid, Module: SystemCache, rpc_version: 2, uid: 306
+2026-07-11 14:47:31.720 I  opendirectoryd[136:111f0a] [com.apple.opendirectoryd:libinfo] Name: <private>, Node: /Local/Default
+2026-07-11 14:47:31.720 I  opendirectoryd[136:111f0b] [com.apple.opendirectoryd:session] getpwuid completed, delivered 1 result
+2026-07-11 14:47:31.720 A  ps[53600:1121d7] (libsystem_info.dylib) Retrieve User by ID
+2026-07-11 14:47:31.720 I  opendirectoryd[136:111f0b] [com.apple.opendirectoryd:session] UID: 501, EUID: 0, GID: 20, EGID: 20, PID: 53600, PROC: ps RPC: getpwuid, Module: SystemCache, rpc_version: 2, uid: 266
+2026-07-11 14:47:31.720 I  opendirectoryd[136:111823] [com.apple.opendirectoryd:libinfo] Name: <private>, Node: /Local/Default
+2026-07-11 14:47:31.720 I  opendirectoryd[136:111f0b] [com.apple.opendirectoryd:session] getpwuid completed, delivered 1 result
+2026-07-11 14:47:31.720 A  ps[53600:1121d7] (libsystem_info.dylib) Retrieve User by ID
+2026-07-11 14:47:31.720 I  opendirectoryd[136:111f0b] [com.apple.opendirectoryd:session] UID: 501, EUID: 0, GID: 20, EGID: 20, PID: 53600, PROC: ps RPC: getpwuid, Module: SystemCache, rpc_version: 2, uid: 241
+2026-07-11 14:47:31.720 I  opendirectoryd[136:111f0a] [com.apple.opendirectoryd:libinfo] Name: <private>, Node: /Local/Default
+2026-07-11 14:47:31.720 I  opendirectoryd[136:111f0b] [com.apple.opendirectoryd:session] getpwuid completed, delivered 1 result
+2026-07-11 14:47:31.720 A  ps[53600:1121d7] (libsystem_info.dylib) Retrieve User by ID
+2026-07-11 14:47:31.720 I  opendirectoryd[136:111f0b] [com.apple.opendirectoryd:session] UID: 501, EUID: 0, GID: 20, EGID: 20, PID: 53600, PROC: ps RPC: getpwuid, Module: SystemCache, rpc_version: 2, uid: 213
+2026-07-11 14:47:31.720 I  bluetoothd[161:d74] [com.apple.bluetooth:Server.LE.Scan] Setting mfgr data:<private> len:9 id:4C
+2026-07-11 14:47:31.720 I  opendirectoryd[136:111823] [com.apple.opendirectoryd:libinfo] Name: <private>, Node: /Local/Default
+2026-07-11 14:47:31.720 I  opendirectoryd[136:111823] [com.apple.opendirectoryd:session] getpwuid completed, delivered 1 result
+2026-07-11 14:47:31.720 A  ps[53600:1121d7] (libsystem_info.dylib) Retrieve User by ID
+2026-07-11 14:47:31.720 I  opendirectoryd[136:111823] [com.apple.opendirectoryd:session] UID: 501, EUID: 0, GID: 20, EGID: 20, PID: 53600, PROC: ps RPC: getpwuid, Module: SystemCache, rpc_version: 2, uid: 501
+2026-07-11 14:47:31.720 I  opendirectoryd[136:111f0a] [com.apple.opendirectoryd:libinfo] Name: <private>, Node: /Local/Default
+2026-07-11 14:47:31.720 I  opendirectoryd[136:111823] [com.apple.opendirectoryd:session] getpwuid completed, delivered 1 result
+2026-07-11 14:47:31.720 I  bluetoothd[161:21a4] [com.apple.bluetooth:CBStackBLEScanner] Device found changed: CBDevice 9C3866C1-A43E-A1CB-073E-B83C14297C54, BDA <private>, Nm <private> , DsFl 0x40 < NearbyInfo >, DvF 0x40000000000 < Connectable >, RSSI -62, Ch 37, AdTsMC <1031283916>, AMfD <4c 00 10 05 0f 14 92 5c c7>, nbIAT <92 5c c7>, nbIF 0x140 < AT WiFiP2P >, CF 0x200000000 < RSSI >
+2026-07-11 14:47:31.720 I  bluetoothd[161:1541] [com.apple.bluetooth:WirelessProximity] WPDScanManager - Notifying Client About Discovered Device: Client (<private>) - UUID (<private>)
+2026-07-11 14:47:31.720 I  bluetoothd[161:1541] [com.apple.bluetooth:WirelessProximity] Telling process <private> (<private>) about discovered device (<private>) of type 16 with data <private>
+2026-07-11 14:47:31.721 I  nearbyd[538:17cf] [com.apple.bluetooth:CBDiscovery] Device found: CBDevice 9C3866C1-A43E-A1CB-073E-B83C14297C54, BDA <private>, Nm <private> , DsFl 0x40 < NearbyInfo >, DvF 0x40000000000 < Connectable >, RSSI -62, Ch 37, AdTsMC <1031283916>, AMfD <4c 00 10 05 0f 14 92 5c c7>, nbIAT <92 5c c7>, nbIF 0x140 < AT WiFiP2P >, CF 0x200000000 < RSSI >
+2026-07-11 14:47:31.721 I  sharingd[463:1377] [com.apple.bluetooth:WirelessProximity] Nearby didDiscoverType 1 UUID <private> info <private>
+2026-07-11 14:47:31.723 I  opendirectoryd[136:111f0b] [com.apple.opendirectoryd:session] PID: 53600, Client: 'ps', exited with 0 session(s), 0 node(s) and 0 active request(s)
+2026-07-11 14:47:31.745 I  bluetoothd[161:d74] [com.apple.bluetooth:Stack.SMP]  No resolving cache defined.
+2026-07-11 14:47:31.745 I  bluetoothd[161:d74] [com.apple.bluetooth:Server.LE.Scan] Setting mfgr data:<private> len:9 id:4C
+2026-07-11 14:47:31.745 I  bluetoothd[161:d74] [com.apple.bluetooth:Stack.SMP]  No resolving cache defined.
+2026-07-11 14:47:31.745 I  bluetoothd[161:d74] [com.apple.bluetooth:Server.LE.Scan] Setting mfgr data:<private> len:13 id:4C
+2026-07-11 14:47:31.746 I  bluetoothd[161:bac] [com.apple.bluetooth:CBStackBLEScanner] Device found changed: CBDevice BDCC8F05-CC3C-906A-CB8B-469D9B75E73B, BDA <private>, Nm <private> , DsFl 0x40 < NearbyInfo >, DvF 0x40000000000 < Connectable >, RSSI -46, Ch 37, AdTsMC <1031309183>, AMfD <4c 00 10 05 2b 98 89 b6 3d>, nbIAT <89 b6 3d>, nbIF 0xCA < Ranging AUE AT Duet >, CF 0x200000000 < RSSI >
+2026-07-11 14:47:31.746 I  bluetoothd[161:21a5] [com.apple.bluetooth:WirelessProximity] WPDScanManager - Notifying Client About Discovered Device: Client (<private>) - UUID (<private>)
+2026-07-11 14:47:31.746 I  bluetoothd[161:bac] [com.apple.bluetooth:CBStackBLEScanner] Device found changed: CBDevice D7D2DD50-D7A6-9710-FF51-5B7AD6DBA6C3, BDA <private>, Nm <private> , DsFl 0x80040 < NearbyInfo NearbyAction >, DvF 0x40000000000 < Connectable >, RSSI -36, Ch 37, AdTsMC <1031309282>, AMfD <4c 00 0f 05 90 00 df 6f ea 10 02 20 04>, nbAF 0x90 < DeviceClose HasAuthTag >, nbAa <df 6f ea>, nbIF 0x102 < Ranging WiFiP2P >, CF 0x200000000 < RSSI >
+2026-07-11 14:47:31.746 I  bluetoothd[161:21a5] [com.apple.bluetooth:WirelessProximity] WPDScanManager - Notifying Client About Discovered Device: Client (<private>) - UUID (<private>)
+2026-07-11 14:47:31.746 I  bluetoothd[161:21a5] [com.apple.bluetooth:WirelessProximity] WPDScanManager - Notifying Client About Discovered Device: Client (<private>) - UUID (<private>)
+2026-07-11 14:47:31.746 I  nearbyd[538:178d] [com.apple.bluetooth:CBDiscovery] Device found: CBDevice BDCC8F05-CC3C-906A-CB8B-469D9B75E73B, BDA <private>, Nm <private> , DsFl 0x40 < NearbyInfo >, DvF 0x40000000000 < Connectable >, RSSI -46, Ch 37, AdTsMC <1031309183>, AMfD <4c 00 10 05 2b 98 89 b6 3d>, nbIAT <89 b6 3d>, nbIF 0xCA < Ranging AUE AT Duet >, CF 0x200000000 < RSSI >
+2026-07-11 14:47:31.746 I  bluetoothd[161:21a5] [com.apple.bluetooth:WirelessProximity] Telling process <private> (<private>) about discovered device (<private>) of type 16 with data <private>
+2026-07-11 14:47:31.746 I  bluetoothd[161:21a5] [com.apple.bluetooth:WirelessProximity] Telling process <private> (<private>) about discovered device (<private>) of type 15 with data <private>
+2026-07-11 14:47:31.747 I  nearbyd[538:178d] [com.apple.bluetooth:CBDiscovery] Device found: CBDevice D7D2DD50-D7A6-9710-FF51-5B7AD6DBA6C3, BDA <private>, Nm <private> , DsFl 0x80040 < NearbyInfo NearbyAction >, DvF 0x40000000000 < Connectable >, RSSI -36, Ch 37, AdTsMC <1031309282>, AMfD <4c 00 0f 05 90 00 df 6f ea 10 02 20 04>, nbAF 0x90 < DeviceClose HasAuthTag >, nbAa <df 6f ea>, nbIF 0x102 < Ranging WiFiP2P >, CF 0x200000000 < RSSI >
+2026-07-11 14:47:31.747 I  bluetoothd[161:21a5] [com.apple.bluetooth:WirelessProximity] Telling process <private> (<private>) about discovered device (<private>) of type 16 with data <private>
+2026-07-11 14:47:31.747 I  sharingd[463:1377] [com.apple.bluetooth:WirelessProximity] Nearby didDiscoverType 1 UUID <private> info <private>
+2026-07-11 14:47:31.747 I  sharingd[463:1377] [com.apple.bluetooth:WirelessProximity] Nearby didDiscoverType 0 UUID <private> info <private>
+2026-07-11 14:47:31.747 I  sharingd[463:1377] [com.apple.sharing:BLEAdv] BLE NearbyAction changed SFBLEDevice ID <UUID>, RSSI -36 (-36)T*I, Ch 37, insideMed, AdvD <9000df6fea>, Nm 'BBaUaXzM', Paired no, Cnx no, WiFiP2P, OBC=?
+2026-07-11 14:47:31.747 I  sharingd[463:1377] [com.apple.bluetooth:WirelessProximity] Nearby didDiscoverType 1 UUID <private> info <private>
+2026-07-11 14:47:31.821 I  locationd[144:c8a] [com.apple.locationd.Motion:Motion] Type,<private>,motionStateUpdate:Motion,1,conf,2,Mounted,0,MountedConf,0,exitState,<private>,turn,<private>,isVehicular,<private>,isMoving,<private>,seq,<private>,motionTypeString,<private>,startTime,805466851.811075,timestamp,<private>,startTimeUL,<private>,nowUL,<private> -- caltype,<private>,vm,<private>,standing,<private>,machinefrequency,<private>,strokefrequency,<private>,strokeAmplitude,<private>,strokepower,<private>,meanAngleX,<private>,pushVectorMagnitude,<private>,rawMotionType,1,rawConf,2,rawMotionTypeString,<private>,vehicularFlags:0,motionHint,<private>,gpsHint,<private>,basebandHint,<private>,wifiHint,<private>,btHint,<private>,workoutDetectionType,0,workoutDetectionTime,0.000000,vehicularConfidence,0,workoutDetectionTimeUL,<private>,workoutEscalationTime,<private>,MotionYouth,0,YouthClassificationReason,0,averageALSLux,-1,vehicleType,0,vehicleShortTermMean,<private>
+2026-07-11 14:47:31.821 I  locationd[144:c8a] [com.apple.locationd.Motion:AOP] {"msg":"received AOP log", "log":{"flags":1,"seq":458,"data":[1,16779776]}}
+2026-07-11 14:47:31.853 Df kernel[0:4b84] udp connect: [<IPv6-redacted>:0<-><IPv6-redacted>:0] interface:  (skipped: 0)
+so_gencnt: 19751 so_state: 0x0100 process: Cursor Helper:4535 bytes in/out: 0/0 pkts in/out: 0/0 error: 65 so_error: 0 svc/tc: 0 flow: 0x0
+2026-07-11 14:47:31.853 Df kernel[0:4b84] udp_connection_summary [<IPv6-redacted>:0<-><IPv6-redacted>:0] interface:  (skipped: 0)
+so_gencnt: 19751 so_state: 0x0100 process: Cursor Helper:4535 Duration: 0.000 sec Conn_Time: 0.000 sec bytes in/out: 0/0 pkts in/out: 0/0 rxnospace pkts/bytes: 0/0 so_error: 0 svc/tc: 0 flow: 0x0 flowctl: 0us (0x)
+2026-07-11 14:47:31.973 Df com.apple.quicklook.ThumbnailsAgent[523:111f57] [com.apple.xpc:connection] [0x77d37d680] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()
+2026-07-11 14:47:31.978 I  bluetoothd[161:d74] [com.apple.bluetooth:Stack.SMP]  No resolving cache defined.
+2026-07-11 14:47:31.978 I  bluetoothd[161:d74] [com.apple.bluetooth:Server.LE.Scan] Setting mfgr data:<private> len:10 id:4C
+2026-07-11 14:47:31.979 I  bluetoothd[161:bac] [com.apple.bluetooth:CBStackBLEScanner] Device found changed: CBDevice E62B43D3-917B-86AB-A789-1D00E13C9BC7, BDA <private>, Nm <private> , DsFl 0x40 < NearbyInfo >, DvF 0x40000000000 < Connectable >, RSSI -73, Ch 38, AdTsMC <1031542437>, AMfD <4c 00 10 06 31 1d e2 e2 7e 18>, nbIAT <e2 e2 7e>, nbIF 0x1C6 < Ranging Me AT Duet WiFiP2P >, CF 0xA40000000 < BLEAdvertisementData RSSI DiscoveryFlags >
+2026-07-11 14:47:31.979 I  bluetoothd[161:1542] [com.apple.bluetooth:WirelessProximity] WPDScanManager - Notifying Client About Discovered Device: Client (<private>) - UUID (<private>)
+2026-07-11 14:47:31.979 I  bluetoothd[161:1542] [com.apple.bluetooth:WirelessProximity] Telling process <private> (<private>) about discovered device (<private>) of type 16 with data <private>
+2026-07-11 14:47:31.979 I  nearbyd[538:178d] [com.apple.bluetooth:CBDiscovery] Device found: CBDevice E62B43D3-917B-86AB-A789-1D00E13C9BC7, BDA <private>, Nm <private> , DsFl 0x40 < NearbyInfo >, DvF 0x40000000000 < Connectable >, RSSI -73, Ch 38, AdTsMC <1031542437>, AMfD <4c 00 10 06 31 1d e2 e2 7e 18>, nbIAT <e2 e2 7e>, nbIF 0x1C6 < Ranging Me AT Duet WiFiP2P >, CF 0xA40000000 < BLEAdvertisementData RSSI DiscoveryFlags >
+2026-07-11 14:47:31.980 I  sharingd[463:1377] [com.apple.bluetooth:WirelessProximity] Nearby didDiscoverType 1 UUID <private> info <private>

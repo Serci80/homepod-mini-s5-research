@@ -1,0 +1,9 @@
+Lookup d6bf49526df9f15d._trel._udp.local.
+DATE: ---Fri 10 Jul 2026---
+13:32:05.331  ...STARTING...
+13:32:05.332  d6bf49526df9f15d._trel._udp.local. can be reached at <REDACTED_NAME>.local.:56240 (interface 11) Flags: 1
+ xa=ֿIRm��\] xp=\&\?\~�\\\\\\x0DGS
+13:32:05.332  d6bf49526df9f15d._trel._udp.local. can be reached at <REDACTED_NAME>.local.:56240 (interface 11) Flags: 1
+ xa=ֿIRm��\] xp=\&\?\~�\\\\\\x0DGS
+13:32:05.332  d6bf49526df9f15d._trel._udp.local. can be reached at <REDACTED_NAME>.local.:56240 (interface 11)
+ xa=ֿIRm��\] xp=\&\?\~�\\\\\\x0DGS

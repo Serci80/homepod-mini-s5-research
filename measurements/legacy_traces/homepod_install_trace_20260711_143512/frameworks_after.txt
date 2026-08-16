@@ -1,0 +1,6 @@
+===== /System/Library/PrivateFrameworks/MobileDevice.framework =====
+zsh: command not found: find
+===== /System/Library/PrivateFrameworks/AMPDevices.framework =====
+zsh: command not found: find
+===== /Library/Apple/System/Library/PrivateFrameworks =====
+zsh: command not found: find

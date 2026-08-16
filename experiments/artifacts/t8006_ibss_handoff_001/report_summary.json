@@ -1,0 +1,109 @@
+{
+  "result": "SUCCESS_IBSS_HANDOFF",
+  "pre": {
+    "pid": "0x1227",
+    "mode": "DFU",
+    "SRTG": "iBoot-3988.0.0.2.12",
+    "NONC": "<REDACTED_NONCE>",
+    "SNON": "<REDACTED_NONCE>"
+  },
+  "post": {
+    "mode": "Recovery",
+    "pid": "0x1281",
+    "SRTG": "N/A",
+    "SRNM": "<REDACTED_DEVICE_ID>",
+    "NONC": "<REDACTED_NONCE>",
+    "SNON": "<REDACTED_NONCE>",
+    "source": "irecovery_q_after_salvage.txt"
+  },
+  "identity": {
+    "ipsw": "/Users/<USER>/Library/iTunes/HomePod Software Updates/AudioAccessory5,1_26.6_23L773_Restore.ipsw",
+    "ProductVersion": "26.6",
+    "ProductBuildVersion": "23L773",
+    "DeviceClass": "b520ap",
+    "RestoreBehavior": "Erase",
+    "Variant": "Customer Erase Install (IPSW)",
+    "iBSS_Path": "Firmware/dfu/iBSS.b520.RELEASE.im4p",
+    "iBSS_Personalize": true,
+    "iBSS_BuildString": "iBoot-13822.120.5~2081"
+  },
+  "tss": {
+    "ipsw": "/Users/<USER>/Library/iTunes/HomePod Software Updates/AudioAccessory5,1_26.6_23L773_Restore.ipsw",
+    "behavior": "Behavior.Erase",
+    "duration_s": 0.9731553749999999,
+    "has_ApImg4Ticket": true,
+    "ApImg4Ticket_len": 6511,
+    "keys": [
+      "@ServerVersion",
+      "ApImg4Ticket"
+    ]
+  },
+  "send": {
+    "payload_len": 1120886,
+    "num_packets": 548,
+    "packet_size": 2048,
+    "first_dnload_utc": "2026-08-07T15:24:07.712698Z",
+    "finish_utc": "2026-08-07T15:24:08.429289Z",
+    "reset_utc": "2026-08-07T15:24:08.429672Z",
+    "upload_duration_s": 0.7165783749999999,
+    "getstatus_samples": [
+      {
+        "packet_index": 0,
+        "utc": "2026-08-07T15:24:07.714124Z",
+        "raw_hex": "003200000500",
+        "bStatus": 0,
+        "bState": 5,
+        "bwPollTimeout": 50
+      },
+      {
+        "packet_index": 274,
+        "utc": "2026-08-07T15:24:08.070226Z",
+        "raw_hex": "003200000500",
+        "bStatus": 0,
+        "bState": 5,
+        "bwPollTimeout": 50
+      },
+      {
+        "packet_index": 547,
+        "utc": "2026-08-07T15:24:08.428343Z",
+        "raw_hex": "003200000500",
+        "bStatus": 0,
+        "bState": 5,
+        "bwPollTimeout": 50
+      }
+    ]
+  },
+  "usb": {
+    "events": [
+      {
+        "t_mono": 0.0003677920000000334,
+        "utc": "2026-08-07T15:24:07.696008Z",
+        "apple_pids": [
+          "0x1227"
+        ],
+        "raw": [
+          4647
+        ]
+      },
+      {
+        "t_mono": 3.2717247919999997,
+        "utc": "2026-08-07T15:24:10.967367Z",
+        "apple_pids": [
+          "0x1281"
+        ],
+        "raw": [
+          4737
+        ]
+      }
+    ],
+    "transition_1227_to_1281_s_from_watch_start": 3.2713569999999996,
+    "empty_gap_observed": false,
+    "note": "50ms poll; no empty sample between 1227 and 1281"
+  },
+  "nonce_compare": {
+    "NONC_unchanged": true,
+    "SNON_unchanged": true
+  },
+  "stopped_after_ibss": true,
+  "no_ibec_sent": true
+}

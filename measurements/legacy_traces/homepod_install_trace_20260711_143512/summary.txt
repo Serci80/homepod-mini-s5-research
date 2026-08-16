@@ -1,0 +1,19 @@
+HomePod / Apple Device Install Trace
+====================================
+
+Ordner: /Users/<USER>/Desktop/homepod_install_trace_20260711_143512
+
+RELEVANTE LOGZEILEN
+-------------------
+
+
+USB-ZEITLEISTE
+---------------
+
+
+USB-UNTERSCHIEDE
+----------------
+
+
+NEUE PAKETE
+-----------

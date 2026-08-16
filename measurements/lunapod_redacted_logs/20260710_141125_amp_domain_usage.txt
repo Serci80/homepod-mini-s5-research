@@ -1,0 +1,18 @@
+AMDeviceCopyDictionaryValue failed for com.apple.mobile.iTunes domain for device %{public}@ (%p)
+AMDeviceCopyDictionaryValue failed for global domain for device %{public}@ (%p)
+AMDeviceCopyValue failed for kAMDDiskUsageDomain for device %{public}@ (%p)
+AMDeviceCopyValue failed to return CarrierBundleInfo
+CalculateDiskUsage
+DynamicDiskUsage
+StaticDiskUsage
+batteryInfo != __null
+batteryInfoForObjectID:
+batteryPercent != nullptr
+batteryState != nullptr
+batteryStatus = 0x%04X (batteryState = %u, batteryPercent = %u)
+com.apple.international
+com.apple.mobile.battery
+failed to fetch battery info for device %{public}@
+handlerData->deviceInfo.batteryPollingInterval != 0
+pm) power source is battery = %c
+sync> not syncing via Wi-Fi because host is running on battery power

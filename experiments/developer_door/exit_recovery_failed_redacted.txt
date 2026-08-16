@@ -1,0 +1,16 @@
+# Exit Recovery — dokumentiertes Fehlschlag-Ergebnis (redigiert)
+
+Tool: exit_recovery_once
+API: AMRecoveryModeDeviceSetAutoBoot(true) + AMRecoveryModeDeviceReboot
+USB target: PID 0x1281 (Recovery)
+
+Dokumentiertes Ergebnis (Projektstatus):
+  SetAutoBoot(true)  rc=0x00000000  ok
+  Reboot             rc=0x00000000  ok
+  Sichtbarer Zustand danach: weiterhin Recovery (kein BootedOS 0x12B0)
+
+irecovery Varianten (setenv/saveenv/reboot/go/-n):
+  ebenfalls keine Rückkehr zu BootedOS
+
+Erfolgreicher Rückweg nur über Finder Aktualisieren/Wiederherstellen
+  (RestoreOS 0x12AC → BootedOS 0x12B0) — Update/Restore-Pfad

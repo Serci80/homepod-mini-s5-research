@@ -1,0 +1,12 @@
+{
+  "result": "NO_0x12AC",
+  "hit": null,
+  "sent_only": [
+    "RestoreKernelCache",
+    "bootx"
+  ],
+  "same_irecv_session": true,
+  "bootx_b_request": 1,
+  "no_asr_or_ramrod": true,
+  "nvram_modified": false
+}

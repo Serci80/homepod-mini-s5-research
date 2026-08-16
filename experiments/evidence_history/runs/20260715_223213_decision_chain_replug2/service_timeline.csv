@@ -1,0 +1,13 @@
+label,utc,usb_pid,sink,cd_state,ncm_ifaces,ncm_ioreg,airplay_browse,airplay_resolve,airplay_flags,raop_browse,raop_resolve,raop_sf,companion_resolve,companion_port,hap_resolve,hap_port,rtsp_ok
+replug2_01,2026-07-15T20:32:13Z,0x12B0,500,none,0,1,0,0,,0,0,,0,,0,,0
+replug2_02,2026-07-15T20:32:53Z,0x12B0,500,none,0,1,0,0,,0,0,,0,,0,,0
+replug2_03,2026-07-15T20:33:33Z,0x12B0,500,none,0,1,0,0,,0,0,,0,,0,,0
+replug2_04,2026-07-15T20:34:13Z,0x12B0,500,none,0,1,0,0,,0,0,,0,,0,,0
+replug2_05,2026-07-15T20:34:53Z,0x12B0,500,none,0,1,0,0,,0,0,,0,,0,,0
+replug2_06,2026-07-15T20:35:33Z,0x12B0,500,none,0,1,0,0,,0,0,,0,,0,,0
+replug2_07,2026-07-15T20:36:13Z,0x12B0,500,none,0,1,0,0,,0,0,,0,,0,,0
+replug2_08,2026-07-15T20:36:53Z,0x12B0,500,none,0,1,0,0,,0,0,,0,,0,,0
+replug2_09,2026-07-15T20:37:33Z,0x12B0,500,none,0,1,0,0,,0,0,,0,,0,,0
+replug2_10,2026-07-15T20:38:13Z,0x12B0,500,none,0,1,0,0,,0,0,,0,,0,,0
+replug2_11,2026-07-15T20:38:53Z,0x12B0,500,none,0,1,0,0,,0,0,,0,,0,,0
+replug2_12,2026-07-15T20:39:33Z,0x12B0,500,none,0,1,0,0,,0,0,,0,,0,,0

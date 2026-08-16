@@ -1,0 +1,10 @@
+en12=present status=active
+en13=present status=active
+usb_idProduct=0x12B0 BootedOS
+coredevice=connected (no DDI)
+tcpdump=/usr/sbin/tcpdump present
+bpf_permission=denied without root
+sudo_interactive=unavailable in agent
+CAPTURE_VALID=no
+ABORT_REASON=cannot open /dev/bpf for en12/en13
+DO_NOT_TREAT_AS_NEGATIVE_FINDING=yes

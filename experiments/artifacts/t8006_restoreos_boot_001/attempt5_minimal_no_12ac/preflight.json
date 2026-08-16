@@ -1,0 +1,25 @@
+{
+  "utc": "2026-08-07T16:17:52.624847Z",
+  "attempt": 5,
+  "strategy": "minimal_chain_long_ramdisk_timeout",
+  "device_info": {
+    "SDOM": "01",
+    "CPID": "8006",
+    "CPRV": "11",
+    "CPFM": "03",
+    "SCEP": "01",
+    "BDID": "22",
+    "ECID": "<REDACTED_DEVICE_ID>",
+    "IBFL": "3D",
+    "SRNM": "<REDACTED_DEVICE_ID>"
+  },
+  "ap_nonce": "<REDACTED_NONCE>",
+  "sep_nonce": "<REDACTED_NONCE>",
+  "usb_apple": [
+    {
+      "idProduct": 4737,
+      "idProduct_hex": "0x1281"
+    }
+  ],
+  "build-version": "iBoot-13822.120.5"
+}

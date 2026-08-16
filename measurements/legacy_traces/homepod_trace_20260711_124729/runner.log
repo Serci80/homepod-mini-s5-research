@@ -1,0 +1,31 @@
+[2026-07-11T12:47:29Z] Preflight: Systembefehle prüfen…
+[2026-07-11T12:47:31Z] Preflight OK: /usr/bin/log und Unified Logger erreichbar.
+[2026-07-11T12:47:32Z] Snapshot (before) → /Users/<USER>/Desktop/homepod_trace_20260711_124729/before
+[2026-07-11T12:47:32Z] Starte Hintergrund-Monitore…
+[2026-07-11T12:47:32Z]   log stream (filtered) pid=53645
+[2026-07-11T12:47:32Z]   log stream (raw) pid=53650
+[2026-07-11T12:47:32Z]   usb poll pid=53655
+[2026-07-11T12:47:32Z]   ps poll pid=53663
+[2026-07-11T12:47:32Z]   ioreg poll pid=53673
+[2026-07-11T12:47:35Z] Prüfe, ob Hintergrundprozesse noch laufen…
+[2026-07-11T12:47:35Z]   OK:  pid=53645
+[2026-07-11T12:47:35Z]   OK:  pid=53650
+[2026-07-11T12:47:35Z]   OK:  pid=53655
+[2026-07-11T12:47:35Z]   OK:  pid=53663
+[2026-07-11T12:47:35Z]   OK:  pid=53673
+[2026-07-11T12:47:35Z] Alle Monitor-Prozesse laufen.
+[2026-07-11T12:47:35Z] Prüfe, ob Hintergrundprozesse noch laufen…
+[2026-07-11T12:47:35Z]   OK:  pid=53645
+[2026-07-11T12:47:35Z]   OK:  pid=53650
+[2026-07-11T12:47:35Z]   OK:  pid=53655
+[2026-07-11T12:47:35Z]   OK:  pid=53663
+[2026-07-11T12:47:35Z]   OK:  pid=53673
+[2026-07-11T12:47:35Z] Alle Monitor-Prozesse laufen.
+[2026-07-11T12:47:35Z] Health-checker pid=53826
+[2026-07-11T12:47:35Z] Warte auf STOP-Datei: /Users/<USER>/Desktop/homepod_trace_20260711_124729/STOP
+[2026-07-11T12:49:00Z] STOP-Datei erkannt — beende Überwachung.
+[2026-07-11T12:49:00Z] Stoppe Hintergrund-Monitore…
+[2026-07-11T12:49:01Z] Monitore gestoppt.
+[2026-07-11T12:49:01Z] Snapshot (after) → /Users/<USER>/Desktop/homepod_trace_20260711_124729/after
+[2026-07-11T12:49:02Z] Erzeuge summary.txt…
+[2026-07-11T12:49:02Z] summary.txt geschrieben: /Users/<USER>/Desktop/homepod_trace_20260711_124729/summary.txt

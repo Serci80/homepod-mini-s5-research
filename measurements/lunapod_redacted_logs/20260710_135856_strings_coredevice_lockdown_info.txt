@@ -1,0 +1,17 @@
+%{public}s, Unable to get ProductType from MG. Unable to derive DeviceType.
+%{public}s: Found UTType: %s for deviceProductType: %s
+%{public}s: No deviceProductType provided
+%{public}s: Received platform: %s, deviceProductType: %s
+%{public}s: unable to get DeviceType from productType: %{public}s
+DeviceSupportsLockdown
+HumanReadableProductVersionString
+LoadExtendedDeviceInfoAction
+LoadExtendedInfoProgress
+ProductVersionExtra
+ThinningProductType
+com.apple.amfi.lockdown
+com.apple.coredevice.action.loadextendeddeviceinfo
+com.apple.coredevice.feature.getdeviceinfo
+fillFieldsDerivedFrom(platform:deviceProductType:)
+productType
+thinningProductType

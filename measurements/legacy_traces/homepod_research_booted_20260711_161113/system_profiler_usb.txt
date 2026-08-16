@@ -1,0 +1,4 @@
+# USB-Geräte über system_profiler
+# Zeitpunkt: Sa. 11 Juli 2026 16:11:13 CEST
+# Befehl: system_profiler SPUSBDataType
+

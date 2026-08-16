@@ -1,0 +1,2 @@
+loaded /System/Library/PrivateFrameworks/MobileDevice.framework/MobileDevice
+MobileDevice present; skipping live AMDevice calls without approval

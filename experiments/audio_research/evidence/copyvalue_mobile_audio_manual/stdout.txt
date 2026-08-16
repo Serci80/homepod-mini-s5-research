@@ -1,0 +1,60 @@
+SWEEP_START	lockdown_domain_sweep
+RUN_ID	audio_domain_once
+PASS	1
+OUTDIR	/Users/<USER>/Desktop/HomePod_Audio_Research_Working/evidence/copyvalue_mobile_audio_manual
+DOMAINS_FILE	/Users/<USER>/Desktop/HomePod_Audio_Research_Working/evidence/copyvalue_mobile_audio_manual/domains_one.txt
+DOMAIN_COUNT	1
+TARGET_PRODUCT_TYPE	AudioAccessory5,1
+PAIRING_REQUIRED	yes
+DDI_REQUIRED	no
+DEVELOPER_MODE_REQUIRED	no_for_lockdown_getvalue
+AMDeviceIsPaired	1
+DOMAIN	domain=(global)	status=OK	keys=46	response_size=46	pass=1	requery=single	plist_saved=yes	api=AMDeviceCopyValue	err_code=0	detail=-
+KEY	domain=(global)	key=TrustedHostAttached	type=CFBoolean	size=1
+KEY	domain=(global)	key=CPUArchitecture	type=CFString	size=6
+KEY	domain=(global)	key=ProductionSOC	type=CFBoolean	size=1
+KEY	domain=(global)	key=BasebandStatus	type=CFString	size=20
+KEY	domain=(global)	key=ProductVersion	type=CFString	size=4
+KEY	domain=(global)	key=PairRecordProtectionClass	type=CFNumber	size=1
+KEY	domain=(global)	key=SoftwareBehavior	type=CFData	size=16
+KEY	domain=(global)	key=ProtocolVersion	type=CFString	size=1
+KEY	domain=(global)	key=HumanReadableProductVersionString	type=CFString	size=4
+KEY	domain=(global)	key=UniqueChipID	type=CFNumber	size=1
+KEY	domain=(global)	key=FirmwareVersion	type=CFString	size=17
+KEY	domain=(global)	key=DeviceClass	type=CFString	size=14
+KEY	domain=(global)	key=ProductName	type=CFString	size=10
+KEY	domain=(global)	key=SerialNumber	type=CFString	size=12
+KEY	domain=(global)	key=TimeZoneOffsetFromUTC	type=CFNumber	size=1
+KEY	domain=(global)	key=TimeIntervalSince1970	type=CFNumber	size=1
+KEY	domain=(global)	key=ChipID	type=CFNumber	size=1
+KEY	domain=(global)	key=EthernetAddress	type=CFString	size=17
+KEY	domain=(global)	key=NonVolatileRAM	type=CFDictionary	size=11
+KEY	domain=(global)	key=BoardId	type=CFNumber	size=1
+KEY	domain=(global)	key=DieID	type=CFNumber	size=1
+KEY	domain=(global)	key=HostAttached	type=CFBoolean	size=1
+KEY	domain=(global)	key=HardwarePlatform	type=CFString	size=5
+KEY	domain=(global)	key=TimeZone	type=CFString	size=13
+KEY	domain=(global)	key=DeviceColor	type=CFString	size=1
+KEY	domain=(global)	key=SoftwareBundleVersion	type=CFString	size=0
+KEY	domain=(global)	key=UntrustedHostBUID	type=CFString	size=36
+KEY	domain=(global)	key=TelephonyCapability	type=CFBoolean	size=1
+KEY	domain=(global)	key=PasswordProtected	type=CFBoolean	size=1
+KEY	domain=(global)	key=UniqueDeviceID	type=CFString	size=25
+KEY	domain=(global)	key=Uses24HourClock	type=CFBoolean	size=1
+KEY	domain=(global)	key=MLBSerialNumber	type=CFString	size=17
+KEY	domain=(global)	key=WiFiAddress	type=CFString	size=17
+KEY	domain=(global)	key=RegionInfo	type=CFString	size=3
+KEY	domain=(global)	key=BootSessionID	type=CFString	size=36
+KEY	domain=(global)	key=BluetoothAddress	type=CFString	size=17
+KEY	domain=(global)	key=ModelNumber	type=CFString	size=5
+KEY	domain=(global)	key=ActivationState	type=CFString	size=9
+KEY	domain=(global)	key=PartitionType	type=CFString	size=21
+KEY	domain=(global)	key=BrickState	type=CFBoolean	size=1
+KEY	domain=(global)	key=SupportedDeviceFamilies	type=CFArray	size=1
+KEY	domain=(global)	key=DeviceName	type=CFString	size=14
+KEY	domain=(global)	key=BuildVersion	type=CFString	size=6
+KEY	domain=(global)	key=UseRaptorCerts	type=CFBoolean	size=1
+KEY	domain=(global)	key=HardwareModel	type=CFString	size=6
+KEY	domain=(global)	key=ProductType	type=CFString	size=17
+DOMAIN	domain=com.apple.mobile.audio	status=OK	keys=0	response_size=0	pass=1	requery_stable=yes	plist_saved=yes	api=AMDeviceCopyValue	err_code=0	detail=-
+SWEEP_END	rc=0

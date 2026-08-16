@@ -1,0 +1,13 @@
+[
+  {
+    "utc": "2026-08-07T16:08:51.292978Z",
+    "event": "COMMAND_USBError_suppressed",
+    "cmd": "getenv radio-error",
+    "error": "[Errno 32] Pipe error"
+  },
+  {
+    "utc": "2026-08-07T16:08:51.293369Z",
+    "event": "enter_restore_exc",
+    "error": "invalid literal for int() with base 10: b'RELEASE\\x00'"
+  }
+]

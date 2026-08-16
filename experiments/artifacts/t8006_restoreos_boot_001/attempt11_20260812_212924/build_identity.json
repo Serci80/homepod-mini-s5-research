@@ -1,0 +1,14 @@
+{
+  "ProductBuildVersion": "23L773",
+  "RestoreBehavior": "Erase",
+  "IsLoadedByiBoot": [
+    "ACIBT",
+    "ACIWIFI",
+    "ANE",
+    "AOP",
+    "GFX",
+    "RestoreRTP",
+    "RestoreTrustCache",
+    "SIO"
+  ]
+}

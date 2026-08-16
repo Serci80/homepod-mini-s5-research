@@ -1,0 +1,114 @@
+%s: An IXRemoteInstallConfiguration object must be passed to this function
+%s: installableType must be kIXRemoteInstallableTypeEmbedded when targeting an embedded device
+%s::%s: Returning empty sharing digest dictionary -- Rose-SE pairing not supported for this device.
+%s::%s: Rose-SE pairing is supported for this device
+%s::%s: boardID is not 2 bytes in length. Assuming Rose-SE pairing is not supported.
+%s::%s: chipID is not 2 bytes in length. Assuming Rose-SE pairing is not supported.
+%s::%s: file data must be valid or firmware data must be provided
+%s::%s: forcing pairing with build ID: %u
+%s::%s: performing Rose pairing operation -- sharing digest dictionary
+AMAuthInstallSupportGetValueForKeyPathInDict
+AMDeviceCopyValueWithError returned wrong type: %@ (%lu)
+AMDeviceCopyValueWithError: 0x%08x
+AMDeviceStartSession
+AMDeviceStartSession err %d
+AMDeviceStartSession error: 0x%08x (%d)
+AMDeviceStartSession failed
+AMDeviceStartSession failed: 0x%08x
+AMDeviceStartSession failed: 0x%08x (%d)
+AMDeviceStartSession failed: 0x%08x (%s)
+AMDeviceStartSession() failed: 0x%x
+AMSupportGetValueForKeyPathInDict
+An IXRemoteInstallConfiguration object must be passed to this function
+An app clip must have exactly one item in the "com.apple.developer.parent-application-identifiers" entitlement's array value, and that item must be equal to the parent app's "application-identifier" entitlement's value.
+Archive says central directory starts on disk disk number %d; must be 0
+Archive says it's disk number %hd; must be 0
+CFDictionaryGetValue
+CFNumberGetValue failed for %@
+CFNumberGetValue(bbChipIDNum) returned FALSE
+Central directory index %llu is out of range, must be between 0 and %llu
+Client tried to subscribe for device notifications, but disabled both RemoteXPC and usbmuxd.
+Connecting over RemoteXPC is not supported for this connection type.
+Could not create data while storing pairing record for %@: %@.
+Could not create pairing material.
+Could not create plist from data while loading pairing record for %@: %@.
+Could not load pairing record %@
+Could not open pairing record for identifier '%@'.
+Could not retrieve host cert from pairing record.
+Could not retrieve host private key from pairing record.
+Could not store pairing record at '%@'.
+Could not store pairing record for %@.
+Could not store pairing record for '%@'.
+DataOnlyOverlayRootsToInstall must be an array
+Failed to cancel previous pairing attempt: %@
+Failed to create pairing data.
+Failed to create pairing manager.
+Failed to create pairing session.
+Failed to create session after pairing: %d (%s)
+Failed to delete host pairing record: %s
+Failed to delete pairing record for %@: %d (%s)
+Failed to load legacy pairing record for device: %s
+Failed to remove SRP pairing record: %@
+Failed to remove escrow bag from pairing record %@
+Failed to subscribe for RemoteXPC notifications: 0x%08x (%s)
+Firmware override must be specified if build identity dictionary is empty
+Found plist at %s greater than 1 GB in size; something must be wrong.
+GetValue
+GetValueCU
+GetValueFromRegistry
+GetValueGizmoUDIDKey
+GetValueKeyKey
+Ignoring device that doesn't support MobileDevice-over-RemoteXPC
+Invalid Input to CPXCopyValueFromPairedDevice, device: %@, pairedUDID: %@, key: %@
+Invalid device or pairing session.
+Missing pairing ID for gizmo app install.
+MobileDeviceRemoteXPCEnabled
+No system BUID in pairing record '%@'. Upgrading.
+NotificationOptionEnableRemoteXPC
+Pairing over RemoteXPC is only supported for devices discovered via MobileDevice.
+RSD-backed device is not connected over RSD, so it is no longer valid.
+RemotePairing unsupported; cannot delete RP pairing records for UDID '%@'
+RemoteXPC interface explicitly %s by client.
+RemoteXPC unsupported on host and usbmuxd is disabled. Can't subscribe for device notifications.
+RemoteXPCEnabled
+StartSession
+Starting a session over RemoteXPC is not supported for this device.
+Stockholm pairing failure
+Submit status must be a success
+System BUID in pairing record '%@' is out of date?. Overwriting.
+System BUID in pairing record '%@' not a string. Overwriting.
+The service is not connected
+Third Party Client: CFNumberGetValue((CFNumberRef)bmuIDNumberRef, kCFNumberSInt32Type, &bmuid)
+Third Party Client: CFNumberGetValue((CFNumberRef)tmp, kCFNumberSInt64Type, &chemistryID_sint64)
+This API does not support wireless pairing.
+This WatchKit app must be deleted before it can be replaced with an app that contains a WatchKit extension.
+This app contains a WatchKit app with one or more Siri Intents app extensions that declare IntentsSupported that are not declared in any of the companion app's Siri Intents app extensions. WatchKit Siri Intents extensions' IntentsSupported values must be a subset of the companion app's Siri Intents extensions' IntentsSupported values.
+This app or an app that it contains declares multiple Siri Intents app extensions that declare one or more of the same values in the IntentsSupported array in the NSExtensionAttributes dictionary in the NSExtension dictionary in their Info.plist. IntentsSupported must be distinct among a given Siri Intents extension type within an app.
+This app or an app that it contains has a Siri Intents app extension that does not correctly define the IntentsRestrictedWhileLocked key in the NSExtensionAttributes dictionary in the NSExtension dictionary in its Info.plist. The key's value must be an array of strings.
+This application or a bundle it contains has the same bundle identifier as this application or another bundle that it contains. Bundle identifiers must be unique.
+Unexpected pairing outcome from RemotePairing: %d
+Unexpected pairing outcome from RemotePairing: %lu
+Unpairing over RemoteXPC is only supported for devices discovered via MobileDevice.
+Waiting for pairing to cancel.
+Waiting for pairing to complete.
+Z64: Archive says central directory starts on disk disk number %d; must be 0
+Z64: Archive says it's disk number %d; must be 0
+amdErr = AMDeviceStartSession(tmpDevice) == 0 
+certRef must be non-null
+chain_blob must be non NULL and chain_blob_length must be non 0
+com.apple.mobile.lockdown.remote.trusted
+com.apple.mobile.lockdown.remote.untrusted
+com.apple.mobiledevice.remotepairing.%@
+com.apple.mobiledevice.remotepairing.discovery
+com.apple.mobiledevice.remotepairing.nextDeviceID
+com.apple.mobiledevice.remotepairing.proxiedwatches
+com.apple.remotepairing.pairing
+device info must be provided to query nonce
+installableType must be kIXRemoteInstallableTypeEmbedded when targeting an embedded device
+outCert must be non-null
+outDataRef must be non-null
+profileservicedefaulthimselfdetailscontentsupportstartedmessagesuccessfashion<title>countryaccountcreatedstoriesresultsrunningprocesswritingobjectsvisiblewelcomearticleunknownnetworkcompanydynamicbrowserprivacyproblemServicerespectdisplayrequestreservewebsitehistoryfriendsoptionsworkingversionmillionchannelwindow.addressvisitedweathercorrectproductedirectforwardyou canremovedsubjectcontrolarchivecurrentreadinglibrarylimitedmanagerfurthersummarymachineminutesprivatecontextprogramsocietynumberswrittenenabledtriggersourcesloadingelementpartnerfinallyperfectmeaningsystemskeepingculture&quot;,journalprojectsurfaces&quot;expiresreviewsbalanceEnglishContentthroughPlease opinioncontactaverageprimaryvillageSpanishgallerydeclinemeetingmissionpopularqualitymeasuregeneralspeciessessionsectionwriterscounterinitialreportsfiguresmembersholdingdisputeearlierexpressdigitalpictureAnothermarriedtrafficleadingchangedcentralvictoryimages/reasonsstudiesfeaturelistingmust beschoolsVersionusuallyepisodeplayinggrowingobviousoverlaypresentactions</ul>
+result must be non-null
+serverTrust must be non-null
+trustedRootArray must be non NULL and have at least one element
+trustedRootArray must be non-null

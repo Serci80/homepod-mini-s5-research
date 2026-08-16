@@ -1,0 +1,8 @@
+{
+  "display_name": "HomePod mini",
+  "udid": "<REDACTED_UDID>",
+  "coredevice_uuid": "<REDACTED_COREDEVICE_UUID>",
+  "product_type": "AudioAccessory5,1",
+  "hardware_model": "B520AP",
+  "notes": "Kopie nach config/homepod_local.json und echte Werte eintragen"
+}

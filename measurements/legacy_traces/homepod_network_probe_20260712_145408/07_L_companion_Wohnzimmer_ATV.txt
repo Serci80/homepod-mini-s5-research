@@ -1,0 +1,5 @@
+Lookup Wohnzimmer._companion-link._tcp.local.
+DATE: ---Sun 12 Jul 2026---
+14:58:37.630  ...STARTING...
+14:58:37.631  Wohnzimmer._companion-link._tcp.local. can be reached at Wohnzimmer.local.:49156 (interface 11)
+ rpMac=2 rpHN=d2cda0e74406 rpFl=0x36782 rpHA=1b7473e9082a rpMd=AppleTV14,1 rpVr=715.2 rpAD=c905c845c667 rpHI=58685fb9a0fa rpBA=<MAC_ADDRESS> rpMRtID=<UUID>

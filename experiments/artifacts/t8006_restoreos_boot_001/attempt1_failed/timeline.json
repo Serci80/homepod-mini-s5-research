@@ -1,0 +1,416 @@
+[
+  {
+    "utc": "2026-08-07T15:56:37.419377Z",
+    "event": "preflight",
+    "pre": {
+      "utc": "2026-08-07T15:56:37.401061Z",
+      "mode": "Mode.RECOVERY_MODE_2",
+      "mode_name": "RECOVERY_MODE_2",
+      "assumed_stage": "iBEC",
+      "evidence": "prior T8006_IBEC_HANDOFF_001 + getenv build-version",
+      "device_info": {
+        "SDOM": "01",
+        "CPID": "8006",
+        "CPRV": "11",
+        "CPFM": "03",
+        "SCEP": "01",
+        "BDID": "22",
+        "ECID": "<REDACTED_DEVICE_ID>",
+        "IBFL": "3C",
+        "SRNM": "<REDACTED_DEVICE_ID>"
+      },
+      "ap_nonce": "<REDACTED_NONCE>",
+      "sep_nonce": "<REDACTED_NONCE>",
+      "hardware_model": "b520ap",
+      "usb_apple": [
+        {
+          "bus": 0,
+          "address": 1,
+          "idProduct": 4737,
+          "idProduct_hex": "0x1281"
+        }
+      ],
+      "getenv": {
+        "build-version": "iBoot-13822.120.5",
+        "build-style": "RELEASE",
+        "ramdisk-size": "0x10000000",
+        "loadaddr": "0x801000000",
+        "boot-device": "nvme_nand0",
+        "boot-path": "/System/Library/Caches/com.apple.kernelcaches/kernelcache",
+        "secure-boot": "0x1",
+        "auto-boot": "true"
+      }
+    }
+  },
+  {
+    "utc": "2026-08-07T15:56:37.427174Z",
+    "event": "build_identity"
+  },
+  {
+    "utc": "2026-08-07T15:56:38.341541Z",
+    "event": "tss",
+    "tss": {
+      "tss_requested": true,
+      "nonce_used_ap": "<REDACTED_NONCE>",
+      "nonce_used_sep": "<REDACTED_NONCE>",
+      "duration_s": 0.913210125,
+      "ApImg4Ticket_len": 6511
+    }
+  },
+  {
+    "utc": "2026-08-07T15:56:38.347581Z",
+    "event": "set_autoboot",
+    "enable": false
+  },
+  {
+    "utc": "2026-08-07T15:56:38.347893Z",
+    "event": "usb_watch_start",
+    "pids": [
+      {
+        "bus": 0,
+        "address": 1,
+        "idProduct": 4737,
+        "idProduct_hex": "0x1281"
+      }
+    ]
+  },
+  {
+    "utc": "2026-08-07T15:56:38.379025Z",
+    "mono": 1.212475166,
+    "event": "RECOVERY_UPLOAD_INIT_0x41",
+    "label": "ACIBT"
+  },
+  {
+    "utc": "2026-08-07T15:56:38.388686Z",
+    "event": "BULK_OUT_first",
+    "label": "ACIBT",
+    "ep": 4,
+    "len": 32768
+  },
+  {
+    "utc": "2026-08-07T15:56:38.446291Z",
+    "event": "UPLOAD_END",
+    "label": "ACIBT",
+    "duration_s": 0.057547000000000015,
+    "payload_len": 2071315
+  },
+  {
+    "utc": "2026-08-07T15:56:38.446323Z",
+    "event": "COMMAND",
+    "cmd": "firmware",
+    "b_request": 0
+  },
+  {
+    "utc": "2026-08-07T15:56:38.520085Z",
+    "mono": 1.353629333,
+    "event": "RECOVERY_UPLOAD_INIT_0x41",
+    "label": "ACIWIFI"
+  },
+  {
+    "utc": "2026-08-07T15:56:38.520273Z",
+    "event": "BULK_OUT_first",
+    "label": "ACIWIFI",
+    "ep": 4,
+    "len": 32768
+  },
+  {
+    "utc": "2026-08-07T15:56:38.589462Z",
+    "event": "UPLOAD_END",
+    "label": "ACIWIFI",
+    "duration_s": 0.06920170800000003,
+    "payload_len": 2465475
+  },
+  {
+    "utc": "2026-08-07T15:56:38.589489Z",
+    "event": "COMMAND",
+    "cmd": "firmware",
+    "b_request": 0
+  },
+  {
+    "utc": "2026-08-07T15:56:38.671327Z",
+    "mono": 1.504839666,
+    "event": "RECOVERY_UPLOAD_INIT_0x41",
+    "label": "ANE"
+  },
+  {
+    "utc": "2026-08-07T15:56:38.671502Z",
+    "event": "BULK_OUT_first",
+    "label": "ANE",
+    "ep": 4,
+    "len": 32768
+  },
+  {
+    "utc": "2026-08-07T15:56:38.720674Z",
+    "event": "UPLOAD_END",
+    "label": "ANE",
+    "duration_s": 0.04919037500000001,
+    "payload_len": 1759639
+  },
+  {
+    "utc": "2026-08-07T15:56:38.720708Z",
+    "event": "COMMAND",
+    "cmd": "firmware",
+    "b_request": 0
+  },
+  {
+    "utc": "2026-08-07T15:56:38.787546Z",
+    "mono": 1.621099166,
+    "event": "RECOVERY_UPLOAD_INIT_0x41",
+    "label": "AOP"
+  },
+  {
+    "utc": "2026-08-07T15:56:38.787702Z",
+    "event": "BULK_OUT_first",
+    "label": "AOP",
+    "ep": 4,
+    "len": 32768
+  },
+  {
+    "utc": "2026-08-07T15:56:38.818217Z",
+    "event": "UPLOAD_END",
+    "label": "AOP",
+    "duration_s": 0.03053704199999996,
+    "payload_len": 1079703
+  },
+  {
+    "utc": "2026-08-07T15:56:38.818253Z",
+    "event": "COMMAND",
+    "cmd": "firmware",
+    "b_request": 0
+  },
+  {
+    "utc": "2026-08-07T15:56:38.869830Z",
+    "mono": 1.703376458,
+    "event": "RECOVERY_UPLOAD_INIT_0x41",
+    "label": "GFX"
+  },
+  {
+    "utc": "2026-08-07T15:56:38.869998Z",
+    "event": "BULK_OUT_first",
+    "label": "GFX",
+    "ep": 4,
+    "len": 32768
+  },
+  {
+    "utc": "2026-08-07T15:56:38.902452Z",
+    "event": "UPLOAD_END",
+    "label": "GFX",
+    "duration_s": 0.032483417000000125,
+    "payload_len": 1158799
+  },
+  {
+    "utc": "2026-08-07T15:56:38.902495Z",
+    "event": "COMMAND",
+    "cmd": "firmware",
+    "b_request": 0
+  },
+  {
+    "utc": "2026-08-07T15:56:38.955748Z",
+    "mono": 1.789281541,
+    "event": "RECOVERY_UPLOAD_INIT_0x41",
+    "label": "RestoreRTP"
+  },
+  {
+    "utc": "2026-08-07T15:56:38.955895Z",
+    "event": "BULK_OUT_first",
+    "label": "RestoreRTP",
+    "ep": 4,
+    "len": 32768
+  },
+  {
+    "utc": "2026-08-07T15:56:38.981316Z",
+    "event": "UPLOAD_END",
+    "label": "RestoreRTP",
+    "duration_s": 0.02543029200000002,
+    "payload_len": 901357
+  },
+  {
+    "utc": "2026-08-07T15:56:38.981339Z",
+    "event": "COMMAND",
+    "cmd": "firmware",
+    "b_request": 0
+  },
+  {
+    "utc": "2026-08-07T15:56:39.026148Z",
+    "mono": 1.859735791,
+    "event": "RECOVERY_UPLOAD_INIT_0x41",
+    "label": "RestoreTrustCache"
+  },
+  {
+    "utc": "2026-08-07T15:56:39.026283Z",
+    "event": "BULK_OUT_first",
+    "label": "RestoreTrustCache",
+    "ep": 4,
+    "len": 13084
+  },
+  {
+    "utc": "2026-08-07T15:56:39.026768Z",
+    "event": "UPLOAD_END",
+    "label": "RestoreTrustCache",
+    "duration_s": 0.0004850410000001304,
+    "payload_len": 13084
+  },
+  {
+    "utc": "2026-08-07T15:56:39.026779Z",
+    "event": "COMMAND",
+    "cmd": "firmware",
+    "b_request": 0
+  },
+  {
+    "utc": "2026-08-07T15:56:39.055754Z",
+    "mono": 1.889283875,
+    "event": "RECOVERY_UPLOAD_INIT_0x41",
+    "label": "SIO"
+  },
+  {
+    "utc": "2026-08-07T15:56:39.055880Z",
+    "event": "BULK_OUT_first",
+    "label": "SIO",
+    "ep": 4,
+    "len": 32768
+  },
+  {
+    "utc": "2026-08-07T15:56:39.088158Z",
+    "event": "UPLOAD_END",
+    "label": "SIO",
+    "duration_s": 0.032294167000000096,
+    "payload_len": 1159371
+  },
+  {
+    "utc": "2026-08-07T15:56:39.088186Z",
+    "event": "COMMAND",
+    "cmd": "firmware",
+    "b_request": 0
+  },
+  {
+    "utc": "2026-08-07T15:56:39.376131Z",
+    "mono": 2.20970925,
+    "event": "RECOVERY_UPLOAD_INIT_0x41",
+    "label": "RestoreRamDisk"
+  },
+  {
+    "utc": "2026-08-07T15:56:39.376251Z",
+    "event": "BULK_OUT_first",
+    "label": "RestoreRamDisk",
+    "ep": 4,
+    "len": 32768
+  },
+  {
+    "utc": "2026-08-07T15:56:42.878907Z",
+    "event": "UPLOAD_END",
+    "label": "RestoreRamDisk",
+    "duration_s": 3.5026861659999997,
+    "payload_len": 121641370
+  },
+  {
+    "utc": "2026-08-07T15:56:42.878955Z",
+    "event": "COMMAND",
+    "cmd": "ramdisk",
+    "b_request": 0
+  },
+  {
+    "utc": "2026-08-07T15:56:47.215438Z",
+    "event": "ramdisk_settle_2s"
+  },
+  {
+    "utc": "2026-08-07T15:56:47.232817Z",
+    "mono": 10.06625075,
+    "event": "RECOVERY_UPLOAD_INIT_0x41",
+    "label": "RestoreDeviceTree"
+  },
+  {
+    "utc": "2026-08-07T15:56:47.233048Z",
+    "event": "BULK_OUT_first",
+    "label": "RestoreDeviceTree",
+    "ep": 4,
+    "len": 28406
+  },
+  {
+    "utc": "2026-08-07T15:56:47.234106Z",
+    "event": "UPLOAD_END",
+    "label": "RestoreDeviceTree",
+    "duration_s": 0.0010584579999992627,
+    "payload_len": 28406
+  },
+  {
+    "utc": "2026-08-07T15:56:47.234122Z",
+    "event": "COMMAND",
+    "cmd": "devicetree",
+    "b_request": 0
+  },
+  {
+    "utc": "2026-08-07T15:56:47.244151Z",
+    "event": "COMMAND_exc",
+    "cmd": "devicetree",
+    "error": "[Errno 32] Pipe error"
+  },
+  {
+    "utc": "2026-08-07T15:56:47.264679Z",
+    "mono": 10.0980885,
+    "event": "RECOVERY_UPLOAD_INIT_0x41",
+    "label": "RestoreSEP"
+  },
+  {
+    "utc": "2026-08-07T15:56:47.264841Z",
+    "event": "BULK_OUT_first",
+    "label": "RestoreSEP",
+    "ep": 4,
+    "len": 32768
+  },
+  {
+    "utc": "2026-08-07T15:56:47.359364Z",
+    "event": "UPLOAD_END",
+    "label": "RestoreSEP",
+    "duration_s": 0.09454716699999999,
+    "payload_len": 3398272
+  },
+  {
+    "utc": "2026-08-07T15:56:47.359403Z",
+    "event": "COMMAND",
+    "cmd": "rsepfirmware",
+    "b_request": 0
+  },
+  {
+    "utc": "2026-08-07T15:56:47.554745Z",
+    "mono": 10.388267166,
+    "event": "RECOVERY_UPLOAD_INIT_0x41",
+    "label": "RestoreKernelCache"
+  },
+  {
+    "utc": "2026-08-07T15:56:47.554912Z",
+    "event": "BULK_OUT_first",
+    "label": "RestoreKernelCache",
+    "ep": 4,
+    "len": 32768
+  },
+  {
+    "utc": "2026-08-07T15:56:48.034462Z",
+    "event": "UPLOAD_END",
+    "label": "RestoreKernelCache",
+    "duration_s": 0.47957520900000006,
+    "payload_len": 16970452
+  },
+  {
+    "utc": "2026-08-07T15:56:48.034703Z",
+    "event": "CTRL_0x21_1_exc",
+    "error": "[Errno 32] Pipe error"
+  },
+  {
+    "utc": "2026-08-07T15:56:48.034735Z",
+    "event": "COMMAND",
+    "cmd": "setenv boot-args rd=md0 nand-enable-reformat=1 -progress",
+    "b_request": 0
+  },
+  {
+    "utc": "2026-08-07T15:56:48.037097Z",
+    "mono": 10.870893166,
+    "event": "BOOTX",
+    "b_request": 1
+  },
+  {
+    "utc": "2026-08-07T15:56:48.037147Z",
+    "event": "COMMAND",
+    "cmd": "bootx",
+    "b_request": 1
+  }
+]

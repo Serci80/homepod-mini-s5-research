@@ -1,0 +1,27 @@
+_CFEqual
+_CFPlugInAddInstanceForFactory
+_CFPlugInRemoveInstanceForFactory
+_CFRelease
+_CFRetain
+_CFUUIDCreateFromUUIDBytes
+_CFUUIDGetConstantUUIDWithBytes
+_IOConnectCallScalarMethod
+_IOConnectCallStructMethod
+_IOObjectConformsTo
+_IOServiceClose
+_IOServiceOpen
+__Unwind_Resume
+std::terminate()
+vtable for __cxxabiv1::__class_type_info
+operator delete(void*, std::__type_descriptor_t)
+operator new(unsigned long, std::__type_descriptor_t)
+___chkstk_darwin
+___cxa_begin_catch
+___gxx_personality_v0
+___stack_chk_fail
+___stack_chk_guard
+_kCFAllocatorSystemDefault
+_mach_task_self_
+_memmove
+_vm_allocate
+_vm_deallocate

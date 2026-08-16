@@ -1,0 +1,16 @@
+DeviceSupportsLockdown
+Lockdown pairing upgrade only supported on unauthenticated connection.
+Lockdown pairing upgrade only supported on wired connection.
+Lockdown pairing upgrade unsupported.
+PairingViaLockdownPreference
+associatedLockdownHostBUIDKey
+com.apple.dt.remotepairingdeviced.lockdown
+createNewPairingsThroughLockdown
+getValueWithDomain:key:
+hostPairingViaLockdownPreference
+hostProactivelyUpgradeLockdownPairingRecords
+hostUseIndirectLockdownConnections
+hostUseLockdownForPairSetup
+upgradeAutomationLockdownPairing
+upgradeLockdownPairingInProgress
+upgradeNonAutomationLockdownPairing

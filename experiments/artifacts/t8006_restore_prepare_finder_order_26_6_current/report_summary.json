@@ -1,0 +1,121 @@
+{
+  "prepare_only": true,
+  "usb_send_performed": false,
+  "ecid": "<REDACTED_DEVICE_ID>",
+  "nonc": "<REDACTED_NONCE>",
+  "snon": "<REDACTED_NONCE>",
+  "identity": {
+    "ProductVersion": "26.6",
+    "ProductBuildVersion": "23L773",
+    "DeviceClass": "b520ap",
+    "RestoreBehavior": "Erase",
+    "Variant": "Customer Erase Install (IPSW)"
+  },
+  "ticket_len": 6511,
+  "ticket_sha256": "f9bc5d315c8c71e69238650e44276bb4f4297abae4bc03e07480e4503fedaefd",
+  "finder_order": [
+    "ACIWIFI",
+    "SIO",
+    "AOP",
+    "RestoreRTP",
+    "ANE",
+    "ACIBT",
+    "GFX",
+    "RestoreTrustCache",
+    "RestoreRamDisk",
+    "RestoreDeviceTree",
+    "RestoreSEP",
+    "RestoreKernelCache"
+  ],
+  "components": [
+    {
+      "index": 1,
+      "name": "ACIWIFI",
+      "len": 2465475,
+      "sha256": "63dfc82d498db6bed9b32041ef665e01cf9ad82b082418e958d21e3adbb63413",
+      "path": "/Users/<USER>/Desktop/HomePod_Recovery_Research/artifacts/t8006_restore_prepare_finder_order_26_6_current/01_ACIWIFI.personalized.img4"
+    },
+    {
+      "index": 2,
+      "name": "SIO",
+      "len": 1159371,
+      "sha256": "69133842e0424a21d6e46aba7e968aac9e4c20a1f3f919897296c00102973dd4",
+      "path": "/Users/<USER>/Desktop/HomePod_Recovery_Research/artifacts/t8006_restore_prepare_finder_order_26_6_current/02_SIO.personalized.img4"
+    },
+    {
+      "index": 3,
+      "name": "AOP",
+      "len": 1079703,
+      "sha256": "293b0766746274cfd5258ac3e3dc55c34cc09d1385226face6adc101050f263d",
+      "path": "/Users/<USER>/Desktop/HomePod_Recovery_Research/artifacts/t8006_restore_prepare_finder_order_26_6_current/03_AOP.personalized.img4"
+    },
+    {
+      "index": 4,
+      "name": "RestoreRTP",
+      "len": 901357,
+      "sha256": "6c15e736a945968484c2c68a14989bf76d56a297f04d164193e48aabc4771203",
+      "path": "/Users/<USER>/Desktop/HomePod_Recovery_Research/artifacts/t8006_restore_prepare_finder_order_26_6_current/04_RestoreRTP.personalized.img4"
+    },
+    {
+      "index": 5,
+      "name": "ANE",
+      "len": 1759639,
+      "sha256": "be068f48f9a51edcc9a109c39553065a84ece0431d2aab99f0e9ce771827823e",
+      "path": "/Users/<USER>/Desktop/HomePod_Recovery_Research/artifacts/t8006_restore_prepare_finder_order_26_6_current/05_ANE.personalized.img4"
+    },
+    {
+      "index": 6,
+      "name": "ACIBT",
+      "len": 2071315,
+      "sha256": "7c024565052b58e1f7dd370259e78a09d036631f497c6cb104b44d7ccaecd0d0",
+      "path": "/Users/<USER>/Desktop/HomePod_Recovery_Research/artifacts/t8006_restore_prepare_finder_order_26_6_current/06_ACIBT.personalized.img4"
+    },
+    {
+      "index": 7,
+      "name": "GFX",
+      "len": 1158799,
+      "sha256": "77c763182305b9df52a4e7804c7fcb7667eb1c16016cba3c5413708fcd0b1eb8",
+      "path": "/Users/<USER>/Desktop/HomePod_Recovery_Research/artifacts/t8006_restore_prepare_finder_order_26_6_current/07_GFX.personalized.img4"
+    },
+    {
+      "index": 8,
+      "name": "RestoreTrustCache",
+      "len": 13084,
+      "sha256": "c74e61f653d9c5b4b473f963435045d182fa5803b8c84612f590a6a73129b573",
+      "path": "/Users/<USER>/Desktop/HomePod_Recovery_Research/artifacts/t8006_restore_prepare_finder_order_26_6_current/08_RestoreTrustCache.personalized.img4"
+    },
+    {
+      "index": 9,
+      "name": "RestoreRamDisk",
+      "len": 121641370,
+      "sha256": "1e2b853a5dd1dd1a1d8a1e052950605915c59e79ea98cac47b1d9469a79ae455",
+      "path": "/Users/<USER>/Desktop/HomePod_Recovery_Research/artifacts/t8006_restore_prepare_finder_order_26_6_current/09_RestoreRamDisk.personalized.img4"
+    },
+    {
+      "index": 10,
+      "name": "RestoreDeviceTree",
+      "len": 28406,
+      "sha256": "001e19b43cfc26ab0fb0658bd0b44bc36960e76232ec393b2f5ef9d5ba314890",
+      "path": "/Users/<USER>/Desktop/HomePod_Recovery_Research/artifacts/t8006_restore_prepare_finder_order_26_6_current/10_RestoreDeviceTree.personalized.img4"
+    },
+    {
+      "index": 11,
+      "name": "RestoreSEP",
+      "len": 3398272,
+      "sha256": "f450881e94149f9903017aba417a3b62dc3ae3a7c9ca33df13fadebaa82a0a8a",
+      "path": "/Users/<USER>/Desktop/HomePod_Recovery_Research/artifacts/t8006_restore_prepare_finder_order_26_6_current/11_RestoreSEP.personalized.img4"
+    },
+    {
+      "index": 12,
+      "name": "RestoreKernelCache",
+      "len": 16970452,
+      "sha256": "9e4c4d4c1ef3babe505a9317b9128d3ddf2022902890025793d4a6b88dc94b51",
+      "path": "/Users/<USER>/Desktop/HomePod_Recovery_Research/artifacts/t8006_restore_prepare_finder_order_26_6_current/12_RestoreKernelCache.personalized.img4"
+    }
+  ],
+  "excluded_commands": [
+    "setenv auto-boot false",
+    "saveenv"
+  ],
+  "next_action": "verify only"
+}

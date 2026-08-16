@@ -1,0 +1,10 @@
+label,utc,usb_pid,sink,cd_state,ncm_ifaces,ncm_ioreg,airplay_browse,airplay_resolve,airplay_flags,raop_browse,raop_resolve,raop_sf,companion_resolve,companion_port,hap_resolve,hap_port,rtsp_ok
+00_baseline,2026-07-15T19:42:13Z,0x12B0,500,connected,2,1,0,1,0x180404,0,1,0x180404,1,49153,1,63452,0
+08_mux_idle,2026-07-15T19:42:39Z,0x12B0,500,connected,2,1,0,1,0x180404,0,1,0x180404,1,49153,1,63452,0
+08_mux_active,2026-07-15T19:43:01Z,0x12B0,500,connected,2,1,0,1,0x180404,0,1,0x180404,1,49153,1,63452,0
+09_cd_connected,2026-07-15T19:43:23Z,0x12B0,500,connected,2,1,0,1,0x180404,0,1,0x180404,1,49153,1,63452,0
+09_cd_after_activity,2026-07-15T19:44:15Z,0x12B0,500,connected,2,1,0,1,0x180404,0,1,0x180404,1,49153,1,63452,0
+10_finder_closed,2026-07-15T19:44:48Z,0x12B0,500,connected,2,1,0,1,0x180404,0,1,0x180404,1,49153,1,63452,0
+10_finder_open,2026-07-15T19:45:18Z,0x12B0,500,connected,2,1,0,1,0x180404,0,1,0x180404,1,49153,1,63452,0
+11_ncm_unused,2026-07-15T19:45:39Z,0x12B0,500,connected,2,1,0,1,0x180404,0,1,0x180404,1,49153,1,63452,0
+11_ncm_active,2026-07-15T19:46:09Z,0x12B0,500,connected,2,1,0,1,0x180404,0,1,0x180404,1,49153,1,63452,0

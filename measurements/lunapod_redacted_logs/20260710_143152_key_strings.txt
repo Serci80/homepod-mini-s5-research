@@ -1,0 +1,9 @@
+==== /usr/libexec/remoted ====
+==== /usr/libexec/remotectl ====
+Encrypted RemoteXPC: %s
+Messaging Protocol Version: %llu
+==== /System/Library/PrivateFrameworks/MobileDevice.framework/Versions/A/MobileDevice ====
+RSDCheckin
+==== /Library/Developer/PrivateFrameworks/CoreDevice.framework/Versions/A/CoreDevice ====
+XPCServiceVersionManagement
+_TtC10CoreDevice27XPCServiceVersionManagement

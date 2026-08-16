@@ -1,0 +1,62 @@
+[
+  {
+    "name": "ACIBT",
+    "len": 2071315,
+    "sha256": "5c64a4a147d745d726460bb1bf59471b7edf98c74b9794869be7e07df00a2388"
+  },
+  {
+    "name": "ACIWIFI",
+    "len": 2465475,
+    "sha256": "7e34186ee583f4ab2d676b7d34d163663f2edd85108744935128e1ce63b122f0"
+  },
+  {
+    "name": "ANE",
+    "len": 1759639,
+    "sha256": "f455f132768ad939ee371f0213a0df6fa603703056ec88e34658c65fe67843d4"
+  },
+  {
+    "name": "AOP",
+    "len": 1079703,
+    "sha256": "220535c310c29cfca5f7a1406e85fd494e79ef4cebf3ad9c8c34302b94b1d097"
+  },
+  {
+    "name": "GFX",
+    "len": 1158799,
+    "sha256": "d5fa8f6dc28a1effd57a4fea93a3a85bbebf5874210e44bdc548bd92cecab1ae"
+  },
+  {
+    "name": "RestoreRTP",
+    "len": 901357,
+    "sha256": "87436e0eee726716f785e43361bf130b71e8bdd0033329dff4dfbc1c2688762f"
+  },
+  {
+    "name": "RestoreTrustCache",
+    "len": 13084,
+    "sha256": "57d3608c702b8cf057ae4eebeb6de34c3cc6f120cd57f8d46eb54888a65a2815"
+  },
+  {
+    "name": "SIO",
+    "len": 1159371,
+    "sha256": "fb7095f2254f606b49982d1790bc4d23994e6dce2bc552b3408601d2ffbdff81"
+  },
+  {
+    "name": "RestoreRamDisk",
+    "len": 121641370,
+    "sha256": "79eeab721f80c8e8237dce69a94051993baaf0ab5e7d6ef66289c6e3439e5f1f"
+  },
+  {
+    "name": "RestoreDeviceTree",
+    "len": 28406,
+    "sha256": "f09f2c5de5b5535b3eecce248e491b639793d1816450f47b6c4adaebe7d1d939"
+  },
+  {
+    "name": "RestoreSEP",
+    "len": 3398272,
+    "sha256": "027a34df250c5f193659f23e26aee07ce842877af4f40085586629aaa4d31e5a"
+  },
+  {
+    "name": "RestoreKernelCache",
+    "len": 16970452,
+    "sha256": "99acf8d9d96b0ccc29200a5c7cd8d0421d4b77a2e6ad678ce2a96c8c0b85de6e"
+  }
+]

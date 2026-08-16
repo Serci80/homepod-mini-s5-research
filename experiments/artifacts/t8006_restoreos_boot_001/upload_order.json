@@ -1,0 +1,212 @@
+[
+  {
+    "utc": "2026-08-07T16:41:21.210992Z",
+    "args": [
+      "-c",
+      "setenv auto-boot false"
+    ],
+    "rc": 0
+  },
+  {
+    "utc": "2026-08-07T16:41:21.219619Z",
+    "args": [
+      "-c",
+      "saveenv"
+    ],
+    "rc": 0
+  },
+  {
+    "utc": "2026-08-07T16:41:21.284137Z",
+    "args": [
+      "-f",
+      "artifacts/t8006_restoreos_boot_001/ACIBT.personalized.img4"
+    ],
+    "rc": 0
+  },
+  {
+    "utc": "2026-08-07T16:41:21.293266Z",
+    "args": [
+      "-c",
+      "firmware"
+    ],
+    "rc": 0
+  },
+  {
+    "utc": "2026-08-07T16:41:21.367027Z",
+    "args": [
+      "-f",
+      "artifacts/t8006_restoreos_boot_001/ACIWIFI.personalized.img4"
+    ],
+    "rc": 0
+  },
+  {
+    "utc": "2026-08-07T16:41:21.376244Z",
+    "args": [
+      "-c",
+      "firmware"
+    ],
+    "rc": 0
+  },
+  {
+    "utc": "2026-08-07T16:41:21.430291Z",
+    "args": [
+      "-f",
+      "artifacts/t8006_restoreos_boot_001/ANE.personalized.img4"
+    ],
+    "rc": 0
+  },
+  {
+    "utc": "2026-08-07T16:41:21.438583Z",
+    "args": [
+      "-c",
+      "firmware"
+    ],
+    "rc": 0
+  },
+  {
+    "utc": "2026-08-07T16:41:21.475344Z",
+    "args": [
+      "-f",
+      "artifacts/t8006_restoreos_boot_001/AOP.personalized.img4"
+    ],
+    "rc": 0
+  },
+  {
+    "utc": "2026-08-07T16:41:21.483518Z",
+    "args": [
+      "-c",
+      "firmware"
+    ],
+    "rc": 0
+  },
+  {
+    "utc": "2026-08-07T16:41:21.521647Z",
+    "args": [
+      "-f",
+      "artifacts/t8006_restoreos_boot_001/GFX.personalized.img4"
+    ],
+    "rc": 0
+  },
+  {
+    "utc": "2026-08-07T16:41:21.530231Z",
+    "args": [
+      "-c",
+      "firmware"
+    ],
+    "rc": 0
+  },
+  {
+    "utc": "2026-08-07T16:41:21.561663Z",
+    "args": [
+      "-f",
+      "artifacts/t8006_restoreos_boot_001/RestoreRTP.personalized.img4"
+    ],
+    "rc": 0
+  },
+  {
+    "utc": "2026-08-07T16:41:21.570134Z",
+    "args": [
+      "-c",
+      "firmware"
+    ],
+    "rc": 0
+  },
+  {
+    "utc": "2026-08-07T16:41:21.576677Z",
+    "args": [
+      "-f",
+      "artifacts/t8006_restoreos_boot_001/RestoreTrustCache.personalized.img4"
+    ],
+    "rc": 0
+  },
+  {
+    "utc": "2026-08-07T16:41:21.584434Z",
+    "args": [
+      "-c",
+      "firmware"
+    ],
+    "rc": 0
+  },
+  {
+    "utc": "2026-08-07T16:41:21.623051Z",
+    "args": [
+      "-f",
+      "artifacts/t8006_restoreos_boot_001/SIO.personalized.img4"
+    ],
+    "rc": 0
+  },
+  {
+    "utc": "2026-08-07T16:41:21.631844Z",
+    "args": [
+      "-c",
+      "firmware"
+    ],
+    "rc": 0
+  },
+  {
+    "utc": "2026-08-07T16:41:24.990924Z",
+    "args": [
+      "-f",
+      "artifacts/t8006_restoreos_boot_001/RestoreRamDisk.personalized.img4"
+    ],
+    "rc": 0
+  },
+  {
+    "utc": "2026-08-07T16:41:25.007026Z",
+    "args": [
+      "-c",
+      "ramdisk"
+    ],
+    "rc": 0
+  },
+  {
+    "utc": "2026-08-07T16:41:33.033339Z",
+    "args": [
+      "-f",
+      "artifacts/t8006_restoreos_boot_001/RestoreDeviceTree.personalized.img4"
+    ],
+    "rc": 0
+  },
+  {
+    "utc": "2026-08-07T16:41:33.049082Z",
+    "args": [
+      "-c",
+      "devicetree"
+    ],
+    "rc": 0
+  },
+  {
+    "utc": "2026-08-07T16:41:33.154263Z",
+    "args": [
+      "-f",
+      "artifacts/t8006_restoreos_boot_001/RestoreSEP.personalized.img4"
+    ],
+    "rc": 0
+  },
+  {
+    "utc": "2026-08-07T16:41:33.241093Z",
+    "args": [
+      "-c",
+      "rsepfirmware"
+    ],
+    "rc": 0
+  },
+  {
+    "utc": "2026-08-07T16:41:33.257074Z",
+    "args": [
+      "-c",
+      "setenv boot-args rd=md0 nand-enable-reformat=1 -progress"
+    ],
+    "rc": 0
+  },
+  {
+    "utc": "2026-08-07T16:41:33.276199Z",
+    "step": "upload_kernel",
+    "len": 16970452
+  },
+  {
+    "utc": "2026-08-07T16:41:33.764521Z",
+    "step": "bootx",
+    "b_request": 1
+  }
+]

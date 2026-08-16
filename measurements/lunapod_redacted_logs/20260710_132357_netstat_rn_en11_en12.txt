@@ -1,0 +1,17 @@
+169.254            link#11            UCS                   en0      !
+169.254            link#21            UCSI                 en11      !
+169.254.117.139    [REDACTED-MAC]  UHLSW                en11      !
+169.254.154.125/32 link#21            UCS                  en11      !
+224.0.0/4          link#21            UmCSI                en11      !
+255.255.255.255/32 link#21            UCSI                 en11      !
+fe80::%en11/64                          link#21                                 UCI                  en11       
+[REDACTED-IPV6-LL]%en11           [REDACTED-MAC]                       UHLI                  lo0       
+fe80::%en12/64                          link#22                                 UCI                  en12       
+[REDACTED-IPV6-LL]%en12          [REDACTED-MAC]                       UHLI                  lo0       
+[REDACTED-IPV6-LL]%en12          [REDACTED-MAC]                       UHLWIi               en12       
+ff00::/8                                link#21                                 UmCI                 en11       
+ff00::/8                                link#22                                 UmCI                 en12       
+ff01::%en11/32                          link#21                                 UmCI                 en11       
+ff01::%en12/32                          link#22                                 UmCI                 en12       
+ff02::%en11/32                          link#21                                 UmCI                 en11       
+ff02::%en12/32                          link#22                                 UmCI                 en12       

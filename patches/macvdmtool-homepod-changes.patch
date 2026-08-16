@@ -1,0 +1,529 @@
+# External project: macvdmtool
+# Upstream: https://github.com/AsahiLinux/macvdmtool.git
+# Base commit: b22ae51eb43a0e1daa21d41616ac899f28e7bf8a
+# Contains only our local changes; upstream source is not included.
+
+diff --git a/main.cpp b/main.cpp
+index 740e0d8..51fa5d8 100644
+--- a/main.cpp
++++ b/main.cpp
+@@ -4,7 +4,10 @@
+ #include "AppleHPMLib.h"
+ #include "ssops.h"
+ #include <cstdio>
+-#include <iostream>
++#include <cstdint>
++#include <cstdlib>
++#include <memory>
++#include <sstream>
+ #include <string>
+ #include <unistd.h>
+ #include <vector>
+@@ -91,6 +94,111 @@ struct HPMPluginInstance {
+     }
+ };
+ 
++enum class VDMReplyType { ACK, NAK, BUSY, UNKNOWN };
++
++struct VDMResult {
++    std::vector<uint32_t> sent;
++    std::vector<uint32_t> received;
++    uint8_t rx_status = 0;
++    uint32_t header = 0;
++    uint8_t command_id = 0;
++    VDMReplyType type = VDMReplyType::UNKNOWN;
++};
++
++static const char *VDMReplyTypeName(VDMReplyType t)
++{
++    switch (t) {
++    case VDMReplyType::ACK:
++        return "ACK";
++    case VDMReplyType::NAK:
++        return "NAK";
++    case VDMReplyType::BUSY:
++        return "BUSY";
++    default:
++        return "UNKNOWN";
++    }
++}
++
++static VDMReplyType ClassifyVDMHeader(uint32_t hdr)
++{
++    uint8_t flags = (hdr & 0xff) & 0xc0;
++    if (flags == 0x40)
++        return VDMReplyType::ACK;
++    if (flags == 0x80)
++        return VDMReplyType::NAK;
++    if (flags == 0xc0)
++        return VDMReplyType::BUSY;
++    return VDMReplyType::UNKNOWN;
++}
++
++static const char *KnownActionName(uint16_t id)
++{
++    switch (id) {
++    case 0x0105:
++        return "Reboot";
++    case 0x0106:
++        return "DFU/Hold";
++    case 0x0306:
++        return "Debug UART";
++    case 0x0606:
++        return "DFU USB";
++    case 0x4606:
++        return "Debug USB";
++    default:
++        return nullptr;
++    }
++}
++
++static void PrintPacked16(const std::vector<uint32_t> &words, size_t start_index)
++{
++    printf("Payload as packed 16-bit IDs:\n");
++    if (words.size() <= start_index) {
++        printf("  (none)\n");
++        return;
++    }
++    for (size_t i = start_index; i < words.size(); i++) {
++        uint32_t w = words[i];
++        uint16_t lo = (uint16_t)(w & 0xffff);
++        uint16_t hi = (uint16_t)((w >> 16) & 0xffff);
++        printf("  word[%zu]=0x%08x -> 0x%04x", i, w, lo);
++        if (const char *n = KnownActionName(lo))
++            printf(" [%s]", n);
++        printf(", 0x%04x", hi);
++        if (const char *n = KnownActionName(hi))
++            printf(" [%s]", n);
++        printf("\n");
++    }
++}
++
++static void PrintVDMResult(const VDMResult &r)
++{
++    printf("--- VDM exchange ---\n");
++    printf("Sent (%zu word(s)):\n", r.sent.size());
++    for (size_t i = 0; i < r.sent.size(); i++)
++        printf("  [%zu] 0x%08x\n", i, r.sent[i]);
++
++    printf("RX status byte: 0x%02x (SOP nibble=%u, object_count=%u)\n", r.rx_status,
++           (unsigned)(r.rx_status >> 4), (unsigned)(r.rx_status & 0x0f));
++
++    printf("Received (%zu word(s)):\n", r.received.size());
++    for (size_t i = 0; i < r.received.size(); i++)
++        printf("  [%zu] 0x%08x\n", i, r.received[i]);
++
++    printf("Header:     0x%08x\n", r.header);
++    printf("Command ID: 0x%02x\n", r.command_id);
++    printf("Reply type: %s\n", VDMReplyTypeName(r.type));
++
++    if (r.received.size() > 1) {
++        printf("Payload 32-bit:\n");
++        for (size_t i = 1; i < r.received.size(); i++)
++            printf("  [%zu] 0x%08x\n", i, r.received[i]);
++        PrintPacked16(r.received, 1);
++    } else {
++        printf("Payload: (none)\n");
++    }
++    printf("--- end VDM exchange ---\n");
++}
++
+ uint32_t GetUnlockKey()
+ {
+     CFMutableDictionaryRef matching = IOServiceMatching("IOPlatformExpertDevice");
+@@ -186,8 +294,19 @@ void UnlockAce(HPMPluginInstance &inst, int no, uint32_t key)
+     printf("OK\n");
+ }
+ 
+-void DoVDM(HPMPluginInstance &inst, int no, std::vector<uint32_t> vdm)
++/* Extended VDM: always logs full request/response. Does not throw on NAK/BUSY. */
++VDMResult DoVDMEx(HPMPluginInstance &inst, int no, std::vector<uint32_t> vdm)
+ {
++    if (vdm.empty() || vdm.size() > 7)
++        throw failure("Invalid VDM size");
++
++    VDMResult out;
++    out.sent = vdm;
++
++    printf("VDM send:");
++    for (uint32_t w : vdm)
++        printf(" 0x%08x", w);
++    printf("\n");
+ 
+     auto rs = inst.readRegister(no, 0x4d);
+     uint8_t rxst = rs[0];
+@@ -197,8 +316,6 @@ void DoVDM(HPMPluginInstance &inst, int no, std::vector<uint32_t> vdm)
+     for (uint32_t i : vdm)
+         put(args, i);
+ 
+-    auto v = args.str();
+-
+     if (inst.command(no, 'VDMs', args.str()))
+         throw failure("Failed to send VDM\n");
+ 
+@@ -211,14 +328,44 @@ void DoVDM(HPMPluginInstance &inst, int no, std::vector<uint32_t> vdm)
+     if (i >= 16)
+         throw failure("Did not get a reply to VDM\n");
+ 
+-    uint32_t vdmhdr;
++    out.rx_status = (uint8_t)rs[0];
++    unsigned declared = out.rx_status & 0x0f;
++    if (declared < 1)
++        declared = 1;
++    if (declared > 7)
++        declared = 7;
++
+     std::stringstream reply;
+     reply.str(rs);
+-    get(reply, rxst);
+-    get(reply, vdmhdr);
++    uint8_t st = 0;
++    get(reply, st);
++
++    out.received.clear();
++    for (unsigned n = 0; n < declared; n++) {
++        uint32_t word = 0;
++        get(reply, word);
++        if (!reply)
++            break;
++        out.received.push_back(word);
++    }
++
++    if (out.received.empty())
++        throw failure("Empty VDM reply");
++
++    out.header = out.received[0];
++    out.command_id = (uint8_t)((out.header & 0xff) & ~0xc0);
++    out.type = ClassifyVDMHeader(out.header);
++
++    PrintVDMResult(out);
++    return out;
++}
+ 
+-    if (vdmhdr != (vdm[0] | 0x40)) {
+-        printf("VDM failed (reply: 0x%08x)\n", vdmhdr);
++/* Original semantics for action commands: require ACK matching request|0x40. */
++void DoVDM(HPMPluginInstance &inst, int no, std::vector<uint32_t> vdm)
++{
++    VDMResult r = DoVDMEx(inst, no, vdm);
++    if (r.type != VDMReplyType::ACK || r.header != (vdm[0] | 0x40)) {
++        printf("VDM failed (reply: 0x%08x, type=%s)\n", r.header, VDMReplyTypeName(r.type));
+         throw failure("VDM failed");
+     }
+ }
+@@ -304,18 +451,258 @@ int DoDFU(HPMPluginInstance &inst, int no)
+     return 0;
+ }
+ 
++static std::vector<uint16_t> ParseActionList(const VDMResult &r)
++{
++    std::vector<uint16_t> ids;
++    if (r.type != VDMReplyType::ACK || r.command_id != 0x10)
++        return ids;
++    for (size_t i = 1; i < r.received.size(); i++) {
++        uint32_t w = r.received[i];
++        uint16_t lo = (uint16_t)(w & 0xffff);
++        uint16_t hi = (uint16_t)((w >> 16) & 0xffff);
++        if (lo)
++            ids.push_back(lo);
++        if (hi)
++            ids.push_back(hi);
++    }
++    return ids;
++}
++
++static void PrintActionListTable(const std::vector<uint16_t> &ids)
++{
++    printf("Action list (%zu ID(s)):\n", ids.size());
++    printf("  %-8s  %s\n", "ID", "Name");
++    for (uint16_t id : ids) {
++        const char *n = KnownActionName(id);
++        printf("  0x%04x   %s%s\n", id, n ? n : "(unknown)",
++               (id == 0x0105 || id == 0x0106 || id == 0x0306 || id == 0x0606 || id == 0x4606)
++                   ? "  ***"
++                   : "");
++    }
++}
++
++/* Query only: Get Action List {0x05ac8010} — never Perform Action 0x12. */
++int DoActions(HPMPluginInstance &inst, int no)
++{
++    printf("Get Action List (0x10) — query only\n");
++    VDMResult r = DoVDMEx(inst, no, {0x5ac8010});
++    auto ids = ParseActionList(r);
++    PrintActionListTable(ids);
++    if (r.type != VDMReplyType::ACK)
++        return 1;
++    return 0;
++}
++
++/* Query only: Get Action Info {0x05ac8011, action_id} — never Perform Action 0x12. */
++int DoActionInfo(HPMPluginInstance &inst, int no, uint32_t action_id)
++{
++    printf("Get Action Info (0x11) for action 0x%04x — query only\n", action_id & 0xffff);
++    if (const char *n = KnownActionName((uint16_t)(action_id & 0xffff)))
++        printf("Known name: %s\n", n);
++    VDMResult r = DoVDMEx(inst, no, {0x5ac8011, action_id});
++    if (r.type != VDMReplyType::ACK)
++        return 1;
++    return 0;
++}
++
++/*
++ * Perform Action 0x0606 (DFU USB) exactly once, after live list+info gates.
++ * Payload form follows serial/debugusb packing:
++ *   word1 = (action_info_payload & 0xffff0000) | 0x0606
++ * For documented info 0x01820000 → Perform {0x05ac8012, 0x01820606}.
++ */
++int DoDFUUSB(HPMPluginInstance &inst, int no)
++{
++    const uint16_t kAction = 0x0606;
++
++    printf("=== dfuusb: gated Perform Action 0x%04x (DFU USB) ===\n", kAction);
++    printf("Step 1/4: Get Action List (0x10)\n");
++    VDMResult list = DoVDMEx(inst, no, {0x5ac8010});
++    if (list.type != VDMReplyType::ACK || list.command_id != 0x10) {
++        printf("ABORT: Action List not ACK.\n");
++        return 1;
++    }
++    auto ids = ParseActionList(list);
++    PrintActionListTable(ids);
++
++    bool found = false;
++    for (uint16_t id : ids) {
++        if (id == kAction) {
++            found = true;
++            break;
++        }
++    }
++    if (!found) {
++        printf("ABORT: 0x%04x not present in Action List.\n", kAction);
++        return 1;
++    }
++    printf("OK: 0x%04x is in Action List.\n", kAction);
++
++    printf("Step 2/4: Get Action Info (0x11) for 0x%04x\n", kAction);
++    VDMResult info = DoVDMEx(inst, no, {0x5ac8011, (uint32_t)kAction});
++    if (info.type != VDMReplyType::ACK || info.command_id != 0x11) {
++        printf("ABORT: Action Info not ACK.\n");
++        return 1;
++    }
++    if (info.received.size() < 2) {
++        printf("ABORT: Action Info ACK without payload word.\n");
++        return 1;
++    }
++
++    uint32_t info_payload = info.received[1];
++    uint32_t packed = (info_payload & 0xffff0000u) | (uint32_t)kAction;
++    std::vector<uint32_t> perform{0x5ac8012u, packed};
++
++    printf("Step 3/4: Perform payload (exactly one attempt)\n");
++    printf("Action Info payload: 0x%08x\n", info_payload);
++    printf("Constructed packed word: (0x%08x & 0xffff0000) | 0x%04x = 0x%08x\n",
++           info_payload, kAction, packed);
++    printf("EXACT Perform VDM words to send:\n");
++    for (size_t i = 0; i < perform.size(); i++)
++        printf("  [%zu] 0x%08x\n", i, perform[i]);
++    printf("NOTE: This is Perform Action 0x12 — mode-changing.\n");
++
++    printf("Step 4/4: single Perform Action 0x12\n");
++    VDMResult perf = DoVDMEx(inst, no, perform);
++    printf("Perform result: type=%s header=0x%08x\n", VDMReplyTypeName(perf.type),
++           perf.header);
++    if (perf.type != VDMReplyType::ACK) {
++        printf("Perform did not ACK.\n");
++        return 1;
++    }
++    printf("Perform ACK.\n");
++    return 0;
++}
++
++/*
++ * Generic gated Perform: list (0x10) → membership → info (0x11) → pack → optional 0x12 once.
++ * Payload: (info_payload & 0xffff0000) | action_id. No per-action special cases, no retries.
++ */
++int DoGenericPerform(HPMPluginInstance &inst, int no, uint16_t action_id, bool dry_run)
++{
++    printf("=== perform%s: Action 0x%04x ===\n", dry_run ? " --dry-run" : "", action_id);
++
++    printf("Step 1: Get Action List (0x10)\n");
++    VDMResult list = DoVDMEx(inst, no, {0x5ac8010});
++    if (list.type != VDMReplyType::ACK || list.command_id != 0x10) {
++        printf("ABORT: Action List not ACK.\n");
++        return 1;
++    }
++    auto ids = ParseActionList(list);
++    PrintActionListTable(ids);
++
++    bool found = false;
++    for (uint16_t id : ids) {
++        if (id == action_id) {
++            found = true;
++            break;
++        }
++    }
++    if (!found) {
++        printf("ABORT: 0x%04x not present in Action List.\n", action_id);
++        return 1;
++    }
++    printf("OK: 0x%04x is in Action List.\n", action_id);
++
++    printf("Step 2: Get Action Info (0x11) for 0x%04x\n", action_id);
++    VDMResult info = DoVDMEx(inst, no, {0x5ac8011, (uint32_t)action_id});
++    if (info.type != VDMReplyType::ACK || info.command_id != 0x11) {
++        printf("ABORT: Action Info not ACK (type=%s).\n", VDMReplyTypeName(info.type));
++        return 1;
++    }
++    if (info.received.size() < 2) {
++        printf("ABORT: Action Info ACK without payload word.\n");
++        return 1;
++    }
++
++    uint32_t info_payload = info.received[1];
++    uint32_t packed = (info_payload & 0xffff0000u) | (uint32_t)action_id;
++    std::vector<uint32_t> perform{0x5ac8012u, packed};
++
++    printf("--- perform plan ---\n");
++    printf("Action ID:           0x%04x\n", action_id);
++    printf("Info ACK:            yes (header=0x%08x)\n", info.header);
++    printf("Action Info payload: 0x%08x\n", info_payload);
++    printf("Final packed word:   (0x%08x & 0xffff0000) | 0x%04x = 0x%08x\n", info_payload,
++           action_id, packed);
++    printf("VDM words:\n");
++    for (size_t i = 0; i < perform.size(); i++)
++        printf("  [%zu] 0x%08x\n", i, perform[i]);
++    printf("--- end perform plan ---\n");
++
++    if (dry_run) {
++        printf("DRY-RUN: not sending Perform Action 0x12.\n");
++        return 0;
++    }
++
++    printf("Step 3: single Perform Action 0x12 (no retries)\n");
++    VDMResult perf = DoVDMEx(inst, no, perform);
++    printf("Perform result: type=%s header=0x%08x command_id=0x%02x\n",
++           VDMReplyTypeName(perf.type), perf.header, perf.command_id);
++    if (perf.type != VDMReplyType::ACK) {
++        printf("Perform did not ACK (no reboot, no retry).\n");
++        return 1;
++    }
++    printf("Perform ACK.\n");
++    return 0;
++}
++
++/* Query only: list + info for each; never sends 0x12. */
++int DoProbeActions(HPMPluginInstance &inst, int no)
++{
++    printf("probe-actions: Get Action List, then Get Action Info per ID (no 0x12)\n");
++    VDMResult list = DoVDMEx(inst, no, {0x5ac8010});
++    auto ids = ParseActionList(list);
++    PrintActionListTable(ids);
++    if (list.type != VDMReplyType::ACK || ids.empty()) {
++        printf("No actions to probe (list not ACK or empty).\n");
++        return list.type == VDMReplyType::ACK ? 0 : 1;
++    }
++
++    printf("\n%-8s  %-12s  %-8s  %-10s  %s\n", "Action", "Name", "Type", "Header",
++           "payload words");
++    printf("--------  ------------  --------  ----------  ------------\n");
++
++    int rc = 0;
++    for (uint16_t id : ids) {
++        VDMResult info = DoVDMEx(inst, no, {0x5ac8011, (uint32_t)id});
++        const char *name = KnownActionName(id);
++        char idbuf[16];
++        snprintf(idbuf, sizeof(idbuf), "0x%04x", id);
++        printf("%-8s  %-12s  %-8s  0x%08x", idbuf, name ? name : "(unknown)",
++               VDMReplyTypeName(info.type), info.header);
++        for (size_t i = 1; i < info.received.size(); i++)
++            printf(" 0x%08x", info.received[i]);
++        printf("\n");
++        if (info.type != VDMReplyType::ACK)
++            rc = 1;
++    }
++    return rc;
++}
++
++static void PrintUsage(const char *argv0)
++{
++    printf("Usage: %s <command>\n", argv0);
++    printf("Commands:\n");
++    printf("  serial - enter serial mode on both ends\n");
++    printf("  debugusb - enter debugusb mode on the target\n");
++    printf("  reboot - reboot the target\n");
++    printf("  reboot serial - reboot the target and enter serial mode\n");
++    printf("  reboot debugusb - reboot the target and enter debugusb mode\n");
++    printf("  dfu - put the target into DFU mode (action 0x0106)\n");
++    printf("  dfuusb - gated Perform Action 0x0606 (DFU USB) once\n");
++    printf("  perform <hex-action-id> - gated Perform Action once (list+info+0x12)\n");
++    printf("  perform --dry-run <hex-action-id> - list+info+payload only (no 0x12)\n");
++    printf("  nop - do nothing\n");
++    printf("  actions - Get Action List only (0x10, no perform)\n");
++    printf("  action-info <hex-action-id> - Get Action Info only (0x11, no perform)\n");
++    printf("  probe-actions - list + info for each action (no 0x12 perform)\n");
++}
++
+ int main2(int argc, char **argv)
+ {
+     if (argc < 2) {
+-        printf("Usage: %s <command>\n", argv[0]);
+-        printf("Commands:\n");
+-        printf("  serial - enter serial mode on both ends\n");
+-        printf("  debugusb - enter debugusb mode on the target\n");
+-        printf("  reboot - reboot the target\n");
+-        printf("  reboot serial - reboot the target and enter serial mode\n");
+-        printf("  reboot debugusb - reboot the target and enter debugusb mode\n");
+-        printf("  dfu - put the target into DFU mode\n");
+-        printf("  nop - do nothing\n");
++        PrintUsage(argv[0]);
+         return 1;
+     }
+ 
+@@ -377,8 +764,46 @@ int main2(int argc, char **argv)
+         return 0;
+     } else if (cmd == "dfu")
+         return DoDFU(*inst, no);
+-    else if (cmd == "nop")
++    else if (cmd == "dfuusb")
++        return DoDFUUSB(*inst, no);
++    else if (cmd == "perform") {
++        bool dry_run = false;
++        std::string id_arg;
++        for (int i = 2; i < argc; i++) {
++            std::string a = argv[i];
++            if (a == "--dry-run")
++                dry_run = true;
++            else if (id_arg.empty())
++                id_arg = a;
++            else {
++                printf("Usage: %s perform [--dry-run] <hex-action-id>\n", argv[0]);
++                return 1;
++            }
++        }
++        if (id_arg.empty()) {
++            printf("Usage: %s perform [--dry-run] <hex-action-id>\n", argv[0]);
++            return 1;
++        }
++        char *end = nullptr;
++        unsigned long v = strtoul(id_arg.c_str(), &end, 0);
++        if (end == id_arg.c_str() || (end && *end) || v > 0xfffful) {
++            printf("Invalid Action ID: %s\n", id_arg.c_str());
++            return 1;
++        }
++        return DoGenericPerform(*inst, no, (uint16_t)v, dry_run);
++    } else if (cmd == "nop")
+         return 0;
++    else if (cmd == "actions")
++        return DoActions(*inst, no);
++    else if (cmd == "action-info") {
++        if (arg.empty()) {
++            printf("Usage: %s action-info <hex-action-id>\n", argv[0]);
++            return 1;
++        }
++        uint32_t action_id = (uint32_t)strtoul(arg.c_str(), nullptr, 0);
++        return DoActionInfo(*inst, no, action_id);
++    } else if (cmd == "probe-actions")
++        return DoProbeActions(*inst, no);
+ 
+     printf("Unknown command\n");
+     return 1;

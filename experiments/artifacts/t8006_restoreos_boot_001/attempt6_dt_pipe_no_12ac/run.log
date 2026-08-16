@@ -1,0 +1,67 @@
+/Users/<USER>/Desktop/HomePod_Recovery_Research/.venv_mobile/lib/python3.9/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+2026-08-07 18:23:45,924 INFO connected device: <Device ecid: async hardware_model: async image4-support: async>
+2026-08-07 18:23:45,925 INFO TSS1 for iBEC refresh NONC=<REDACTED_NONCE>
+2026-08-07 18:23:45,925 INFO Sending TSS request...
+2026-08-07 18:23:46,481 INFO response successfully received
+2026-08-07 18:23:46,482 INFO Sending TSS request...
+2026-08-07 18:23:46,875 INFO response successfully received
+2026-08-07 18:23:46,879 INFO Personalizing IMG4 component iBEC...
+2026-08-07 18:23:46,898 INFO Sending fresh iBEC (1120895)...
+  0%|          | 0/35 [00:00<?, ?it/s]100%|██████████| 35/35 [00:00<00:00, 1133.16it/s]
+2026-08-07 18:23:50,943 INFO After iBEC: build=iBoot-13822.120.5 NONC=<REDACTED_NONCE> (changed=False)
+2026-08-07 18:23:50,943 INFO TSS2 for restore components...
+2026-08-07 18:23:50,944 INFO Sending TSS request...
+2026-08-07 18:23:51,393 INFO response successfully received
+2026-08-07 18:23:51,394 INFO Sending TSS request...
+2026-08-07 18:23:51,790 INFO response successfully received
+2026-08-07 18:23:51,801 INFO Personalizing IMG4 component ACIBT...
+2026-08-07 18:23:51,810 INFO UPLOAD ACIBT (2071315)
+  0%|          | 0/64 [00:00<?, ?it/s]100%|██████████| 64/64 [00:00<00:00, 1139.64it/s]
+2026-08-07 18:23:51,867 INFO CMD firmware
+2026-08-07 18:23:51,934 INFO Personalizing IMG4 component ACIWIFI...
+2026-08-07 18:23:51,945 INFO UPLOAD ACIWIFI (2465475)
+  0%|          | 0/76 [00:00<?, ?it/s]100%|██████████| 76/76 [00:00<00:00, 1115.74it/s]
+2026-08-07 18:23:52,014 INFO CMD firmware
+2026-08-07 18:23:52,093 INFO Personalizing IMG4 component ANE...
+2026-08-07 18:23:52,107 INFO UPLOAD ANE (1759639)
+  0%|          | 0/54 [00:00<?, ?it/s]100%|██████████| 54/54 [00:00<00:00, 1101.82it/s]
+2026-08-07 18:23:52,157 INFO CMD firmware
+2026-08-07 18:23:52,222 INFO Personalizing IMG4 component AOP...
+2026-08-07 18:23:52,234 INFO UPLOAD AOP (1079703)
+  0%|          | 0/33 [00:00<?, ?it/s]100%|██████████| 33/33 [00:00<00:00, 1095.08it/s]
+2026-08-07 18:23:52,265 INFO CMD firmware
+2026-08-07 18:23:52,316 INFO Personalizing IMG4 component GFX...
+2026-08-07 18:23:52,329 INFO UPLOAD GFX (1158799)
+  0%|          | 0/36 [00:00<?, ?it/s]100%|██████████| 36/36 [00:00<00:00, 1126.76it/s]
+2026-08-07 18:23:52,361 INFO CMD firmware
+2026-08-07 18:23:52,414 INFO Personalizing IMG4 component RestoreRTP...
+2026-08-07 18:23:52,425 INFO UPLOAD RestoreRTP (901357)
+  0%|          | 0/28 [00:00<?, ?it/s]100%|██████████| 28/28 [00:00<00:00, 1106.72it/s]
+2026-08-07 18:23:52,450 INFO CMD firmware
+2026-08-07 18:23:52,491 INFO Personalizing IMG4 component RestoreTrustCache...
+2026-08-07 18:23:52,501 INFO UPLOAD RestoreTrustCache (13084)
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 2241.74it/s]
+2026-08-07 18:23:52,502 INFO CMD firmware
+2026-08-07 18:23:52,526 INFO Personalizing IMG4 component SIO...
+2026-08-07 18:23:52,537 INFO UPLOAD SIO (1159371)
+  0%|          | 0/36 [00:00<?, ?it/s]100%|██████████| 36/36 [00:00<00:00, 1121.66it/s]
+2026-08-07 18:23:52,569 INFO CMD firmware
+2026-08-07 18:23:52,728 INFO Personalizing IMG4 component RestoreRamDisk...
+2026-08-07 18:23:52,834 INFO UPLOAD RestoreRamDisk (121641370)
+  0%|          | 0/3713 [00:00<?, ?it/s]  3%|▎         | 107/3713 [00:00<00:03, 1066.64it/s]  6%|▌         | 216/3713 [00:00<00:03, 1080.19it/s]  9%|▉         | 325/3713 [00:00<00:03, 1074.57it/s] 12%|█▏        | 436/3713 [00:00<00:03, 1087.57it/s] 15%|█▍        | 546/3713 [00:00<00:02, 1089.97it/s] 18%|█▊        | 656/3713 [00:00<00:02, 1091.11it/s] 21%|██        | 766/3713 [00:00<00:02, 1091.56it/s] 24%|██▎       | 876/3713 [00:00<00:02, 1082.98it/s] 27%|██▋       | 985/3713 [00:00<00:02, 1077.38it/s] 29%|██▉       | 1093/3713 [00:01<00:02, 1064.11it/s] 32%|███▏      | 1200/3713 [00:01<00:02, 1065.53it/s] 35%|███▌      | 1307/3713 [00:01<00:02, 1065.98it/s] 38%|███▊      | 1415/3713 [00:01<00:02, 1068.42it/s] 41%|████      | 1522/3713 [00:01<00:02, 1066.25it/s] 44%|████▍     | 1629/3713 [00:01<00:01, 1065.00it/s] 47%|████▋     | 1737/3713 [00:01<00:01, 1068.38it/s] 50%|████▉     | 1844/3713 [00:01<00:01, 1067.64it/s] 53%|█████▎    | 1951/3713 [00:01<00:01, 1066.12it/s] 55%|█████▌    | 2060/3713 [00:01<00:01, 1072.81it/s] 58%|█████▊    | 2168/3713 [00:02<00:01, 1071.25it/s] 61%|██████▏   | 2276/3713 [00:02<00:01, 1064.99it/s] 64%|██████▍   | 2383/3713 [00:02<00:01, 1063.95it/s] 67%|██████▋   | 2490/3713 [00:02<00:01, 1062.13it/s] 70%|██████▉   | 2597/3713 [00:02<00:01, 1062.35it/s] 73%|███████▎  | 2704/3713 [00:02<00:00, 1061.73it/s] 76%|███████▌  | 2811/3713 [00:02<00:00, 1059.42it/s] 79%|███████▊  | 2917/3713 [00:02<00:00, 1057.71it/s] 81%|████████▏ | 3025/3713 [00:02<00:00, 1062.68it/s] 84%|████████▍ | 3132/3713 [00:02<00:00, 1062.00it/s] 87%|████████▋ | 3239/3713 [00:03<00:00, 1063.59it/s] 90%|█████████ | 3346/3713 [00:03<00:00, 1060.68it/s] 93%|█████████▎| 3453/3713 [00:03<00:00, 1060.95it/s] 96%|█████████▌| 3560/3713 [00:03<00:00, 1062.17it/s] 99%|█████████▉| 3667/3713 [00:03<00:00, 1061.36it/s]100%|██████████| 3713/3713 [00:03<00:00, 1067.60it/s]
+2026-08-07 18:23:56,313 INFO CMD ramdisk
+2026-08-07 18:24:06,665 INFO Personalizing IMG4 component RestoreDeviceTree...
+2026-08-07 18:24:06,681 INFO UPLOAD RestoreDeviceTree (28406)
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 952.17it/s]
+2026-08-07 18:24:06,683 INFO CMD devicetree
+2026-08-07 18:24:06,700 WARNING CMD devicetree: [Errno 32] Pipe error
+2026-08-07 18:24:06,702 INFO Personalizing IMG4 component RestoreSEP...
+2026-08-07 18:24:06,718 INFO UPLOAD RestoreSEP (3398272)
+  0%|          | 0/104 [00:00<?, ?it/s]100%|██████████| 104/104 [00:00<00:00, 1083.89it/s]
+2026-08-07 18:24:06,814 INFO CMD rsepfirmware
+2026-08-07 18:24:06,902 INFO Personalizing IMG4 component RestoreKernelCache...
+2026-08-07 18:24:06,994 INFO UPLOAD RestoreKernelCache (16970452)
+  0%|          | 0/518 [00:00<?, ?it/s] 21%|██        | 107/518 [00:00<00:00, 1064.98it/s] 42%|████▏     | 216/518 [00:00<00:00, 1074.10it/s] 63%|██████▎   | 324/518 [00:00<00:00, 1064.23it/s] 83%|████████▎ | 431/518 [00:00<00:00, 1062.91it/s]100%|██████████| 518/518 [00:00<00:00, 1066.22it/s]
+2026-08-07 18:24:07,489 INFO bootx
+2026-08-07 18:27:43,708 INFO DONE NO_0x12AC

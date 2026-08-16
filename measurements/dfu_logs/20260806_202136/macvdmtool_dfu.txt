@@ -1,0 +1,3 @@
+DRY-RUN — not executed
+Command would be:
+/Users/<USER>/Desktop/macvdmtool/macvdmtool dfu

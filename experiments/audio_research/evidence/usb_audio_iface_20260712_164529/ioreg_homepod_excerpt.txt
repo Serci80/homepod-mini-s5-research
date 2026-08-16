@@ -1,0 +1,62 @@
+  +-o AppleT8132USBXHCI@00000000  <class AppleT8132USBXHCI, id 0x1000003a5, registered, matched, active, busy 0 (294 ms), retain 88>
+  | | {
+  | |   "IOClass" = "AppleT8132USBXHCI"
+  | |   "kUSBSleepPortCurrentLimit" = 3000
+  | |   "UsbHostControllerSoftRetryPolicy" = 0
+  | |   "IOPersonalityPublisher" = "com.apple.driver.usb.AppleSynopsysUSB40XHCI"
+  | |   "IOMatchedAtBoot" = Yes
+  | |   "IOPowerManagement" = {"ChildrenPowerState"=3,"DevicePowerState"=0,"CurrentPowerState"=3,"CapabilityFlags"=32768,"MaxPowerState"=4,"DriverPowerState"=0}
+  | |   "IOProviderClass" = "AppleARMIODevice"
+  | |   "IOProbeScore" = 10001
+  | |   "locationID" = 0
+  | |   "kUSBWakePortCurrentLimit" = 3000
+  | |   "IONameMatch" = "usb-drd,t8132"
+  | |   "CFBundleIdentifierKernel" = "com.apple.driver.usb.AppleSynopsysUSB40XHCI"
+  | |   "UsbHostControllerDeferRegisterService" = Yes
+  | |   "IOMatchCategory" = "usb-host"
+  | |   "CFBundleIdentifier" = "com.apple.driver.usb.AppleSynopsysUSB40XHCI"
+  | |   "IONameMatched" = "usb-drd,t8132"
+  | |   "UsbHostControllerUSB4LPMPolicy" = 1
+  | |   "UsbHostControllerTierLimit" = 6
+  | |   "controller-statistics" = {"kControllerStatIOCount"=69300,"kControllerStatPowerStateTime"={"kPowerStateInitialize"="5ms (0%)","kPowerStateOff"="18325573ms (76%)","kPowerStateSleep"="0ms (0%)","kPowerStateOn"="5701295ms (23%)","kPowerStateSuspended"="31011ms (0%)"},"kControllerStatSpuriousInterruptCount"=0}
+  | |   "UsbHostControllerProtocolRevision" = "3.1"
+  | |   "kUSBSleepSupported" = Yes
+  | | }
+  | | 
+  | +-o HomePod@00100000  <class IOUSBHostDevice, id 0x100001724, registered, matched, active, busy 0 (280 ms), retain 53>
+  |     {
+  |       "kUSBSerialNumberString" = "<REDACTED_UDID>"
+  |       "bDeviceClass" = 0
+  |       "UsbAppleDeviceECID" = <REDACTED_ECID_DEC>
+  |       "bDeviceSubClass" = 0
+  |       "iSerialNumber" = 3
+  |       "IOServiceDEXTEntitlements" = (("com.apple.developer.driverkit.transport.usb"))
+  |       "iProduct" = 2
+  |       "USB Serial Number" = "<REDACTED_UDID>"
+  |       "USB Vendor Name" = "Apple Inc."
+  |       "USBSpeed" = 3
+  |       "IOPowerManagement" = {"PowerOverrideOn"=Yes,"DevicePowerState"=2,"CurrentPowerState"=2,"CapabilityFlags"=32768,"MaxPowerState"=2,"DriverPowerState"=0}
+  |       "bNumConfigurations" = 1
+  |       "kUSBProductString" = "HomePod"
+  |       "kUSBVendorString" = "Apple Inc."
+  |       "USB Product Name" = "HomePod"
+  |       "iManufacturer" = 1
+  |       "idVendor" = 1452
+  |       "Device Speed" = 2
+  |       "kUSBCurrentConfiguration" = 1
+  |       "idProduct" = 4784
+  |       "bcdDevice" = 1281
+  |       "UsbDeviceSignature" = <REDACTED_BLOB>
+  |       "sessionID" = <REDACTED>
+  |       "USB Address" = 1
+  |       "SupportsIPhoneOS" = Yes
+  |       "IOCFPlugInTypes" = {"<UUID>"="IOUSBHostFamily.kext/Contents/PlugIns/IOUSBLib.bundle"}
+  |       "USBPortType" = 5
+  |       "UsbPowerSinkAllocation" = 500
+  |       "bDeviceProtocol" = 0
+  |       "locationID" = 1048576
+  |       "kUSBAddress" = 1
+  |       "bcdUSB" = 528
+  |       "bMaxPacketSize0" = 64
+  |     }
+  |     

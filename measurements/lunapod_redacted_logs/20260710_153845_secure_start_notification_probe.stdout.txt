@@ -1,0 +1,35 @@
+PROBE_START	secure_start_notification_probe
+mode	receive_only
+timeout_sec	3
+base_service_name	com.apple.mobile.insecure_notification_proxy
+options_dict	NULL
+api	AMDeviceSecureStartService
+api_signature	int AMDeviceSecureStartService(AMDeviceRef, CFStringRef, CFDictionaryRef, void **)
+api_source	nm -gU MobileDevice; tools/service_key_test.c
+SUBSCRIBE	0
+INTERFACE_TYPE	1
+AMDeviceIsPaired	1
+AMDeviceIsBackedByRSD	unavailable
+ProductType	AudioAccessory5,1
+AMDeviceConnect	0
+AMDeviceStartSession	0
+AMDeviceSecureStartService	0
+AMDeviceSecureStartService_hex	0x00000000
+errno_after_SecureStartService	0
+service_object_present	yes
+resolved_service_name	com.apple.mobile.insecure_notification_proxy
+shim_suffix_observed	no
+rsd_shim_path_expected	nicht bestimmbar
+fd_present	yes
+fd	10
+socket_so_type	1
+socket_local_family	AF_INET6
+socket_peer_family	AF_INET6
+recv_within_timeout	no
+recv_bytes	0
+close_rc	0
+closed_clean	yes
+service_invalidated	yes
+AMDeviceStopSession	0
+AMDeviceDisconnect	0
+PROBE_END	rc=0

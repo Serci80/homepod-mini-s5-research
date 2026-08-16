@@ -1,0 +1,145 @@
+{
+  "result": "NO_0x12AC",
+  "attempt": 5,
+  "stopped_on_0x12ac": false,
+  "no_asr_ramrod_session": true,
+  "skipped_IsLoadedByiBoot_except_TrustCache": true,
+  "components": [
+    {
+      "name": "RestoreTrustCache",
+      "len": 13084,
+      "sha256": "944f781ae751b5e05427487bf80302e4a8e826fa9495799a38889c5b15d06a93",
+      "command": "firmware",
+      "command_ok": false
+    },
+    {
+      "name": "RestoreRamDisk",
+      "len": 121641370,
+      "sha256": "f04b18e819af412435df2057090a3b61944fa062468bec943605145baae4fe3a",
+      "command": "ramdisk",
+      "command_ok": false
+    },
+    {
+      "name": "RestoreDeviceTree",
+      "len": 28406,
+      "sha256": "29f7c51b9fdb14b6559b8b061d9c3cc4f09edb45aec0e5d8282dcb7c4320ef6c",
+      "command": "devicetree",
+      "command_ok": false
+    },
+    {
+      "name": "RestoreSEP",
+      "len": 3398272,
+      "sha256": "3bc7eb6bb29578ed7b50e3ae774122144fcd28b10a0761cf675a7b100c614fc6",
+      "command": "rsepfirmware",
+      "command_ok": true
+    },
+    {
+      "name": "RestoreKernelCache",
+      "len": 16970452,
+      "sha256": "70c7b3e72316823aab12c9ad2212f9c308d197e6972ad350953856dccc4f7f48",
+      "command": null,
+      "command_ok": null
+    }
+  ],
+  "upload_order": [
+    {
+      "utc": "2026-08-07T16:17:53.618174Z",
+      "step": "set_autoboot",
+      "enable": false
+    },
+    {
+      "utc": "2026-08-07T16:17:53.632855Z",
+      "step": "upload",
+      "name": "RestoreTrustCache",
+      "len": 13084
+    },
+    {
+      "utc": "2026-08-07T16:17:53.641005Z",
+      "step": "command",
+      "command": "firmware",
+      "timeout_ms": 10000
+    },
+    {
+      "utc": "2026-08-07T16:17:53.827758Z",
+      "step": "upload",
+      "name": "RestoreRamDisk",
+      "len": 121641370
+    },
+    {
+      "utc": "2026-08-07T16:17:57.325665Z",
+      "step": "command",
+      "command": "ramdisk",
+      "timeout_ms": 120000
+    },
+    {
+      "utc": "2026-08-07T16:18:05.348291Z",
+      "step": "upload",
+      "name": "RestoreDeviceTree",
+      "len": 28406
+    },
+    {
+      "utc": "2026-08-07T16:18:05.350192Z",
+      "step": "command",
+      "command": "devicetree",
+      "timeout_ms": 30000
+    },
+    {
+      "utc": "2026-08-07T16:18:05.372264Z",
+      "step": "upload",
+      "name": "RestoreSEP",
+      "len": 3398272
+    },
+    {
+      "utc": "2026-08-07T16:18:05.469214Z",
+      "step": "command",
+      "command": "rsepfirmware",
+      "timeout_ms": 60000
+    },
+    {
+      "utc": "2026-08-07T16:18:05.653388Z",
+      "step": "upload",
+      "name": "RestoreKernelCache",
+      "len": 16970452
+    },
+    {
+      "utc": "2026-08-07T16:18:06.142103Z",
+      "step": "setenv",
+      "boot-args": "rd=md0 nand-enable-reformat=1 -progress"
+    },
+    {
+      "utc": "2026-08-07T16:18:06.151841Z",
+      "step": "bootx",
+      "b_request": 1
+    }
+  ],
+  "timing": {
+    "bootx_utc": "2026-08-07T16:18:06.151841Z",
+    "first_12ac": null,
+    "watch_events": [
+      {
+        "t_mono": 0.012664958,
+        "utc": "2026-08-07T16:18:06.195985Z",
+        "apple_pids": [
+          "0x1281"
+        ]
+      }
+    ],
+    "last_1281": {
+      "t_mono": 0.012664958,
+      "utc": "2026-08-07T16:18:06.195985Z",
+      "apple_pids": [
+        "0x1281"
+      ]
+    },
+    "first_empty": null,
+    "first_12ac_watch": null
+  },
+  "post_usb": [
+    {
+      "idProduct": 4737,
+      "idProduct_hex": "0x1281"
+    }
+  ],
+  "post_12ac_descriptors": null,
+  "pre_nonce": "<REDACTED_NONCE>"
+}

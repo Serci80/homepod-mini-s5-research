@@ -1,0 +1,82 @@
+{
+  "ipsw": "/Users/<USER>/Library/iTunes/HomePod Software Updates/AudioAccessory5,1_26.6_23L773_Restore.ipsw",
+  "ProductVersion": "26.6",
+  "ProductBuildVersion": "23L773",
+  "RestoreBehavior": "Erase",
+  "Variant": "Customer Erase Install (IPSW)",
+  "DeviceClass": "b520ap",
+  "components": {
+    "RestoreRamDisk": {
+      "Path": "094-97887-085.dmg",
+      "Personalize": true,
+      "IsLoadedByiBoot": false
+    },
+    "RestoreDeviceTree": {
+      "Path": "Firmware/all_flash/DeviceTree.b520ap.im4p",
+      "Personalize": true,
+      "IsLoadedByiBoot": false
+    },
+    "RestoreKernelCache": {
+      "Path": "kernelcache.release.b520",
+      "Personalize": true,
+      "IsLoadedByiBoot": false
+    },
+    "RestoreSEP": {
+      "Path": "Firmware/all_flash/sep-firmware.b520.RELEASE.im4p",
+      "Personalize": true,
+      "IsLoadedByiBoot": false
+    },
+    "RestoreTrustCache": {
+      "Path": "Firmware/094-97887-085.dmg.trustcache",
+      "Personalize": true,
+      "IsLoadedByiBoot": true
+    }
+  },
+  "IsLoadedByiBoot_list": [
+    {
+      "key": "ACIBT",
+      "path": "Firmware/ACIBTFirmware/BT_FW_m9.im4p",
+      "Personalize": true
+    },
+    {
+      "key": "ACIWIFI",
+      "path": "Firmware/aciwififirmware/wifi_armv7r_m9_rtkit_image.im4p",
+      "Personalize": true
+    },
+    {
+      "key": "ANE",
+      "path": "Firmware/ane/h11_ane_fw_mercury.im4p",
+      "Personalize": true
+    },
+    {
+      "key": "AOP",
+      "path": "Firmware/AOP/aopfw-b520aop.RELEASE.im4p",
+      "Personalize": true
+    },
+    {
+      "key": "GFX",
+      "path": "Firmware/agx/armfw_g11m.im4p",
+      "Personalize": true
+    },
+    {
+      "key": "RestoreRTP",
+      "path": "Firmware/rtpfw.im4p",
+      "Personalize": true
+    },
+    {
+      "key": "RestoreTrustCache",
+      "path": "Firmware/094-97887-085.dmg.trustcache",
+      "Personalize": true
+    },
+    {
+      "key": "SIO",
+      "path": "Firmware/SmartIOFirmware_ASCv2.im4p",
+      "Personalize": true
+    }
+  ],
+  "RestoreLogo": {
+    "RestoreLogo_present": false,
+    "action": "document_only_skip_send",
+    "reason": "Manifest has no RestoreLogo for this Erase identity"
+  }
+}

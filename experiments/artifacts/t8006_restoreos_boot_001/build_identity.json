@@ -1,0 +1,16 @@
+{
+  "ipsw": "/Users/<USER>/Library/iTunes/HomePod Software Updates/AudioAccessory5,1_26.6_23L773_Restore.ipsw",
+  "ProductVersion": "26.6",
+  "ProductBuildVersion": "23L773",
+  "RestoreBehavior": "Erase",
+  "Variant": "Customer Erase Install (IPSW)",
+  "RestoreLogo": "MISSING",
+  "paths": {
+    "RestoreRamDisk": "094-97887-085.dmg",
+    "RestoreDeviceTree": "Firmware/all_flash/DeviceTree.b520ap.im4p",
+    "RestoreKernelCache": "kernelcache.release.b520",
+    "RestoreSEP": "Firmware/all_flash/sep-firmware.b520.RELEASE.im4p",
+    "RestoreTrustCache": "Firmware/094-97887-085.dmg.trustcache"
+  },
+  "IsLoadedByiBoot": ["ACIBT", "ACIWIFI", "ANE", "AOP", "GFX", "RestoreRTP", "RestoreTrustCache", "SIO"]
+}

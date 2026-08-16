@@ -1,0 +1,19 @@
+# HomePod USB interface summary (BootedOS, idProduct=4784 / 0x12B0)
+# Source: ioreg IOUSBHostDevice subtree, 2026-07-12
+
+Device:
+  USB Product Name = HomePod
+  idVendor = 1452 (0x05AC)
+  idProduct = 4784 (0x12B0)
+  bDeviceClass = 0 (defined at interface level)
+
+Interfaces observed:
+  @0  "Apple USB Multiplexor"   bInterfaceClass = 255 (Vendor Specific)
+  @1  "NCM Control"             bInterfaceClass = 2   (CDC Communications)
+  @2  "NCM Data"                bInterfaceClass = 10  (CDC Data)
+  @3  "NCM Control"             bInterfaceClass = 2   (CDC Communications)
+  @4  "NCM Data"                bInterfaceClass = 10  (CDC Data)
+
+USB Audio class (bInterfaceClass = 1): NOT OBSERVED
+AppleUSBAudio / IOAudioEngine tied to HomePod: NOT OBSERVED
+SPAudioDataType HomePod entry: NOT OBSERVED (only Mac built-in + Teams virtual)

@@ -1,0 +1,145 @@
+%{public}@ got incoming remoted bonjour connection
+%{public}@> NCM interface not ready
+%{public}@> Treating ncm host as trusted on research VM
+%{public}@> attempting hello but bonjour endpoint previously gone away so discarding device
+%{public}@> attempting to wait for connection from peer but bonjour endpoint previously gone away so discarding device
+%{public}@> can't create bonjour parameters: %{darwin.errno}d
+%{public}@> cancelling bonjour listener
+%{public}@> create bonjour listener done
+%{public}@> create bonjour listener start
+%{public}@> ncm failed to connect with %{errno}d
+@"RSDLocalService"
+@"RSDNCMInterface"
+@"RSDNetworkInterface"
+@"RSDRemoteDevice"
+@"RSDRemoteNCMDevice"
+AppleUSBDeviceNCMData
+AppleUSBDeviceNCMPrivateEthernetInterface
+AppleUSBNCMData
+AppleUSBNCMDataAux
+B16@?0@"RSDRemoteDevice"8
+BonjourPeer
+CoreDevice
+Delivering RSD event to %{public}s for device %{public}s
+Enable watchdog on ncm-host
+Failed to create bonjour connection parameters
+IOServiceAddInterestNotification on ncm interface: 0x%x
+Ignore NCM interface for display backend
+Initializing ncm device backend
+Initializing ncm host backend
+Must overwrite -[RSDRemoteDevice interface_index] in subclass
+Must overwrite -[RSDRemoteDevice needsConnect] in subclass
+Must overwrite -[RSDRemoteDevice remote_address] in subclass
+Must overwrite -[RSDRemoteDevice type] in subclass
+NCM device attached
+NCM device is display
+Not using the public NCM interface due to the existence of private NCM interface
+RSDComputeControllerBrowser
+RSDComputeControllerDeviceEndpoint
+RSDEventRegistration
+RSDListener
+RSDLocalService
+RSDLocalServiceListener
+RSDLocalServiceSocketListener
+RSDNCMInterface
+RSDNetworkInterface
+RSDPreferences
+RSDRemoteBonjourPeerDevice
+RSDRemoteComputeControllerDevice
+RSDRemoteComputeNodeDevice
+RSDRemoteCoreDeviceDevice
+RSDRemoteDevice
+RSDRemoteDeviceAsyncConnection
+RSDRemoteDeviceClientAdditions
+RSDRemoteDisplayHostDevice
+RSDRemoteEOSDevice
+RSDRemoteLoopbackDevice
+RSDRemoteMultiverseDevice
+RSDRemoteMultiverseHostDevice
+RSDRemoteNCMDevice
+RSDRemoteNCMDeviceDevice
+RSDRemoteNCMHostDevice
+RSDRemoteNetworkPeerDevice
+RSDRemoteService
+RSDRemoteServiceClientAdditions
+RSDVirtioHostListener
+RSDVirtualMachineDeviceCommon
+RSDVirtualMachineDeviceDevice
+RSDVirtualMachineHostDevice
+RSDVirtualMachineSocketObserver
+Registered for RSD events: %{public}s
+Removing RSD events registration: %{public}s
+T@"NSObject<OS_nw_endpoint>",&,N,V_bonjour_endpoint
+T@"RSDLocalService",&,N,V_service
+T@"RSDNCMInterface",&,N,V_interface
+T@"RSDNetworkInterface",R,N,V_interface
+T@"RSDRemoteDevice",W,N,V_device
+T@"RSDRemoteNCMDevice",&,N,V_device
+TLS is %s for NCM peers%s
+Using the public NCM interface
+_bonjour_endpoint
+_remoted._tcp
+_remoted_bp._tcp
+_remoted_compute._tcp
+assertion failure: "!ncm_iokit_ctx" -> %llu
+assertion failure: "!uuid_is_null(self->bonjour_uuid)" -> %llu
+assertion failure: "(strncmp(ifname, "en", strlen("en")) == 0) || (strncmp(ifname, "anpi", strlen("anpi")) == 0)" -> %llu
+assertion failure: "bonjour_browser" -> %llu
+assertion failure: "bonjour_listener" -> %llu
+assertion failure: "ncm_iokit_ctx" -> %llu
+assertion failure: "new_state == RSD_NCM_INTERFACE_STATE_ACTIVE || new_state == RSD_NCM_INTERFACE_STATE_DETACHED" -> %llu
+assertion failure: "new_state == RSD_NCM_INTERFACE_STATE_ATTACHED || new_state == RSD_NCM_INTERFACE_STATE_ADDRESSED || new_state == RSD_NCM_INTERFACE_STATE_DETACHED" -> %llu
+assertion failure: "new_state == RSD_NCM_INTERFACE_STATE_ATTACHED || new_state == RSD_NCM_INTERFACE_STATE_DETACHED" -> %llu
+assertion failure: "nw_endpoint_get_type(browsed_endpoint) == nw_endpoint_type_bonjour_service" -> %llu
+assertion failure: "self.bonjour_endpoint" -> %llu
+bonjour
+bonjour disabled
+bonjour enabled
+bonjour peer not initialized on this platform, bailing
+bonjour wasn't enabled, ignore disabling request
+bonjour-interface-name
+bonjourUUID
+bonjour_endpoint
+bonjour_listener
+bonjour_uuid
+browsing for other bonjour remoted instances
+create bonjour listener done
+createBonjourListener
+disable_bonjour
+disabling bonjour
+enable bonjour peer on %s failed after maximum retries
+enable_bonjour
+enable_bonjour_loopback
+enabling bonjour
+enabling bonjour for interface name:%s index:%d
+failed to create RSDNetworkInterface: %{public}@
+failed to enable bonjour as it's already enabled
+failed to enable bonjour due to invalid interface name
+failed to enable bonjour peer
+failed to extract bonjour interface name
+ignoring bonjour event for own uuid
+impossible became possible: more than one RSD device with the same endpoint
+impossible became possible: more than one RSD device with the same remote address: %{network:in6_addr}.16P
+impossible became possible: more than one RSD device with the same uuid
+init bonjour listener done
+init bonjour listener start
+initWithInterface:endpoint:bonjourUUID:
+initializing CoreDevice backend
+initializing bonjour peer device
+listenOnBonjourName:type:domain:configureTLS:connectionHandler:
+munging uuid and not ignoring bonjour event for own uuid due to loopback test mode
+ncm-%d
+ncm-tls-requirement
+ncm_common
+ncm_device
+ncm_host
+ncmhost-%d
+received bonjour browser error: %@
+remotexpc-bonjour-enabled
+rsd_ncm_tls_requirement
+rsd_no_bonjour
+setBonjour_endpoint:
+unexpected bonjour browser state: %d
+unexpected duplicate bonjour uuid
+v16@?0@"RSDNCMInterface"8
+wEml4f2d8IktTRcNHwqKzUgzPJV3CyKh2KNCMEAwDwYDVR0TAQH/BAUwAwEB/zAd

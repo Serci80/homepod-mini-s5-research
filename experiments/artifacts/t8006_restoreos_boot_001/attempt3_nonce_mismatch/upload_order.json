@@ -1,0 +1,13 @@
+[
+  {
+    "utc": "2026-08-07T16:05:32.232884Z",
+    "step": "send_component_and_command",
+    "name": "ACIBT",
+    "command": "firmware"
+  },
+  {
+    "utc": "2026-08-07T16:05:32.233025Z",
+    "step": "send_component",
+    "name": "ACIBT"
+  }
+]

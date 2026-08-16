@@ -1,0 +1,5 @@
+NOT_EXECUTED: remotectl get-property ncm-1 com.apple.mobile.lockdown.remote.untrusted <property>
+NOT_EXECUTED: AMDeviceConnect + AMDeviceStartSession + AMDeviceCopyValue
+NOT_EXECUTED: remotectl netcat/relay to lockdown.remote.untrusted
+NOT_EXECUTED: devicectl device info details
+NOT_EXECUTED: any StartService for non-lockdown services

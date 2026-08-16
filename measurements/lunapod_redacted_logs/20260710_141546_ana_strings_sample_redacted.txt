@@ -1,0 +1,2 @@
+total_strings_ge4	0
+

@@ -1,0 +1,14 @@
+{
+  "EnablePressuredExit" => true
+  "EnableTransactions" => true
+  "Label" => "com.apple.AMPDevicesAgent"
+  "MachServices" => {
+    "com.apple.amp.devicesd" => true
+    "com.apple.amp.library.devicecontents" => true
+  }
+  "ProcessType" => "Adaptive"
+  "ProgramArguments" => [
+    0 => "/System/Library/PrivateFrameworks/AMPDevices.framework/Versions/A/Support/AMPDevicesAgent"
+    1 => "--launchd"
+  ]
+}

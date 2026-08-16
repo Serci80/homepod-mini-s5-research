@@ -1,0 +1,70 @@
+[2026-08-12T18:35:57Z] Status aktualisieren…
+[2026-08-12T18:36:23Z] macvdmtool: OK
+[2026-08-12T18:36:23Z] idevice_id: (leer)
+[2026-08-12T18:36:23Z] AppleUVDM HomePod: true
+[2026-08-12T18:36:23Z] Status: AppleUVDM-Verbindung erkannt
+[2026-08-12T18:36:23Z] Geplanter Befehl (einziger Perform-Pfad): /Users/<USER>/Desktop/macvdmtool/macvdmtool dfu
+[2026-08-12T18:36:31Z] Status aktualisieren…
+[2026-08-12T18:36:57Z] macvdmtool: OK
+[2026-08-12T18:36:57Z] idevice_id: <REDACTED_DEVICE_ID>
+[2026-08-12T18:36:57Z] ProductType <REDACTED_DEVICE_ID>: AudioAccessory5,1
+[2026-08-12T18:36:57Z] AppleUVDM HomePod: true
+[2026-08-12T18:36:57Z] Status: HomePod BootedOS erkannt
+[2026-08-12T18:36:57Z] Geplanter Befehl (einziger Perform-Pfad): /Users/<USER>/Desktop/macvdmtool/macvdmtool dfu
+[2026-08-12T18:37:01Z] === DFU-Lauf (genau einmal) ===
+[2026-08-12T18:37:27Z] Starte Administrator-Dialog für: /Users/<USER>/Desktop/macvdmtool/macvdmtool dfu
+[2026-08-12T18:37:32Z] --- macvdmtool stdout/stderr ---
+[2026-08-12T18:37:32Z] Mac type: J713AP
+Looking for HPM devices...
+Found: IOService:/AppleARMPE/arm-io@10F00000/AppleH16GFamilyIO/nub-spmi-a0@88908000/AppleSPMIController/hpm0@C/AppleHPMARMSPMI
+Connection: Source
+Status: DBMa
+Rebooting target into DFU mode... VDM send: 0x05ac8012 0x00000106 0x80010000
+--- VDM exchange ---
+Sent (3 word(s)):
+  [0] 0x05ac8012
+  [1] 0x00000106
+  [2] 0x80010000
+RX status byte: 0x25 (SOP nibble=2, object_count=5)
+Received (5 word(s)):
+  [0] 0x05ac8052
+  [1] 0x44440000
+  [2] 0x00000000
+  [3] 0x00000000
+  [4] 0x00000000
+Header:     0x05ac8052
+Command ID: 0x12
+Reply type: ACK
+Payload 32-bit:
+  [1] 0x44440000
+  [2] 0x00000000
+  [3] 0x00000000
+  [4] 0x00000000
+Payload as packed 16-bit IDs:
+  word[1]=0x44440000 -> 0x0000, 0x4444
+  word[2]=0x00000000 -> 0x0000, 0x0000
+  word[3]=0x00000000 -> 0x0000, 0x0000
+  word[4]=0x00000000 -> 0x0000, 0x0000
+--- end VDM exchange ---
+OK
+Exiting DBMa mode... OK
+[2026-08-12T18:37:32Z] --- end macvdmtool ---
+[2026-08-12T18:37:32Z] VDM ACK erkannt: true
+[2026-08-12T18:37:32Z] Verifikation: irecovery -q (max 20 s)…
+[2026-08-12T18:37:34Z] CPID: 0x8006
+CPRV: 0x11
+BDID: 0x22
+ECID: <REDACTED_DEVICE_ID>
+CPFM: 0x03
+SCEP: 0x01
+IBFL: 0x3c
+SRTG: iBoot-3988.0.0.2.12
+SRNM: N/A
+IMEI: N/A
+NONC: <REDACTED_NONCE>
+SNON: <REDACTED_NONCE>
+MODE: DFU
+PRODUCT: AudioAccessory5,1
+MODEL: b520ap
+NAME: HomePod mini
+[2026-08-12T18:37:34Z] result.json → /Users/<USER>/Desktop/HomePod_DFU_Logs/20260812_203701
