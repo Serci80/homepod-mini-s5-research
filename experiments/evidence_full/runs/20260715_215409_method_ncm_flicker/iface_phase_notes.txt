@@ -1,0 +1,13 @@
+# NCM interface state by phase
+Method: ifconfig en12/en13 down|up via osascript administrator privileges (plain sudo needed password; networksetup has no service for en12/en13).
+
+## before_down
+evidence/runs/20260715_215409_method_ncm_flicker/iface_logs/en13_before_down.txt:	inet <PRIVATE_IP> netmask 0xffff0000 broadcast <PRIVATE_IP>
+evidence/runs/20260715_215409_method_ncm_flicker/iface_logs/en13_before_down.txt:	status: active
+evidence/runs/20260715_215409_method_ncm_flicker/iface_logs/en12_before_down.txt:	status: active
+## after_down (verified inactive)
+	status: inactive
+	status: inactive
+## after_up (verified active)
+	status: active
+	status: active

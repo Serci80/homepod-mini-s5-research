@@ -1,0 +1,21 @@
+Executable=/usr/libexec/IOMFB_bics_daemon
+Identifier=com.apple.IOMFB_bics_daemon
+Format=Mach-O thin (arm64e)
+CodeDirectory v=20400 size=1204 flags=0x0(none) hashes=27+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=dc9c825113cd54209e8b5c9ae1e1f3260d3a0a6e
+CandidateCDHashFull sha256=dc9c825113cd54209e8b5c9ae1e1f3260d3a0a6ed670dcc946bc2bc8a2f8d744
+Hash choices=sha256
+CMSDigest=dc9c825113cd54209e8b5c9ae1e1f3260d3a0a6ed670dcc946bc2bc8a2f8d744
+CMSDigestType=2
+CDHash=dc9c825113cd54209e8b5c9ae1e1f3260d3a0a6e
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=12 Nov 2025 at 5:48:59 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=76

@@ -1,0 +1,22 @@
+Executable=/System/Library/PrivateFrameworks/MobileSoftwareUpdate.framework/Versions/A/XPCServices/com.apple.MobileSoftwareUpdate.CleanupPreparePathService.xpc/Contents/MacOS/com.apple.MobileSoftwareUpdate.CleanupPreparePathService
+Identifier=com.apple.MobileSoftwareUpdate.CleanupPreparePathService
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20500 size=14489 flags=0x12300(hard,kill,library-validation,runtime) hashes=441+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=ff5bb288909ea8f9a6f805b0c978e90ee8538260
+CandidateCDHashFull sha256=ff5bb288909ea8f9a6f805b0c978e90ee853826006c8ac56bbb1ddd536d64ed3
+Hash choices=sha256
+CMSDigest=ff5bb288909ea8f9a6f805b0c978e90ee853826006c8ac56bbb1ddd536d64ed3
+CMSDigestType=2
+CDHash=ff5bb288909ea8f9a6f805b0c978e90ee8538260
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=21 Nov 2025 at 5:41:51 AM
+Info.plist entries=22
+TeamIdentifier=not set
+Runtime Version=26.2.0
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=104

@@ -1,0 +1,21 @@
+Executable=/usr/libexec/cc_fips_test
+Identifier=com.apple.cc_fips_test
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=463 flags=0x0(none) hashes=9+2 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=e301d7ca43ce21f596bc3cb32d7e9385536027c9
+CandidateCDHashFull sha256=e301d7ca43ce21f596bc3cb32d7e9385536027c9a80c3493a3427f0c7b1d1cd2
+Hash choices=sha256
+CMSDigest=e301d7ca43ce21f596bc3cb32d7e9385536027c9a80c3493a3427f0c7b1d1cd2
+CMSDigestType=2
+CDHash=e301d7ca43ce21f596bc3cb32d7e9385536027c9
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 3:07:11 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=72

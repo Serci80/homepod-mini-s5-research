@@ -1,0 +1,14 @@
+=== SoundBoardFramework ===
+com.apple.airplay.prefsChanged
+com.apple.Sharing.prefsChanged
+=== HomePodSettingsDaemon ===
+com.apple.airplay.prefsChanged
+com.apple.mobileipod-prefsChanged
+=== ManagedConfiguration ===
+com.apple.airplay.prefsChanged
+=== AirPlaySupport ===
+APSSettingsSetUseXPCHelper
+APSSettingsSetCString
+APSSettingsSetInt64
+APSSettingsSetNumber
+com.apple.airplay.prefsChanged

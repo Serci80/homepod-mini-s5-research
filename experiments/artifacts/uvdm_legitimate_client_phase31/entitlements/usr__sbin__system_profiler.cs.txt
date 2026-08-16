@@ -1,0 +1,21 @@
+Executable=/usr/sbin/system_profiler
+Identifier=com.apple.system_profiler
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=882 flags=0x0(none) hashes=17+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=096a2868d81e20846e899573e07dbb9bf1d89e76
+CandidateCDHashFull sha256=096a2868d81e20846e899573e07dbb9bf1d89e76a06eb35647566a7a13f2d5bb
+Hash choices=sha256
+CMSDigest=096a2868d81e20846e899573e07dbb9bf1d89e76a06eb35647566a7a13f2d5bb
+CMSDigestType=2
+CDHash=096a2868d81e20846e899573e07dbb9bf1d89e76
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:03:11 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=76

@@ -1,0 +1,35 @@
+ACUEnterRecoveryCLICommand
+ACURestoreBackupCLICommand
+ACURestoreDeviceCLICommand
+Attempt to revive a device from recovery mode.
+Devices must be freshly erased before backups can be restored to them.
+Force attached devices into recovery mode. (INTERNAL)
+If --source is passed, each device will restore from the backup of that name
+Inspecting restore build data...
+Placed device %@ into recovery mode.
+Recovery
+Restore
+Restore a backup to an iOS device.
+RestoreCompleted
+Restored System on %@.
+Restored backup to %@.
+Skip the Restore Completed pane of Setup Assistant after a restore.
+enter-recovery
+firmwareVolumeWithRestoreBuildsData:forVolume:error:
+https://purplerestore.apple.com/index/v5_all_builds.plist
+in the MobileSync directory. Otherwise, each device will try to restore from
+localizedRecoverySuggestion
+recovery
+recoveryOptions
+restore
+restore-backup
+restoreGraphicsState
+setForceRestore:
+setRestoreOptions:
+setRestorePolicy:
+skip-restore
+skip-restore-completed
+tb_restore
+toolbarRestore
+touchbarRestore
+touchbar_restore

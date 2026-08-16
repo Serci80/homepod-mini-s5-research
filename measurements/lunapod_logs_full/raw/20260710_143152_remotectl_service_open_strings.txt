@@ -1,0 +1,5 @@
+ProxyCommand /usr/local/bin/remotectl netcat -F %h com.apple.internal.ssh
+Unable to find service "%s"
+Unable to find service %s/%s
+netcat
+usage: remotectl netcat (type|name|uuid|trait) service

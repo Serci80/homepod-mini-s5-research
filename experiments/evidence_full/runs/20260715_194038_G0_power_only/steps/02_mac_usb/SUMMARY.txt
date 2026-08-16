@@ -1,0 +1,61 @@
+ts=2026-07-15T17:44:52Z
+=== Device ===
+Name             Hostname                        Identifier                             State                Model                           
+--------------   -----------------------------   ------------------------------------   ------------------   --------------------------------
+Focus-RS         Focus-RS.coredevice.local       <UUID_REDACTED>   unavailable          iPhone 16 Pro (iPhone17,1)      
+<DEVICE_NAME>   <DEVICE_NAME>-2.coredevice.local   <UUID_REDACTED>   connected (no DDI)   HomePod mini (AudioAccessory5,1)
+=== remotectl ===
+<UUID_REDACTED> ncm-1            AudioAccessory5,1 B520AP   26.5 (23L471/-) -
+<UUID_REDACTED> coredevice-3     AudioAccessory5,1 B520AP   26.5 (23L471/-) -
+=== USB ===
+15:  |   "kUSBProductString" = "HomePod"
+20:  |   "Device Speed" = 2
+22:  |   "idProduct" = 4784
+30:  |   "UsbPowerSinkAllocation" = 500
+43:  |     "idProductArray" = (4752,4768,4784)
+44:  |     "idProductMask" = 65520
+60:  | |   "idProduct" = 4784
+94:  | |   "idProduct" = 4784
+134:  | |   "idProduct" = 4784
+176:  |   |   "idProduct" = 4784
+251:  | |   "idProduct" = 4784
+291:    |   "idProduct" = 4784
+335:      |   "idProduct" = 4784
+=== Host ===
+  "BuildVersion" => "23L471"
+  "FirmwareVersion" => "iBoot-13822.120.5"
+  "HostAttached" => true
+  "ProductType" => "AudioAccessory5,1"
+  "TrustedHostAttached" => true
+=== Battery ===
+{
+  "BatteryCurrentCapacity" => 100
+  "BatteryIsCharging" => false
+  "ExternalChargeCapable" => true
+  "ExternalConnected" => true
+  "GasGaugeCapability" => false
+  "HasBattery" => false
+}
+=== AirPlay ===
+19:44:28.137  Add        3  11 local.               _airplay._tcp.       <DEVICE_NAME>
+19:44:28.137  Add        3   1 local.               _airplay._tcp.       MacBook Air von <USER>
+19:44:28.137  Add        3  11 local.               _airplay._tcp.       MacBook Air von <USER>
+19:44:28.137  Add        3  20 local.               _airplay._tcp.       MacBook Air von <USER>
+19:44:28.137  Add        3  21 local.               _airplay._tcp.       MacBook Air von <USER>
+19:44:28.137  Add        2  11 local.               _airplay._tcp.       Samuel
+=== Resolve WZ2 ===
+=== HAP ===
+19:44:38.161  Add        3  20 local.               _hap._tcp.           HomePodSensor 138543
+19:44:38.161  Add        3  21 local.               _hap._tcp.           HomePodSensor 138543
+19:44:38.161  Add        2  11 local.               _hap._tcp.           HomePodSensor 138543
+=== Companion ===
+19:44:43.175  Add        3  11 local.               _companion-link._tcp. <DEVICE_NAME>
+19:44:43.175  Add        3   1 local.               _companion-link._tcp. MacBook Air von <USER>
+19:44:43.175  Add        3  20 local.               _companion-link._tcp. MacBook Air von <USER>
+19:44:43.175  Add        3  21 local.               _companion-link._tcp. MacBook Air von <USER>
+19:44:43.175  Add        3  20 local.               _companion-link._tcp. <DEVICE_NAME>
+19:44:43.175  Add        3  21 local.               _companion-link._tcp. <DEVICE_NAME>
+19:44:43.175  Add        3  11 local.               _companion-link._tcp. <DEVICE_NAME>
+19:44:43.175  Add        3  11 local.               _companion-link._tcp. MacBook Air von <USER>
+19:44:43.175  Add        2  11 local.               _companion-link._tcp. Samuel
+=== Power-only folder exists? ===

@@ -1,0 +1,21 @@
+Executable=/usr/sbin/postcat
+Identifier=com.apple.postcat
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=1866 flags=0x0(none) hashes=53+2 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=a7e38ba39b3e6f64810f6e4a5064afe44b53ebe9
+CandidateCDHashFull sha256=a7e38ba39b3e6f64810f6e4a5064afe44b53ebe9708086e77c469805a150022f
+Hash choices=sha256
+CMSDigest=a7e38ba39b3e6f64810f6e4a5064afe44b53ebe9708086e77c469805a150022f
+CMSDigestType=2
+CDHash=a7e38ba39b3e6f64810f6e4a5064afe44b53ebe9
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:10:35 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=68

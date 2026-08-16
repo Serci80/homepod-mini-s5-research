@@ -1,0 +1,23 @@
+Executable=/usr/sbin/kextstat
+Identifier=com.apple.kextstat
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=779 flags=0x0(none) hashes=14+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha1=0960db91c5b1aa107aad0cf5d7c3288507a73cf3
+CandidateCDHashFull sha1=0960db91c5b1aa107aad0cf5d7c3288507a73cf3
+CandidateCDHash sha256=198f101a00f44f27185b1f96aab0710311c2e88a
+CandidateCDHashFull sha256=198f101a00f44f27185b1f96aab0710311c2e88aaefe0415c0a4237da65a9bce
+Hash choices=sha1,sha256
+CMSDigest=985382b76fda421c739ac6b7bf47cad6c567dfc69dffa5eb61bf8c4d751b9dee
+CMSDigestType=2
+CDHash=198f101a00f44f27185b1f96aab0710311c2e88a
+Signature size=4523
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=19 Nov 2025 at 6:22:24 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=68

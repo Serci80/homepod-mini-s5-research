@@ -1,0 +1,21 @@
+Executable=/Applications/Raspberry Pi Imager.app/Contents/PlugIns/quick/libqmlfolderlistmodelplugin.dylib
+Identifier=libqmlfolderlistmodelplugin
+Format=Mach-O universal (x86_64 arm64)
+CodeDirectory v=20500 size=615 flags=0x10000(runtime) hashes=13+2 location=embedded
+Hash type=sha256 size=32
+CandidateCDHash sha256=67199d3626b7dce35b1b1f2a4928feaf48f20761
+CandidateCDHashFull sha256=67199d3626b7dce35b1b1f2a4928feaf48f20761c70582745df7e426bcb9cefc
+Hash choices=sha256
+CMSDigest=67199d3626b7dce35b1b1f2a4928feaf48f20761c70582745df7e426bcb9cefc
+CMSDigestType=2
+CDHash=67199d3626b7dce35b1b1f2a4928feaf48f20761
+Signature size=8999
+Authority=Developer ID Application: Raspberry Pi Trading Ltd (8RDZTRXE62)
+Authority=Developer ID Certification Authority
+Authority=Apple Root CA
+Timestamp=21 Jul 2025 at 12:02:52 PM
+Info.plist=not bound
+TeamIdentifier=8RDZTRXE62
+Runtime Version=14.4.0
+Sealed Resources=none
+Internal requirements count=1 size=188

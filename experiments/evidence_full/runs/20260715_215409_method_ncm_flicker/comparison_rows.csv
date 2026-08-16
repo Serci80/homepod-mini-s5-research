@@ -1,0 +1,5 @@
+label,ts,usb_pid,usb_sink,coredevice,ncm_ifaces,ncm_ioreg,airplay_browse,airplay_resolve,airplay_flags,raop_browse,raop_resolve,raop_sf,companion_resolve,companion_port,hap_resolve,hap_port,rtsp_ok
+01_baseline,2026-07-15T19:54:16Z,0x12B0,500,connected,2,1,0,1,0x180404,0,1,0x180404,1,49153,1,63452,0
+02_ncm_down,2026-07-15T19:55:49Z,0x12B0,500,connected,2,1,0,1,0x180404,0,1,0x180404,1,49153,1,63452,0
+03_ncm_down_hold,2026-07-15T19:56:37Z,0x12B0,500,connected,2,1,0,1,0x180404,0,1,0x180404,1,49153,1,63452,0
+04_ncm_up,2026-07-15T19:57:15Z,0x12B0,500,connected,2,1,0,1,0x180404,0,1,0x180404,1,49153,1,63452,0

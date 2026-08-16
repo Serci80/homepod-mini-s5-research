@@ -1,0 +1,17 @@
+=== irecovery -q ===
+CPID: 0x8006
+CPRV: 0x11
+BDID: 0x22
+ECID: <YOUR_ECID>
+CPFM: 0x03
+SCEP: 0x01
+IBFL: 0x3d
+SRTG: N/A
+SRNM: <YOUR_SERIAL>
+IMEI: N/A
+NONC: <YOUR_APNONCE>
+SNON: <YOUR_SEPNONCE>
+MODE: Recovery
+PRODUCT: AudioAccessory5,1
+MODEL: b520ap
+NAME: HomePod mini

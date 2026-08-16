@@ -1,0 +1,21 @@
+Executable=/usr/sbin/ckksctl
+Identifier=com.apple.ckksctl
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=1034 flags=0x0(none) hashes=22+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=b7b12fef5f95f4dece1b6ad0bf90e3a66f44ee88
+CandidateCDHashFull sha256=b7b12fef5f95f4dece1b6ad0bf90e3a66f44ee88c0e55c579be253c6139c15d3
+Hash choices=sha256
+CMSDigest=b7b12fef5f95f4dece1b6ad0bf90e3a66f44ee88c0e55c579be253c6139c15d3
+CMSDigestType=2
+CDHash=b7b12fef5f95f4dece1b6ad0bf90e3a66f44ee88
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 7:35:40 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=68

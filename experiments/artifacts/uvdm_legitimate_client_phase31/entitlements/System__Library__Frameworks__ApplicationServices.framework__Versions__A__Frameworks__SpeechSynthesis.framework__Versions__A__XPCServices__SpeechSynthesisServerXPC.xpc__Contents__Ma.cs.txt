@@ -1,0 +1,21 @@
+Executable=/System/Library/Frameworks/ApplicationServices.framework/Versions/A/Frameworks/SpeechSynthesis.framework/Versions/A/XPCServices/SpeechSynthesisServerXPC.xpc/Contents/MacOS/SpeechSynthesisServerXPC
+Identifier=com.apple.speech.SpeechSynthesisServerXPC
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=770 flags=0x0(none) hashes=13+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=15d59b0d7ed0bbe460a7ef79702311d1bbdf4c20
+CandidateCDHashFull sha256=15d59b0d7ed0bbe460a7ef79702311d1bbdf4c2018c1678d005841833e1af5ef
+Hash choices=sha256
+CMSDigest=15d59b0d7ed0bbe460a7ef79702311d1bbdf4c2018c1678d005841833e1af5ef
+CMSDigestType=2
+CDHash=15d59b0d7ed0bbe460a7ef79702311d1bbdf4c20
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 7:18:00 AM
+Info.plist entries=21
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=92

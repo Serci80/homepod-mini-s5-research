@@ -1,0 +1,32 @@
+# remotectl echo / echo-file — belegte Keys und Werte (nur lokal)
+
+## Fest verdrahteter RSD-Service
+com.apple.internal.xpc.remote.echo
+
+## resolve_device Matching-Keys (remote_device_copy_device_matching)
+DeviceType
+DeviceName
+DeviceUUID
+AvailableService
+
+## echo-file Request-Dictionary
+file                    -> xpc_file_transfer (from path)
+DisableFileReflection   -> true (bool)
+
+## echo stdin
+# Kein festes Key-Schema — freies JSON -> __CFXPCCreateXPCObjectFromCFObject
+# Parser: NSJSONSerialization JSONObjectWithData:options:4
+
+## getopt
+echo: v:d:
+  -v -> strtoll base 10 -> set_local_service_version
+  -d -> device selector + AvailableService filter
+
+## RemoteXPC API-Reihenfolge (beide)
+xpc_remote_connection_create_with_remote_service(service, queue, 0)
+xpc_remote_connection_set_event_handler
+[xpc_remote_connection_set_local_service_version]
+xpc_remote_connection_activate
+xpc_remote_connection_get_remote_service_version (print)
+xpc_remote_connection_send_message
+[xpc_remote_connection_send_barrier + cancel on echo stdin end]

@@ -1,0 +1,21 @@
+Executable=/usr/libexec/wifianalyticsd
+Identifier=com.apple.wifianalyticsd
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=9777 flags=0x0(none) hashes=295+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=a85c28f5ecb0d3ee1b86114f722ce6bc51decc9b
+CandidateCDHashFull sha256=a85c28f5ecb0d3ee1b86114f722ce6bc51decc9b33ce6ea52c94d588f5cc8925
+Hash choices=sha256
+CMSDigest=a85c28f5ecb0d3ee1b86114f722ce6bc51decc9b33ce6ea52c94d588f5cc8925
+CMSDigestType=2
+CDHash=a85c28f5ecb0d3ee1b86114f722ce6bc51decc9b
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=15 Nov 2025 at 3:23:16 AM
+Info.plist entries=10
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=72

@@ -1,0 +1,21 @@
+Executable=/Applications/iTerm.app/Contents/XPCServices/iTerm2SandboxedWorker.xpc/Contents/MacOS/iTerm2SandboxedWorker
+Identifier=com.iterm2.sandboxed-worker
+Format=bundle with Mach-O universal (x86_64 arm64)
+CodeDirectory v=20500 size=1991 flags=0x10000(runtime) hashes=55+3 location=embedded
+Hash type=sha256 size=32
+CandidateCDHash sha256=5c5b829b6fca3372ea1728b732eca98df248469d
+CandidateCDHashFull sha256=5c5b829b6fca3372ea1728b732eca98df248469daa9bbb41112a0c2d220f7967
+Hash choices=sha256
+CMSDigest=5c5b829b6fca3372ea1728b732eca98df248469daa9bbb41112a0c2d220f7967
+CMSDigestType=2
+CDHash=5c5b829b6fca3372ea1728b732eca98df248469d
+Signature size=8977
+Authority=Developer ID Application: GEORGE NACHMAN (H7V7XYVQ7D)
+Authority=Developer ID Certification Authority
+Authority=Apple Root CA
+Timestamp=2 Jun 2026 at 10:15:59 PM
+Info.plist entries=21
+TeamIdentifier=H7V7XYVQ7D
+Runtime Version=26.4.0
+Sealed Resources version=2 rules=13 files=2
+Internal requirements count=1 size=220

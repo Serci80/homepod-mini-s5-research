@@ -1,0 +1,21 @@
+Executable=/System/Library/Extensions/AppleIntelGraphicsShared.bundle/Contents/MacOS/libMTLIGCCompilerPlugin.dylib
+Identifier=com.apple.libMTLIGCCompilerPlugin
+Format=Mach-O thin (x86_64h)
+CodeDirectory v=20400 size=1178 flags=0x0(none) hashes=31+2 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=0e22a4f6d2468082ee14097bb0073f1ec5405973
+CandidateCDHashFull sha256=0e22a4f6d2468082ee14097bb0073f1ec5405973e8ec9d541b473f5db5f0629f
+Hash choices=sha256
+CMSDigest=0e22a4f6d2468082ee14097bb0073f1ec5405973e8ec9d541b473f5db5f0629f
+CMSDigestType=2
+CDHash=0e22a4f6d2468082ee14097bb0073f1ec5405973
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=19 Nov 2025 at 6:56:08 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=84

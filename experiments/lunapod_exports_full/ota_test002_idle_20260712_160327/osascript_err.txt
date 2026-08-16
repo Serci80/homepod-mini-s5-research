@@ -1,0 +1,1 @@
+0:224: execution error: /bin/bash: /Users/<USER>/Desktop/LunaPod_Export/exports/ota_test002_idle_20260712_160327/run_capture.sh: Operation not permitted (126)

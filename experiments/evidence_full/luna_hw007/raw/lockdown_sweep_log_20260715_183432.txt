@@ -1,0 +1,1 @@
+FATAL no domains in ./lockdown_domain_candidates.txt

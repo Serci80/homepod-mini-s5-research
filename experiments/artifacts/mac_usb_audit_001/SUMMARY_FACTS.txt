@@ -1,0 +1,18 @@
+MAC-USB-AUDIT-001 evidence snapshot
+Date: 2026-08-05 ~21:18 CEST
+Host: MacBook Air M4 Mac16,12 — macOS 26.2 (25C56) Darwin 25.2.0
+Boot: 2026-08-05 21:06 (uptime ~12 min at capture)
+
+SIP: enabled
+boot-args: unset (nvram variable not found); kern.bootargs empty
+spctl: assessments enabled
+usbmuxd: running pid historically 141, plist Apple stock Nov 12 2025
+MobileDevice binary mtime: 2026-02-25
+Live Apple USB: PID 0x12B0 HomePod Serial 00008006<YOUR_ECID>
+idevice_id: <YOUR_UDID>
+ideviceinfo: DeviceName <DEVICE_NAME> ProductType AudioAccessory5,1 ProductVersion 26.6
+Research unit historical: 00008006<YOUR_ECID> (different unit)
+TransportsActive sets include CC+USB2
+ConnectCounts include 1
+macvdmtool: only Desktop binary, not in PATH/usr/local
+

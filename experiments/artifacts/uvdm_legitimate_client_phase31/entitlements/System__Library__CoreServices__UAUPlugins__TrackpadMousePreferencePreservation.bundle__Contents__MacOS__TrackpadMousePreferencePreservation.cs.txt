@@ -1,0 +1,21 @@
+Executable=/System/Library/CoreServices/UAUPlugins/TrackpadMousePreferencePreservation.bundle/Contents/MacOS/TrackpadMousePreferencePreservation
+Identifier=com.apple.hid.TrackpadMousePreferencePreservation
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=650 flags=0x0(none) hashes=13+3 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=77f7b5d9c79b6d59a603d7aeac4beb840eebf725
+CandidateCDHashFull sha256=77f7b5d9c79b6d59a603d7aeac4beb840eebf725162f529eb368e96990073e76
+Hash choices=sha256
+CMSDigest=77f7b5d9c79b6d59a603d7aeac4beb840eebf725162f529eb368e96990073e76
+CMSDigestType=2
+CDHash=77f7b5d9c79b6d59a603d7aeac4beb840eebf725
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 4:13:06 AM
+Info.plist entries=19
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=100

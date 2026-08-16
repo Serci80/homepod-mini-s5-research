@@ -1,0 +1,21 @@
+Executable=/System/Library/PrivateFrameworks/ConfigurationProfiles.framework/XPCServices/PlugInKitService.xpc/Contents/MacOS/PlugInKitService
+Identifier=com.apple.managedclient.pds.PlugInKit
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=1086 flags=0x2000(library-validation) hashes=23+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=ecf23a851a3b5087c23143cb5a6aa1feaf24a8a4
+CandidateCDHashFull sha256=ecf23a851a3b5087c23143cb5a6aa1feaf24a8a4ffb4e940ba785959e7ff1c9b
+Hash choices=sha256
+CMSDigest=ecf23a851a3b5087c23143cb5a6aa1feaf24a8a4ffb4e940ba785959e7ff1c9b
+CMSDigestType=2
+CDHash=ecf23a851a3b5087c23143cb5a6aa1feaf24a8a4
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 8:24:25 AM
+Info.plist entries=24
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=88

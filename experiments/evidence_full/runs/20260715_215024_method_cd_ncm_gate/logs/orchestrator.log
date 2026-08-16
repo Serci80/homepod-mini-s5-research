@@ -1,0 +1,17 @@
+[2026-07-15T19:50:24Z] === Baseline ===
+[2026-07-15T19:50:46Z] === A: NCM fe80 RTSP on en12/en13 ===
+[2026-07-15T19:51:16Z] === B: CD-Watch 12 samples + soft disrupt (no unplug) ===
+[2026-07-15T19:51:16Z] CD sample 1 state=connected (observe)
+[2026-07-15T19:51:21Z] CD sample 2 state=connected (observe)
+[2026-07-15T19:51:26Z] CD sample 3 state=connected (observe)
+[2026-07-15T19:51:31Z] CD sample 4 state=connected (observe)
+[2026-07-15T19:51:36Z] Soft disrupt: remotectl / devicectl / network quality poke
+[2026-07-15T19:51:41Z] CD sample 5 state=connected (disrupt_window)
+[2026-07-15T19:51:46Z] CD sample 6 state=connected (disrupt_window)
+[2026-07-15T19:51:51Z] CD sample 7 state=connected (disrupt_window)
+[2026-07-15T19:51:57Z] CD sample 8 state=connected (disrupt_window)
+[2026-07-15T19:52:23Z] CD sample 9 state=connected (settle)
+[2026-07-15T19:52:28Z] CD sample 10 state=connected (settle)
+[2026-07-15T19:52:33Z] CD sample 11 state=connected (settle)
+[2026-07-15T19:52:38Z] CD sample 12 state=connected (settle)
+[2026-07-15T19:53:05Z] DONE /Users/<USER>/Desktop/HomePod_Recovery_Research/evidence/runs/20260715_215024_method_cd_ncm_gate

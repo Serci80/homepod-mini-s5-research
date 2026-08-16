@@ -1,0 +1,83 @@
+   • Loaded 2747 symbols from cache file: artifacts/kernel_extract/com.apple.driver.AppleHPM.a2s
+0xfffffe0009e41c8c:  08 02 40 f9   ldr	x8, [x16]
+0xfffffe0009e41c90:  e9 03 10 aa   mov	x9, x16
+0xfffffe0009e41c94:  e1 b3 fe d0   adrp	x1, 0xfffffe00074bf000
+0xfffffe0009e41c98:  21 c0 26 91   add	x1, x1, #0x9b0 ; "Kart Mode Enabled"
+0xfffffe0009e41c9c:  e0 03 13 aa   mov	x0, x19
+0xfffffe0009e41ca0:  22 00 80 52   mov	w2, #0x1
+0xfffffe0009e41ca4:  23 00 80 52   mov	w3, #0x1
+0xfffffe0009e41ca8:  f1 03 09 aa   mov	x17, x9
+0xfffffe0009e41cac:  d1 7e e2 f2   movk	x17, #0x13f6, lsl #0x30
+0xfffffe0009e41cb0:  11 09 3f d7   blraa	x8, x17
+0xfffffe0009e41cb4:  68 1a 7d 39   ldrb	w8, [x19, #0xf46]
+0xfffffe0009e41cb8:  68 13 00 36   tbz	w8, #0, loc_fffffe0009e41f24 ; ⤵ 0x26c
+0xfffffe0009e41cbc:  70 02 40 f9   ldr	x16, [x19]
+0xfffffe0009e41cc0:  f1 03 13 aa   mov	x17, x19
+0xfffffe0009e41cc4:  31 b4 f9 f2   movk	x17, #0xcda1, lsl #0x30
+0xfffffe0009e41cc8:  30 1a c1 da   autda	x16, x17
+0xfffffe0009e41ccc:  11 a8 81 d2   mov	x17, #0xd40
+0xfffffe0009e41cd0:  10 02 11 8b   add	x16, x16, x17
+0xfffffe0009e41cd4:  08 02 40 f9   ldr	x8, [x16]
+0xfffffe0009e41cd8:  e9 03 10 aa   mov	x9, x16
+0xfffffe0009e41cdc:  e0 03 13 aa   mov	x0, x19
+0xfffffe0009e41ce0:  f1 03 09 aa   mov	x17, x9
+0xfffffe0009e41ce4:  51 cd f4 f2   movk	x17, #0xa66a, lsl #0x30
+0xfffffe0009e41ce8:  11 09 3f d7   blraa	x8, x17
+0xfffffe0009e41cec:  80 09 00 34   cbz	w0, loc_fffffe0009e41e1c ; ⤵ 0x130
+0xfffffe0009e41cf0:  70 02 40 f9   ldr	x16, [x19]
+0xfffffe0009e41cf4:  f1 03 13 aa   mov	x17, x19
+0xfffffe0009e41cf8:  31 b4 f9 f2   movk	x17, #0xcda1, lsl #0x30
+0xfffffe0009e41cfc:  30 1a c1 da   autda	x16, x17
+0xfffffe0009e41d00:  11 a9 81 d2   mov	x17, #0xd48
+0xfffffe0009e41d04:  10 02 11 8b   add	x16, x16, x17
+0xfffffe0009e41d08:  08 02 40 f9   ldr	x8, [x16]
+0xfffffe0009e41d0c:  e9 03 10 aa   mov	x9, x16
+0xfffffe0009e41d10:  e0 03 13 aa   mov	x0, x19
+0xfffffe0009e41d14:  f1 03 09 aa   mov	x17, x9
+0xfffffe0009e41d18:  91 01 e0 f2   movk	x17, #0xc, lsl #0x30
+0xfffffe0009e41d1c:  11 09 3f d7   blraa	x8, x17
+0xfffffe0009e41d20:  e0 07 00 34   cbz	w0, loc_fffffe0009e41e1c ; ⤵ 0xfc
+0xfffffe0009e41d24:  68 da 7d 39   ldrb	w8, [x19, #0xf76]
+0xfffffe0009e41d28:  e8 0f 00 37   tbnz	w8, #0, loc_fffffe0009e41f24 ; ⤵ 0x1fc
+0xfffffe0009e41d2c:  28 00 80 52   mov	w8, #0x1
+0xfffffe0009e41d30:  68 da 3d 39   strb	w8, [x19, #0xf76]
+0xfffffe0009e41d34:  70 02 40 f9   ldr	x16, [x19]
+0xfffffe0009e41d38:  f1 03 13 aa   mov	x17, x19
+0xfffffe0009e41d3c:  31 b4 f9 f2   movk	x17, #0xcda1, lsl #0x30
+0xfffffe0009e41d40:  30 1a c1 da   autda	x16, x17
+0xfffffe0009e41d44:  11 54 80 d2   mov	x17, #0x2a0
+0xfffffe0009e41d48:  10 02 11 8b   add	x16, x16, x17
+0xfffffe0009e41d4c:  08 02 40 f9   ldr	x8, [x16]
+0xfffffe0009e41d50:  e9 03 10 aa   mov	x9, x16
+0xfffffe0009e41d54:  e1 b3 fe b0   adrp	x1, 0xfffffe00074be000
+0xfffffe0009e41d58:  21 0c 11 91   add	x1, x1, #0x443 ; "Kart Error Status"
+0xfffffe0009e41d5c:  e0 03 13 aa   mov	x0, x19
+0xfffffe0009e41d60:  02 00 80 d2   mov	x2, #0
+0xfffffe0009e41d64:  03 04 80 52   mov	w3, #0x20
+0xfffffe0009e41d68:  f1 03 09 aa   mov	x17, x9
+0xfffffe0009e41d6c:  d1 7e e2 f2   movk	x17, #0x13f6, lsl #0x30
+0xfffffe0009e41d70:  11 09 3f d7   blraa	x8, x17
+0xfffffe0009e41d74:  f1 03 13 aa   mov	x17, x19
+0xfffffe0009e41d78:  70 02 40 f9   ldr	x16, [x19]
+0xfffffe0009e41d7c:  31 b4 f9 f2   movk	x17, #0xcda1, lsl #0x30
+0xfffffe0009e41d80:  30 1a c1 da   autda	x16, x17
+0xfffffe0009e41d84:  f1 03 10 aa   mov	x17, x16
+0xfffffe0009e41d88:  f1 47 c1 da   xpacd	x17
+0xfffffe0009e41d8c:  1f 02 11 eb   cmp	x16, x17
+0xfffffe0009e41d90:  40 00 00 54   b.eq	loc_fffffe0009e41d98 ; ⤵ 0x8
+0xfffffe0009e41d94:  40 8e 38 d4   brk	#0xc472
+0xfffffe0009e41d98:  ; loc_fffffe0009e41d98
+0xfffffe0009e41d98:  08 62 0a 91   add	x8, x16, #0x298
+0xfffffe0009e41d9c:  09 4e 41 f9   ldr	x9, [x16, #0x298]
+0xfffffe0009e41da0:  e1 b3 fe b0   adrp	x1, 0xfffffe00074be000
+0xfffffe0009e41da4:  21 dc 10 91   add	x1, x1, #0x437 ; "Kart Device"
+0xfffffe0009e41da8:  e0 03 13 aa   mov	x0, x19
+0xfffffe0009e41dac:  22 00 80 52   mov	w2, #0x1
+0xfffffe0009e41db0:  f1 03 08 aa   mov	x17, x8
+0xfffffe0009e41db4:  d1 45 e2 f2   movk	x17, #0x122e, lsl #0x30
+0xfffffe0009e41db8:  31 09 3f d7   blraa	x9, x17
+0xfffffe0009e41dbc:  7f 3e 0f b9   str	wzr, [x19, #0xf3c]
+0xfffffe0009e41dc0:  7f 42 0f b9   str	wzr, [x19, #0xf40]
+0xfffffe0009e41dc4:  69 e2 7d 39   ldrb	w9, [x19, #0xf78]
+0xfffffe0009e41dc8:  68 86 4f b9   ldr	w8, [x19, #0xf84]
+

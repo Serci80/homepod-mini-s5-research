@@ -1,0 +1,10 @@
+4:624 %s::%s - Provider not an AppleUVDMEndpoint
+12:719 %s::%s - User client does NOT have admin priviledge!
+17:7b0 %s::%s - Endpoint provider open() failed. Already opened for exclsuive access by another service
+22:889 readAccess
+28:90a writeAccess
+30:93a writeStream
+32:96a readStream
+37:9c5 getTransportParameters
+38:9dc AppleUVDMEndpointInterface
+39:9f7 site.AppleUVDMEndpointInterface

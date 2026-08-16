@@ -1,0 +1,3 @@
+utc=2026-07-15T21:05:25Z
+label=post_mac_04
+udid=<YOUR_UDID>

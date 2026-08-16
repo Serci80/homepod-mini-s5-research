@@ -1,0 +1,18 @@
+   • Address location          dylib=/System/Library/PrivateFrameworks/AirPlayReceiver.framework/AirPlayReceiver section=__TEXT.__text
+0x1aa5236a8: __StopServers + 196
+   • Address location          dylib=/System/Library/PrivateFrameworks/AirPlayReceiver.framework/AirPlayReceiver section=__TEXT.__text
+0x1aa5236e8: __StopServers + 260
+   • Address location          dylib=/System/Library/PrivateFrameworks/AirPlayReceiver.framework/AirPlayReceiver section=__TEXT.__text
+0x1aa523728: __StopServers + 324
+   • Address location          dylib=/System/Library/PrivateFrameworks/AirPlayReceiver.framework/AirPlayReceiver section=__TEXT.__text
+0x1aa54264c: _APValeriaHelperReceiverStart + 712
+   • Address location          dylib=/System/Library/PrivateFrameworks/AirPlayReceiver.framework/AirPlayReceiver section=__TEXT.__text
+0x1aa5428b8: _APValeriaHelperReceiverStop + 80
+   • Address location          dylib=/System/Library/PrivateFrameworks/AirPlayReceiver.framework/AirPlayReceiver section=__TEXT.__text
+0x1aa5247f8: __StartOrStopServersIfNeeded + 552
+   • Address location          dylib=/System/Library/PrivateFrameworks/AirPlayReceiver.framework/AirPlayReceiver section=__TEXT.__text
+0x1aa52493c: __StartOrStopServersIfNeeded + 876
+   • Address location          dylib=/System/Library/PrivateFrameworks/AirPlayReceiver.framework/AirPlayReceiver section=__TEXT.__text
+0x1aa5249d0: __StartOrStopServersIfNeeded + 1024
+   • Address location          dylib=/System/Library/PrivateFrameworks/AirPlayReceiver.framework/AirPlayReceiver section=__TEXT.__text
+0x1aa542478: _APValeriaHelperReceiverStart + 244

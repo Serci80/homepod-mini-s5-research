@@ -1,0 +1,21 @@
+Executable=/usr/libexec/DeveloperTools/codesign_allocate
+Identifier=com.apple.tool.codesign_allocate.standard
+Format=Mach-O universal (x86_64 arm64)
+CodeDirectory v=20400 size=1570 flags=0x0(none) hashes=43+2 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=eb5e7a45c2e06bd9487935db8e7060039f9cae48
+CandidateCDHashFull sha256=eb5e7a45c2e06bd9487935db8e7060039f9cae4859cb9e4b40e551930e98a68d
+Hash choices=sha256
+CMSDigest=eb5e7a45c2e06bd9487935db8e7060039f9cae4859cb9e4b40e551930e98a68d
+CMSDigestType=2
+CDHash=eb5e7a45c2e06bd9487935db8e7060039f9cae48
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 2:58:06 AM
+Info.plist entries=6
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=92

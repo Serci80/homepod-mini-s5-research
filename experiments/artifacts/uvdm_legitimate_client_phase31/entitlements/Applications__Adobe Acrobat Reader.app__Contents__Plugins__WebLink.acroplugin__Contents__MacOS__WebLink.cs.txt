@@ -1,0 +1,21 @@
+Executable=/Applications/Adobe Acrobat Reader.app/Contents/Plugins/WebLink.acroplugin/Contents/MacOS/WebLink
+Identifier=com.adobe.AcrobatPlugin.WebLink
+Format=bundle with Mach-O universal (x86_64 arm64)
+CodeDirectory v=20500 size=3019 flags=0x10000(runtime) hashes=87+3 location=embedded
+Hash type=sha256 size=32
+CandidateCDHash sha256=de6acbcddeaca69988159fe756a5ab7f54d552b4
+CandidateCDHashFull sha256=de6acbcddeaca69988159fe756a5ab7f54d552b4c684f5d6440bc0f581e3da82
+Hash choices=sha256
+CMSDigest=de6acbcddeaca69988159fe756a5ab7f54d552b4c684f5d6440bc0f581e3da82
+CMSDigestType=2
+CDHash=de6acbcddeaca69988159fe756a5ab7f54d552b4
+Signature size=8989
+Authority=Developer ID Application: Adobe Inc. (JQ525L2MZD)
+Authority=Developer ID Certification Authority
+Authority=Apple Root CA
+Timestamp=22 Jul 2026 at 1:22:24 AM
+Info.plist entries=25
+TeamIdentifier=JQ525L2MZD
+Runtime Version=26.0.0
+Sealed Resources version=2 rules=13 files=27
+Internal requirements count=1 size=180

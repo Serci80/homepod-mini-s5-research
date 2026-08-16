@@ -1,0 +1,3 @@
+utc=2026-07-15T19:12:30Z
+label=08_immediate_after_soft_exit
+udid=<YOUR_UDID>

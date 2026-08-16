@@ -1,0 +1,21 @@
+Executable=/Applications/iMovie.app/Contents/PlugIns/Compressor/CompressorKit.bundle/Contents/Frameworks/Qmaster.framework/Versions/A/Frameworks/RequestProcessing.framework/Versions/A/RequestProcessing
+Identifier=com.apple.qmaster.RequestProcessing
+Format=bundle with Mach-O universal (x86_64 arm64)
+CodeDirectory v=20400 size=1095 flags=0x0(none) hashes=27+3 location=embedded
+Hash type=sha256 size=32
+CandidateCDHash sha1=a96b761f2616c24acafc7fdc0b8fe992659ec2da
+CandidateCDHashFull sha1=a96b761f2616c24acafc7fdc0b8fe992659ec2da
+CandidateCDHash sha256=2861a738992a24f4daf2e926adec984566c6a004
+CandidateCDHashFull sha256=2861a738992a24f4daf2e926adec984566c6a0040cad1fccb4f781e7a33addbe
+Hash choices=sha1,sha256
+CMSDigest=17491c2a1ffa1c0726e1575d88caa9b08da559f5dd415bf37d44f09a9c9b1b5a
+CMSDigestType=2
+CDHash=2861a738992a24f4daf2e926adec984566c6a004
+Signature size=4797
+Authority=Apple Mac OS Application Signing
+Authority=Apple Worldwide Developer Relations Certification Authority
+Authority=Apple Root CA
+Info.plist entries=21
+TeamIdentifier=PTN9T2S29T
+Sealed Resources version=2 rules=13 files=34
+Internal requirements count=1 size=236

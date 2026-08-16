@@ -1,0 +1,21 @@
+Executable=/System/Library/PrivateFrameworks/CloudDocs.framework/PlugIns/com.apple.CloudDocs.iCloudDriveFileProvider.appex/Contents/MacOS/com.apple.CloudDocs.iCloudDriveFileProvider
+Identifier=com.apple.CloudDocs.iCloudDriveFileProvider
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=3300 flags=0x0(none) hashes=92+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=e04a3ab68e043af608c321b87cb8ea598cbebc0b
+CandidateCDHashFull sha256=e04a3ab68e043af608c321b87cb8ea598cbebc0bfe89c0c8b8c169919069dfe2
+Hash choices=sha256
+CMSDigest=e04a3ab68e043af608c321b87cb8ea598cbebc0bfe89c0c8b8c169919069dfe2
+CMSDigestType=2
+CDHash=e04a3ab68e043af608c321b87cb8ea598cbebc0b
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 8:05:36 AM
+Info.plist entries=26
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=92

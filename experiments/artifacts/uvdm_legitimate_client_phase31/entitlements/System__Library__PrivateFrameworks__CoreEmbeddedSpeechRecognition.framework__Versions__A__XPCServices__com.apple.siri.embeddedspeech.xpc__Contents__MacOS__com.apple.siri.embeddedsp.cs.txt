@@ -1,0 +1,21 @@
+Executable=/System/Library/PrivateFrameworks/CoreEmbeddedSpeechRecognition.framework/Versions/A/XPCServices/com.apple.siri.embeddedspeech.xpc/Contents/MacOS/com.apple.siri.embeddedspeech
+Identifier=com.apple.siri.embeddedspeech
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=3286 flags=0x0(none) hashes=92+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=6c6fe55d49778ae63c12e15ed4c0947e8b57fd1a
+CandidateCDHashFull sha256=6c6fe55d49778ae63c12e15ed4c0947e8b57fd1abed900fa3cd2f9f738f1ff62
+Hash choices=sha256
+CMSDigest=6c6fe55d49778ae63c12e15ed4c0947e8b57fd1abed900fa3cd2f9f738f1ff62
+CMSDigestType=2
+CDHash=6c6fe55d49778ae63c12e15ed4c0947e8b57fd1a
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 8:09:44 AM
+Info.plist entries=22
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=80

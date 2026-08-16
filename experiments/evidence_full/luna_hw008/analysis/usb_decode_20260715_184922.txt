@@ -1,0 +1,8 @@
+idVendor=0x05AC Apple
+idProduct=0x12B0 (4784)  # known BootedOS 0x12B0
+bcdUSB=528 -> 0x0210 = USB 2.10
+bcdDevice=1281 -> 0x0501
+USBSpeed=3 → Super
+Device Speed=2 → High
+UsbPowerSinkAllocation=500 → 500 mA sink allocation (host sees device as sink)
+USBPortType=5 → IOUSBHost family port type enum (Mac-side port classification)

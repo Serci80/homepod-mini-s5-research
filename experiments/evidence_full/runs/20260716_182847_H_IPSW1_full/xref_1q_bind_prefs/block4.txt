@@ -1,0 +1,50 @@
+   • Loading symbol cache file...
+
+___sysInfo_registerForNotificationsAsNeeded_block_invoke_4
+0x1aa51f964:  7f 23 03 d5   pacibsp
+0x1aa51f968:  f4 4f be a9   stp	x20, x19, [sp, #-0x20]!
+0x1aa51f96c:  fd 7b 01 a9   stp	fp, lr, [sp, #0x10]
+0x1aa51f970:  fd 43 00 91   add	fp, sp, #0x10
+0x1aa51f974:  f3 03 00 aa   mov	x19, x0
+0x1aa51f978:  48 3d 23 90   adrp	x8, 0x1f0cc7000
+0x1aa51f97c:  08 b1 44 b9   ldr	w8, [x8, #0x4b0] ; _gLogCategory_APReceiverSystemInfo
+0x1aa51f980:  1f c9 00 71   cmp	w8, #0x32
+0x1aa51f984:  6c 02 00 54   b.gt	loc_1aa51f9d0 ; ⤵ 0x4c
+0x1aa51f988:  1f 05 00 31   cmn	w8, #0x1
+0x1aa51f98c:  60 01 00 54   b.eq	loc_1aa51f9b8 ; ⤵ 0x2c
+0x1aa51f990:  ; loc_1aa51f990
+0x1aa51f990:  40 3d 23 90   adrp	x0, 0x1f0cc7000
+0x1aa51f994:  00 c0 12 91   add	x0, x0, #0x4b0 ; _gLogCategory_APReceiverSystemInfo
+0x1aa51f998:  61 05 00 f0   adrp	x1, 0x1aa5ce000
+0x1aa51f99c:  21 d0 1b 91   add	x1, x1, #0x6f4 ; "void sysInfo_registerForNotificationsAsNeeded(APReceiverSystemInfoRef, Boolean)_block_invoke_4"
+0x1aa51f9a0:  83 05 00 d0   adrp	x3, 0x1aa5d1000
+0x1aa51f9a4:  63 94 1c 91   add	x3, x3, #0x725 ; "Prefs changed\n"
+0x1aa51f9a8:  42 06 80 52   mov	w2, #0x32
+0x1aa51f9ac:  02 40 a0 72   movk	w2, #0x200, lsl #0x10
+0x1aa51f9b0:  ec 6f 15 95   bl	_LogPrintF_stub
+0x1aa51f9b4:  07 00 00 14   b	loc_1aa51f9d0 ; ⤵ 0x1c
+0x1aa51f9b8:  ; loc_1aa51f9b8
+0x1aa51f9b8:  40 3d 23 90   adrp	x0, 0x1f0cc7000
+0x1aa51f9bc:  00 c0 12 91   add	x0, x0, #0x4b0 ; _gLogCategory_APReceiverSystemInfo
+0x1aa51f9c0:  41 06 80 52   mov	w1, #0x32
+0x1aa51f9c4:  01 40 a0 72   movk	w1, #0x200, lsl #0x10
+0x1aa51f9c8:  7a 71 15 95   bl	__LogCategory_Initialize_stub
+0x1aa51f9cc:  20 fe ff 35   cbnz	w0, loc_1aa51f990 ; ⤴ -0x3c
+0x1aa51f9d0:  ; loc_1aa51f9d0
+0x1aa51f9d0:  60 12 40 f9   ldr	x0, [x19, #0x20]
+0x1aa51f9d4:  62 a2 40 39   ldrb	w2, [x19, #0x28]
+0x1aa51f9d8:  01 00 80 52   mov	w1, #0
+0x1aa51f9dc:  fd 7b 41 a9   ldp	fp, lr, [sp, #0x10]
+0x1aa51f9e0:  f4 4f c2 a8   ldp	x20, x19, [sp], #0x20
+0x1aa51f9e4:  ff 23 03 d5   autibsp
+0x1aa51f9e8:  d0 07 1e ca   eor	x16, lr, lr, lsl #0x1
+0x1aa51f9ec:  50 00 f0 b6   tbz	x16, #0x3e, loc_1aa51f9f4 ; ⤵ 0x8
+0x1aa51f9f0:  20 8e 38 d4   brk	#0xc471
+0x1aa51f9f4:  ; loc_1aa51f9f4
+0x1aa51f9f4:  79 f8 ff 17   b	_sysInfo_updatePrefs
+
+___sysInfo_registerForNotificationsAsNeeded_block_invoke_5
+0x1aa51f9f8:  7f 23 03 d5   pacibsp
+0x1aa51f9fc:  f4 4f be a9   stp	x20, x19, [sp, #-0x20]!
+0x1aa51fa00:  fd 7b 01 a9   stp	fp, lr, [sp, #0x10]
+

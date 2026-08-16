@@ -1,0 +1,21 @@
+Executable=/usr/libexec/sysmond
+Identifier=com.apple.sysmond
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=938 flags=0x0(none) hashes=19+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=04b295165bf747328399924592a68b75d194623e
+CandidateCDHashFull sha256=04b295165bf747328399924592a68b75d194623ebe9aa9812acd6a4108df84a7
+Hash choices=sha256
+CMSDigest=04b295165bf747328399924592a68b75d194623ebe9aa9812acd6a4108df84a7
+CMSDigestType=2
+CDHash=04b295165bf747328399924592a68b75d194623e
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 3:07:02 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=68

@@ -1,0 +1,23 @@
+Executable=/Applications/Affinity Photo.app/Contents/PlugIns/LiquifyExtension.appex/Contents/MacOS/LiquifyExtension
+Identifier=com.seriflabs.affinityphoto.LiquifyExtension
+Format=bundle with Mach-O universal (x86_64 arm64)
+CodeDirectory v=20500 size=2872 flags=0x10000(runtime) hashes=78+7 location=embedded
+Hash type=sha256 size=32
+CandidateCDHash sha1=3fee98c8d220d585147c75bc8dc3ecce374287b7
+CandidateCDHashFull sha1=3fee98c8d220d585147c75bc8dc3ecce374287b7
+CandidateCDHash sha256=cd1f61826bd50d53222fc5562ac9d7488e5e8bcd
+CandidateCDHashFull sha256=cd1f61826bd50d53222fc5562ac9d7488e5e8bcd0f5a32643e51f9d047aa7203
+Hash choices=sha1,sha256
+CMSDigest=21708d79941ad8fc8299b262b915dce7b0fde5eccd8caa60ed3ac7736a15524b
+CMSDigestType=2
+CDHash=cd1f61826bd50d53222fc5562ac9d7488e5e8bcd
+Signature size=9026
+Authority=Developer ID Application: Serif (Europe) Ltd. (6LVTQB9699)
+Authority=Developer ID Certification Authority
+Authority=Apple Root CA
+Timestamp=2 Nov 2023 at 11:10:35 AM
+Info.plist entries=23
+TeamIdentifier=6LVTQB9699
+Runtime Version=13.0.0
+Sealed Resources version=2 rules=13 files=77
+Internal requirements count=1 size=236

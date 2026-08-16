@@ -1,0 +1,306 @@
+=== MobileDevice: restore behavior / starting state / variant selection ===
+%s: Found MacOSVariant - setting as recovery variant: %@
+AMAuthInstallSetMacOSVariantIsPresent failed to set Mac OS varaint present status.
+AMAuthInstallSetMacOSVariantIsPresent failed to set Mac OS variantlibusbrestore/AMRAuthInstall.c is present.
+AMAuthInstallSetRecoveryOSVariant failed to set  recovery OS variant.
+AMAuthInstallSetRecoveryOSVariant failed to set recovery OS variant for restore
+AMBootedOSResolveSystemRestoreImageOptions
+AMBootedOSResolveTrustCacheOptions
+AMDeviceSecureUpgradeApplication failed: 0x%08x (%d)
+AMRAuthInstallCopyRecoveryOSVariant
+AMRestorePerformRestoreModeRestoreWithError failed with error: %ld
+AMSEraseDeviceRequest
+AuthInstallRecoveryOSVariant
+AuthInstallRestoreBehavior
+AuthInstallVariant
+AuthInstallVariant not found in restore options
+BMU,ForceFirmwareUpgrade
+Bad protocol upgrade message
+BbEraseAllEnable
+Can't get AMDeviceRef since device is not in state kAMRestorableDeviceStateBootedOS
+Can't restore device in this state - please reboot into Recovery or DFU
+Can't restore device with NULL flattened options
+Can't restore device with NULL proxy
+Can't restore device with NULL restore options
+Can't restore device without flattened options
+Could not upgrade package on device, error: %s, pathToApplication: %@
+Couldn't find recovery OS variant in the restore variant based on the behavior based variant.
+Couldn't find recovery OS variant in the restore variant.
+Creating timer to monitor transition
+Device disappeared during transition
+Device disappeared while preparing restore (either device gone offline while waiting for restore to commence, or USB connection was lost
+Erase
+Error processing client request for protocol upgrade
+Failed to allocate _AMRestorableStateMachine
+Failed to create recovery OS variant , no recovery variant in options nor restore variant.
+Failed to get recovery variant.
+Failed to initialize class _AMRestorableStateMachine
+Failed to register _AMRestorableStateMachine with CF runtime
+Failed to remove timer when transitioning device returned
+First message is not a protocol upgrade, assuming Mux socket
+ForceFirmwareUpgrade
+Found AuthInstallRestoreBehavior and selecting behavior based on that.
+Found restore behavior %@ , removing the variant to use the defined behavior.
+Found unsupported restore behavior %@ , ignoreing the behavior.
+Gave up waiting for device to transition from %@ state to %@ state. 
+Info.MacOSVariant
+Insufficient space for upgrade install
+MacOSVariantPresent
+No recovery variant found in bundle, continue without recovery OS installation.
+Restore Behavior specified - skipping recovery variant: %@
+RestoreBehavior
+TransitionTimeout
+Transitioning device returned, continuing restore.
+Unexpected protocol upgrade type
+Unexpected/unsupported async command '%@' sent by device.  Upgrade your restore tools?
+Unexpected/unsupported command '%@' sent by device.  Upgrade your restore tools?
+Unknown Async Command: Upgrade restore tools?
+Unknown Command: Upgrade restore tools?
+Upgrade
+Upgrade restores using an HFS restore volume when FormatForAPFS => True are not supported.
+_AMRestorableStateMachineRef
+_UpgradeCallbacksToCurrent
+_createRecoveryMinPartitionSize failure - no recovery variant in restore options.
+com.apple.mobiledevice.automation_upgrade.connect
+com.apple.mobiledevice.automation_upgrade.discovery
+eraseInstall
+failed to add erase all enable to DER file
+x-intnt-buildvariant
+
+=== AMPDevicesAgent: device class / restore class decision ===
+%{public}s of ECID 0x%016llX product type ID 0x%x %{public}s mode; %{public}susing MobileRestore
+(((left.mKind == kSoftwareVersionKindIPod) && (right.mKind == kSoftwareVersionKindMobileDevice)) || ((left.mKind == kSoftwareVersionKindMobileDevice) && (right.mKind == kSoftwareVersionKindIPod))) == false
+((UInt32)(mMobileDeviceRef != nullptr) + (UInt32)(mDFUDeviceRef != nullptr) + (UInt32)(mRecoveryDeviceRef != nullptr)) == 1
+((device->recoveryPhase == RawIPodDevice::kSendingWTF) || (device->recoveryPhase == RawIPodDevice::kSendingReWTF)) && device->IsWaitingMobileDevice()
+((mPreemptiveDFUDeviceRef != nullptr) && (mPreemptiveRecoveryDeviceRef == nullptr) && (mPreemptiveRestoreDeviceRef == nullptr)) || ((mPreemptiveDFUDeviceRef == nullptr) && (mPreemptiveRecoveryDeviceRef != nullptr) && (mPreemptiveRestoreDeviceRef == nullptr)) || ((mPreemptiveDFUDeviceRef == nullptr) && (mPreemptiveRecoveryDeviceRef == nullptr) && (mPreemptiveRestoreDeviceRef != nullptr))
+((mobileDeviceDFUProductTypeID != 0) && (mobileDeviceRecoveryProductTypeID == 0)) || ((mobileDeviceDFUProductTypeID == 0) && (mobileDeviceRecoveryProductTypeID != 0))
+((thisController->mPreemptiveDFUDeviceRef != nullptr) && (thisController->mPreemptiveRecoveryDeviceRef == nullptr) && (thisController->mPreemptiveMobileDeviceRef == nullptr)) || ((thisController->mPreemptiveDFUDeviceRef == nullptr) && (thisController->mPreemptiveRecoveryDeviceRef != nullptr) && (thisController->mPreemptiveMobileDeviceRef == nullptr)) || ((thisController->mPreemptiveDFUDeviceRef == nullptr) && (thisController->mPreemptiveRecoveryDeviceRef == nullptr) && (thisController->mPreemptiveMobileDeviceRef != nullptr))
+(UInt32)(mDFUDeviceRef != nullptr) + (UInt32)(mRecoveryDeviceRef != nullptr) + (UInt32)(mRestorableDeviceRef != nullptr) + (UInt32)(mMobileDeviceRef != nullptr) == 1
+(deviceSoftwareType == kDeviceSoftwareTypeCarrierInfo) || (deviceUpdaterFamilyInfo.mobileDeviceDFUProductTypeID != 0)
+(deviceSoftwareType == kDeviceSoftwareTypeUpdate) || (deviceSoftwareType == kDeviceSoftwareTypeRestore)
+(deviceSoftwareType == kDeviceSoftwareTypeUpdate) || (deviceSoftwareType == kDeviceSoftwareTypeRestore) || (deviceSoftwareType == kDeviceSoftwareTypePurchasedUpgrade)
+(deviceSoftwareType == kDeviceSoftwareTypeWTF) || (deviceSoftwareType == kDeviceSoftwareTypeRecovery) || (deviceSoftwareType == kDeviceSoftwareTypeCarrierInfo) || (deviceSoftwareType == kDeviceSoftwareTypeAny)
+(deviceSoftwareType == kDeviceSoftwareTypeWTF) || (deviceSoftwareType == kDeviceSoftwareTypeRecovery) || (deviceSoftwareType == kDeviceSoftwareTypeCarrierInfo) || (deviceSoftwareType == kDeviceSoftwareTypeDFUFirmware)
+(deviceUpdaterFamilyInfo.mobileDeviceDFUProductTypeID != 0) || (deviceUpdaterFamilyInfo.mobileDeviceRecoveryProductTypeID != 0)
+(mIPodUpdaterController != nullptr) && (mMobileDeviceUpdaterController != nullptr)
+(mKind == 0) || (mKind == kSoftwareVersionKindMobileDevice)
+(mobileDeviceSoftwareVersionsParentDictionary != nullptr) || (supportedPayloadVersion == kMobileDeviceSupportedPayloadVersionITunes10_0_1) || (supportedPayloadVersion == kMobileDeviceSupportedPayloadVersionITunes10_6)
+(options & kGetInfoRequestIsPreemptive) != 0
+(updateRestoreDeviceClass == kUpdateRestoreDeviceClassTraditionalIPod) || (updateRestoreDeviceClass == kUpdateRestoreDeviceClassMobileDevice)
+(userBoughtPurchasedUpgrade == false) || (optionalCarrierInfoWebBundleInfo == nullptr)
+**ERROR**: CreateLockedCompletion(mNonPreemptiveCompletion) failed! ccp:%{public}s status:%d
+-[AMPDevicesClientBroadcaster didCompleteEraseForDeviceWithIdentifier:withError:]
+-[AMPDevicesClientBroadcaster didStartEraseForDeviceWithIdentifier:]
+::GetNewestKnownMobileDeviceRecoveryBundleInfoForProductType(deviceSoftwareType, 0, mDeviceUpdaterFamilyInfo, &webBundleInfo, nullptr)
+::JRAppEventInstallHandler( kAppEventClassApplication, kMobileDeviceRestoreNotificationAppEventKind, MobileDeviceRestoreNotificationEventHandler, nullptr ) == noErr
+::JRCFStringGetCString(deviceUpdaterFamilyInfo.mobileDeviceCarrierString, device->deviceInfo.phoneCarrier, sizeof(device->deviceInfo.phoneCarrier), kCFStringEncodingUTF8)
+::JRCFStringGetCString(mDeviceUpdaterFamilyInfo.mobileDeviceCarrierString, phoneCarrierFromDeviceRecord, sizeof(deviceInfo->phoneCarrier), kCFStringEncodingUTF8)
+ADIProvisioningErase failed with error %d.
+AMDeviceSecureUpgradeApplication failed (0x%08X) for device %{public}@ (%p)
+AMPDevicesAgent: Using MobileRestore state machine
+AMPDevicesAgent: Using iTunes state machine
+AMSEraseDevice failed (%d) for device %{public}@
+AuthInstallRestoreBehavior
+BackupMobileDeviceFiber
+BackupMobileDeviceThread
+BootedOS
+Duplicate BootedOS appearance!
+Erase
+EraseDevice
+EraseMobileDeviceFiber
+EraseMobileDeviceThread
+GetMobileDeviceDictionariesForSupportedPayloadVersion(webUpdateDictionary, kUseCurrentSupportedPayloadVersion, nullptr, &supportedPayloadVersion) != nullptr
+GetMobileDeviceDictionariesForSupportedPayloadVersion(webUpdateDictionary, kUseLatestSupportedPayloadVersion, nullptr, &supportedPayloadVersion) != nullptr
+GetNewestKnownMobileDeviceRecoveryBundleInfoForProductType(deviceSoftwareType, securityEpoch, deviceUpdaterFamilyInfo, &webBundleInfo, nullptr)
+GetNewestKnownMobileDeviceSoftwareVersionForProductType(nullptr, kDeviceSoftwareTypeRestore, deviceUpdaterFamilyInfo, nullptr, true, kUseCurrentSupportedPayloadVersion, &webBundleInfo, nullptr, nullptr)
+GetNewestKnownMobileDeviceSoftwareVersionForProductType(nullptr, kDeviceSoftwareTypeRestore, deviceUpdaterFamilyInfo, nullptr, true, kUseCurrentSupportedPayloadVersion, &webBundleInfo, nullptr, nullptr, nullptr, majorVersion)
+GetNewestKnownMobileDeviceSoftwareVersionForProductType(webUpdateDictionary, kDeviceSoftwareTypeUpdate, deviceUpdaterFamilyInfo, nullptr, true, kUseCurrentSupportedPayloadVersion, &unusedWebSoftwareBundleInfo, nullptr, nullptr, nullptr, 0, supportedCurrentVersionsArray)
+InstallMobileDeviceProfilesThread
+IsAppleIOSDeviceClass(deviceClass)
+IsSoftwareRestoreOnlyDeviceClass(deviceClass) == false
+IsSoftwareRestoreOnlyDeviceClass(handlerData->deviceClass) == false
+IsSoftwareUpdateRestoreDeviceClass(deviceClass)
+IsSoftwareUpdateRestoreDeviceClass(mDeviceClass)
+JRCFStringGetCString(deviceUpdaterFamilyInfo.mobileDeviceCarrierString, handlerData->deviceInfo.phoneCarrier, sizeof(handlerData->deviceInfo.phoneCarrier), kCFStringEncodingUTF8)
+JRCFStringGetCString(u.mobileDevice.mBuildVersion, outCString, static_cast<CFIndex>(maxSize), kCFStringEncodingASCII)
+JRCFStringGetCString(u.mobileDevice.mProductVersion, outCString, static_cast<CFIndex>(maxSize), kCFStringEncodingASCII)
+JRIsCurrentThreadPreemptive()
+JRIsCurrentThreadPreemptive() == false
+JRIsCurrentThreadPreemptive() == true
+MobileDevice
+MobileDevice session for device %{public}@ (%p) timed out, disconnecting and reconnecting
+MobileDevice.framework
+MobileDeviceArchiveApplication failed (%08X)
+MobileDeviceCarrierBundles
+MobileDeviceCarrierBundlesByProductVersion
+MobileDeviceCarrierGroupsForSoftwareVersions
+MobileDeviceCarriers
+MobileDeviceCarriersByCarrierID
+MobileDeviceCarriersByMccMnc
+MobileDeviceCopyCheckpointDictionaryAsync failed (%d / 0x%08X)
+MobileDeviceCopyProductVersion failed for device %{public}@
+MobileDeviceCopyStringValue failed for %{public}@ (0x%08X) for device %{public}@ (%p)
+MobileDeviceCopyStringValueNoSession failed for %{public}@ (0x%08X) for device %{public}@ (%p)
+MobileDeviceGetBatteryInfo failed (%d / 0x%08X)
+MobileDeviceGetBatteryInfoAsync failed (%d / 0x%08X)
+MobileDeviceGetDeviceClass failed (0x%08X) for device %{public}@
+MobileDeviceGetDeviceID failed (0x%08X) for device %{public}@
+MobileDeviceInstallApplication failed (%08X)
+MobileDeviceInvalidStorefrontIDsByProductVersion
+MobileDeviceMajorVersions
+MobileDeviceMajorVersionsByProductType
+MobileDeviceMinVersion
+MobileDeviceProductTypes
+MobileDeviceRemoveApplicationArchive failed (%08X)
+MobileDeviceRemoveWiFiWakeupToken failed (%d / 0x%08X)
+MobileDeviceRemoveWiFiWakeupToken failed for device %{public}@ (%d / 0x%08X)
+MobileDeviceReverseDFUProductTypeIDs
+MobileDeviceSaveWiFiWakeupToken failed (%d / 0x%08X)
+MobileDeviceSaveWiFiWakeupToken failed for device %{public}@ (%d / 0x%08X)
+MobileDeviceSetWiFiSyncingEnabled failed (%d / 0x%08X)
+MobileDeviceSetWiFiSyncingEnabled failed for device %{public}@ (%d / 0x%08X)
+MobileDeviceSetWiFiSyncingLibraryInfo failed for device %{public}@ (%d / 0x%08X)
+MobileDeviceSoftwareUpdateQueue
+MobileDeviceSoftwareUpdateQueueHostUUID
+MobileDeviceSoftwareVersions
+MobileDeviceSoftwareVersionsByCarrier
+MobileDeviceSoftwareVersionsByVersion
+MobileDeviceTransferApplication failed (%08X)
+MobileDeviceUpgradeApplication failed (%08X)
+MobileDeviceWakeupTokens
+MobileDeviceWorkTask
+NSt3__110__function6__funcINS_6__bindIM33CMobileDeviceUpdaterControllerImpFvNS_10shared_ptrI8JRDialogEEsEJPS3_RKNS_12placeholders4__phILi1EEERKNSB_ILi2EEEEEENS_9allocatorISI_EEFvS6_sEEE
+NSt3__110__function6__funcINS_6__bindIM33CMobileDeviceUpdaterControllerImpFvjEJRPS3_RKNS_12placeholders4__phILi1EEEEEENS_9allocatorISD_EEFvjEEE
+NSt3__110__function6__funcINS_6__bindIPFvP24MobileDeviceWorkTaskInfoEJRS4_EEENS_9allocatorIS8_EEFvvEEE
+NSt3__110__function6__funcINS_6__bindIPFvjP24MobileDeviceEraseContextEJRKNS_12placeholders4__phILi1EEERS4_EEENS_9allocatorISD_EEFvjEEE
+NSt3__110__function6__funcINS_6__bindIPFvjP25MobileDeviceBackupContextEJRKNS_12placeholders4__phILi1EEERS4_EEENS_9allocatorISD_EEFvjEEE
+NSt3__110__function6__funcINS_6__bindIPFvjP26MobileDeviceRestoreContextEJRKNS_12placeholders4__phILi1EEERS4_EEENS_9allocatorISD_EEFvjEEE
+NSt3__110__function6__funcINS_6__bindIRFvP33CMobileDeviceUpdaterControllerImpNS_10shared_ptrI12ProgressInfoEEEJS4_RS7_EEENS_9allocatorISB_EEFvvEEE
+NSt3__110__function6__funcIZL40CreateDeviceActivationInfoCompletionProcPK25MobileDeviceRequestResultPvE3$_0NS_9allocatorIS6_EEFvRK8StoreBagEEE
+NSt3__110__function6__funcIZN15CRawIPodHandler46PromptRecoveryModeUpdateOrRestoreDelayedActionEjE3$_0NS_9allocatorIS3_EEFvR13AskUserParamsEEE
+NSt3__110__function6__funcIZN15CRawIPodHandler46PromptRecoveryModeUpdateOrRestoreDelayedActionEjE3$_1NS_9allocatorIS3_EEFNS_10shared_ptrI12ProgressInfoEEvEEE
+NSt3__110__function6__funcIZN15CRawIPodHandler46PromptRecoveryModeUpdateOrRestoreDelayedActionEjE3$_2NS_9allocatorIS3_EEFNS_10shared_ptrI12ProgressInfoEEvEEE
+NSt3__110__function6__funcIZN33CMobileDeviceUpdaterControllerImp32BeginActivationServerStatusCheckEvE3$_0NS_9allocatorIS3_EEFvRK9ITCFErrorRK14ITCFDictionaryEEE
+NSt3__110__function6__funcIZN40CIPodSoftwareUpdateRestoreActionDelegate31SetStateAndPerformRestoreActionENS2_5StateEPsE3$_0NS_9allocatorIS5_EEFPK14__CFDictionaryvEEE
+NSt3__110__function6__funcIZZN15CRawIPodHandler46PromptRecoveryModeUpdateOrRestoreDelayedActionEjENK3$_0clER13AskUserParamsEUlNS_10shared_ptrI8JRDialogEEsE_NS_9allocatorIS9_EEFvS8_sEEE
+NSt3__118__weak_result_typeIM33CMobileDeviceUpdaterControllerImpFvNS_10shared_ptrI8JRDialogEEsEEE
+NSt3__118__weak_result_typeIM33CMobileDeviceUpdaterControllerImpFvjEEE
+NSt3__118__weak_result_typeIPFvP24MobileDeviceWorkTaskInfoEEE
+NSt3__118__weak_result_typeIPFvP33CMobileDeviceUpdaterControllerImpNS_10shared_ptrI12ProgressInfoEEEEE
+NSt3__118__weak_result_typeIPFvjP24MobileDeviceEraseContextEEE
+NSt3__118__weak_result_typeIPFvjP25MobileDeviceBackupContextEEE
+NSt3__118__weak_result_typeIPFvjP26MobileDeviceRestoreContextEEE
+NSt3__133__unary_function_keep_layout_baseIP24MobileDeviceWorkTaskInfovEE
+NSt3__134__binary_function_keep_layout_baseIP33CMobileDeviceUpdaterControllerImpNS_10shared_ptrI12ProgressInfoEEvEE
+NSt3__134__binary_function_keep_layout_baseIP33CMobileDeviceUpdaterControllerImpjvEE
+NSt3__134__binary_function_keep_layout_baseIjP24MobileDeviceEraseContextvEE
+NSt3__134__binary_function_keep_layout_baseIjP25MobileDeviceBackupContextvEE
+NSt3__134__binary_function_keep_layout_baseIjP26MobileDeviceRestoreContextvEE
+NSt3__16__bindIM33CMobileDeviceUpdaterControllerImpFvNS_10shared_ptrI8JRDialogEEsEJPS1_RKNS_12placeholders4__phILi1EEERKNS9_ILi2EEEEEE
+NSt3__16__bindIM33CMobileDeviceUpdaterControllerImpFvjEJRPS1_RKNS_12placeholders4__phILi1EEEEEE
+NSt3__16__bindIPFvP24MobileDeviceWorkTaskInfoEJRS2_EEE
+NSt3__16__bindIPFvjP24MobileDeviceEraseContextEJRKNS_12placeholders4__phILi1EEERS2_EEE
+NSt3__16__bindIPFvjP25MobileDeviceBackupContextEJRKNS_12placeholders4__phILi1EEERS2_EEE
+NSt3__16__bindIPFvjP26MobileDeviceRestoreContextEJRKNS_12placeholders4__phILi1EEERS2_EEE
+NSt3__16__bindIRFvP33CMobileDeviceUpdaterControllerImpNS_10shared_ptrI12ProgressInfoEEEJS2_RS5_EEE
+NeedsIPodUpgrade
+RestoreBehavior
+RestoreMobileDeviceFiber
+RestoreMobileDeviceThread
+UpdateTotalPhotoCountAndTotalPhotoBytesPreemptiveThread
+ZL40CreateDeviceActivationInfoCompletionProcPK25MobileDeviceRequestResultPvE3$_0
+ZN15CRawIPodHandler46PromptRecoveryModeUpdateOrRestoreDelayedActionEjE3$_0
+ZN15CRawIPodHandler46PromptRecoveryModeUpdateOrRestoreDelayedActionEjE3$_1
+ZN15CRawIPodHandler46PromptRecoveryModeUpdateOrRestoreDelayedActionEjE3$_2
+ZN33CMobileDeviceUpdaterControllerImp32BeginActivationServerStatusCheckEvE3$_0
+ZN40CIPodSoftwareUpdateRestoreActionDelegate31SetStateAndPerformRestoreActionENS_5StateEPsE3$_0
+ZZN15CRawIPodHandler46PromptRecoveryModeUpdateOrRestoreDelayedActionEjENK3$_0clER13AskUserParamsEUlNSt3__110shared_ptrI8JRDialogEEsE_
+context->mobileDeviceRef != nullptr
+device->dfuDeviceClass == kDFUDeviceClassMobileDevice
+device->isAppleMobileDevice
+deviceUpdaterFamilyInfo.IsTraditionalIPod() || deviceUpdaterFamilyInfo.IsMobileDevice()
+deviceUpdaterFamilyInfo.mobileDeviceCarrierString != nullptr
+deviceUpdaterFamilyInfo.mobileDeviceProductTypeCString[0] != '\0'
+deviceUpdaterFamilyInfo.mobileDeviceRecoveryProductTypeID == 0
+didCompleteEraseForDeviceWithIdentifier:withError:
+didStartEraseForDeviceWithIdentifier:
+dontShowNoMobileDeviceDriverWarning
+erase error %d (%s)
+erase not in progress for device %{public}@
+erase> %d%%
+eventKind == kMobileDeviceRestoreNotificationAppEventKind
+handler.mAMRestorableClientID != kMobileDeviceAMRestorableInvalidClientID
+handlerData->mobileDeviceRef != nullptr
+iPod->isVirtualDevice == false && iPod->isAppleMobileDevice == false
+installed MobileDevice version is %{public}@, required MobileDevice version is %{public}@ for board ID 0x%X/chip ID 0x%X
+isEraseInProgressForDevice:withReply:
+isSoftwareUpdateOrRestoreInProgressForDevice:withReply:
+mAMRestorableClientID != kMobileDeviceAMRestorableInvalidClientID
+mDeviceUpdaterFamilyInfo.mobileDeviceCarrierString != nullptr
+mIsAppleMobileDevice
+mIsAppleMobileDevice == false
+mMobileDeviceRawObjectID != 0
+mMobileDeviceUpdaterController != nullptr
+mPreemptiveDFUDeviceRef == nullptr && mPreemptiveRecoveryDeviceRef == nullptr && mPreemptiveRestoreDeviceRef == nullptr && mPreemptiveRestorableDeviceRef != nullptr
+mPreemptiveRestorableDeviceRef == nullptr
+mRestorableBootedOSDevicesArray != nullptr
+mobileDeviceCarrierGroupsForSoftwareVersionsDictionary != nullptr
+mobileDeviceMajorVersionsByProductTypeDictionary != nullptr
+mobileDeviceMajorVersionsDictionary != nullptr
+mobileDeviceModesDictionary != nullptr
+mobileDeviceProductTypesDictionary != nullptr
+mobileDeviceProductTypesForModeDictionary != nullptr
+mobileDeviceProductTypesForSoftwareTypeDictionary != nullptr
+mobileDeviceRef != nullptr
+mobileDeviceSoftwareVersionsByCarrierDictionary != nullptr
+objectIDForBootedOSDevice:
+objectIDForDevice:onlyBootedOSMode:onlySetupComplete:
+onPreemptiveThread == false
+openAndWaitWithUpgrade:error:
+outputLock == nullptr || JRIsCurrentThreadPreemptive()
+processRequestBlockOnMainThread:forDevice:onlyBootedOSMode:waitForDevice:withTimeoutBlock:
+r@33CMobileDeviceUpdaterControllerImp
+registerForEraseProgressForDevice:withReply:
+requestResult->requestType == kMobileDeviceRequestType_CopyCarrierMatchIdentifiers
+requiredMobileDeviceVersionString != nullptr
+restorableDeviceState != kAMRestorableDeviceStateUnknown
+restore> MobileDeviceSetDeviceName failed (0x%08X)
+restore> MobileDeviceSetValue(%{public}@, %{public}@) failed (0x%08X)
+restore> calling erase
+restore> returned from erase
+restoreDevice:fromBackup:withPassword:setPasswordInKeychain:eraseDevice:withReply:
+result->requestType == kMobileDeviceRequestType_GetDataClassInfoForTarget
+result->requestType == kMobileDeviceRequestType_SetDataClassInfoForTarget
+result->requestType == kMobileDeviceRequestType_SetFilteredCollectionNamesForDataClassName
+retryType == kFirstAttempt || mIsAppleMobileDevice
+sMobileDeviceStopSessionAndDisconnectTimer != kInvalidEventLoopTimerID
+sessionIterator != sMobileDeviceSessions.end()
+setup> iTunesPrefs.plist not found, assuming device was erased
+setup> restoring erased device %{public}@ from backup "%{public}@"
+software-upgrade
+sync> InstallMobileDeviceProfiles failed (%d / %08X)
+timer == sMobileDeviceStopSessionAndDisconnectTimer
+unknown family ID; using MobileRestore
+updateRestoreDeviceClass == kUpdateRestoreDeviceClassMobileDevice
+updateRestoreDeviceClass == kUpdateRestoreDeviceClassTraditionalIPod
+updateRestoreDeviceParams.updateRestoreDeviceClass == kUpdateRestoreDeviceClassMobileDevice
+upgrade
+upgrade-keybag
+upgradeHLSSubscriptionKey
+webBundleInfo.mobileDeviceSecurityEpoch != kMobileDeviceSecurityEpochUnknown
+
+=== Python: ordered kRestoring* states from AMPDevicesAgent ===
+kRestoringWaitingForDFUToSecondDFURestore
+kRestoringWaitingForSecondDFUAppearance
+kRestoringWaitingForSecondDFUToRecoveryModeRestore
+kRestoringWaitingForRecoveryModeAppearance
+kRestoringWaitingForRecoveryToSecondRecoveryModeRestore
+kRestoringWaitingForSecondRecoveryModeAppearance
+kRestoringWaitingForSecondRecoveryToRestoreModeRestore
+kRestoringWaitingForRestoreModeAppearance
+kRestoringWaitingForRestoreModeRestore
+kRestoringPreparingForReboot
+kRestoringWaitingForPostRebootDFUOrRecoveryModeAppearance
+kRestoringWaitingForMobileRestoreRestore
+kRestoringWaitingForMobileRestoreCommitStashBag
+kUpdating

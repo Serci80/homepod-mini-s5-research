@@ -6,7 +6,7 @@ Zum Capture-Zeitpunkt **war der HomePod nicht als USB-Gerät am Mac sichtbar**:
 
 - `system_profiler` / ioreg HomePod: **leer**
 - `devicectl`: kurz `available (paired)` → dann `unavailable`
-- AirPlay: **kein** `Wohnzimmer (2)` / kein `AudioAccessory5,1` (nur AppleTV „Wohnzimmer“, Mac, Samuel)
+- AirPlay: **kein** `<DEVICE_NAME>` / kein `AudioAccessory5,1` (nur AppleTV „<DEVICE_NAME>“, Mac, Samuel)
 - HAP: `HomePodSensor 138543` weiter über WLAN
 
 → Diese Baseline ist **kein** gültiger Mac-USB-Referenzzustand für die Drossel-Hypothese.

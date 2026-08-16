@@ -1,0 +1,21 @@
+Executable=/System/Library/PrivateFrameworks/LocalAuthenticationUI.framework/Versions/A/XPCServices/LocalAuthenticationRemoteService.xpc/Contents/MacOS/LocalAuthenticationRemoteService
+Identifier=com.apple.LocalAuthenticationRemoteService
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=1347 flags=0x0(none) hashes=31+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=1065ae428de7a79202e8af1e240ee806f8d5284d
+CandidateCDHashFull sha256=1065ae428de7a79202e8af1e240ee806f8d5284dc0edaf0beff9e062db4bdda5
+Hash choices=sha256
+CMSDigest=1065ae428de7a79202e8af1e240ee806f8d5284dc0edaf0beff9e062db4bdda5
+CMSDigestType=2
+CDHash=1065ae428de7a79202e8af1e240ee806f8d5284d
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:34:53 AM
+Info.plist entries=25
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=92

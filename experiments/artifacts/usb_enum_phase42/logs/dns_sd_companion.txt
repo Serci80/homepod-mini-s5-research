@@ -1,0 +1,10 @@
+=== dns-sd browse short ===
+Browsing for _companion-link._tcp.local.
+DATE: ---Sun 02 Aug 2026---
+21:12:47.054  ...STARTING...
+Timestamp     A/R    Flags  if Domain               Service Type         Instance Name
+21:12:47.054  Add        3   1 local.               _companion-link._tcp. MacBook Air von <USER>
+21:12:47.054  Add        3  11 local.               _companion-link._tcp. <DEVICE_NAME>
+21:12:47.054  Add        3  11 local.               _companion-link._tcp. Samuel
+21:12:47.054  Add        3  11 local.               _companion-link._tcp. <DEVICE_NAME>
+21:12:47.054  Add        2  11 local.               _companion-link._tcp. MacBook Air von <USER>

@@ -1,0 +1,62 @@
+[
+  {
+    "node": "Apple USB Multiplexor@0",
+    "bInterfaceNumber": 0,
+    "kUSBString": "Apple USB Multiplexor",
+    "bInterfaceClass": 255,
+    "bInterfaceSubClass": 254,
+    "bInterfaceProtocol": 2,
+    "bAlternateSetting": 0,
+    "bNumEndpoints": 2,
+    "bConfigurationValue": 1,
+    "UsbExclusiveOwner": "pid 141, usbmuxd"
+  },
+  {
+    "node": "NCM Control@1",
+    "bInterfaceNumber": 1,
+    "kUSBString": "NCM Control",
+    "bInterfaceClass": 2,
+    "bInterfaceSubClass": 13,
+    "bInterfaceProtocol": 0,
+    "bAlternateSetting": 0,
+    "bNumEndpoints": 1,
+    "bConfigurationValue": 1,
+    "UsbExclusiveOwner": "AppleUSBNCMControl"
+  },
+  {
+    "node": "NCM Data@2",
+    "bInterfaceNumber": 2,
+    "kUSBString": "NCM Data",
+    "bInterfaceClass": 10,
+    "bInterfaceSubClass": 0,
+    "bInterfaceProtocol": 1,
+    "bAlternateSetting": 1,
+    "bNumEndpoints": 2,
+    "bConfigurationValue": 1,
+    "UsbExclusiveOwner": "AppleUSBNCMData"
+  },
+  {
+    "node": "NCM Control@3",
+    "bInterfaceNumber": 3,
+    "kUSBString": "NCM Control",
+    "bInterfaceClass": 2,
+    "bInterfaceSubClass": 13,
+    "bInterfaceProtocol": 0,
+    "bAlternateSetting": 0,
+    "bNumEndpoints": 0,
+    "bConfigurationValue": 1,
+    "UsbExclusiveOwner": "AppleUSBNCMControl"
+  },
+  {
+    "node": "NCM Data@4",
+    "bInterfaceNumber": 4,
+    "kUSBString": "NCM Data",
+    "bInterfaceClass": 10,
+    "bInterfaceSubClass": 0,
+    "bInterfaceProtocol": 1,
+    "bAlternateSetting": 1,
+    "bNumEndpoints": 2,
+    "bConfigurationValue": 1,
+    "UsbExclusiveOwner": "AppleUSBNCMData"
+  }
+]

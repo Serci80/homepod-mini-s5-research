@@ -1,0 +1,6 @@
+=== /usr/bin/devicectl ===
+=== /usr/libexec/remotectl ===
+trampoline
+usage: remotectl trampoline [-2 fd] service_name command args ... [ -- [-2 fd] service_name command args ... ]
+rsdtrampoline
+Trampoline started for "%{public}s" -> %{public}s

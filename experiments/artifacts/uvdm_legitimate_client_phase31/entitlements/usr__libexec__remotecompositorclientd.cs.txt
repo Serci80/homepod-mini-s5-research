@@ -1,0 +1,21 @@
+Executable=/usr/libexec/remotecompositorclientd
+Identifier=com.apple.CompositorServices.RemoteClient
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=834 flags=0x0(none) hashes=15+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=a75ce59d3c3a63292da4d33238c34a5a183204be
+CandidateCDHashFull sha256=a75ce59d3c3a63292da4d33238c34a5a183204be2338050ca8732f48760ee3ef
+Hash choices=sha256
+CMSDigest=a75ce59d3c3a63292da4d33238c34a5a183204be2338050ca8732f48760ee3ef
+CMSDigestType=2
+CDHash=a75ce59d3c3a63292da4d33238c34a5a183204be
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 8:02:06 AM
+Info.plist entries=17
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=92

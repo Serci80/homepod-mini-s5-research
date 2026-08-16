@@ -1,0 +1,21 @@
+Executable=/System/Library/Frameworks/MediaToolbox.framework/Versions/A/XPCServices/MTPluginFormatReader.xpc/Contents/MacOS/MTPluginFormatReader
+Identifier=com.apple.coremedia.pluginformatreader
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=639 flags=0x0(none) hashes=9+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=7c0f01f0c387f63d6f882c616ae46b330dbcb4a9
+CandidateCDHashFull sha256=7c0f01f0c387f63d6f882c616ae46b330dbcb4a97e8fbae40f97c1cfec0098e9
+Hash choices=sha256
+CMSDigest=7c0f01f0c387f63d6f882c616ae46b330dbcb4a97e8fbae40f97c1cfec0098e9
+CMSDigestType=2
+CDHash=7c0f01f0c387f63d6f882c616ae46b330dbcb4a9
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=15 Nov 2025 at 3:38:20 AM
+Info.plist entries=22
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=88

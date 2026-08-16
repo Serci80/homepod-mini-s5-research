@@ -1,0 +1,21 @@
+Executable=/System/Library/CoreServices/ManagedClient.app/Contents/PlugIns/WebClip.profileDomainPlugin/Contents/MacOS/WebClip
+Identifier=com.apple.managedclient.profileplugin.webClip
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=966 flags=0x0(none) hashes=23+3 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=c5c01e0a7f85efa50c6fec598ad8c652aeab85fe
+CandidateCDHashFull sha256=c5c01e0a7f85efa50c6fec598ad8c652aeab85fe74f36a779812145d2fa59fe8
+Hash choices=sha256
+CMSDigest=c5c01e0a7f85efa50c6fec598ad8c652aeab85fe74f36a779812145d2fa59fe8
+CMSDigestType=2
+CDHash=c5c01e0a7f85efa50c6fec598ad8c652aeab85fe
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 7:53:27 AM
+Info.plist entries=21
+TeamIdentifier=not set
+Sealed Resources version=2 rules=3 files=0
+Internal requirements count=1 size=96

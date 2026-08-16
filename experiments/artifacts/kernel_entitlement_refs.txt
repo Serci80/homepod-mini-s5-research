@@ -1,0 +1,29 @@
+# AppleUVDM entitlement / privilege references — BELEGT from extracted kext
+# Binary: artifacts/kernel_extract/com.apple.driver.AppleUVDM
+# LC_UUID: <UUID_REDACTED>
+
+STRINGS (cstring VA):
+  IOUserClientEntitlements                          @ 0xfffffe000777d1fe
+  com.apple.private.AppleUVDMUserClient.access      @ 0xfffffe000777d217
+  root                                              @ 0xfffffe000777d244
+  %s::%s - User client does NOT have admin priviledge!\n  @ 0xfffffe000777d249
+
+CODE XREFS:
+  AppleUVDMUserClient::initWithTask @ 0xfffffe000a84a5e0
+    - calls IOUserClient::clientHasPrivilege(securityToken, "root") @ bl 0xfffffe000a84a63c
+    - on failure: IOLog admin message; return false (w0=0)
+    - DOES NOT call copyClientEntitlement (not imported by AppleUVDM.kext)
+
+  AppleUVDMUserClient::start @ 0xfffffe000a84a2e8
+    - setProperty("IOUserClientEntitlements",
+                  "com.apple.private.AppleUVDMUserClient.access")
+      via vtable slot ~0x290 @ 0xfffffe000a84a478–0xfffffe000a84a49c
+    - property set AFTER successful initWithTask; no entitlement test in this function
+
+IMPORTS (AppleUVDM only):
+  IOUserClient::clientHasPrivilege(void*, char const*)   YES
+  IOUserClient::copyClientEntitlement(task*, char const*) NO
+
+CONTRAST AppleHPMUserClient::initWithTask @ 0xfffffe0009e09ffc:
+  - clientHasPrivilege("root") AND copyClientEntitlement("com.apple.USBCEntitlement")
+  - success if privilege OK OR entitlement OK (OR-logic) — BELEGT disasm

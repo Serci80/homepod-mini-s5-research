@@ -1,0 +1,22 @@
+Executable=/System/Library/PrivateFrameworks/AMPDevices.framework/Versions/A/XPCServices/com.apple.amp.devicesui.xpc/Contents/MacOS/com.apple.amp.devicesui
+Identifier=com.apple.amp.devicesui
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20500 size=7800 flags=0x12000(library-validation,runtime) hashes=233+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=2484e510a641e5c8585cabed599763f22c8fdee1
+CandidateCDHashFull sha256=2484e510a641e5c8585cabed599763f22c8fdee151dac2f47e9d6af1ea0dc7af
+Hash choices=sha256
+CMSDigest=2484e510a641e5c8585cabed599763f22c8fdee151dac2f47e9d6af1ea0dc7af
+CMSDigestType=2
+CDHash=2484e510a641e5c8585cabed599763f22c8fdee1
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=10 Nov 2025 at 5:45:20 AM
+Info.plist entries=24
+TeamIdentifier=not set
+Runtime Version=26.2.0
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=72

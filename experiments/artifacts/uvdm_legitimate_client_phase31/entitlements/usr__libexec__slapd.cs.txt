@@ -1,0 +1,21 @@
+Executable=/usr/libexec/slapd
+Identifier=com.apple.slapd
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=23432 flags=0x0(none) hashes=722+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=6bf3923e6557b4d42ab460828675fe010f1d555c
+CandidateCDHashFull sha256=6bf3923e6557b4d42ab460828675fe010f1d555c37a94de741034276c4a66089
+Hash choices=sha256
+CMSDigest=6bf3923e6557b4d42ab460828675fe010f1d555c37a94de741034276c4a66089
+CMSDigestType=2
+CDHash=6bf3923e6557b4d42ab460828675fe010f1d555c
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:25:44 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=64

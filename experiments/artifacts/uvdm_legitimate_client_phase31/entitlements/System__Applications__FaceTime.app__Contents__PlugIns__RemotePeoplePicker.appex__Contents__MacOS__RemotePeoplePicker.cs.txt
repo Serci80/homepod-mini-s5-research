@@ -1,0 +1,21 @@
+Executable=/System/Applications/FaceTime.app/Contents/PlugIns/RemotePeoplePicker.appex/Contents/MacOS/RemotePeoplePicker
+Identifier=com.apple.FaceTime.RemotePeoplePicker
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=2526 flags=0x0(none) hashes=68+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=4f2c4786f48bfb480c890f30b1a34d3662d3fe70
+CandidateCDHashFull sha256=4f2c4786f48bfb480c890f30b1a34d3662d3fe70f8b58f418111498938c0e81e
+Hash choices=sha256
+CMSDigest=4f2c4786f48bfb480c890f30b1a34d3662d3fe70f8b58f418111498938c0e81e
+CMSDigestType=2
+CDHash=4f2c4786f48bfb480c890f30b1a34d3662d3fe70
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=14 Nov 2025 at 8:33:37 AM
+Info.plist entries=23
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=88

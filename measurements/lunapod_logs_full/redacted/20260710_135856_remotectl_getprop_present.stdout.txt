@@ -1,0 +1,14 @@
+ProductType=AudioAccessory5,1
+ exit:0
+BuildVersion=23L471
+ exit:0
+DeviceClass=AudioAccessory
+ exit:0
+HWModel=B520AP
+ exit:0
+BoardId=34
+ exit:0
+ChipID=32774
+ exit:0
+OSVersion=26.5
+ exit:0

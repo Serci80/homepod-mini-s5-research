@@ -1,0 +1,18 @@
+PROBE_START	notification_trigger_test
+base_service_name	com.apple.mobile.insecure_notification_proxy
+observe_notification_name	com.apple.mobile.lockdown.device_name_changed
+observe_name_source	AMPDevicesAgent_strings
+listen_timeout_sec	20
+SUBSCRIBE	0
+AMDeviceConnect	0
+AMDeviceStartSession	0
+AMDeviceSecureStartService	0
+fd	10
+observe_send_rc	0
+observe_sent	2026-07-10T15:55:37.904
+listen_start	2026-07-10T15:55:37.905
+user_action	Home-App: HomePod-Einstellungen oeffnen, Namen einmal aendern (z.B. ein Zeichen anhaengen), speichern.
+listen_end	2026-07-10T15:55:57.908
+recv_total_bytes	0
+recv_messages	0
+PROBE_END	rc=0

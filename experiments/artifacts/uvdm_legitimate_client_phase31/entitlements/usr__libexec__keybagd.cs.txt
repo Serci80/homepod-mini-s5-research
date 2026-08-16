@@ -1,0 +1,21 @@
+Executable=/usr/libexec/keybagd
+Identifier=com.apple.keybagd
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=1642 flags=0x2000(library-validation) hashes=41+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=519fab530a1b8fe32772507ab6562625362e16ca
+CandidateCDHashFull sha256=519fab530a1b8fe32772507ab6562625362e16ca149ad39a2b7d1423e528840c
+Hash choices=sha256
+CMSDigest=519fab530a1b8fe32772507ab6562625362e16ca149ad39a2b7d1423e528840c
+CMSDigestType=2
+CDHash=519fab530a1b8fe32772507ab6562625362e16ca
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 4:10:11 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=68

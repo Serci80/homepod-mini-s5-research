@@ -1,0 +1,17 @@
+12:DOMAIN	domain=(global)	status=OK	keys=45	response_size=45	pass=1	requery=single	plist_saved=yes	api=AMDeviceCopyValue	err_code=0	detail=-
+58:DOMAIN	domain=com.apple.mobile.battery	status=OK	keys=6	response_size=6	pass=1	requery_stable=yes	plist_saved=yes	api=AMDeviceCopyValue	err_code=0	detail=-
+65:DOMAIN	domain=com.apple.mobile.airplay	status=OK	keys=0	response_size=0	pass=1	requery_stable=yes	plist_saved=yes	api=AMDeviceCopyValue	err_code=0	detail=-
+66:DOMAIN	domain=com.apple.mobile.power	status=OK	keys=0	response_size=0	pass=1	requery_stable=yes	plist_saved=yes	api=AMDeviceCopyValue	err_code=0	detail=-
+67:DOMAIN	domain=com.apple.mobile.network	status=OK	keys=0	response_size=0	pass=1	requery_stable=yes	plist_saved=yes	api=AMDeviceCopyValue	err_code=0	detail=-
+68:DOMAIN	domain=com.apple.mobile.wireless	status=OK	keys=0	response_size=0	pass=1	requery_stable=yes	plist_saved=yes	api=AMDeviceCopyValue	err_code=0	detail=-
+69:DOMAIN	domain=com.apple.mobile.wireless_lockdown	status=OK	keys=4	response_size=4	pass=1	requery_stable=yes	plist_saved=yes	api=AMDeviceCopyValue	err_code=0	detail=-
+74:DOMAIN	domain=com.apple.mobile.audio	status=OK	keys=0	response_size=0	pass=1	requery_stable=yes	plist_saved=yes	api=AMDeviceCopyValue	err_code=0	detail=-
+75:DOMAIN	domain=com.apple.mobile.internal	status=OK	keys=3	response_size=3	pass=1	requery_stable=yes	plist_saved=yes	api=AMDeviceCopyValue	err_code=0	detail=-
+79:DOMAIN	domain=com.apple.mobile.lockdown	status=OK	keys=0	response_size=0	pass=1	requery_stable=yes	plist_saved=yes	api=AMDeviceCopyValue	err_code=0	detail=-
+80:DOMAIN	domain=com.apple.mobile.accessory	status=OK	keys=0	response_size=0	pass=1	requery_stable=yes	plist_saved=yes	api=AMDeviceCopyValue	err_code=0	detail=-
+81:DOMAIN	domain=com.apple.mobile.hub	status=OK	keys=0	response_size=0	pass=1	requery_stable=yes	plist_saved=yes	api=AMDeviceCopyValue	err_code=0	detail=-
+82:DOMAIN	domain=com.apple.mobile.media	status=OK	keys=0	response_size=0	pass=1	requery_stable=yes	plist_saved=yes	api=AMDeviceCopyValue	err_code=0	detail=-
+83:DOMAIN	domain=com.apple.mobile.home	status=OK	keys=0	response_size=0	pass=1	requery_stable=yes	plist_saved=yes	api=AMDeviceCopyValue	err_code=0	detail=-
+84:DOMAIN	domain=com.apple.developer	status=OK	keys=0	response_size=0	pass=1	requery_stable=yes	plist_saved=yes	api=AMDeviceCopyValue	err_code=0	detail=-
+85:DOMAIN	domain=com.apple.mobile.debug	status=OK	keys=0	response_size=0	pass=1	requery_stable=yes	plist_saved=yes	api=AMDeviceCopyValue	err_code=0	detail=-
+86:DOMAIN	domain=com.apple.mobile.software_behavior	status=OK	keys=8	response_size=8	pass=1	requery_stable=yes	plist_saved=yes	api=AMDeviceCopyValue	err_code=0	detail=-

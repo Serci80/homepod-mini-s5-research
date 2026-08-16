@@ -1,0 +1,17 @@
+1:718 AppleHPMIECS
+2:725 site.AppleHPMIECS
+60:147e HPM Mode Register on Boot
+269:45e7 AppleHPMLDCM::getLDCMStatusRegister - Invalid ret length of 0x%x retry = 0x%x
+270:4636 AppleHPMLDCM::getLDCMStatusRegister - invalid buffer length, data gathering aborted
+351:5d2d %s::%s(0x%x@0x%x): AppleHPMInterfaceType::processStatusRegisters(@0x%x) - exiting tametimeout early
+352:5d93 processStatusRegisters
+353:5daa %s::%s(0x%x@0x%x): AppleHPMInterface::processStatusRegisters(@0x%x) - advertise unplug
+354:5e03 %s::%s(0x%x@0x%x): AppleHPMInterface::processStatusRegisters(@0x%x) - fWaitingForUSB = 0x%x, fOverrideHPMMode = 0x%x
+668:b28c AppleHPMARMSPMI::writeIECSReg - 0x%X exceeding max length of 64
+669:b2cd AppleHPMARMSPMI::readIECSReg - 0x%X exceeding max length of 64
+671:b35b AppleHPMARMSPMI::readRegs - WARNING: Actual register length for addr 0x%x is shorter than expected, expected 0x%x, IECS returned 0x%x
+682:b542 AppleHPMARMSPMI::failureRegisterDump - Mode = 0x%x 0x%x 0x%x 0x%x
+683:b585 AppleHPMARMSPMI::failureRegisterDump - [Reg 0x2d] = 0x%x 0x%x 0x%x 0x%x
+808:e2f0 %s::%s(0x%x@0x%x): AppleTCControllerType::processStatusRegisters(@0x%x) - exiting tametimeout early
+809:e356 %s::%s(0x%x@0x%x): AppleTCController::processStatusRegisters(@0x%x) - advertise unplug
+810:e3af %s::%s(0x%x@0x%x): AppleTCController::processStatusRegisters(@0x%x) - fWaitingForUSB = 0x%x, fOverrideHPMMode = 0x%x

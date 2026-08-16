@@ -1,0 +1,40 @@
+%{public}@> NCM interface not ready
+%{public}@> Treating ncm host as trusted on research VM
+%{public}@> ncm failed to connect with %{errno}d
+@"RSDNCMInterface"
+@"RSDRemoteNCMDevice"
+AppleUSBDeviceNCMData
+AppleUSBDeviceNCMPrivateEthernetInterface
+AppleUSBNCMData
+AppleUSBNCMDataAux
+Enable watchdog on ncm-host
+IOServiceAddInterestNotification on ncm interface: 0x%x
+Ignore NCM interface for display backend
+Initializing ncm device backend
+Initializing ncm host backend
+NCM device attached
+NCM device is display
+Not using the public NCM interface due to the existence of private NCM interface
+RSDNCMInterface
+RSDRemoteNCMDevice
+RSDRemoteNCMDeviceDevice
+RSDRemoteNCMHostDevice
+T@"RSDNCMInterface",&,N,V_interface
+T@"RSDRemoteNCMDevice",&,N,V_device
+TLS is %s for NCM peers%s
+Using the public NCM interface
+assertion failure: "!ncm_iokit_ctx" -> %llu
+assertion failure: "(strncmp(ifname, "en", strlen("en")) == 0) || (strncmp(ifname, "anpi", strlen("anpi")) == 0)" -> %llu
+assertion failure: "ncm_iokit_ctx" -> %llu
+assertion failure: "new_state == RSD_NCM_INTERFACE_STATE_ACTIVE || new_state == RSD_NCM_INTERFACE_STATE_DETACHED" -> %llu
+assertion failure: "new_state == RSD_NCM_INTERFACE_STATE_ATTACHED || new_state == RSD_NCM_INTERFACE_STATE_ADDRESSED || new_state == RSD_NCM_INTERFACE_STATE_DETACHED" -> %llu
+assertion failure: "new_state == RSD_NCM_INTERFACE_STATE_ATTACHED || new_state == RSD_NCM_INTERFACE_STATE_DETACHED" -> %llu
+ncm-%d
+ncm-tls-requirement
+ncm_common
+ncm_device
+ncm_host
+ncmhost-%d
+rsd_ncm_tls_requirement
+v16@?0@"RSDNCMInterface"8
+wEml4f2d8IktTRcNHwqKzUgzPJV3CyKh2KNCMEAwDwYDVR0TAQH/BAUwAwEB/zAd

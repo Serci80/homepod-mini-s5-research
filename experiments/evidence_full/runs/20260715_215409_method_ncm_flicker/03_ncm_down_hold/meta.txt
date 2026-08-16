@@ -1,0 +1,3 @@
+utc=2026-07-15T19:56:37Z
+label=03_ncm_down_hold
+udid=<YOUR_UDID>

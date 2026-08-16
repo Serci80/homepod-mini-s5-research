@@ -1,0 +1,21 @@
+Executable=/System/Library/Frameworks/AudioToolbox.framework/XPCServices/AudioConverterHighCapacityService.xpc/Contents/MacOS/AudioConverterHighCapacityService
+Identifier=com.apple.audio.AudioConverterService.HighCapacity
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=651 flags=0x0(none) hashes=9+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=343c2c140cf39e0fd3694175d11ff0517c8ddbaa
+CandidateCDHashFull sha256=343c2c140cf39e0fd3694175d11ff0517c8ddbaa8cf51bb34035c9c293464459
+Hash choices=sha256
+CMSDigest=343c2c140cf39e0fd3694175d11ff0517c8ddbaa8cf51bb34035c9c293464459
+CMSDigestType=2
+CDHash=343c2c140cf39e0fd3694175d11ff0517c8ddbaa
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:07:10 AM
+Info.plist entries=22
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=100

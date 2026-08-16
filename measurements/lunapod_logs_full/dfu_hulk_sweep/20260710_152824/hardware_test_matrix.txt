@@ -1,0 +1,27 @@
+======== HARDWARE_TEST_MATRIX ========
+hardware_mode=single_usb_c
+hardware_label=Single USB-C (Power + Data)
+detected_at=2026-07-10T15:28:35Z
+
+Profil: Single USB-C (Power + Data)
+Annahme: Mac USB-C liefert Strom und Daten gleichzeitig.
+USB-Trennung = sofortiger Stromverlust.
+
+| Test | Status | Beschreibung |
+|------|--------|--------------|
+| T00 | RUN | Baseline Normal-USB |
+| T-A1 | RUN | USB-C Power Cycle 10 s |
+| T-A2 | RUN | USB-C Power Cycle 15 s |
+| T-A3 | SKIP | Datenpfad trennen — erfordert getrennte Versorgung |
+| T-B1 | RUN | Verbunden beobachten (kein Restore-Klick) |
+| T-B2 | SKIP | USB beim Boot — erfordert Strom ohne USB |
+| T-C1 | RUN | Factory Reset (USB trennen/anstecken + Touch) |
+| T-C2 | RUN | Touch-Hold Reset (USB verbunden) |
+| T-D1 | SKIP | Touch + USB anschließen — erfordert Strom ohne USB |
+| T-D2 | SKIP | USB während Reset trennen — erfordert Datenpfad ohne Stromverlust |
+| T-S1 | RUN | Cold-Boot USB-Enumeration nach Reconnect |
+| T-E1 | RUN | Post-Test Beobachtung |
+
+Nicht aussagekräftig (SKIP): T-A3, T-B2, T-D1, T-D2
+Fokus: USB enumerate/vanish, PID-Wechsel, NCM, irecovery, Touch-Reset unter durchgängiger oder zyklischer USB-Versorgung.
+======== END_MATRIX ========

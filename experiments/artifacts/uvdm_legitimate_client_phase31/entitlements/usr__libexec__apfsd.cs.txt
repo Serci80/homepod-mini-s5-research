@@ -1,0 +1,21 @@
+Executable=/usr/libexec/apfsd
+Identifier=com.apple.apfsd
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=1832 flags=0x0(none) hashes=47+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=3853f9fc5a37961699d4825555a3d025125f1fc4
+CandidateCDHashFull sha256=3853f9fc5a37961699d4825555a3d025125f1fc477305abbfae74c4ee5e25a6f
+Hash choices=sha256
+CMSDigest=3853f9fc5a37961699d4825555a3d025125f1fc477305abbfae74c4ee5e25a6f
+CMSDigestType=2
+CDHash=3853f9fc5a37961699d4825555a3d025125f1fc4
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:35:25 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=64

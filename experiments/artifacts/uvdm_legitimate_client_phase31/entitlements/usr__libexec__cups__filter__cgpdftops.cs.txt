@@ -1,0 +1,21 @@
+Executable=/usr/libexec/cups/filter/cgpdftops
+Identifier=com.apple.cgpdftops
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=812 flags=0x0(none) hashes=20+2 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=194d2e8135d223ed3ac501844fbc0a482731e283
+CandidateCDHashFull sha256=194d2e8135d223ed3ac501844fbc0a482731e2835452fc8b4f46d17b983a9d70
+Hash choices=sha256
+CMSDigest=194d2e8135d223ed3ac501844fbc0a482731e2835452fc8b4f46d17b983a9d70
+CMSDigestType=2
+CDHash=194d2e8135d223ed3ac501844fbc0a482731e283
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:18:02 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=68

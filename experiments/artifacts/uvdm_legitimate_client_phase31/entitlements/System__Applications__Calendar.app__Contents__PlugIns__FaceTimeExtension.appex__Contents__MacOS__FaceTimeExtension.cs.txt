@@ -1,0 +1,21 @@
+Executable=/System/Applications/Calendar.app/Contents/PlugIns/FaceTimeExtension.appex/Contents/MacOS/FaceTimeExtension
+Identifier=com.apple.iCal.FaceTimeExtension
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=761 flags=0x0(none) hashes=13+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=a3448729071e98824ad861609c3139094e93e46f
+CandidateCDHashFull sha256=a3448729071e98824ad861609c3139094e93e46f72170c28fc853048c83d80f0
+Hash choices=sha256
+CMSDigest=a3448729071e98824ad861609c3139094e93e46f72170c28fc853048c83d80f0
+CMSDigestType=2
+CDHash=a3448729071e98824ad861609c3139094e93e46f
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 9:20:12 AM
+Info.plist entries=21
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=80

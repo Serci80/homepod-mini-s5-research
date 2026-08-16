@@ -1,0 +1,50 @@
+44606-__DATA_CONST
+44607-__LINKEDIT
+44608:AppleFillmoreDevice
+44609:site.AppleFillmoreDevice
+44610-1211111212221212122211111
+44611-%06ld.%06d %s::%s: CreateRequiredARMFunction(): Looking for %s
+--
+44624-%06ld.%06d %s::%s: Error: failed to assert reset pin: 0x%X
+44625-%06ld.%06d %s::%s: Error: failed to de-assert reset pin: 0x%X
+44626:AppleFillmore
+44627:site.AppleFillmore
+44628-121111121222121212221
+44629-fillmore
+--
+44640-rcp1
+44641-%06ld.%06d %s::%s: Detected nRF architecture: %d
+44642:AppleFillmore::init()
+44643:AppleFillmore::attach()
+44644:AppleFillmore::start()
+44645-%06ld.%06d %s::%s: Received NULL provider
+44646-start
+--
+44650-%06ld.%06d %s::%s: Error: failed IOService::start(): %d
+44651-fw-update-attempts
+44652:%06ld.%06d %s::%s: AppleFillmore::super::setProperty(%s): failed
+44653-%06ld.%06d %s::%s: Start done, success = %d
+44654-%06ld.%06d %s::%s: Provider = %p: %s
+--
+44656-%06ld.%06d %s::%s: Failed to determine the nRF arch-type
+44657-%06ld.%06d %s::%s: Base initialize done
+44658:AppleFillmore::stop()
+44659:AppleFillmore::free()
+44660:%06ld.%06d %s::%s: AppleFillmore::setProperties(): NULL properties argument
+44661-setProperties
+44662:%06ld.%06d %s::%s: AppleFillmore::setProperties(): bad properties argument type
+44663-local-mac-address-64
+44664:%06ld.%06d %s::%s: AppleFillmore::setProperties(%s): invalid property size: expected (%lu) received (x%d)
+44665:%06ld.%06d %s::%s: AppleFillmore::setProperties(%s): %02X:%02X:%02X:%02X:%02X:%02X:%02X:%02X
+44666:%06ld.%06d %s::%s: AppleFillmore::setProperties(%s): bad property type
+44667:%06ld.%06d %s::%s: AppleFillmore::setProperties(%s): previous (%d) new (%d)
+44668-config
+44669-%06ld.%06d %s::%s: No config data found in EDT
+--
+44674-%06ld.%06d %s::%s: Loaded debug arguments 0x%08X
+44675-loadBootArguments
+44676:AppleFillmoreUserClient
+44677:site.AppleFillmoreUserClient
+44678-121111121222121211111111111122222222
+44679:AppleFillmoreUserClient::start()
+44680:AppleFillmoreUserClient: Error: IOService::start() failed

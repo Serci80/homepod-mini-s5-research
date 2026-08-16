@@ -1,0 +1,21 @@
+Executable=/usr/sbin/vipw
+Identifier=com.apple.vipw
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=583 flags=0x0(none) hashes=13+2 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=b6e5a3c0263ccde8a0ce47e15f1de9c10a653a78
+CandidateCDHashFull sha256=b6e5a3c0263ccde8a0ce47e15f1de9c10a653a78c4117e876cf1f625b342eb6c
+Hash choices=sha256
+CMSDigest=b6e5a3c0263ccde8a0ce47e15f1de9c10a653a78c4117e876cf1f625b342eb6c
+CMSDigestType=2
+CDHash=b6e5a3c0263ccde8a0ce47e15f1de9c10a653a78
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 4:16:33 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=64

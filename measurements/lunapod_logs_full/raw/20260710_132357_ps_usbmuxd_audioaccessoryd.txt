@@ -1,0 +1,2 @@
+<USER>              491   0.0  0.0 435359344  11712   ??  S     4Jun26   0:11.44 /System/Library/CoreServices/audioaccessoryd
+_usbmuxd           141   0.0  0.0 435366240   6224   ??  Ss    4Jun26   0:04.70 /System/Library/PrivateFrameworks/MobileDevice.framework/Versions/A/Resources/usbmuxd -launchd

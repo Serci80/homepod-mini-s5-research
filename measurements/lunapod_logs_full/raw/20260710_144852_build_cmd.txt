@@ -1,0 +1,6 @@
+clang -fblocks -O0 -g -o tools/rsd_remotexpc_hello tools/rsd_remotexpc_hello.c \
+  -F/System/Library/PrivateFrameworks \
+  -framework RemoteServiceDiscovery \
+  -framework RemoteXPC \
+  -framework CoreFoundation \
+  -lobjc

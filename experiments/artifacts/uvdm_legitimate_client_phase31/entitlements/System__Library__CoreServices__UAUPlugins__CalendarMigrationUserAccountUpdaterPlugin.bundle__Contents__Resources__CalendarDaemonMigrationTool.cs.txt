@@ -1,0 +1,21 @@
+Executable=/System/Library/CoreServices/UAUPlugins/CalendarMigrationUserAccountUpdaterPlugin.bundle/Contents/Resources/CalendarDaemonMigrationTool
+Identifier=com.apple.CalendarDaemonMigrationTool
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=606 flags=0x0(none) hashes=13+2 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=e7e0090fea3fed96275a066a960ac1b1c39f797a
+CandidateCDHashFull sha256=e7e0090fea3fed96275a066a960ac1b1c39f797af99ad8e03e1bd7b964ffdb9b
+Hash choices=sha256
+CMSDigest=e7e0090fea3fed96275a066a960ac1b1c39f797af99ad8e03e1bd7b964ffdb9b
+CMSDigestType=2
+CDHash=e7e0090fea3fed96275a066a960ac1b1c39f797a
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 7:58:54 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=88

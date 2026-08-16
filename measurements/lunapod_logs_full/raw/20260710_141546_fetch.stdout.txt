@@ -1,0 +1,15 @@
+PROBE_START	nandinfo_fetch
+DOMAIN	com.apple.disk_usage
+KEY	NANDInfo
+OUT	/Users/<USER>/Desktop/LunaPod_Export/private/nand/NANDInfo.bin
+SUBSCRIBE	0
+AMDeviceIsPaired	1
+AMDeviceConnect	0
+AMDeviceStartSession	0
+SESSION_BUILT	yes
+ProductType	AudioAccessory5,1
+RESULT	OK	type=CFData	length=35216
+WROTE	35216	/Users/<USER>/Desktop/LunaPod_Export/private/nand/NANDInfo.bin
+AMDeviceStopSession	0
+AMDeviceDisconnect	0
+PROBE_END	ok

@@ -1,0 +1,21 @@
+Executable=/usr/sbin/tcpdump
+Identifier=com.apple.tcpdump
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=9066 flags=0x0(none) hashes=273+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=e1152cf7ae25891ce98b5e51471be28d4fb15fac
+CandidateCDHashFull sha256=e1152cf7ae25891ce98b5e51471be28d4fb15fac6610cc3a72e8733a8d6a8b85
+Hash choices=sha256
+CMSDigest=e1152cf7ae25891ce98b5e51471be28d4fb15fac6610cc3a72e8733a8d6a8b85
+CMSDigestType=2
+CDHash=e1152cf7ae25891ce98b5e51471be28d4fb15fac
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:06:47 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=68

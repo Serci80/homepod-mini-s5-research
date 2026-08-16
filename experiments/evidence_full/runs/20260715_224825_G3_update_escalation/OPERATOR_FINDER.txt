@@ -1,0 +1,5 @@
+FINDER UPDATE (offiziell):
+1. HomePod <DEVICE_NAME> im Finder unter Orte wählen.
+2. UPDATE: Aktualisieren — oder RESTORE: HomePod wiederherstellen.
+3. Warten bis fertig.
+4. Dann: echo READY > /Users/<USER>/Desktop/HomePod_Recovery_Research/evidence/runs/CUE_G3_DONE.txt

@@ -1,0 +1,21 @@
+Executable=/Applications/Adobe Acrobat Reader.app/Contents/Plugins/AcroForm.acroplugin/Contents/MacOS/PMP/QRCode.pmp/Contents/MacOS/QRCode
+Identifier=com.adobe.qrcodepmp
+Format=bundle with Mach-O universal (x86_64 arm64)
+CodeDirectory v=20500 size=1375 flags=0x10000(runtime) hashes=36+3 location=embedded
+Hash type=sha256 size=32
+CandidateCDHash sha256=58fb837bf3c95073b27a00e16ea7660c45a520cc
+CandidateCDHashFull sha256=58fb837bf3c95073b27a00e16ea7660c45a520cca5ff6def08a0dcf112f7b586
+Hash choices=sha256
+CMSDigest=58fb837bf3c95073b27a00e16ea7660c45a520cca5ff6def08a0dcf112f7b586
+CMSDigestType=2
+CDHash=58fb837bf3c95073b27a00e16ea7660c45a520cc
+Signature size=8990
+Authority=Developer ID Application: Adobe Inc. (JQ525L2MZD)
+Authority=Developer ID Certification Authority
+Authority=Apple Root CA
+Timestamp=22 Jul 2026 at 1:23:55 AM
+Info.plist entries=24
+TeamIdentifier=JQ525L2MZD
+Runtime Version=26.0.0
+Sealed Resources version=2 rules=13 files=1
+Internal requirements count=1 size=180

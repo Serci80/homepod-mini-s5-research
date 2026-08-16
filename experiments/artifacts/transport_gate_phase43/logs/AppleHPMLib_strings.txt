@@ -1,0 +1,2 @@
+AppleHPMLibRT13Interface::%s@0x%llx RID%u - Forcing CIO + USB2 failed
+AppleHPMLibRTUpdaterInterface - forcing CIO + USB2 failed

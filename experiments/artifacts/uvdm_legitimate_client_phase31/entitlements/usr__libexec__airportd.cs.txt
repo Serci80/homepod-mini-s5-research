@@ -1,0 +1,21 @@
+Executable=/usr/libexec/airportd
+Identifier=com.apple.airport.airportd
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=12051 flags=0x0(none) hashes=366+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=d800f658f05ce78e886864f8e2e346573eff4638
+CandidateCDHashFull sha256=d800f658f05ce78e886864f8e2e346573eff46387b0bf2f81764739f983dbbda
+Hash choices=sha256
+CMSDigest=d800f658f05ce78e886864f8e2e346573eff46387b0bf2f81764739f983dbbda
+CMSDigestType=2
+CDHash=d800f658f05ce78e886864f8e2e346573eff4638
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=15 Nov 2025 at 3:51:55 AM
+Info.plist entries=15
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=76

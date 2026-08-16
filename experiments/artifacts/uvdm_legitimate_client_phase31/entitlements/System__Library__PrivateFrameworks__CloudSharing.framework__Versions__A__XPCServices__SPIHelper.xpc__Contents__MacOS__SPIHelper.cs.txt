@@ -1,0 +1,21 @@
+Executable=/System/Library/PrivateFrameworks/CloudSharing.framework/Versions/A/XPCServices/SPIHelper.xpc/Contents/MacOS/SPIHelper
+Identifier=com.apple.CloudSharing.SPIHelper
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=7257 flags=0x0(none) hashes=216+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=6b84b19a5fa179806b186c6c308136082664b9d7
+CandidateCDHashFull sha256=6b84b19a5fa179806b186c6c308136082664b9d7336fc60a8e753501124b7091
+Hash choices=sha256
+CMSDigest=6b84b19a5fa179806b186c6c308136082664b9d7336fc60a8e753501124b7091
+CMSDigestType=2
+CDHash=6b84b19a5fa179806b186c6c308136082664b9d7
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 8:07:33 AM
+Info.plist entries=21
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=80

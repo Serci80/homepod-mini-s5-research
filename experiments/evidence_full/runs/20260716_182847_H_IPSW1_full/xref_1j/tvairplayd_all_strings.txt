@@ -1,0 +1,9 @@
+currentRunLoop
+distantFuture
+runUntilDate:
+setOptimizeAudioRenderingLatency:
+setSupportRemoteControl:
+setUseCALayerForMirroring:
+setUsesHomeKitIntegration:
+sharedInstance
+startReceiverServerWithSupportedRenderingModes:

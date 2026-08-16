@@ -1,0 +1,41 @@
++-o Root  <class IORegistryEntry, id 0x100000100, retain 30>
+  +-o AppleT8132USBXHCI@01000000  <class AppleT8132USBXHCI, id 0x1000003ad, registered, matched, active, busy 0 (4033 ms), retain 208>
+  | +-o Apple Mobile Device (Recovery Mode)@01100000  <class IOUSBHostDevice, id 0x100001405, registered, matched, active, busy 0 (31 ms), retain 36>
+  |     {
+  |       "kUSBSerialNumberString" = "<YOUR_SERIAL>"
+  |       "bDeviceClass" = 0
+  |       "UsbAppleDeviceECID" = <YOUR_ECID>
+  |       "bDeviceSubClass" = 0
+  |       "iSerialNumber" = 4
+  |       "IOServiceDEXTEntitlements" = (("com.apple.developer.driverkit.transport.usb"))
+  |       "iProduct" = 3
+  |       "USB Serial Number" = "<YOUR_SERIAL>"
+  |       "USB Vendor Name" = "Apple Inc."
+  |       "USBSpeed" = 3
+  |       "IOPowerManagement" = {"PowerOverrideOn"=Yes,"DevicePowerState"=2,"CurrentPowerState"=2,"CapabilityFlags"=32768,"MaxPowerState"=2,"DriverPowerState"=0}
+  |       "bNumConfigurations" = 1
+  |       "kUSBProductString" = "Apple Mobile Device (Recovery Mode)"
+  |       "kUSBConfigurationCurrentOverride" = 0
+  |       "Authenticated" = Yes
+  |       "kUSBVendorString" = "Apple Inc."
+  |       "USB Product Name" = "Apple Mobile Device (Recovery Mode)"
+  |       "iManufacturer" = 2
+  |       "idVendor" = 1452
+  |       "Device Speed" = 2
+  |       "kUSBCurrentConfiguration" = 1
+  |       "idProduct" = 4737
+  |       "bcdDevice" = 0
+  |       "UsbDeviceSignature" = <ac058112000053444f4d3a303120435049443a3830303620435052563a3131204350464d3a303320534345503a303120424449443a323220454349443a30303138433332383031413334303245204942464c3a33442053524e4d3a5b48304b4654313447505131485d000000fe0102ffff51>
+  |       "sessionID" = 156020556492
+  |       "USB Address" = 1
+  |       "IOCFPlugInTypes" = {"<UUID_REDACTED>"="IOUSBHostFamily.kext/Contents/PlugIns/IOUSBLib.bundle"}
+  |       "USBPortType" = 5
+  |       "bDeviceProtocol" = 0
+  |       "locationID" = 17825792
+  |       "kUSBAddress" = 1
+  |       "bcdUSB" = 512
+  |       "bMaxPacketSize0" = 64
+  |       "iAPAuthenticator" = "pid 0, kernel_task"
+  |     }
+  |     
+  +-o AppleT8132USBXHCI@00000000  <class AppleT8132USBXHCI, id 0x10000037e, registered, matched, active, busy 0 (5 ms), retain 36>

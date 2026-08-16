@@ -1,0 +1,33 @@
+# Systeminformationen
+# Zeitpunkt: Sa. 11 Juli 2026 16:11:13 CEST
+# Befehl: sh -c 
+        sw_vers
+        echo
+        uname -a
+        echo
+        system_profiler SPHardwareDataType 2>/dev/null
+    
+
+ProductName:		macOS
+ProductVersion:		26.2
+BuildVersion:		25C56
+
+Darwin MacBook-Air-von-<USER>-2.local 25.2.0 Darwin Kernel Version 25.2.0: Tue Nov 18 21:08:48 PST 2025; root:xnu-12377.61.12~1/RELEASE_ARM64_T8132 arm64
+
+Hardware:
+
+    Hardware Overview:
+
+      Model Name: MacBook Air
+      Model Identifier: Mac16,12
+      Model Number: MC6C4D/A
+      Chip: Apple M4
+      Total Number of Cores: 10 (4 performance and 6 efficiency)
+      Memory: 24 GB
+      System Firmware Version: 13822.61.10
+      OS Loader Version: 13822.61.10
+      Serial Number (system): <HOST_SERIAL_REDACTED>
+      Hardware UUID: <UUID_REDACTED>
+      Provisioning UDID: <YOUR_UDID>
+      Activation Lock Status: Disabled
+

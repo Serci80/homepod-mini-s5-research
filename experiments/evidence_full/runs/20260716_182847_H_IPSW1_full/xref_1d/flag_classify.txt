@@ -1,0 +1,72 @@
+=== flag list neighbors (APR) ===
+cntlbolg
+SupportsAWDLSolo
+SupportsMediaControl
+SupportsNAN
+SupportsAWDL
+HasPort
+SupportsIPv6
+Goodbye
+Loopback
+ExcludeVPN
+ExcludeLLv4
+UseNW
+ActivateNAN
+ActivateAWDLNormal
+ActivateAWDLAlternate
+ActivateUWB
+HasAuthTag
+Goodbye
+AACP
+MagicPaired
+ShareAudio
+SoftwareVolume
+Tipi
+AudioOwner
+SameAccount
+Family
+SharedHome
+Friend
+SystemPaired
+Hidden
+BLEPaired
+ClassicPaired
+CloudPaired
+HIDGoodBehavior
+HIDBadBehavior
+UserConnected
+DevFused
+ConnectedOverUSB
+Central
+UserRouted
+SpatialAudio
+AdvancedAppleAudio
+GuestPaired
+Transparency
+SpatialAudioAllowed
+GuestPairedNotInContacts
+SpatialAudioActive
+AutoAnswerCalls
+ OutOfBoxMode
+!Secondary
+"Left
+#UTPConnected
+$LidClosed
+%PrimaryAirplaneMode
+&SecondaryAirplaneMode
+'FindMyManaged
+(SmartRouting
+)AppleLEA
+*Connectable
++MyAirPodsCase
+,AdHocPairedDevice
+softlink:r:path:/System/Library/PrivateFrameworks/MediaRemote.framework/MediaRemote
+softlink:r:path:/System/Library/Frameworks/NearbyInteraction.framework/NearbyInteraction
+softlink:r:path:/System/Library/PrivateFrameworks/AVConference.framework/AVConference
+APReceiverFairPlayHelper
+APReceiverFairPlayHelperRef APReceiverFairPlayHelperCreate(void)
+Creating APReceiverFairPlayHelper
+APReceiverFairPlayHelperCreate
+Created FairPlay helper %{ptr}
+Initializing FairPlay context
+### APReceiverFairPlayHelperCreate failed, error: %#m

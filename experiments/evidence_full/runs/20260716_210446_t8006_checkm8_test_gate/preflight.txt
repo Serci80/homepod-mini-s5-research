@@ -1,0 +1,30 @@
+=== hypothesis ===
+Test checkm8-class path (usbliter8 t8006) on AudioAccessory5,1
+prerequisite: USB 0x1227 SecureROM DFU
+
+=== apple USB now ===
+usb PID=0x12B0 mode=BootedOS_0x12B0 name='HomePod' exploit_ok=False
+GATE=BLOCKED — no 0x1227. Soft/Coldboot/Restore do not produce DFU on this HomePod.
+Do not flash/run usbliter8 against 0x12B0/0x1281/0x12AC/0xF014.
+gate_exit=1
+
+=== Pico / serial USB candidates ===
+(none)
+
+=== usbmux HomePod ===
+ROOT=/Users/<USER>/Desktop/HomePod_Recovery_Research
+python: /Users/<USER>/Desktop/HomePod_Recovery_Research/.venv_mobile/bin/python3 (Python 3.9.6)
+pymobiledevice3: /Users/<USER>/Desktop/HomePod_Recovery_Research/.venv_mobile/bin/pymobiledevice3
+9.36.0
+[
+    {
+        "BuildVersion": "23L471",
+        "ConnectionType": "USB",
+        "DeviceClass": "AudioAccessory",
+        "DeviceName": "<DEVICE_NAME>",
+        "Identifier": "<YOUR_UDID>",
+        "ProductType": "AudioAccessory5,1",
+        "ProductVersion": "26.5",
+        "UniqueDeviceID": "<YOUR_UDID>"
+    }
+]

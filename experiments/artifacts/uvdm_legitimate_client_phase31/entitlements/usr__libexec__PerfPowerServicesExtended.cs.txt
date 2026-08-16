@@ -1,0 +1,21 @@
+Executable=/usr/libexec/PerfPowerServicesExtended
+Identifier=com.apple.PerfPowerServicesExtended
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=764 flags=0x0(none) hashes=13+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=d71568d50d7ee8e3c513d0e2483c240056b7189e
+CandidateCDHashFull sha256=d71568d50d7ee8e3c513d0e2483c240056b7189e39ce20eec46689b8818a4e38
+Hash choices=sha256
+CMSDigest=d71568d50d7ee8e3c513d0e2483c240056b7189e39ce20eec46689b8818a4e38
+CMSDigestType=2
+CDHash=d71568d50d7ee8e3c513d0e2483c240056b7189e
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 8:04:12 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=84

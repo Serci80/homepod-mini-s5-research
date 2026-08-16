@@ -1,0 +1,21 @@
+Executable=/System/Library/Frameworks/QuickLookUI.framework/Versions/A/PlugIns/Web2.qldisplay/Contents/MacOS/Web2
+Identifier=com.apple.qldisplay.Web2
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=1233 flags=0x0(none) hashes=32+3 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=0798c7fb0e92b3fb03c7b60f9dc99cefff999f67
+CandidateCDHashFull sha256=0798c7fb0e92b3fb03c7b60f9dc99cefff999f6713883c82058f0b943ed4f766
+Hash choices=sha256
+CMSDigest=0798c7fb0e92b3fb03c7b60f9dc99cefff999f6713883c82058f0b943ed4f766
+CMSDigestType=2
+CDHash=0798c7fb0e92b3fb03c7b60f9dc99cefff999f67
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 8:14:32 AM
+Info.plist entries=22
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=72

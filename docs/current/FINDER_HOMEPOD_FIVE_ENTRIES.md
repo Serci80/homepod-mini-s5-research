@@ -31,7 +31,7 @@ Es ist **ein** HomePod mini im **BootedOS** (`0x12B0`), der über **mehrere Disc
 | `system_profiler SPUSBDataType` | **0 Bytes** (Host-Tool-Negativ, wie zuvor) |
 | `system_profiler SPAirPlayDataType` | **0 Bytes** |
 | `ioreg` USB | **1×** Apple `idProduct=0x12B0` „HomePod“ |
-| `dns-sd -B _airplay._tcp` | Wohnzimmer, Samuel, MacBook — **kein** Instanzname „HomePod“ |
+| `dns-sd -B _airplay._tcp` | <DEVICE_NAME>, Samuel, MacBook — **kein** Instanzname „HomePod“ |
 | `dns-sd -B _hap._tcp` | leer in diesem Lauf (Timeout/keine Adds) |
 | `dns-sd -B _companion-link._tcp` | **HomePod** auf **if 20 und 21** |
 | `networksetup -listallhardwareports` | Wi‑Fi/TB/…; NCM erscheint als `en12`/`en13` via `ifconfig` |
@@ -77,7 +77,7 @@ Zusätzlich (nicht exakt „HomePod“): Recent-Ordner
 
 | Name im Netz | Was es ist |
 |--------------|------------|
-| **Wohnzimmer** (`_airplay` / `_raop`) | anderes AirPlay-Ziel (historisch oft Apple‑TV) — **nicht** der USB-HomePod-Name |
+| **<DEVICE_NAME>** (`_airplay` / `_raop`) | anderes AirPlay-Ziel (historisch oft Apple‑TV) — **nicht** der USB-HomePod-Name |
 | **Samuel** | weiteres AirPlay-Gerät |
 | Dual-NCM `en12`/`en13` | **ein** Pod, zwei USB-Ethernet-Ifaces → doppelte Bonjour-Adds |
 

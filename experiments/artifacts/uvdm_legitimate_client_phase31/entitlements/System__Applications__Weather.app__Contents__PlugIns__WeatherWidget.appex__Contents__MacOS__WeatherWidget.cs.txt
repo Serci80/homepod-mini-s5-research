@@ -1,0 +1,21 @@
+Executable=/System/Applications/Weather.app/Contents/PlugIns/WeatherWidget.appex/Contents/MacOS/WeatherWidget
+Identifier=com.apple.weather.widget
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=10481 flags=0x0(none) hashes=317+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=a44050b0f02b8e485ffc977d7337a78989c2c8bc
+CandidateCDHashFull sha256=a44050b0f02b8e485ffc977d7337a78989c2c8bc65a38517bca1400b863b43b8
+Hash choices=sha256
+CMSDigest=a44050b0f02b8e485ffc977d7337a78989c2c8bc65a38517bca1400b863b43b8
+CMSDigestType=2
+CDHash=a44050b0f02b8e485ffc977d7337a78989c2c8bc
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 10:27:46 AM
+Info.plist entries=30
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=72

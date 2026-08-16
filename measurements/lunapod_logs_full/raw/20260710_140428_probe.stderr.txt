@@ -1,0 +1,3 @@
+EVENT connected udid=<YOUR_UDID> interfaceType=1
+MATCH retained device udid=<YOUR_UDID>
+EVENT connected udid=<YOUR_UDID> interfaceType=2

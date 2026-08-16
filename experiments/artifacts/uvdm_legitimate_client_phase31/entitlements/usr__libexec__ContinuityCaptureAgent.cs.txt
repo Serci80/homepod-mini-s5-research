@@ -1,0 +1,21 @@
+Executable=/usr/libexec/ContinuityCaptureAgent
+Identifier=com.apple.cmio.ContinuityCaptureAgent
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=926 flags=0x0(none) hashes=18+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=c93c807b55ae45c5d9638488ac82672a214adc80
+CandidateCDHashFull sha256=c93c807b55ae45c5d9638488ac82672a214adc80e53851450b847ae1a75e6ecd
+Hash choices=sha256
+CMSDigest=c93c807b55ae45c5d9638488ac82672a214adc80e53851450b847ae1a75e6ecd
+CMSDigestType=2
+CDHash=c93c807b55ae45c5d9638488ac82672a214adc80
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=17 Nov 2025 at 6:36:23 AM
+Info.plist entries=23
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=88

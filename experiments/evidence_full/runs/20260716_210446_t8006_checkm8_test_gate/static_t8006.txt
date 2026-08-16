@@ -1,0 +1,25 @@
+=== static t8006 config ===
+207:struct t8020_t8006_config {
+215:    void (*create_overwrite)(struct t8020_t8006_config *);
+216:    void (*create_shellcode)(struct t8020_t8006_config *);
+223:void t8020_create_overwrite(struct t8020_t8006_config *config) {
+257:void t8020_create_shellcode(struct t8020_t8006_config *config) {
+268:struct t8020_t8006_config t8020_config = {
+288:void t8006_create_overwrite(struct t8020_t8006_config *config) {
+322:void t8006_create_shellcode(struct t8020_t8006_config *config) {
+333:struct t8020_t8006_config t8006_config = {
+334:    0x8006,
+345:    t8006_create_overwrite,
+346:    t8006_create_shellcode
+354:    struct t8020_t8006_config *config = NULL;
+361:        case 0x8006:
+362:            config = &t8006_config;
+661:        INFO("exploit blocked: HOMEPOD_TARGET requires CPID 0x8006");
+690:        case 0x8006:
+-rw-r--r--@ 1 <USER>  staff  3207 Jul 12 18:35 vendor/usbliter8_arch1/resources/descriptors_t8006.h
+-rw-r--r--@ 1 <USER>  staff   796 Jul 12 18:35 vendor/usbliter8_arch1/resources/handler_t8006.h
+-rw-r--r--@ 1 <USER>  staff  5116 Jul 12 18:35 vendor/usbliter8_arch1/resources/shellcode_t8006.h
+
+=== contract identify (fake DFU 8006) ===
+Apple DFU: CPID=0x8006 BDID=0x00 PWND=0 serial=CPID:8006
+PASS host_api_contract_test (identify+dp_pin+system_boot+reopen)

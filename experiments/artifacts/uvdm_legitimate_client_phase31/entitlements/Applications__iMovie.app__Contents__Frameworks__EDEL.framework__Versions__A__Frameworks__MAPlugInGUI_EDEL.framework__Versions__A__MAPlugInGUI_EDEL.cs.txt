@@ -1,0 +1,21 @@
+Executable=/Applications/iMovie.app/Contents/Frameworks/EDEL.framework/Versions/A/Frameworks/MAPlugInGUI_EDEL.framework/Versions/A/MAPlugInGUI_EDEL
+Identifier=com.apple.music.apps.MAPlugInGUI-EDEL
+Format=bundle with Mach-O universal (x86_64 arm64)
+CodeDirectory v=20400 size=54313 flags=0x0(none) hashes=1690+3 location=embedded
+Hash type=sha256 size=32
+CandidateCDHash sha1=3d8331684d4463a78346bee99ad76c889ee3043e
+CandidateCDHashFull sha1=3d8331684d4463a78346bee99ad76c889ee3043e
+CandidateCDHash sha256=f037b8cfc9b96ffeb1971997d2aa9cca71ce70b3
+CandidateCDHashFull sha256=f037b8cfc9b96ffeb1971997d2aa9cca71ce70b3a9e586e3afa4edfb98534c1c
+Hash choices=sha1,sha256
+CMSDigest=5ec596f67da6051761598a794ea611b15861716c0594656a052baebe3b3c57ba
+CMSDigestType=2
+CDHash=f037b8cfc9b96ffeb1971997d2aa9cca71ce70b3
+Signature size=4797
+Authority=Apple Mac OS Application Signing
+Authority=Apple Worldwide Developer Relations Certification Authority
+Authority=Apple Root CA
+Info.plist entries=25
+TeamIdentifier=PTN9T2S29T
+Sealed Resources version=2 rules=13 files=783
+Internal requirements count=1 size=240

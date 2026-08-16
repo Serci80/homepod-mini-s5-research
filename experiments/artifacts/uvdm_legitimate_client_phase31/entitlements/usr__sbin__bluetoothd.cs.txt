@@ -1,0 +1,21 @@
+Executable=/usr/sbin/bluetoothd
+Identifier=com.apple.bluetoothd
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=89869 flags=0x0(none) hashes=2798+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=7b4dac7af0d50e09b47fbb5f6f7f34240a8f8441
+CandidateCDHashFull sha256=7b4dac7af0d50e09b47fbb5f6f7f34240a8f844144ed11b09f29f575e9232621
+Hash choices=sha256
+CMSDigest=7b4dac7af0d50e09b47fbb5f6f7f34240a8f844144ed11b09f29f575e9232621
+CMSDigestType=2
+CDHash=7b4dac7af0d50e09b47fbb5f6f7f34240a8f8441
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=19 Nov 2025 at 6:48:03 AM
+Info.plist entries=14
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=68

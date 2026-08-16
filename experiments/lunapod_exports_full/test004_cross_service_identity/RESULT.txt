@@ -1,0 +1,11 @@
+TEST-004 Cross-Service Identity Map — DONE (PASSIVE ONLY)
+window: 2026-07-12 16:33:58–16:34:41 +0200 (Pass1, ~20s gap, Pass2)
+target: <PRIVATE_IP> <DEVICE_NAME>-2.local
+docs: docs/CROSS_SERVICE_IDENTITY.md
+NO payloads / NO TCP connect to service ports (user send-to-pod request skipped)
+
+Services on .200: companion:49153 airplay:7000 raop:7000 hap:49396
+Pass1 == Pass2: yes
+deviceid without colons == RAOP instance prefix E66BF76214D9: yes
+pk/features/flags shared AirPlay↔RAOP: yes
+rpBA/btaddr/gid: no cross-service MAC match

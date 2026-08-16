@@ -1,0 +1,16 @@
+=== G3 UPDATE ESCALATION — OPERATOR ===
+Run: evidence/runs/20260715_224825_G3_update_escalation
+Mode: OFFICIAL Finder UPDATE only (kein unsigned Flash)
+
+Status: Finder UPDATE + after-probe + post_mac_01..06 DONE.
+Version (remotectl/devicectl): before=after = 26.5 (23L471) — keine Build-Änderung sichtbar.
+
+Nächster Schritt — POST POWER:
+1. HomePod vom Mac-USB trennen, nur Netzteil (Power-only).
+2. ~30–60 s settle.
+3. echo READY > /Users/<USER>/Desktop/HomePod_Recovery_Research/evidence/runs/CUE_G3_POST_POWER.txt
+   (Chat-Cue alternativ: g3 power)
+
+Danach: Power-Probes post_power_01..06, dann Cue CUE_G3_POST_MAC2 / g3 mac2.
+
+Aktueller WAIT: CUE_G3_POST_POWER.txt mit Inhalt READY

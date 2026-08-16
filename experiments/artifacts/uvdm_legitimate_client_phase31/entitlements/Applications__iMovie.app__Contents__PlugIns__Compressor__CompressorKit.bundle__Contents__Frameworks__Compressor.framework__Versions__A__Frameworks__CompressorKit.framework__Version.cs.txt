@@ -1,0 +1,21 @@
+Executable=/Applications/iMovie.app/Contents/PlugIns/Compressor/CompressorKit.bundle/Contents/Frameworks/Compressor.framework/Versions/A/Frameworks/CompressorKit.framework/Versions/A/CompressorKit
+Identifier=com.apple.CompressorKitMAS
+Format=bundle with Mach-O universal (x86_64 arm64)
+CodeDirectory v=20400 size=5470 flags=0x0(none) hashes=164+3 location=embedded
+Hash type=sha256 size=32
+CandidateCDHash sha1=f4d8873813b2491dd65b8f3d2afaba318da67c03
+CandidateCDHashFull sha1=f4d8873813b2491dd65b8f3d2afaba318da67c03
+CandidateCDHash sha256=0eb1b5db88fa395b74d13716fbcbe06fe343518a
+CandidateCDHashFull sha256=0eb1b5db88fa395b74d13716fbcbe06fe343518ae22dc237979dd3bbfce28fc1
+Hash choices=sha1,sha256
+CMSDigest=d7226598888140c01740344c12414a0a06b6dac5aa2ccd2c6864b524e2b1e045
+CMSDigestType=2
+CDHash=0eb1b5db88fa395b74d13716fbcbe06fe343518a
+Signature size=4797
+Authority=Apple Mac OS Application Signing
+Authority=Apple Worldwide Developer Relations Certification Authority
+Authority=Apple Root CA
+Info.plist entries=22
+TeamIdentifier=PTN9T2S29T
+Sealed Resources version=2 rules=13 files=282
+Internal requirements count=1 size=228

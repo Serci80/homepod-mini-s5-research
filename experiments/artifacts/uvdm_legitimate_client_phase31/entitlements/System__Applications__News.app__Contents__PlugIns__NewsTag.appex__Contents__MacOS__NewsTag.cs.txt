@@ -1,0 +1,21 @@
+Executable=/System/Applications/News.app/Contents/PlugIns/NewsTag.appex/Contents/MacOS/NewsTag
+Identifier=com.apple.news.tag
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=8683 flags=0x0(none) hashes=261+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=893bc8795f55042566715b5eeaf55ca4eec264aa
+CandidateCDHashFull sha256=893bc8795f55042566715b5eeaf55ca4eec264aaf11bafde4e68c13e31f3f529
+Hash choices=sha256
+CMSDigest=893bc8795f55042566715b5eeaf55ca4eec264aaf11bafde4e68c13e31f3f529
+CMSDigestType=2
+CDHash=893bc8795f55042566715b5eeaf55ca4eec264aa
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 10:35:32 AM
+Info.plist entries=25
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=68

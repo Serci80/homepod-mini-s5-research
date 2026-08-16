@@ -1,0 +1,21 @@
+Executable=/System/Library/Extensions/AppleBiometricSensor.kext/Contents/PlugIns/AppleMesaLib.plugin/Contents/MacOS/AppleMesaLib
+Identifier=com.apple.internal.AppleMesaLib
+Format=bundle with Mach-O thin (arm64e)
+CodeDirectory v=20400 size=696 flags=0x0(none) hashes=15+3 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=54d7a1cfa7017ae9fcaeb1e5c371d7b07bf88581
+CandidateCDHashFull sha256=54d7a1cfa7017ae9fcaeb1e5c371d7b07bf885814c204b98c8ab5c2562a22e92
+Hash choices=sha256
+CMSDigest=54d7a1cfa7017ae9fcaeb1e5c371d7b07bf885814c204b98c8ab5c2562a22e92
+CMSDigestType=2
+CDHash=54d7a1cfa7017ae9fcaeb1e5c371d7b07bf88581
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=19 Nov 2025 at 6:03:34 AM
+Info.plist entries=22
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=80

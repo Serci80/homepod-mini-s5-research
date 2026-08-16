@@ -1,0 +1,15 @@
+PROBE_START	notification_observe_extended_probe
+service	com.apple.mobile.insecure_notification_proxy
+listen_timeout_sec	60
+observe_count	7
+SecureStart_rc	0
+socket_fd	10
+observe_send	com.apple.mobile.lockdown.host_attached	rc=0
+observe_send	com.apple.mobile.lockdown.host_detached	rc=0
+observe_send	com.apple.mobile.lockdown.device_name_changed	rc=0
+observe_send	com.apple.mobile.lockdown.developer_mode_status	rc=0
+observe_send	com.apple.mobile.lockdown.pair	rc=0
+observe_send	com.apple.mobile.application_installed	rc=0
+observe_send	com.apple.mobile.application_uninstalled	rc=0
+recv_messages	0
+PROBE_END	rc=0

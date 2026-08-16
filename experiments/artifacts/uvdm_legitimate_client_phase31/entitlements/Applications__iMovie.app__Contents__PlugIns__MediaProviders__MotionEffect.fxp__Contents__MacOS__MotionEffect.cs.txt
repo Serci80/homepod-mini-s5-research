@@ -1,0 +1,21 @@
+Executable=/Applications/iMovie.app/Contents/PlugIns/MediaProviders/MotionEffect.fxp/Contents/MacOS/MotionEffect
+Identifier=com.apple.Motion.effect
+Format=bundle with Mach-O universal (x86_64 arm64)
+CodeDirectory v=20400 size=7707 flags=0x0(none) hashes=234+3 location=embedded
+Hash type=sha256 size=32
+CandidateCDHash sha1=d4e230cdf1f1cf58cfc8985e8a04e2770ad1ce77
+CandidateCDHashFull sha1=d4e230cdf1f1cf58cfc8985e8a04e2770ad1ce77
+CandidateCDHash sha256=a5913539b9452af342c21b76366400fb1ccc5780
+CandidateCDHashFull sha256=a5913539b9452af342c21b76366400fb1ccc5780a27ef22811bdfdcbcf277258
+Hash choices=sha1,sha256
+CMSDigest=ed2579e7b4621c44a4f0e93080ba2415d8ec6652c35f8b2c45064477720f76d2
+CMSDigestType=2
+CDHash=a5913539b9452af342c21b76366400fb1ccc5780
+Signature size=4797
+Authority=Apple Mac OS Application Signing
+Authority=Apple Worldwide Developer Relations Certification Authority
+Authority=Apple Root CA
+Info.plist entries=22
+TeamIdentifier=PTN9T2S29T
+Sealed Resources version=2 rules=13 files=27600
+Internal requirements count=1 size=224

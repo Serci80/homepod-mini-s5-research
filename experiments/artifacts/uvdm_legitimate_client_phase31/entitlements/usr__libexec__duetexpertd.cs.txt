@@ -1,0 +1,21 @@
+Executable=/usr/libexec/duetexpertd
+Identifier=com.apple.duetexpertd
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=750 flags=0x0(none) hashes=13+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=5ae9703cdb90d5dfefac36e33fb60fa22eac8b19
+CandidateCDHashFull sha256=5ae9703cdb90d5dfefac36e33fb60fa22eac8b19a780004689f063d887331438
+Hash choices=sha256
+CMSDigest=5ae9703cdb90d5dfefac36e33fb60fa22eac8b19a780004689f063d887331438
+CMSDigestType=2
+CDHash=5ae9703cdb90d5dfefac36e33fb60fa22eac8b19
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 8:37:53 AM
+Info.plist entries=2
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=72

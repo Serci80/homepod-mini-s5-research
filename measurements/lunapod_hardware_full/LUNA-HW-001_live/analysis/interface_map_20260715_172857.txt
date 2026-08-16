@@ -1,0 +1,27 @@
+=== HOMEPOD USB SUBTREE NODES ===
+    +-o HomePod@01100000  <class IOUSBHostDevice, id 0x100000f48, registered, matched, active, busy 0 (323 ms), retain 53>
+          "idProduct" = 4784
+
+=== ncm_data ===
+IOClass sample: ['AFKFirmwareService', 'AFKLocalMemoryDescriptorManager', 'AGXAcceleratorG16G', 'AGXArmFirmwareMapper', 'AGXFirmwareKextG16RTBuddy', 'AOPAudioService', 'AUC', 'AppleANS3CGv2Controller', 'AppleAPFSContainer', 'AppleAPFSContainerScheme', 'AppleAPFSMediaBSDClient', 'AppleAPFSVolumeBSDClient', 'AppleARMBacklight', 'AppleARMBootPerf', 'AppleARMCPU', 'AppleARMLightEmUp', 'AppleARMNORNVRAM', 'AppleARMPE', 'AppleARMSFRManifest', 'AppleARMSPIFlashController', 'AppleARMSlowAdaptiveClockingManager', 'AppleARMWatchdogTimer', 'AppleASCWrapV6', 'AppleASCWrapV6SEP', 'AppleATCDPAltModePort', 'AppleATCDPINAdapterPort', 'AppleAVD', 'AppleAVE2Driver', 'AppleActuatorHIDEventDriver', 'AppleBSDKextStarter', 'AppleBTM', 'AppleBiometricServices', 'AppleBluetoothModule', 'AppleCLPC', 'AppleCS42L84Audio', 'AppleConvergedIPCOLYBTControl', 'AppleConvergedIPCOLYBTCoreDumpProvider', 'AppleConvergedIPCOLYBTLogProvider', 'AppleConvergedPCI', 'AppleCredentialManager']
+BSD Names: ['anpi0', 'anpi1', 'ap1', 'disk0', 'disk0s1', 'disk0s2', 'disk0s3', 'disk1', 'disk1s1', 'disk1s2', 'disk2', 'disk2s1', 'disk2s2', 'disk2s3', 'disk2s4', 'disk3', 'disk3s1', 'disk3s1s1', 'disk3s2', 'disk3s3', 'disk3s4', 'disk3s5', 'disk3s6', 'disk4', 'disk4s1', 'disk5', 'disk5s1', 'en0', 'en1', 'en12', 'en13', 'en2', 'en3', 'en4']
+size=5252665
+
+ncm_data: CONTAINS HOMEPOD IDENTITY
+
+=== composite ===
+IOClass sample: ['AFKFirmwareService', 'AFKLocalMemoryDescriptorManager', 'AGXAcceleratorG16G', 'AGXArmFirmwareMapper', 'AGXFirmwareKextG16RTBuddy', 'AOPAudioService', 'AUC', 'AppleANS3CGv2Controller', 'AppleAPFSContainer', 'AppleAPFSContainerScheme', 'AppleAPFSMediaBSDClient', 'AppleAPFSVolumeBSDClient', 'AppleARMBacklight', 'AppleARMBootPerf', 'AppleARMCPU', 'AppleARMLightEmUp', 'AppleARMNORNVRAM', 'AppleARMPE', 'AppleARMSFRManifest', 'AppleARMSPIFlashController', 'AppleARMSlowAdaptiveClockingManager', 'AppleARMWatchdogTimer', 'AppleASCWrapV6', 'AppleASCWrapV6SEP', 'AppleATCDPAltModePort', 'AppleATCDPINAdapterPort', 'AppleAVD', 'AppleAVE2Driver', 'AppleActuatorHIDEventDriver', 'AppleBSDKextStarter', 'AppleBTM', 'AppleBiometricServices', 'AppleBluetoothModule', 'AppleCLPC', 'AppleCS42L84Audio', 'AppleConvergedIPCOLYBTControl', 'AppleConvergedIPCOLYBTCoreDumpProvider', 'AppleConvergedIPCOLYBTLogProvider', 'AppleConvergedPCI', 'AppleCredentialManager']
+BSD Names: ['anpi0', 'anpi1', 'ap1', 'disk0', 'disk0s1', 'disk0s2', 'disk0s3', 'disk1', 'disk1s1', 'disk1s2', 'disk2', 'disk2s1', 'disk2s2', 'disk2s3', 'disk2s4', 'disk3', 'disk3s1', 'disk3s1s1', 'disk3s2', 'disk3s3', 'disk3s4', 'disk3s5', 'disk3s6', 'disk4', 'disk4s1', 'disk5', 'disk5s1', 'en0', 'en1', 'en12', 'en13', 'en2', 'en3', 'en4']
+size=5252713
+
+composite: CONTAINS HOMEPOD IDENTITY
+
+=== ioreg_en12 ===
+IOClass sample: ['IONetworkStack']
+BSD Names: ['en12']
+size=2353
+
+=== ioreg_en13 ===
+IOClass sample: ['IONetworkStack']
+BSD Names: ['en13']
+size=2353

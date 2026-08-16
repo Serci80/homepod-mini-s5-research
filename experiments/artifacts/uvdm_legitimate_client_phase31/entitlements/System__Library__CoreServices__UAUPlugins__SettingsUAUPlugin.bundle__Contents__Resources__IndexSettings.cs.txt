@@ -1,0 +1,21 @@
+Executable=/System/Library/CoreServices/UAUPlugins/SettingsUAUPlugin.bundle/Contents/Resources/IndexSettings
+Identifier=com.apple.systempreferences
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=9716 flags=0x0(none) hashes=293+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=b309d6e38459b2bb7b30fcaa4911f819c3e0d128
+CandidateCDHashFull sha256=b309d6e38459b2bb7b30fcaa4911f819c3e0d12831d4d1bb78609bc7ca5b5b68
+Hash choices=sha256
+CMSDigest=b309d6e38459b2bb7b30fcaa4911f819c3e0d12831d4d1bb78609bc7ca5b5b68
+CMSDigestType=2
+CDHash=b309d6e38459b2bb7b30fcaa4911f819c3e0d128
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 7:18:41 AM
+Info.plist entries=19
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=76

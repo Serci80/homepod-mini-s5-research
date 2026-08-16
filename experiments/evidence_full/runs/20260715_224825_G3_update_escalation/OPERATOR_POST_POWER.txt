@@ -1,0 +1,6 @@
+POST-POWER MATRIX (nach Mac-Post-Probes):
+1. HomePod vom Mac-USB trennen.
+2. Nur am Netzteil betreiben (Power-only), ~30–60 s settle.
+3. Dann im Terminal:
+   echo READY > /Users/<USER>/Desktop/HomePod_Recovery_Research/evidence/runs/CUE_G3_POST_POWER.txt
+4. Nach Power-Proben erscheint Cue CUE_G3_POST_MAC2 — Mac wieder anstecken und READY setzen.

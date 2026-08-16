@@ -1,0 +1,20 @@
+52:	Services:
+72:Found ncm-1 (ncm-device)
+75:	Product Type: AudioAccessory5,1
+87:		HWModel => B520AP
+90:		ThinningProductType => AudioAccessory5,1
+94:		HWModelDescriptionForUserVisibility => B520AP
+107:		ProductType => AudioAccessory5,1
+117:		ProductTypeDescForUserVisibility => AudioAccessory5,1
+122:		DeviceClass => AudioAccessory
+132:	Services:
+159:	Local Services:
+166:	Product Type: AudioAccessory5,1
+179:		HWModel => B520AP
+182:		ThinningProductType => AudioAccessory5,1
+185:		HWModelDescriptionForUserVisibility => B520AP
+198:		ProductType => AudioAccessory5,1
+208:		ProductTypeDescForUserVisibility => AudioAccessory5,1
+213:		DeviceClass => AudioAccessory
+222:	Services:
+499:	Local Services:

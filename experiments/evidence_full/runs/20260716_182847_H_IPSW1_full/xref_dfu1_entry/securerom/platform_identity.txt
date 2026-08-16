@@ -1,0 +1,11 @@
+/DeviceMap[0]/BoardConfig = b520ap
+/DeviceMap[0]/Platform = t8006
+/ProductBuildVersion = 23L471
+/ProductVersion = 26.5
+/SupportedProductTypeIDs = dict len=2
+/SupportedProductTypeIDs/DFU = list len=1
+/SupportedProductTypeIDs/Recovery = list len=1
+/SupportedProductTypes = list len=1
+--- top keys ['DeviceMap', 'ProductBuildVersion', 'ProductVersion', 'SupportedProductTypeIDs', 'SupportedProductTypes', 'SystemRestoreImageFileSystems']
+SupportedProductTypeIDs {'DFU': [570458118], 'Recovery': [570458118]}
+DeviceMap [{'BDID': 34, 'BoardConfig': 'b520ap', 'CPID': 32774, 'Platform': 't8006', 'SCEP': 0, 'SDOM': 1}]

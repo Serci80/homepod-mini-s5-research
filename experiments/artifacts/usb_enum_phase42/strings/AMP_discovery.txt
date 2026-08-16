@@ -1,0 +1,14 @@
+AudioAccessory
+HomePod Software Updates
+HomePod Updater Logs
+HomePodUpdater
+dontWarnBonjourTimeout
+network
+network is %{public}s
+network is UP [delayed]
+network status changed while uninitialized
+network_name
+networkstatus
+result == sizeof(networkLength)
+setIsHomePodcastLibrary:
+skipping delayed UP notification because network is now DOWN

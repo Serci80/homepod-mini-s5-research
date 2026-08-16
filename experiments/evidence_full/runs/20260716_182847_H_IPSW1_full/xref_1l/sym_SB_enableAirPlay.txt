@@ -1,0 +1,10 @@
+Usage:
+  ipsw dyld symaddr <DSC> [flags]
+
+Aliases:
+  symaddr, sym
+
+Flags:
+  -a, --all             Find all symbol matches
+  -b, --binds           Also search LC_DYLD_INFO binds
+  -h, --help            help for symaddr

@@ -1,0 +1,21 @@
+Executable=/usr/libexec/chkpasswd
+Identifier=com.apple.chkpasswd
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=588 flags=0x0(none) hashes=13+2 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=763978bea34b9c291a5c41a5d9083216115e09b9
+CandidateCDHashFull sha256=763978bea34b9c291a5c41a5d9083216115e09b96e607020b1991e6d498047fb
+Hash choices=sha256
+CMSDigest=763978bea34b9c291a5c41a5d9083216115e09b96e607020b1991e6d498047fb
+CMSDigestType=2
+CDHash=763978bea34b9c291a5c41a5d9083216115e09b9
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 4:16:30 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=68

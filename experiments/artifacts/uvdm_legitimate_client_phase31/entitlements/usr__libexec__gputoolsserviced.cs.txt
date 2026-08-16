@@ -1,0 +1,25 @@
+Executable=/usr/libexec/gputoolsserviced
+Identifier=com.apple.gputoolsserviced
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20500 size=3579 flags=0x10000(runtime) hashes=99+9 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=7abc2192be3065e0dd20006adb22fc152aad2b94
+CandidateCDHashFull sha256=7abc2192be3065e0dd20006adb22fc152aad2b94e607a82ae2ba508e9d7a30ce
+Hash choices=sha256
+CMSDigest=7abc2192be3065e0dd20006adb22fc152aad2b94e607a82ae2ba508e9d7a30ce
+CMSDigestType=2
+Launch Constraints:
+	Has Self Launch Constraints
+	Has Parent Launch Constraints
+CDHash=7abc2192be3065e0dd20006adb22fc152aad2b94
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 6:36:34 AM
+Info.plist entries=13
+TeamIdentifier=not set
+Runtime Version=26.2.0
+Sealed Resources=none
+Internal requirements count=1 size=76

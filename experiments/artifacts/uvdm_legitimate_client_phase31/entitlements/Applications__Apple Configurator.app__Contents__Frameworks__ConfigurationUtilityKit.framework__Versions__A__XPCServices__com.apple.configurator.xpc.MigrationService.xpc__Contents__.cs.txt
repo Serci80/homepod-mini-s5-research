@@ -1,0 +1,19 @@
+Executable=/Applications/Apple Configurator.app/Contents/Frameworks/ConfigurationUtilityKit.framework/Versions/A/XPCServices/com.apple.configurator.xpc.MigrationService.xpc/Contents/MacOS/com.apple.configurator.xpc.MigrationService
+Identifier=com.apple.configurator.xpc.MigrationService
+Format=bundle with Mach-O universal (x86_64 arm64)
+CodeDirectory v=20400 size=719 flags=0x2000(library-validation) hashes=11+7 location=embedded
+Hash type=sha256 size=32
+CandidateCDHash sha256=2105a6cf3083f430168300ea755f840e3c2844fa
+CandidateCDHashFull sha256=2105a6cf3083f430168300ea755f840e3c2844face3316b5c29ddd0160f54591
+Hash choices=sha256
+CMSDigest=2105a6cf3083f430168300ea755f840e3c2844face3316b5c29ddd0160f54591
+CMSDigestType=2
+CDHash=2105a6cf3083f430168300ea755f840e3c2844fa
+Signature size=4710
+Authority=Apple Mac OS Application Signing
+Authority=Apple Worldwide Developer Relations Certification Authority
+Authority=Apple Root CA
+Info.plist entries=24
+TeamIdentifier=4WXS7A4F54
+Sealed Resources version=2 rules=13 files=76
+Internal requirements count=1 size=244

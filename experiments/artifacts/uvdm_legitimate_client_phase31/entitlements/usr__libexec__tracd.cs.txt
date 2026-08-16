@@ -1,0 +1,22 @@
+Executable=/usr/libexec/tracd
+Identifier=com.apple.tracd
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20500 size=1488 flags=0x10000(runtime) hashes=36+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=31f78375d88c6f2eca9ff7d6300eab3dece9c914
+CandidateCDHashFull sha256=31f78375d88c6f2eca9ff7d6300eab3dece9c9143b146c7b88d13281e93d7523
+Hash choices=sha256
+CMSDigest=31f78375d88c6f2eca9ff7d6300eab3dece9c9143b146c7b88d13281e93d7523
+CMSDigestType=2
+CDHash=31f78375d88c6f2eca9ff7d6300eab3dece9c914
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=12 Nov 2025 at 5:48:54 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Runtime Version=26.2.0
+Sealed Resources=none
+Internal requirements count=1 size=64

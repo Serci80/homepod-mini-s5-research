@@ -1,0 +1,21 @@
+Executable=/usr/libexec/mcxalr
+Identifier=com.apple.mcxalr
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=905 flags=0x0(none) hashes=23+2 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=b3ddca153d429996e4993fe29500764a515e71f2
+CandidateCDHashFull sha256=b3ddca153d429996e4993fe29500764a515e71f24e1d369ce38fa5721470feb5
+Hash choices=sha256
+CMSDigest=b3ddca153d429996e4993fe29500764a515e71f24e1d369ce38fa5721470feb5
+CMSDigestType=2
+CDHash=b3ddca153d429996e4993fe29500764a515e71f2
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 8:24:23 AM
+Info.plist entries=16
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=64

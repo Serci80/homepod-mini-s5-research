@@ -1,0 +1,201 @@
+0000000100005594	bl	0x10001d4fc ; symbol stub for: _remote_device_copy_uuid
+0000000100005598	stur	x21, [x29, #-0x53]
+000000010000559c	movi.16b	v0, #0xaa
+00000001000055a0	stp	q0, q0, [x29, #-0x70]
+00000001000055a4	sub	x21, x29, #0x70
+00000001000055a8	sub	x0, x29, #0x48
+00000001000055ac	sub	x1, x29, #0x70
+00000001000055b0	bl	0x10001da7c ; symbol stub for: _uuid_unparse
+00000001000055b4	str	x21, [sp]
+00000001000055b8	adrp	x0, 26 ; 0x10001f000
+00000001000055bc	add	x0, x0, #0x547 ; literal pool for: "\tUUID: %s\n"
+00000001000055c0	bl	0x10001d2dc ; symbol stub for: _printf
+00000001000055c4	mov	x0, x19
+00000001000055c8	bl	0x10001d49c ; symbol stub for: _remote_device_copy_product_type
+00000001000055cc	cbz	x0, 0x1000055ec
+00000001000055d0	mov	x21, x0
+00000001000055d4	str	x0, [sp]
+00000001000055d8	adrp	x0, 26 ; 0x10001f000
+00000001000055dc	add	x0, x0, #0x552 ; literal pool for: "\tProduct Type: %s\n"
+00000001000055e0	bl	0x10001d2dc ; symbol stub for: _printf
+00000001000055e4	mov	x0, x21
+00000001000055e8	bl	0x10001cf2c ; symbol stub for: _free
+00000001000055ec	mov	x0, x19
+00000001000055f0	bl	0x10001d47c ; symbol stub for: _remote_device_copy_os_build
+00000001000055f4	mov	x21, x0
+00000001000055f8	mov	x0, x19
+00000001000055fc	bl	0x10001d48c ; symbol stub for: _remote_device_copy_os_version
+0000000100005600	mov	x22, x0
+0000000100005604	cbz	x21, 0x100005640
+0000000100005608	cbz	x22, 0x100005640
+000000010000560c	mov	x0, x19
+0000000100005610	bl	0x10001d45c ; symbol stub for: _remote_device_copy_internal_build
+0000000100005614	adrp	x8, 27 ; 0x100020000
+0000000100005618	add	x8, x8, #0x2f8 ; literal pool for: ""
+000000010000561c	adrp	x9, 26 ; 0x10001f000
+0000000100005620	add	x9, x9, #0x57b ; literal pool for: " AppleInternal"
+0000000100005624	cmp	w0, #0x0
+0000000100005628	csel	x8, x9, x8, ne
+000000010000562c	stp	x21, x8, [sp, #0x8]
+0000000100005630	str	x22, [sp]
+0000000100005634	adrp	x0, 26 ; 0x10001f000
+0000000100005638	add	x0, x0, #0x565 ; literal pool for: "\tOS Build: %s (%s)%s\n"
+000000010000563c	bl	0x10001d2dc ; symbol stub for: _printf
+0000000100005640	mov	x0, x21
+0000000100005644	bl	0x10001cf2c ; symbol stub for: _free
+0000000100005648	mov	x0, x22
+000000010000564c	bl	0x10001cf2c ; symbol stub for: _free
+0000000100005650	mov	x0, x19
+0000000100005654	bl	0x10001d55c ; symbol stub for: _remote_device_get_messaging_protocol_version
+0000000100005658	str	x0, [sp]
+000000010000565c	adrp	x0, 26 ; 0x10001f000
+0000000100005660	add	x0, x0, #0x58a ; literal pool for: "\tMessaging Protocol Version: %llu\n"
+0000000100005664	bl	0x10001d2dc ; symbol stub for: _printf
+0000000100005668	mov	x0, x19
+000000010000566c	bl	0x10001d63c ; symbol stub for: _remote_device_xpc_remote_connection_tls_enabled
+0000000100005670	adrp	x8, 26 ; 0x10001f000
+0000000100005674	add	x8, x8, #0x5cf ; literal pool for: "disabled"
+0000000100005678	adrp	x9, 26 ; 0x10001f000
+000000010000567c	add	x9, x9, #0x5c7 ; literal pool for: "enabled"
+0000000100005680	cmp	w0, #0x0
+0000000100005684	csel	x8, x9, x8, ne
+0000000100005688	str	x8, [sp]
+000000010000568c	adrp	x0, 26 ; 0x10001f000
+0000000100005690	add	x0, x0, #0x5ad ; literal pool for: "\tEncrypted RemoteXPC: %s\n"
+0000000100005694	bl	0x10001d2dc ; symbol stub for: _printf
+0000000100005698	movi.16b	v0, #0xaa
+000000010000569c	stp	q0, q0, [sp, #0x60]
+00000001000056a0	str	q0, [sp, #0x50]
+00000001000056a4	add	x1, sp, #0x50
+00000001000056a8	mov	x0, x19
+00000001000056ac	bl	0x10001d53c ; symbol stub for: _remote_device_get_heartbeat_stats
+00000001000056b0	cbz	w0, 0x10000577c
+00000001000056b4	mov	w0, #0x6
+00000001000056b8	bl	0x10001cdbc ; symbol stub for: _clock_gettime_nsec_np
+00000001000056bc	mov	x21, x0
+00000001000056c0	adrp	x0, 27 ; 0x100020000
+00000001000056c4	add	x0, x0, #0x2a7 ; literal pool for: "\tHeartbeat:"
+00000001000056c8	bl	0x10001d30c ; symbol stub for: _puts
+00000001000056cc	ldr	x8, [sp, #0x58]
+00000001000056d0	adrp	x22, 25 ; 0x10001e000
+00000001000056d4	cbz	x8, 0x100005718
+00000001000056d8	ldr	x9, [sp, #0x50]
+00000001000056dc	sub	x10, x21, x9
+00000001000056e0	ucvtf	d0, x10
+00000001000056e4	ldr	d1, [x22, #0x128]
+00000001000056e8	sub	x10, x21, x8
+00000001000056ec	ucvtf	d2, x10
+00000001000056f0	fdiv	d0, d0, d1
+00000001000056f4	fdiv	d2, d2, d1
+00000001000056f8	sub	x8, x8, x9
+00000001000056fc	ucvtf	d3, x8
+0000000100005700	fdiv	d1, d3, d1
+0000000100005704	stp	d2, d1, [sp, #0x8]
+0000000100005708	str	d0, [sp]
+000000010000570c	adrp	x0, 26 ; 0x10001f000
+0000000100005710	add	x0, x0, #0x5d8 ; literal pool for: "\t\tLast successful heartbeat sent %.3fs ago, received %.3fs ago (took %.3fs)\n"
+0000000100005714	bl	0x10001d2dc ; symbol stub for: _printf
+0000000100005718	ldr	x8, [sp, #0x60]
+000000010000571c	cbz	x8, 0x100005740
+0000000100005720	sub	x8, x21, x8
+0000000100005724	ucvtf	d0, x8
+0000000100005728	ldr	d1, [x22, #0x128]
+000000010000572c	fdiv	d0, d0, d1
+0000000100005730	str	d0, [sp]
+0000000100005734	adrp	x0, 26 ; 0x10001f000
+0000000100005738	add	x0, x0, #0x625 ; literal pool for: "\t\tOutstanding heartbeat sent %.3fs ago\n"
+000000010000573c	bl	0x10001d2dc ; symbol stub for: _printf
+0000000100005740	ldr	x8, [sp, #0x68]
+0000000100005744	cbz	x8, 0x100005768
+0000000100005748	sub	x8, x21, x8
+000000010000574c	ucvtf	d0, x8
+0000000100005750	ldr	d1, [x22, #0x128]
+0000000100005754	fdiv	d0, d0, d1
+0000000100005758	str	d0, [sp]
+000000010000575c	adrp	x0, 26 ; 0x10001f000
+0000000100005760	add	x0, x0, #0x64d ; literal pool for: "\t\tLast incoming heartbeat received %.3fs ago\n"
+0000000100005764	bl	0x10001d2dc ; symbol stub for: _printf
+0000000100005768	ldp	x8, x9, [sp, #0x70]
+000000010000576c	stp	x8, x9, [sp]
+0000000100005770	adrp	x0, 26 ; 0x10001f000
+0000000100005774	add	x0, x0, #0x67b ; literal pool for: "\t\t%llu heartbeats sent, %llu received\n"
+0000000100005778	bl	0x10001d2dc ; symbol stub for: _printf
+000000010000577c	mov	x0, x19
+0000000100005780	bl	0x10001d4ac ; symbol stub for: _remote_device_copy_properties
+0000000100005784	mov	x21, x0
+0000000100005788	bl	0x10001dacc ; symbol stub for: _xpc_copy_clean_description
+000000010000578c	mov	x22, x0
+0000000100005790	mov	x0, x21
+0000000100005794	bl	0x10001d17c ; symbol stub for: _objc_release
+0000000100005798	adrp	x0, 26 ; 0x10001f000
+000000010000579c	add	x0, x0, #0x6a2 ; literal pool for: "\tProperties: "
+00000001000057a0	bl	0x10001d2dc ; symbol stub for: _printf
+00000001000057a4	adrp	x1, 26 ; 0x10001f000
+00000001000057a8	add	x1, x1, #0x6b0 ; literal pool for: "\t"
+00000001000057ac	mov	x0, x22
+00000001000057b0	bl	0x100005adc
+00000001000057b4	mov	x0, x22
+00000001000057b8	bl	0x10001cf2c ; symbol stub for: _free
+00000001000057bc	mov	w0, #0xa
+00000001000057c0	bl	0x10001d2fc ; symbol stub for: _putchar
+00000001000057c4	adrp	x0, 27 ; 0x100020000
+00000001000057c8	add	x0, x0, #0x2d1 ; literal pool for: "\tServices:"
+00000001000057cc	bl	0x10001d30c ; symbol stub for: _puts
+00000001000057d0	mov	x0, x19
+00000001000057d4	bl	0x10001d4dc ; symbol stub for: _remote_device_copy_service_names
+00000001000057d8	cbz	x0, 0x100005994
+00000001000057dc	mov	x21, x0
+00000001000057e0	bl	0x10001dbac ; symbol stub for: _xpc_get_type
+00000001000057e4	adrp	x8, 31 ; 0x100024000
+00000001000057e8	ldr	x8, [x8, #0xd58] ; literal pool symbol address: __xpc_type_array
+00000001000057ec	cmp	x0, x8
+00000001000057f0	b.ne	0x100005994
+00000001000057f4	add	x8, sp, #0x20
+00000001000057f8	adrp	x16, 31 ; 0x100024000
+00000001000057fc	ldr	x16, [x16, #0xd10] ; literal pool symbol address: __NSConcreteStackBlock
+0000000100005800	mov	x17, x8
+0000000100005804	movk	x17, #0x6ae1, lsl #48
+0000000100005808	pacda	x16, x17
+000000010000580c	str	x16, [sp, #0x20]
+0000000100005810	adrp	x9, 25 ; 0x10001e000
+0000000100005814	ldr	d0, [x9, #0xd8]
+0000000100005818	str	d0, [sp, #0x28]
+000000010000581c	add	x8, x8, #0x10
+0000000100005820	adrp	x16, 0 ; 0x100005000
+0000000100005824	add	x16, x16, #0xb48
+0000000100005828	pacia	x16, x8
+000000010000582c	adrp	x8, 32 ; 0x100025000
+0000000100005830	add	x8, x8, #0x240
+0000000100005834	stp	x16, x8, [sp, #0x30]
+0000000100005838	strb	w20, [sp, #0x48]
+000000010000583c	mov	x0, x19
+0000000100005840	bl	0x10001d18c ; symbol stub for: _objc_retain
+0000000100005844	mov	x20, x0
+0000000100005848	str	x0, [sp, #0x40]
+000000010000584c	add	x1, sp, #0x20
+0000000100005850	mov	x0, x21
+0000000100005854	bl	0x10001dabc ; symbol stub for: _xpc_array_apply
+0000000100005858	adrp	x0, 27 ; 0x100020000
+000000010000585c	add	x0, x0, #0x2b3 ; literal pool for: "\tLocal Services:"
+0000000100005860	bl	0x10001d30c ; symbol stub for: _puts
+0000000100005864	mov	x0, x20
+0000000100005868	bl	0x10001d46c ; symbol stub for: _remote_device_copy_local_services
+000000010000586c	cbz	x0, 0x1000059a0
+0000000100005870	mov	x20, x0
+0000000100005874	bl	0x10001dbac ; symbol stub for: _xpc_get_type
+0000000100005878	adrp	x8, 31 ; 0x100024000
+000000010000587c	ldr	x8, [x8, #0xd60] ; literal pool symbol address: __xpc_type_dictionary
+0000000100005880	cmp	x0, x8
+0000000100005884	b.ne	0x1000059a0
+0000000100005888	adrp	x1, 32 ; 0x100025000
+000000010000588c	add	x1, x1, #0x290
+0000000100005890	mov	x0, x20
+0000000100005894	bl	0x10001dadc ; symbol stub for: _xpc_dictionary_apply
+0000000100005898	mov	x0, x20
+000000010000589c	bl	0x10001d17c ; symbol stub for: _objc_release
+00000001000058a0	ldr	x0, [sp, #0x40]
+00000001000058a4	bl	0x10001d17c ; symbol stub for: _objc_release
+00000001000058a8	mov	x0, x21
+00000001000058ac	bl	0x10001d17c ; symbol stub for: _objc_release
+00000001000058b0	b	0x100005954
+00000001000058b4	str	x21, [sp]

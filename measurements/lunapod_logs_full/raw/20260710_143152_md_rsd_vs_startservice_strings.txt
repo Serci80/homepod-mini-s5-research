@@ -1,0 +1,25 @@
+AMDeviceSecureStartService
+AMDeviceSecureStartService (%@) failed: 0x%08x (%s)
+AMDeviceSecureStartService failed
+AMDeviceSecureStartService failed: 0x%x
+AMDeviceSecureStartService(%@) err %d
+Client tried to subscribe for device notifications, but disabled both RemoteXPC and usbmuxd.
+Connecting over RemoteXPC is not supported for this connection type.
+Failed to subscribe for RemoteXPC notifications: 0x%08x (%s)
+Ignoring device that doesn't support MobileDevice-over-RemoteXPC
+MOBILEDEVICE_REMOTEXPC_ENABLED
+MobileDeviceRemoteXPCEnabled
+NotificationOptionEnableRemoteXPC
+Pairing over RemoteXPC is only supported for devices discovered via MobileDevice.
+RSD-backed device has no RSD device, so it is no longer valid.
+RSD-backed device is not connected over RSD, so it is no longer valid.
+RSDCheckin
+RemoteXPC interface explicitly %s by client.
+RemoteXPC unsupported on host and usbmuxd is disabled. Can't subscribe for device notifications.
+RemoteXPCEnabled
+StartService
+Starting a session over RemoteXPC is not supported for this device.
+Unpairing over RemoteXPC is only supported for devices discovered via MobileDevice.
+kAMDStartServiceError
+startService:forUUID:type:withReply:
+startService:forUUID:withReply:

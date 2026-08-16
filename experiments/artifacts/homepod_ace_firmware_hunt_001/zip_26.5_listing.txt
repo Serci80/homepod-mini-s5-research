@@ -1,0 +1,47 @@
+Archive:  /Users/<USER>/Library/iTunes/HomePod Software Updates/AudioAccessory5,1_26.5_23L471_Restore.ipsw
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+192937984  01-09-2007 09:41   094-55306-084.dmg.aea
+123731995  01-09-2007 09:41   094-55401-084.dmg
+3690987520  01-09-2007 09:41   094-55588-081.dmg.aea
+121634843  01-09-2007 09:41   094-56310-084.dmg
+   191401  01-09-2007 09:41   BuildManifest.plist
+        0  01-09-2007 09:41   Firmware/
+  1432183  01-09-2007 09:41   Firmware/094-55306-084.dmg.aea.mtree
+      229  01-09-2007 09:41   Firmware/094-55306-084.dmg.aea.root_hash
+     5951  01-09-2007 09:41   Firmware/094-55306-084.dmg.aea.trustcache
+     6647  01-09-2007 09:41   Firmware/094-55401-084.dmg.trustcache
+ 18376688  01-09-2007 09:41   Firmware/094-55588-081.dmg.aea.mtree
+      229  01-09-2007 09:41   Firmware/094-55588-081.dmg.aea.root_hash
+    26039  01-09-2007 09:41   Firmware/094-55588-081.dmg.aea.trustcache
+     6559  01-09-2007 09:41   Firmware/094-56310-084.dmg.trustcache
+        0  01-09-2007 09:41   Firmware/ACIBTFirmware/
+  2064789  01-09-2007 09:41   Firmware/ACIBTFirmware/BT_FW_m9.im4p
+        0  01-09-2007 09:41   Firmware/AOP/
+  1073177  01-09-2007 09:41   Firmware/AOP/aopfw-b520aop.RELEASE.im4p
+        0  01-09-2007 09:41   Firmware/Rose/
+        0  01-09-2007 09:41   Firmware/Rose/r1hp0/
+   676229  01-09-2007 09:41   Firmware/Rose/r1hp0/ftab.bin
+  1152845  01-09-2007 09:41   Firmware/SmartIOFirmware_ASCv2.im4p
+        0  01-09-2007 09:41   Firmware/aciwififirmware/
+  2458949  01-09-2007 09:41   Firmware/aciwififirmware/wifi_armv7r_m9_rtkit_image.im4p
+        0  01-09-2007 09:41   Firmware/agx/
+  1152273  01-09-2007 09:41   Firmware/agx/armfw_g11m.im4p
+        0  01-09-2007 09:41   Firmware/all_flash/
+    21878  01-09-2007 09:41   Firmware/all_flash/DeviceTree.b520ap.im4p
+  1114340  01-09-2007 09:41   Firmware/all_flash/LLB.b520.RELEASE.im4p
+  1114340  01-09-2007 09:41   Firmware/all_flash/iBoot.b520.RELEASE.im4p
+  3391746  01-09-2007 09:41   Firmware/all_flash/sep-firmware.b520.RELEASE.im4p
+      474  01-09-2007 09:41   Firmware/all_flash/sep-firmware.b520.RELEASE.im4p.plist
+        0  01-09-2007 09:41   Firmware/ane/
+  1753113  01-09-2007 09:41   Firmware/ane/h11_ane_fw_mercury.im4p
+        0  01-09-2007 09:41   Firmware/dfu/
+  1114349  01-09-2007 09:41   Firmware/dfu/iBEC.b520.RELEASE.im4p
+  1114340  01-09-2007 09:41   Firmware/dfu/iBSS.b520.RELEASE.im4p
+   894831  01-09-2007 09:41   Firmware/rtpfw.im4p
+     1099  01-09-2007 09:41   Restore.plist
+      362  01-09-2007 09:41   RestoreVersion.plist
+      491  01-09-2007 09:41   SystemVersion.plist
+ 16949681  01-09-2007 09:41   kernelcache.release.b520
+---------                     -------
+4185387574                     42 files

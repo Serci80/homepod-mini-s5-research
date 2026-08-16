@@ -1,0 +1,139 @@
+PROBE_START	installation_proxy_staged_probe
+staging_path	PublicStaging/com.luna.probe.dummy
+payload_path	/Users/<USER>/Desktop/LunaPod_Export/tools/fixtures/luna_probe_dummy.zip
+BROWSE_BEGIN	before_all	SecureStart=0
+browse_app	com.apple.DiagnosticsService
+browse_app	com.apple.Music
+browse_app	com.apple.NowPlayingCap
+browse_app	com.apple.HPSetup
+browse_app	com.apple.podcasts
+browse_app	com.apple.Home
+browse_app	com.apple.ChannelDemoCap
+browse_total	7
+browse_has_dummy	no
+BROWSE_END	before_all
+AFC_START	StartService	rc=0	fd=11
+afc_via	StartService
+AFC_LIST_BEGIN	afc_root	path=/
+afc_op	2
+afc_entries	15
+afc_entry	.
+afc_entry	..
+afc_entry	Downloads
+afc_entry	Photos
+afc_entry	da39a3ee5e6b4b0d3255bfef95601890afd80709
+afc_entry	Music
+afc_entry	EnhancedAudioSharedKeys
+afc_entry	Radio
+afc_entry	ManagedPurchases
+afc_entry	Espresso
+afc_entry	DCIM
+afc_entry	iTunes_Control
+afc_entry	PhotoData
+afc_entry	6c52aa914cbef92069d5259ac5436c4d178499ac
+AFC_LIST_END	ok
+AFC_LIST_BEGIN	afc_staging_before	path=PublicStaging
+afc_op	1
+afc_status	8
+AFC_LIST_END	status
+afc_make_dir	PublicStaging	ok=1	code=0
+payload_bytes	24
+afc_open_handle	1
+afc_write	bytes=24	ok=1
+AFC_LIST_BEGIN	afc_staging_after	path=PublicStaging
+AFC_LIST_END	fail_recv
+staged	no
+INST_CMD_BEGIN	Install_no_staging_control
+SecureStart_rc	0
+request_xml_begin
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>ClientOptions</key>
+	<dict>
+		<key>ApplicationType</key>
+		<string>User</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.luna.probe.dummy</string>
+	</dict>
+	<key>Command</key>
+	<string>Install</string>
+	<key>PackagePath</key>
+	<string>PublicStaging/com.luna.probe.dummy</string>
+</dict>
+</plist>
+
+request_xml_end
+send_rc	0
+receive_socket_rc	0
+response_page	1
+response_Error	PackageExtractionFailed
+response_pages	1
+final_status	(none)
+final_error	PackageExtractionFailed
+INST_CMD_END	Install_no_staging_control
+BROWSE_BEGIN	after_install	SecureStart=0
+browse_app	com.apple.DiagnosticsService
+browse_app	com.apple.Music
+browse_app	com.apple.NowPlayingCap
+browse_app	com.apple.HPSetup
+browse_app	com.apple.podcasts
+browse_app	com.apple.Home
+browse_app	com.apple.ChannelDemoCap
+browse_total	7
+browse_has_dummy	no
+BROWSE_END	after_install
+BROWSE_BEGIN	before_uninstall	SecureStart=0
+browse_app	com.apple.DiagnosticsService
+browse_app	com.apple.Music
+browse_app	com.apple.NowPlayingCap
+browse_app	com.apple.HPSetup
+browse_app	com.apple.podcasts
+browse_app	com.apple.Home
+browse_app	com.apple.ChannelDemoCap
+browse_total	7
+browse_has_dummy	no
+BROWSE_END	before_uninstall
+INST_CMD_BEGIN	Uninstall_dummy
+SecureStart_rc	0
+request_xml_begin
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>ApplicationIdentifier</key>
+	<string>com.luna.probe.dummy</string>
+	<key>Command</key>
+	<string>Uninstall</string>
+</dict>
+</plist>
+
+request_xml_end
+send_rc	0
+receive_socket_rc	0
+response_page	1
+response_Status	RemovingApplication
+receive_socket_rc	0
+response_page	2
+response_Status	GeneratingApplicationMap
+receive_socket_rc	0
+response_page	3
+response_Status	Complete
+response_pages	3
+final_status	Complete
+final_error	(none)
+INST_CMD_END	Uninstall_dummy
+BROWSE_BEGIN	after_uninstall	SecureStart=0
+browse_app	com.apple.DiagnosticsService
+browse_app	com.apple.Music
+browse_app	com.apple.NowPlayingCap
+browse_app	com.apple.HPSetup
+browse_app	com.apple.podcasts
+browse_app	com.apple.Home
+browse_app	com.apple.ChannelDemoCap
+browse_total	7
+browse_has_dummy	no
+BROWSE_END	after_uninstall
+FINAL_device_alive	yes
+PROBE_END	rc=0

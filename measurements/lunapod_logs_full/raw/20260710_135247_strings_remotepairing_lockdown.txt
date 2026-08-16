@@ -1,0 +1,337 @@
+==== RemotePairingDevice tunnelservice/lockdown ====
+$s19RemotePairingDevice0B19DataStorageProviderP
+$s19RemotePairingDevice0C16MetadataProviderP
+$s19RemotePairingDevice11AnyOptionalP
+$s19RemotePairingDevice12IRKGeneratorP
+$s19RemotePairingDevice14KeybagProviderP
+$s19RemotePairingDevice15TunnelInterfaceP
+$s19RemotePairingDevice16TunnelConnectionP
+$s19RemotePairingDevice17AnyTunnelEndpointP
+$s19RemotePairingDevice18IdentifierCategoryP
+$s19RemotePairingDevice21TunnelListenerCreatorP
+$s19RemotePairingDevice22ControlChannelEndpointP
+$s19RemotePairingDevice23ControlChannelTransportP
+$s19RemotePairingDevice23UserInteractionProviderP
+$s19RemotePairingDevice24HashableByObjectIdentityP
+$s19RemotePairingDevice26DefaultsValueTransformableP
+$s19RemotePairingDevice27StreamBasedTunnelConnectionP
+$s19RemotePairingDevice35PrimitiveDefaultsValueTransformableP
+$s19RemotePairingDevice36JSONDataBasedControlChannelTransportP
+$s19RemotePairingDevice7RequestP
+$s19RemotePairingDevice8IPHeaderP
+$s19RemotePairingDevice8ResponseP
+%{public}s: Automatically rejecting pairing request from host since user has already declined previous attempt
+%{public}s: Cancelling in-progress pairing consent collection
+%{public}s: Failed to populate pairing session additionalSelfInfo with UDID/ECID: %s
+%{public}s: Failed to query number of paired peers: %s
+%{public}s: Ignoring invalid PairSetup request received by host
+%{public}s: Ignoring invalid PairVerify failed message received by host
+%{public}s: Ignoring invalid cancelPairSetup message received by host
+%{public}s: Ignoring unexpected unpaired message from device
+%{public}s: Invalidating control channel in response to unpair message from host as this channel does not support PairSetup
+%{public}s: Not paired with anyone, failing pairVerify early.
+%{public}s: Not requesting user consent for pairing attempt as requireUserConsentForPairing is set to false
+%{public}s: Not using out-of-band PairSetup handler to complete pairing as non-standard pairing options were provided by client
+%{public}s: Out-of-band PairSetup handler accepted ownership of pairing attempt
+%{public}s: Out-of-band PairSetup handler declined ownership of pairing attempt. Will handle attempt using standard pairing flow
+%{public}s: Pairing session of kind %{public}s failed with error %{public}s
+%{public}s: Pairing session of kind %{public}s succeeded
+%{public}s: PairingSession configuration complete for pairing session %s
+%{public}s: PairingSession configuration completed for pairing session %s but we are no longer in an appropriate state to continue pairing session. Ignoring.
+%{public}s: Received PIN display error from user interaction provider but we are no longer in valid state for PIN pairing
+%{public}s: Received PairSetup cancel request from host
+%{public}s: Received completion with error=%{public}s from pairing session but ignoring since that is no longer active session
+%{public}s: Received error response from peer for PairSetup cancel request: %s
+%{public}s: Received pairing consent collection outcome: %s
+%{public}s: Received pairing data from peer: %s
+%{public}s: Received successful response from peer for PairSetup cancel request
+%{public}s: Received successful response from peer for PairSetup cancel request but no longer in state setUpManualPairingInProgress
+%{public}s: Rejecting control channel connection because RemotePairing support is disabled on this device.
+%{public}s: Sending PairSetup cancel request to peer
+%{public}s: Sending pairing data to peer: %s
+%{public}s: Successfully cancelled PairSetup attempt
+%{public}s: User responded to pairing prompt but we are no longer in correct state to handle response
+%{public}s: Using fixed pairing PIN from defaults: %s
+%{public}s: Will attempt to use out-of-band PairSetup handler to complete pairing
+%{public}s: _configureNewPairingSession
+18initialPairingData_t
+6advert_So12CUPairedPeerCSg15resolvedPairingt
+6advert_So12CUPairedPeerCSg15resolvedPairingtG
+6advert_So12CUPairedPeerCSg15resolvedPairingtSg
+@"CUPairedPeer"32@?0@"CUPairedPeer"8Q16^@24
+@"CUPairingIdentity"24@?0Q8^@16
+@"RPWirelessPairingSession_Internal"
+@(#)PROGRAM:RemotePairingDevice  PROJECT:RemotePairing-240
+AllowPromptlessPairingWithHostRequest
+AttemptPairingPinCommand
+B32@?0@"CUPairedPeer"8Q16^@24
+BUG in client of RemotePairingDevice: 
+BrowseForPairableHostRequest
+Bug in RemotePairing: Bonjour browser started without results handler
+Bug in client of RemotePairing: Pairing challenge was answered or cancelled more than once
+Bug in remotepairing: Neither error nor session was returned
+CancelPairSetupCodingKeys
+CancelPairingCommand
+CodableDeviceInitiatedPairingBeaconingSessionEvent
+Connection is not currently setting up new pairing
+Could not open stream from completed pairing session
+CreateWirelessPairingSessionRequest
+DeletePairedHostRecordRequest
+Device is not configured to allow PairSetup and PairVerify failed
+DeviceInitiatedPairingBeaconingSessionEvent
+DeviceSupportsLockdown
+Discovered RSD device running RemotePairing OS service but service version it too old to be supported
+Failed to authenticate the user to complete the pairing.
+Failed to create keypair.
+Failed to remove the pairing record.
+Failed to wake device via RemotePairing control channel.
+FetchNetworkPairingSessionIDRequest
+FetchNetworkPairingSessionIDResponse
+FindMy rejected the attempt to set up a new pairing.
+Handling pairing challenge request for pairable host %s
+Host approved for promptless pairing of type %s.
+Host is already attempting to pair with this device.
+Host must sign a challenge to pair with the managed device.
+Host requested PairSetup but device is not configured to allow new pairings
+Identity verified using BT Address in pairing record instead of authTag for device with udid: %s
+Ignoring invalid automation pairing upgrade request received by host
+Ignoring pairing challenge cancellation request for pairable host %s because associated host object has been deallocated
+Ignoring pairing rejected message from peer since state=%{public}s
+In PairVerify/PairSetup state without pairing session
+InProgressWirelessPairingSession
+InitiatePairingWithHostCommand
+Invalid state to handle pairing session failure
+Invalid state: peerDevice info must be populated by the point we try to pair
+ListPairedHostRecordRequest
+ListPairedHostRecordResponse
+Lockdown pairing upgrade only supported on unauthenticated connection.
+Lockdown pairing upgrade only supported on wired connection.
+Lockdown pairing upgrade unsupported.
+NetworkPairingKeys
+Non-interactive pairing was requested but is not currently available.
+Only hosts can cancel pairing attempts
+Only hosts can enter pairing PINs
+Only hosts can initiate pairing
+Only unauthenticated connections can initiate pairing
+Only unauthenticated connections can initiate pairing. Current state is 
+OutOfBandPairSetupDecisionHandler
+PairVerifyFailedCodingKeys
+PairableHostFoundCodingKeys
+PairableHostInfo
+PairedHostInfo
+Pairing record already has a remote unlock key.
+PairingChallenge
+PairingChallenge was destroyed without being completed or cancelled. Automatically cancelling pairing challenge.
+PairingChallengeCodingKeys
+PairingChallengeEvent
+PairingConsentCollectionOutcome
+PairingData
+PairingDataCodingKeys
+PairingDataStorageProvider
+PairingManagement.m
+PairingOutcome
+PairingRejectedCodingKeys
+PairingRejectedWithErrorCodingKeys
+PairingViaLockdownPreference
+PermittedPromptlessPairingMode
+RPPairableHost
+RPPairableHostBrowser
+RPPairingChallenge
+RPWirelessPairingSession
+RPWirelessPairingSession_Internal
+Received error from pairing cancellation attempt: %s
+Received invalid response from peer in response to cancel PairSetup request
+Received pairing data while not in appropriate state
+Received peer connection from service for wireless pairing session
+RemotePairing control service is not available on remote device
+RemotePairing support is not enabled on the device.
+RemotePairing.framework
+RemotePairingAutomationRecord
+RemotePairingDevice
+RemotePairingDevice.ControlChannelConnectionWireProtocolVersion
+RemotePairingDevice.PairableHost
+RemotePairingDevice.RPPairingChallenge
+RemotePairingDevice.RSDDeviceInfo
+RemotePairingDevice.WirelessPairingSession
+RemotePairingDevice/BluetoothLEConnectionControlChannelTransport.swift
+RemotePairingDevice/BonjourBrowser.swift
+RemotePairingDevice/CertificateUtilities.swift
+RemotePairingDevice/ControlChannelConnection.swift
+RemotePairingDevice/Data+Extensions.swift
+RemotePairingDevice/DiscoveredBonjourDevice.swift
+RemotePairingDevice/Identifier.swift
+RemotePairingDevice/PairableHostBrowser.swift
+RemotePairingDevice/PairingChallenge.swift
+RemotePairingDevice/PairingDataStorageProvider.swift
+RemotePairingDevice/SecureSocketDataTransport.swift
+RemotePairingDevice/SkywalkVirtualInterfaceNetworkProtocol.swift
+RemotePairingDevice/TunnelConnection.swift
+RemotePairingDevice/TunnelConnectionWrappers.swift
+RemotePairingDevice/TunnelEndpoint.swift
+RemotePairingDevice/TunnelInterface.swift
+RemotePairingDevice/XPCConnection+sendMessage.swift
+RemotePairingDevicePairingServiceConnection
+RemotePairingDeviceTunnelServiceConnection
+RemotePairingError
+RemotePairingErrorCodingWrapper
+RemotePairingInterface
+RemoteUnlockKeypair
+RemoteXPCControlChannelTransport
+SayySo14RPPairableHostCcG
+Sg18initialPairingDatat
+So12CUPairedPeerCSg
+So14RPPairableHostC
+So14RPPairableHostCIegg_
+So14RPPairableHostCIeyBy_
+So14RPPairableHostCSgXw
+So14RPPairableHostCSgXwz_Xx
+So15CUPairingStreamCSg
+So16CUPairingSessionC
+So16CUPairingSessionCSg
+So18RPPairingChallengeCIegg_
+So18RPPairingChallengeCIeyBy_
+So21RPPairableHostBrowserC
+So21RPPairableHostBrowserCSgXw
+T@"RPWirelessPairingSession_Internal",R,N,V_underlyingObject
+T@"_TtC19RemotePairingDevice43ControlChannelConnectionWireProtocolVersion",N,&
+The device is already in the process of pairing with a host.
+The device is configured to reject new pairings.
+The device is not currently being paired.
+The device rejected the request to pair.
+The pairing record is missing the requested information.
+The specified pairing record was not found.
+The system could not pair with this device.
+The user declined the request to pair.
+This host is not authorized to complete promptless pairing
+UnpairCodingKeys
+Wireless pairing session explicitly ended by client
+Wireless pairing session invalidated
+Wireless pairing session invalidated with error: %s
+WirelessPairingSession
+_TtC19RemotePairingDevice13AtomicCounter
+_TtC19RemotePairingDevice13WiFiKeepAlive
+_TtC19RemotePairingDevice14BonjourBrowser
+_TtC19RemotePairingDevice16PairingChallenge
+_TtC19RemotePairingDevice16VirtualInterface
+_TtC19RemotePairingDevice19RemoteUnlockKeypair
+_TtC19RemotePairingDevice19TCPTunnelConnection
+_TtC19RemotePairingDevice20QUICTunnelConnection
+_TtC19RemotePairingDevice22SocketTunnelConnection
+_TtC19RemotePairingDevice24ControlChannelConnection
+_TtC19RemotePairingDevice25AuxiliaryMetadataProvider
+_TtC19RemotePairingDevice25SecureSocketDataTransport
+_TtC19RemotePairingDevice27_ManagedOpaqueCFTypeWrapper
+_TtC19RemotePairingDevice30SkywalkChannelVirtualInterface
+_TtC19RemotePairingDevice31KeybagUnsupportedKeybagProvider
+_TtC19RemotePairingDevice32InProgressWirelessPairingSession
+_TtC19RemotePairingDevice32RemoteXPCControlChannelTransport
+_TtC19RemotePairingDevice35NWConnectionControlChannelTransport
+_TtC19RemotePairingDevice38SkywalkVirtualInterfaceNetworkProtocol
+_TtC19RemotePairingDevice42RemotePairingDeviceTunnelServiceConnection
+_TtC19RemotePairingDevice43ControlChannelConnectionWireProtocolVersion
+_TtC19RemotePairingDevice43RemotePairingDevicePairingServiceConnection
+_TtC19RemotePairingDevice44BluetoothLEConnectionControlChannelTransport
+_pairingManager
+_pairingSession
+_remotepairing-manual-pairing._tcp
+_remotepairing-pairable-host._tcp
+_remotepairing._tcp
+_userHasDeclinedPairing
+allowsPairSetup
+allowsPinlessPairing
+allowsPromptlessAutomationPairingUpgrade
+associatedLockdownHostBUIDKey
+attemptPairVerify
+automationUpgradePairing
+cSg21pairingOutcomeHandler
+cancelPairSetup
+com.apple.RemotePairing
+com.apple.dt.RemotePairingError
+com.apple.dt.coredevice.remotedevice.default.pairingq
+com.apple.dt.remotepairing
+com.apple.dt.remotepairingdeviced.lockdown
+com.apple.internal.dt.coredevice.untrusted.tunnelservice
+com.apple.remotepairing
+com.apple.remotepairing.AuxiliaryMetadataProvider
+com.apple.remotepairing.ControlChannelConnection.
+com.apple.remotepairing.SecureSocketDataTransportIO
+com.apple.remotepairing.SkywalkChannelVirtualInterface
+com.apple.remotepairing.VirtualInterface.
+com.apple.remotepairing.devicecommunication
+com.apple.remotepairing.metadata
+com.apple.remotepairingdevice.auxiliaryMetadataProvider
+com.apple.remotepairingdevice.deviceInitiatedPairingService
+com.apple.remotepairingdevice.host_paired
+com.apple.remotepairingdevice.host_pairing_updated
+com.apple.remotepairingdevice.host_unpaired
+com.apple.remotepairingdevice.pairingmanagement
+com.apple.remotepairingdevice.trusted_hosts_updated
+com.apple.remotepairingdevice.tunnelmanagement
+createNewPairingsThroughLockdown
+currentPairingChallengeHandler
+deleteAllPairingRecordsAndReturnError:
+deleteAllPairingRecordsWithInvokingCompletionHandlerOn:completion:
+deleteNonAutomationPairingRecordsAndReturnError:
+deletePairingRecordForHostWithIdentifier:error:
+deletePairingRecordWithUuid:queue:completion:
+deviceAwaitingPairVerify
+deviceFixedNetworkPairingPin
+devicePaired
+deviceRequestUserPairingConsentInProgress
+getKeyValuePairsWithDomain:
+getValueWithDomain:key:
+hostOutOfBandPairSetupHandler
+hostPairingViaLockdownPreference
+hostProactivelyUpgradeLockdownPairingRecords
+hostUseIndirectLockdownConnections
+hostUseLockdownForPairSetup
+initialPairingTime
+initiateWirelessPairingSessionWithQueue:completionHandler:customPinHandler:
+networkPairingEnabled
+networkPairingSessionID
+pairInvokingHandlersOnQueue:handlingPairingChallengesUsing:handlingCompletionUsing:
+pairSetup
+pairVerifyFailed
+pairVerifyFailedUnexpectedly
+pairableHost
+pairableHostFound
+pairablehostbrowser
+paired
+pairedForAutomation
+pairedPeer
+pairingChallenge
+pairingData
+pairingDataStorageProvider
+pairingOptions
+pairingRecordExpiryInterval
+pairingRecordLastUsedUpdateInterval
+pairingRejected
+pairingRejectedWithError
+pairingShouldBeMarkedForAutomation
+pairingchallenge
+pairingdatastorageprovider
+peerUnpaired
+preparingPairingSession
+preserveAutomationPairRecords
+remotePairing
+remotepairing_ecid
+remotepairing_initialPairingTime
+remotepairing_remote_unlock
+remotepairing_serial_number
+remotepairing_udid
+requireUserConsentForPairing
+resolvedPairing
+serverPairSetupOutcomeHandler
+setUpManualPairingInProgress
+setupManualPairing
+unpair
+upgradeAutomationLockdownPairing
+upgradeExistingPairingsOnly
+upgradeLockdownPairingInProgress
+upgradeNonAutomationLockdownPairing
+v24@?0@"RPWirelessPairingSession_Internal"8@"NSError"16
+verifyManualPairing
+verifyManualPairingInProgress
+void createWirelessPairingSessionWithPinHandler(__strong dispatch_queue_t _Nonnull, void (^__strong _Nonnull)(RPWirelessPairingSession * _Nullable __strong, NSError * _Nullable __strong), void (^ _Nullable __strong)(NSString * _Nullable __strong, NSString * _Nullable __strong))_block_invoke
+ySo17CUPairingIdentityC
+yySo14RPPairableHostCcG

@@ -1,0 +1,9 @@
+   • Searching for strings: IsWiredLink
+0x0: "-[APRKStreamRenderer setIsWiredLink:]"	offset=0x15712d53	mapping=sub_cache (.symbols)
+0x0: "_objc_msgSend$setIsWiredLink:"	offset=0x1571e73d	mapping=sub_cache (.symbols)
+0x1aa5d988e: "IsWiredLink"	image=AirPlayReceiver
+0x1bb33337f: "-[APRKStreamRenderer setIsWiredLink:]"	image=AirPlayReceiverKit
+0x1bb339529: "setIsWiredLink:"	image=AirPlayReceiverKit
+0x21c02aab5: "_kAPReceiverUIControllerProperty_IsWiredLink"	image=libLLVM.dylib
+0x1fde56878: "setIsWiredLink:"	image=libobjc.A.dylib
+0x209924dcd: "_kAPReceiverUIControllerProperty_IsWiredLink"	image=libobjc.A.dylib

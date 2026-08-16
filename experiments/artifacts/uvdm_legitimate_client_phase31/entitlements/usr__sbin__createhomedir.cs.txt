@@ -1,0 +1,21 @@
+Executable=/usr/sbin/createhomedir
+Identifier=com.apple.createhomedir
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=656 flags=0x0(none) hashes=15+2 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=9d8839b7239c282c16bc70ad5c4a6dbae15b5fe0
+CandidateCDHashFull sha256=9d8839b7239c282c16bc70ad5c4a6dbae15b5fe008c9fc54654e0247a593b119
+Hash choices=sha256
+CMSDigest=9d8839b7239c282c16bc70ad5c4a6dbae15b5fe008c9fc54654e0247a593b119
+CMSDigestType=2
+CDHash=9d8839b7239c282c16bc70ad5c4a6dbae15b5fe0
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 4:44:01 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=72

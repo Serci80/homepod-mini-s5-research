@@ -1,0 +1,2 @@
+8210:@property (TB,N,R) isUsingWiredEthernet;
+8216:-[MRDNetworkMonitor isUsingWiredEthernet];

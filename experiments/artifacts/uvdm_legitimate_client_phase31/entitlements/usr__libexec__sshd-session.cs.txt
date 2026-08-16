@@ -1,0 +1,22 @@
+Executable=/usr/libexec/sshd-session
+Identifier=com.apple.sshd-session
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20500 size=5879 flags=0x10000(runtime) hashes=173+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=20411bb7f1f30df55d3980758409fab11356a552
+CandidateCDHashFull sha256=20411bb7f1f30df55d3980758409fab11356a5525641513318878a03c4e71ca0
+Hash choices=sha256
+CMSDigest=20411bb7f1f30df55d3980758409fab11356a5525641513318878a03c4e71ca0
+CMSDigestType=2
+CDHash=20411bb7f1f30df55d3980758409fab11356a552
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:08:40 AM
+Info.plist entries=17
+TeamIdentifier=not set
+Runtime Version=26.2.0
+Sealed Resources=none
+Internal requirements count=1 size=72

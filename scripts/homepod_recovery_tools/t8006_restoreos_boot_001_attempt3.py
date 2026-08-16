@@ -33,7 +33,7 @@ IPSW_PATH = Path(
     "/Users/<USER>/Library/iTunes/HomePod Software Updates/"
     "AudioAccessory5,1_26.6_23L773_Restore.ipsw"
 )
-ECID = <REDACTED_DEVICE_ID>
+ECID = int(__import__("os").environ.get("HOMEPOD_ECID", "0"), 0)  # set HOMEPOD_ECID=<YOUR_ECID>
 APPLE_VID = 0x05AC
 TARGET_PID = 0x12AC
 WATCH_SCRIPT = Path("/Users/<USER>/Desktop/HomePod_Recovery_Research/tools/_usb_pid_watch_worker.py")

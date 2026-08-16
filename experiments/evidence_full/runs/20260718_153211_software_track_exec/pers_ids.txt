@@ -1,0 +1,10 @@
+{
+    "BoardId": 34,
+    "CertificateProductionStatus": true,
+    "CertificateSecurityMode": true,
+    "ChipID": 32774,
+    "EffectiveProductionStatusAp": true,
+    "EffectiveSecurityModeAp": true,
+    "SecurityDomain": 1,
+    "UniqueChipID": <YOUR_ECID>
+}

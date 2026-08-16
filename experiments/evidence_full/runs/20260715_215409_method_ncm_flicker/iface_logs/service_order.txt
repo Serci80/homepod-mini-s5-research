@@ -1,0 +1,31 @@
+An asterisk (*) denotes that a network service is disabled.
+(1) USB JTAG/serial debug unit 3
+(Hardware Port: USB JTAG/serial debug unit, Device: usbmodem1301)
+
+(2) USB JTAG/serial debug unit 4
+(Hardware Port: USB JTAG/serial debug unit, Device: usbmodem1401)
+
+(3) USB JTAG/serial debug unit 5
+(Hardware Port: USB JTAG/serial debug unit, Device: usbmodem1201)
+
+(4) USB JTAG/serial debug unit 2
+(Hardware Port: USB JTAG/serial debug unit, Device: usbmodem101)
+
+(5) USB JTAG/serial debug unit
+(Hardware Port: USB JTAG/serial debug unit, Device: usbmodem1101)
+
+(6) AX88179B
+(Hardware Port: AX88179B, Device: en9)
+
+(7) Lenovo Powered Hub
+(Hardware Port: Lenovo Powered Hub, Device: en11)
+
+(8) Thunderbolt Bridge
+(Hardware Port: Thunderbolt Bridge, Device: bridge0)
+
+(9) Wi-Fi
+(Hardware Port: Wi-Fi, Device: en0)
+
+(10) iPhone USB
+(Hardware Port: iPhone USB, Device: en5)
+

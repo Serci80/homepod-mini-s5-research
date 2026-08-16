@@ -1,0 +1,21 @@
+Executable=/System/Library/PrivateFrameworks/MobileAccessoryUpdater.framework/XPCServices/UARPUpdaterServiceAFU.xpc/Contents/MacOS/UARPUpdaterServiceAFU
+Identifier=com.apple.UARPUpdaterServiceAFU
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=920 flags=0x0(none) hashes=18+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=cc202aed9bb62754bbcfc2450d79f490599e4760
+CandidateCDHashFull sha256=cc202aed9bb62754bbcfc2450d79f490599e47605a641056b349a4cbd521d084
+Hash choices=sha256
+CMSDigest=cc202aed9bb62754bbcfc2450d79f490599e47605a641056b349a4cbd521d084
+CMSDigestType=2
+CDHash=cc202aed9bb62754bbcfc2450d79f490599e4760
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 7:19:38 AM
+Info.plist entries=22
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=80

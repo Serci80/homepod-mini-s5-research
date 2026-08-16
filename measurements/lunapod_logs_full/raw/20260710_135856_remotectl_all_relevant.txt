@@ -1,0 +1,84 @@
+ No connect() results
+%{public}s: Accepted service, started pid %d
+. Awaiting connection...
+10connection_
+@(#)PROGRAM:remotectl  PROJECT:RemoteServiceDiscovery-202.60.3
+AvailableService
+B24@?0Q8@"NSObject<OS_xpc_object>"16
+B24@?0r*8@"NSObject<OS_xpc_object>"16
+CONNECT
+Connecting to DUT over SSH. Enter password if prompted.
+Connection cancelled, waiting for invalid error...
+Connection created, fire away...
+Connection disconnected
+Connection got error: %s
+Could not connect to UtunSocket: 
+DISCONNECT
+Device %s not connected yet
+Device not in state CONNECTED
+Encrypted RemoteXPC: %s
+Failed to connect to RSD device at 
+Failed to recv bytes from tunnel: %@. Disconnecting...
+Failed to send message %@. Shutting down connection.
+Failed to send message header %@. Shutting down connection.
+In state %s, rejecting new connection
+Listener ended without a connection, shutting down.
+Listener timed out waiting for an incoming connection
+Local Services:
+NWConnection in state %s
+NWConnection in state %s at deinit
+No error on connection, but Data was nil when reading header
+No such property "%s" on %s%s%s
+RSD failed to connect to DUT: %@
+Received 0 bytes from utun, closing connection...
+Remote Service Version: %lld
+SSH tunnel callback started. Connecting to %s:%s and creating a utun from %s -> %s
+SSH tunnel connected to %s:%s on %s from %s -> %s.
+SSH tunnel privileged helper created %s from %s -> %s and is listening for a tunnel connection on ::1:%hu.
+SSH tunnel privileged helper waited longer than TCPPacketTunnelServer's timeout (%ld) for a connection.
+SSH tunnel privileged server disconnected. Exiting...
+Service "%s" not found.
+Service %s not found.
+Services that encrypt socket data are unsupported with -F
+Services:
+Shutting down utun before NWConnection is shut down
+TCP connection closed when reading header
+TCP connection closed when reading message
+TCP connection error %@ when reading header, shutting down...
+TCP connection error %@ when reading message, shutting down...
+Unable to connect to %s/%s
+Unable to find service "%s"
+Unable to find service %s/%s
+Unable to render as XPC message
+Utun in state %s at deinit, not disconnected.
+assertion failure: "local_services != ((void*)0) && xpc_get_type(local_services) == (&_xpc_type_dictionary)" -> %llu
+assertion failure: "services != ((void*)0) && xpc_get_type(services) == (&_xpc_type_array)" -> %llu
+com.apple.RemoteServiceDiscovery
+com.apple.internal.bridgexpc.echo
+com.apple.internal.xpc.remote.echo
+com.apple.xpc.remoted
+connect
+connect() result: %d (%s)
+connectable
+connected
+couldNotConnectToSocket
+disconnect
+disconnected
+get-property
+initForRemoteService:
+local-services
+not-connectable
+proxyConnection
+remotectl ssh-tunnel connected. 
+remotectl ssh-tunnel failed to connect.
+remotectl ssh-tunnel out waiting for connection
+service '%s'
+usage: remotectl compute ((listen interface_name)|(browse interface_name)|(disconnect name|uuid|trait)|(tls [required|optional])
+usage: remotectl echo [-v service_version] [-d (type|name|uuid|trait)]
+usage: remotectl get-property [-t type] (name|uuid|trait) [service] property
+usage: remotectl loopback (attach [--tls]|connect|detach|suspend|resume)
+usage: remotectl netcat (type|name|uuid|trait) service
+usage: remotectl network ((enable interface_name)|disable|(connect address)|(disconnect name|uuid|trait))
+usage: remotectl relay [-b address] [-p port] [-s] (type|name|uuid|trait) service
+usage: remotectl trampoline [-2 fd] service_name command args ... [ -- [-2 fd] service_name command args ... ]
+v16@?0@"NSObject<OS_xpc_object>"8

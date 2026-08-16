@@ -1,0 +1,6 @@
+RSD_REACHABLE	com.apple.osanalytics.logTransfer	echo=0	netcat=0	heartbeat=1
+RSD_REACHABLE	com.apple.osanalytics.logRelay	echo=0	netcat=0	heartbeat=1
+RSD_REACHABLE	com.apple.mobile.lockdown.remote.untrusted	echo=0	netcat=0	heartbeat=1
+RSD_REACHABLE	com.apple.internal.dt.coredevice.untrusted.tunnelservice	echo=0	netcat=0	heartbeat=1
+RSD_REACHABLE	com.apple.mobile.insecure_notification_proxy.remote	echo=0	netcat=0	heartbeat=1
+RSD_REACHABLE	com.apple.mobile.insecure_notification_proxy.shim.remote	echo=0	netcat=0	heartbeat=1

@@ -1,0 +1,30 @@
+/Users/<USER>/Desktop/LunaPod_Export/LUNA-HW-001_live/raw/hardwareports_20260715_172857.txt:2:Hardware Port: Ethernet Adapter (en3)
+/Users/<USER>/Desktop/LunaPod_Export/LUNA-HW-001_live/raw/hardwareports_20260715_172857.txt:4:Ethernet Address: <MAC_REDACTED>
+/Users/<USER>/Desktop/LunaPod_Export/LUNA-HW-001_live/raw/hardwareports_20260715_172857.txt:6:Hardware Port: Ethernet Adapter (en4)
+/Users/<USER>/Desktop/LunaPod_Export/LUNA-HW-001_live/raw/hardwareports_20260715_172857.txt:8:Ethernet Address: <MAC_REDACTED>
+/Users/<USER>/Desktop/LunaPod_Export/LUNA-HW-001_live/raw/hardwareports_20260715_172857.txt:12:Ethernet Address: <MAC_REDACTED>
+/Users/<USER>/Desktop/LunaPod_Export/LUNA-HW-001_live/raw/hardwareports_20260715_172857.txt:16:Ethernet Address: <MAC_REDACTED>
+/Users/<USER>/Desktop/LunaPod_Export/LUNA-HW-001_live/raw/hardwareports_20260715_172857.txt:20:Ethernet Address: <MAC_REDACTED>
+/Users/<USER>/Desktop/LunaPod_Export/LUNA-HW-001_live/raw/hardwareports_20260715_172857.txt:24:Ethernet Address: <MAC_REDACTED>
+/Users/<USER>/Desktop/LunaPod_Export/LUNA-HW-001_live/raw/ifconfig_20260715_172857.txt:99:en12: flags=8863<UP,BROADCAST,SMART,RUNNING,SIMPLEX,MULTICAST> mtu 1500
+/Users/<USER>/Desktop/LunaPod_Export/LUNA-HW-001_live/raw/ifconfig_20260715_172857.txt:102:	inet6 <PRIVATE_IPV6>n12 prefixlen 64 scopeid 0x14 
+/Users/<USER>/Desktop/LunaPod_Export/LUNA-HW-001_live/raw/ifconfig_20260715_172857.txt:106:en13: flags=8863<UP,BROADCAST,SMART,RUNNING,SIMPLEX,MULTICAST> mtu 1500
+/Users/<USER>/Desktop/LunaPod_Export/LUNA-HW-001_live/raw/ifconfig_20260715_172857.txt:109:	inet6 <PRIVATE_IPV6>n13 prefixlen 64 secured scopeid 0x15 
+/Users/<USER>/Desktop/LunaPod_Export/LUNA-HW-001_live/raw/spnet_20260715_172857.txt:68:    Ethernet Adapter (en3):
+/Users/<USER>/Desktop/LunaPod_Export/LUNA-HW-001_live/raw/spnet_20260715_172857.txt:70:      Type: Ethernet
+/Users/<USER>/Desktop/LunaPod_Export/LUNA-HW-001_live/raw/spnet_20260715_172857.txt:71:      Hardware: Ethernet
+/Users/<USER>/Desktop/LunaPod_Export/LUNA-HW-001_live/raw/spnet_20260715_172857.txt:77:      Ethernet:
+/Users/<USER>/Desktop/LunaPod_Export/LUNA-HW-001_live/raw/spnet_20260715_172857.txt:86:    Ethernet Adapter (en4):
+/Users/<USER>/Desktop/LunaPod_Export/LUNA-HW-001_live/raw/spnet_20260715_172857.txt:88:      Type: Ethernet
+/Users/<USER>/Desktop/LunaPod_Export/LUNA-HW-001_live/raw/spnet_20260715_172857.txt:89:      Hardware: Ethernet
+/Users/<USER>/Desktop/LunaPod_Export/LUNA-HW-001_live/raw/spnet_20260715_172857.txt:95:      Ethernet:
+/Users/<USER>/Desktop/LunaPod_Export/LUNA-HW-001_live/raw/spnet_20260715_172857.txt:106:      Type: Ethernet
+/Users/<USER>/Desktop/LunaPod_Export/LUNA-HW-001_live/raw/spnet_20260715_172857.txt:107:      Hardware: Ethernet
+/Users/<USER>/Desktop/LunaPod_Export/LUNA-HW-001_live/raw/spnet_20260715_172857.txt:120:      Type: Ethernet
+/Users/<USER>/Desktop/LunaPod_Export/LUNA-HW-001_live/raw/spnet_20260715_172857.txt:121:      Hardware: Ethernet
+/Users/<USER>/Desktop/LunaPod_Export/LUNA-HW-001_live/raw/spnet_20260715_172857.txt:122:      BSD Device Name: en11
+/Users/<USER>/Desktop/LunaPod_Export/LUNA-HW-001_live/raw/spnet_20260715_172857.txt:134:      Type: Ethernet
+/Users/<USER>/Desktop/LunaPod_Export/LUNA-HW-001_live/raw/spnet_20260715_172857.txt:135:      Hardware: Ethernet
+/Users/<USER>/Desktop/LunaPod_Export/LUNA-HW-001_live/raw/spnet_20260715_172857.txt:184:      Ethernet:
+/Users/<USER>/Desktop/LunaPod_Export/LUNA-HW-001_live/raw/spnet_20260715_172857.txt:195:      Type: Ethernet
+/Users/<USER>/Desktop/LunaPod_Export/LUNA-HW-001_live/raw/spnet_20260715_172857.txt:196:      Hardware: Ethernet

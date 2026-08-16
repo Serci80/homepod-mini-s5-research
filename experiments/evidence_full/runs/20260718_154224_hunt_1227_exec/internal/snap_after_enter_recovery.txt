@@ -1,0 +1,7 @@
+=== after_enter_recovery 2026-07-18T13:43:10Z ===
+## usb
+0x12B0	HomePod
+## irecovery
+ERROR: Unable to connect to device
+## mre
+ABSENT /Library/Apple/usr/appleinternal/lib/libMobileRestoreInternalExtensions.dylib

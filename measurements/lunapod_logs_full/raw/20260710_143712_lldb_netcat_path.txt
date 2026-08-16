@@ -1,0 +1,1609 @@
+(lldb) target create "/usr/libexec/remotectl"
+Current executable set to '/usr/libexec/remotectl' (arm64e).
+(lldb) disassemble -n ___lldb_unnamed_symbol594 -c 120
+remotectl`___lldb_unnamed_symbol594:
+remotectl[0x1000059b0] <+0>:   pacibsp 
+remotectl[0x1000059b4] <+4>:   stp    x20, x19, [sp, #-0x20]!
+remotectl[0x1000059b8] <+8>:   stp    x29, x30, [sp, #0x10]
+remotectl[0x1000059bc] <+12>:  add    x29, sp, #0x10
+remotectl[0x1000059c0] <+16>:  mov    x20, x1
+remotectl[0x1000059c4] <+20>:  bl     0x10001d18c               ; symbol stub for: objc_retain
+remotectl[0x1000059c8] <+24>:  mov    x19, x0
+remotectl[0x1000059cc] <+28>:  bl     0x10001d57c               ; symbol stub for: remote_device_get_state
+remotectl[0x1000059d0] <+32>:  cmp    w0, #0x2
+remotectl[0x1000059d4] <+36>:  b.ne   0x100005a10               ; <+96>
+remotectl[0x1000059d8] <+40>:  mov    x0, x19
+remotectl[0x1000059dc] <+44>:  mov    x1, x20
+remotectl[0x1000059e0] <+48>:  bl     0x10001d4cc               ; symbol stub for: remote_device_copy_service
+remotectl[0x1000059e4] <+52>:  mov    x20, x0
+remotectl[0x1000059e8] <+56>:  mov    x0, x19
+remotectl[0x1000059ec] <+60>:  bl     0x10001d17c               ; symbol stub for: objc_release
+remotectl[0x1000059f0] <+64>:  mov    x0, x20
+remotectl[0x1000059f4] <+68>:  ldp    x29, x30, [sp, #0x10]
+remotectl[0x1000059f8] <+72>:  ldp    x20, x19, [sp], #0x20
+remotectl[0x1000059fc] <+76>:  autibsp 
+remotectl[0x100005a00] <+80>:  eor    x16, x30, x30, lsl #1
+remotectl[0x100005a04] <+84>:  tbz    x16, #0x3e, 0x100005a0c   ; <+92>
+remotectl[0x100005a08] <+88>:  brk    #0xc471
+remotectl[0x100005a0c] <+92>:  b      0x10001d14c               ; symbol stub for: objc_autoreleaseReturnValue
+remotectl[0x100005a10] <+96>:  mov    x0, x19
+remotectl[0x100005a14] <+100>: bl     0x10001bab4               ; ___lldb_unnamed_symbol909
+
+remotectl`___lldb_unnamed_symbol595:
+remotectl[0x100005a18] <+0>:   pacibsp 
+remotectl[0x100005a1c] <+4>:   sub    sp, sp, #0x40
+remotectl[0x100005a20] <+8>:   stp    x22, x21, [sp, #0x10]
+remotectl[0x100005a24] <+12>:  stp    x20, x19, [sp, #0x20]
+remotectl[0x100005a28] <+16>:  stp    x29, x30, [sp, #0x30]
+remotectl[0x100005a2c] <+20>:  add    x29, sp, #0x30
+remotectl[0x100005a30] <+24>:  mov    x20, x1
+remotectl[0x100005a34] <+28>:  bl     0x10001d18c               ; symbol stub for: objc_retain
+remotectl[0x100005a38] <+32>:  mov    x19, x0
+remotectl[0x100005a3c] <+36>:  adrp   x8, 27
+remotectl[0x100005a40] <+40>:  add    x8, x8, #0x2f8            ; ""
+remotectl[0x100005a44] <+44>:  cmp    x20, #0x0
+remotectl[0x100005a48] <+48>:  csel   x20, x8, x20, eq
+remotectl[0x100005a4c] <+52>:  bl     0x10001d67c               ; symbol stub for: remote_service_get_version
+remotectl[0x100005a50] <+56>:  cbz    x0, 0x100005a64           ; <+76>
+remotectl[0x100005a54] <+60>:  stp    x20, x0, [sp]
+remotectl[0x100005a58] <+64>:  adrp   x0, 26
+remotectl[0x100005a5c] <+68>:  add    x0, x0, #0x723            ; "%sVersion: %lld\n"
+remotectl[0x100005a60] <+72>:  bl     0x10001d2dc               ; symbol stub for: printf
+remotectl[0x100005a64] <+76>:  mov    x0, x19
+remotectl[0x100005a68] <+80>:  bl     0x10001d64c               ; symbol stub for: remote_service_copy_properties
+remotectl[0x100005a6c] <+84>:  mov    x21, x0
+remotectl[0x100005a70] <+88>:  bl     0x10001db1c               ; symbol stub for: xpc_dictionary_get_count
+remotectl[0x100005a74] <+92>:  cbz    x0, 0x100005aac           ; <+148>
+remotectl[0x100005a78] <+96>:  str    x20, [sp]
+remotectl[0x100005a7c] <+100>: adrp   x0, 26
+remotectl[0x100005a80] <+104>: add    x0, x0, #0x734            ; "%sProperties: "
+remotectl[0x100005a84] <+108>: bl     0x10001d2dc               ; symbol stub for: printf
+remotectl[0x100005a88] <+112>: mov    x0, x21
+remotectl[0x100005a8c] <+116>: bl     0x10001dacc               ; symbol stub for: xpc_copy_clean_description
+remotectl[0x100005a90] <+120>: mov    x22, x0
+remotectl[0x100005a94] <+124>: mov    x1, x20
+remotectl[0x100005a98] <+128>: bl     0x100005adc               ; ___lldb_unnamed_symbol596
+remotectl[0x100005a9c] <+132>: mov    x0, x22
+remotectl[0x100005aa0] <+136>: bl     0x10001cf2c               ; symbol stub for: free
+remotectl[0x100005aa4] <+140>: mov    w0, #0xa                  ; =10 
+remotectl[0x100005aa8] <+144>: bl     0x10001d2fc               ; symbol stub for: putchar
+remotectl[0x100005aac] <+148>: mov    x0, x21
+remotectl[0x100005ab0] <+152>: bl     0x10001d17c               ; symbol stub for: objc_release
+remotectl[0x100005ab4] <+156>: mov    x0, x19
+remotectl[0x100005ab8] <+160>: ldp    x29, x30, [sp, #0x30]
+remotectl[0x100005abc] <+164>: ldp    x20, x19, [sp, #0x20]
+remotectl[0x100005ac0] <+168>: ldp    x22, x21, [sp, #0x10]
+remotectl[0x100005ac4] <+172>: add    sp, sp, #0x40
+remotectl[0x100005ac8] <+176>: autibsp 
+remotectl[0x100005acc] <+180>: eor    x16, x30, x30, lsl #1
+remotectl[0x100005ad0] <+184>: tbz    x16, #0x3e, 0x100005ad8   ; <+192>
+remotectl[0x100005ad4] <+188>: brk    #0xc471
+remotectl[0x100005ad8] <+192>: b      0x10001d17c               ; symbol stub for: objc_release
+
+remotectl`___lldb_unnamed_symbol596:
+remotectl[0x100005adc] <+0>:   ldrb   w8, [x0]
+remotectl[0x100005ae0] <+4>:   cbz    w8, 0x100005b44           ; <+104>
+remotectl[0x100005ae4] <+8>:   pacibsp 
+remotectl[0x100005ae8] <+12>:  stp    x22, x21, [sp, #-0x30]!
+remotectl[0x100005aec] <+16>:  stp    x20, x19, [sp, #0x10]
+remotectl[0x100005af0] <+20>:  stp    x29, x30, [sp, #0x20]
+remotectl[0x100005af4] <+24>:  add    x29, sp, #0x20
+remotectl[0x100005af8] <+28>:  mov    x19, x1
+remotectl[0x100005afc] <+32>:  add    x20, x0, #0x1
+remotectl[0x100005b00] <+36>:  adrp   x21, 31
+remotectl[0x100005b04] <+40>:  ldr    x21, [x21, #0xd30]
+remotectl[0x100005b08] <+44>:  and    w22, w8, #0xff
+remotectl[0x100005b0c] <+48>:  sxtb   w0, w8
+remotectl[0x100005b10] <+52>:  ldr    x1, [x21]
+remotectl[0x100005b14] <+56>:  bl     0x10001d2ec               ; symbol stub for: putc
+remotectl[0x100005b18] <+60>:  cmp    w22, #0xa
+remotectl[0x100005b1c] <+64>:  b.ne   0x100005b2c               ; <+80>
+remotectl[0x100005b20] <+68>:  ldr    x1, [x21]
+remotectl[0x100005b24] <+72>:  mov    x0, x19
+remotectl[0x100005b28] <+76>:  bl     0x10001cf1c               ; symbol stub for: fputs
+remotectl[0x100005b2c] <+80>:  ldrb   w8, [x20], #0x1
+remotectl[0x100005b30] <+84>:  cbnz   w8, 0x100005b08           ; <+44>
+remotectl[0x100005b34] <+88>:  ldp    x29, x30, [sp, #0x20]
+remotectl[0x100005b38] <+92>:  ldp    x20, x19, [sp, #0x10]
+remotectl[0x100005b3c] <+96>:  ldp    x22, x21, [sp], #0x30
+remotectl[0x100005b40] <+100>: autibsp 
+remotectl[0x100005b44] <+104>: ret    
+
+remotectl`___lldb_unnamed_symbol597:
+remotectl[0x100005b48] <+0>:   pacibsp 
+remotectl[0x100005b4c] <+4>:   sub    sp, sp, #0x30
+remotectl[0x100005b50] <+8>:   stp    x20, x19, [sp, #0x10]
+remotectl[0x100005b54] <+12>:  stp    x29, x30, [sp, #0x20]
+remotectl[0x100005b58] <+16>:  add    x29, sp, #0x20
+remotectl[0x100005b5c] <+20>:  mov    x20, x0
+remotectl[0x100005b60] <+24>:  mov    x0, x2
+remotectl[0x100005b64] <+28>:  bl     0x10001d18c               ; symbol stub for: objc_retain
+remotectl[0x100005b68] <+32>:  mov    x19, x0
+remotectl[0x100005b6c] <+36>:  bl     0x10001dc3c               ; symbol stub for: xpc_string_get_string_ptr
+remotectl[0x100005b70] <+40>:  str    x0, [sp]
+remotectl[0x100005b74] <+44>:  adrp   x0, 26
+remotectl[0x100005b78] <+48>:  add    x0, x0, #0x6b2            ; "\t\t%s\n"
+remotectl[0x100005b7c] <+52>:  bl     0x10001d2dc               ; symbol stub for: printf
+remotectl[0x100005b80] <+56>:  ldrb   w8, [x20, #0x28]
+remotectl[0x100005b84] <+60>:  cmp    w8, #0x1
+remotectl[0x100005b88] <+64>:  b.ne   0x100005bc4               ; <+124>
+remotectl[0x100005b8c] <+68>:  ldr    x20, [x20, #0x20]
+
+AppleSauce`___lldb_unnamed_symbol594:
+AppleSauce[0x1900cbf04] <+0>:   pacibsp 
+AppleSauce[0x1900cbf08] <+4>:   sub    sp, sp, #0x30
+AppleSauce[0x1900cbf0c] <+8>:   stp    x20, x19, [sp, #0x10]
+AppleSauce[0x1900cbf10] <+12>:  stp    x29, x30, [sp, #0x20]
+AppleSauce[0x1900cbf14] <+16>:  add    x29, sp, #0x20
+AppleSauce[0x1900cbf18] <+20>:  mov    x19, x0
+AppleSauce[0x1900cbf1c] <+24>:  adrp   x16, 391127
+AppleSauce[0x1900cbf20] <+28>:  add    x16, x16, #0x178
+AppleSauce[0x1900cbf24] <+32>:  add    x16, x16, #0x10
+AppleSauce[0x1900cbf28] <+36>:  mov    x17, x0
+AppleSauce[0x1900cbf2c] <+40>:  movk   x17, #0x5ec3, lsl #48
+AppleSauce[0x1900cbf30] <+44>:  pacda  x16, x17
+AppleSauce[0x1900cbf34] <+48>:  str    x16, [x0]
+AppleSauce[0x1900cbf38] <+52>:  ldr    w8, [x0, #0x20]
+AppleSauce[0x1900cbf3c] <+56>:  cmp    w8, #0x4
+AppleSauce[0x1900cbf40] <+60>:  b.eq   0x1900cbf60               ; <+92>
+AppleSauce[0x1900cbf44] <+64>:  cmp    w8, #0x3
+AppleSauce[0x1900cbf48] <+68>:  b.ne   0x1900cbf70               ; <+108>
+AppleSauce[0x1900cbf4c] <+72>:  ldrsb  w8, [x19, #0x3f]
+AppleSauce[0x1900cbf50] <+76>:  tbz    w8, #0x1f, 0x1900cbf70    ; <+108>
+AppleSauce[0x1900cbf54] <+80>:  ldr    x0, [x19, #0x28]
+AppleSauce[0x1900cbf58] <+84>:  bl     0x1900d29b8               ; symbol stub for: operator delete(void*)
+AppleSauce[0x1900cbf5c] <+88>:  b      0x1900cbf70               ; <+108>
+AppleSauce[0x1900cbf60] <+92>:  add    x8, x19, #0x28
+AppleSauce[0x1900cbf64] <+96>:  str    x8, [sp, #0x8]
+AppleSauce[0x1900cbf68] <+100>: add    x0, sp, #0x8
+AppleSauce[0x1900cbf6c] <+104>: bl     0x1900d0468               ; ___lldb_unnamed_symbol681
+AppleSauce[0x1900cbf70] <+108>: ldrsb  w8, [x19, #0x1f]
+AppleSauce[0x1900cbf74] <+112>: tbz    w8, #0x1f, 0x1900cbf80    ; <+124>
+AppleSauce[0x1900cbf78] <+116>: ldr    x0, [x19, #0x8]
+AppleSauce[0x1900cbf7c] <+120>: bl     0x1900d29b8               ; symbol stub for: operator delete(void*)
+AppleSauce[0x1900cbf80] <+124>: mov    x1, #0x1da                ; =474 
+AppleSauce[0x1900cbf84] <+128>: movk   x1, #0xf414, lsl #16
+AppleSauce[0x1900cbf88] <+132>: movk   x1, #0x3c40, lsl #32
+AppleSauce[0x1900cbf8c] <+136>: movk   x1, #0x10b, lsl #48
+AppleSauce[0x1900cbf90] <+140>: mov    x0, x19
+AppleSauce[0x1900cbf94] <+144>: bl     0x1900d29c8               ; symbol stub for: operator delete(void*, std::__type_descriptor_t)
+AppleSauce[0x1900cbf98] <+148>: ldp    x29, x30, [sp, #0x20]
+AppleSauce[0x1900cbf9c] <+152>: ldp    x20, x19, [sp, #0x10]
+AppleSauce[0x1900cbfa0] <+156>: add    sp, sp, #0x30
+AppleSauce[0x1900cbfa4] <+160>: retab  
+
+AppleSauce`___lldb_unnamed_symbol595:
+AppleSauce[0x1900cbfa8] <+0>:   pacibsp 
+AppleSauce[0x1900cbfac] <+4>:   sub    sp, sp, #0x70
+AppleSauce[0x1900cbfb0] <+8>:   stp    x26, x25, [sp, #0x20]
+AppleSauce[0x1900cbfb4] <+12>:  stp    x24, x23, [sp, #0x30]
+AppleSauce[0x1900cbfb8] <+16>:  stp    x22, x21, [sp, #0x40]
+AppleSauce[0x1900cbfbc] <+20>:  stp    x20, x19, [sp, #0x50]
+AppleSauce[0x1900cbfc0] <+24>:  stp    x29, x30, [sp, #0x60]
+AppleSauce[0x1900cbfc4] <+28>:  add    x29, sp, #0x60
+AppleSauce[0x1900cbfc8] <+32>:  mov    x19, x8
+AppleSauce[0x1900cbfcc] <+36>:  stp    xzr, xzr, [x8]
+AppleSauce[0x1900cbfd0] <+40>:  str    xzr, [x8, #0x10]
+AppleSauce[0x1900cbfd4] <+44>:  ldp    x24, x8, [x1]
+AppleSauce[0x1900cbfd8] <+48>:  subs   x8, x8, x24
+AppleSauce[0x1900cbfdc] <+52>:  b.eq   0x1900cc0a8               ; <+256>
+AppleSauce[0x1900cbfe0] <+56>:  mov    x20, x0
+AppleSauce[0x1900cbfe4] <+60>:  mov    x25, #0x0                 ; =0 
+AppleSauce[0x1900cbfe8] <+64>:  asr    x8, x8, #4
+AppleSauce[0x1900cbfec] <+68>:  cmp    x8, #0x1
+AppleSauce[0x1900cbff0] <+72>:  csinc  x26, x8, xzr, hi
+AppleSauce[0x1900cbff4] <+76>:  adrp   x21, 391126
+AppleSauce[0x1900cbff8] <+80>:  add    x21, x21, #0x938
+AppleSauce[0x1900cbffc] <+84>:  adrp   x22, 391127
+AppleSauce[0x1900cc000] <+88>:  add    x22, x22, #0x4d0
+AppleSauce[0x1900cc004] <+92>:  ldr    x0, [x24]
+AppleSauce[0x1900cc008] <+96>:  cbz    x0, 0x1900cc048           ; <+160>
+AppleSauce[0x1900cc00c] <+100>: ldr    x16, [x0]
+AppleSauce[0x1900cc010] <+104>: mov    x17, x0
+AppleSauce[0x1900cc014] <+108>: movk   x17, #0x5ec3, lsl #48
+AppleSauce[0x1900cc018] <+112>: autda  x16, x17
+AppleSauce[0x1900cc01c] <+116>: mov    x17, x16
+AppleSauce[0x1900cc020] <+120>: xpacd  x17
+AppleSauce[0x1900cc024] <+124>: cmp    x16, x17
+AppleSauce[0x1900cc028] <+128>: b.eq   0x1900cc030               ; <+136>
+AppleSauce[0x1900cc02c] <+132>: brk    #0xc472
+AppleSauce[0x1900cc030] <+136>: ldrb   wzr, [x16]
+AppleSauce[0x1900cc034] <+140>: mov    x1, x21
+AppleSauce[0x1900cc038] <+144>: mov    x2, x22
+AppleSauce[0x1900cc03c] <+148>: mov    x3, #0x0                  ; =0 
+AppleSauce[0x1900cc040] <+152>: bl     0x1900d2a88               ; symbol stub for: __dynamic_cast
+AppleSauce[0x1900cc044] <+156>: cbnz   x0, 0x1900cc05c           ; <+180>
+AppleSauce[0x1900cc048] <+160>: add    x25, x25, #0x1
+AppleSauce[0x1900cc04c] <+164>: add    x24, x24, #0x10
+AppleSauce[0x1900cc050] <+168>: cmp    x26, x25
+AppleSauce[0x1900cc054] <+172>: b.ne   0x1900cc004               ; <+92>
+AppleSauce[0x1900cc058] <+176>: b      0x1900cc0a8               ; <+256>
+AppleSauce[0x1900cc05c] <+180>: mov    x23, x0
+AppleSauce[0x1900cc060] <+184>: str    x25, [x19]
+AppleSauce[0x1900cc064] <+188>: ldr    x16, [x20]
+AppleSauce[0x1900cc068] <+192>: mov    x17, x20
+AppleSauce[0x1900cc06c] <+196>: movk   x17, #0x5ec3, lsl #48
+AppleSauce[0x1900cc070] <+200>: autda  x16, x17
+AppleSauce[0x1900cc074] <+204>: ldr    x8, [x16, #0x18]!
+AppleSauce[0x1900cc078] <+208>: mov    x9, x16
+AppleSauce[0x1900cc07c] <+212>: mov    x0, x20
+AppleSauce[0x1900cc080] <+216>: mov    x17, x9
+AppleSauce[0x1900cc084] <+220>: movk   x17, #0xc8c7, lsl #48
+AppleSauce[0x1900cc088] <+224>: blraa  x8, x17
+AppleSauce[0x1900cc08c] <+228>: mov    x1, x0
+AppleSauce[0x1900cc090] <+232>: mov    x8, sp
+AppleSauce[0x1900cc094] <+236>: add    x0, sp, #0x1f
+AppleSauce[0x1900cc098] <+240>: add    x2, x23, #0x20
+AppleSauce[0x1900cc09c] <+244>: bl     0x1900cc0c4               ; ___lldb_unnamed_symbol596
+AppleSauce[0x1900cc0a0] <+248>: ldr    q0, [sp]
+AppleSauce[0x1900cc0a4] <+252>: stur   q0, [x19, #0x8]
+AppleSauce[0x1900cc0a8] <+256>: ldp    x29, x30, [sp, #0x60]
+AppleSauce[0x1900cc0ac] <+260>: ldp    x20, x19, [sp, #0x50]
+AppleSauce[0x1900cc0b0] <+264>: ldp    x22, x21, [sp, #0x40]
+AppleSauce[0x1900cc0b4] <+268>: ldp    x24, x23, [sp, #0x30]
+AppleSauce[0x1900cc0b8] <+272>: ldp    x26, x25, [sp, #0x20]
+AppleSauce[0x1900cc0bc] <+276>: add    sp, sp, #0x70
+AppleSauce[0x1900cc0c0] <+280>: retab  
+
+AppleSauce`___lldb_unnamed_symbol596:
+AppleSauce[0x1900cc0c4] <+0>:   pacibsp 
+AppleSauce[0x1900cc0c8] <+4>:   stp    x22, x21, [sp, #-0x30]!
+AppleSauce[0x1900cc0cc] <+8>:   stp    x20, x19, [sp, #0x10]
+AppleSauce[0x1900cc0d0] <+12>:  stp    x29, x30, [sp, #0x20]
+AppleSauce[0x1900cc0d4] <+16>:  add    x29, sp, #0x20
+AppleSauce[0x1900cc0d8] <+20>:  mov    x21, x2
+AppleSauce[0x1900cc0dc] <+24>:  mov    x22, x1
+AppleSauce[0x1900cc0e0] <+28>:  mov    x19, x8
+
+LDAP`___lldb_unnamed_symbol594:
+LDAP[0x19c1986cc] <+0>:   pacibsp 
+LDAP[0x19c1986d0] <+4>:   stp    x20, x19, [sp, #-0x20]!
+LDAP[0x19c1986d4] <+8>:   stp    x29, x30, [sp, #0x10]
+LDAP[0x19c1986d8] <+12>:  add    x29, sp, #0x10
+LDAP[0x19c1986dc] <+16>:  cbz    x0, 0x19c198704           ; <+56>
+LDAP[0x19c1986e0] <+20>:  mov    x19, x0
+LDAP[0x19c1986e4] <+24>:  ldr    x0, [x0, #0x18]
+LDAP[0x19c1986e8] <+28>:  cbz    x0, 0x19c198708           ; <+60>
+LDAP[0x19c1986ec] <+32>:  bl     0x19c196c9c               ; ber_memfree
+LDAP[0x19c1986f0] <+36>:  str    xzr, [x19, #0x18]
+LDAP[0x19c1986f4] <+40>:  mov    w0, #0x0                  ; =0 
+LDAP[0x19c1986f8] <+44>:  ldp    x29, x30, [sp, #0x10]
+LDAP[0x19c1986fc] <+48>:  ldp    x20, x19, [sp], #0x20
+LDAP[0x19c198700] <+52>:  retab  
+LDAP[0x19c198704] <+56>:  bl     0x19c1c0d54               ; ___lldb_unnamed_symbol1019
+LDAP[0x19c198708] <+60>:  bl     0x19c1c0d28               ; ___lldb_unnamed_symbol1018
+
+LDAP`___lldb_unnamed_symbol595:
+LDAP[0x19c19870c] <+0>:   ldr    x0, [x0, #0x20]
+LDAP[0x19c198710] <+4>:   cbz    x0, 0x19c198720           ; <+20>
+LDAP[0x19c198714] <+8>:   ldr    x8, [x0, #0x10]
+LDAP[0x19c198718] <+12>:  ldr    x3, [x8, #0x10]
+LDAP[0x19c19871c] <+16>:  braaz  x3
+LDAP[0x19c198720] <+20>:  ret    
+
+LDAP`___lldb_unnamed_symbol596:
+LDAP[0x19c198724] <+0>:   pacibsp 
+LDAP[0x19c198728] <+4>:   sub    sp, sp, #0xf0
+LDAP[0x19c19872c] <+8>:   stp    x26, x25, [sp, #0xa0]
+LDAP[0x19c198730] <+12>:  stp    x24, x23, [sp, #0xb0]
+LDAP[0x19c198734] <+16>:  stp    x22, x21, [sp, #0xc0]
+LDAP[0x19c198738] <+20>:  stp    x20, x19, [sp, #0xd0]
+LDAP[0x19c19873c] <+24>:  stp    x29, x30, [sp, #0xe0]
+LDAP[0x19c198740] <+28>:  add    x29, sp, #0xe0
+LDAP[0x19c198744] <+32>:  mov    x21, x2
+LDAP[0x19c198748] <+36>:  mov    x22, x1
+LDAP[0x19c19874c] <+40>:  mov    x23, x0
+LDAP[0x19c198750] <+44>:  adrp   x8, 304687
+LDAP[0x19c198754] <+48>:  ldr    x8, [x8, #0xa58]
+LDAP[0x19c198758] <+52>:  ldr    x8, [x8]
+LDAP[0x19c19875c] <+56>:  stur   x8, [x29, #-0x48]
+LDAP[0x19c198760] <+60>:  ldr    x0, [x0, #0x20]
+LDAP[0x19c198764] <+64>:  ldr    x8, [x0, #0x10]
+LDAP[0x19c198768] <+68>:  ldr    x8, [x8, #0x18]
+LDAP[0x19c19876c] <+72>:  blraaz x8
+LDAP[0x19c198770] <+76>:  mov    x19, x0
+LDAP[0x19c198774] <+80>:  ldr    x8, [x23, #0x8]
+LDAP[0x19c198778] <+84>:  ldrb   w8, [x8, #0x4]
+LDAP[0x19c19877c] <+88>:  tbz    w8, #0x1, 0x19c198818     ; <+244>
+LDAP[0x19c198780] <+92>:  bl     0x19c1c4f74               ; symbol stub for: __error
+LDAP[0x19c198784] <+96>:  ldr    w20, [x0]
+LDAP[0x19c198788] <+100>: ldr    x8, [x23, #0x8]
+LDAP[0x19c19878c] <+104>: ldr    w24, [x8, #0x4]
+LDAP[0x19c198790] <+108>: ldr    x25, [x23, #0x18]
+LDAP[0x19c198794] <+112>: tbnz   x19, #0x3f, 0x19c1987d0   ; <+172>
+LDAP[0x19c198798] <+116>: stp    x21, x19, [sp, #0x8]
+LDAP[0x19c19879c] <+120>: str    x25, [sp]
+LDAP[0x19c1987a0] <+124>: adrp   x2, 45
+LDAP[0x19c1987a4] <+128>: add    x2, x2, #0xe3a            ; "%sread: want=%ld, got=%ld\n"
+LDAP[0x19c1987a8] <+132>: mov    w0, #0x2                  ; =2 
+LDAP[0x19c1987ac] <+136>: mov    x1, x24
+LDAP[0x19c1987b0] <+140>: bl     0x19c193b94               ; ___lldb_unnamed_symbol534
+LDAP[0x19c1987b4] <+144>: ldr    x8, [x23, #0x8]
+LDAP[0x19c1987b8] <+148>: ldr    w1, [x8, #0x4]
+LDAP[0x19c1987bc] <+152>: mov    w0, #0x2                  ; =2 
+LDAP[0x19c1987c0] <+156>: mov    x2, x22
+LDAP[0x19c1987c4] <+160>: mov    x3, x19
+LDAP[0x19c1987c8] <+164>: bl     0x19c193c2c               ; ___lldb_unnamed_symbol535
+LDAP[0x19c1987cc] <+168>: b      0x19c198810               ; <+236>
+LDAP[0x19c1987d0] <+172>: add    x22, sp, #0x18
+LDAP[0x19c1987d4] <+176>: add    x1, sp, #0x18
+LDAP[0x19c1987d8] <+180>: mov    x0, x20
+LDAP[0x19c1987dc] <+184>: mov    w2, #0x80                 ; =128 
+LDAP[0x19c1987e0] <+188>: bl     0x19c1c55b4               ; symbol stub for: strerror_r
+LDAP[0x19c1987e4] <+192>: adrp   x8, 45
+LDAP[0x19c1987e8] <+196>: add    x8, x8, #0xe2c            ; "Unknown error"
+LDAP[0x19c1987ec] <+200>: cmp    w0, #0x0
+LDAP[0x19c1987f0] <+204>: csel   x8, x22, x8, eq
+LDAP[0x19c1987f4] <+208>: stp    x21, x8, [sp, #0x8]
+LDAP[0x19c1987f8] <+212>: str    x25, [sp]
+LDAP[0x19c1987fc] <+216>: adrp   x2, 45
+LDAP[0x19c198800] <+220>: add    x2, x2, #0xe11            ; "%sread: want=%ld error=%s\n"
+LDAP[0x19c198804] <+224>: mov    w0, #0x2                  ; =2 
+LDAP[0x19c198808] <+228>: mov    x1, x24
+LDAP[0x19c19880c] <+232>: bl     0x19c193b94               ; ___lldb_unnamed_symbol534
+LDAP[0x19c198810] <+236>: bl     0x19c1c4f74               ; symbol stub for: __error
+LDAP[0x19c198814] <+240>: str    w20, [x0]
+LDAP[0x19c198818] <+244>: ldur   x8, [x29, #-0x48]
+LDAP[0x19c19881c] <+248>: adrp   x9, 304687
+LDAP[0x19c198820] <+252>: ldr    x9, [x9, #0xa58]
+LDAP[0x19c198824] <+256>: ldr    x9, [x9]
+LDAP[0x19c198828] <+260>: cmp    x9, x8
+LDAP[0x19c19882c] <+264>: b.ne   0x19c198850               ; <+300>
+LDAP[0x19c198830] <+268>: mov    x0, x19
+LDAP[0x19c198834] <+272>: ldp    x29, x30, [sp, #0xe0]
+LDAP[0x19c198838] <+276>: ldp    x20, x19, [sp, #0xd0]
+LDAP[0x19c19883c] <+280>: ldp    x22, x21, [sp, #0xc0]
+LDAP[0x19c198840] <+284>: ldp    x24, x23, [sp, #0xb0]
+LDAP[0x19c198844] <+288>: ldp    x26, x25, [sp, #0xa0]
+LDAP[0x19c198848] <+292>: add    sp, sp, #0xf0
+LDAP[0x19c19884c] <+296>: retab  
+LDAP[0x19c198850] <+300>: bl     0x19c1c4fb4               ; symbol stub for: __stack_chk_fail
+
+LDAP`___lldb_unnamed_symbol597:
+LDAP[0x19c198854] <+0>:   pacibsp 
+LDAP[0x19c198858] <+4>:   sub    sp, sp, #0xf0
+LDAP[0x19c19885c] <+8>:   stp    x26, x25, [sp, #0xa0]
+LDAP[0x19c198860] <+12>:  stp    x24, x23, [sp, #0xb0]
+LDAP[0x19c198864] <+16>:  stp    x22, x21, [sp, #0xc0]
+LDAP[0x19c198868] <+20>:  stp    x20, x19, [sp, #0xd0]
+LDAP[0x19c19886c] <+24>:  stp    x29, x30, [sp, #0xe0]
+LDAP[0x19c198870] <+28>:  add    x29, sp, #0xe0
+LDAP[0x19c198874] <+32>:  mov    x21, x2
+LDAP[0x19c198878] <+36>:  mov    x22, x1
+LDAP[0x19c19887c] <+40>:  mov    x23, x0
+LDAP[0x19c198880] <+44>:  adrp   x8, 304687
+LDAP[0x19c198884] <+48>:  ldr    x8, [x8, #0xa58]
+LDAP[0x19c198888] <+52>:  ldr    x8, [x8]
+LDAP[0x19c19888c] <+56>:  stur   x8, [x29, #-0x48]
+LDAP[0x19c198890] <+60>:  ldr    x0, [x0, #0x20]
+LDAP[0x19c198894] <+64>:  ldr    x8, [x0, #0x10]
+LDAP[0x19c198898] <+68>:  ldr    x8, [x8, #0x20]
+LDAP[0x19c19889c] <+72>:  blraaz x8
+LDAP[0x19c1988a0] <+76>:  mov    x19, x0
+LDAP[0x19c1988a4] <+80>:  ldr    x8, [x23, #0x8]
+LDAP[0x19c1988a8] <+84>:  ldrb   w8, [x8, #0x4]
+
+libvDSP.dylib`___lldb_unnamed_symbol594:
+libvDSP.dylib[0x18ed40540] <+0>:   pacibsp 
+libvDSP.dylib[0x18ed40544] <+4>:   sub    x9, sp, #0x0
+libvDSP.dylib[0x18ed40548] <+8>:   sub    sp, sp, #0x10
+libvDSP.dylib[0x18ed4054c] <+12>:  stp    x29, x30, [x9, #-0x10]!
+libvDSP.dylib[0x18ed40550] <+16>:  mov    x29, x9
+libvDSP.dylib[0x18ed40554] <+20>:  ld1.4s { v5 }, [x2]
+libvDSP.dylib[0x18ed40558] <+24>:  ld1.4s { v6 }, [x3]
+libvDSP.dylib[0x18ed4055c] <+28>:  ld1.4s { v0, v1, v2, v3 }, [x1], #64
+libvDSP.dylib[0x18ed40560] <+32>:  ld1.4s { v4 }, [x1]
+libvDSP.dylib[0x18ed40564] <+36>:  ldp    x7, x8, [x0]
+libvDSP.dylib[0x18ed40568] <+40>:  ldp    x9, x10, [x0, #0x10]
+libvDSP.dylib[0x18ed4056c] <+44>:  ldp    x11, x12, [x4]
+libvDSP.dylib[0x18ed40570] <+48>:  ldp    x13, x14, [x4, #0x10]
+libvDSP.dylib[0x18ed40574] <+52>:  subs   x15, x5, #0x4
+libvDSP.dylib[0x18ed40578] <+56>:  b.lt   0x18ed40710               ; <+464>
+libvDSP.dylib[0x18ed4057c] <+60>:  ld1.4s { v7 }, [x7], #16
+libvDSP.dylib[0x18ed40580] <+64>:  ld1.4s { v16 }, [x8], #16
+libvDSP.dylib[0x18ed40584] <+68>:  ld1.4s { v17 }, [x9], #16
+libvDSP.dylib[0x18ed40588] <+72>:  ld1.4s { v18 }, [x10], #16
+libvDSP.dylib[0x18ed4058c] <+76>:  zip1.4s v23, v7, v16
+libvDSP.dylib[0x18ed40590] <+80>:  zip1.4s v24, v17, v18
+libvDSP.dylib[0x18ed40594] <+84>:  zip2.4s v25, v7, v16
+libvDSP.dylib[0x18ed40598] <+88>:  zip2.4s v26, v17, v18
+libvDSP.dylib[0x18ed4059c] <+92>:  zip1.2d v7, v23, v24
+libvDSP.dylib[0x18ed405a0] <+96>:  zip1.2d v17, v25, v26
+libvDSP.dylib[0x18ed405a4] <+100>: zip2.2d v16, v23, v24
+libvDSP.dylib[0x18ed405a8] <+104>: zip2.2d v18, v25, v26
+libvDSP.dylib[0x18ed405ac] <+108>: mov.16b v19, v5
+libvDSP.dylib[0x18ed405b0] <+112>: fmla.4s v19, v7, v0
+libvDSP.dylib[0x18ed405b4] <+116>: fmla.4s v6, v7, v1
+libvDSP.dylib[0x18ed405b8] <+120>: fmls.4s v6, v3, v19
+libvDSP.dylib[0x18ed405bc] <+124>: fmul.4s v5, v7, v2
+libvDSP.dylib[0x18ed405c0] <+128>: fmls.4s v5, v19, v4
+libvDSP.dylib[0x18ed405c4] <+132>: mov.16b v20, v6
+libvDSP.dylib[0x18ed405c8] <+136>: fmla.4s v20, v16, v0
+libvDSP.dylib[0x18ed405cc] <+140>: fmla.4s v5, v16, v1
+libvDSP.dylib[0x18ed405d0] <+144>: fmls.4s v5, v3, v20
+libvDSP.dylib[0x18ed405d4] <+148>: fmul.4s v6, v16, v2
+libvDSP.dylib[0x18ed405d8] <+152>: fmls.4s v6, v20, v4
+libvDSP.dylib[0x18ed405dc] <+156>: subs   x5, x5, #0x8
+libvDSP.dylib[0x18ed405e0] <+160>: b.lt   0x18ed406ac               ; <+364>
+libvDSP.dylib[0x18ed405e4] <+164>: mov.16b v21, v5
+libvDSP.dylib[0x18ed405e8] <+168>: fmla.4s v21, v17, v0
+libvDSP.dylib[0x18ed405ec] <+172>: fmla.4s v6, v17, v1
+libvDSP.dylib[0x18ed405f0] <+176>: fmls.4s v6, v3, v21
+libvDSP.dylib[0x18ed405f4] <+180>: fmul.4s v5, v17, v2
+libvDSP.dylib[0x18ed405f8] <+184>: fmls.4s v5, v21, v4
+libvDSP.dylib[0x18ed405fc] <+188>: uzp1.2d v28, v19, v20
+libvDSP.dylib[0x18ed40600] <+192>: uzp2.2d v30, v19, v20
+libvDSP.dylib[0x18ed40604] <+196>: ld1.4s { v7 }, [x7], #16
+libvDSP.dylib[0x18ed40608] <+200>: ld1.4s { v16 }, [x8], #16
+libvDSP.dylib[0x18ed4060c] <+204>: mov.16b v22, v6
+libvDSP.dylib[0x18ed40610] <+208>: fmla.4s v22, v18, v0
+libvDSP.dylib[0x18ed40614] <+212>: fmla.4s v5, v18, v1
+libvDSP.dylib[0x18ed40618] <+216>: fmls.4s v5, v3, v22
+libvDSP.dylib[0x18ed4061c] <+220>: fmul.4s v6, v18, v2
+libvDSP.dylib[0x18ed40620] <+224>: fmls.4s v6, v22, v4
+libvDSP.dylib[0x18ed40624] <+228>: ld1.4s { v17 }, [x9], #16
+libvDSP.dylib[0x18ed40628] <+232>: uzp1.2d v29, v21, v22
+libvDSP.dylib[0x18ed4062c] <+236>: uzp2.2d v31, v21, v22
+libvDSP.dylib[0x18ed40630] <+240>: ld1.4s { v18 }, [x10], #16
+libvDSP.dylib[0x18ed40634] <+244>: uzp1.4s v19, v28, v29
+libvDSP.dylib[0x18ed40638] <+248>: uzp2.4s v20, v28, v29
+libvDSP.dylib[0x18ed4063c] <+252>: zip1.4s v23, v7, v16
+libvDSP.dylib[0x18ed40640] <+256>: zip2.4s v25, v7, v16
+libvDSP.dylib[0x18ed40644] <+260>: st1.4s { v19 }, [x11], #16
+libvDSP.dylib[0x18ed40648] <+264>: st1.4s { v20 }, [x12], #16
+libvDSP.dylib[0x18ed4064c] <+268>: uzp1.4s v21, v30, v31
+libvDSP.dylib[0x18ed40650] <+272>: uzp2.4s v22, v30, v31
+libvDSP.dylib[0x18ed40654] <+276>: zip1.4s v24, v17, v18
+libvDSP.dylib[0x18ed40658] <+280>: zip2.4s v26, v17, v18
+libvDSP.dylib[0x18ed4065c] <+284>: st1.4s { v21 }, [x13], #16
+libvDSP.dylib[0x18ed40660] <+288>: st1.4s { v22 }, [x14], #16
+libvDSP.dylib[0x18ed40664] <+292>: zip1.2d v7, v23, v24
+libvDSP.dylib[0x18ed40668] <+296>: zip2.2d v16, v23, v24
+libvDSP.dylib[0x18ed4066c] <+300>: mov.16b v19, v5
+libvDSP.dylib[0x18ed40670] <+304>: fmla.4s v19, v7, v0
+libvDSP.dylib[0x18ed40674] <+308>: fmla.4s v6, v7, v1
+libvDSP.dylib[0x18ed40678] <+312>: fmls.4s v6, v3, v19
+libvDSP.dylib[0x18ed4067c] <+316>: fmul.4s v5, v7, v2
+libvDSP.dylib[0x18ed40680] <+320>: fmls.4s v5, v19, v4
+libvDSP.dylib[0x18ed40684] <+324>: zip1.2d v17, v25, v26
+libvDSP.dylib[0x18ed40688] <+328>: zip2.2d v18, v25, v26
+libvDSP.dylib[0x18ed4068c] <+332>: subs   x5, x5, #0x4
+libvDSP.dylib[0x18ed40690] <+336>: mov.16b v20, v6
+libvDSP.dylib[0x18ed40694] <+340>: fmla.4s v20, v16, v0
+libvDSP.dylib[0x18ed40698] <+344>: fmla.4s v5, v16, v1
+libvDSP.dylib[0x18ed4069c] <+348>: fmls.4s v5, v3, v20
+libvDSP.dylib[0x18ed406a0] <+352>: fmul.4s v6, v16, v2
+libvDSP.dylib[0x18ed406a4] <+356>: fmls.4s v6, v20, v4
+libvDSP.dylib[0x18ed406a8] <+360>: b.ge   0x18ed405e4               ; <+164>
+libvDSP.dylib[0x18ed406ac] <+364>: mov.16b v21, v5
+libvDSP.dylib[0x18ed406b0] <+368>: fmla.4s v21, v17, v0
+libvDSP.dylib[0x18ed406b4] <+372>: fmla.4s v6, v17, v1
+libvDSP.dylib[0x18ed406b8] <+376>: fmls.4s v6, v3, v21
+libvDSP.dylib[0x18ed406bc] <+380>: fmul.4s v5, v17, v2
+libvDSP.dylib[0x18ed406c0] <+384>: fmls.4s v5, v21, v4
+libvDSP.dylib[0x18ed406c4] <+388>: mov.16b v22, v6
+libvDSP.dylib[0x18ed406c8] <+392>: fmla.4s v22, v18, v0
+libvDSP.dylib[0x18ed406cc] <+396>: fmla.4s v5, v18, v1
+libvDSP.dylib[0x18ed406d0] <+400>: fmls.4s v5, v3, v22
+libvDSP.dylib[0x18ed406d4] <+404>: fmul.4s v6, v18, v2
+libvDSP.dylib[0x18ed406d8] <+408>: fmls.4s v6, v22, v4
+libvDSP.dylib[0x18ed406dc] <+412>: trn1.2d v23, v19, v21
+libvDSP.dylib[0x18ed406e0] <+416>: trn1.2d v24, v20, v22
+libvDSP.dylib[0x18ed406e4] <+420>: trn2.2d v25, v19, v21
+libvDSP.dylib[0x18ed406e8] <+424>: trn2.2d v26, v20, v22
+libvDSP.dylib[0x18ed406ec] <+428>: trn1.4s v19, v23, v24
+libvDSP.dylib[0x18ed406f0] <+432>: trn1.4s v21, v25, v26
+libvDSP.dylib[0x18ed406f4] <+436>: trn2.4s v20, v23, v24
+libvDSP.dylib[0x18ed406f8] <+440>: trn2.4s v22, v25, v26
+libvDSP.dylib[0x18ed406fc] <+444>: st1.4s { v19 }, [x11], #16
+libvDSP.dylib[0x18ed40700] <+448>: st1.4s { v20 }, [x12], #16
+libvDSP.dylib[0x18ed40704] <+452>: st1.4s { v21 }, [x13], #16
+libvDSP.dylib[0x18ed40708] <+456>: st1.4s { v22 }, [x14], #16
+libvDSP.dylib[0x18ed4070c] <+460>: add    x5, x5, #0x4
+libvDSP.dylib[0x18ed40710] <+464>: subs   x5, x5, #0x1
+libvDSP.dylib[0x18ed40714] <+468>: b.lt   0x18ed4075c               ; <+540>
+libvDSP.dylib[0x18ed40718] <+472>: ld1.s  { v7 }[0], [x7], #4
+libvDSP.dylib[0x18ed4071c] <+476>: ld1.s  { v7 }[1], [x8], #4
+
+AudioAnalytics`___lldb_unnamed_symbol594:
+AudioAnalytics[0x233102a54] <+0>:   pacibsp 
+AudioAnalytics[0x233102a58] <+4>:   stp    x29, x30, [sp, #-0x10]!
+AudioAnalytics[0x233102a5c] <+8>:   mov    x29, sp
+AudioAnalytics[0x233102a60] <+12>:  ldr    x0, [x20, #0x10]
+AudioAnalytics[0x233102a64] <+16>:  bl     0x2331268b0               ; symbol stub for: _Block_release
+AudioAnalytics[0x233102a68] <+20>:  mov    x0, x20
+AudioAnalytics[0x233102a6c] <+24>:  mov    w1, #0x18                 ; =24 
+AudioAnalytics[0x233102a70] <+28>:  mov    w2, #0x7                  ; =7 
+AudioAnalytics[0x233102a74] <+32>:  ldp    x29, x30, [sp], #0x10
+AudioAnalytics[0x233102a78] <+36>:  autibsp 
+AudioAnalytics[0x233102a7c] <+40>:  eor    x16, x30, x30, lsl #1
+AudioAnalytics[0x233102a80] <+44>:  tbz    x16, #0x3e, 0x233102a88   ; <+52>
+AudioAnalytics[0x233102a84] <+48>:  brk    #0xc471
+AudioAnalytics[0x233102a88] <+52>:  b      0x233126c00               ; symbol stub for: swift_deallocObject
+
+AudioAnalytics`___lldb_unnamed_symbol595:
+AudioAnalytics[0x233102a8c] <+0>:   pacibsp 
+AudioAnalytics[0x233102a90] <+4>:   stp    x29, x30, [sp, #-0x10]!
+AudioAnalytics[0x233102a94] <+8>:   mov    x29, sp
+AudioAnalytics[0x233102a98] <+12>:  ldr    x0, [x20, #0x10]
+AudioAnalytics[0x233102a9c] <+16>:  bl     0x233126a50               ; symbol stub for: objc_release
+AudioAnalytics[0x233102aa0] <+20>:  mov    x0, x20
+AudioAnalytics[0x233102aa4] <+24>:  mov    w1, #0x20                 ; =32 
+AudioAnalytics[0x233102aa8] <+28>:  mov    w2, #0x7                  ; =7 
+AudioAnalytics[0x233102aac] <+32>:  ldp    x29, x30, [sp], #0x10
+AudioAnalytics[0x233102ab0] <+36>:  autibsp 
+AudioAnalytics[0x233102ab4] <+40>:  eor    x16, x30, x30, lsl #1
+AudioAnalytics[0x233102ab8] <+44>:  tbz    x16, #0x3e, 0x233102ac0   ; <+52>
+AudioAnalytics[0x233102abc] <+48>:  brk    #0xc471
+AudioAnalytics[0x233102ac0] <+52>:  b      0x233126c00               ; symbol stub for: swift_deallocObject
+
+AudioAnalytics`___lldb_unnamed_symbol596:
+AudioAnalytics[0x233102ac4] <+0>:   mov    x0, x20
+AudioAnalytics[0x233102ac8] <+4>:   mov    w1, #0x20                 ; =32 
+AudioAnalytics[0x233102acc] <+8>:   mov    w2, #0x7                  ; =7 
+AudioAnalytics[0x233102ad0] <+12>:  b      0x233126c00               ; symbol stub for: swift_deallocObject
+
+AudioAnalytics`___lldb_unnamed_symbol597:
+AudioAnalytics[0x233102ad4] <+0>:   mov    w0, #0x26                 ; =38 
+AudioAnalytics[0x233102ad8] <+4>:   b      0x233106458               ; objectdestroy.5Tm
+
+AudioAnalytics`___lldb_unnamed_symbol598:
+AudioAnalytics[0x233102adc] <+0>:   b      0x2331028d8               ; ___lldb_unnamed_symbol586
+
+AudioAnalytics`___lldb_unnamed_symbol599:
+AudioAnalytics[0x233102ae0] <+0>:   b      0x233102a8c               ; ___lldb_unnamed_symbol595
+
+AudioAnalytics`___lldb_unnamed_symbol600:
+AudioAnalytics[0x233102ae4] <+0>:   b      0x233102a8c               ; ___lldb_unnamed_symbol595
+
+AudioAnalytics`___lldb_unnamed_symbol601:
+AudioAnalytics[0x233102ae8] <+0>:   b      0x233102a8c               ; ___lldb_unnamed_symbol595
+
+AudioAnalytics`___lldb_unnamed_symbol602:
+AudioAnalytics[0x233102aec] <+0>:   b      0x2331028d8               ; ___lldb_unnamed_symbol586
+
+AudioAnalytics`___lldb_unnamed_symbol603:
+AudioAnalytics[0x233102af0] <+0>:   b      0x233102a8c               ; ___lldb_unnamed_symbol595
+
+AudioAnalytics`___lldb_unnamed_symbol604:
+AudioAnalytics[0x233102af4] <+0>:   b      0x233102ac4               ; ___lldb_unnamed_symbol596
+
+AudioAnalytics`___lldb_unnamed_symbol605:
+AudioAnalytics[0x233102af8] <+0>:   b      0x233102ac4               ; ___lldb_unnamed_symbol596
+
+AudioAnalytics`___lldb_unnamed_symbol606:
+AudioAnalytics[0x233102afc] <+0>:   b      0x233102ac4               ; ___lldb_unnamed_symbol596
+
+AudioAnalytics`___lldb_unnamed_symbol607:
+AudioAnalytics[0x233102b00] <+0>:   b      0x233102ac4               ; ___lldb_unnamed_symbol596
+
+AudioAnalytics`___lldb_unnamed_symbol608:
+AudioAnalytics[0x233102b04] <+0>:   b      0x233102ac4               ; ___lldb_unnamed_symbol596
+
+AudioAnalytics`___lldb_unnamed_symbol609:
+AudioAnalytics[0x233102b08] <+0>:   b      0x233102ac4               ; ___lldb_unnamed_symbol596
+
+AudioAnalytics`___lldb_unnamed_symbol610:
+AudioAnalytics[0x233102b0c] <+0>:   b      0x233102ac4               ; ___lldb_unnamed_symbol596
+
+AudioAnalytics`___lldb_unnamed_symbol611:
+AudioAnalytics[0x233102b10] <+0>:   b      0x233102ac4               ; ___lldb_unnamed_symbol596
+
+AudioAnalytics`___lldb_unnamed_symbol612:
+AudioAnalytics[0x233102b14] <+0>:   b      0x233102ac4               ; ___lldb_unnamed_symbol596
+
+AudioAnalytics`___lldb_unnamed_symbol613:
+AudioAnalytics[0x233102b18] <+0>:   b      0x233102ac4               ; ___lldb_unnamed_symbol596
+
+AudioAnalytics`___lldb_unnamed_symbol614:
+AudioAnalytics[0x233102b1c] <+0>:   b      0x233102ac4               ; ___lldb_unnamed_symbol596
+
+AudioAnalytics`___lldb_unnamed_symbol615:
+AudioAnalytics[0x233102b20] <+0>:   udf    #0x2b4
+AudioAnalytics[0x233102b24] <+4>:   udf    #0xc
+AudioAnalytics[0x233102b28] <+8>:   udf    #0x104
+AudioAnalytics[0x233102b2c] <+12>:  udf    #0x134
+AudioAnalytics[0x233102b30] <+16>:  udf    #0xa4
+AudioAnalytics[0x233102b34] <+20>:  udf    #0x1b0
+AudioAnalytics[0x233102b38] <+24>:  udf    #0x1fc
+AudioAnalytics[0x233102b3c] <+28>:  udf    #0x14c
+AudioAnalytics[0x233102b40] <+32>:  udf    #0x244
+AudioAnalytics[0x233102b44] <+36>:  udf    #0xe0
+AudioAnalytics[0x233102b48] <+40>:  udf    #0x224
+AudioAnalytics[0x233102b4c] <+44>:  udf    #0x90
+AudioAnalytics[0x233102b50] <+48>:  udf    #0xc0
+AudioAnalytics[0x233102b54] <+52>:  udf    #0x1d8
+AudioAnalytics[0x233102b58] <+56>:  udf    #0x70
+AudioAnalytics[0x233102b5c] <+60>:  udf    #0x114
+AudioAnalytics[0x233102b60] <+64>:  udf    #0x5c
+AudioAnalytics[0x233102b64] <+68>:  udf    #0x170
+AudioAnalytics[0x233102b68] <+72>:  udf    #0x210
+AudioAnalytics[0x233102b6c] <+76>:  udf    #0x278
+AudioAnalytics[0x233102b70] <+80>:  udf    #0x190
+AudioAnalytics[0x233102b74] <+84>:  udf    #0x1c4
+AudioAnalytics[0x233102b78] <+88>:  udf    #0x25c
+AudioAnalytics[0x233102b7c] <+92>:  udf    #0x294
+
+AudioAnalytics`___lldb_unnamed_symbol616:
+AudioAnalytics[0x233102b80] <+0>:   udf    #0xc
+AudioAnalytics[0x233102b84] <+4>:   udf    #0x124
+AudioAnalytics[0x233102b88] <+8>:   udf    #0xe4
+AudioAnalytics[0x233102b8c] <+12>:  udf    #0xe8
+AudioAnalytics[0x233102b90] <+16>:  udf    #0x94
+AudioAnalytics[0x233102b94] <+20>:  udf    #0x134
+AudioAnalytics[0x233102b98] <+24>:  udf    #0x170
+AudioAnalytics[0x233102b9c] <+28>:  udf    #0x100
+AudioAnalytics[0x233102ba0] <+32>:  udf    #0x1a8
+AudioAnalytics[0x233102ba4] <+36>:  udf    #0xc0
+AudioAnalytics[0x233102ba8] <+40>:  udf    #0x194
+AudioAnalytics[0x233102bac] <+44>:  udf    #0x84
+AudioAnalytics[0x233102bb0] <+48>:  udf    #0xa8
+AudioAnalytics[0x233102bb4] <+52>:  udf    #0x150
+AudioAnalytics[0x233102bb8] <+56>:  udf    #0x60
+AudioAnalytics[0x233102bbc] <+60>:  udf    #0xd4
+
+AudioAnalytics`___lldb_unnamed_symbol617:
+AudioAnalytics[0x233102bc0] <+0>:   udf    #0xc
+AudioAnalytics[0x233102bc4] <+4>:   udf    #0x17c
+AudioAnalytics[0x233102bc8] <+8>:   udf    #0x194
+AudioAnalytics[0x233102bcc] <+12>:  udf    #0xdc
+AudioAnalytics[0x233102bd0] <+16>:  udf    #0x168
+AudioAnalytics[0x233102bd4] <+20>:  udf    #0x198
+AudioAnalytics[0x233102bd8] <+24>:  udf    #0xf0
+AudioAnalytics[0x233102bdc] <+28>:  udf    #0x118
+AudioAnalytics[0x233102be0] <+32>:  udf    #0x134
+AudioAnalytics[0x233102be4] <+36>:  udf    #0x1d4
+AudioAnalytics[0x233102be8] <+40>:  udf    #0x1b0
+AudioAnalytics[0x233102bec] <+44>:  udf    #0x84
+AudioAnalytics[0x233102bf0] <+48>:  udf    #0x104
+AudioAnalytics[0x233102bf4] <+52>:  udf    #0xa8
+AudioAnalytics[0x233102bf8] <+56>:  udf    #0x64
+AudioAnalytics[0x233102bfc] <+60>:  udf    #0x140
+AudioAnalytics[0x233102c00] <+64>:  udf    #0x154
+AudioAnalytics[0x233102c04] <+68>:  udf    #0x1fc
+AudioAnalytics[0x233102c08] <+72>:  udf    #0x1e8
+AudioAnalytics[0x233102c0c] <+76>:  udf    #0x20
+AudioAnalytics[0x233102c10] <+80>:  udf    #0x17c
+AudioAnalytics[0x233102c14] <+84>:  udf    #0xc8
+AudioAnalytics[0x233102c18] <+88>:  udf    #0x220
+AudioAnalytics[0x233102c1c] <+92>:  udf    #0x17c
+AudioAnalytics[0x233102c20] <+96>:  udf    #0x17c
+AudioAnalytics[0x233102c24] <+100>: udf    #0x17c
+AudioAnalytics[0x233102c28] <+104>: udf    #0x44
+
+AudioAnalytics`___lldb_unnamed_symbol618:
+AudioAnalytics[0x233102c2c] <+0>:   b      0x233111c64               ; ___lldb_unnamed_symbol936
+
+AudioAnalytics`___lldb_unnamed_symbol619:
+AudioAnalytics[0x233102c30] <+0>:   b      0x233111cf4               ; ___lldb_unnamed_symbol937
+
+UserManagement`___lldb_unnamed_symbol594:
+UserManagement[0x18abd0108] <+0>:   mov    x23, x0
+UserManagement[0x18abd010c] <+4>:   mov    x0, x21
+UserManagement[0x18abd0110] <+8>:   eor    x16, x30, x30, lsl #1
+UserManagement[0x18abd0114] <+12>:  tbz    x16, #0x3e, 0x18abd011c   ; <+20>
+UserManagement[0x18abd0118] <+16>:  brk    #0xc471
+UserManagement[0x18abd011c] <+20>:  b      0x18abe3b5c               ; symbol stub for: objc_opt_self
+
+UserManagement`___lldb_unnamed_symbol595:
+UserManagement[0x18abd0120] <+0>:   pacibsp 
+UserManagement[0x18abd0124] <+4>:   stp    x20, x19, [sp, #-0x20]!
+UserManagement[0x18abd0128] <+8>:   stp    x29, x30, [sp, #0x10]
+UserManagement[0x18abd012c] <+12>:  add    x29, sp, #0x10
+UserManagement[0x18abd0130] <+16>:  mov    x19, x0
+UserManagement[0x18abd0134] <+20>:  mov    x0, x1
+UserManagement[0x18abd0138] <+24>:  bl     0x18abe3b7c               ; symbol stub for: objc_retain
+UserManagement[0x18abd013c] <+28>:  mov    x20, x0
+UserManagement[0x18abd0140] <+32>:  mov    x0, x19
+UserManagement[0x18abd0144] <+36>:  bl     0x18abe3b5c               ; symbol stub for: objc_opt_self
+UserManagement[0x18abd0148] <+40>:  adrp   x8, 375689
+UserManagement[0x18abd014c] <+44>:  ldr    x0, [x8, #0xc80]
+UserManagement[0x18abd0150] <+48>:  bl     0x18abe3a7c               ; symbol stub for: objc_alloc
+UserManagement[0x18abd0154] <+52>:  mov    x2, x20
+UserManagement[0x18abd0158] <+56>:  bl     0x18abf0d00
+UserManagement[0x18abd015c] <+60>:  mov    x19, x0
+UserManagement[0x18abd0160] <+64>:  mov    x0, x20
+UserManagement[0x18abd0164] <+68>:  bl     0x18abe3b6c               ; symbol stub for: objc_release
+UserManagement[0x18abd0168] <+72>:  mov    x0, x19
+UserManagement[0x18abd016c] <+76>:  ldp    x29, x30, [sp, #0x10]
+UserManagement[0x18abd0170] <+80>:  ldp    x20, x19, [sp], #0x20
+UserManagement[0x18abd0174] <+84>:  autibsp 
+UserManagement[0x18abd0178] <+88>:  eor    x16, x30, x30, lsl #1
+UserManagement[0x18abd017c] <+92>:  tbz    x16, #0x3e, 0x18abd0184   ; <+100>
+UserManagement[0x18abd0180] <+96>:  brk    #0xc471
+UserManagement[0x18abd0184] <+100>: b      0x18abe3aac               ; symbol stub for: objc_autoreleaseReturnValue
+
+UserManagement`___lldb_unnamed_symbol596:
+UserManagement[0x18abd0188] <+0>:   pacibsp 
+UserManagement[0x18abd018c] <+4>:   stp    x20, x19, [sp, #-0x20]!
+UserManagement[0x18abd0190] <+8>:   stp    x29, x30, [sp, #0x10]
+UserManagement[0x18abd0194] <+12>:  add    x29, sp, #0x10
+UserManagement[0x18abd0198] <+16>:  mov    x19, x1
+UserManagement[0x18abd019c] <+20>:  bl     0x18abe3b5c               ; symbol stub for: objc_opt_self
+UserManagement[0x18abd01a0] <+24>:  cbz    x19, 0x18abd01e8          ; <+96>
+UserManagement[0x18abd01a4] <+28>:  adrp   x8, 375676
+UserManagement[0x18abd01a8] <+32>:  ldr    x8, [x8, #0xd20]
+UserManagement[0x18abd01ac] <+36>:  ldr    x0, [x8]
+UserManagement[0x18abd01b0] <+40>:  mov    x1, x19
+UserManagement[0x18abd01b4] <+44>:  bl     0x18abe37ac               ; symbol stub for: CFUUIDCreateString
+UserManagement[0x18abd01b8] <+48>:  cbz    x0, 0x18abd020c           ; <+132>
+UserManagement[0x18abd01bc] <+52>:  mov    x19, x0
+UserManagement[0x18abd01c0] <+56>:  adrp   x8, 375689
+UserManagement[0x18abd01c4] <+60>:  ldr    x0, [x8, #0xc80]
+UserManagement[0x18abd01c8] <+64>:  mov    x1, x19
+UserManagement[0x18abd01cc] <+68>:  bl     0x18abd0120               ; ___lldb_unnamed_symbol595
+UserManagement[0x18abd01d0] <+72>:  mov    x29, x29
+UserManagement[0x18abd01d4] <+76>:  bl     0x18abe3bac               ; symbol stub for: objc_retainAutoreleasedReturnValue
+UserManagement[0x18abd01d8] <+80>:  mov    x20, x0
+UserManagement[0x18abd01dc] <+84>:  mov    x0, x19
+UserManagement[0x18abd01e0] <+88>:  bl     0x18abe374c               ; symbol stub for: CFRelease
+UserManagement[0x18abd01e4] <+92>:  b      0x18abd01ec               ; <+100>
+UserManagement[0x18abd01e8] <+96>:  mov    x20, #0x0                 ; =0 
+UserManagement[0x18abd01ec] <+100>: mov    x0, x20
+UserManagement[0x18abd01f0] <+104>: ldp    x29, x30, [sp, #0x10]
+UserManagement[0x18abd01f4] <+108>: ldp    x20, x19, [sp], #0x20
+UserManagement[0x18abd01f8] <+112>: autibsp 
+UserManagement[0x18abd01fc] <+116>: eor    x16, x30, x30, lsl #1
+UserManagement[0x18abd0200] <+120>: tbz    x16, #0x3e, 0x18abd0208   ; <+128>
+UserManagement[0x18abd0204] <+124>: brk    #0xc471
+UserManagement[0x18abd0208] <+128>: b      0x18abe3aac               ; symbol stub for: objc_autoreleaseReturnValue
+UserManagement[0x18abd020c] <+132>: bl     0x18abde414               ; ___lldb_unnamed_symbol1053
+
+UserManagement`___lldb_unnamed_symbol597:
+UserManagement[0x18abd0210] <+0>:   pacibsp 
+UserManagement[0x18abd0214] <+4>:   stp    x20, x19, [sp, #-0x20]!
+UserManagement[0x18abd0218] <+8>:   stp    x29, x30, [sp, #0x10]
+UserManagement[0x18abd021c] <+12>:  add    x29, sp, #0x10
+UserManagement[0x18abd0220] <+16>:  cbz    x0, 0x18abd0270           ; <+96>
+UserManagement[0x18abd0224] <+20>:  adrp   x8, 375676
+UserManagement[0x18abd0228] <+24>:  ldr    x8, [x8, #0xd20]
+UserManagement[0x18abd022c] <+28>:  ldr    x19, [x8]
+UserManagement[0x18abd0230] <+32>:  bl     0x18abf0300
+UserManagement[0x18abd0234] <+36>:  mov    x29, x29
+UserManagement[0x18abd0238] <+40>:  bl     0x18abe3bac               ; symbol stub for: objc_retainAutoreleasedReturnValue
+UserManagement[0x18abd023c] <+44>:  mov    x20, x0
+UserManagement[0x18abd0240] <+48>:  mov    x0, x19
+UserManagement[0x18abd0244] <+52>:  mov    x1, x20
+UserManagement[0x18abd0248] <+56>:  bl     0x18abe379c               ; symbol stub for: CFUUIDCreateFromString
+UserManagement[0x18abd024c] <+60>:  mov    x19, x0
+UserManagement[0x18abd0250] <+64>:  mov    x0, x20
+UserManagement[0x18abd0254] <+68>:  bl     0x18abe3b6c               ; symbol stub for: objc_release
+UserManagement[0x18abd0258] <+72>:  cbz    x19, 0x18abd026c          ; <+92>
+UserManagement[0x18abd025c] <+76>:  mov    x0, x19
+UserManagement[0x18abd0260] <+80>:  ldp    x29, x30, [sp, #0x10]
+UserManagement[0x18abd0264] <+84>:  ldp    x20, x19, [sp], #0x20
+UserManagement[0x18abd0268] <+88>:  retab  
+UserManagement[0x18abd026c] <+92>:  bl     0x18abde414               ; ___lldb_unnamed_symbol1053
+UserManagement[0x18abd0270] <+96>:  mov    x19, #0x0                 ; =0 
+UserManagement[0x18abd0274] <+100>: b      0x18abd025c               ; <+76>
+
+UserManagement`___lldb_unnamed_symbol598:
+UserManagement[0x18abd0278] <+0>:   pacibsp 
+UserManagement[0x18abd027c] <+4>:   stp    x20, x19, [sp, #-0x20]!
+UserManagement[0x18abd0280] <+8>:   stp    x29, x30, [sp, #0x10]
+UserManagement[0x18abd0284] <+12>:  add    x29, sp, #0x10
+UserManagement[0x18abd0288] <+16>:  mov    x19, x1
+UserManagement[0x18abd028c] <+20>:  bl     0x18abe3b5c               ; symbol stub for: objc_opt_self
+UserManagement[0x18abd0290] <+24>:  adrp   x8, 406847
+UserManagement[0x18abd0294] <+28>:  add    x0, x8, #0x908            ; (void *)0x000000020558f7a0
+UserManagement[0x18abd0298] <+32>:  bl     0x18abe3a8c               ; symbol stub for: objc_alloc_init
+UserManagement[0x18abd029c] <+36>:  mov    x20, x0
+UserManagement[0x18abd02a0] <+40>:  ldr    w1, [x19, #0x14]
+UserManagement[0x18abd02a4] <+44>:  bl     0x18abdc348               ; ___lldb_unnamed_symbol982
+UserManagement[0x18abd02a8] <+48>:  mov    x0, x20
+UserManagement[0x18abd02ac] <+52>:  ldp    x29, x30, [sp, #0x10]
+UserManagement[0x18abd02b0] <+56>:  ldp    x20, x19, [sp], #0x20
+UserManagement[0x18abd02b4] <+60>:  autibsp 
+UserManagement[0x18abd02b8] <+64>:  eor    x16, x30, x30, lsl #1
+UserManagement[0x18abd02bc] <+68>:  tbz    x16, #0x3e, 0x18abd02c4   ; <+76>
+UserManagement[0x18abd02c0] <+72>:  brk    #0xc471
+UserManagement[0x18abd02c4] <+76>:  b      0x18abe3aac               ; symbol stub for: objc_autoreleaseReturnValue
+
+UserManagement`___lldb_unnamed_symbol599:
+UserManagement[0x18abd02c8] <+0>:   pacibsp 
+UserManagement[0x18abd02cc] <+4>:   sub    sp, sp, #0x70
+UserManagement[0x18abd02d0] <+8>:   stp    x24, x23, [sp, #0x30]
+UserManagement[0x18abd02d4] <+12>:  stp    x22, x21, [sp, #0x40]
+UserManagement[0x18abd02d8] <+16>:  stp    x20, x19, [sp, #0x50]
+UserManagement[0x18abd02dc] <+20>:  stp    x29, x30, [sp, #0x60]
+UserManagement[0x18abd02e0] <+24>:  add    x29, sp, #0x60
+UserManagement[0x18abd02e4] <+28>:  mov    x19, x3
+
+PlugInKit`___lldb_unnamed_symbol594:
+PlugInKit[0x191801414] <+0>:   pacibsp 
+PlugInKit[0x191801418] <+4>:   stp    x20, x19, [sp, #-0x20]!
+PlugInKit[0x19180141c] <+8>:   stp    x29, x30, [sp, #0x10]
+PlugInKit[0x191801420] <+12>:  add    x29, sp, #0x10
+PlugInKit[0x191801424] <+16>:  mov    x19, x1
+PlugInKit[0x191801428] <+20>:  mov    x20, x0
+PlugInKit[0x19180142c] <+24>:  ldr    x0, [x1, #0x20]
+PlugInKit[0x191801430] <+28>:  bl     0x191829618               ; symbol stub for: objc_retain
+PlugInKit[0x191801434] <+32>:  ldr    x0, [x19, #0x28]
+PlugInKit[0x191801438] <+36>:  bl     0x191829618               ; symbol stub for: objc_retain
+PlugInKit[0x19180143c] <+40>:  ldr    x0, [x19, #0x30]
+PlugInKit[0x191801440] <+44>:  bl     0x191829618               ; symbol stub for: objc_retain
+PlugInKit[0x191801444] <+48>:  ldr    x1, [x19, #0x38]
+PlugInKit[0x191801448] <+52>:  add    x0, x20, #0x38
+PlugInKit[0x19180144c] <+56>:  mov    w2, #0x8                  ; =8 
+PlugInKit[0x191801450] <+60>:  ldp    x29, x30, [sp, #0x10]
+PlugInKit[0x191801454] <+64>:  ldp    x20, x19, [sp], #0x20
+PlugInKit[0x191801458] <+68>:  autibsp 
+PlugInKit[0x19180145c] <+72>:  eor    x16, x30, x30, lsl #1
+PlugInKit[0x191801460] <+76>:  tbz    x16, #0x3e, 0x191801468   ; <+84>
+PlugInKit[0x191801464] <+80>:  brk    #0xc471
+PlugInKit[0x191801468] <+84>:  b      0x191829108               ; symbol stub for: _Block_object_assign
+
+PlugInKit`___lldb_unnamed_symbol595:
+PlugInKit[0x19180146c] <+0>:   pacibsp 
+PlugInKit[0x191801470] <+4>:   stp    x20, x19, [sp, #-0x20]!
+PlugInKit[0x191801474] <+8>:   stp    x29, x30, [sp, #0x10]
+PlugInKit[0x191801478] <+12>:  add    x29, sp, #0x10
+PlugInKit[0x19180147c] <+16>:  mov    x19, x0
+PlugInKit[0x191801480] <+20>:  ldr    x0, [x0, #0x38]
+PlugInKit[0x191801484] <+24>:  mov    w1, #0x8                  ; =8 
+PlugInKit[0x191801488] <+28>:  bl     0x191829118               ; symbol stub for: _Block_object_dispose
+PlugInKit[0x19180148c] <+32>:  ldr    x0, [x19, #0x30]
+PlugInKit[0x191801490] <+36>:  bl     0x191829608               ; symbol stub for: objc_release
+PlugInKit[0x191801494] <+40>:  ldr    x0, [x19, #0x28]
+PlugInKit[0x191801498] <+44>:  bl     0x191829608               ; symbol stub for: objc_release
+PlugInKit[0x19180149c] <+48>:  ldr    x0, [x19, #0x20]
+PlugInKit[0x1918014a0] <+52>:  ldp    x29, x30, [sp, #0x10]
+PlugInKit[0x1918014a4] <+56>:  ldp    x20, x19, [sp], #0x20
+PlugInKit[0x1918014a8] <+60>:  autibsp 
+PlugInKit[0x1918014ac] <+64>:  eor    x16, x30, x30, lsl #1
+PlugInKit[0x1918014b0] <+68>:  tbz    x16, #0x3e, 0x1918014b8   ; <+76>
+PlugInKit[0x1918014b4] <+72>:  brk    #0xc471
+PlugInKit[0x1918014b8] <+76>:  b      0x191829608               ; symbol stub for: objc_release
+
+PlugInKit`___lldb_unnamed_symbol596:
+PlugInKit[0x1918014bc] <+0>:   mov    x4, x3
+PlugInKit[0x1918014c0] <+4>:   mov    x3, #0x0                  ; =0 
+PlugInKit[0x1918014c4] <+8>:   b      0x19183a8c0
+
+PlugInKit`___lldb_unnamed_symbol597:
+PlugInKit[0x1918014c8] <+0>:   pacibsp 
+PlugInKit[0x1918014cc] <+4>:   sub    sp, sp, #0x90
+PlugInKit[0x1918014d0] <+8>:   stp    x26, x25, [sp, #0x40]
+PlugInKit[0x1918014d4] <+12>:  stp    x24, x23, [sp, #0x50]
+PlugInKit[0x1918014d8] <+16>:  stp    x22, x21, [sp, #0x60]
+PlugInKit[0x1918014dc] <+20>:  stp    x20, x19, [sp, #0x70]
+PlugInKit[0x1918014e0] <+24>:  stp    x29, x30, [sp, #0x80]
+PlugInKit[0x1918014e4] <+28>:  add    x29, sp, #0x80
+PlugInKit[0x1918014e8] <+32>:  mov    x20, x0
+PlugInKit[0x1918014ec] <+36>:  adrp   x8, 348102
+PlugInKit[0x1918014f0] <+40>:  ldr    x8, [x8, #0xa58]
+PlugInKit[0x1918014f4] <+44>:  ldr    x8, [x8]
+PlugInKit[0x1918014f8] <+48>:  str    x8, [sp, #0x38]
+PlugInKit[0x1918014fc] <+52>:  mov    x0, x2
+PlugInKit[0x191801500] <+56>:  bl     0x191829618               ; symbol stub for: objc_retain
+PlugInKit[0x191801504] <+60>:  mov    x19, x0
+PlugInKit[0x191801508] <+64>:  cbz    x0, 0x19180166c           ; <+420>
+PlugInKit[0x19180150c] <+68>:  mov    x0, x20
+PlugInKit[0x191801510] <+72>:  bl     0x19183a400
+PlugInKit[0x191801514] <+76>:  mov    x29, x29
+PlugInKit[0x191801518] <+80>:  bl     0x191829648               ; symbol stub for: objc_retainAutoreleasedReturnValue
+PlugInKit[0x19180151c] <+84>:  mov    x21, x0
+PlugInKit[0x191801520] <+88>:  bl     0x191829268               ; symbol stub for: dispatch_assert_queue$V2
+PlugInKit[0x191801524] <+92>:  mov    x0, x21
+PlugInKit[0x191801528] <+96>:  bl     0x191829608               ; symbol stub for: objc_release
+PlugInKit[0x19180152c] <+100>: mov    w0, #0x7                  ; =7 
+PlugInKit[0x191801530] <+104>: bl     0x1917fe180               ; pklog_handle_for_category
+PlugInKit[0x191801534] <+108>: mov    x29, x29
+PlugInKit[0x191801538] <+112>: bl     0x191829648               ; symbol stub for: objc_retainAutoreleasedReturnValue
+PlugInKit[0x19180153c] <+116>: mov    x21, x0
+PlugInKit[0x191801540] <+120>: mov    w1, #0x1                  ; =1 
+PlugInKit[0x191801544] <+124>: bl     0x1918296f8               ; symbol stub for: os_log_type_enabled
+PlugInKit[0x191801548] <+128>: cbz    w0, 0x191801618           ; <+336>
+PlugInKit[0x19180154c] <+132>: mov    x0, x20
+PlugInKit[0x191801550] <+136>: bl     0x19183e720
+PlugInKit[0x191801554] <+140>: mov    x29, x29
+PlugInKit[0x191801558] <+144>: bl     0x191829648               ; symbol stub for: objc_retainAutoreleasedReturnValue
+PlugInKit[0x19180155c] <+148>: mov    x22, x0
+PlugInKit[0x191801560] <+152>: mov    x0, x20
+PlugInKit[0x191801564] <+156>: bl     0x19183c5a0
+PlugInKit[0x191801568] <+160>: mov    x29, x29
+PlugInKit[0x19180156c] <+164>: bl     0x191829648               ; symbol stub for: objc_retainAutoreleasedReturnValue
+PlugInKit[0x191801570] <+168>: mov    x23, x0
+PlugInKit[0x191801574] <+172>: mov    x0, x20
+PlugInKit[0x191801578] <+176>: bl     0x19183b980
+PlugInKit[0x19180157c] <+180>: mov    x29, x29
+PlugInKit[0x191801580] <+184>: bl     0x191829648               ; symbol stub for: objc_retainAutoreleasedReturnValue
+PlugInKit[0x191801584] <+188>: mov    x24, x0
+PlugInKit[0x191801588] <+192>: mov    x0, x20
+PlugInKit[0x19180158c] <+196>: bl     0x19183e760
+PlugInKit[0x191801590] <+200>: mov    x29, x29
+PlugInKit[0x191801594] <+204>: bl     0x191829648               ; symbol stub for: objc_retainAutoreleasedReturnValue
+PlugInKit[0x191801598] <+208>: mov    x25, x0
+PlugInKit[0x19180159c] <+212>: mov    w8, #0x502                ; =1282 
+PlugInKit[0x1918015a0] <+216>: movk   w8, #0x842, lsl #16
+PlugInKit[0x1918015a4] <+220>: str    w8, [sp]
+PlugInKit[0x1918015a8] <+224>: stur   x22, [sp, #0x4]
+PlugInKit[0x1918015ac] <+228>: mov    w8, #0x842                ; =2114 
+PlugInKit[0x1918015b0] <+232>: strh   w8, [sp, #0xc]
+PlugInKit[0x1918015b4] <+236>: stur   x23, [sp, #0xe]
+PlugInKit[0x1918015b8] <+240>: mov    w8, #0x840                ; =2112 
+PlugInKit[0x1918015bc] <+244>: strh   w8, [sp, #0x16]
+PlugInKit[0x1918015c0] <+248>: str    x24, [sp, #0x18]
+PlugInKit[0x1918015c4] <+252>: strh   w8, [sp, #0x20]
+PlugInKit[0x1918015c8] <+256>: stur   x0, [sp, #0x22]
+PlugInKit[0x1918015cc] <+260>: strh   w8, [sp, #0x2a]
+PlugInKit[0x1918015d0] <+264>: stur   x19, [sp, #0x2c]
+PlugInKit[0x1918015d4] <+268>: adrp   x0, -4
+PlugInKit[0x1918015d8] <+272>: add    x0, x0, #0x0
+PlugInKit[0x1918015dc] <+276>: adrp   x3, 45
+PlugInKit[0x1918015e0] <+280>: add    x3, x3, #0xeec            ; "[u %{public}@:m %{public}@] [%@(%@)] adding request: %@"
+PlugInKit[0x1918015e4] <+284>: mov    x4, sp
+PlugInKit[0x1918015e8] <+288>: mov    x1, x21
+PlugInKit[0x1918015ec] <+292>: mov    w2, #0x1                  ; =1 
+PlugInKit[0x1918015f0] <+296>: mov    w5, #0x34                 ; =52 
+
+libswiftMetal.dylib`___lldb_unnamed_symbol594:
+libswiftMetal.dylib[0x1ba8dfb18] <+0>: b      0x1ba8df960               ; ___lldb_unnamed_symbol584
+
+libswiftMetal.dylib`copyCommands:
+libswiftMetal.dylib[0x1ba8dfb1c] <+0>: b      0x1ba8db228               ; __C.MTLBlitCommandEncoder.copyIndirectCommandBuffer(_: __C.MTLIndirectCommandBuffer, sourceRange: Swift.Range<Swift.Int>, destination: __C.MTLIndirectCommandBuffer, destinationIndex: Swift.Int) -> ()
+
+libswiftMetal.dylib`setDepthTestBounds:
+libswiftMetal.dylib[0x1ba8dfb20] <+0>: b      0x1ba8dc088               ; __C.MTLRenderCommandEncoder.setDepthTestBounds(Swift.ClosedRange<Swift.Float>) -> ()
+
+libswiftMetal.dylib`setBuffers:
+libswiftMetal.dylib[0x1ba8dfb24] <+0>: b      0x1ba8dbf00               ; __C.MTLArgumentEncoder.setBuffers(_: Swift.Array<Swift.Optional<__C.MTLBuffer>>, offsets: Swift.Array<Swift.Int>, range: Swift.Range<Swift.Int>) -> ()
+
+libswiftMetal.dylib`setBuffers:
+libswiftMetal.dylib[0x1ba8dfb28] <+0>: b      0x1ba8dbf00               ; __C.MTLArgumentEncoder.setBuffers(_: Swift.Array<Swift.Optional<__C.MTLBuffer>>, offsets: Swift.Array<Swift.Int>, range: Swift.Range<Swift.Int>) -> ()
+
+libswiftMetal.dylib`fill:
+libswiftMetal.dylib[0x1ba8dfb2c] <+0>: b      0x1ba8db218               ; __C.MTLBlitCommandEncoder.fill(buffer: __C.MTLBuffer, range: Swift.Range<Swift.Int>, value: Swift.UInt8) -> ()
+
+libswiftMetal.dylib`(2) await resume partial function for __C.MTLCommandBuffer.completed() async -> ():
+libswiftMetal.dylib[0x1ba8dfb30] <+0>: b      0x1ba8dcd64               ; (2) await resume partial function for __C.MTLSharedEvent.valueSignaled(Swift.UInt64) async -> ()
+
+libswiftMetal.dylib`block_destroy_helper.23:
+libswiftMetal.dylib[0x1ba8dfb34] <+0>: b      0x1ba8df508               ; block_destroy_helper
+
+libswiftMetal.dylib`block_destroy_helper.29:
+libswiftMetal.dylib[0x1ba8dfb38] <+0>: b      0x1ba8df508               ; block_destroy_helper
+
+libswiftMetal.dylib`block_destroy_helper.35:
+libswiftMetal.dylib[0x1ba8dfb3c] <+0>: b      0x1ba8df508               ; block_destroy_helper
+
+libswiftMetal.dylib`block_destroy_helper.41:
+libswiftMetal.dylib[0x1ba8dfb40] <+0>: b      0x1ba8df508               ; block_destroy_helper
+
+libswiftMetal.dylib`block_destroy_helper.47:
+libswiftMetal.dylib[0x1ba8dfb44] <+0>: b      0x1ba8df508               ; block_destroy_helper
+
+libswiftMetal.dylib`block_destroy_helper.53:
+libswiftMetal.dylib[0x1ba8dfb48] <+0>: b      0x1ba8df508               ; block_destroy_helper
+
+libswiftMetal.dylib`block_destroy_helper.59:
+libswiftMetal.dylib[0x1ba8dfb4c] <+0>: b      0x1ba8df508               ; block_destroy_helper
+
+libswiftMetal.dylib`block_destroy_helper.65:
+libswiftMetal.dylib[0x1ba8dfb50] <+0>: b      0x1ba8df508               ; block_destroy_helper
+
+libswiftMetal.dylib`block_destroy_helper.71:
+libswiftMetal.dylib[0x1ba8dfb54] <+0>: b      0x1ba8df508               ; block_destroy_helper
+
+libswiftMetal.dylib`block_destroy_helper.77:
+libswiftMetal.dylib[0x1ba8dfb58] <+0>: b      0x1ba8df508               ; block_destroy_helper
+
+libswiftMetal.dylib`block_destroy_helper.83:
+libswiftMetal.dylib[0x1ba8dfb5c] <+0>: b      0x1ba8df508               ; block_destroy_helper
+
+libswiftMetal.dylib`useHeaps:
+libswiftMetal.dylib[0x1ba8dfb60] <+0>: b      0x1ba8dc040               ; __C.MTLRenderCommandEncoder.useHeaps(Swift.Array<__C.MTLHeap>) -> ()
+
+libswiftMetal.dylib`useHeaps:
+libswiftMetal.dylib[0x1ba8dfb64] <+0>: b      0x1ba8dc040               ; __C.MTLRenderCommandEncoder.useHeaps(Swift.Array<__C.MTLHeap>) -> ()
+
+libswiftMetal.dylib`addResidencySets:
+libswiftMetal.dylib[0x1ba8dfb68] <+0>: b      0x1ba8dbee8               ; __C.MTLCommandQueue.addResidencySets(Swift.Array<__C.MTLResidencySet>) -> ()
+
+libswiftMetal.dylib`removeResidencySets:
+libswiftMetal.dylib[0x1ba8dfb6c] <+0>: b      0x1ba8dbef4               ; __C.MTLCommandQueue.removeResidencySets(Swift.Array<__C.MTLResidencySet>) -> ()
+
+libswiftMetal.dylib`useResidencySets:
+libswiftMetal.dylib[0x1ba8dfb70] <+0>: b      0x1ba8db5c8               ; __C.MTLCommandBuffer.useResidencySets(Swift.Array<__C.MTLResidencySet>) -> ()
+
+libswiftMetal.dylib`reabstraction thunk helper from @escaping @callee_guaranteed (@guaranteed Swift.Optional<__C.MTLRenderPipelineState>, @guaranteed Swift.Optional<Swift.Error>) -> () to @escaping @callee_unowned @convention(block) (@unowned Swift.Optional<__C.MTLRenderPipelineState>, @unowned Swift.Optional<__C.NSError>) -> ():
+libswiftMetal.dylib[0x1ba8dfb74] <+0>: b      0x1ba8dd810               ; ___lldb_unnamed_symbol577
+
+libswiftMetal.dylib`partial apply forwarder for closure #1 (Swift.Optional<__C.MTLDynamicLibrary>, Swift.Optional<Swift.Error>) -> () in closure #1 (Swift.UnsafeContinuation<__C.MTLDynamicLibrary, Swift.Error>) -> () in __C.MTL4Compiler.makeDynamicLibrary(library: __C.MTLLibrary) async throws -> __C.MTLDynamicLibrary:
+libswiftMetal.dylib[0x1ba8dfb78] <+0>: b      0x1ba8df970               ; partial apply forwarder for closure #1 (Swift.Optional<__C.MTLLibrary>, Swift.Optional<Swift.Error>) -> () in closure #1 (Swift.UnsafeContinuation<__C.MTLLibrary, Swift.Error>) -> () in __C.MTL4Compiler.makeLibrary(descriptor: __C.MTL4LibraryDescriptor) async throws -> __C.MTLLibrary
+
+libswiftMetal.dylib`(2) await resume partial function for __C.MTL4Compiler.makeRenderPipelineStateBySpecialization(descriptor: __C.MTL4PipelineDescriptor, pipeline: __C.MTLRenderPipelineState) async throws -> __C.MTLRenderPipelineState:
+libswiftMetal.dylib[0x1ba8dfb7c] <+0>: b      0x1ba8dde2c               ; (2) await resume partial function for __C.MTL4Compiler.makeLibrary(descriptor: __C.MTL4LibraryDescriptor) async throws -> __C.MTLLibrary
+
+libswiftMetal.dylib`partial apply forwarder for closure #1 @Sendable (__C.MTLCommandBuffer) -> () in closure #1 (Swift.UnsafeContinuation<(), Swift.Never>) -> () in __C.MTLCommandBuffer.scheduled() async -> ():
+libswiftMetal.dylib[0x1ba8dfb80] <+0>: b      0x1ba8dfa40               ; partial apply forwarder for closure #1 @Sendable (__C.MTLCommandBuffer) -> () in closure #1 (Swift.UnsafeContinuation<(), Swift.Never>) -> () in __C.MTLCommandBuffer.completed() async -> ()
+
+libllvm-flatbuffers.dylib`___lldb_unnamed_symbol594:
+libllvm-flatbuffers.dylib[0x2448439cc] <+0>:   pacibsp 
+libllvm-flatbuffers.dylib[0x2448439d0] <+4>:   sub    sp, sp, #0x90
+libllvm-flatbuffers.dylib[0x2448439d4] <+8>:   stp    x28, x27, [sp, #0x30]
+libllvm-flatbuffers.dylib[0x2448439d8] <+12>:  stp    x26, x25, [sp, #0x40]
+libllvm-flatbuffers.dylib[0x2448439dc] <+16>:  stp    x24, x23, [sp, #0x50]
+libllvm-flatbuffers.dylib[0x2448439e0] <+20>:  stp    x22, x21, [sp, #0x60]
+libllvm-flatbuffers.dylib[0x2448439e4] <+24>:  stp    x20, x19, [sp, #0x70]
+libllvm-flatbuffers.dylib[0x2448439e8] <+28>:  stp    x29, x30, [sp, #0x80]
+libllvm-flatbuffers.dylib[0x2448439ec] <+32>:  add    x29, sp, #0x80
+libllvm-flatbuffers.dylib[0x2448439f0] <+36>:  mov    x24, x1
+libllvm-flatbuffers.dylib[0x2448439f4] <+40>:  mov    x19, x0
+libllvm-flatbuffers.dylib[0x2448439f8] <+44>:  cmp    w2, #0x2
+libllvm-flatbuffers.dylib[0x2448439fc] <+48>:  b.ne   0x244843a4c               ; <+128>
+libllvm-flatbuffers.dylib[0x244843a00] <+52>:  adrp   x8, 6
+libllvm-flatbuffers.dylib[0x244843a04] <+56>:  add    x8, x8, #0xaf4            ; "true"
+libllvm-flatbuffers.dylib[0x244843a08] <+60>:  adrp   x9, 6
+libllvm-flatbuffers.dylib[0x244843a0c] <+64>:  add    x9, x9, #0xaf9            ; "false"
+libllvm-flatbuffers.dylib[0x244843a10] <+68>:  cmp    w24, #0x0
+libllvm-flatbuffers.dylib[0x244843a14] <+72>:  csel   x1, x9, x8, eq
+libllvm-flatbuffers.dylib[0x244843a18] <+76>:  ldr    x0, [x19, #0x8]
+libllvm-flatbuffers.dylib[0x244843a1c] <+80>:  ldp    x29, x30, [sp, #0x80]
+libllvm-flatbuffers.dylib[0x244843a20] <+84>:  ldp    x20, x19, [sp, #0x70]
+libllvm-flatbuffers.dylib[0x244843a24] <+88>:  ldp    x22, x21, [sp, #0x60]
+libllvm-flatbuffers.dylib[0x244843a28] <+92>:  ldp    x24, x23, [sp, #0x50]
+libllvm-flatbuffers.dylib[0x244843a2c] <+96>:  ldp    x26, x25, [sp, #0x40]
+libllvm-flatbuffers.dylib[0x244843a30] <+100>: ldp    x28, x27, [sp, #0x30]
+libllvm-flatbuffers.dylib[0x244843a34] <+104>: add    sp, sp, #0x90
+libllvm-flatbuffers.dylib[0x244843a38] <+108>: autibsp 
+libllvm-flatbuffers.dylib[0x244843a3c] <+112>: eor    x16, x30, x30, lsl #1
+libllvm-flatbuffers.dylib[0x244843a40] <+116>: tbz    x16, #0x3e, 0x244843a48   ; <+124>
+libllvm-flatbuffers.dylib[0x244843a44] <+120>: brk    #0xc471
+libllvm-flatbuffers.dylib[0x244843a48] <+124>: b      0x24484864c               ; symbol stub for: std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>::append(char const*)
+libllvm-flatbuffers.dylib[0x244843a4c] <+128>: mov    x21, x3
+libllvm-flatbuffers.dylib[0x244843a50] <+132>: ldr    x8, [x19]
+libllvm-flatbuffers.dylib[0x244843a54] <+136>: ldrb   w8, [x8, #0xc]
+libllvm-flatbuffers.dylib[0x244843a58] <+140>: cmp    w8, #0x1
+libllvm-flatbuffers.dylib[0x244843a5c] <+144>: ccmp   x3, #0x0, #0x4, eq
+libllvm-flatbuffers.dylib[0x244843a60] <+148>: b.eq   0x244843cf8               ; <+812>
+libllvm-flatbuffers.dylib[0x244843a64] <+152>: sxtw   x22, w24
+libllvm-flatbuffers.dylib[0x244843a68] <+156>: mov    x0, x21
+libllvm-flatbuffers.dylib[0x244843a6c] <+160>: mov    x1, x22
+libllvm-flatbuffers.dylib[0x244843a70] <+164>: mov    w2, #0x0                  ; =0 
+libllvm-flatbuffers.dylib[0x244843a74] <+168>: bl     0x24480d31c               ; flatbuffers::EnumDef::ReverseLookup(long long, bool) const
+libllvm-flatbuffers.dylib[0x244843a78] <+172>: cbz    x0, 0x244843b14           ; <+328>
+libllvm-flatbuffers.dylib[0x244843a7c] <+176>: mov    x23, x0
+libllvm-flatbuffers.dylib[0x244843a80] <+180>: ldr    x0, [x19, #0x8]
+libllvm-flatbuffers.dylib[0x244843a84] <+184>: mov    w1, #0x22                 ; =34 
+libllvm-flatbuffers.dylib[0x244843a88] <+188>: bl     0x2448486dc               ; symbol stub for: std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>::push_back(char)
+libllvm-flatbuffers.dylib[0x244843a8c] <+192>: ldr    x8, [x19]
+libllvm-flatbuffers.dylib[0x244843a90] <+196>: ldrb   w8, [x8, #0xf]
+libllvm-flatbuffers.dylib[0x244843a94] <+200>: cmp    w8, #0x1
+libllvm-flatbuffers.dylib[0x244843a98] <+204>: b.ne   0x244843abc               ; <+240>
+libllvm-flatbuffers.dylib[0x244843a9c] <+208>: ldr    x0, [x19, #0x8]
+libllvm-flatbuffers.dylib[0x244843aa0] <+212>: ldrsb  x8, [x21, #0x17]
+libllvm-flatbuffers.dylib[0x244843aa4] <+216>: ldp    x9, x10, [x21]
+libllvm-flatbuffers.dylib[0x244843aa8] <+220>: cmp    x8, #0x0
+libllvm-flatbuffers.dylib[0x244843aac] <+224>: csel   x1, x9, x21, lt
+libllvm-flatbuffers.dylib[0x244843ab0] <+228>: cmp    w8, #0x0
+libllvm-flatbuffers.dylib[0x244843ab4] <+232>: csel   x2, x10, x8, lt
+libllvm-flatbuffers.dylib[0x244843ab8] <+236>: bl     0x24484865c               ; symbol stub for: std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>::append(char const*, unsigned long)
+libllvm-flatbuffers.dylib[0x244843abc] <+240>: ldr    x0, [x19, #0x8]
+libllvm-flatbuffers.dylib[0x244843ac0] <+244>: ldrsb  x8, [x23, #0x17]
+libllvm-flatbuffers.dylib[0x244843ac4] <+248>: ldp    x9, x10, [x23]
+libllvm-flatbuffers.dylib[0x244843ac8] <+252>: cmp    x8, #0x0
+libllvm-flatbuffers.dylib[0x244843acc] <+256>: csel   x1, x9, x23, lt
+libllvm-flatbuffers.dylib[0x244843ad0] <+260>: cmp    w8, #0x0
+libllvm-flatbuffers.dylib[0x244843ad4] <+264>: csel   x2, x10, x8, lt
+libllvm-flatbuffers.dylib[0x244843ad8] <+268>: bl     0x24484865c               ; symbol stub for: std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>::append(char const*, unsigned long)
+libllvm-flatbuffers.dylib[0x244843adc] <+272>: ldr    x0, [x19, #0x8]
+libllvm-flatbuffers.dylib[0x244843ae0] <+276>: mov    w1, #0x22                 ; =34 
+libllvm-flatbuffers.dylib[0x244843ae4] <+280>: ldp    x29, x30, [sp, #0x80]
+libllvm-flatbuffers.dylib[0x244843ae8] <+284>: ldp    x20, x19, [sp, #0x70]
+libllvm-flatbuffers.dylib[0x244843aec] <+288>: ldp    x22, x21, [sp, #0x60]
+libllvm-flatbuffers.dylib[0x244843af0] <+292>: ldp    x24, x23, [sp, #0x50]
+libllvm-flatbuffers.dylib[0x244843af4] <+296>: ldp    x26, x25, [sp, #0x40]
+libllvm-flatbuffers.dylib[0x244843af8] <+300>: ldp    x28, x27, [sp, #0x30]
+libllvm-flatbuffers.dylib[0x244843afc] <+304>: add    sp, sp, #0x90
+libllvm-flatbuffers.dylib[0x244843b00] <+308>: autibsp 
+libllvm-flatbuffers.dylib[0x244843b04] <+312>: eor    x16, x30, x30, lsl #1
+libllvm-flatbuffers.dylib[0x244843b08] <+316>: tbz    x16, #0x3e, 0x244843b10   ; <+324>
+libllvm-flatbuffers.dylib[0x244843b0c] <+320>: brk    #0xc471
+libllvm-flatbuffers.dylib[0x244843b10] <+324>: b      0x2448486dc               ; symbol stub for: std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>::push_back(char)
+libllvm-flatbuffers.dylib[0x244843b14] <+328>: cbz    w24, 0x244843cf8          ; <+812>
+libllvm-flatbuffers.dylib[0x244843b18] <+332>: mov    w8, #0x9                  ; =9 
+libllvm-flatbuffers.dylib[0x244843b1c] <+336>: strb   w8, [sp, #0x2f]
+libllvm-flatbuffers.dylib[0x244843b20] <+340>: mov    w8, #0x73                 ; =115 
+libllvm-flatbuffers.dylib[0x244843b24] <+344>: strh   w8, [sp, #0x20]
+libllvm-flatbuffers.dylib[0x244843b28] <+348>: adrp   x8, 6
+libllvm-flatbuffers.dylib[0x244843b2c] <+352>: add    x8, x8, #0x3f7            ; "bit_flags"
+libllvm-flatbuffers.dylib[0x244843b30] <+356>: ldr    x8, [x8]
+libllvm-flatbuffers.dylib[0x244843b34] <+360>: str    x8, [sp, #0x18]
+libllvm-flatbuffers.dylib[0x244843b38] <+364>: add    x0, x21, #0x48
+libllvm-flatbuffers.dylib[0x244843b3c] <+368>: add    x1, sp, #0x18
+libllvm-flatbuffers.dylib[0x244843b40] <+372>: bl     0x24481f238               ; ___lldb_unnamed_symbol371
+libllvm-flatbuffers.dylib[0x244843b44] <+376>: add    x8, x21, #0x50
+libllvm-flatbuffers.dylib[0x244843b48] <+380>: cmp    x8, x0
+libllvm-flatbuffers.dylib[0x244843b4c] <+384>: b.eq   0x244843c88               ; <+700>
+libllvm-flatbuffers.dylib[0x244843b50] <+388>: ldr    x8, [x0, #0x38]
+libllvm-flatbuffers.dylib[0x244843b54] <+392>: cmp    x8, #0x0
+libllvm-flatbuffers.dylib[0x244843b58] <+396>: cset   w20, ne
+libllvm-flatbuffers.dylib[0x244843b5c] <+400>: ldrsb  w8, [sp, #0x2f]
+libllvm-flatbuffers.dylib[0x244843b60] <+404>: tbz    w8, #0x1f, 0x244843b6c    ; <+416>
+libllvm-flatbuffers.dylib[0x244843b64] <+408>: ldr    x0, [sp, #0x18]
+libllvm-flatbuffers.dylib[0x244843b68] <+412>: bl     0x2448488cc               ; symbol stub for: operator delete(void*)
+libllvm-flatbuffers.dylib[0x244843b6c] <+416>: cbz    w20, 0x244843cf8          ; <+812>
+libllvm-flatbuffers.dylib[0x244843b70] <+420>: ldr    x0, [x19, #0x8]
+libllvm-flatbuffers.dylib[0x244843b74] <+424>: ldrsb  x8, [x0, #0x17]
+libllvm-flatbuffers.dylib[0x244843b78] <+428>: tbz    x8, #0x3f, 0x244843b80    ; <+436>
+libllvm-flatbuffers.dylib[0x244843b7c] <+432>: ldr    x8, [x0, #0x8]
+libllvm-flatbuffers.dylib[0x244843b80] <+436>: stp    x8, x24, [sp, #0x8]
+libllvm-flatbuffers.dylib[0x244843b84] <+440>: mov    w1, #0x22                 ; =34 
+libllvm-flatbuffers.dylib[0x244843b88] <+444>: bl     0x2448486dc               ; symbol stub for: std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>::push_back(char)
+libllvm-flatbuffers.dylib[0x244843b8c] <+448>: ldp    x25, x26, [x21, #0xd0]
+libllvm-flatbuffers.dylib[0x244843b90] <+452>: cmp    x25, x26
+libllvm-flatbuffers.dylib[0x244843b94] <+456>: b.eq   0x244843c90               ; <+708>
+libllvm-flatbuffers.dylib[0x244843b98] <+460>: mov    x24, #0x0                 ; =0 
+libllvm-flatbuffers.dylib[0x244843b9c] <+464>: adrp   x8, 6
+libllvm-flatbuffers.dylib[0x244843ba0] <+468>: add    x8, x8, #0xc92            ; "bit_flags_set"
+libllvm-flatbuffers.dylib[0x244843ba4] <+472>: ldr    x28, [x8]
+libllvm-flatbuffers.dylib[0x244843ba8] <+476>: ldur   x23, [x8, #0x5]
+
+MPSImage`___lldb_unnamed_symbol594:
+MPSImage[0x18f863428] <+0>:   pacibsp 
+MPSImage[0x18f86342c] <+4>:   sub    sp, sp, #0x50
+MPSImage[0x18f863430] <+8>:   stp    x22, x21, [sp, #0x20]
+MPSImage[0x18f863434] <+12>:  stp    x20, x19, [sp, #0x30]
+MPSImage[0x18f863438] <+16>:  stp    x29, x30, [sp, #0x40]
+MPSImage[0x18f86343c] <+20>:  add    x29, sp, #0x40
+MPSImage[0x18f863440] <+24>:  mov    x19, x2
+MPSImage[0x18f863444] <+28>:  adrp   x8, 358614
+MPSImage[0x18f863448] <+32>:  ldr    x8, [x8, #0xb0]
+MPSImage[0x18f86344c] <+36>:  stp    x0, x8, [sp, #0x10]
+MPSImage[0x18f863450] <+40>:  adrp   x8, 438924
+MPSImage[0x18f863454] <+44>:  add    x1, x8, #0x8f5
+MPSImage[0x18f863458] <+48>:  add    x0, sp, #0x10
+MPSImage[0x18f86345c] <+52>:  bl     0x18f892e80               ; symbol stub for: objc_msgSendSuper2
+MPSImage[0x18f863460] <+56>:  cbz    x0, 0x18f8634fc           ; <+212>
+MPSImage[0x18f863464] <+60>:  adrp   x8, 356093
+MPSImage[0x18f863468] <+64>:  ldr    x8, [x8, #0x328]
+MPSImage[0x18f86346c] <+68>:  ldrsw  x8, [x8]
+MPSImage[0x18f863470] <+72>:  ldr    w9, [x0, x8]
+MPSImage[0x18f863474] <+76>:  lsr    w9, w9, #16
+MPSImage[0x18f863478] <+80>:  sub    w10, w9, #0x1
+MPSImage[0x18f86347c] <+84>:  cmp    w10, #0x2
+MPSImage[0x18f863480] <+88>:  b.hs   0x18f863510               ; <+232>
+MPSImage[0x18f863484] <+92>:  adrp   x9, 373865
+MPSImage[0x18f863488] <+96>:  add    x9, x9, #0x92c            ; MPSUnaryImageKernel._encodeData
+MPSImage[0x18f86348c] <+100>: ldrsw  x9, [x9]
+MPSImage[0x18f863490] <+104>: str    x0, [x0, x9]
+MPSImage[0x18f863494] <+108>: adrp   x9, 373865
+MPSImage[0x18f863498] <+112>: add    x9, x9, #0x928            ; MPSUnaryImageKernel._encode
+MPSImage[0x18f86349c] <+116>: ldrsw  x9, [x9]
+MPSImage[0x18f8634a0] <+120>: adrp   x16, -1
+MPSImage[0x18f8634a4] <+124>: add    x16, x16, #0xb90          ; ___lldb_unnamed_symbol593
+MPSImage[0x18f8634a8] <+128>: paciza x16
+MPSImage[0x18f8634ac] <+132>: str    x16, [x0, x9]
+MPSImage[0x18f8634b0] <+136>: adrp   x9, 373865
+MPSImage[0x18f8634b4] <+140>: ldrsw  x20, [x9, #0x908]
+MPSImage[0x18f8634b8] <+144>: mov    w9, #0x7f7fffff           ; =2139095039 
+MPSImage[0x18f8634bc] <+148>: str    w9, [x0, x20]
+MPSImage[0x18f8634c0] <+152>: ldr    w8, [x0, x8]
+MPSImage[0x18f8634c4] <+156>: cmp    w8, #0x20, lsl #12        ; =0x20000 
+MPSImage[0x18f8634c8] <+160>: b.lo   0x18f8634e8               ; <+192>
+MPSImage[0x18f8634cc] <+164>: adrp   x2, 393123
+MPSImage[0x18f8634d0] <+168>: add    x2, x2, #0xbc0            ; @0x00000001a6d4d089
+MPSImage[0x18f8634d4] <+172>: mov    x21, x0
+MPSImage[0x18f8634d8] <+176>: mov    x0, x19
+MPSImage[0x18f8634dc] <+180>: bl     0x18f8de060
+MPSImage[0x18f8634e0] <+184>: mov    x0, x21
+MPSImage[0x18f8634e4] <+188>: str    s0, [x21, x20]
+MPSImage[0x18f8634e8] <+192>: adrp   x8, 373865
+MPSImage[0x18f8634ec] <+196>: add    x8, x8, #0x924            ; MPSUnaryImageKernel._checkFlags
+MPSImage[0x18f8634f0] <+200>: ldrsw  x8, [x8]
+MPSImage[0x18f8634f4] <+204>: mov    w9, #0x241                ; =577 
+MPSImage[0x18f8634f8] <+208>: str    w9, [x0, x8]
+MPSImage[0x18f8634fc] <+212>: ldp    x29, x30, [sp, #0x40]
+MPSImage[0x18f863500] <+216>: ldp    x20, x19, [sp, #0x30]
+MPSImage[0x18f863504] <+220>: ldp    x22, x21, [sp, #0x20]
+MPSImage[0x18f863508] <+224>: add    sp, sp, #0x50
+MPSImage[0x18f86350c] <+228>: retab  
+MPSImage[0x18f863510] <+232>: add    w8, w9, #0x1
+MPSImage[0x18f863514] <+236>: and    w8, w8, #0x1fffe
+MPSImage[0x18f863518] <+240>: cmp    w8, #0x2
+MPSImage[0x18f86351c] <+244>: b.ne   0x18f86353c               ; <+276>
+MPSImage[0x18f863520] <+248>: bl     0x18f892eb0               ; symbol stub for: objc_release
+MPSImage[0x18f863524] <+252>: mov    x0, #0x0                  ; =0 
+MPSImage[0x18f863528] <+256>: ldp    x29, x30, [sp, #0x40]
+MPSImage[0x18f86352c] <+260>: ldp    x20, x19, [sp, #0x30]
+MPSImage[0x18f863530] <+264>: ldp    x22, x21, [sp, #0x20]
+MPSImage[0x18f863534] <+268>: add    sp, sp, #0x50
+MPSImage[0x18f863538] <+272>: retab  
+MPSImage[0x18f86353c] <+276>: mov    x19, x0
+MPSImage[0x18f863540] <+280>: mov    w0, #0x1                  ; =1 
+MPSImage[0x18f863544] <+284>: bl     0x18f892ad0               ; symbol stub for: MTLReportFailureTypeEnabled
+MPSImage[0x18f863548] <+288>: mov    x8, x0
+MPSImage[0x18f86354c] <+292>: mov    x0, x19
+MPSImage[0x18f863550] <+296>: cbz    w8, 0x18f863520           ; <+248>
+MPSImage[0x18f863554] <+300>: mov    x0, x19
+MPSImage[0x18f863558] <+304>: bl     0x18f892e90               ; symbol stub for: objc_opt_class
+MPSImage[0x18f86355c] <+308>: bl     0x18f892af0               ; symbol stub for: NSStringFromClass
+MPSImage[0x18f863560] <+312>: str    x0, [sp]
+MPSImage[0x18f863564] <+316>: adrp   x1, 105
+MPSImage[0x18f863568] <+320>: add    x1, x1, #0xe28            ; "/AppleInternal/Library/BuildRoots/4~CCPgugA7qUDr0hg-mXkqmChzTIDB9xK61O5TLDA/Library/Caches/com.apple.xbs/Sources/MetalPerformanceShaders/MPSImage/Filters/MPSImageDistanceTransform.mm"
+MPSImage[0x18f86356c] <+324>: adrp   x3, 393111
+MPSImage[0x18f863570] <+328>: add    x3, x3, #0xc40            ; @0x00000001a6d431d4
+MPSImage[0x18f863574] <+332>: mov    w0, #0x1                  ; =1 
+MPSImage[0x18f863578] <+336>: mov    w2, #0x18d                ; =397 
+MPSImage[0x18f86357c] <+340>: bl     0x18f892ac0               ; symbol stub for: MTLReportFailure
+MPSImage[0x18f863580] <+344>: mov    x0, x19
+MPSImage[0x18f863584] <+348>: b      0x18f863520               ; <+248>
+
+MPSImage`___lldb_unnamed_symbol595:
+MPSImage[0x18f863588] <+0>:   pacibsp 
+MPSImage[0x18f86358c] <+4>:   sub    sp, sp, #0x30
+MPSImage[0x18f863590] <+8>:   stp    x20, x19, [sp, #0x10]
+MPSImage[0x18f863594] <+12>:  stp    x29, x30, [sp, #0x20]
+MPSImage[0x18f863598] <+16>:  add    x29, sp, #0x20
+MPSImage[0x18f86359c] <+20>:  mov    x19, x2
+MPSImage[0x18f8635a0] <+24>:  mov    x20, x0
+MPSImage[0x18f8635a4] <+28>:  adrp   x8, 356093
+MPSImage[0x18f8635a8] <+32>:  ldr    x8, [x8, #0x328]
+MPSImage[0x18f8635ac] <+36>:  ldrsw  x8, [x8]
+MPSImage[0x18f8635b0] <+40>:  add    x8, x0, x8
+MPSImage[0x18f8635b4] <+44>:  mov    w9, #0x2                  ; =2 
+MPSImage[0x18f8635b8] <+48>:  strh   w9, [x8, #0x2]
+MPSImage[0x18f8635bc] <+52>:  adrp   x8, 358614
+MPSImage[0x18f8635c0] <+56>:  ldr    x8, [x8, #0xb0]
+MPSImage[0x18f8635c4] <+60>:  stp    x0, x8, [sp]
+MPSImage[0x18f8635c8] <+64>:  adrp   x8, 440057
+MPSImage[0x18f8635cc] <+68>:  add    x1, x8, #0x750
+MPSImage[0x18f8635d0] <+72>:  mov    x0, sp
+MPSImage[0x18f8635d4] <+76>:  bl     0x18f892e80               ; symbol stub for: objc_msgSendSuper2
+MPSImage[0x18f8635d8] <+80>:  adrp   x8, 373865
+MPSImage[0x18f8635dc] <+84>:  ldrsw  x8, [x8, #0x908]
+MPSImage[0x18f8635e0] <+88>:  ldr    s0, [x20, x8]
+MPSImage[0x18f8635e4] <+92>:  adrp   x2, 393123
+MPSImage[0x18f8635e8] <+96>:  add    x2, x2, #0xbc0            ; @0x00000001a6d4d089
+MPSImage[0x18f8635ec] <+100>: mov    x0, x19
+MPSImage[0x18f8635f0] <+104>: bl     0x18f8de280
+MPSImage[0x18f8635f4] <+108>: ldp    x29, x30, [sp, #0x20]
+MPSImage[0x18f8635f8] <+112>: ldp    x20, x19, [sp, #0x10]
+MPSImage[0x18f8635fc] <+116>: add    sp, sp, #0x30
+MPSImage[0x18f863600] <+120>: retab  
+
+MPSImage`___lldb_unnamed_symbol596:
+MPSImage[0x18f863604] <+0>:   adrp   x8, 373865
+
+MPSRayIntersector`___lldb_unnamed_symbol594:
+MPSRayIntersector[0x18f48eb3c] <+0>:   pacibsp 
+MPSRayIntersector[0x18f48eb40] <+4>:   stp    x29, x30, [sp, #-0x10]!
+MPSRayIntersector[0x18f48eb44] <+8>:   mov    x29, sp
+MPSRayIntersector[0x18f48eb48] <+12>:  sub    sp, sp, #0x10
+MPSRayIntersector[0x18f48eb4c] <+16>:  adrp   x8, 357177
+MPSRayIntersector[0x18f48eb50] <+20>:  ldr    x8, [x8, #0xa58]
+MPSRayIntersector[0x18f48eb54] <+24>:  ldr    x8, [x8]
+MPSRayIntersector[0x18f48eb58] <+28>:  stur   x8, [x29, #-0x8]
+MPSRayIntersector[0x18f48eb5c] <+32>:  ldr    w8, [x0, #0x28]
+MPSRayIntersector[0x18f48eb60] <+36>:  ldr    w9, [x0, #0x34]
+MPSRayIntersector[0x18f48eb64] <+40>:  sub    w9, w9, #0x1
+MPSRayIntersector[0x18f48eb68] <+44>:  mul    w8, w9, w8
+MPSRayIntersector[0x18f48eb6c] <+48>:  ubfiz  x9, x8, #3, #32
+MPSRayIntersector[0x18f48eb70] <+52>:  add    x8, x9, #0xf
+MPSRayIntersector[0x18f48eb74] <+56>:  and    x8, x8, #0xffffffff0
+MPSRayIntersector[0x18f48eb78] <+60>:  adrp   x17, 390471
+MPSRayIntersector[0x18f48eb7c] <+64>:  add    x17, x17, #0xb38
+MPSRayIntersector[0x18f48eb80] <+68>:  ldr    x16, [x17]
+MPSRayIntersector[0x18f48eb84] <+72>:  blraa  x16, x17
+MPSRayIntersector[0x18f48eb88] <+76>:  mov    x9, sp
+MPSRayIntersector[0x18f48eb8c] <+80>:  sub    x8, x9, x8
+MPSRayIntersector[0x18f48eb90] <+84>:  mov    sp, x8
+MPSRayIntersector[0x18f48eb94] <+88>:  mov    x12, #0x0                 ; =0 
+MPSRayIntersector[0x18f48eb98] <+92>:  mov    w11, #0x1                 ; =1 
+MPSRayIntersector[0x18f48eb9c] <+96>:  mov    x9, #0x100000000          ; =4294967296 
+MPSRayIntersector[0x18f48eba0] <+100>: mov    x10, x8
+MPSRayIntersector[0x18f48eba4] <+104>: add    x13, x1, x12, lsl #5
+MPSRayIntersector[0x18f48eba8] <+108>: ldr    w13, [x13, #0x1c]
+MPSRayIntersector[0x18f48ebac] <+112>: cmp    w13, #0x1
+MPSRayIntersector[0x18f48ebb0] <+116>: b.lt   0x18f48ec98               ; <+348>
+MPSRayIntersector[0x18f48ebb4] <+120>: ldp    x13, x14, [x2]
+MPSRayIntersector[0x18f48ebb8] <+124>: ldr    x13, [x13]
+MPSRayIntersector[0x18f48ebbc] <+128>: add    x12, x13, x12, lsl #5
+MPSRayIntersector[0x18f48ebc0] <+132>: ldr    w13, [x14]
+MPSRayIntersector[0x18f48ebc4] <+136>: cmp    w13, w11
+MPSRayIntersector[0x18f48ebc8] <+140>: csel   w13, w13, w11, hi
+MPSRayIntersector[0x18f48ebcc] <+144>: str    w13, [x14]
+MPSRayIntersector[0x18f48ebd0] <+148>: ucvtf  s0, w11
+MPSRayIntersector[0x18f48ebd4] <+152>: ldr    x13, [x2, #0x10]
+MPSRayIntersector[0x18f48ebd8] <+156>: ldr    s1, [x13]
+MPSRayIntersector[0x18f48ebdc] <+160>: fadd   s0, s1, s0
+MPSRayIntersector[0x18f48ebe0] <+164>: str    s0, [x13]
+MPSRayIntersector[0x18f48ebe4] <+168>: ldr    d0, [x12]
+MPSRayIntersector[0x18f48ebe8] <+172>: add    x13, x12, #0x8
+MPSRayIntersector[0x18f48ebec] <+176>: ld1.s  { v0 }[2], [x13]
+MPSRayIntersector[0x18f48ebf0] <+180>: ldr    d1, [x12, #0x10]
+MPSRayIntersector[0x18f48ebf4] <+184>: add    x13, x12, #0x18
+MPSRayIntersector[0x18f48ebf8] <+188>: ld1.s  { v1 }[2], [x13]
+MPSRayIntersector[0x18f48ebfc] <+192>: ldp    x13, x14, [x2, #0x18]
+MPSRayIntersector[0x18f48ec00] <+196>: fsub.4s v0, v1, v0
+MPSRayIntersector[0x18f48ec04] <+200>: mov    s1, v0[2]
+MPSRayIntersector[0x18f48ec08] <+204>: ext.16b v2, v0, v0, #0x4
+MPSRayIntersector[0x18f48ec0c] <+208>: fmul.2s v2, v0, v2
+MPSRayIntersector[0x18f48ec10] <+212>: fmadd  s0, s0, s1, s2
+MPSRayIntersector[0x18f48ec14] <+216>: mov    s1, v2[1]
+MPSRayIntersector[0x18f48ec18] <+220>: fadd   s0, s1, s0
+MPSRayIntersector[0x18f48ec1c] <+224>: fadd   s0, s0, s0
+MPSRayIntersector[0x18f48ec20] <+228>: ldr    s1, [x13, #0x34]
+MPSRayIntersector[0x18f48ec24] <+232>: ucvtf  s1, s1
+MPSRayIntersector[0x18f48ec28] <+236>: fmul   s0, s0, s1
+MPSRayIntersector[0x18f48ec2c] <+240>: ldr    x13, [x2, #0x28]
+MPSRayIntersector[0x18f48ec30] <+244>: ldr    s1, [x13]
+MPSRayIntersector[0x18f48ec34] <+248>: ldr    s2, [x14]
+MPSRayIntersector[0x18f48ec38] <+252>: fmadd  s0, s1, s0, s2
+MPSRayIntersector[0x18f48ec3c] <+256>: str    s0, [x14]
+MPSRayIntersector[0x18f48ec40] <+260>: ldp    x13, x14, [x2, #0x30]
+MPSRayIntersector[0x18f48ec44] <+264>: ldr    w15, [x13]
+MPSRayIntersector[0x18f48ec48] <+268>: add    w15, w15, #0x1
+MPSRayIntersector[0x18f48ec4c] <+272>: str    w15, [x13]
+MPSRayIntersector[0x18f48ec50] <+276>: ldr    w13, [x12, #0x1c]
+MPSRayIntersector[0x18f48ec54] <+280>: scvtf  s0, w13
+MPSRayIntersector[0x18f48ec58] <+284>: ldr    s1, [x14]
+MPSRayIntersector[0x18f48ec5c] <+288>: fadd   s0, s1, s0
+MPSRayIntersector[0x18f48ec60] <+292>: str    s0, [x14]
+MPSRayIntersector[0x18f48ec64] <+296>: cmp    w13, #0x1
+MPSRayIntersector[0x18f48ec68] <+300>: b.lt   0x18f48ed8c               ; <+592>
+MPSRayIntersector[0x18f48ec6c] <+304>: add    x11, x9, x11, lsl #32
+MPSRayIntersector[0x18f48ec70] <+308>: add    w13, w13, #0x1
+MPSRayIntersector[0x18f48ec74] <+312>: ldr    w14, [x12, #0xc]
+MPSRayIntersector[0x18f48ec78] <+316>: add    w14, w13, w14
+MPSRayIntersector[0x18f48ec7c] <+320>: sub    w14, w14, #0x2
+MPSRayIntersector[0x18f48ec80] <+324>: orr    x14, x11, x14
+MPSRayIntersector[0x18f48ec84] <+328>: str    x14, [x10], #0x8
+MPSRayIntersector[0x18f48ec88] <+332>: sub    w13, w13, #0x1
+MPSRayIntersector[0x18f48ec8c] <+336>: cmp    w13, #0x1
+MPSRayIntersector[0x18f48ec90] <+340>: b.hi   0x18f48ec74               ; <+312>
+MPSRayIntersector[0x18f48ec94] <+344>: b      0x18f48ed8c               ; <+592>
+MPSRayIntersector[0x18f48ec98] <+348>: ldp    x13, x14, [x3]
+MPSRayIntersector[0x18f48ec9c] <+352>: ldr    x13, [x13]
+MPSRayIntersector[0x18f48eca0] <+356>: add    x12, x13, x12, lsl #5
+MPSRayIntersector[0x18f48eca4] <+360>: ldr    w13, [x14]
+MPSRayIntersector[0x18f48eca8] <+364>: cmp    w13, w11
+MPSRayIntersector[0x18f48ecac] <+368>: csel   w13, w13, w11, hi
+MPSRayIntersector[0x18f48ecb0] <+372>: str    w13, [x14]
+MPSRayIntersector[0x18f48ecb4] <+376>: ucvtf  s0, w11
+MPSRayIntersector[0x18f48ecb8] <+380>: ldp    x13, x14, [x3, #0x10]
+MPSRayIntersector[0x18f48ecbc] <+384>: ldr    s1, [x13]
+MPSRayIntersector[0x18f48ecc0] <+388>: fadd   s0, s1, s0
+MPSRayIntersector[0x18f48ecc4] <+392>: str    s0, [x13]
+MPSRayIntersector[0x18f48ecc8] <+396>: ldr    d0, [x12]
+MPSRayIntersector[0x18f48eccc] <+400>: add    x13, x12, #0x8
+MPSRayIntersector[0x18f48ecd0] <+404>: ld1.s  { v0 }[2], [x13]
+MPSRayIntersector[0x18f48ecd4] <+408>: ldr    d1, [x12, #0x10]
+MPSRayIntersector[0x18f48ecd8] <+412>: add    x13, x12, #0x18
+MPSRayIntersector[0x18f48ecdc] <+416>: ld1.s  { v1 }[2], [x13]
+MPSRayIntersector[0x18f48ece0] <+420>: ldp    x13, x15, [x3, #0x20]
+MPSRayIntersector[0x18f48ece4] <+424>: ldr    w16, [x13]
+MPSRayIntersector[0x18f48ece8] <+428>: cmp    w16, w11
+MPSRayIntersector[0x18f48ecec] <+432>: csel   w11, w16, w11, lo
+MPSRayIntersector[0x18f48ecf0] <+436>: fsub.4s v0, v1, v0
+MPSRayIntersector[0x18f48ecf4] <+440>: mov    s1, v0[2]
+MPSRayIntersector[0x18f48ecf8] <+444>: ext.16b v2, v0, v0, #0x4
+MPSRayIntersector[0x18f48ecfc] <+448>: fmul.2s v2, v0, v2
+MPSRayIntersector[0x18f48ed00] <+452>: fmadd  s0, s0, s1, s2
+MPSRayIntersector[0x18f48ed04] <+456>: mov    s1, v2[1]
+MPSRayIntersector[0x18f48ed08] <+460>: fadd   s0, s1, s0
+MPSRayIntersector[0x18f48ed0c] <+464>: fadd   s0, s0, s0
+MPSRayIntersector[0x18f48ed10] <+468>: ldr    w12, [x12, #0x1c]
+MPSRayIntersector[0x18f48ed14] <+472>: str    w11, [x13]
+MPSRayIntersector[0x18f48ed18] <+476>: ldr    w11, [x15]
+
+AppleVA`___lldb_unnamed_symbol594:
+AppleVA[0x1918d53a4] <+0>:   pacibsp 
+AppleVA[0x1918d53a8] <+4>:   sub    sp, sp, #0xb0
+AppleVA[0x1918d53ac] <+8>:   stp    x28, x27, [sp, #0x50]
+AppleVA[0x1918d53b0] <+12>:  stp    x26, x25, [sp, #0x60]
+AppleVA[0x1918d53b4] <+16>:  stp    x24, x23, [sp, #0x70]
+AppleVA[0x1918d53b8] <+20>:  stp    x22, x21, [sp, #0x80]
+AppleVA[0x1918d53bc] <+24>:  stp    x20, x19, [sp, #0x90]
+AppleVA[0x1918d53c0] <+28>:  stp    x29, x30, [sp, #0xa0]
+AppleVA[0x1918d53c4] <+32>:  add    x29, sp, #0xa0
+AppleVA[0x1918d53c8] <+36>:  mov    x23, x5
+AppleVA[0x1918d53cc] <+40>:  str    x4, [sp, #0x48]
+AppleVA[0x1918d53d0] <+44>:  mov    x24, x3
+AppleVA[0x1918d53d4] <+48>:  mov    x26, x2
+AppleVA[0x1918d53d8] <+52>:  mov    x21, x1
+AppleVA[0x1918d53dc] <+56>:  mov    x19, x0
+AppleVA[0x1918d53e0] <+60>:  ldrsw  x20, [x0, #0x58]
+AppleVA[0x1918d53e4] <+64>:  mov    x0, x1
+AppleVA[0x1918d53e8] <+68>:  mov    x1, #0x0                  ; =0 
+AppleVA[0x1918d53ec] <+72>:  bl     0x1918f7954               ; symbol stub for: CVPixelBufferLockBaseAddress
+AppleVA[0x1918d53f0] <+76>:  mov    x0, x21
+AppleVA[0x1918d53f4] <+80>:  bl     0x1918f7914               ; symbol stub for: CVPixelBufferGetBaseAddress
+AppleVA[0x1918d53f8] <+84>:  mov    x27, x0
+AppleVA[0x1918d53fc] <+88>:  mov    x0, x21
+AppleVA[0x1918d5400] <+92>:  bl     0x1918f7924               ; symbol stub for: CVPixelBufferGetBytesPerRow
+AppleVA[0x1918d5404] <+96>:  mov    x28, x0
+AppleVA[0x1918d5408] <+100>: mov    x0, x21
+AppleVA[0x1918d540c] <+104>: bl     0x1918f7944               ; symbol stub for: CVPixelBufferGetWidth
+AppleVA[0x1918d5410] <+108>: mov    x22, x0
+AppleVA[0x1918d5414] <+112>: mov    x0, x21
+AppleVA[0x1918d5418] <+116>: bl     0x1918f7934               ; symbol stub for: CVPixelBufferGetHeight
+AppleVA[0x1918d541c] <+120>: mov    x25, x0
+AppleVA[0x1918d5420] <+124>: mov    x0, x21
+AppleVA[0x1918d5424] <+128>: mov    x1, #0x0                  ; =0 
+AppleVA[0x1918d5428] <+132>: bl     0x1918f79a4               ; symbol stub for: CVPixelBufferUnlockBaseAddress
+AppleVA[0x1918d542c] <+136>: ldr    w8, [x19, #0x60]
+AppleVA[0x1918d5430] <+140>: cmp    w8, w22
+AppleVA[0x1918d5434] <+144>: b.ne   0x1918d5600               ; <+604>
+AppleVA[0x1918d5438] <+148>: ldr    w8, [x19, #0x64]
+AppleVA[0x1918d543c] <+152>: cmp    w8, w25
+AppleVA[0x1918d5440] <+156>: b.ne   0x1918d5610               ; <+620>
+AppleVA[0x1918d5444] <+160>: cbz    x21, 0x1918d5624          ; <+640>
+AppleVA[0x1918d5448] <+164>: cbz    x27, 0x1918d5624          ; <+640>
+AppleVA[0x1918d544c] <+168>: cbz    x26, 0x1918d5630          ; <+652>
+AppleVA[0x1918d5450] <+172>: cbz    x24, 0x1918d5630          ; <+652>
+AppleVA[0x1918d5454] <+176>: ldr    w8, [x19, #0x10]
+AppleVA[0x1918d5458] <+180>: cmp    w8, #0x2
+AppleVA[0x1918d545c] <+184>: b.ne   0x1918d563c               ; <+664>
+AppleVA[0x1918d5460] <+188>: ldrb   w8, [x19, #0x121]
+AppleVA[0x1918d5464] <+192>: str    x23, [sp, #0x38]
+AppleVA[0x1918d5468] <+196>: tbnz   w8, #0x0, 0x1918d5474     ; <+208>
+AppleVA[0x1918d546c] <+200>: ldr    w8, [x19, #0x118]
+AppleVA[0x1918d5470] <+204>: cbz    w8, 0x1918d57cc           ; <+1064>
+AppleVA[0x1918d5474] <+208>: add    x9, x19, #0xb8
+AppleVA[0x1918d5478] <+212>: ldr    w8, [x19, #0x11c]
+AppleVA[0x1918d547c] <+216>: str    x9, [sp, #0x30]
+AppleVA[0x1918d5480] <+220>: ldr    x8, [x9, x8, lsl #3]
+AppleVA[0x1918d5484] <+224>: lsl    w9, w20, #2
+AppleVA[0x1918d5488] <+228>: add    x8, x8, w9, sxtw
+AppleVA[0x1918d548c] <+232>: stp    x8, x9, [sp, #0x20]
+AppleVA[0x1918d5490] <+236>: str    x25, [sp, #0x40]
+AppleVA[0x1918d5494] <+240>: cmp    w25, #0x1
+AppleVA[0x1918d5498] <+244>: b.lt   0x1918d54d4               ; <+304>
+AppleVA[0x1918d549c] <+248>: lsl    w8, w22, #1
+AppleVA[0x1918d54a0] <+252>: sxtw   x21, w8
+AppleVA[0x1918d54a4] <+256>: sxtw   x23, w28
+AppleVA[0x1918d54a8] <+260>: ldr    x8, [sp, #0x40]
+AppleVA[0x1918d54ac] <+264>: and    x25, x8, #0x7fffffff
+AppleVA[0x1918d54b0] <+268>: ldr    x28, [sp, #0x20]
+AppleVA[0x1918d54b4] <+272>: mov    x0, x28
+AppleVA[0x1918d54b8] <+276>: mov    x1, x27
+AppleVA[0x1918d54bc] <+280>: mov    x2, x21
+AppleVA[0x1918d54c0] <+284>: bl     0x1918f7d34               ; symbol stub for: memcpy
+AppleVA[0x1918d54c4] <+288>: add    x27, x27, x23
+AppleVA[0x1918d54c8] <+292>: add    x28, x28, x20
+AppleVA[0x1918d54cc] <+296>: subs   x25, x25, #0x1
+AppleVA[0x1918d54d0] <+300>: b.ne   0x1918d54b4               ; <+272>
+AppleVA[0x1918d54d4] <+304>: ldr    x11, [sp, #0x40]
+AppleVA[0x1918d54d8] <+308>: add    w8, w11, #0x1f
+AppleVA[0x1918d54dc] <+312>: and    w8, w8, #0xffffffe0
+AppleVA[0x1918d54e0] <+316>: subs   w9, w8, w11
+AppleVA[0x1918d54e4] <+320>: b.eq   0x1918d5528               ; <+388>
+AppleVA[0x1918d54e8] <+324>: cmp    w9, #0x1
+AppleVA[0x1918d54ec] <+328>: b.lt   0x1918d5528               ; <+388>
+AppleVA[0x1918d54f0] <+332>: mov    x9, x11
+AppleVA[0x1918d54f4] <+336>: sxtw   x9, w9
+AppleVA[0x1918d54f8] <+340>: sub    x10, x9, #0x1
+AppleVA[0x1918d54fc] <+344>: ldr    x12, [sp, #0x20]
+AppleVA[0x1918d5500] <+348>: madd   x21, x10, x20, x12
+AppleVA[0x1918d5504] <+352>: smaddl x27, w20, w9, x12
+AppleVA[0x1918d5508] <+356>: sub    w23, w11, w8
+AppleVA[0x1918d550c] <+360>: mov    x0, x27
+AppleVA[0x1918d5510] <+364>: mov    x1, x21
+AppleVA[0x1918d5514] <+368>: mov    x2, x20
+AppleVA[0x1918d5518] <+372>: bl     0x1918f7d34               ; symbol stub for: memcpy
+AppleVA[0x1918d551c] <+376>: add    x27, x27, x20
+AppleVA[0x1918d5520] <+380>: adds   w23, w23, #0x1
+AppleVA[0x1918d5524] <+384>: b.lo   0x1918d550c               ; <+360>
+AppleVA[0x1918d5528] <+388>: ldr    x8, [sp, #0x28]
+AppleVA[0x1918d552c] <+392>: sxtw   x11, w8
+AppleVA[0x1918d5530] <+396>: add    x28, x19, #0x128
+AppleVA[0x1918d5534] <+400>: ldr    w8, [x19, #0x11c]
+AppleVA[0x1918d5538] <+404>: str    x26, [x28, x8, lsl #3]
+AppleVA[0x1918d553c] <+408>: add    x10, x19, #0x140
+AppleVA[0x1918d5540] <+412>: ldr    x9, [sp, #0x48]
+AppleVA[0x1918d5544] <+416>: stp    x10, x11, [sp, #0x20]
+AppleVA[0x1918d5548] <+420>: str    x9, [x10, x8, lsl #3]
+AppleVA[0x1918d554c] <+424>: add    x9, x19, #0x158
+AppleVA[0x1918d5550] <+428>: str    x9, [sp, #0x48]
+AppleVA[0x1918d5554] <+432>: str    x24, [x9, x8, lsl #3]
+AppleVA[0x1918d5558] <+436>: add    x9, x19, #0x170
+AppleVA[0x1918d555c] <+440>: str    x9, [sp, #0x18]
+AppleVA[0x1918d5560] <+444>: ldr    x10, [sp, #0x38]
+AppleVA[0x1918d5564] <+448>: str    x10, [x9, x8, lsl #3]
+AppleVA[0x1918d5568] <+452>: ldr    w27, [x19, #0x118]
+AppleVA[0x1918d556c] <+456>: sub    w8, w27, #0x1
+AppleVA[0x1918d5570] <+460>: cmp    x27, #0x0
+AppleVA[0x1918d5574] <+464>: mov    w9, #0x2                  ; =2 
+AppleVA[0x1918d5578] <+468>: csel   w25, w9, w8, eq
+AppleVA[0x1918d557c] <+472>: cmp    x27, #0x2
+AppleVA[0x1918d5580] <+476>: csinc  w8, wzr, w27, eq
+
+(lldb) disassemble -a 0x1000059b0 -c 80
+remotectl`___lldb_unnamed_symbol594:
+remotectl[0x1000059b0] <+0>:   pacibsp 
+remotectl[0x1000059b4] <+4>:   stp    x20, x19, [sp, #-0x20]!
+remotectl[0x1000059b8] <+8>:   stp    x29, x30, [sp, #0x10]
+remotectl[0x1000059bc] <+12>:  add    x29, sp, #0x10
+remotectl[0x1000059c0] <+16>:  mov    x20, x1
+remotectl[0x1000059c4] <+20>:  bl     0x10001d18c               ; symbol stub for: objc_retain
+remotectl[0x1000059c8] <+24>:  mov    x19, x0
+remotectl[0x1000059cc] <+28>:  bl     0x10001d57c               ; symbol stub for: remote_device_get_state
+remotectl[0x1000059d0] <+32>:  cmp    w0, #0x2
+remotectl[0x1000059d4] <+36>:  b.ne   0x100005a10               ; <+96>
+remotectl[0x1000059d8] <+40>:  mov    x0, x19
+remotectl[0x1000059dc] <+44>:  mov    x1, x20
+remotectl[0x1000059e0] <+48>:  bl     0x10001d4cc               ; symbol stub for: remote_device_copy_service
+remotectl[0x1000059e4] <+52>:  mov    x20, x0
+remotectl[0x1000059e8] <+56>:  mov    x0, x19
+remotectl[0x1000059ec] <+60>:  bl     0x10001d17c               ; symbol stub for: objc_release
+remotectl[0x1000059f0] <+64>:  mov    x0, x20
+remotectl[0x1000059f4] <+68>:  ldp    x29, x30, [sp, #0x10]
+remotectl[0x1000059f8] <+72>:  ldp    x20, x19, [sp], #0x20
+remotectl[0x1000059fc] <+76>:  autibsp 
+remotectl[0x100005a00] <+80>:  eor    x16, x30, x30, lsl #1
+remotectl[0x100005a04] <+84>:  tbz    x16, #0x3e, 0x100005a0c   ; <+92>
+remotectl[0x100005a08] <+88>:  brk    #0xc471
+remotectl[0x100005a0c] <+92>:  b      0x10001d14c               ; symbol stub for: objc_autoreleaseReturnValue
+remotectl[0x100005a10] <+96>:  mov    x0, x19
+remotectl[0x100005a14] <+100>: bl     0x10001bab4               ; ___lldb_unnamed_symbol909
+
+remotectl`___lldb_unnamed_symbol595:
+remotectl[0x100005a18] <+0>:   pacibsp 
+remotectl[0x100005a1c] <+4>:   sub    sp, sp, #0x40
+remotectl[0x100005a20] <+8>:   stp    x22, x21, [sp, #0x10]
+remotectl[0x100005a24] <+12>:  stp    x20, x19, [sp, #0x20]
+remotectl[0x100005a28] <+16>:  stp    x29, x30, [sp, #0x30]
+remotectl[0x100005a2c] <+20>:  add    x29, sp, #0x30
+remotectl[0x100005a30] <+24>:  mov    x20, x1
+remotectl[0x100005a34] <+28>:  bl     0x10001d18c               ; symbol stub for: objc_retain
+remotectl[0x100005a38] <+32>:  mov    x19, x0
+remotectl[0x100005a3c] <+36>:  adrp   x8, 27
+remotectl[0x100005a40] <+40>:  add    x8, x8, #0x2f8            ; ""
+remotectl[0x100005a44] <+44>:  cmp    x20, #0x0
+remotectl[0x100005a48] <+48>:  csel   x20, x8, x20, eq
+remotectl[0x100005a4c] <+52>:  bl     0x10001d67c               ; symbol stub for: remote_service_get_version
+remotectl[0x100005a50] <+56>:  cbz    x0, 0x100005a64           ; <+76>
+remotectl[0x100005a54] <+60>:  stp    x20, x0, [sp]
+remotectl[0x100005a58] <+64>:  adrp   x0, 26
+remotectl[0x100005a5c] <+68>:  add    x0, x0, #0x723            ; "%sVersion: %lld\n"
+remotectl[0x100005a60] <+72>:  bl     0x10001d2dc               ; symbol stub for: printf
+remotectl[0x100005a64] <+76>:  mov    x0, x19
+remotectl[0x100005a68] <+80>:  bl     0x10001d64c               ; symbol stub for: remote_service_copy_properties
+remotectl[0x100005a6c] <+84>:  mov    x21, x0
+remotectl[0x100005a70] <+88>:  bl     0x10001db1c               ; symbol stub for: xpc_dictionary_get_count
+remotectl[0x100005a74] <+92>:  cbz    x0, 0x100005aac           ; <+148>
+remotectl[0x100005a78] <+96>:  str    x20, [sp]
+remotectl[0x100005a7c] <+100>: adrp   x0, 26
+remotectl[0x100005a80] <+104>: add    x0, x0, #0x734            ; "%sProperties: "
+remotectl[0x100005a84] <+108>: bl     0x10001d2dc               ; symbol stub for: printf
+remotectl[0x100005a88] <+112>: mov    x0, x21
+remotectl[0x100005a8c] <+116>: bl     0x10001dacc               ; symbol stub for: xpc_copy_clean_description
+remotectl[0x100005a90] <+120>: mov    x22, x0
+remotectl[0x100005a94] <+124>: mov    x1, x20
+remotectl[0x100005a98] <+128>: bl     0x100005adc               ; ___lldb_unnamed_symbol596
+remotectl[0x100005a9c] <+132>: mov    x0, x22
+remotectl[0x100005aa0] <+136>: bl     0x10001cf2c               ; symbol stub for: free
+remotectl[0x100005aa4] <+140>: mov    w0, #0xa                  ; =10 
+remotectl[0x100005aa8] <+144>: bl     0x10001d2fc               ; symbol stub for: putchar
+remotectl[0x100005aac] <+148>: mov    x0, x21
+remotectl[0x100005ab0] <+152>: bl     0x10001d17c               ; symbol stub for: objc_release
+remotectl[0x100005ab4] <+156>: mov    x0, x19
+remotectl[0x100005ab8] <+160>: ldp    x29, x30, [sp, #0x30]
+remotectl[0x100005abc] <+164>: ldp    x20, x19, [sp, #0x20]
+remotectl[0x100005ac0] <+168>: ldp    x22, x21, [sp, #0x10]
+remotectl[0x100005ac4] <+172>: add    sp, sp, #0x40
+remotectl[0x100005ac8] <+176>: autibsp 
+remotectl[0x100005acc] <+180>: eor    x16, x30, x30, lsl #1
+remotectl[0x100005ad0] <+184>: tbz    x16, #0x3e, 0x100005ad8   ; <+192>
+remotectl[0x100005ad4] <+188>: brk    #0xc471
+remotectl[0x100005ad8] <+192>: b      0x10001d17c               ; symbol stub for: objc_release
+
+remotectl`___lldb_unnamed_symbol596:
+remotectl[0x100005adc] <+0>:   ldrb   w8, [x0]
+remotectl[0x100005ae0] <+4>:   cbz    w8, 0x100005b44           ; <+104>
+remotectl[0x100005ae4] <+8>:   pacibsp 
+remotectl[0x100005ae8] <+12>:  stp    x22, x21, [sp, #-0x30]!
+remotectl[0x100005aec] <+16>:  stp    x20, x19, [sp, #0x10]
+(lldb) disassemble -a 0x100006700 -c 120
+remotectl`___lldb_unnamed_symbol609:
+remotectl[0x1000066c8] <+0>:   pacibsp 
+remotectl[0x1000066cc] <+4>:   stp    x29, x30, [sp, #-0x10]!
+remotectl[0x1000066d0] <+8>:   mov    x29, sp
+remotectl[0x1000066d4] <+12>:  cbnz   w1, 0x100006700           ; <+56>
+remotectl[0x1000066d8] <+16>:  adrp   x8, 30
+remotectl[0x1000066dc] <+20>:  ldr    x8, [x8, #0xd20]
+remotectl[0x1000066e0] <+24>:  ldr    x3, [x8]
+remotectl[0x1000066e4] <+28>:  adrp   x0, 25
+remotectl[0x1000066e8] <+32>:  add    x0, x0, #0xa2e            ; "File Transfer Complete!\n"

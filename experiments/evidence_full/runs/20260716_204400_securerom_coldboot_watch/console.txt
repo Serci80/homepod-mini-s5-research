@@ -1,0 +1,6 @@
+start_utc=2026-07-16T18:44:00Z secs=120
+OPERATOR: Jetzt 1x USB-C am HomePod ziehen, 5s warten, wieder stecken (Coldboot).
+seen_1227=0 seen_f014=0 end_utc=2026-07-16T18:46:00Z
+1216 0x12B0
+   1 usb_pid
+OUT=evidence/runs/20260716_204400_securerom_coldboot_watch

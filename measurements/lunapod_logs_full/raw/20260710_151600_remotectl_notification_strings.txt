@@ -1,0 +1,10 @@
+1ec5b trampoline
+1ef80 usage: remotectl trampoline [-2 fd] service_name command args ... [ -- [-2 fd] service_name command args ... ]
+1fe54 rsdtrampoline
+1ffaf ProxyCommand /usr/local/bin/remotectl netcat -F %h com.apple.internal.ssh
+1fffa ProxyUseFdpass yes
+20c43 proxyConnection
+21697 Trampoline started for "%{public}s" -> %{public}s
+221d4 isProxy
+22b9d proxyConnection
+22bd4 proxyConnection

@@ -1,0 +1,21 @@
+Executable=/System/Library/CoreServices/ManagedClient.app/Contents/PlugIns/ADCertificate.profileDomainPlugin/Contents/MacOS/ADCertificate
+Identifier=com.apple.managedclient.profileplugin.ADCertificate
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=1548 flags=0x0(none) hashes=41+3 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=51ed8c04a12e3655847c0a608038f13c091053ff
+CandidateCDHashFull sha256=51ed8c04a12e3655847c0a608038f13c091053ff2246725527e7c0391ccb6ed5
+Hash choices=sha256
+CMSDigest=51ed8c04a12e3655847c0a608038f13c091053ff2246725527e7c0391ccb6ed5
+CMSDigestType=2
+CDHash=51ed8c04a12e3655847c0a608038f13c091053ff
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 7:53:28 AM
+Info.plist entries=21
+TeamIdentifier=not set
+Sealed Resources version=2 rules=3 files=0
+Internal requirements count=1 size=100

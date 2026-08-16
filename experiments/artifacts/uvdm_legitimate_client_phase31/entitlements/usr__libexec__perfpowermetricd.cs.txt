@@ -1,0 +1,21 @@
+Executable=/usr/libexec/perfpowermetricd
+Identifier=com.apple.perfpowermetricd
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=755 flags=0x0(none) hashes=13+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=d6558208c9af9525912be206209342859e46421a
+CandidateCDHashFull sha256=d6558208c9af9525912be206209342859e46421af692940f8751d0671a1e2ef0
+Hash choices=sha256
+CMSDigest=d6558208c9af9525912be206209342859e46421af692940f8751d0671a1e2ef0
+CMSDigestType=2
+CDHash=d6558208c9af9525912be206209342859e46421a
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 8:04:12 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=76

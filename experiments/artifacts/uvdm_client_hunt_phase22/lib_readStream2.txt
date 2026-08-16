@@ -1,0 +1,110 @@
+
+AppleUVDMLibPriv::readStream(void*, unsigned long long, unsigned short, unsigned short*, unsigned char*, unsigned long long, unsigned char):
+0x00000d84:  7f 23 03 d5   pacibsp
+0x00000d88:  fc 6f ba a9   stp	x28, x27, [sp, #-0x60]!
+0x00000d8c:  fa 67 01 a9   stp	x26, x25, [sp, #0x10]
+0x00000d90:  f8 5f 02 a9   stp	x24, x23, [sp, #0x20]
+0x00000d94:  f6 57 03 a9   stp	x22, x21, [sp, #0x30]
+0x00000d98:  f4 4f 04 a9   stp	x20, x19, [sp, #0x40]
+0x00000d9c:  fd 7b 05 a9   stp	fp, lr, [sp, #0x50]
+0x00000da0:  fd 43 01 91   add	fp, sp, #0x50
+0x00000da4:  ff 03 01 d1   sub	sp, sp, #0x40
+0x00000da8:  f5 03 04 aa   mov	x21, x4
+0x00000dac:  f6 03 03 aa   mov	x22, x3
+0x00000db0:  f3 03 01 aa   mov	x19, x1
+0x00000db4:  28 00 00 90   adrp	x8, 0x4000
+0x00000db8:  08 5d 40 f9   ldr	x8, [x8, #0xb8] ; __got.___stack_chk_guard
+0x00000dbc:  08 01 40 f9   ldr	x8, [x8]
+0x00000dc0:  a8 83 1a f8   stur	x8, [fp, #-0x58]
+0x00000dc4:  d8 57 80 52   mov	w24, #0x2be
+0x00000dc8:  18 00 bc 72   movk	w24, #0xe000, lsl #0x10
+0x00000dcc:  1c 04 40 f9   ldr	x28, [x0, #0x8]
+0x00000dd0:  88 3b 40 b9   ldr	w8, [x28, #0x38]
+0x00000dd4:  bf 03 18 f8   stur	xzr, [fp, #-0x80]
+0x00000dd8:  3a 00 00 90   adrp	x26, 0x4000
+0x00000ddc:  5a 63 40 f9   ldr	x26, [x26, #0xc0] ; __got._mach_task_self_
+0x00000de0:  c8 02 00 34   cbz	w8, loc_e38 ; ⤵ 0x58
+0x00000de4:  f7 03 06 aa   mov	x23, x6
+0x00000de8:  f9 03 05 aa   mov	x25, x5
+0x00000dec:  f4 03 02 2a   mov	w20, w2
+0x00000df0:  40 03 40 b9   ldr	w0, [x26]
+0x00000df4:  a1 03 02 d1   sub	x1, fp, #0x80
+0x00000df8:  e2 03 14 aa   mov	x2, x20
+0x00000dfc:  23 00 80 52   mov	w3, #0x1
+0x00000e00:  ee 01 00 94   bl	j__vm_allocate
+0x00000e04:  a8 03 58 f8   ldur	x8, [fp, #-0x80]
+0x00000e08:  bf 83 17 f8   stur	xzr, [fp, #-0x88]
+0x00000e0c:  08 02 00 b4   cbz	x8, loc_e4c ; ⤵ 0x40
+0x00000e10:  97 08 00 34   cbz	w23, loc_f20 ; ⤵ 0x110
+0x00000e14:  f7 03 17 2a   mov	w23, w23
+0x00000e18:  40 03 40 b9   ldr	w0, [x26]
+0x00000e1c:  a1 23 02 d1   sub	x1, fp, #0x88
+0x00000e20:  e2 03 17 aa   mov	x2, x23
+0x00000e24:  23 00 80 52   mov	w3, #0x1
+0x00000e28:  e4 01 00 94   bl	j__vm_allocate
+0x00000e2c:  a0 83 57 f8   ldur	x0, [fp, #-0x88]
+0x00000e30:  c0 07 00 b5   cbnz	x0, loc_f28 ; ⤵ 0xf8
+0x00000e34:  07 00 00 14   b	loc_e50 ; ⤵ 0x1c
+0x00000e38:  ; loc_e38
+0x00000e38:  14 00 80 d2   mov	x20, #0
+0x00000e3c:  17 00 80 d2   mov	x23, #0
+0x00000e40:  bf 83 17 f8   stur	xzr, [fp, #-0x88]
+0x00000e44:  18 0b 00 51   sub	w24, w24, #0x2
+0x00000e48:  02 00 00 14   b	loc_e50 ; ⤵ 0x8
+0x00000e4c:  ; loc_e4c
+0x00000e4c:  17 00 80 d2   mov	x23, #0
+0x00000e50:  ; loc_e50
+0x00000e50:  fb 03 00 91   mov	x27, sp
+0x00000e54:  48 00 80 52   mov	w8, #0x2
+0x00000e58:  a8 43 17 b8   stur	w8, [fp, #-0x8c]
+0x00000e5c:  09 02 80 52   mov	w9, #0x10
+0x00000e60:  31 00 00 90   adrp	x17, 0x4000
+0x00000e64:  31 22 03 91   add	x17, x17, #0xc8 ; __got.___chkstk_darwin
+0x00000e68:  30 02 40 f9   ldr	x16, [x17]
+0x00000e6c:  11 0a 3f d7   blraa	x16, x17
+0x00000e70:  e8 03 00 91   mov	x8, sp
+0x00000e74:  19 41 00 d1   sub	x25, x8, #0x10
+0x00000e78:  3f 03 00 91   mov	sp, x25
+0x00000e7c:  1f 7d 3f a9   stp	xzr, xzr, [x8, #-0x10]
+0x00000e80:  76 00 00 b4   cbz	x22, loc_e8c ; ⤵ 0xc
+0x00000e84:  28 03 40 f9   ldr	x8, [x25]
+0x00000e88:  c8 02 00 79   strh	w8, [x22]
+0x00000e8c:  ; loc_e8c
+0x00000e8c:  28 07 40 f9   ldr	x8, [x25, #0x8]
+0x00000e90:  55 00 00 b4   cbz	x21, loc_e98 ; ⤵ 0x8
+0x00000e94:  a8 02 00 39   strb	w8, [x21]
+0x00000e98:  ; loc_e98
+0x00000e98:  18 01 00 35   cbnz	w24, loc_eb8 ; ⤵ 0x20
+0x00000e9c:  e8 00 00 b5   cbnz	x8, loc_eb8 ; ⤵ 0x1c
+0x00000ea0:  28 03 40 f9   ldr	x8, [x25]
+0x00000ea4:  a8 00 00 b4   cbz	x8, loc_eb8 ; ⤵ 0x14
+0x00000ea8:  a1 03 58 f8   ldur	x1, [fp, #-0x80]
+0x00000eac:  e0 03 13 aa   mov	x0, x19
+0x00000eb0:  e2 03 14 aa   mov	x2, x20
+0x00000eb4:  bd 01 00 94   bl	j__memmove
+0x00000eb8:  ; loc_eb8
+0x00000eb8:  a1 03 58 f8   ldur	x1, [fp, #-0x80]
+0x00000ebc:  21 01 00 b4   cbz	x1, loc_ee0 ; ⤵ 0x24
+0x00000ec0:  40 03 40 b9   ldr	w0, [x26]
+0x00000ec4:  e2 03 14 aa   mov	x2, x20
+0x00000ec8:  c0 01 00 94   bl	j__vm_deallocate
+0x00000ecc:  40 03 40 b9   ldr	w0, [x26]
+0x00000ed0:  a1 83 57 f8   ldur	x1, [fp, #-0x88]
+0x00000ed4:  e2 03 17 aa   mov	x2, x23
+0x00000ed8:  bc 01 00 94   bl	j__vm_deallocate
+0x00000edc:  bf 03 18 f8   stur	xzr, [fp, #-0x80]
+0x00000ee0:  ; loc_ee0
+0x00000ee0:  7f 03 00 91   mov	sp, x27
+0x00000ee4:  a8 83 5a f8   ldur	x8, [fp, #-0x58]
+0x00000ee8:  29 00 00 90   adrp	x9, 0x4000
+0x00000eec:  29 5d 40 f9   ldr	x9, [x9, #0xb8] ; __got.___stack_chk_guard
+0x00000ef0:  29 01 40 f9   ldr	x9, [x9]
+0x00000ef4:  3f 01 08 eb   cmp	x9, x8
+0x00000ef8:  01 05 00 54   b.ne	loc_f98 ; ⤵ 0xa0
+0x00000efc:  e0 03 18 aa   mov	x0, x24
+0x00000f00:  bf 43 01 d1   sub	sp, fp, #0x50
+0x00000f04:  fd 7b 45 a9   ldp	fp, lr, [sp, #0x50]
+0x00000f08:  f4 4f 44 a9   ldp	x20, x19, [sp, #0x40]
+0x00000f0c:  f6 57 43 a9   ldp	x22, x21, [sp, #0x30]
+0x00000f10:  f8 5f 42 a9   ldp	x24, x23, [sp, #0x20]
+

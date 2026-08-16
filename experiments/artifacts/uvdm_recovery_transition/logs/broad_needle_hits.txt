@@ -1,0 +1,89 @@
+scanned=4134
+
+## USBXDCI (4)
+/System/Library/Extensions/IOUSBDeviceFamily.kext/Contents/PlugIns/AppleUSBXDCI.kext/Contents/Info.plist
+/System/Library/Extensions/IOUSBDeviceFamily.kext/Contents/PlugIns/AppleUSBXDCI.kext/Contents/_CodeSignature/CodeResources
+/System/Library/Extensions/IOUSBDeviceFamily.kext/Contents/PlugIns/AppleUSBXDCIARM.kext/Contents/Info.plist
+/System/Library/Extensions/IOUSBDeviceFamily.kext/Contents/PlugIns/AppleUSBXDCIARM.kext/Contents/_CodeSignature/CodeResources
+
+## AppleEmbeddedUSBDevice (2)
+/System/Library/Extensions/AppleUSBLightningAdapter.kext/Contents/Info.plist
+/System/Library/Extensions/AppleEmbeddedUSBHost.kext/Contents/Info.plist
+
+## AppleEmbeddedUSB (49)
+/System/Library/Extensions/AppleUSBHostT7000.kext/Contents/Info.plist
+/System/Library/Extensions/AppleUSBHostT7000.kext/Contents/version.plist
+/System/Library/Extensions/AppleT8011USB.kext/Contents/Info.plist
+/System/Library/Extensions/AppleT8011USB.kext/Contents/version.plist
+/System/Library/Extensions/AppleUSBHSIC.kext/Contents/Info.plist
+/System/Library/Extensions/AppleUSBHSIC.kext/Contents/version.plist
+/System/Library/Extensions/AppleT8027USB.kext/Contents/Info.plist
+/System/Library/Extensions/AppleT8027USB.kext/Contents/version.plist
+/System/Library/Extensions/AppleT8103USB.kext/Contents/Info.plist
+/System/Library/Extensions/AppleT8103USB.kext/Contents/version.plist
+/System/Library/Extensions/AppleUSBLightningAdapter.kext/Contents/Info.plist
+/System/Library/Extensions/AppleEmbeddedUSBHost.kext/Contents/Info.plist
+/System/Library/Extensions/AppleEmbeddedUSBHost.kext/Contents/version.plist
+/System/Library/Extensions/AppleEmbeddedUSBHost.kext/Contents/_CodeSignature/CodeResources
+/System/Library/Extensions/AppleUSBHostS5L8930X.kext/Contents/Info.plist
+/System/Library/Extensions/AppleUSBHostS5L8930X.kext/Contents/version.plist
+/System/Library/Extensions/AppleT8101USB.kext/Contents/Info.plist
+/System/Library/Extensions/AppleT8101USB.kext/Contents/version.plist
+/System/Library/Extensions/AppleT8002USB.kext/Contents/Info.plist
+/System/Library/Extensions/AppleT8002USB.kext/Contents/version.plist
+/System/Library/Extensions/AppleS5L8930XUSB.kext/Contents/Info.plist
+/System/Library/Extensions/AppleS5L8930XUSB.kext/Contents/version.plist
+/System/Library/Extensions/AppleUSBHostT8002.kext/Contents/Info.plist
+/System/Library/Extensions/AppleUSBHostT8002.kext/Contents/version.plist
+/System/Library/Extensions/AppleS5L8960XUSB.kext/Contents/Info.plist
+/System/Library/Extensions/AppleS5L8960XUSB.kext/Contents/version.plist
+/System/Library/Extensions/AppleT8020USB.kext/Contents/Info.plist
+/System/Library/Extensions/AppleT8020USB.kext/Contents/version.plist
+/System/Library/Extensions/AppleT8006USB.kext/Contents/Info.plist
+/System/Library/Extensions/AppleT8006USB.kext/Contents/version.plist
+/System/Library/Extensions/AppleUSBHostT8020.kext/Contents/Info.plist
+/System/Library/Extensions/AppleUSBHostT8020.kext/Contents/version.plist
+/System/Library/Extensions/AppleEmbeddedUSB.kext/Contents/Info.plist
+/System/Library/Extensions/AppleEmbeddedUSB.kext/Contents/version.plist
+/System/Library/Extensions/AppleEmbeddedUSB.kext/Contents/_CodeSignature/CodeResources
+/System/Library/Extensions/AppleUSBHostS5L8960X.kext/Contents/Info.plist
+/System/Library/Extensions/AppleUSBHostS5L8960X.kext/Contents/version.plist
+/System/Library/Extensions/AppleT8301USB.kext/Contents/Info.plist
+/System/Library/Extensions/AppleT8301USB.kext/Contents/version.plist
+/System/Library/Extensions/AppleUSBHostT8011.kext/Contents/Info.plist
+/System/Library/Extensions/AppleUSBHostT8011.kext/Contents/version.plist
+/System/Library/Extensions/AppleUSBEthernetHost.kext/Contents/version.plist
+/System/Library/Extensions/IOUSBHostFamily.kext/Contents/PlugIns/AppleSynopsysUSBXHCI.kext/Contents/Info.plist
+/System/Library/Extensions/IOUSBHostFamily.kext/Contents/PlugIns/AppleSynopsysUSBXHCI.kext/Contents/version.plist
+/System/Library/Extensions/IOUSBHostFamily.kext/Contents/PlugIns/AppleSynopsysUSB40XHCI.kext/Contents/Info.plist
+/System/Library/Extensions/IOUSBHostFamily.kext/Contents/PlugIns/AppleSynopsysUSB40XHCI.kext/Contents/version.plist
+/System/Library/Extensions/IOUSBHostFamily.kext/Contents/PlugIns/AppleEmbeddedUSBXHCIPCI.kext/Contents/Info.plist
+/System/Library/Extensions/IOUSBHostFamily.kext/Contents/PlugIns/AppleEmbeddedUSBXHCIPCI.kext/Contents/version.plist
+/System/Library/Extensions/IOUSBHostFamily.kext/Contents/PlugIns/AppleEmbeddedUSBXHCIPCI.kext/Contents/_CodeSignature/CodeResources
+
+## 0x1281_str (0)
+
+## 1281_recovery_str (2)
+/System/Library/PrivateFrameworks/MobileDevice.framework/MobileDevice
+/System/Library/PrivateFrameworks/MobileDevice.framework/Versions/A/MobileDevice
+
+## UVDM_UUID (1)
+/System/Library/Extensions/AppleUVDM.kext/Contents/PlugIns/AppleUVDMLib.plugin/Contents/Info.plist
+
+## setUVDMMode (0)
+
+## resetAccess (0)
+
+## mUFC (0)
+
+## AppleUVDMLib (2)
+/System/Library/Extensions/AppleUVDM.kext/Contents/PlugIns/AppleUVDMLib.plugin/Contents/Info.plist
+/System/Library/Extensions/AppleUVDM.kext/Contents/PlugIns/AppleUVDMLib.plugin/Contents/MacOS/AppleUVDMLib
+
+## AudioAccessory5,1 (6)
+/System/Library/PrivateFrameworks/MobileDevice.framework/MobileDevice
+/System/Library/PrivateFrameworks/MobileDevice.framework/Versions/A/MobileDevice
+/usr/libexec/sharingd
+/usr/libexec/rapportd
+/usr/libexec/nearbyd
+/Applications/Apple Configurator.app/Contents/MacOS/Apple Configurator

@@ -1,0 +1,30 @@
+system/com.apple.usbmuxd = {
+	active count = 1
+	path = /Library/Apple/System/Library/LaunchDaemons/com.apple.usbmuxd.plist
+	type = LaunchDaemon
+	state = running
+
+	program = /System/Library/PrivateFrameworks/MobileDevice.framework/Versions/A/Resources/usbmuxd
+	arguments = {
+		/System/Library/PrivateFrameworks/MobileDevice.framework/Versions/A/Resources/usbmuxd
+		-launchd
+	}
+
+	default environment = {
+		PATH => /usr/bin:/bin:/usr/sbin:/sbin
+	}
+
+	environment = {
+		OSLogRateLimit => 64
+		MallocSpaceEfficient => 1
+		XPC_SERVICE_NAME => com.apple.usbmuxd
+	}
+
+	domain = system
+	username = _usbmuxd
+	group = _usbmuxd
+
+	minimum runtime = 10
+	base minimum runtime = 10
+	exit timeout = 5
+	runs = 1

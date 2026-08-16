@@ -1,0 +1,8 @@
+=== HAP resolve ===
+(eval):8: command not found: timeout
+=== companion en resolve ===
+(eval):10: command not found: timeout
+=== airplay ===
+(eval):12: command not found: timeout
+=== raop browse short ===
+(eval):14: command not found: timeout

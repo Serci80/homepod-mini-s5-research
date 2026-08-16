@@ -1,0 +1,21 @@
+Executable=/usr/libexec/apache2/mod_authn_socache.so
+Identifier=com.apple.mod_authn_socache
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=596 flags=0x0(none) hashes=13+2 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=e73bb89a534be0de46421984d5ecf895237a9ce9
+CandidateCDHashFull sha256=e73bb89a534be0de46421984d5ecf895237a9ce926d94bc7502761c5d5cdc1a4
+Hash choices=sha256
+CMSDigest=e73bb89a534be0de46421984d5ecf895237a9ce926d94bc7502761c5d5cdc1a4
+CMSDigestType=2
+CDHash=e73bb89a534be0de46421984d5ecf895237a9ce9
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:13:32 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=76

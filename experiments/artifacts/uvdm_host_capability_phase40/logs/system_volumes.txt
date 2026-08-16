@@ -1,0 +1,15 @@
+total 0
+drwxr-xr-x  14 root  wheel   448 Nov 22  2025 .
+drwxr-xr-x@ 10 root  wheel   320 Nov 22  2025 ..
+drwxr-xr-x@  2 root  wheel    64 Nov 22  2025 BaseSystem
+drwxr-xr-x@ 20 root  wheel   640 Dec 21  2025 Data
+drwxr-xr-x@  2 root  wheel    64 Nov 22  2025 FieldService
+drwxr-xr-x@  2 root  wheel    64 Nov 22  2025 FieldServiceDiagnostic
+drwxr-xr-x@  2 root  wheel    64 Nov 22  2025 FieldServiceRepair
+drwxr-xr-x  10 root  wheel   320 Oct 17  2025 Hardware
+drwxr-xr-x   7 root  wheel   224 Nov 14  2025 Preboot
+drwxr-xr-x@  2 root  wheel    64 Nov 22  2025 Recovery
+drwxr-xr-x  42 root  wheel  1344 Aug  2 17:26 Update
+drwxr-xr-x   2 root  wheel    64 Aug  2 18:21 VM
+drwxr-xr-x   7 root  wheel   224 Dec 21  2025 iSCPreboot
+drwxr-xr-x   3 root  wheel    96 Aug  5  2025 xarts

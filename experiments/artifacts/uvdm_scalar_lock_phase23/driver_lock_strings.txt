@@ -1,0 +1,7 @@
+%s::%s - Cannot lock
+%s::%s - atomic4cc failed or couldn't lock
+%s::%s - [%s] Failed to lock for the entire sequence
+%s::%s - Lock alloc failed
+%s::%s - SMC-HPM lock not acquired after writing to their lock key
+lockBus
+%s::%s - SOPx lock not acquired, retrying

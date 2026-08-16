@@ -1,0 +1,21 @@
+Executable=/System/Library/PrivateFrameworks/MediaControl.framework/XPCServices/MediaControlMessageService.xpc/Contents/MacOS/MediaControlMessageService
+Identifier=com.apple.MediaControl.MessageService
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=798 flags=0x0(none) hashes=18+3 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=8055cf85032c486e045ef02fca831ab61bf54694
+CandidateCDHashFull sha256=8055cf85032c486e045ef02fca831ab61bf546942dc203afba664f57568a1446
+Hash choices=sha256
+CMSDigest=8055cf85032c486e045ef02fca831ab61bf546942dc203afba664f57568a1446
+CMSDigestType=2
+CDHash=8055cf85032c486e045ef02fca831ab61bf54694
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:34:57 AM
+Info.plist entries=22
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=88

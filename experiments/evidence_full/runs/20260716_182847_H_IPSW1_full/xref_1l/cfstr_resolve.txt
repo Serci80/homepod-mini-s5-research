@@ -1,0 +1,153 @@
+==== 0x1f48dbe20 ====
+   • Address location          dylib=/System/Library/PrivateFrameworks/AirPlayReceiver.framework/AirPlayReceiver section=__AUTH_CONST.__cfstring
+0x1f48dbe20: _ptr.___CFConstantStringClassReference
+Usage:
+  ipsw dyld dump <DSC> <ADDR> [flags]
+
+Flags:
+  -a, --addr             Output as addresses/uint64s
+  -b, --bytes            Output as bytes
+  -c, --count uint       The number of total items to display
+  -h, --help             help for dump
+  -i, --image string     Dump from image (requires --section)
+  -o, --output string    Output to a file
+  -x, --section string   Dump a specific segment/section (i.e. __TEXT.__text)
+  -s, --size uint        Size of data in bytes
+
+Global Flags:
+      --color           colorize output
+==== 0x1f48de340 ====
+   • Address location          dylib=/System/Library/PrivateFrameworks/AirPlayReceiver.framework/AirPlayReceiver section=__AUTH_CONST.__cfstring
+0x1f48de340: _ptr.___CFConstantStringClassReference
+Usage:
+  ipsw dyld dump <DSC> <ADDR> [flags]
+
+Flags:
+  -a, --addr             Output as addresses/uint64s
+  -b, --bytes            Output as bytes
+  -c, --count uint       The number of total items to display
+  -h, --help             help for dump
+  -i, --image string     Dump from image (requires --section)
+  -o, --output string    Output to a file
+  -x, --section string   Dump a specific segment/section (i.e. __TEXT.__text)
+  -s, --size uint        Size of data in bytes
+
+Global Flags:
+      --color           colorize output
+==== 0x1f48dbe80 ====
+   • Address location          dylib=/System/Library/PrivateFrameworks/AirPlayReceiver.framework/AirPlayReceiver section=__AUTH_CONST.__cfstring
+0x1f48dbe80: _ptr.___CFConstantStringClassReference
+Usage:
+  ipsw dyld dump <DSC> <ADDR> [flags]
+
+Flags:
+  -a, --addr             Output as addresses/uint64s
+  -b, --bytes            Output as bytes
+  -c, --count uint       The number of total items to display
+  -h, --help             help for dump
+  -i, --image string     Dump from image (requires --section)
+  -o, --output string    Output to a file
+  -x, --section string   Dump a specific segment/section (i.e. __TEXT.__text)
+  -s, --size uint        Size of data in bytes
+
+Global Flags:
+      --color           colorize output
+==== 0x1f48de360 ====
+   • Address location          dylib=/System/Library/PrivateFrameworks/AirPlayReceiver.framework/AirPlayReceiver section=__AUTH_CONST.__cfstring
+0x1f48de360: _ptr.___CFConstantStringClassReference
+Usage:
+  ipsw dyld dump <DSC> <ADDR> [flags]
+
+Flags:
+  -a, --addr             Output as addresses/uint64s
+  -b, --bytes            Output as bytes
+  -c, --count uint       The number of total items to display
+  -h, --help             help for dump
+  -i, --image string     Dump from image (requires --section)
+  -o, --output string    Output to a file
+  -x, --section string   Dump a specific segment/section (i.e. __TEXT.__text)
+  -s, --size uint        Size of data in bytes
+
+Global Flags:
+      --color           colorize output
+==== 0x1f48de380 ====
+   • Address location          dylib=/System/Library/PrivateFrameworks/AirPlayReceiver.framework/AirPlayReceiver section=__AUTH_CONST.__cfstring
+0x1f48de380: _ptr.___CFConstantStringClassReference
+Usage:
+  ipsw dyld dump <DSC> <ADDR> [flags]
+
+Flags:
+  -a, --addr             Output as addresses/uint64s
+  -b, --bytes            Output as bytes
+  -c, --count uint       The number of total items to display
+  -h, --help             help for dump
+  -i, --image string     Dump from image (requires --section)
+  -o, --output string    Output to a file
+  -x, --section string   Dump a specific segment/section (i.e. __TEXT.__text)
+  -s, --size uint        Size of data in bytes
+
+Global Flags:
+      --color           colorize output
+==== 0x1f48d6a68 ====
+   • Address location          dylib=/System/Library/PrivateFrameworks/AirPlayReceiver.framework/AirPlayReceiver section=__AUTH_CONST.__const
+0x1f48d6a68: ___block_literal_global.2672
+Usage:
+  ipsw dyld dump <DSC> <ADDR> [flags]
+
+Flags:
+  -a, --addr             Output as addresses/uint64s
+  -b, --bytes            Output as bytes
+  -c, --count uint       The number of total items to display
+  -h, --help             help for dump
+  -i, --image string     Dump from image (requires --section)
+  -o, --output string    Output to a file
+  -x, --section string   Dump a specific segment/section (i.e. __TEXT.__text)
+  -s, --size uint        Size of data in bytes
+
+Global Flags:
+      --color           colorize output
+==== 0x1f48dbf60 ====
+   • Address location          dylib=/System/Library/PrivateFrameworks/AirPlayReceiver.framework/AirPlayReceiver section=__AUTH_CONST.__cfstring
+0x1f48dbf60: _ptr.___CFConstantStringClassReference
+Usage:
+  ipsw dyld dump <DSC> <ADDR> [flags]
+
+Flags:
+  -a, --addr             Output as addresses/uint64s
+  -b, --bytes            Output as bytes
+  -c, --count uint       The number of total items to display
+  -h, --help             help for dump
+  -i, --image string     Dump from image (requires --section)
+  -o, --output string    Output to a file
+  -x, --section string   Dump a specific segment/section (i.e. __TEXT.__text)
+  -s, --size uint        Size of data in bytes
+
+Global Flags:
+      --color           colorize output
+==== 0x1f48dccc0 ====
+   • Address location          dylib=/System/Library/PrivateFrameworks/AirPlayReceiver.framework/AirPlayReceiver section=__AUTH_CONST.__cfstring
+0x1f48dccc0: _ptr.___CFConstantStringClassReference
+Usage:
+  ipsw dyld dump <DSC> <ADDR> [flags]
+
+Flags:
+  -a, --addr             Output as addresses/uint64s
+  -b, --bytes            Output as bytes
+  -c, --count uint       The number of total items to display
+  -h, --help             help for dump
+  -i, --image string     Dump from image (requires --section)
+  -o, --output string    Output to a file
+  -x, --section string   Dump a specific segment/section (i.e. __TEXT.__text)
+  -s, --size uint        Size of data in bytes
+
+Global Flags:
+      --color           colorize output
+==== cstr 0x1aa5d16a0 ====
+   • Address location          dylib=/System/Library/PrivateFrameworks/AirPlayReceiver.framework/AirPlayReceiver section=__TEXT.__cstring
+0x1aa5d16a0: "OSStatus AirPlayReceiverServerControl(CFTypeRef, uint32_t, CFStringRef, CFTypeRef, CFDictionaryRef, CFDictionaryRef *)"
+==== cstr 0x1aa5d1717 ====
+   • Address location          dylib=/System/Library/PrivateFrameworks/AirPlayReceiver.framework/AirPlayReceiver section=__TEXT.__cstring
+0x1aa5d1717: "Clearing PIN\n"
+==== cstr 0x1aa5d1725 ====
+   • Address location          dylib=/System/Library/PrivateFrameworks/AirPlayReceiver.framework/AirPlayReceiver section=__TEXT.__cstring
+0x1aa5d1725: "Prefs changed\n"

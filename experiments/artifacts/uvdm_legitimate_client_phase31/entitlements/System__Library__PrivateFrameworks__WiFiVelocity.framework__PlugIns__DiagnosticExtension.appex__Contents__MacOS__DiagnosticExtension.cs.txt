@@ -1,0 +1,21 @@
+Executable=/System/Library/PrivateFrameworks/WiFiVelocity.framework/PlugIns/DiagnosticExtension.appex/Contents/MacOS/DiagnosticExtension
+Identifier=com.apple.WiFiVelocity.DiagnosticExtension
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=771 flags=0x0(none) hashes=13+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=50a6325dbf98b5be39c746d3c99c91c7caec8579
+CandidateCDHashFull sha256=50a6325dbf98b5be39c746d3c99c91c7caec857919dfa15752d4e70bef8269e1
+Hash choices=sha256
+CMSDigest=50a6325dbf98b5be39c746d3c99c91c7caec857919dfa15752d4e70bef8269e1
+CMSDigestType=2
+CDHash=50a6325dbf98b5be39c746d3c99c91c7caec8579
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=15 Nov 2025 at 3:32:57 AM
+Info.plist entries=21
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=92

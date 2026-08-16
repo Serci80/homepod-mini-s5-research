@@ -1,0 +1,21 @@
+Executable=/usr/libexec/apache2/mod_proxy_fdpass.so
+Identifier=com.apple.mod_proxy_fdpass
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=595 flags=0x0(none) hashes=13+2 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=79765d23b1f7b81992915f6569481ca14a9a832b
+CandidateCDHashFull sha256=79765d23b1f7b81992915f6569481ca14a9a832bcefb64cf6c5642ebc213d832
+Hash choices=sha256
+CMSDigest=79765d23b1f7b81992915f6569481ca14a9a832bcefb64cf6c5642ebc213d832
+CMSDigestType=2
+CDHash=79765d23b1f7b81992915f6569481ca14a9a832b
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:13:28 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=76

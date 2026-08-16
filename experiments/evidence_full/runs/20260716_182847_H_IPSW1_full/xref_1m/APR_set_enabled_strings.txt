@@ -1,0 +1,14 @@
+[%{ptr}] IP_RECV_LINK_ADDR_TYPE enabled=%d
+[%{ptr}] IPV6_RECV_LINK_ADDR_TYPE enabled=%d
+Setting NowPlayingApplicationOverrideEnabled to true
+Setting NowPlayingApplicationOverrideEnabled to false
+MRMediaRemoteSetNowPlayingApplicationOverrideEnabled
+MRMediaRemoteCommandInfoSetEnabled
+ AirPlayEnabled=%s
+ MultiPlayerEnabled=%s
+ NowPlayingSessionDataSourceEnabled=%s
+parallelSetupProcessingEnabled
+BTLE: enabled=%s
+setLatencySensitiveModeEnabled:
+homeDidSetEnableDoorbellChime:
+setIsEnabled:

@@ -1,0 +1,27 @@
+000000000000120c T _AppleUVDMLibFactory
+0000000000000a50 T AppleUVDMLibPriv::readAccess(void*, unsigned long long, unsigned char, unsigned char*, unsigned short, unsigned char*)
+0000000000000d84 T AppleUVDMLibPriv::readStream(void*, unsigned long long, unsigned short, unsigned short*, unsigned char*, unsigned long long, unsigned char)
+000000000000097c T AppleUVDMLibPriv::stopStatic(void*)
+00000000000008e8 T AppleUVDMLibPriv::probeStatic(void*, __CFDictionary const*, unsigned int, int*)
+0000000000000928 T AppleUVDMLibPriv::startStatic(void*, __CFDictionary const*, unsigned int)
+0000000000000bec T AppleUVDMLibPriv::writeAccess(void*, unsigned long long, unsigned char, unsigned short, unsigned char*)
+0000000000000f9c T AppleUVDMLibPriv::writeStream(void*, unsigned long long, unsigned short, unsigned char, unsigned char*)
+0000000000000874 T AppleUVDMLibPriv::addRefStatic(void*)
+00000000000009b0 T AppleUVDMLibPriv::openEndpoint(void*)
+0000000000000a00 T AppleUVDMLibPriv::closeEndpoint(void*)
+0000000000000888 T AppleUVDMLibPriv::releaseStatic(void*)
+0000000000008000 D AppleUVDMLibPriv::sIOCFPlugInVTable
+0000000000008040 D AppleUVDMLibPriv::sAppleUVDMLibVTable
+00000000000006f8 T AppleUVDMLibPriv::queryInterfaceStatic(void*, CFUUIDBytes, void**)
+0000000000001134 T AppleUVDMLibPriv::getTransportParameters(void*, AppleUVDMTransportParameters*)
+00000000000012b0 T AppleUVDMLibPriv::alloc()
+000000000000118c T AppleUVDMLibPriv::lockBus(void*, unsigned long long)
+00000000000011dc T AppleUVDMLibPriv::unlockBus(void*)
+0000000000001324 T AppleUVDMLibPriv::AppleUVDMLibPriv()
+0000000000001328 T AppleUVDMLibPriv::AppleUVDMLibPriv()
+0000000000001450 T AppleUVDMLibPriv::~AppleUVDMLibPriv()
+000000000000144c T AppleUVDMLibPriv::~AppleUVDMLibPriv()
+00000000000013e4 T AppleUVDMLibPriv::~AppleUVDMLibPriv()
+00000000000040f0 S typeinfo for AppleUVDMLibPriv
+000000000000160a S typeinfo name for AppleUVDMLibPriv
+00000000000040d0 S vtable for AppleUVDMLibPriv

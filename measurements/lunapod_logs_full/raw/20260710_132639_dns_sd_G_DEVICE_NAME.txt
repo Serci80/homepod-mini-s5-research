@@ -1,0 +1,11 @@
+DATE: ---Fri 10 Jul 2026---
+13:26:54.155  ...STARTING...
+Timestamp     A/R  Flags         IF  Hostname                               Address                                      TTL
+13:26:54.156  Add  40000003      22  <DEVICE_NAME>.local.                         <PRIVATE_IPV6>n12 4500
+13:26:54.156  Add  40000003      21  <DEVICE_NAME>.local.                         <PRIVATE_IPV6>n11 4500
+13:26:54.156  Add  40000003      11  <DEVICE_NAME>.local.                         <PRIVATE_IPV6>n0  4500
+13:26:54.156  Add  40000003      11  <DEVICE_NAME>.local.                         <PRIVATE_IPV6><0>  4500
+13:26:54.157  Add  40000003      11  <DEVICE_NAME>.local.                         <PRIVATE_IPV6><0>  4500
+13:26:54.157  Add  40000003      22  <DEVICE_NAME>.local.                         0.0.0.0                                      1   No Such Record
+13:26:54.157  Add  40000003      21  <DEVICE_NAME>.local.                         <PRIVATE_IP>                              4500
+13:26:54.157  Add  40000002      11  <DEVICE_NAME>.local.                         <PRIVATE_IP>                                4500

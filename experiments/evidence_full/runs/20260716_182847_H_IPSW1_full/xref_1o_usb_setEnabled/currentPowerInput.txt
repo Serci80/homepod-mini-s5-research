@@ -1,0 +1,90 @@
+   • Loading symbol cache file...
+
++[SBUtils(InsufficientPower) currentPowerInput]
+0x19f0c56d4:  7f 23 03 d5   pacibsp
+0x19f0c56d8:  f4 4f be a9   stp	x20, x19, [sp, #-0x20]!
+0x19f0c56dc:  fd 7b 01 a9   stp	fp, lr, [sp, #0x10]
+0x19f0c56e0:  fd 43 00 91   add	fp, sp, #0x10
+0x19f0c56e4:  f3 03 00 aa   mov	x19, x0
+0x19f0c56e8:  54 de 24 f0   adrp	x20, 0x1e8c90000
+0x19f0c56ec:  80 46 43 f9   ldr	x0, [x20, #0x688] ; "Xr\xb5p"
+0x19f0c56f0:  c2 0c 80 52   mov	w2, #0x66
+0x19f0c56f4:  db 85 07 94   bl	_objc_msgSend$integerForDefault:
+0x19f0c56f8:  1f 04 00 b1   cmn	x0, #0x1
+0x19f0c56fc:  40 01 00 54   b.eq	loc_19f0c5724 ; ⤵ 0x28
+0x19f0c5700:  80 46 43 f9   ldr	x0, [x20, #0x688]
+0x19f0c5704:  c2 0c 80 52   mov	w2, #0x66
+0x19f0c5708:  fd 7b 41 a9   ldp	fp, lr, [sp, #0x10]
+0x19f0c570c:  f4 4f c2 a8   ldp	x20, x19, [sp], #0x20
+0x19f0c5710:  ff 23 03 d5   autibsp
+0x19f0c5714:  d0 07 1e ca   eor	x16, lr, lr, lsl #0x1
+0x19f0c5718:  50 00 f0 b6   tbz	x16, #0x3e, loc_19f0c5720 ; ⤵ 0x8
+0x19f0c571c:  20 8e 38 d4   brk	#0xc471
+0x19f0c5720:  ; loc_19f0c5720
+0x19f0c5720:  d0 85 07 14   b	_objc_msgSend$integerForDefault:
+0x19f0c5724:  ; loc_19f0c5724
+0x19f0c5724:  e0 03 13 aa   mov	x0, x19
+0x19f0c5728:  c6 80 07 94   bl	_objc_msgSend$hasInternalPowerAdapter
+0x19f0c572c:  60 00 00 36   tbz	w0, #0, loc_19f0c5738 ; ⤵ 0xc
+0x19f0c5730:  00 00 80 d2   mov	x0, #0
+0x19f0c5734:  07 00 00 14   b	loc_19f0c5750 ; ⤵ 0x1c
+0x19f0c5738:  ; loc_19f0c5738
+0x19f0c5738:  a8 d4 28 d0   adrp	x8, 0x1f0b5b000
+0x19f0c573c:  08 d9 43 f9   ldr	x8, [x8, #0x7b0] ; _currentPowerInput.onceToken
+0x19f0c5740:  1f 05 00 b1   cmn	x8, #0x1
+0x19f0c5744:  c1 00 00 54   b.ne	loc_19f0c575c ; ⤵ 0x18
+0x19f0c5748:  ; loc_19f0c5748
+0x19f0c5748:  a8 d4 28 d0   adrp	x8, 0x1f0b5b000
+0x19f0c574c:  00 d5 43 f9   ldr	x0, [x8, #0x7a8] ; _currentPowerInput.val
+0x19f0c5750:  ; loc_19f0c5750
+0x19f0c5750:  fd 7b 41 a9   ldp	fp, lr, [sp, #0x10]
+0x19f0c5754:  f4 4f c2 a8   ldp	x20, x19, [sp], #0x20
+0x19f0c5758:  ff 0f 5f d6   retab
+0x19f0c575c:  ; loc_19f0c575c
+0x19f0c575c:  a0 d4 28 d0   adrp	x0, 0x1f0b5b000
+0x19f0c5760:  00 c0 1e 91   add	x0, x0, #0x7b0 ; _currentPowerInput.onceToken
+0x19f0c5764:  a1 6c 2a 90   adrp	x1, 0x1f3e59000
+0x19f0c5768:  21 20 20 91   add	x1, x1, #0x808 ; ___block_literal_global.6547
+0x19f0c576c:  ea 97 05 94   bl	j__dispatch_once
+0x19f0c5770:  f6 ff ff 17   b	loc_19f0c5748 ; ⤴ -0x28
+0x19f0c5774:  00 54 40 39   ldrb	w0, [x0, #0x15]
+0x19f0c5778:  c0 03 5f d6   ret
+0x19f0c577c:  00 04 4a 2d   ldp	s0, s1, [x0, #0x50]
+0x19f0c5780:  02 58 40 bd   ldr	s2, [x0, #0x58]
+0x19f0c5784:  c0 03 5f d6   ret
+0x19f0c5788:  7f 23 03 d5   pacibsp
+0x19f0c578c:  ff c3 01 d1   sub	sp, sp, #0x70
+0x19f0c5790:  eb 2b 01 6d   stp	d11, d10, [sp, #0x10]
+0x19f0c5794:  e9 23 02 6d   stp	d9, d8, [sp, #0x20]
+0x19f0c5798:  f8 5f 03 a9   stp	x24, x23, [sp, #0x30]
+0x19f0c579c:  f6 57 04 a9   stp	x22, x21, [sp, #0x40]
+0x19f0c57a0:  f4 4f 05 a9   stp	x20, x19, [sp, #0x50]
+0x19f0c57a4:  fd 7b 06 a9   stp	fp, lr, [sp, #0x60]
+0x19f0c57a8:  fd 83 01 91   add	fp, sp, #0x60
+0x19f0c57ac:  48 1c a2 4e   mov	v8.16b, v2.16b
+0x19f0c57b0:  29 1c a1 4e   mov	v9.16b, v1.16b
+0x19f0c57b4:  0a 1c a0 4e   mov	v10.16b, v0.16b
+0x19f0c57b8:  f3 03 05 aa   mov	x19, x5
+0x19f0c57bc:  f4 03 04 aa   mov	x20, x4
+0x19f0c57c0:  e3 07 00 f9   str	x3, [sp, #0x8]
+0x19f0c57c4:  f5 03 02 aa   mov	x21, x2
+0x19f0c57c8:  f6 03 00 aa   mov	x22, x0
+0x19f0c57cc:  17 6c 40 f9   ldr	x23, [x0, #0xd8]
+0x19f0c57d0:  e0 03 03 aa   mov	x0, x3
+0x19f0c57d4:  23 29 b7 94   bl	j__objc_retain
+0x19f0c57d8:  e0 03 17 aa   mov	x0, x23
+0x19f0c57dc:  e2 03 15 aa   mov	x2, x21
+0x19f0c57e0:  e3 03 14 aa   mov	x3, x20
+0x19f0c57e4:  e4 03 13 aa   mov	x4, x19
+0x19f0c57e8:  40 1d aa 4e   mov	v0.16b, v10.16b
+0x19f0c57ec:  21 1d a9 4e   mov	v1.16b, v9.16b
+0x19f0c57f0:  02 1d a8 4e   mov	v2.16b, v8.16b
+0x19f0c57f4:  9b 7c 07 94   bl	0x19f2a4a60
+0x19f0c57f8:  c0 6a 40 f9   ldr	x0, [x22, #0xd0]
+0x19f0c57fc:  e2 03 15 aa   mov	x2, x21
+0x19f0c5800:  e3 07 40 f9   ldr	x3, [sp, #0x8]
+0x19f0c5804:  87 7c 07 94   bl	0x19f2a4a20
+0x19f0c5808:  e0 07 40 f9   ldr	x0, [sp, #0x8]
+0x19f0c580c:  fd 7b 46 a9   ldp	fp, lr, [sp, #0x60]
+0x19f0c5810:  f4 4f 45 a9   ldp	x20, x19, [sp, #0x50]
+

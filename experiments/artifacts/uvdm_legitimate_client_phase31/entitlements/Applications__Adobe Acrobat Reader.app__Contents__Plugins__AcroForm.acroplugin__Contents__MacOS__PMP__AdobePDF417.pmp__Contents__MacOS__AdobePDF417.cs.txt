@@ -1,0 +1,21 @@
+Executable=/Applications/Adobe Acrobat Reader.app/Contents/Plugins/AcroForm.acroplugin/Contents/MacOS/PMP/AdobePDF417.pmp/Contents/MacOS/AdobePDF417
+Identifier=com.adobe.adobepdf417pmp
+Format=bundle with Mach-O universal (x86_64 arm64)
+CodeDirectory v=20500 size=1604 flags=0x10000(runtime) hashes=43+3 location=embedded
+Hash type=sha256 size=32
+CandidateCDHash sha256=8e78c54102cab6a1582e294402d802b4d5c10421
+CandidateCDHashFull sha256=8e78c54102cab6a1582e294402d802b4d5c1042131289ee3f399a1292a5bb05d
+Hash choices=sha256
+CMSDigest=8e78c54102cab6a1582e294402d802b4d5c1042131289ee3f399a1292a5bb05d
+CMSDigestType=2
+CDHash=8e78c54102cab6a1582e294402d802b4d5c10421
+Signature size=8989
+Authority=Developer ID Application: Adobe Inc. (JQ525L2MZD)
+Authority=Developer ID Certification Authority
+Authority=Apple Root CA
+Timestamp=22 Jul 2026 at 1:24:01 AM
+Info.plist entries=23
+TeamIdentifier=JQ525L2MZD
+Runtime Version=26.0.0
+Sealed Resources version=2 rules=13 files=1
+Internal requirements count=1 size=180

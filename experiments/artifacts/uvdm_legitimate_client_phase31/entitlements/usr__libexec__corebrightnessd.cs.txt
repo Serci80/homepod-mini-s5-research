@@ -1,0 +1,21 @@
+Executable=/usr/libexec/corebrightnessd
+Identifier=com.apple.corebrightnessd
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=754 flags=0x0(none) hashes=13+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=917a78df023629a6efeee5d98b3897944b38d5b0
+CandidateCDHashFull sha256=917a78df023629a6efeee5d98b3897944b38d5b0732988c1b45312f3c99f587b
+Hash choices=sha256
+CMSDigest=917a78df023629a6efeee5d98b3897944b38d5b0732988c1b45312f3c99f587b
+CMSDigestType=2
+CDHash=917a78df023629a6efeee5d98b3897944b38d5b0
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=19 Nov 2025 at 6:15:45 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=76

@@ -1,0 +1,6 @@
+/
+/Downloads
+/Photos
+/DCIM
+/iTunes_Control
+/PhotoData

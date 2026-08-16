@@ -2,61 +2,41 @@
 
 ## Methode
 
-- Redaction erfolgte ausschließlich in `HOMEPOD_PUBLIC_RESEARCH`; Originaldateien blieben unverändert.
-- Lokale Benutzerpfade wurden auf `/Users/<USER>` normalisiert.
-- Konten, Benutzernamen, E-Mail-Adressen, private IP-/MAC-Adressen und UUIDs wurden ersetzt.
-- ECID, UDID, Seriennummern, Geräteadressen, Nonces und private Hostnamen wurden ersetzt.
-- Tokens, Passwort-/API-Key-Zuweisungen, Cookies/Sessions und Private-Key-Blöcke wurden gescannt.
-- Generische technische IDs wie VID/PID, CPID, Modell, Board und VDM-Action-IDs wurden erhalten.
-- Hostweite Rohinventare mit unnötigem Privacy-Risiko wurden aus der Public Copy entfernt.
+- Originale außerhalb von `HOMEPOD_PUBLIC_RESEARCH` blieben unverändert.
+- Technische Rohlogs und Analyseausgaben wurden vollständig erhalten; Dateigröße war kein Ausschlussgrund.
+- Private Werte wurden feldgebunden ersetzt. Technische Hexwerte, Adressen, Offsets, VID/PID, CPID/BDID, Board/Chip, VDM-Actions, Firmware-/Buildwerte, Hashes, Timings und Fehler blieben erhalten.
+- Fremde Source-Trees und Apple-Firmware-Binaries wurden nicht aufgenommen. Versehentlich wiederaufgenommene usbliter8-Extrakte wurden erneut entfernt und durch Hash-Inventare ersetzt.
 
-## Redaction-Ergebnis
+## Bestand nach Vollständigkeitsprüfung
 
-- Dateien mit mindestens einer Redaction und weiterhin enthalten: **374**
-- Redaction-Ersetzungen insgesamt: **13495**
-- Dateien nach Privacy-Prüfung aus der Public Copy entfernt: **19**
-
-### Ersetzungen nach Typ
-
-- `api_key`: 3
-- `apple_usb_serial`: 10
-- `cookie_session`: 90
-- `device_signature`: 15
-- `ecid`: 2
-- `ecid_field`: 1
-- `ecid_labeled`: 93
-- `email`: 232
-- `host_folder`: 1
-- `known_device_id`: 74
-- `local_path`: 2483
-- `mac_address`: 1587
-- `nonce`: 28
-- `nonce_field`: 62
-- `nonce_labeled`: 67
-- `private_ip`: 517
-- `serial_field`: 42
-- `serial_json`: 3
-- `serial_labeled`: 84
-- `srnm_bracket`: 6
-- `udid_field`: 6
-- `udid_labeled`: 37
-- `username`: 3141
-- `uuid`: 4911
+- PUBLIC COPY FILES: **13077**
+- PUBLIC COPY SIZE: ca. **138 MiB**
+- MARKDOWN DOCUMENTATION FILES: vorhanden unter `docs/`, Root und Experimentberichten
+- EXPERIMENT/MEASUREMENT FILES: Hauptbestand unter `experiments/` und `measurements/`
+- PATCHES: **4**
+- FILES CONTAINING REDACTION PLACEHOLDERS: vorhanden (feldgebundene `<YOUR_…>` / `<USER>` / `REDACTED`)
 
 ## Abschlussprüfung
 
-- PUBLIC COPY FILES: **1313**
-- PUBLIC COPY SIZE: **39477867 Bytes (37.6 MiB)**
-- OWN SOURCE FILES: **166**
-- OWN DOCUMENTATION FILES: **231**
-- OWN EXPERIMENT/LOG FILES: **909**
-- PATCHES: **4**
-- THIRD PARTY REFERENCES: **13**
-- FILES REDACTED: **374+ (inkl. Nachzug Priority-0 Evidence)**
-- FILES EXCLUDED: **63 explizite Ausschlussdatensätze; davon 19 nach Privacy-Prüfung aus der Public Copy entfernt**
 - POTENTIAL SECRETS REMAINING: **0**
 - PERSONAL DATA REMAINING: **0**
 - THIRD PARTY SOURCE TREES INCLUDED: **0**
 - APPLE FIRMWARE BINARIES INCLUDED: **0**
 
-Die vier vorgeschriebenen Nullwerte wurden mit einem vollständigen Scan über die Public Copy bestätigt.
+Gescannt wurden bekannte Projektidentitäten, persönliche Pfade/Namen/Konten, E-Mail-Muster, ECID/UDID/Serienfelder, gerätespezifische Nonces, private IP-/MAC-Werte, Token-/Private-Key-Muster, ausgeschlossene Firmware-Endungen und verbotene Source-Tree-Namen. Feldnamen wie `ECID`, `ApNonce` oder `SerialNumber` sowie Platzhalter bleiben absichtlich als technische Struktur sichtbar.
+
+False Positives beim E-Mail-Muster (`%@.shim.remote`) und Objective-C-Selektoren mit `Password`/`token` wurden geprüft und nicht als Secrets behandelt.
+
+## Reproduktionsdokumente
+
+- `docs/REPRODUCTION_CHAIN.md`
+- `docs/TOOL_BUILD_AND_PATCH_GUIDE.md`
+- `firmware/COMPONENT_IDENTIFICATION.md`
+- `MISSING_FOR_REPRODUCTION.md`
+- `THIRD_PARTY.md`
+
+## Git-Status
+
+- Letzter Commit unverändert: `fd5082cd623689e6db2c77e2c7c12d632579febc`
+- Working Tree: dirty (Vollständigkeits-/Reproduktionsnacharbeit noch uncommittet)
+- Kein Commit, kein Remote, kein Push in diesem Schritt

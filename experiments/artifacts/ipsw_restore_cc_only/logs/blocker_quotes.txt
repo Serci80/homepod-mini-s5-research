@@ -1,0 +1,92 @@
+10:%@: Port DFU failed (result = %d)
+11:%@: Port DFU succeeded
+16:%s WARNING: the Port DFU ChipID should never be queried (doesn't exist)
+20:%s: Failed to set signing server for Port DFU restore
+22:%s: failed to determine location of Port DFU file
+23:%s: failed to load contents of Port DFU file: %@
+24:%s: overriding Port DFU firmware for USBPortController1,USBFirmware with Ace3Firmware=%@
+27:%s:%d Server returned non-dictionary type - probably old usbmuxd
+32:%s:%d confirm that MobileDevice/usbmuxd is installed and running
+34:%s:%d usbmuxd returned error: %d - %s.
+36:/var/run/usbmuxd
+45:27AMRestoreMuxedDeviceChannel
+46:27AMRestoreMuxedDeviceMessage
+47:29AMRestoreMuxedInternalChannel
+48:29AMRestoreMuxedInternalMessage
+49:33AMRestoreMuxedDeviceRamrodChannel
+50:33AMRestoreMuxedDeviceRamrodMessage
+55:<Port DFU device %p>
+84:AMRestoreMuxed.cpp
+99:Apple Mobile Device (DFU Mode)
+100:Apple Mobile Device (Recovery Mode)
+105:Can't copy env variable since device is not in recovery mode
+108:Can't generate fake tracking identifier for device that's not of type recovery, DFU, or Port DFU
+109:Can't get AMDeviceRef since device is not in state kAMRestorableDeviceStateBootedOS
+115:Can't locate restorable device since AMDevice has no mux ID
+121:Can't restore Port DFU device with NULL prepared boot options
+123:Can't return DFU device since device is not in DFU mode
+131:Can't send blind command since device is not in recovery mode
+132:Can't send command since device is not in recovery mode
+133:Can't send dump_console command since device is not in recovery mode
+134:Can't send file since device is not in recovery mode
+140:Client tried to subscribe for device notifications, but disabled both RemoteXPC and usbmuxd.
+143:DFU device expected but Port DFU device detected. Continuing
+154:DisableRestoreModeUSBMux
+157:EnterRecovery
+169:Failed to copy auth install options in Port DFU mode.
+174:Failed to create USB device with service %d - retrying with MDPrivilegedUSBSupport. Expected for Port DFU devices on MacOS < 13.
+176:Failed to create dictionary for Port DFU ECID
+177:Failed to create dictionary for Port DFU devices
+200:Failed to restore device in Port DFU mode.
+222:Matching ***sibling*** Port DFU device found for DFU device @%X
+223:Matching Port DFU device found for DFU device @%llX
+224:NSt3__110__function6__funcIZL14_sendLargeFileP27AMRestoreMuxedDeviceMessageiPK10__CFStringE3$_0NS_9allocatorIS7_EEFvvEEE
+225:NSt3__110__function6__funcIZL22_handleDiagDataRequestP27AMRestoreMuxedDeviceMessageE3$_0NS_9allocatorIS4_EEFvP15__AMAuthInstallEEE
+226:NSt3__110__function6__funcIZL24_handleDeviceTreeRequestP27AMRestoreMuxedDeviceMessageE3$_0NS_9allocatorIS4_EEFvP15__AMAuthInstallEEE
+227:NSt3__110__function6__funcIZL24_loadAndSendNORImageDataP27AMRestoreMuxedDeviceMessagePK10__CFStringPK9__CFArrayE3$_0NS_9allocatorISA_EEFvP15__AMAuthInstallEEE
+228:NSt3__110__function6__funcIZL25_handleAttestationMessageP27AMRestoreMuxedDeviceMessageE3$_0NS_9allocatorIS4_EEFvP15__AMAuthInstallEEE
+229:NSt3__110__function6__funcIZL25_handleAttestationMessageP27AMRestoreMuxedDeviceMessageE3$_1NS_9allocatorIS4_EEFvP15__AMAuthInstallEEE
+230:NSt3__110__function6__funcIZL25_handleKernelCacheRequestP27AMRestoreMuxedDeviceMessageE3$_0NS_9allocatorIS4_EEFvP15__AMAuthInstallEEE
+231:NSt3__110__function6__funcIZL28_handleRecoveryOSFileRequestP27AMRestoreMuxedDeviceMessagePK14__CFDictionaryPP9__CFErrorE3$_0NS_9allocatorISA_EEFvP15__AMAuthInstallEEE
+232:NSt3__110__function6__funcIZL29_handleFirmwareUpdaterRequestP27AMRestoreMuxedDeviceMessagePK14__CFDictionaryPPK10__CFStringE3$_0NS_9allocatorISB_EEFvvEEE
+233:NSt3__110__function6__funcIZL29_handleRecoveryOSImageRequestP27AMRestoreMuxedDeviceMessagePP9__CFErrorE3$_0NS_9allocatorIS7_EEFvP15__AMAuthInstallEEE
+234:NSt3__110__function6__funcIZL31_handleFirmwareUpdaterPreflightP27AMRestoreMuxedDeviceMessagePK14__CFDictionaryPPK10__CFStringE3$_0NS_9allocatorISB_EEFvP15__AMAuthInstallEEE
+235:NSt3__110__function6__funcIZL33_handleSystemImageRootHashRequestP27AMRestoreMuxedDeviceMessageE3$_0NS_9allocatorIS4_EEFvP15__AMAuthInstallEEE
+236:NSt3__110__function6__funcIZL35_handleBootabilityBundleDataRequestP27AMRestoreMuxedDeviceMessagePP9__CFErrorE3$_0NS_9allocatorIS7_EEFvP15__AMAuthInstallEEE
+237:NSt3__110__function6__funcIZL35_handleRecoveryOSLocalPolicyRequestP27AMRestoreMuxedDeviceMessagePK14__CFDictionaryPP9__CFErrorE3$_0NS_9allocatorISA_EEFvP15__AMAuthInstallEEE
+238:NSt3__110__function6__funcIZL35_handleRecoveryOSVersionDataRequestP27AMRestoreMuxedDeviceMessagePK14__CFDictionaryPP9__CFErrorE3$_0NS_9allocatorISA_EEFvP15__AMAuthInstallEEE
+239:NSt3__110__function6__funcIZL35_handleRecoveryOSiBootFWFileRequestP27AMRestoreMuxedDeviceMessagePK14__CFDictionaryPP9__CFErrorE3$_0NS_9allocatorISA_EEFvP15__AMAuthInstallEEE
+240:NSt3__110__function6__funcIZL42_handleSystemImageCanonicalMetadataRequestP27AMRestoreMuxedDeviceMessageE3$_0NS_9allocatorIS4_EEFvP15__AMAuthInstallEEE
+243:No device found despite matching a previous Port DFU locationID. File a radar!
+245:No restorable exists for mux ID: %d
+250:Port DFU
+251:Port DFU WARNING: authinstall has already been configured for this device
+252:Port DFU device attached - checking for possible DFU matches
+253:Port DFU device didn't match previously seen DFU device (locationID: 0x%lX)
+254:Port DFU device matching AP DFU device near locationID 0x%X%s found
+255:Port DFU mode device connected at locationID: 0x%llX
+258:Querying attached usbmuxd devices.
+261:RemoteXPC unsupported on host and usbmuxd is disabled. Can't subscribe for device notifications.
+269:Subscribed for device notifications from usbmuxd.
+298:ZL14_sendLargeFileP27AMRestoreMuxedDeviceMessageiPK10__CFStringE3$_0
+299:ZL22_handleDiagDataRequestP27AMRestoreMuxedDeviceMessageE3$_0
+300:ZL24_handleDeviceTreeRequestP27AMRestoreMuxedDeviceMessageE3$_0
+301:ZL24_loadAndSendNORImageDataP27AMRestoreMuxedDeviceMessagePK10__CFStringPK9__CFArrayE3$_0
+302:ZL25_handleAttestationMessageP27AMRestoreMuxedDeviceMessageE3$_0
+303:ZL25_handleAttestationMessageP27AMRestoreMuxedDeviceMessageE3$_1
+304:ZL25_handleKernelCacheRequestP27AMRestoreMuxedDeviceMessageE3$_0
+305:ZL28_handleRecoveryOSFileRequestP27AMRestoreMuxedDeviceMessagePK14__CFDictionaryPP9__CFErrorE3$_0
+306:ZL29_handleFirmwareUpdaterRequestP27AMRestoreMuxedDeviceMessagePK14__CFDictionaryPPK10__CFStringE3$_0
+307:ZL29_handleRecoveryOSImageRequestP27AMRestoreMuxedDeviceMessagePP9__CFErrorE3$_0
+308:ZL31_handleFirmwareUpdaterPreflightP27AMRestoreMuxedDeviceMessagePK14__CFDictionaryPPK10__CFStringE3$_0
+309:ZL33_handleSystemImageRootHashRequestP27AMRestoreMuxedDeviceMessageE3$_0
+310:ZL35_handleBootabilityBundleDataRequestP27AMRestoreMuxedDeviceMessagePP9__CFErrorE3$_0
+311:ZL35_handleRecoveryOSLocalPolicyRequestP27AMRestoreMuxedDeviceMessagePK14__CFDictionaryPP9__CFErrorE3$_0
+312:ZL35_handleRecoveryOSVersionDataRequestP27AMRestoreMuxedDeviceMessagePK14__CFDictionaryPP9__CFErrorE3$_0
+313:ZL35_handleRecoveryOSiBootFWFileRequestP27AMRestoreMuxedDeviceMessagePK14__CFDictionaryPP9__CFErrorE3$_0
+314:ZL42_handleSystemImageCanonicalMetadataRequestP27AMRestoreMuxedDeviceMessageE3$_0
+363:com.apple.usbmuxd
+370:error code 0x%x (kIOReturnNoResources) may indicate that the host is running MacOS < 13.0, where root permission is required to communicate with Port DFU devices.
+411:unable to open Port DFU device: %d
+412:usbmuxd interface explicitly %s by client.
+413:usbmuxd-560.60.2

@@ -1,0 +1,4 @@
+/System/Library/PrivateFrameworks/OSAnalyticsPrivate.framework
+/System/Library/PrivateFrameworks/OSAnalyticsPrivate.framework/OSAnalyticsPrivate
+/System/Library/PrivateFrameworks/OSAnalytics.framework
+/System/Library/PrivateFrameworks/OSAnalytics.framework/OSAnalytics

@@ -1,0 +1,8 @@
+Browsing for _sleep-proxy._udp.local.
+DATE: ---Fri 24 Jul 2026---
+21:39:58.129  ...STARTING...
+Timestamp     A/R    Flags  if Domain               Service Type         Instance Name
+21:39:58.131  Add        3  11 local.               _sleep-proxy._udp.   70-35-60-63.1 <DEVICE_NAME>
+21:39:58.131  Add        3  20 local.               _sleep-proxy._udp.   70-35-60-63.1 HomePod
+21:39:58.131  Add        3  21 local.               _sleep-proxy._udp.   70-35-60-63.1 HomePod
+21:39:58.131  Add        2  11 local.               _sleep-proxy._udp.   70-35-60-63.1 Samuel

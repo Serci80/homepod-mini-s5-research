@@ -1,0 +1,67 @@
+   • Loading symbol cache file...
+
+-[HPActivityManager _requestSubsystem:requestor:enabled:]
+0x19f1c4640:  7f 23 03 d5   pacibsp
+0x19f1c4644:  ff 43 01 d1   sub	sp, sp, #0x50
+0x19f1c4648:  f8 5f 01 a9   stp	x24, x23, [sp, #0x10]
+0x19f1c464c:  f6 57 02 a9   stp	x22, x21, [sp, #0x20]
+0x19f1c4650:  f4 4f 03 a9   stp	x20, x19, [sp, #0x30]
+0x19f1c4654:  fd 7b 04 a9   stp	fp, lr, [sp, #0x40]
+0x19f1c4658:  fd 03 01 91   add	fp, sp, #0x40
+0x19f1c465c:  f3 03 04 aa   mov	x19, x4
+0x19f1c4660:  f5 03 02 aa   mov	x21, x2
+0x19f1c4664:  f6 03 00 aa   mov	x22, x0
+0x19f1c4668:  e3 07 00 f9   str	x3, [sp, #0x8]
+0x19f1c466c:  c1 2d b3 94   bl	_objc_retain_x3_stub
+0x19f1c4670:  88 72 24 f0   adrp	x8, 0x1e8017000
+0x19f1c4674:  00 65 47 f9   ldr	x0, [x8, #0xec8] ; _ptr.NSNumber
+0x19f1c4678:  e2 03 15 aa   mov	x2, x21
+0x19f1c467c:  b9 91 03 94   bl	_objc_msgSend$numberWithUnsignedInteger:
+0x19f1c4680:  fd 03 1d aa   mov	fp, fp
+0x19f1c4684:  83 2d b3 94   bl	_objc_retainAutoreleasedReturnValue_stub
+0x19f1c4688:  f4 03 00 aa   mov	x20, x0
+0x19f1c468c:  c0 52 40 f9   ldr	x0, [x22, #0xa0]
+0x19f1c4690:  e2 03 14 aa   mov	x2, x20
+0x19f1c4694:  fb 91 03 94   bl	_objc_msgSend$objectForKeyedSubscript:
+0x19f1c4698:  fd 03 1d aa   mov	fp, fp
+0x19f1c469c:  7d 2d b3 94   bl	_objc_retainAutoreleasedReturnValue_stub
+0x19f1c46a0:  f7 03 00 aa   mov	x23, x0
+0x19f1c46a4:  4f 2d b3 94   bl	_objc_release_x23_stub
+0x19f1c46a8:  57 01 00 b5   cbnz	x23, loc_19f1c46d0 ; ⤵ 0x28
+0x19f1c46ac:  48 72 24 b0   adrp	x8, 0x1e800d000
+0x19f1c46b0:  00 dd 43 f9   ldr	x0, [x8, #0x7b8] ; _ptr.NSMutableSet
+0x19f1c46b4:  23 2d b3 94   bl	_objc_opt_new_stub
+0x19f1c46b8:  f7 03 00 aa   mov	x23, x0
+0x19f1c46bc:  c0 52 40 f9   ldr	x0, [x22, #0xa0]
+0x19f1c46c0:  e2 03 17 aa   mov	x2, x23
+0x19f1c46c4:  e3 03 14 aa   mov	x3, x20
+0x19f1c46c8:  ee a0 03 94   bl	_objc_msgSend$setObject:forKeyedSubscript:
+0x19f1c46cc:  45 2d b3 94   bl	_objc_release_x23_stub
+0x19f1c46d0:  ; loc_19f1c46d0
+0x19f1c46d0:  c0 52 40 f9   ldr	x0, [x22, #0xa0]
+0x19f1c46d4:  e2 03 14 aa   mov	x2, x20
+0x19f1c46d8:  ea 91 03 94   bl	_objc_msgSend$objectForKeyedSubscript:
+0x19f1c46dc:  fd 03 1d aa   mov	fp, fp
+0x19f1c46e0:  6c 2d b3 94   bl	_objc_retainAutoreleasedReturnValue_stub
+0x19f1c46e4:  f7 03 00 aa   mov	x23, x0
+0x19f1c46e8:  f3 00 00 34   cbz	w19, loc_19f1c4704 ; ⤵ 0x1c
+0x19f1c46ec:  e2 07 40 f9   ldr	x2, [sp, #0x8]
+0x19f1c46f0:  d4 96 03 94   bl	_objc_msgSend$removeObject:
+0x19f1c46f4:  e0 03 17 aa   mov	x0, x23
+0x19f1c46f8:  c2 7a 03 94   bl	_objc_msgSend$count
+0x19f1c46fc:  00 01 00 b4   cbz	x0, loc_19f1c471c ; ⤵ 0x20
+0x19f1c4700:  11 00 00 14   b	loc_19f1c4744 ; ⤵ 0x44
+0x19f1c4704:  ; loc_19f1c4704
+0x19f1c4704:  e2 07 40 f9   ldr	x2, [sp, #0x8]
+0x19f1c4708:  56 74 03 94   bl	_objc_msgSend$addObject:
+0x19f1c470c:  e0 03 17 aa   mov	x0, x23
+0x19f1c4710:  bc 7a 03 94   bl	_objc_msgSend$count
+0x19f1c4714:  1f 04 00 f1   cmp	x0, #0x1
+0x19f1c4718:  61 01 00 54   b.ne	loc_19f1c4744 ; ⤵ 0x2c
+0x19f1c471c:  ; loc_19f1c471c
+0x19f1c471c:  e0 03 16 aa   mov	x0, x22
+0x19f1c4720:  78 7d 03 94   bl	_objc_msgSend$delegate
+0x19f1c4724:  fd 03 1d aa   mov	fp, fp
+0x19f1c4728:  5a 2d b3 94   bl	_objc_retainAutoreleasedReturnValue_stub
+0x19f1c472c:  f8 03 00 aa   mov	x24, x0
+

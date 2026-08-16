@@ -1,0 +1,17 @@
+=== ifconfig en12 ===
+en12: flags=8822<BROADCAST,SMART,SIMPLEX,MULTICAST> mtu 1500
+	options=404<VLAN_MTU,CHANNEL_IO>
+	ether <MAC_REDACTED>
+	nd6 options=201<PERFORMNUD,DAD>
+	media: autoselect (none)
+	status: inactive
+=== ifconfig en13 ===
+en13: flags=8822<BROADCAST,SMART,SIMPLEX,MULTICAST> mtu 1500
+	options=404<VLAN_MTU,CHANNEL_IO>
+	ether <MAC_REDACTED>
+	nd6 options=201<PERFORMNUD,DAD>
+	media: autoselect (none)
+	status: inactive
+=== xcrun devicectl list devices | rg <DEVICE_NAME> ===
+Name             Hostname                        Identifier                             State                Model                           
+<DEVICE_NAME>   <DEVICE_NAME>-2.coredevice.local   <UUID_REDACTED>   connected (no DDI)   HomePod mini (AudioAccessory5,1)

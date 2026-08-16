@@ -1,0 +1,21 @@
+Executable=/System/Library/PrivateFrameworks/CoreRC.framework/PlugIns/CoreRCHIDService.plugin/Contents/MacOS/CoreRCHIDService
+Identifier=com.apple.CoreRCHIDService
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=787 flags=0x0(none) hashes=18+3 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=4a2509f2aa7c59f1f7472a8f53a4b13674a507c4
+CandidateCDHashFull sha256=4a2509f2aa7c59f1f7472a8f53a4b13674a507c4079b5ff58b011298ac5e36bd
+Hash choices=sha256
+CMSDigest=4a2509f2aa7c59f1f7472a8f53a4b13674a507c4079b5ff58b011298ac5e36bd
+CMSDigestType=2
+CDHash=4a2509f2aa7c59f1f7472a8f53a4b13674a507c4
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 4:21:13 AM
+Info.plist entries=23
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=76

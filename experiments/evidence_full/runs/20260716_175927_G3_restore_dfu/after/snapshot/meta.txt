@@ -1,0 +1,4 @@
+ts_local=2026-07-16 18:12:22 +0200
+ts_utc=2026-07-16T16:12:22Z
+note=after restore
+host=MacBook Air von <USER>

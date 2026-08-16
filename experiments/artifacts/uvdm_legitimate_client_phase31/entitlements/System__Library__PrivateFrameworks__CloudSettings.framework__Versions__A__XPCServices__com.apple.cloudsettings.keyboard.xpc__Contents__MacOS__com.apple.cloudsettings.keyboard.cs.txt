@@ -1,0 +1,21 @@
+Executable=/System/Library/PrivateFrameworks/CloudSettings.framework/Versions/A/XPCServices/com.apple.cloudsettings.keyboard.xpc/Contents/MacOS/com.apple.cloudsettings.keyboard
+Identifier=com.apple.cloudsettings.keyboard
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=1049 flags=0x0(none) hashes=22+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=2017105f71f52134df0c2d31c35573fec2389aa6
+CandidateCDHashFull sha256=2017105f71f52134df0c2d31c35573fec2389aa6f9b5b3518007ca799825fd02
+Hash choices=sha256
+CMSDigest=2017105f71f52134df0c2d31c35573fec2389aa6f9b5b3518007ca799825fd02
+CMSDigestType=2
+CDHash=2017105f71f52134df0c2d31c35573fec2389aa6
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 7:38:20 AM
+Info.plist entries=21
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=80

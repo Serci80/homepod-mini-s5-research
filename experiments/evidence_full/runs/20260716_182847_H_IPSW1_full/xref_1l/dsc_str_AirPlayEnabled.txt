@@ -1,0 +1,30 @@
+   • Searching for strings: AirPlayEnabled
+0x1fc453a69: "setCriticalAirPlayEnabled:estimatedDuration:criticalityPercentage:"	image=libobjc.A.dylib
+0x1fc550b95: "isNearbyAirPlayEnabled"	image=libobjc.A.dylib
+0x1fcd2e5e0: "deviceIsPersistentAirPlayEnabled"	image=libobjc.A.dylib
+0x1fd16b91b: "_isNearbyAirPlayEnabled"	image=libobjc.A.dylib
+0x1fd1cdd1f: "setNearbyAirPlayEnabled:"	image=libobjc.A.dylib
+0x1fd36434c: "hasAirPlayEnabled"	image=libobjc.A.dylib
+0x1fd36c960: "isAirPlayEnabled"	image=libobjc.A.dylib
+0x1fd372b31: "setAirPlayEnabled:"	image=libobjc.A.dylib
+0x1fd373e21: "setHasAirPlayEnabled:"	image=libobjc.A.dylib
+0x1fe072b8f: "setAirPlayEnabledSetting:"	image=libobjc.A.dylib
+0x1aa5cdac1: "IsAirPlayEnabled"	image=AirPlayReceiver
+0x1aa5d25cd: "AirPlayEnabled=%s"	image=AirPlayReceiver
+0x18c99d6cc: "deviceIsPersistentAirPlayEnabled"	image=AppleMediaServices
+0x18424206c: "HMSiriEndpointOnboardingSelectionsAirPlayEnabledPayloadKey"	image=HomeKit
+0x18426f6dc: "%{public}@Failed to decode isAirPlayEnabled due to error: %@"	image=HomeKit
+0x18427cb9f: "%{public}@Deprecated API: Initializing with isSiriEnabled: %@ allowHeySiri: %@ isAirPlayEnabled: %@ playbackInfluencesForYouEnabled: %@ shareSiriAnalyticsEnabled: %@ explicitContentAllowed: %@ languageValue: %@"	image=HomeKit
+0x1842aa630: "TB,GisAirPlayEnabled,V_airPlayEnabled"	image=HomeKit
+0x1842acf1d: "TB,V_hasAirPlayEnabled"	image=HomeKit
+0x1842b3953: "_hasAirPlayEnabled"	image=HomeKit
+0x1842c5835: "hasAirPlayEnabled"	image=HomeKit
+0x1842cfc4e: "isAirPlayEnabled"	image=HomeKit
+0x1842d866c: "setAirPlayEnabled:"	image=HomeKit
+0x1842d9f41: "setHasAirPlayEnabled:"	image=HomeKit
+0x198b6af68: "setCriticalAirPlayEnabled:estimatedDuration:criticalityPercentage:"	image=AirPlaySupport
+0x1c633be6f: "HFAirPlayEnabledSetting_AirPlay_Title"	image=Home
+0x1c63e9ca7: "setAirPlayEnabled:"	image=Home
+0x1c8a75579: "isAirPlayEnabled"	image=HomeKitDaemonLegacy
+0x0: "-[HMSiriEndpointOnboardingSelections setHasAirPlayEnabled:]"	offset=0x78cbaa6	mapping=sub_cache (.symbols)
+0x0: "_objc_msgSend$hasAirPlayEnabled"	offset=0x79433f1	mapping=sub_cache (.symbols)

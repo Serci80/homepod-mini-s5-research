@@ -1,0 +1,21 @@
+Executable=/usr/libexec/mobile_storage_proxy
+Identifier=com.apple.mobile_storage_proxy
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=1847 flags=0x0(none) hashes=47+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=fe99b924d0dd848066742e292a5dffb455a19eb1
+CandidateCDHashFull sha256=fe99b924d0dd848066742e292a5dffb455a19eb19a9e252c0a267272ce9e97f0
+Hash choices=sha256
+CMSDigest=fe99b924d0dd848066742e292a5dffb455a19eb19a9e252c0a267272ce9e97f0
+CMSDigestType=2
+CDHash=fe99b924d0dd848066742e292a5dffb455a19eb1
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 4:13:52 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=80

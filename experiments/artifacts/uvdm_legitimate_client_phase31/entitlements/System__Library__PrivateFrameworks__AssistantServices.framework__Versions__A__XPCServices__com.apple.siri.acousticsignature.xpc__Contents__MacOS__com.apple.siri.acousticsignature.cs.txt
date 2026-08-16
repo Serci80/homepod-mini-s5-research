@@ -1,0 +1,21 @@
+Executable=/System/Library/PrivateFrameworks/AssistantServices.framework/Versions/A/XPCServices/com.apple.siri.acousticsignature.xpc/Contents/MacOS/com.apple.siri.acousticsignature
+Identifier=com.apple.siri.acousticsignature
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=2489 flags=0x0(none) hashes=67+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=f8c2ea1f7d7b85fb7e9d3c1de30f1bc0691ccb07
+CandidateCDHashFull sha256=f8c2ea1f7d7b85fb7e9d3c1de30f1bc0691ccb0747244c96e1472966051ba239
+Hash choices=sha256
+CMSDigest=f8c2ea1f7d7b85fb7e9d3c1de30f1bc0691ccb0747244c96e1472966051ba239
+CMSDigestType=2
+CDHash=f8c2ea1f7d7b85fb7e9d3c1de30f1bc0691ccb07
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 9:26:19 AM
+Info.plist entries=22
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=80

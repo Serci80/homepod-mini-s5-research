@@ -1,0 +1,33 @@
+AmountRestoreAvailable
+BatteryCharging
+BatteryCharging0
+BatteryCharging1
+BatteryFull
+BatteryLow0
+BatteryLow1
+BatteryPlugin
+Calculated recovery OS size %lld MiB isn't sufficient ,switching to the minimum reserved size %d.
+Disk mounted using DA
+DiskImage
+DiskImageType
+DiskImages2 failed to attach the DMG "%@". Error: %@
+Total Bytes: [0-9]+
+Total compressed file size %llu.
+Total compressed size in bytes of all items in this archive.
+Total uncompressed size in bytes of all items in this archive.
+Total unpacked file size %llu.
+TotalBytes
+TotalBytesRecovered
+TotalCompressedDataSize
+TotalCrashLogs
+TotalCrashLogsToSubmit
+TotalDataAvailable
+TotalDataCapacity
+TotalDiskCapacity
+TotalExtractedSize
+TotalFileSize
+TotalFiles
+TotalItems
+TotalSystemCapacity
+TotalUncompressedBytes
+TotalUncompressedSize

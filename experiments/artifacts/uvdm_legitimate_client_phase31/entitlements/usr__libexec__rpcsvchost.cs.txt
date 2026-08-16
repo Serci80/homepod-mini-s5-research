@@ -1,0 +1,21 @@
+Executable=/usr/libexec/rpcsvchost
+Identifier=com.apple.rpcsvchost
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=781 flags=0x0(none) hashes=19+2 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=1f3af66fc3c00bdca0db10cffc86a1af307af452
+CandidateCDHashFull sha256=1f3af66fc3c00bdca0db10cffc86a1af307af452ed3a3290c768d13973716037
+Hash choices=sha256
+CMSDigest=1f3af66fc3c00bdca0db10cffc86a1af307af452ed3a3290c768d13973716037
+CMSDigestType=2
+CDHash=1f3af66fc3c00bdca0db10cffc86a1af307af452
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 4:48:36 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=68

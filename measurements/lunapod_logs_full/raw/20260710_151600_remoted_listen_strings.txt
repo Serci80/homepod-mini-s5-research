@@ -1,0 +1,137 @@
+%{public}@> Accepting device connection (client="%{public}s")
+%{public}@> CONNECT_TO_LISTENER dup for port %{public}u failed: %s
+%{public}@> CONNECT_TO_LISTENER for port %{public}u failed: %@
+%{public}@> Creating device listener
+%{public}@> Listening for "%s" on port %s.
+%{public}@> No listener for "%s"
+%{public}@> TLS required and not yet enabled. Postpone listening for services.
+%{public}@> Trying to listen for new service "%s"
+%{public}@> Unable to create listener for "%s"
+%{public}@> Unable to listen for "%s"
+%{public}@> Unable to start listener for "%s": %{darwin.errno}d
+%{public}@> Unable to start listener for "%s": %{errno}d
+%{public}@> Unable to start remoted listener: %{darwin.errno}d
+%{public}@> cancelling bonjour listener
+%{public}@> cancelling port listener
+%{public}@> create bonjour listener done
+%{public}@> create bonjour listener start
+%{public}@> create port listener done
+%{public}@> create port listener start
+%{public}@> listen(2): %{errno}d
+%{public}@> listenForService "%s" returning port %d
+%{public}@> listener local endpoint: %s
+%{public}@> listener port: %u
+%{public}@> listening on %@ (state %u, error %@)
+%{public}@> nw_listener_state_failed: %{public}@
+@"NSObject<OS_nw_listener>"
+@"VZVirtioSocketListener"
+@36@0:8I16^{IONotificationPort=}20@28
+Accepting service connection for "%{public}s" (client="%{public}s")
+Attached new listener device: %{public}s for interface: %{public}s
+B40@0:8@"VZVirtioSocketListener"16@"VZVirtioSocketConnection"24@"VZVirtioSocketDevice"32
+Creating new listener device for interface: %{public}s
+Creating service listener for "%{public}s"
+Failed to accept peer socket: %{darwin.errno}d
+Failed to create listener
+Failed to set tcp options on accepted peer socket: %{darwin.errno}d
+IOServiceAddInterestNotification match: type = 0x%08x
+IOServiceAddInterestNotification on ncm interface: 0x%x
+IOServiceAddMatchingNotification returned 0x%08x
+Missing required listener interface name parameter
+RSDListener
+RSDLocalServiceListener
+RSDLocalServiceSocketListener
+RSDVirtioHostListener
+T@"NSMutableSet",&,N,V_service_listeners
+T@"NSObject<OS_nw_listener>",&,N,V_server_listener
+T@"NSObject<OS_xpc_object>",&,N,V_device_listener
+T@"NSObject<OS_xpc_object>",&,N,V_service_listener
+TI,N,V_notification
+T^{IONotificationPort=},N,V_notification_port
+Unable to start remoted listener: %{darwin.errno}d
+VZVirtioSocketListenerDelegate
+^{IONotificationPort=}
+^{IONotificationPort=}16@0:8
+_device_listener
+_notification
+_notification_port
+_server_listener
+_service_listener
+_service_listeners
+add server listener done
+add server listener start
+add_listener_device
+assertion failure: "bonjour_listener" -> %llu
+assertion failure: "ctx->notification" -> %llu
+assertion failure: "listener_source" -> %llu
+assertion failure: "notification" -> %llu
+bonjour_listener
+cancelListener
+cancelling listener
+compute node listening on %{public}s
+create bonjour listener done
+create peer listener done
+create peer listener start
+createBonjourListener
+createPortListener
+device_get_service: Client lacks privilege to find service with name %{public}s (client="%{public}s")
+device_get_service: GET query with no name key
+device_get_service: Returning service "%{public}s" (client="%{public}s")
+device_get_service: Unable to find service with name %{public}s (client="%{public}s")
+device_list_local_services: Client lacks privilege (client="%{public}s")
+device_listener
+failed to cancel listen on %{public}s: listener not found
+failed to init listener: %{darwin.errno}d
+failed to listen on %{public}s in publisher
+failed to listen on %{public}s: listener already exist
+get_service
+init bonjour listener done
+init bonjour listener start
+initWithServerListener:controlPeer:interfaceName:interfaceIndex:connectTimeout:
+initWithService:notificationPort:queue:
+init_peer_listener: %{darwin.errno}d
+list_local_services
+listen
+listen(2): %{darwin.errno}d
+listenForService:
+listenForService:port:
+listenOnBonjourName:type:domain:configureTLS:connectionHandler:
+listenOnPort:connectionHandler:
+listenVsock:
+listenVsock:port:
+listen_cancel
+listener
+listener boot session uuid: %{uuid_t}.16P
+listener device uuid: %{uuid_t}.16P
+listener local endpoint: %s
+listener port: %u
+listener port: %u for device: %{public}s
+listener port: %u for device: %{public}s, ignored because client is no longer waiting for reply
+listener ready with no port for device: %{public}s
+listener xor-ed device uuid: %{uuid_t}.16P
+listener:shouldAcceptNewConnection:fromSocketDevice:
+listenerForService:
+listener_address
+listener_port
+listener_source
+listening on %@ (state %u, error %@)
+notification
+notification_port
+nw_listener state %d received error: %{public}@
+nw_listener_state_failed: %@
+nw_listener_state_failed: %{public}@
+refreshServiceListeners
+remoted_listener
+removeSocketListenerForPort:
+server_listener
+service_listener
+service_listeners
+setDevice_listener:
+setNotification:
+setNotification_port:
+setServer_listener:
+setService_listener:
+setService_listeners:
+setSocketListener:forPort:
+start listening on %{public}s from xpc_event
+v24@0:8^{IONotificationPort=}16

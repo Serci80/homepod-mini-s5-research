@@ -1,0 +1,21 @@
+Executable=/usr/libexec/NRDUpdated
+Identifier=com.apple.mobile.NRDUpdated
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=2004 flags=0x0(none) hashes=52+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=8b1129df138c2987b211a233f311bd306852a968
+CandidateCDHashFull sha256=8b1129df138c2987b211a233f311bd306852a968bc0b21073a350a749c125a41
+Hash choices=sha256
+CMSDigest=8b1129df138c2987b211a233f311bd306852a968bc0b21073a350a749c125a41
+CMSDigestType=2
+CDHash=8b1129df138c2987b211a233f311bd306852a968
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=21 Nov 2025 at 5:41:49 AM
+Info.plist entries=21
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=76

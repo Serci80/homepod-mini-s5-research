@@ -1,0 +1,21 @@
+Executable=/usr/sbin/xartutil
+Identifier=com.apple.xartutil
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=747 flags=0x0(none) hashes=13+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=da7e3705101402e1d305b5a3aafa51130d68c01e
+CandidateCDHashFull sha256=da7e3705101402e1d305b5a3aafa51130d68c01e434f10fb3a2ef46c5f74c4e3
+Hash choices=sha256
+CMSDigest=da7e3705101402e1d305b5a3aafa51130d68c01e434f10fb3a2ef46c5f74c4e3
+CMSDigestType=2
+CDHash=da7e3705101402e1d305b5a3aafa51130d68c01e
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=19 Nov 2025 at 6:04:34 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=68

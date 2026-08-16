@@ -1,0 +1,21 @@
+Executable=/System/Library/PrivateFrameworks/NPTKit.framework/PlugIns/NPTWiFiDiagnosticsExtension_macOS.appex/Contents/MacOS/NPTWiFiDiagnosticsExtension_macOS
+Identifier=com.apple.wifiqa.NPTKit.NPTWiFiDiagnosticsExtension
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=780 flags=0x0(none) hashes=13+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=cef95cf98976a74c18dcf3c7484a07671284d60a
+CandidateCDHashFull sha256=cef95cf98976a74c18dcf3c7484a07671284d60a56a38d46911fb5430d467ec8
+Hash choices=sha256
+CMSDigest=cef95cf98976a74c18dcf3c7484a07671284d60a56a38d46911fb5430d467ec8
+CMSDigestType=2
+CDHash=cef95cf98976a74c18dcf3c7484a07671284d60a
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=15 Nov 2025 at 3:23:43 AM
+Info.plist entries=22
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=100

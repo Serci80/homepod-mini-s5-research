@@ -1,0 +1,3 @@
+   • Searching for strings: HasWiredEthernetLinkActive
+0x191898e14: "HasWiredEthernetLinkActive"	image=TimeSync
+0x208f515d9: "_TSHasWiredEthernetLinkActiveKey"	image=libobjc.A.dylib

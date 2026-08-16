@@ -1,0 +1,158 @@
+{
+    "094-55588-081.dmg.mount_0x1.7d2453c65a315p+29" =     {
+        AnchorRelativeTo = 2;
+        ScreenID = 0;
+        xRelative = "-66";
+        yRelative = "-211";
+    };
+    "AcroRdrDC_2001320074_MUI_0x1.2bf5dc58p+29" =     {
+        AnchorRelativeTo = 1;
+        ScreenID = 0;
+        xRelative = "-438";
+        yRelative = 185;
+    };
+    "Affinity Designer_0x1.57e752p+29" =     {
+        AnchorRelativeTo = 1;
+        ScreenID = 0;
+        xRelative = "-65";
+        yRelative = 302;
+    };
+    "Affinity Photo_0x1.579e81f8p+29" =     {
+        AnchorRelativeTo = 1;
+        ScreenID = 0;
+        xRelative = "-65";
+        yRelative = 414;
+    };
+    "Arduino IDE 2.3.6-arm64_0x1.6d34866dfd206p+29" =     {
+        AnchorRelativeTo = 1;
+        ScreenID = 0;
+        xRelative = "-65";
+        yRelative = 78;
+    };
+    "Bridge Installer_0x1.70de78dp+29" =     {
+        AnchorRelativeTo = 1;
+        ScreenID = 0;
+        xRelative = "-32";
+        yRelative = 254;
+    };
+    "CCCOMA_X64FRE_DE-DE_DV9_0x1.75da20493c29cp+29" =     {
+        AnchorRelativeTo = 2;
+        ScreenID = 0;
+        xRelative = "-66";
+        yRelative = "-98";
+    };
+    "CH34xVCPDriver_0x1.478ba639df21dp+29" =     {
+        AnchorRelativeTo = 1;
+        ScreenID = 0;
+        xRelative = "-65";
+        yRelative = 78;
+    };
+    "ChatGPT Installer_0x1.75aa983p+29" =     {
+        AnchorRelativeTo = 1;
+        ScreenID = 0;
+        xRelative = "-65";
+        yRelative = 190;
+    };
+    "ChatGPT Installer_0x1.7fff716p+29" =     {
+        AnchorRelativeTo = 1;
+        ScreenID = 0;
+        xRelative = "-314";
+        yRelative = 73;
+    };
+    "Cursor Installer_0x1.79c3d72p+29" =     {
+        AnchorRelativeTo = 2;
+        ScreenID = 0;
+        xRelative = "-438";
+        yRelative = "-211";
+    };
+    "GitHub-Store_0x1.7bc030e8p+29" =     {
+        AnchorRelativeTo = 0;
+        ScreenID = 0;
+        xRelative = 297;
+        yRelative = "-181";
+    };
+    "Google Chrome_0x1.779e506p+29" =     {
+        AnchorRelativeTo = 1;
+        ScreenID = 0;
+        xRelative = "-314";
+        yRelative = 74;
+    };
+    "Install Mullvad VPN_0x1.74734739d27d1p+29" =     {
+        AnchorRelativeTo = 1;
+        ScreenID = 0;
+        xRelative = "-65";
+        yRelative = 78;
+    };
+    "LM Studio 0.3.33-arm64_0x1.76fa516b51f8ep+29" =     {
+        AnchorRelativeTo = 1;
+        ScreenID = 0;
+        xRelative = "-314";
+        yRelative = 74;
+    };
+    "Macintosh HD_0x1.768fb74p+29" =     {
+        AnchorRelativeTo = 1;
+        ScreenID = 0;
+        xRelative = "-223";
+        yRelative = 89;
+    };
+    "NO NAME_-0x1.c3a52c7p+29" =     {
+        AnchorRelativeTo = 2;
+        ScreenID = 0;
+        xRelative = "-66";
+        yRelative = "-98";
+    };
+    "RP2350_0x1.ce2ef84p+27" =     {
+        AnchorRelativeTo = 2;
+        ScreenID = 0;
+        xRelative = "-66";
+        yRelative = "-99";
+    };
+    "Raspberry Pi Imager_0x1.71723f38p+29" =     {
+        AnchorRelativeTo = 2;
+        ScreenID = 0;
+        xRelative = "-66";
+        yRelative = "-210";
+    };
+    "<USER> PI_-0x1.d27e44p+29" =     {
+        AnchorRelativeTo = 2;
+        ScreenID = 0;
+        xRelative = "-66";
+        yRelative = "-98";
+    };
+    "<USER> SSD_0x1.75a8f4d8p+29" =     {
+        AnchorRelativeTo = 1;
+        ScreenID = 0;
+        xRelative = "-65";
+        yRelative = 78;
+    };
+    "<USER> SSD_0x1.75a8f535c5e38p+29" =     {
+        AnchorRelativeTo = 1;
+        ScreenID = 0;
+        xRelative = "-65";
+        yRelative = 78;
+    };
+    "Silicon Labs VCP Driver Install Disk_0x1.6f2e2a68p+29" =     {
+        AnchorRelativeTo = 1;
+        ScreenID = 0;
+        xRelative = "-65";
+        yRelative = 78;
+    };
+    "UEFI_NTFS_0x1.5e2e2dap+29" =     {
+        AnchorRelativeTo = 2;
+        ScreenID = 0;
+        xRelative = "-190";
+        yRelative = "-210";
+    };
+    "boot_0x1.23f6843p+29" =     {
+        AnchorRelativeTo = 2;
+        ScreenID = 0;
+        xRelative = "-66";
+        yRelative = "-98";
+    };
+    "bootfs_0x1.7468d3fp+29" =     {
+        AnchorRelativeTo = 2;
+        ScreenID = 0;
+        xRelative = "-66";
+        yRelative = "-98";
+    };
+}

@@ -1,0 +1,22 @@
+Executable=/System/Applications/Podcasts.app/Contents/PlugIns/PodcastsNotificationExtension.appex/Contents/MacOS/PodcastsNotificationExtension
+Identifier=com.apple.podcasts.PodcastsNotificationExtension
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20500 size=2385 flags=0x12000(library-validation,runtime) hashes=63+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=d75a4ab05b19c38dbccc37df3e9629cddec809e4
+CandidateCDHashFull sha256=d75a4ab05b19c38dbccc37df3e9629cddec809e464059c3d141c3aa4ffa6f262
+Hash choices=sha256
+CMSDigest=d75a4ab05b19c38dbccc37df3e9629cddec809e464059c3d141c3aa4ffa6f262
+CMSDigestType=2
+CDHash=d75a4ab05b19c38dbccc37df3e9629cddec809e4
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 9:21:18 AM
+Info.plist entries=22
+TeamIdentifier=not set
+Runtime Version=26.2.0
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=96

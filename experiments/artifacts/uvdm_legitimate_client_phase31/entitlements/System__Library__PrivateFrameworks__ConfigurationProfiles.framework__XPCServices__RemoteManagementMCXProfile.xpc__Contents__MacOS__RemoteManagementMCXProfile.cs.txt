@@ -1,0 +1,21 @@
+Executable=/System/Library/PrivateFrameworks/ConfigurationProfiles.framework/XPCServices/RemoteManagementMCXProfile.xpc/Contents/MacOS/RemoteManagementMCXProfile
+Identifier=com.apple.RemoteManagementMCXProfile
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=797 flags=0x2000(library-validation) hashes=14+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=b89430f7d37494a814003509cb37da31b3f79cb2
+CandidateCDHashFull sha256=b89430f7d37494a814003509cb37da31b3f79cb203d58a8d71b836e332e59811
+Hash choices=sha256
+CMSDigest=b89430f7d37494a814003509cb37da31b3f79cb203d58a8d71b836e332e59811
+CMSDigestType=2
+CDHash=b89430f7d37494a814003509cb37da31b3f79cb2
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=12 Nov 2025 at 8:00:37 AM
+Info.plist entries=24
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=84

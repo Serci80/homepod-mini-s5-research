@@ -1,0 +1,19 @@
+Undefined symbols for architecture arm64:
+  "_IOIteratorNext", referenced from:
+      _main in exit_recovery_once-1a266c.o
+      _main in exit_recovery_once-1a266c.o
+  "_IOObjectRelease", referenced from:
+      _main in exit_recovery_once-1a266c.o
+      _main in exit_recovery_once-1a266c.o
+      _main in exit_recovery_once-1a266c.o
+      _main in exit_recovery_once-1a266c.o
+  "_IORegistryEntryCreateCFProperty", referenced from:
+      _main in exit_recovery_once-1a266c.o
+  "_IOServiceGetMatchingServices", referenced from:
+      _main in exit_recovery_once-1a266c.o
+  "_IOServiceMatching", referenced from:
+      _main in exit_recovery_once-1a266c.o
+  "_kIOMainPortDefault", referenced from:
+      _main in exit_recovery_once-1a266c.o
+ld: symbol(s) not found for architecture arm64
+clang: error: linker command failed with exit code 1 (use -v to see invocation)

@@ -1,0 +1,1 @@
+-rwxr-xr-x  1 root  wheel  72400 Nov 22  2025 /System/Library/Extensions/AppleUVDM.kext/Contents/PlugIns/AppleUVDMLib.plugin/Contents/MacOS/AppleUVDMLib

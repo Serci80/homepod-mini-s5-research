@@ -1,0 +1,21 @@
+Executable=/System/Library/PrivateFrameworks/MTLSimDriver.framework/Versions/A/XPCServices/MTLSimDriverHost.xpc/Contents/MacOS/MTLSimDriverHost
+Identifier=com.apple.MTLSimDriverHost
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=627 flags=0x0(none) hashes=13+3 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=1d85c074ff7c5a236f4293b0080af87796f38263
+CandidateCDHashFull sha256=1d85c074ff7c5a236f4293b0080af87796f38263ae4fc4878223e739cc00c8b0
+Hash choices=sha256
+CMSDigest=1d85c074ff7c5a236f4293b0080af87796f38263ae4fc4878223e739cc00c8b0
+CMSDigestType=2
+CDHash=1d85c074ff7c5a236f4293b0080af87796f38263
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 6:42:06 AM
+Info.plist entries=21
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=76

@@ -1,0 +1,162 @@
++-o Port-USB-C@2  <class AppleHPMInterfaceType10, id 0x1000007db, registered, matched, active, busy 0 (84 ms), retain 28>
+  | {
+  |   "IOFunctionParent00000169" = <>
+  |   "IOAccessoryActivePowerMode" = 1
+  |   "PortTypeDescription" = "USB-C"
+  |   "IOPersonalityPublisher" = "com.apple.driver.AppleHPM"
+  |   "FeaturesEnabled" = ("TRM","LDCM","Power In")
+  |   "FW Version" = <00633000>
+  |   "ActiveCable" = No
+  |   "IOAccessoryPowerMode" = 1
+  |   "IOMatchCategory" = "IODefaultMatchCategory"
+  |   "ConnectionCount" = 1
+  |   "LDCM_StateDescription" = "Idle"
+  |   "IOAccessoryUSBConnectType" = 0
+  |   "Pin Configuration" = {"sbu1"=0,"tx1"=1,"rx2"=0,"tx2"=0,"sbu2"=0,"rx1"=2}
+  |   "SOPPID" = <"w">
+  |   "IOMatchedAtBoot" = Yes
+  |   "IOProbeScore" = 110
+  |   "IOClass" = "AppleHPMInterfaceType10"
+  |   "IOAccessoryPowerCurrentLimits" = (0,0,0,0,0)
+  |   "LDCM_State" = 1
+  |   "IOGeneralInterest" = "IOCommand is not serializable"
+  |   "IOAccessoryPrimaryDevicePort" = 258
+  |   "Boot Flags" = <810400000100101e00000000>
+  |   "OpticalCable" = No
+  |   "Description" = "Port-USB-C@2"
+  |   "HPM Mode Block Active" = No
+  |   "CFBundleIdentifier" = "com.apple.driver.AppleHPM"
+  |   "BuiltIn" = Yes
+  |   "LDCM_UserOverrideActive" = No
+  |   "AppLoaded Count" = 1
+  |   "IOAccessoryManagerType" = 3
+  |   "SOPMfgString" = "HomePod"
+  |   "TransportsProvisioned" = ("CC")
+  |   "Overcurrent Count" = 0
+  |   "LDCMPin" = 1
+  |   "IOAccessoryUSBSuperSpeedActive" = No
+  |   "IOAccessorySleepPowerCurrentLimit" = 0
+  |   "AuthorizationRequired" = No
+  |   "Metadata" = {}
+  |   "IOAccessoryUSBConnectString" = "None"
+  |   "TransportsSupported" = ("CC","USB2","USB3","CIO","DisplayPort")
+  |   "IOAccessoryUSBConnectTypePublished" = 0
+  |   "CFBundleIdentifierKernel" = "com.apple.driver.AppleHPM"
+  |   "IOAccessoryUSBActive" = Yes
+  |   "IOAccessorySupportedPowerModes" = (1,3)
+  |   "UserAuthorizationStatusDescription" = "Not Required"
+  |   "HPDAsserted" = No
+  |   "PortDescription" = "Port-USB-C@2"
+  |   "TransportsUnauthorized" = ()
+  |   "ConnectionActive" = No
+  |   "DisplayPortPinAssignment" = 0
+  |   "PortType" = 2
+  |   "AutoMatched" = No
+  |   "PlugOrientation" = 0
+  |   "IOProviderClass" = "AppleHPMDeviceHAL"
+  |   "IOAccessoryID" = 100
+  |   "LDCMPinDescription" = "Reference"
+  |   "IOAccessoryUSBModeType" = 4
+  |   "FeaturesSupported" = ("TRM","LDCM","Power In")
+  |   "LDCM_LiquidDetected" = No
+  |   "SOPVID" = <05ac>
+  |   "IOAccessoryManagerSleepPower" = No
+  |   "HChk" = <000000000000>
+  |   "IOPowerManagement" = {"DevicePowerState"=1,"CurrentPowerState"=1,"CapabilityFlags"=32768,"MaxPowerState"=1}
+  |   "LDCM_MeasurementStatusDescription" = "No Error"
+  |   "PortNumber" = 2
+  |   "TransportsActive" = ()
+  |   "LDCM_MitigationsEnabled" = No
+  |   "Plug Event Count" = 3
+  |   "UserAuthorizationStatus" = 0
+  |   "AccessoryMode" = 0
+  |   "SOP UVDM Update Count" = 0
+  |   "LDCM_MeasurementStatus" = 0
+  |   "IOAccessoryDetect" = No
+  | }
+  | 
+  +-o CC  <class IOPortTransportStateCC, id 0x1000007f1, registered, matched, active, busy 0 (37 ms), retain 9>
+  |   {
+  |     "TRM_TransportSupervised" = No
+  |     "ParentPortType" = 2
+  |     "ParentPortBuiltIn" = Yes
+  |     "ParentBuiltInPortType" = 2
+  |     "AuthenticationStatus" = 0
+  |     "HashStatus" = 0
+  |     "HashStatusDescription" = "Not Set"
+  |     "Index" = 0
+  |     "Tunneled" = No
+  |     "ParentPortTypeDescription" = "USB-C"
+  |     "TransportType" = 1
+  |     "AuthenticationStatusDescription" = "Idle"
+  |     "ParentBuiltInPortNumber" = 2
+  |     "IOUserClientClass" = "IOPortTransportUserClient"
+  |     "ParentPortNumber" = 2
+  |     "DriverStatusDescription" = "Not Monitored"
+  |     "AuthorizationRequired" = No
+  |     "Metadata" = {}
+  |     "AuthenticationRequired" = No
+  |     "TransportTypeDescription" = "CC"
+  |     "AuthorizationStatus" = 0
+  |     "ParentBuiltInPortTypeDescription" = "USB-C"
+  |     "TransportDescription" = "Port-USB-C@2/CC"
+  |     "DriverStatus" = 0
+  |     "IOGeneralInterest" = "IOCommand is not serializable"
+  |     "Active" = No
+  |     "AuthorizationStatusDescription" = "Not Required"
+  |   }
+  |   
+  +-o LDCM  <class AppleHPMLDCMType2, id 0x1000007f2, registered, matched, active, busy 0 (21 ms), retain 10>
+  | | {
+  | |   "ParentPortType" = 2
+  | |   "StateDescription" = "Hardware Controlled"
+  | |   "ParentBuiltInPortType" = 2
+  | |   "ArchitectureVersion" = 4
+  | |   "FeatureTypeDescription" = "LDCM"
+  | |   "MitigationsEnabled" = No
+  | |   "FeatureType" = 2
+  | |   "LiquidDetected" = No
+  | |   "ParentPortTypeDescription" = "USB-C"
+  | |   "MitigationsStatus" = 0
+  | |   "ParentBuiltInPortNumber" = 2
+  | |   "IOUserClientClass" = "IOPortFeatureLDCMUserClient"
+  | |   "ParentPortNumber" = 2
+  | |   "UserOverrideActive" = No
+  | |   "State" = 0
+  | |   "Metadata" = {}
+  | |   "FirmwareVersion" = "003.0063"
+  | |   "MeasurementStatus" = 0
+  | |   "Description" = "Port-USB-C@2/LDCM"
+  | |   "ParentBuiltInPortTypeDescription" = "USB-C"
+  | |   "HardwareVersion" = 1
+  | |   "Data" = <00005a21bf00388f88f8a4fcb4fe5e00000000005e2760271400671c8f1ca64ea84eff1f072000e59919e04d9919232f43ff0000009000>
+  | |   "MitigationsSupported" = No
+  | |   "MeasurementStatusDescription" = "No Error"
+  | | }
+  | | 
+  | +-o IOPortFeatureLDCMUserClient  <class IOPortFeatureLDCMUserClient, id 0x100000ca7, !registered, !matched, active, busy 0, retain 5>
+  |     {
+  |       "IOUserClientDefaultLocking" = Yes
+  |       "IOUserClientCreator" = "pid 185, liquiddetectiond"
+  |       "IOUserClientDefaultLockingSingleThreadExternalMethod" = Yes
+  |       "IOUserClientEntitlements" = "com.apple.iokit.IOPortFamily"
+  |       "IOUserClientDefaultLockingSetProperties" = Yes
+  |     }
+  |     
+  +-o Power In  <class IOPortFeaturePowerIn, id 0x10000083e, registered, matched, active, busy 0 (10 ms), retain 9>
+      {
+        "Active" = No
+        "ParentPortTypeDescription" = "USB-C"
+        "Metadata" = {}
+        "Description" = "Port-USB-C@2/Power In"
+        "ParentBuiltInPortNumber" = 2
+        "IOUserClientClass" = "IOPortFeatureUserClient"
+        "FeatureTypeDescription" = "Power In"
+        "ParentPortType" = 2
+        "ParentBuiltInPortType" = 2
+        "ParentPortNumber" = 2
+        "FeatureType" = 3
+        "ParentBuiltInPortTypeDescription" = "USB-C"
+      }
+      
+

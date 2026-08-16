@@ -1,0 +1,21 @@
+Executable=/usr/libexec/cups/backend/riousbprint
+Identifier=com.apple.riousbprint
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=494 flags=0x0(none) hashes=10+2 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=208282eaeee9c3826a3d8b9a6688d10749b71d9f
+CandidateCDHashFull sha256=208282eaeee9c3826a3d8b9a6688d10749b71d9fa700b2c747b00ecae30928b1
+Hash choices=sha256
+CMSDigest=208282eaeee9c3826a3d8b9a6688d10749b71d9fa700b2c747b00ecae30928b1
+CMSDigestType=2
+CDHash=208282eaeee9c3826a3d8b9a6688d10749b71d9f
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:18:01 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=72

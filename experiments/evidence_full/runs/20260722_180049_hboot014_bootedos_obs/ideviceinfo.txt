@@ -1,0 +1,59 @@
+ActivationState: Unactivated
+BasebandStatus: NoTelephonyCapabilty
+BluetoothAddress: <MAC_REDACTED>
+BoardId: 34
+BootSessionID: <UUID_REDACTED>
+BrickState: true
+BuildVersion: 23L471
+CPUArchitecture: arm64e
+ChipID: 32774
+DeviceClass: AudioAccessory
+DeviceColor: 1
+DeviceName: HomePod
+DieID: 6969976034639918
+EthernetAddress: <MAC_REDACTED>
+FirmwareVersion: iBoot-13822.120.5
+HardwareModel: B520AP
+HardwarePlatform: t8006
+HostAttached: true
+HumanReadableProductVersionString: 26.5
+MLBSerialNumber: GK61224014ANWQLA5
+ModelNumber: MY5G2
+NonVolatileRAM: OOBF: MA==
+ OTA-commit-tmp-cp-required: MQ==
+ SystemAudioVolumeSaved: dHJ1ZQ==
+ auto-boot: dHJ1ZQ==
+ backlight-level: MzI4MDgxNQ==
+ backlight-nits: MHgwMTk4ODAwMA==
+ boot-args: 
+ boot-breadcrumbs: MzAwMGMoNjE2ZTY1NjYpIDMwMDBkKDYxNmU2NTY2KSAzMDAxMCBmMDIwMCBmMDAwNyg2MTZlNjU2NikgZjAwMDUoNjE2ZjcwNjYpIGYwMDA2IDMwMDBmKDYxNmY3MDY2KSAzMDAwYyg2MTZmNzA2NikgMzAwMGQoNjE2ZjcwNjYpIDMwMDEwIGYwMjAwIGYwMDA3KDYxNmY3MDY2KSBmMDAwNSg2MTYzNjk2MikgZjAwMDYgMzAwMGYoNjE2MzY5NjIpIDMwMDBjKDYxNjM2OTYyKSAzMDAwZCg2MTYzNjk2MikgMzAwMTAgZjAyMDAgZjAwMDcoNjE2MzY5NjIpIGYwMDA1KDYxNjM2OTc3KSBmMDAwNiAzMDAwZig2MTYzNjk3NykgMzAwMGMoNjE2MzY5NzcpIDMwMDBkKDYxNjM2OTc3KSAzMDAxMCBmMDIwMCBmMDAwNyg2MTYzNjk3NykgZjAwMDUoNjc2Njc4NjYpIGYwMDA2IDMwMDBmKDY3NjY3ODY2KSAzMDAwYyg2NzY2Nzg2NikgMzAwMGQoNjc2Njc4NjYpIDMwMDEwIGYwMjAwIGYwMjAxIGYwMTAwKDY3NjY3ODY2KSBmMDEwNig2MjMwMzAzMCkgZjAyMDAgZjAwMDcoNjc2Njc4NjYpIGYwMDA1KDczNjk2ZjY2KSBmMDAwNiAzMDAwZig3MzY5NmY2NikgMzAwMGMoNzM2OTZmNjYpIDMwMDBkKDczNjk2ZjY2KSAzMDAxMCBmMDIwMCBmMDAwNyg3MzY5NmY2NikgMzAwMGYoNzI3NDcwNjYpIDMwMDBjKDcyNzQ3MDY2KSAzMDAwZCg3Mjc0NzA2NikgMzAwMTAgZjAyMDAgZjAyMDEgZjAxMDAoNzI3NDcwNjYpIGYwMTA2KDRkMzk1MzMxKSBmMDIwMCBmMDAwNyg3Mjc0NzA2NikgMzAwMGMoMCkgMzAwMGQoNzM2NTcwNjkpIDQwMDM4KDVmYzAwMCkgNDAwMzkoZDkwMDAwKSA0MDAzYSgwKSAzMDAwZig2NDc0NzI2NSkgMzAwMGMoNjQ3NDcyNjUpIDQwMDI5IDMwMDBkKDY0NzQ3MjY1KSAzMDAxMCAzMDAwZig2OTczNzk3MykgNDAwNjAwMDQgMzAwMTEgMzAwMDcgMzAwMGYoNzQ3MjczNzQpIDMwMDBjKDc0NzI3Mzc0KSAzMDAwZCg3NDcyNzM3NCkgMzAwMTAgMzAwMGYoNmI3MjZlNmMpIDMwMDBjKDZiNzI2ZTZjIDQwMDI5IDMwMDBkKDZiNzI2ZTZjKSAzMDAxMCAyMDAyNSAyMDAyMygzKSA8RE9ORT4gPENPTU1JVD4g
+ bootdelay: MA==
+ com.apple.System.rtc-offset: MHgzNTJkYjlmNWUzNTQ=
+ panicmedic-telemetry: EQEAAAAAAABf4ngAAAAAAF/ieAAAAAAAEgEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=
+ panicmedic-timestamps: MDphNmM4YjY=
+ usbcfwflasherResult: Tm8gZXJyb3Jz
+PairRecordProtectionClass: 4
+PartitionType: GUID_partition_scheme
+PasswordProtected: false
+ProductName: Apple TVOS
+ProductType: AudioAccessory5,1
+ProductVersion: 26.5
+ProductionSOC: true
+ProtocolVersion: 2
+RegionInfo: D/A
+SerialNumber: <YOUR_SERIAL>
+SoftwareBehavior: AQAAAAAAAAAAAAAAAAAAAA==
+SoftwareBundleVersion: 
+SupportedDeviceFamilies[1]:
+ 0: 5
+TelephonyCapability: false
+TimeIntervalSince1970: 5243.8175499999998
+TimeZone: US/Pacific
+TimeZoneOffsetFromUTC: -28800
+TrustedHostAttached: true
+UniqueChipID: <YOUR_ECID>
+UniqueDeviceID: <YOUR_UDID>
+UntrustedHostBUID: <UUID_REDACTED>
+UseRaptorCerts: true
+Uses24HourClock: false
+WiFiAddress: <MAC_REDACTED>

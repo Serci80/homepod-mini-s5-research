@@ -1,0 +1,21 @@
+Executable=/System/Applications/Notes.app/Contents/PlugIns/com.apple.Notes.IntentsExtension.appex/Contents/MacOS/com.apple.Notes.IntentsExtension
+Identifier=com.apple.Notes.IntentsExtension
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=1945 flags=0x0(none) hashes=50+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=021f3d96e3adde58342e342943a157121c28ec99
+CandidateCDHashFull sha256=021f3d96e3adde58342e342943a157121c28ec99d1e11530a51f4a775a5a2873
+Hash choices=sha256
+CMSDigest=021f3d96e3adde58342e342943a157121c28ec99d1e11530a51f4a775a5a2873
+CMSDigestType=2
+CDHash=021f3d96e3adde58342e342943a157121c28ec99
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=12 Nov 2025 at 7:09:32 AM
+Info.plist entries=21
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=80

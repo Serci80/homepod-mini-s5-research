@@ -1,0 +1,1 @@
+ideviceinfo: NOT installed (/opt/homebrew/opt/libimobiledevice present but no bin; no brew install attempted)

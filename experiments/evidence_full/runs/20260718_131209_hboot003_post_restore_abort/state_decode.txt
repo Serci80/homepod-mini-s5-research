@@ -1,0 +1,2 @@
+idProduct_dec=4737 hex=0x1281
+IBFL=0x3D bits=0b111101

@@ -1,0 +1,48 @@
+# Phase-1 Fundstellen — notification_proxy Observe-Namen
+# Erzeugt: 2026-07-10 (LunaPod_Export)
+
+## Durchsuchte Binärdateien
+
+| Pfad | Ergebnis |
+|------|----------|
+| MobileDevice.framework/MobileDevice | Keine `com.apple.mobile.lockdown.*`-Observe-Namen (nur Service-Domains) |
+| AMPDevices.framework/.../AMPDevicesAgent | **Treffer** — siehe unten |
+| AMPDevices.framework/.../AMPDeviceDiscoveryAgent | `com.apple.mobile.lockdown.device_name_changed` |
+| RemoteServiceDiscovery.framework | Kein ausführbares Binary unter Versions/A/ |
+| CoreDevice.framework | Auf diesem Host nicht vorhanden |
+| remotectl, devicectl | Keine passenden `com.apple.mobile.lockdown.*`-Observe-Strings |
+
+## Kategorie: Audio / Wiedergabe / Volume / Now Playing
+
+**Nicht gefunden** in den obigen lokalen Quellen als `notification_proxy`-Observe-Name.
+
+## Kategorie: Sleep / Wake / Netzstatus
+
+MobileDevice enthält Log-Strings zu Sleep/Wake/Network (Geräte-Discovery), aber **keine** `com.apple.*`-Notification-Namen für Observe über `notification_proxy`.
+
+## Kategorie: Geräte-/Lockdown-Status (lokal belegt)
+
+Quelle: `strings AMPDevicesAgent` (+ Projektlog `logs/raw/20260710_135247_strings_ampdevices_lockdown.txt`)
+
+| Notification-Name | Kategorie |
+|-------------------|-----------|
+| com.apple.mobile.lockdown.device_name_changed | Gerätestatus |
+| com.apple.mobile.lockdown.disk_usage_changed | Gerätestatus |
+| com.apple.mobile.lockdown.activation_state | Gerätestatus |
+| com.apple.mobile.lockdown.phone_number_changed | Gerätestatus |
+| com.apple.itunes-client.syncCancelRequest | Sync-Zustand |
+| com.apple.itunes-client.syncResumeRequest | Sync-Zustand |
+| com.apple.itunes-client.syncSuspendRequest | Sync-Zustand |
+| com.apple.springboard.attemptactivation | Aktivierung |
+
+## Auswahl für Live-Test
+
+**com.apple.mobile.lockdown.device_name_changed**
+
+- Lokal belegt in AMPDevicesAgent / AMPDeviceDiscoveryAgent
+- Nur lesend (Observe)
+- Kein dokumentierter privater Payload (nur Event-Name in RelayNotification)
+- Kontrollierbar: einmaliger Rename in der Home-App (ohne Reboot/Pairing/Restore)
+- Benutzeraktion im Test: HomePod-Namen in der Home-App einmal ändern
+
+**Nicht gewählt:** Audio/Volume — keine lokale Fundstelle als Observe-Name.

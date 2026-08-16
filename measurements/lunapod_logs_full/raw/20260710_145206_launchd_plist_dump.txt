@@ -1,0 +1,160 @@
+==== /System/Library/LaunchDaemons/com.apple.remoted.plist ====
+{
+  "_PanicOnCrash" => {
+    "AutomationOnly" => true
+    "PanicOnConsecutiveCrash" => true
+  }
+  "EnableTransactions" => true
+  "EnvironmentVariables" => {
+    "MallocStackLoggingDirectory" => "/private/var/tmp/com.apple.remoted"
+    "PRODUCT_INFO_FILTER_DISABLE" => ""
+  }
+  "HardResourceLimits" => {
+    "NumberOfFiles" => 8192
+  }
+  "KeepAlive" => true
+  "Label" => "com.apple.remoted"
+  "MachServices" => {
+    "com.apple.remoted" => true
+    "com.apple.remoted.compute-platform" => true
+    "com.apple.remoted.control" => true
+    "com.apple.remoted.coredevice" => true
+    "com.apple.remoted.virtualization" => true
+    "com.apple.remoted.watchdog" => true
+  }
+  "ProcessType" => "Interactive"
+  "ProgramArguments" => [
+    0 => "/usr/libexec/remoted"
+  ]
+  "PublishesEvents" => {
+    "com.apple.remoted.compute-platform" => {
+      "DomainInternal" => true
+    }
+    "com.apple.remoted.service" => {
+      "DomainInternal" => true
+    }
+    "com.apple.remoteservicediscovery.events" => true
+  }
+  "SoftResourceLimits" => {
+    "NumberOfFiles" => 8192
+  }
+}
+==== /System/Library/LaunchDaemons/com.apple.remoted.plist ====
+{
+  "_PanicOnCrash" => {
+    "AutomationOnly" => true
+    "PanicOnConsecutiveCrash" => true
+  }
+  "EnableTransactions" => true
+  "EnvironmentVariables" => {
+    "MallocStackLoggingDirectory" => "/private/var/tmp/com.apple.remoted"
+    "PRODUCT_INFO_FILTER_DISABLE" => ""
+  }
+  "HardResourceLimits" => {
+    "NumberOfFiles" => 8192
+  }
+  "KeepAlive" => true
+  "Label" => "com.apple.remoted"
+  "MachServices" => {
+    "com.apple.remoted" => true
+    "com.apple.remoted.compute-platform" => true
+    "com.apple.remoted.control" => true
+    "com.apple.remoted.coredevice" => true
+    "com.apple.remoted.virtualization" => true
+    "com.apple.remoted.watchdog" => true
+  }
+  "ProcessType" => "Interactive"
+  "ProgramArguments" => [
+    0 => "/usr/libexec/remoted"
+  ]
+  "PublishesEvents" => {
+    "com.apple.remoted.compute-platform" => {
+      "DomainInternal" => true
+    }
+    "com.apple.remoted.service" => {
+      "DomainInternal" => true
+    }
+    "com.apple.remoteservicediscovery.events" => true
+  }
+  "SoftResourceLimits" => {
+    "NumberOfFiles" => 8192
+  }
+}
+==== /System/Library/LaunchDaemons/com.apple.remotemanagementd.plist ====
+{
+  "EnablePressuredExit" => true
+  "GroupName" => "_rmd"
+  "Label" => "com.apple.remotemanagementd"
+  "LaunchEvents" => {
+    "com.apple.bg.system.task" => {
+      "com.apple.remotemanagement.on-reboot" => {
+        "NonRepeatingTask" => {
+          "ScheduleAfter" => 120
+          "TrySchedulingBefore" => 150
+        }
+        "Priority" => "Utility"
+        "RequiresExternalPower" => false
+      }
+      "com.apple.remotemanagement.periodic-sync" => {
+        "Priority" => "Maintenance"
+        "RepeatingTask" => {
+          "Interval" => 86400
+          "MinDurationBetweenInstances" => 68400
+        }
+        "RequiresExternalPower" => true
+        "RequiresNetworkConnectivity" => true
+      }
+    }
+    "com.apple.distnoted.matching" => {
+      "com.apple.remotemanagement.cloudConfigAvailable" => {
+        "Name" => "CPCloudConfigIsMDMv2Notification"
+      }
+    }
+    "com.apple.notifyd.matching" => {
+      "Accounts Changed Notification" => {
+        "Notification" => "com.apple.remotemanagement.accountsChanged"
+      }
+    }
+  }
+  "MachServices" => {
+    "com.apple.aps.remotemanagementd.http.apns-dev" => true
+    "com.apple.aps.remotemanagementd.http.apns-prod" => true
+    "com.apple.remotemanagementd" => true
+    "com.apple.remotemanagementd.store" => true
+  }
+  "ProcessType" => "Adaptive"
+  "Program" => "/System/Library/PrivateFrameworks/RemoteManagement.framework/remotemanagementd"
+  "PublishesEvents" => "com.apple.remotemanagement.configs.daemon"
+  "UserName" => "_rmd"
+}
+==== /System/Library/LaunchDaemons/com.apple.remotepairtool.plist ====
+{
+  "EnablePressuredExit" => true
+  "EnableTransactions" => true
+  "Label" => "com.apple.RemotePairTool"
+  "MachServices" => {
+    "com.apple.RemotePairTool" => true
+  }
+  "ProcessType" => "Standard"
+  "Program" => "/System/Library/CoreServices/RemotePairTool"
+}
+==== /System/Library/LaunchAgents/com.apple.remotecompositorclientd.plist ====
+{
+  "EnablePressuredExit" => true
+  "EnableTransactions" => true
+  "EnvironmentVariables" => {
+    "#IfVariant" => "HasInternalContent"
+    "#Then" => {
+      "OBJC_DEBUG_DUPLICATE_CLASSES" => "FATAL"
+    }
+  }
+  "Label" => "com.apple.remotecompositorclientd"
+  "MachServices" => {
+    "com.apple.CompositorServices.CLI" => true
+    "com.apple.CompositorServices.RemoteClient" => true
+  }
+  "POSIXSpawnType" => "Adaptive"
+  "ProgramArguments" => [
+    0 => "/usr/libexec/remotecompositorclientd"
+  ]
+}

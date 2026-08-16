@@ -1,0 +1,6 @@
+<USER>            22962   0.0  0.0 435361328   1888   ??  S     4Jun26   0:00.21 /System/Library/PrivateFrameworks/AvatarPersistence.framework/Support/avatarsd
+<USER>            18058   0.0  0.0 435362704   2192   ??  S     4Jun26   0:00.14 /System/Library/PrivateFrameworks/Stickers.framework/Support/stickersd
+<USER>              497   0.0  0.0 435367824   7424   ??  S     4Jun26   0:01.58 /System/Library/PrivateFrameworks/AMPDevices.framework/Versions/A/Support/AMPDeviceDiscoveryAgent --launchd
+_usbmuxd           141   0.0  0.0 435366240   6208   ??  Ss    4Jun26   0:04.73 /System/Library/PrivateFrameworks/MobileDevice.framework/Versions/A/Resources/usbmuxd -launchd
+root               101   0.0  0.0 435362032   7232   ??  Ss    4Jun26   0:12.37 /System/Library/PrivateFrameworks/MediaRemote.framework/Support/mediaremoted
+root               115   0.0  0.0 435355360   5408   ??  Ss    4Jun26   0:00.23 /usr/libexec/remoted

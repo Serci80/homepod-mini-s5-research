@@ -1,0 +1,48 @@
+Encrypted RemoteXPC: %s
+ProxyCommand /usr/local/bin/remotectl netcat -F %h com.apple.internal.ssh
+Unable to connect to %s/%s
+Unable to create file transfer object
+Unable to find device with %@
+Unable to find service "%s"
+Unable to find service %s/%s
+Unable to open output file
+Unable to read plist
+Unable to render as XPC message
+Unable to serialize version
+Unable to write output file
+com.apple.internal.bridgexpc.echo
+com.apple.internal.xpc.remote.echo
+echo
+echo-file
+eos-echo
+eosecho
+get-property
+netcat
+relay
+relay-child
+rsdtrampoline
+trampoline
+usage: remotectl alias (type|name|uuid|trait) alias
+usage: remotectl bonjour ((enable|enable-loopback interface_name)|(disable))
+usage: remotectl browse [-d (type|name|uuid)] [-t timeout]
+usage: remotectl compute ((listen interface_name)|(browse interface_name)|(disconnect name|uuid|trait)|(tls [required|optional])
+usage: remotectl convert-bridge-version plist-in-path bin-out-path
+usage: remotectl dump-local-ports
+usage: remotectl dumpstate
+usage: remotectl echo [-v service_version] [-d (type|name|uuid|trait)]
+usage: remotectl echo-file (type|name|uuid|trait) path
+usage: remotectl eos-echo
+usage: remotectl get-property [-t type] (name|uuid|trait) [service] property
+usage: remotectl heartbeat (type|name|uuid|trait)
+usage: remotectl identity (show|create|delete)
+usage: remotectl list
+usage: remotectl loopback (attach [--tls]|connect|detach|suspend|resume)
+usage: remotectl netcat (type|name|uuid|trait) service
+usage: remotectl network ((enable interface_name)|disable|(connect address)|(disconnect name|uuid|trait))
+usage: remotectl relay [-b address] [-p port] [-s] (type|name|uuid|trait) service
+usage: remotectl reset (type|name|uuid|trait)
+usage: remotectl setup-ssh [-f]
+usage: remotectl show [-t type] (name|uuid|trait)
+usage: remotectl ssh-tunnel [ssh_host]
+usage: remotectl synctime (type|name|uuid|trait)
+usage: remotectl trampoline [-2 fd] service_name command args ... [ -- [-2 fd] service_name command args ... ]

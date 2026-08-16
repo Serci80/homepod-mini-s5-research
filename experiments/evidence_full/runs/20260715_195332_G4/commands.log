@@ -1,0 +1,8 @@
+[2026-07-15T17:53:32Z] RUN_START gate=G4 run_dir=/Users/<USER>/Desktop/HomePod_Recovery_Research/evidence/runs/20260715_195332_G4 dry_run=1
+[2026-07-15T17:53:32Z] PHASE_CAPTURE begin phase=before
+[2026-07-15T17:53:32Z] DRY_RUN snapshot -> /Users/<USER>/Desktop/HomePod_Recovery_Research/evidence/runs/20260715_195332_G4/before/snapshot
+[2026-07-15T17:53:48Z] PHASE_CAPTURE end phase=before
+[2026-07-15T17:53:48Z] DRY_RUN: skip wait for Enter
+[2026-07-15T17:53:48Z] PHASE_CAPTURE begin phase=after
+[2026-07-15T17:53:48Z] DRY_RUN snapshot -> /Users/<USER>/Desktop/HomePod_Recovery_Research/evidence/runs/20260715_195332_G4/after/snapshot
+[2026-07-15T17:54:04Z] PHASE_CAPTURE end phase=after

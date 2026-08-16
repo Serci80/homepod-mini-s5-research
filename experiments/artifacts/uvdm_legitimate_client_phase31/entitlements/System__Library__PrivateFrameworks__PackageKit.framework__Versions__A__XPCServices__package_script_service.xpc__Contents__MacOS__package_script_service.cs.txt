@@ -1,0 +1,23 @@
+Executable=/System/Library/PrivateFrameworks/PackageKit.framework/Versions/A/XPCServices/package_script_service.xpc/Contents/MacOS/package_script_service
+Identifier=com.apple.package-script-service
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=761 flags=0x0(none) hashes=13+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha1=eb0c019646d3490f7d89c688022755af331d78b1
+CandidateCDHashFull sha1=eb0c019646d3490f7d89c688022755af331d78b1
+CandidateCDHash sha256=7b100dfccd2cf907689d4eda2b8fc24777967d9d
+CandidateCDHashFull sha256=7b100dfccd2cf907689d4eda2b8fc24777967d9d3a7feb4b85cd5040f37eb164
+Hash choices=sha1,sha256
+CMSDigest=dca225df922d5bf9fedf45442425ee241fc4e0d9d2eb51594e981bfd7c5db1c2
+CMSDigestType=2
+CDHash=7b100dfccd2cf907689d4eda2b8fc24777967d9d
+Signature size=4523
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:14:29 AM
+Info.plist entries=22
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=80

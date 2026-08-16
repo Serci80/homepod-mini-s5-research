@@ -1,0 +1,16 @@
+======== TEST_REPORT T-B2 ========
+title=USB-C at boot
+time_end=2026-07-10T15:20:04Z
+
+--- Änderungen (CHANGE) ---
+CHANGE ts=2026-07-10T15:19:45Z hp=absent absent prod=na speed=na ncm=no ifc=na apple_all=apple_dev vid=0x05ac pid=0x12b0 name=HomePod; remotectl_ncm=0
+
+--- Alerts ---
+ALERT APPLE_USB_CHANGE ts=2026-07-10T15:19:45Z hp=absent absent prod=na speed=na ncm=no ifc=na apple_all=apple_dev vid=0x05ac pid=0x12b0 name=HomePod; remotectl_ncm=0
+
+--- Endzustand ---
+CHANGE ts=2026-07-10T15:19:45Z hp=absent absent prod=na speed=na ncm=no ifc=na apple_all=apple_dev vid=0x05ac pid=0x12b0 name=HomePod; remotectl_ncm=0
+
+--- Bewertung ---
+Kleinere USB/Lockdown-Änderungen ohne PID-Wechsel
+======== END_REPORT T-B2 ========

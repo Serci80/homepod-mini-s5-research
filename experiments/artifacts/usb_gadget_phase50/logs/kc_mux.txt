@@ -1,0 +1,50 @@
+113309:IOUSBDeviceInterfaceReserved
+113310:site.IOUSBDeviceInterfaceReserved
+113313:IOUSBDeviceInterface
+113314:site.IOUSBDeviceInterface
+113330:IOUSBDeviceInterfaceUserClient
+113412:site.IOUSBDeviceInterfaceUserClient
+113414:IOUSBDeviceInterfaceUserClient::start : invalid provider
+113415:IOUSBDeviceInterfaceUserClient::start : failed to start provider
+113416:IOUSBDeviceInterfaceUserClient::start : failed to get WorkLoop
+113417:IOUSBDeviceInterfaceUserClient::start : failed to allocate _commandGate
+113418:IOUSBDeviceInterfaceUserClient::start : failed to allocate _classCommandTimer
+138531:]IOUSBDeviceInterfaceUserClient
+153557:]IOUSBDeviceInterfaceUserClient
+153574:SIOUSBDeviceInterface
+155370:]IOUSBDeviceInterfaceUserClient
+181742:<string>AppleUSBDeviceMux</string>
+181744:<string>com.apple.driver.AppleUSBDeviceMux</string>
+181748:<string>AppleUSBDeviceMux</string>
+181784:<string>com.apple.driver.AppleUSBDeviceMux</string>
+181786:<string>AppleUSBDeviceMux</string>
+181788:<string>com.apple.driver.AppleUSBDeviceMux</string>
+181792:<string>AppleUSBMux</string>
+181795:<string>IOUSBDeviceInterface</string>
+181835:<string>/System/Library/Extensions/AppleUSBDeviceMux.kext</string>
+181839:<string>AppleUSBDeviceMux</string>
+181906:<string>IOUSBDeviceInterface</string>
+181922:<string>IOUSBDeviceInterface</string>
+181944:<string>IOUSBDeviceInterface</string>
+181964:<string>IOUSBDeviceInterface</string>
+181980:<string>IOUSBDeviceInterface</string>
+184319:<string>IOUSBDeviceInterface</string>
+188608:<string>AppleUSBMux</string>
+188708:<string>AppleUSBMux</string>
+188730:<string>IOUSBDeviceInterfaceReserved</string>
+188739:<string>IOUSBDeviceInterface</string>
+51307:createInterfacesFromConfig
+74726:void AppleUSBDeviceMux::bmsRelease(struct BulkUSBMuxSession *, const char *)
+74727:AppleUSBDeviceMux.cpp
+74730:void AppleUSBDeviceMux::bmsRetain(struct BulkUSBMuxSession *, const char *)
+74731:AppleUSBDeviceMux
+74732:site.AppleUSBDeviceMux
+74734:AppleUSBDeviceMux build: %s %s
+74742:IOReturn AppleUSBDeviceMux::allocateUSBWriteBuffers()
+74746:IOReturn AppleUSBDeviceMux::allocateUSBReadBuffers()
+74749:IOReturn AppleUSBDeviceMux::setPropertiesGated(OSObject *)
+74752:AppleUSBDeviceMux::%s - kMessageInterfaceWasActivated
+74755:AppleUSBDeviceMux::%s - kMessageInterfaceWasDeActivated
+74758:void AppleUSBDeviceMux::freeBufferList(struct USBWriteBuffer *)
+74830:void AppleUSBDeviceMux::asyncWriteComplete(struct USBWriteBuffer *, IOReturn, UInt32)
+74833:IOReturn AppleUSBDeviceMux::writeToUSBPipe(struct USBWriteBuffer *)

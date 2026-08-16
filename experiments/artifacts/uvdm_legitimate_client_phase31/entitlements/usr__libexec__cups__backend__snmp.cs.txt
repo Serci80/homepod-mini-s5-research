@@ -1,0 +1,21 @@
+Executable=/usr/libexec/cups/backend/snmp
+Identifier=com.apple.snmp
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=615 flags=0x0(none) hashes=14+2 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=01fa8a4f05ab90b62e087240714d4be9ac41953c
+CandidateCDHashFull sha256=01fa8a4f05ab90b62e087240714d4be9ac41953c52c2e17b05a292a8eb5dd25a
+Hash choices=sha256
+CMSDigest=01fa8a4f05ab90b62e087240714d4be9ac41953c52c2e17b05a292a8eb5dd25a
+CMSDigestType=2
+CDHash=01fa8a4f05ab90b62e087240714d4be9ac41953c
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 4:57:18 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=64

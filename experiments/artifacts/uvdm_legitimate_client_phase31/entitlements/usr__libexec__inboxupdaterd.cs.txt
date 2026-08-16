@@ -1,0 +1,21 @@
+Executable=/usr/libexec/inboxupdaterd
+Identifier=com.apple.inboxupdaterd
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=6384 flags=0x0(none) hashes=189+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=0e0b83460c42f5908ecb046fcd40bcf19e6430c7
+CandidateCDHashFull sha256=0e0b83460c42f5908ecb046fcd40bcf19e6430c745d8d6efba327e4d9315112d
+Hash choices=sha256
+CMSDigest=0e0b83460c42f5908ecb046fcd40bcf19e6430c745d8d6efba327e4d9315112d
+CMSDigestType=2
+CDHash=0e0b83460c42f5908ecb046fcd40bcf19e6430c7
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 4:29:14 AM
+Info.plist entries=16
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=72

@@ -1,0 +1,24 @@
+Executable=/usr/libexec/xpcproxy
+Identifier=com.apple.xpc.proxy
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20500 size=1268 flags=0x10000(runtime) hashes=28+8 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=770671a808d8b0c8d36947b56b313bcc2be2e8c0
+CandidateCDHashFull sha256=770671a808d8b0c8d36947b56b313bcc2be2e8c071919c0c491497b9ad6cca61
+Hash choices=sha256
+CMSDigest=770671a808d8b0c8d36947b56b313bcc2be2e8c071919c0c491497b9ad6cca61
+CMSDigestType=2
+Launch Constraints:
+	Has Self Launch Constraints
+CDHash=770671a808d8b0c8d36947b56b313bcc2be2e8c0
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 4:52:53 AM
+Info.plist entries=18
+TeamIdentifier=not set
+Runtime Version=26.2.0
+Sealed Resources=none
+Internal requirements count=1 size=68

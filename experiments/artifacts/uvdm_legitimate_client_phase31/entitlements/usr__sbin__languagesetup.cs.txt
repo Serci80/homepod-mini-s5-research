@@ -1,0 +1,21 @@
+Executable=/usr/sbin/languagesetup
+Identifier=com.apple.languagesetup
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=592 flags=0x0(none) hashes=13+2 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=a198e8890b5af8bd5656bf2aae14c7a96ed4d959
+CandidateCDHashFull sha256=a198e8890b5af8bd5656bf2aae14c7a96ed4d9594aada71110282a9b48d91fe3
+Hash choices=sha256
+CMSDigest=a198e8890b5af8bd5656bf2aae14c7a96ed4d9594aada71110282a9b48d91fe3
+CMSDigestType=2
+CDHash=a198e8890b5af8bd5656bf2aae14c7a96ed4d959
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 4:09:23 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=72

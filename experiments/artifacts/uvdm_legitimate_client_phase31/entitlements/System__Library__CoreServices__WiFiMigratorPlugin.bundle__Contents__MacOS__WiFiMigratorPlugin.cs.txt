@@ -1,0 +1,21 @@
+Executable=/System/Library/CoreServices/WiFiMigratorPlugin.bundle/Contents/MacOS/WiFiMigratorPlugin
+Identifier=com.apple.WiFiMigratorPlugin
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=629 flags=0x0(none) hashes=13+3 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=b69c8a57e710f5d38fde503954ca7a9b619957a2
+CandidateCDHashFull sha256=b69c8a57e710f5d38fde503954ca7a9b619957a26fa5c35d5117e44b62eae530
+Hash choices=sha256
+CMSDigest=b69c8a57e710f5d38fde503954ca7a9b619957a26fa5c35d5117e44b62eae530
+CMSDigestType=2
+CDHash=b69c8a57e710f5d38fde503954ca7a9b619957a2
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=15 Nov 2025 at 3:51:56 AM
+Info.plist entries=21
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=76

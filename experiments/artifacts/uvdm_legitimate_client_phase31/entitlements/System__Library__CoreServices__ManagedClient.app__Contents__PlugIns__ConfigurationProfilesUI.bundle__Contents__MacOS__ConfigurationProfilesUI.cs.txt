@@ -1,0 +1,21 @@
+Executable=/System/Library/CoreServices/ManagedClient.app/Contents/PlugIns/ConfigurationProfilesUI.bundle/Contents/MacOS/ConfigurationProfilesUI
+Identifier=com.apple.configurationprofileinstallerui
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=642 flags=0x0(none) hashes=13+3 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=aecd1da1c01ebb9faaf1958bf016f85f10537c15
+CandidateCDHashFull sha256=aecd1da1c01ebb9faaf1958bf016f85f10537c15c21aa8839afbb78266c95802
+Hash choices=sha256
+CMSDigest=aecd1da1c01ebb9faaf1958bf016f85f10537c15c21aa8839afbb78266c95802
+CMSDigestType=2
+CDHash=aecd1da1c01ebb9faaf1958bf016f85f10537c15
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 8:24:29 AM
+Info.plist entries=22
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=92

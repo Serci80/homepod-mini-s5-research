@@ -1,0 +1,21 @@
+Executable=/System/Library/PrivateFrameworks/MobileAccessoryUpdater.framework/XPCServices/EAUpdaterService.xpc/Contents/MacOS/EAUpdaterService
+Identifier=com.apple.MobileAccessoryUpdater.EAUpdaterService
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=1962 flags=0x0(none) hashes=50+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=c56d33a1f40610f1b39cd46fbf10db180ac248bb
+CandidateCDHashFull sha256=c56d33a1f40610f1b39cd46fbf10db180ac248bb80deb31cab43038dfa93df86
+Hash choices=sha256
+CMSDigest=c56d33a1f40610f1b39cd46fbf10db180ac248bb80deb31cab43038dfa93df86
+CMSDigestType=2
+CDHash=c56d33a1f40610f1b39cd46fbf10db180ac248bb
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 7:19:38 AM
+Info.plist entries=23
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=100

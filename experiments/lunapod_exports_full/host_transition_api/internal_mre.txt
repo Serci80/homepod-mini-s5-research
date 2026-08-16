@@ -1,0 +1,49 @@
+=== appleinternal MobileRestore extensions ===
+ls: /Library/Apple/usr/appleinternal/lib/libMobileRestoreInternalExtensions.dylib: No such file or directory
+ls: /Library/Apple/usr/appleinternal/lib/: No such file or directory
+ls: /usr/appleinternal/lib/: No such file or directory
+
+=== if present, exports ===
+NOT PRESENT on this host (customer Mac) [OK]
+
+=== MobileDevice strings about MRE / InternalExtensions / appleinternal ===
+/AppleInternal/BuildRoot/Library/Caches/com.apple.xbs/Sources/MobileInstallation/MobileInstallation-1513.80.6/patch.c
+/AppleInternal/BuildRoot/Library/Caches/com.apple.xbs/Sources/AppleFileConduit/AppleFileConduit-284.82.1/afc.c
+/AppleInternal/BuildRoot/Library/Caches/com.apple.xbs/Sources/AppleFileConduit/AppleFileConduit-284.82.1/client-async.c
+/AppleInternal/BuildRoot/Library/Caches/com.apple.xbs/Sources/AppleFileConduit/AppleFileConduit-284.82.1/client-sync.c
+/AppleInternal/BuildRoot/Library/Caches/com.apple.xbs/Sources/AppleFileConduit/AppleFileConduit-284.82.1/connection.c
+/AppleInternal/BuildRoot/Library/Caches/com.apple.xbs/Sources/AppleFileConduit/AppleFileConduit-284.82.1/platform.c
+AppleInternalProfile
+/AppleInternal/BuildRoot/Library/Caches/com.apple.xbs/Sources/MobileDevice/MobileDevice-1827.100.17.100.1/Source/AMDevicePowerAssertion.c
+Astris connection status: %d
+Astris connection kicked
+Astris detected a device panic after a failed restore.
+Astris connection established - status: %d
+/AppleInternal/Applications/AppleConnect.app/Contents/Frameworks/SSOClient.framework
+/AppleInternal/BuildRoot/Library/Caches/com.apple.xbs/Sources/PurpleReverseProxy/PurpleReverseProxy-104.40.3/Socks5/Socks5Server.c
+/AppleInternal/BuildRoot/Library/Caches/com.apple.xbs/Sources/PurpleReverseProxy/PurpleReverseProxy-104.40.3/Common/RPSocket.cpp
+/AppleInternal/BuildRoot/Library/Caches/com.apple.xbs/Sources/PurpleReverseProxy/PurpleReverseProxy-104.40.3/Common/Utilities.c
+/AppleInternal/BuildRoot/Library/Caches/com.apple.xbs/Sources/PurpleReverseProxy/PurpleReverseProxy-104.40.3/ReverseProxyHost/ReverseProxyHost.c
+/AppleInternal/XBS/Bundles/XBS.bundle/Contents/Resources/CBL/usr/local/cbl/Frameworks
+/AppleInternal/Library/Frameworks
+/AppleInternal/Applications/AppleConnect.app/Contents/Frameworks
+/System/AppleInternal/Library/Frameworks
+
+=== dyld weak bind info for MREPutIntoDFU ===
+
+=== CoreDevice / AMPDevicesAgent targeted nm again ===
+_AMRestorableDevicePutIntoDFU
+_AMRestorableDevicePutIntoDFU
+_AMDeviceEnterRecovery
+_AMRestorableDeviceRestore
+_AMRestorePerformDFURestore
+_AMRestorePerformRecoveryModeRestore
+_AMRestorePerformRestoreModeRestore
+_AMDeviceEnterRecovery
+_AMRestorableDeviceRestore
+_AMRestorePerformDFURestore
+_AMRestorePerformRecoveryModeRestore
+_AMRestorePerformRestoreModeRestore
+/usr/bin/devicectl
+/Library/Developer/PrivateFrameworks/CoreDevice.framework/Versions/A/Resources/bin/devicectl
+/Library/Developer/PrivateFrameworks/CoreDevice.framework/Versions/A/XPCServices/CoreDeviceService.xpc/Contents/MacOS/CoreDeviceService

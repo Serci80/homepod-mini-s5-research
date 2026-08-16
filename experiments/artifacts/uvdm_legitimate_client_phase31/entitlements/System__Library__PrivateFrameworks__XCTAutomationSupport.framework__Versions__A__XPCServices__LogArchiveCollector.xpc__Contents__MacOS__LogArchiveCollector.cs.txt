@@ -1,0 +1,22 @@
+Executable=/System/Library/PrivateFrameworks/XCTAutomationSupport.framework/Versions/A/XPCServices/LogArchiveCollector.xpc/Contents/MacOS/LogArchiveCollector
+Identifier=com.apple.dt.xctautomationsupport.LogArchiveCollector
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20500 size=854 flags=0x10000(runtime) hashes=15+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=2ed0238499473839d59d1e336009b116bd5182b6
+CandidateCDHashFull sha256=2ed0238499473839d59d1e336009b116bd5182b655d2f9ff2ae7bb22abaed3a1
+Hash choices=sha256
+CMSDigest=2ed0238499473839d59d1e336009b116bd5182b655d2f9ff2ae7bb22abaed3a1
+CMSDigestType=2
+CDHash=2ed0238499473839d59d1e336009b116bd5182b6
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:55:23 AM
+Info.plist entries=21
+TeamIdentifier=not set
+Runtime Version=26.2.0
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=104

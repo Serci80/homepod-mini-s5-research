@@ -1,0 +1,21 @@
+Executable=/usr/libexec/fskitd
+Identifier=com.apple.fskitd
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=3721 flags=0x0(none) hashes=106+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=73a97df2ca647a55da037a761c16f59f9bec8d09
+CandidateCDHashFull sha256=73a97df2ca647a55da037a761c16f59f9bec8d09a471938aca0be02a5550fe05
+Hash choices=sha256
+CMSDigest=73a97df2ca647a55da037a761c16f59f9bec8d09a471938aca0be02a5550fe05
+CMSDigestType=2
+CDHash=73a97df2ca647a55da037a761c16f59f9bec8d09
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=19 Nov 2025 at 6:38:54 AM
+Info.plist entries=21
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=64

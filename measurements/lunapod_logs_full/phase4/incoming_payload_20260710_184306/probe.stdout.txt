@@ -1,0 +1,604 @@
+PROBE_START	incoming_payload_probe
+mode	safe_capability_no_binary_no_install
+test_count	100
+PROBE_ROW_BEGIN	service=com.apple.mobile.installation_proxy	command=Browse	level=L0_empty
+SecureStart_rc	0
+payload_desc	empty dict {}
+send_rc	0
+response_Error	MissingCommand
+PROBE_ROW_END	conn=yes	send_rc=0	recv_rc=0	conn_open=yes	device_alive=yes
+PROBE_ROW_BEGIN	service=com.apple.mobile.installation_proxy	command=Browse	level=L1_command
+SecureStart_rc	0
+payload_desc	Command key only
+send_rc	0
+response_Status	BrowsingApplications
+PROBE_ROW_END	conn=yes	send_rc=0	recv_rc=0	conn_open=yes	device_alive=yes
+PROBE_ROW_BEGIN	service=com.apple.mobile.installation_proxy	command=Browse	level=L2_shell
+SecureStart_rc	0
+payload_desc	Command + empty options shell
+send_rc	0
+response_Status	BrowsingApplications
+PROBE_ROW_END	conn=yes	send_rc=0	recv_rc=0	conn_open=yes	device_alive=yes
+PROBE_ROW_BEGIN	service=com.apple.mobile.installation_proxy	command=Browse	level=L3_dummy_meta
+SecureStart_rc	0
+payload_desc	Command + dummy metadata (no binary)
+send_rc	0
+response_Status	BrowsingApplications
+PROBE_ROW_END	conn=yes	send_rc=0	recv_rc=0	conn_open=yes	device_alive=yes
+PROBE_ROW_BEGIN	service=com.apple.mobile.installation_proxy	command=Lookup	level=L0_empty
+SecureStart_rc	0
+payload_desc	empty dict {}
+send_rc	0
+response_Error	MissingCommand
+PROBE_ROW_END	conn=yes	send_rc=0	recv_rc=0	conn_open=yes	device_alive=yes
+PROBE_ROW_BEGIN	service=com.apple.mobile.installation_proxy	command=Lookup	level=L1_command
+SecureStart_rc	0
+payload_desc	Command key only
+send_rc	0
+response_Status	Complete
+PROBE_ROW_END	conn=yes	send_rc=0	recv_rc=0	conn_open=yes	device_alive=yes
+PROBE_ROW_BEGIN	service=com.apple.mobile.installation_proxy	command=Lookup	level=L2_shell
+SecureStart_rc	0
+payload_desc	Command + empty options shell
+send_rc	0
+response_Status	Complete
+PROBE_ROW_END	conn=yes	send_rc=0	recv_rc=0	conn_open=yes	device_alive=yes
+PROBE_ROW_BEGIN	service=com.apple.mobile.installation_proxy	command=Lookup	level=L3_dummy_meta
+SecureStart_rc	0
+payload_desc	Command + dummy metadata (no binary)
+send_rc	0
+response_Status	Complete
+PROBE_ROW_END	conn=yes	send_rc=0	recv_rc=0	conn_open=yes	device_alive=yes
+PROBE_ROW_BEGIN	service=com.apple.mobile.installation_proxy	command=Install	level=L0_empty
+SecureStart_rc	0
+payload_desc	empty dict {}
+send_rc	0
+response_Error	MissingCommand
+PROBE_ROW_END	conn=yes	send_rc=0	recv_rc=0	conn_open=yes	device_alive=yes
+PROBE_ROW_BEGIN	service=com.apple.mobile.installation_proxy	command=Install	level=L1_command
+SecureStart_rc	0
+payload_desc	Command key only
+send_rc	0
+response_Error	MissingPackagePath
+PROBE_ROW_END	conn=yes	send_rc=0	recv_rc=0	conn_open=yes	device_alive=yes
+PROBE_ROW_BEGIN	service=com.apple.mobile.installation_proxy	command=Install	level=L2_shell
+SecureStart_rc	0
+payload_desc	Command + empty options shell
+send_rc	0
+response_Error	MissingPackagePath
+PROBE_ROW_END	conn=yes	send_rc=0	recv_rc=0	conn_open=yes	device_alive=yes
+PROBE_ROW_BEGIN	service=com.apple.mobile.installation_proxy	command=Install	level=L3_dummy_meta
+SecureStart_rc	0
+payload_desc	Command + dummy metadata (no binary)
+send_rc	0
+response_Error	MissingPackagePath
+PROBE_ROW_END	conn=yes	send_rc=0	recv_rc=0	conn_open=yes	device_alive=yes
+PROBE_ROW_BEGIN	service=com.apple.mobile.installation_proxy	command=Upgrade	level=L0_empty
+SecureStart_rc	0
+payload_desc	empty dict {}
+send_rc	0
+response_Error	MissingCommand
+PROBE_ROW_END	conn=yes	send_rc=0	recv_rc=0	conn_open=yes	device_alive=yes
+PROBE_ROW_BEGIN	service=com.apple.mobile.installation_proxy	command=Upgrade	level=L1_command
+SecureStart_rc	0
+payload_desc	Command key only
+send_rc	0
+response_Error	MissingPackagePath
+PROBE_ROW_END	conn=yes	send_rc=0	recv_rc=0	conn_open=yes	device_alive=yes
+PROBE_ROW_BEGIN	service=com.apple.mobile.installation_proxy	command=Upgrade	level=L2_shell
+SecureStart_rc	0
+payload_desc	Command + empty options shell
+send_rc	0
+response_Error	MissingPackagePath
+PROBE_ROW_END	conn=yes	send_rc=0	recv_rc=0	conn_open=yes	device_alive=yes
+PROBE_ROW_BEGIN	service=com.apple.mobile.installation_proxy	command=Upgrade	level=L3_dummy_meta
+SecureStart_rc	0
+payload_desc	Command + dummy metadata (no binary)
+send_rc	0
+response_Error	MissingPackagePath
+PROBE_ROW_END	conn=yes	send_rc=0	recv_rc=0	conn_open=yes	device_alive=yes
+PROBE_ROW_BEGIN	service=com.apple.mobile.installation_proxy	command=Uninstall	level=L0_empty
+SecureStart_rc	0
+payload_desc	empty dict {}
+send_rc	0
+response_Error	MissingCommand
+PROBE_ROW_END	conn=yes	send_rc=0	recv_rc=0	conn_open=yes	device_alive=yes
+PROBE_ROW_BEGIN	service=com.apple.mobile.installation_proxy	command=Uninstall	level=L1_command
+SecureStart_rc	0
+payload_desc	Command key only
+send_rc	0
+response_Error	MissingApplicationIdentifier
+PROBE_ROW_END	conn=yes	send_rc=0	recv_rc=0	conn_open=yes	device_alive=yes
+PROBE_ROW_BEGIN	service=com.apple.mobile.installation_proxy	command=Uninstall	level=L2_shell
+SecureStart_rc	0
+payload_desc	Command + empty options shell
+send_rc	0
+response_Error	MissingApplicationIdentifier
+PROBE_ROW_END	conn=yes	send_rc=0	recv_rc=0	conn_open=yes	device_alive=yes
+PROBE_ROW_BEGIN	service=com.apple.mobile.installation_proxy	command=Uninstall	level=L3_dummy_meta
+SecureStart_rc	0
+payload_desc	Command + dummy metadata (no binary)
+send_rc	0
+response_Error	MissingApplicationIdentifier
+PROBE_ROW_END	conn=yes	send_rc=0	recv_rc=0	conn_open=yes	device_alive=yes
+PROBE_ROW_BEGIN	service=com.apple.mobile.installation_proxy	command=Archive	level=L0_empty
+SecureStart_rc	0
+payload_desc	empty dict {}
+send_rc	0
+response_Error	MissingCommand
+PROBE_ROW_END	conn=yes	send_rc=0	recv_rc=0	conn_open=yes	device_alive=yes
+PROBE_ROW_BEGIN	service=com.apple.mobile.installation_proxy	command=Archive	level=L1_command
+SecureStart_rc	0
+payload_desc	Command key only
+send_rc	0
+response_Error	UnknownCommand
+PROBE_ROW_END	conn=yes	send_rc=0	recv_rc=0	conn_open=yes	device_alive=yes
+PROBE_ROW_BEGIN	service=com.apple.mobile.installation_proxy	command=Archive	level=L2_shell
+SecureStart_rc	0
+payload_desc	Command + empty options shell
+send_rc	0
+response_Error	UnknownCommand
+PROBE_ROW_END	conn=yes	send_rc=0	recv_rc=0	conn_open=yes	device_alive=yes
+PROBE_ROW_BEGIN	service=com.apple.mobile.installation_proxy	command=Archive	level=L3_dummy_meta
+SecureStart_rc	0
+payload_desc	Command + dummy metadata (no binary)
+send_rc	0
+response_Error	UnknownCommand
+PROBE_ROW_END	conn=yes	send_rc=0	recv_rc=0	conn_open=yes	device_alive=yes
+PROBE_ROW_BEGIN	service=com.apple.mobile.installation_proxy	command=RestoreArchive	level=L0_empty
+SecureStart_rc	0
+payload_desc	empty dict {}
+send_rc	0
+response_Error	MissingCommand
+PROBE_ROW_END	conn=yes	send_rc=0	recv_rc=0	conn_open=yes	device_alive=yes
+PROBE_ROW_BEGIN	service=com.apple.mobile.installation_proxy	command=RestoreArchive	level=L1_command
+SecureStart_rc	0
+payload_desc	Command key only
+send_rc	0
+response_Error	UnknownCommand
+PROBE_ROW_END	conn=yes	send_rc=0	recv_rc=0	conn_open=yes	device_alive=yes
+PROBE_ROW_BEGIN	service=com.apple.mobile.installation_proxy	command=RestoreArchive	level=L2_shell
+SecureStart_rc	0
+payload_desc	Command + empty options shell
+send_rc	0
+response_Error	UnknownCommand
+PROBE_ROW_END	conn=yes	send_rc=0	recv_rc=0	conn_open=yes	device_alive=yes
+PROBE_ROW_BEGIN	service=com.apple.mobile.installation_proxy	command=RestoreArchive	level=L3_dummy_meta
+SecureStart_rc	0
+payload_desc	Command + dummy metadata (no binary)
+send_rc	0
+response_Error	UnknownCommand
+PROBE_ROW_END	conn=yes	send_rc=0	recv_rc=0	conn_open=yes	device_alive=yes
+PROBE_ROW_BEGIN	service=com.apple.mobile.installation_proxy	command=LookupArchives	level=L0_empty
+SecureStart_rc	0
+payload_desc	empty dict {}
+send_rc	0
+response_Error	MissingCommand
+PROBE_ROW_END	conn=yes	send_rc=0	recv_rc=0	conn_open=yes	device_alive=yes
+PROBE_ROW_BEGIN	service=com.apple.mobile.installation_proxy	command=LookupArchives	level=L1_command
+SecureStart_rc	0
+payload_desc	Command key only
+send_rc	0
+response_Error	UnknownCommand
+PROBE_ROW_END	conn=yes	send_rc=0	recv_rc=0	conn_open=yes	device_alive=yes
+PROBE_ROW_BEGIN	service=com.apple.mobile.installation_proxy	command=LookupArchives	level=L2_shell
+SecureStart_rc	0
+payload_desc	Command + empty options shell
+send_rc	0
+response_Error	UnknownCommand
+PROBE_ROW_END	conn=yes	send_rc=0	recv_rc=0	conn_open=yes	device_alive=yes
+PROBE_ROW_BEGIN	service=com.apple.mobile.installation_proxy	command=LookupArchives	level=L3_dummy_meta
+SecureStart_rc	0
+payload_desc	Command + dummy metadata (no binary)
+send_rc	0
+response_Error	UnknownCommand
+PROBE_ROW_END	conn=yes	send_rc=0	recv_rc=0	conn_open=yes	device_alive=yes
+PROBE_ROW_BEGIN	service=com.apple.mobile.installation_proxy	command=RemoveArchive	level=L0_empty
+SecureStart_rc	0
+payload_desc	empty dict {}
+send_rc	0
+response_Error	MissingCommand
+PROBE_ROW_END	conn=yes	send_rc=0	recv_rc=0	conn_open=yes	device_alive=yes
+PROBE_ROW_BEGIN	service=com.apple.mobile.installation_proxy	command=RemoveArchive	level=L1_command
+SecureStart_rc	0
+payload_desc	Command key only
+send_rc	0
+response_Error	UnknownCommand
+PROBE_ROW_END	conn=yes	send_rc=0	recv_rc=0	conn_open=yes	device_alive=yes
+PROBE_ROW_BEGIN	service=com.apple.mobile.installation_proxy	command=RemoveArchive	level=L2_shell
+SecureStart_rc	0
+payload_desc	Command + empty options shell
+send_rc	0
+response_Error	UnknownCommand
+PROBE_ROW_END	conn=yes	send_rc=0	recv_rc=0	conn_open=yes	device_alive=yes
+PROBE_ROW_BEGIN	service=com.apple.mobile.installation_proxy	command=RemoveArchive	level=L3_dummy_meta
+SecureStart_rc	0
+payload_desc	Command + dummy metadata (no binary)
+send_rc	0
+response_Error	UnknownCommand
+PROBE_ROW_END	conn=yes	send_rc=0	recv_rc=0	conn_open=yes	device_alive=yes
+PROBE_ROW_BEGIN	service=com.apple.mobile.installation_proxy	command=CheckCapabilities	level=L0_empty
+SecureStart_rc	0
+payload_desc	empty dict {}
+send_rc	0
+response_Error	MissingCommand
+PROBE_ROW_END	conn=yes	send_rc=0	recv_rc=0	conn_open=yes	device_alive=yes
+PROBE_ROW_BEGIN	service=com.apple.mobile.installation_proxy	command=CheckCapabilities	level=L1_command
+SecureStart_rc	0
+payload_desc	Command key only
+send_rc	0
+response_Error	UnknownCommand
+PROBE_ROW_END	conn=yes	send_rc=0	recv_rc=0	conn_open=yes	device_alive=yes
+PROBE_ROW_BEGIN	service=com.apple.mobile.installation_proxy	command=CheckCapabilities	level=L2_shell
+SecureStart_rc	0
+payload_desc	Command + empty options shell
+send_rc	0
+response_Error	UnknownCommand
+PROBE_ROW_END	conn=yes	send_rc=0	recv_rc=0	conn_open=yes	device_alive=yes
+PROBE_ROW_BEGIN	service=com.apple.mobile.installation_proxy	command=CheckCapabilities	level=L3_dummy_meta
+SecureStart_rc	0
+payload_desc	Command + dummy metadata (no binary)
+send_rc	0
+response_Error	UnknownCommand
+PROBE_ROW_END	conn=yes	send_rc=0	recv_rc=0	conn_open=yes	device_alive=yes
+PROBE_ROW_BEGIN	service=com.apple.mobile.mobile_image_mounter	command=QueryDeveloperModeStatus	level=L0_empty
+SecureStart_rc	0
+payload_desc	empty dict {}
+send_rc	0
+response_Error	MissingCommand
+PROBE_ROW_END	conn=yes	send_rc=0	recv_rc=0	conn_open=yes	device_alive=yes
+PROBE_ROW_BEGIN	service=com.apple.mobile.mobile_image_mounter	command=QueryDeveloperModeStatus	level=L1_command
+SecureStart_rc	0
+payload_desc	Command key only
+send_rc	0
+PROBE_ROW_END	conn=yes	send_rc=0	recv_rc=0	conn_open=yes	device_alive=yes
+PROBE_ROW_BEGIN	service=com.apple.mobile.mobile_image_mounter	command=QueryDeveloperModeStatus	level=L2_shell
+SecureStart_rc	0
+payload_desc	Command + empty options shell
+send_rc	0
+PROBE_ROW_END	conn=yes	send_rc=0	recv_rc=0	conn_open=yes	device_alive=yes
+PROBE_ROW_BEGIN	service=com.apple.mobile.mobile_image_mounter	command=QueryDeveloperModeStatus	level=L3_dummy_meta
+SecureStart_rc	0
+payload_desc	Command + dummy metadata (no binary)
+send_rc	0
+PROBE_ROW_END	conn=yes	send_rc=0	recv_rc=0	conn_open=yes	device_alive=yes
+PROBE_ROW_BEGIN	service=com.apple.mobile.mobile_image_mounter	command=LookupImage	level=L0_empty
+SecureStart_rc	0
+payload_desc	empty dict {}
+send_rc	0
+response_Error	MissingCommand
+PROBE_ROW_END	conn=yes	send_rc=0	recv_rc=0	conn_open=yes	device_alive=yes
+PROBE_ROW_BEGIN	service=com.apple.mobile.mobile_image_mounter	command=LookupImage	level=L1_command
+SecureStart_rc	0
+payload_desc	Command key only
+send_rc	0
+response_Error	MissingImageType
+response_DetailedError	Error Domain=com.apple.MobileStorage.ErrorDomain Code=-2 "Invalid value for ImageType: (null)" UserInfo={NSLocalizedDescription=Invalid value for ImageType: (null)}
+PROBE_ROW_END	conn=yes	send_rc=0	recv_rc=0	conn_open=yes	device_alive=yes
+PROBE_ROW_BEGIN	service=com.apple.mobile.mobile_image_mounter	command=LookupImage	level=L2_shell
+SecureStart_rc	0
+payload_desc	Command + empty options shell
+send_rc	0
+response_Status	Complete
+PROBE_ROW_END	conn=yes	send_rc=0	recv_rc=0	conn_open=yes	device_alive=yes
+PROBE_ROW_BEGIN	service=com.apple.mobile.mobile_image_mounter	command=LookupImage	level=L3_dummy_meta
+SecureStart_rc	0
+payload_desc	Command + dummy metadata (no binary)
+send_rc	0
+response_Status	Complete
+PROBE_ROW_END	conn=yes	send_rc=0	recv_rc=0	conn_open=yes	device_alive=yes
+PROBE_ROW_BEGIN	service=com.apple.mobile.mobile_image_mounter	command=QueryNonce	level=L0_empty
+SecureStart_rc	0
+payload_desc	empty dict {}
+send_rc	0
+response_Error	MissingCommand
+PROBE_ROW_END	conn=yes	send_rc=0	recv_rc=0	conn_open=yes	device_alive=yes
+PROBE_ROW_BEGIN	service=com.apple.mobile.mobile_image_mounter	command=QueryNonce	level=L1_command
+SecureStart_rc	0
+payload_desc	Command key only
+send_rc	0
+PROBE_ROW_END	conn=yes	send_rc=0	recv_rc=0	conn_open=yes	device_alive=yes
+PROBE_ROW_BEGIN	service=com.apple.mobile.mobile_image_mounter	command=QueryNonce	level=L2_shell
+SecureStart_rc	0
+payload_desc	Command + empty options shell
+send_rc	0
+PROBE_ROW_END	conn=yes	send_rc=0	recv_rc=0	conn_open=yes	device_alive=yes
+PROBE_ROW_BEGIN	service=com.apple.mobile.mobile_image_mounter	command=QueryNonce	level=L3_dummy_meta
+SecureStart_rc	0
+payload_desc	Command + dummy metadata (no binary)
+send_rc	0
+PROBE_ROW_END	conn=yes	send_rc=0	recv_rc=0	conn_open=yes	device_alive=yes
+PROBE_ROW_BEGIN	service=com.apple.mobile.mobile_image_mounter	command=MountImage	level=L0_empty
+SecureStart_rc	0
+payload_desc	empty dict {}
+send_rc	0
+response_Error	MissingCommand
+PROBE_ROW_END	conn=yes	send_rc=0	recv_rc=0	conn_open=yes	device_alive=yes
+PROBE_ROW_BEGIN	service=com.apple.mobile.mobile_image_mounter	command=MountImage	level=L1_command
+SecureStart_rc	0
+payload_desc	Command key only
+send_rc	0
+response_Error	MissingImageType
+response_DetailedError	Error Domain=com.apple.MobileStorage.ErrorDomain Code=-3 "Invalid value for ImageType." UserInfo={NSLocalizedDescription=Invalid value for ImageType.}
+PROBE_ROW_END	conn=yes	send_rc=0	recv_rc=0	conn_open=yes	device_alive=yes
+PROBE_ROW_BEGIN	service=com.apple.mobile.mobile_image_mounter	command=MountImage	level=L2_shell
+SecureStart_rc	0
+payload_desc	Command + empty options shell
+send_rc	0
+response_Error	MissingImageSignature
+response_DetailedError	Error Domain=com.apple.MobileStorage.ErrorDomain Code=-3 "Invalid value for ImageSignature." UserInfo={NSLocalizedDescription=Invalid value for ImageSignature.}
+PROBE_ROW_END	conn=yes	send_rc=0	recv_rc=0	conn_open=yes	device_alive=yes
+PROBE_ROW_BEGIN	service=com.apple.mobile.mobile_image_mounter	command=MountImage	level=L3_dummy_meta
+SecureStart_rc	0
+payload_desc	Command + dummy metadata (no binary)
+send_rc	0
+response_Error	MissingImagePath
+response_DetailedError	Error Domain=com.apple.MobileStorage.ErrorDomain Code=-2 "Disk image is missing." UserInfo={NSLocalizedDescription=Disk image is missing.}
+PROBE_ROW_END	conn=yes	send_rc=0	recv_rc=0	conn_open=yes	device_alive=yes
+PROBE_ROW_BEGIN	service=com.apple.mobile.mobile_image_mounter	command=Upload	level=L0_empty
+SecureStart_rc	0
+payload_desc	empty dict {}
+send_rc	0
+response_Error	MissingCommand
+PROBE_ROW_END	conn=yes	send_rc=0	recv_rc=0	conn_open=yes	device_alive=yes
+PROBE_ROW_BEGIN	service=com.apple.mobile.mobile_image_mounter	command=Upload	level=L1_command
+SecureStart_rc	0
+payload_desc	Command key only
+send_rc	0
+response_Error	UnknownCommand
+PROBE_ROW_END	conn=yes	send_rc=0	recv_rc=0	conn_open=yes	device_alive=yes
+PROBE_ROW_BEGIN	service=com.apple.mobile.mobile_image_mounter	command=Upload	level=L2_shell
+SecureStart_rc	0
+payload_desc	Command + empty options shell
+send_rc	0
+response_Error	UnknownCommand
+PROBE_ROW_END	conn=yes	send_rc=0	recv_rc=0	conn_open=yes	device_alive=yes
+PROBE_ROW_BEGIN	service=com.apple.mobile.mobile_image_mounter	command=Upload	level=L3_dummy_meta
+SecureStart_rc	0
+payload_desc	Command + dummy metadata (no binary)
+send_rc	0
+response_Error	UnknownCommand
+PROBE_ROW_END	conn=yes	send_rc=0	recv_rc=0	conn_open=yes	device_alive=yes
+PROBE_ROW_BEGIN	service=com.apple.mobile.mobile_image_mounter	command=CopyDevices	level=L0_empty
+SecureStart_rc	0
+payload_desc	empty dict {}
+send_rc	0
+response_Error	MissingCommand
+PROBE_ROW_END	conn=yes	send_rc=0	recv_rc=0	conn_open=yes	device_alive=yes
+PROBE_ROW_BEGIN	service=com.apple.mobile.mobile_image_mounter	command=CopyDevices	level=L1_command
+SecureStart_rc	0
+payload_desc	Command key only
+send_rc	0
+response_Status	Complete
+PROBE_ROW_END	conn=yes	send_rc=0	recv_rc=0	conn_open=yes	device_alive=yes
+PROBE_ROW_BEGIN	service=com.apple.mobile.mobile_image_mounter	command=CopyDevices	level=L2_shell
+SecureStart_rc	0
+payload_desc	Command + empty options shell
+send_rc	0
+response_Status	Complete
+PROBE_ROW_END	conn=yes	send_rc=0	recv_rc=0	conn_open=yes	device_alive=yes
+PROBE_ROW_BEGIN	service=com.apple.mobile.mobile_image_mounter	command=CopyDevices	level=L3_dummy_meta
+SecureStart_rc	0
+payload_desc	Command + dummy metadata (no binary)
+send_rc	0
+response_Status	Complete
+PROBE_ROW_END	conn=yes	send_rc=0	recv_rc=0	conn_open=yes	device_alive=yes
+PROBE_ROW_BEGIN	service=com.apple.mobile.mobile_image_mounter	command=QueryPersonalizationIdentifiers	level=L0_empty
+SecureStart_rc	0
+payload_desc	empty dict {}
+send_rc	0
+response_Error	MissingCommand
+PROBE_ROW_END	conn=yes	send_rc=0	recv_rc=0	conn_open=yes	device_alive=yes
+PROBE_ROW_BEGIN	service=com.apple.mobile.mobile_image_mounter	command=QueryPersonalizationIdentifiers	level=L1_command
+SecureStart_rc	0
+payload_desc	Command key only
+send_rc	0
+PROBE_ROW_END	conn=yes	send_rc=0	recv_rc=0	conn_open=yes	device_alive=yes
+PROBE_ROW_BEGIN	service=com.apple.mobile.mobile_image_mounter	command=QueryPersonalizationIdentifiers	level=L2_shell
+SecureStart_rc	0
+payload_desc	Command + empty options shell
+send_rc	0
+PROBE_ROW_END	conn=yes	send_rc=0	recv_rc=0	conn_open=yes	device_alive=yes
+PROBE_ROW_BEGIN	service=com.apple.mobile.mobile_image_mounter	command=QueryPersonalizationIdentifiers	level=L3_dummy_meta
+SecureStart_rc	0
+payload_desc	Command + dummy metadata (no binary)
+send_rc	0
+PROBE_ROW_END	conn=yes	send_rc=0	recv_rc=0	conn_open=yes	device_alive=yes
+PROBE_ROW_BEGIN	service=com.apple.mobile.mobile_image_mounter	command=QueryCryptexNonce	level=L0_empty
+SecureStart_rc	0
+payload_desc	empty dict {}
+send_rc	0
+response_Error	MissingCommand
+PROBE_ROW_END	conn=yes	send_rc=0	recv_rc=0	conn_open=yes	device_alive=yes
+PROBE_ROW_BEGIN	service=com.apple.mobile.mobile_image_mounter	command=QueryCryptexNonce	level=L1_command
+SecureStart_rc	0
+payload_desc	Command key only
+send_rc	0
+response_Error	InternalError
+response_DetailedError	
+PROBE_ROW_END	conn=yes	send_rc=0	recv_rc=0	conn_open=yes	device_alive=yes
+PROBE_ROW_BEGIN	service=com.apple.mobile.mobile_image_mounter	command=QueryCryptexNonce	level=L2_shell
+SecureStart_rc	0
+payload_desc	Command + empty options shell
+send_rc	0
+response_Error	InternalError
+response_DetailedError	
+PROBE_ROW_END	conn=yes	send_rc=0	recv_rc=0	conn_open=yes	device_alive=yes
+PROBE_ROW_BEGIN	service=com.apple.mobile.mobile_image_mounter	command=QueryCryptexNonce	level=L3_dummy_meta
+SecureStart_rc	0
+payload_desc	Command + dummy metadata (no binary)
+send_rc	0
+response_Error	InternalError
+response_DetailedError	
+PROBE_ROW_END	conn=yes	send_rc=0	recv_rc=0	conn_open=yes	device_alive=yes
+PROBE_ROW_BEGIN	service=com.apple.mobile.insecure_notification_proxy	command=ObserveNotification	level=L0_empty
+SecureStart_rc	0
+payload_desc	empty dict {}
+send_rc	0
+response_recv	EOF_or_error
+PROBE_ROW_END	conn=yes	send_rc=0	recv_rc=2	conn_open=yes	device_alive=yes
+PROBE_ROW_BEGIN	service=com.apple.mobile.insecure_notification_proxy	command=ObserveNotification	level=L1_command
+SecureStart_rc	0
+payload_desc	Command key only
+send_rc	0
+response_recv	timeout
+PROBE_ROW_END	conn=yes	send_rc=0	recv_rc=1	conn_open=yes	device_alive=yes
+PROBE_ROW_BEGIN	service=com.apple.mobile.insecure_notification_proxy	command=ObserveNotification	level=L2_shell
+SecureStart_rc	0
+payload_desc	Command + empty options shell
+send_rc	0
+response_recv	timeout
+PROBE_ROW_END	conn=yes	send_rc=0	recv_rc=1	conn_open=yes	device_alive=yes
+PROBE_ROW_BEGIN	service=com.apple.mobile.insecure_notification_proxy	command=ObserveNotification	level=L3_dummy_meta
+SecureStart_rc	0
+payload_desc	Command + dummy metadata (no binary)
+send_rc	0
+response_recv	timeout
+PROBE_ROW_END	conn=yes	send_rc=0	recv_rc=1	conn_open=yes	device_alive=yes
+PROBE_ROW_BEGIN	service=com.apple.mobile.insecure_notification_proxy	command=RelayNotification	level=L0_empty
+SecureStart_rc	0
+payload_desc	empty dict {}
+send_rc	0
+response_recv	EOF_or_error
+PROBE_ROW_END	conn=yes	send_rc=0	recv_rc=2	conn_open=yes	device_alive=yes
+PROBE_ROW_BEGIN	service=com.apple.mobile.insecure_notification_proxy	command=RelayNotification	level=L1_command
+SecureStart_rc	0
+payload_desc	Command key only
+send_rc	0
+response_recv	timeout
+PROBE_ROW_END	conn=yes	send_rc=0	recv_rc=1	conn_open=yes	device_alive=yes
+PROBE_ROW_BEGIN	service=com.apple.mobile.insecure_notification_proxy	command=RelayNotification	level=L2_shell
+SecureStart_rc	0
+payload_desc	Command + empty options shell
+send_rc	0
+response_recv	timeout
+PROBE_ROW_END	conn=yes	send_rc=0	recv_rc=1	conn_open=yes	device_alive=yes
+PROBE_ROW_BEGIN	service=com.apple.mobile.insecure_notification_proxy	command=RelayNotification	level=L3_dummy_meta
+SecureStart_rc	0
+payload_desc	Command + dummy metadata (no binary)
+send_rc	0
+response_recv	timeout
+PROBE_ROW_END	conn=yes	send_rc=0	recv_rc=1	conn_open=yes	device_alive=yes
+PROBE_ROW_BEGIN	service=com.apple.mobile.insecure_notification_proxy	command=GetValue	level=L0_empty
+SecureStart_rc	0
+payload_desc	empty dict {}
+send_rc	0
+response_recv	EOF_or_error
+PROBE_ROW_END	conn=yes	send_rc=0	recv_rc=2	conn_open=yes	device_alive=yes
+PROBE_ROW_BEGIN	service=com.apple.mobile.insecure_notification_proxy	command=GetValue	level=L1_command
+SecureStart_rc	0
+payload_desc	Command key only
+send_rc	0
+response_recv	timeout
+PROBE_ROW_END	conn=yes	send_rc=0	recv_rc=1	conn_open=yes	device_alive=yes
+PROBE_ROW_BEGIN	service=com.apple.mobile.insecure_notification_proxy	command=GetValue	level=L2_shell
+SecureStart_rc	0
+payload_desc	Command + empty options shell
+send_rc	0
+response_recv	timeout
+PROBE_ROW_END	conn=yes	send_rc=0	recv_rc=1	conn_open=yes	device_alive=yes
+PROBE_ROW_BEGIN	service=com.apple.mobile.insecure_notification_proxy	command=GetValue	level=L3_dummy_meta
+SecureStart_rc	0
+payload_desc	Command + dummy metadata (no binary)
+send_rc	0
+response_recv	timeout
+PROBE_ROW_END	conn=yes	send_rc=0	recv_rc=1	conn_open=yes	device_alive=yes
+PROBE_ROW_BEGIN	service=com.apple.misagent	command=Install	level=L0_empty
+SecureStart_rc	0
+payload_desc	empty dict {}
+send_rc	0
+response_recv	EOF_or_error
+PROBE_ROW_END	conn=yes	send_rc=0	recv_rc=2	conn_open=yes	device_alive=yes
+PROBE_ROW_BEGIN	service=com.apple.misagent	command=Install	level=L1_command
+SecureStart_rc	0
+payload_desc	Command key only
+send_rc	0
+response_recv	EOF_or_error
+PROBE_ROW_END	conn=yes	send_rc=0	recv_rc=2	conn_open=yes	device_alive=yes
+PROBE_ROW_BEGIN	service=com.apple.misagent	command=Install	level=L2_shell
+SecureStart_rc	0
+payload_desc	Command + empty options shell
+send_rc	0
+response_recv	EOF_or_error
+PROBE_ROW_END	conn=yes	send_rc=0	recv_rc=2	conn_open=yes	device_alive=yes
+PROBE_ROW_BEGIN	service=com.apple.misagent	command=Install	level=L3_dummy_meta
+SecureStart_rc	0
+payload_desc	Command + dummy metadata (no binary)
+send_rc	0
+response_recv	EOF_or_error
+PROBE_ROW_END	conn=yes	send_rc=0	recv_rc=2	conn_open=yes	device_alive=yes
+PROBE_ROW_BEGIN	service=com.apple.misagent	command=Remove	level=L0_empty
+SecureStart_rc	0
+payload_desc	empty dict {}
+send_rc	0
+response_recv	EOF_or_error
+PROBE_ROW_END	conn=yes	send_rc=0	recv_rc=2	conn_open=yes	device_alive=yes
+PROBE_ROW_BEGIN	service=com.apple.misagent	command=Remove	level=L1_command
+SecureStart_rc	0
+payload_desc	Command key only
+send_rc	0
+response_recv	EOF_or_error
+PROBE_ROW_END	conn=yes	send_rc=0	recv_rc=2	conn_open=yes	device_alive=yes
+PROBE_ROW_BEGIN	service=com.apple.misagent	command=Remove	level=L2_shell
+SecureStart_rc	0
+payload_desc	Command + empty options shell
+send_rc	0
+response_recv	EOF_or_error
+PROBE_ROW_END	conn=yes	send_rc=0	recv_rc=2	conn_open=yes	device_alive=yes
+PROBE_ROW_BEGIN	service=com.apple.misagent	command=Remove	level=L3_dummy_meta
+SecureStart_rc	0
+payload_desc	Command + dummy metadata (no binary)
+send_rc	0
+response_recv	EOF_or_error
+PROBE_ROW_END	conn=yes	send_rc=0	recv_rc=2	conn_open=yes	device_alive=yes
+PROBE_ROW_BEGIN	service=com.apple.misagent	command=Copy	level=L0_empty
+SecureStart_rc	0
+payload_desc	empty dict {}
+send_rc	0
+response_recv	EOF_or_error
+PROBE_ROW_END	conn=yes	send_rc=0	recv_rc=2	conn_open=yes	device_alive=yes
+PROBE_ROW_BEGIN	service=com.apple.misagent	command=Copy	level=L1_command
+SecureStart_rc	0
+payload_desc	Command key only
+send_rc	0
+response_recv	EOF_or_error
+PROBE_ROW_END	conn=yes	send_rc=0	recv_rc=2	conn_open=yes	device_alive=yes
+PROBE_ROW_BEGIN	service=com.apple.misagent	command=Copy	level=L2_shell
+SecureStart_rc	0
+payload_desc	Command + empty options shell
+send_rc	0
+response_recv	EOF_or_error
+PROBE_ROW_END	conn=yes	send_rc=0	recv_rc=2	conn_open=yes	device_alive=yes
+PROBE_ROW_BEGIN	service=com.apple.misagent	command=Copy	level=L3_dummy_meta
+SecureStart_rc	0
+payload_desc	Command + dummy metadata (no binary)
+send_rc	0
+response_recv	EOF_or_error
+PROBE_ROW_END	conn=yes	send_rc=0	recv_rc=2	conn_open=yes	device_alive=yes
+PROBE_ROW_BEGIN	service=com.apple.misagent	command=Lookup	level=L0_empty
+SecureStart_rc	0
+payload_desc	empty dict {}
+send_rc	0
+response_recv	EOF_or_error
+PROBE_ROW_END	conn=yes	send_rc=0	recv_rc=2	conn_open=yes	device_alive=yes
+PROBE_ROW_BEGIN	service=com.apple.misagent	command=Lookup	level=L1_command
+SecureStart_rc	0
+payload_desc	Command key only
+send_rc	0
+response_recv	EOF_or_error
+PROBE_ROW_END	conn=yes	send_rc=0	recv_rc=2	conn_open=yes	device_alive=yes
+PROBE_ROW_BEGIN	service=com.apple.misagent	command=Lookup	level=L2_shell
+SecureStart_rc	0
+payload_desc	Command + empty options shell
+send_rc	0
+response_recv	EOF_or_error
+PROBE_ROW_END	conn=yes	send_rc=0	recv_rc=2	conn_open=yes	device_alive=yes
+PROBE_ROW_BEGIN	service=com.apple.misagent	command=Lookup	level=L3_dummy_meta
+SecureStart_rc	0
+payload_desc	Command + dummy metadata (no binary)
+send_rc	0
+response_recv	EOF_or_error
+PROBE_ROW_END	conn=yes	send_rc=0	recv_rc=2	conn_open=yes	device_alive=yes
+FINAL_device_alive	yes
+FINAL_stability_failures	0
+PROBE_END	rc=0

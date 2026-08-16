@@ -1,0 +1,21 @@
+Executable=/usr/libexec/AppleVirtualPlatformHIDBridge
+Identifier=com.apple.Virtualization.AppleVirtualPlatformHIDBridge
+Format=Mach-O thin (arm64e)
+CodeDirectory v=20400 size=1007 flags=0x0(none) hashes=20+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=37adea8b125c792adddbba08b126ea337730db78
+CandidateCDHashFull sha256=37adea8b125c792adddbba08b126ea337730db78b801d0844bccb0018d8ea5dc
+Hash choices=sha256
+CMSDigest=37adea8b125c792adddbba08b126ea337730db78b801d0844bccb0018d8ea5dc
+CMSDigestType=2
+CDHash=37adea8b125c792adddbba08b126ea337730db78
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=19 Nov 2025 at 6:03:57 AM
+Info.plist entries=16
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=104

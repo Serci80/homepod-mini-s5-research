@@ -1,0 +1,23 @@
+Executable=/usr/libexec/devicerecoverytool
+Identifier=com.apple.devicerecoverytool
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=853 flags=0x0(none) hashes=15+8 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=76b04b82a01369a7604a5861eab8d9922aeb524d
+CandidateCDHashFull sha256=76b04b82a01369a7604a5861eab8d9922aeb524df103055d50970df31098b180
+Hash choices=sha256
+CMSDigest=76b04b82a01369a7604a5861eab8d9922aeb524df103055d50970df31098b180
+CMSDigestType=2
+Launch Constraints:
+	Has Self Launch Constraints
+CDHash=76b04b82a01369a7604a5861eab8d9922aeb524d
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=21 Nov 2025 at 5:37:06 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=76

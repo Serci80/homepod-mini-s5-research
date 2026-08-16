@@ -18,7 +18,7 @@ Nur Punkte, die nach Auswertung von Primärartefakt, lokalem Quellcode und öffe
 
 ## Wirkung / Gates
 
-7. **STARKE INFERENZ / offen messbar:** Warum Forschungs-HomePod (`…0018C328…`) nach `0x0106`/`0x0606` ACK **ohne** USB-Enum blieb, Referenz (`…<REDACTED_DEVICE_ID>…`) nach `0x0106` SecureROM-DFU zeigte — vermuteter Gate: `TransportsActive` USB2 vs. CC-only (siehe ältere Reports); kausaler Beweis pro Bit **offen**.
+7. **STARKE INFERENZ / offen messbar:** Warum Forschungs-HomePod (`…<DEVICE_ID_FRAGMENT_REDACTED>…`) nach `0x0106`/`0x0606` ACK **ohne** USB-Enum blieb, Referenz (`…<REDACTED_DEVICE_ID>…`) nach `0x0106` SecureROM-DFU zeigte — vermuteter Gate: `TransportsActive` USB2 vs. CC-only (siehe ältere Reports); kausaler Beweis pro Bit **offen**.
 8. **UNBEKANNT:** Ob `0x0606` am Referenzgerät nach erfolgreichem `0x0106` noch sinnvoll/nötig ist (nicht getestet; Perform verboten in diesem Auftrag).
 
 ## Kontrollartefakt

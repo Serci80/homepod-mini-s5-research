@@ -1,0 +1,21 @@
+Executable=/usr/libexec/InternetSharing
+Identifier=com.apple.InternetSharing
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=2066 flags=0x0(none) hashes=54+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=599cd06d5b01060fe76de1634efdb9395c75434f
+CandidateCDHashFull sha256=599cd06d5b01060fe76de1634efdb9395c75434f9a98ceec602a1fc206634e84
+Hash choices=sha256
+CMSDigest=599cd06d5b01060fe76de1634efdb9395c75434f9a98ceec602a1fc206634e84
+CMSDigestType=2
+CDHash=599cd06d5b01060fe76de1634efdb9395c75434f
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 4:44:05 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=76

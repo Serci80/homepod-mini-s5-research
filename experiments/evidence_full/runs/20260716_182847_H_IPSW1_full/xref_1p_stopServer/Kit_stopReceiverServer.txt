@@ -1,0 +1,65 @@
+   • Loading symbol cache file...
+
+-[APRKStreamRenderingManager stopReceiverServer]
+0x1bb31f9c8:  7f 23 03 d5   pacibsp
+0x1bb31f9cc:  ff 43 01 d1   sub	sp, sp, #0x50
+0x1bb31f9d0:  f8 5f 01 a9   stp	x24, x23, [sp, #0x10]
+0x1bb31f9d4:  f6 57 02 a9   stp	x22, x21, [sp, #0x20]
+0x1bb31f9d8:  f4 4f 03 a9   stp	x20, x19, [sp, #0x30]
+0x1bb31f9dc:  fd 7b 04 a9   stp	fp, lr, [sp, #0x40]
+0x1bb31f9e0:  fd 03 01 91   add	fp, sp, #0x40
+0x1bb31f9e4:  09 04 40 f9   ldr	x9, [x0, #0x8]
+0x1bb31f9e8:  37 cd 1a f0   adrp	x23, 0x1f0cc6000
+0x1bb31f9ec:  e8 ca 4f b9   ldr	w8, [x23, #0xfc8] ; _gLogCategory_AirPlayReceiverKit
+0x1bb31f9f0:  49 09 00 b4   cbz	x9, loc_1bb31fb18 ; ⤵ 0x128
+0x1bb31f9f4:  f3 03 00 aa   mov	x19, x0
+0x1bb31f9f8:  1f c9 00 71   cmp	w8, #0x32
+0x1bb31f9fc:  2c 01 00 54   b.gt	loc_1bb31fa20 ; ⤵ 0x24
+0x1bb31fa00:  1f 05 00 31   cmn	w8, #0x1
+0x1bb31fa04:  61 0c 00 54   b.ne	loc_1bb31fb90 ; ⤵ 0x18c
+0x1bb31fa08:  20 cd 1a f0   adrp	x0, 0x1f0cc6000
+0x1bb31fa0c:  00 20 3f 91   add	x0, x0, #0xfc8 ; _gLogCategory_AirPlayReceiverKit
+0x1bb31fa10:  41 06 80 52   mov	w1, #0x32
+0x1bb31fa14:  01 40 a0 72   movk	w1, #0x200, lsl #0x10
+0x1bb31fa18:  06 82 1e 94   bl	__LogCategory_Initialize_stub
+0x1bb31fa1c:  a0 0b 00 35   cbnz	w0, loc_1bb31fb90 ; ⤵ 0x174
+0x1bb31fa20:  ; loc_1bb31fa20
+0x1bb31fa20:  74 06 40 f9   ldr	x20, [x19, #0x8]
+0x1bb31fa24:  e0 03 14 aa   mov	x0, x20
+0x1bb31fa28:  6a 80 1e 94   bl	_AirPlayReceiverServerGetDispatchQueue_stub
+0x1bb31fa2c:  fd 03 1d aa   mov	fp, fp
+0x1bb31fa30:  c0 82 1e 94   bl	_objc_retainAutoreleasedReturnValue_stub
+0x1bb31fa34:  f5 03 00 aa   mov	x21, x0
+0x1bb31fa38:  ff 7f 00 a9   stp	xzr, xzr, [sp]
+0x1bb31fa3c:  84 20 1d f0   adrp	x4, 0x1f5732000
+0x1bb31fa40:  84 a0 3f 91   add	x4, x4, #0xfe8 ; _ptr.__NSCFConstantString
+0x1bb31fa44:  b0 68 16 90   adrp	x16, 0x1e8033000
+0x1bb31fa48:  10 fe 42 f9   ldr	x16, [x16, #0x5f8] ; _ptr._AirPlayReceiverServerControl
+0x1bb31fa4c:  f0 23 c1 da   paciza	x16
+0x1bb31fa50:  f6 03 10 aa   mov	x22, x16
+0x1bb31fa54:  e0 03 14 aa   mov	x0, x20
+0x1bb31fa58:  e1 03 15 aa   mov	x1, x21
+0x1bb31fa5c:  e2 03 10 aa   mov	x2, x16
+0x1bb31fa60:  03 01 80 52   mov	w3, #0x8
+0x1bb31fa64:  05 00 80 d2   mov	x5, #0
+0x1bb31fa68:  06 00 80 d2   mov	x6, #0
+0x1bb31fa6c:  07 00 80 d2   mov	x7, #0
+0x1bb31fa70:  f0 80 1e 94   bl	_CFObjectControlAsync_stub
+0x1bb31fa74:  7f 82 1e 94   bl	_objc_release_x21_stub
+0x1bb31fa78:  74 06 40 f9   ldr	x20, [x19, #0x8]
+0x1bb31fa7c:  e0 03 14 aa   mov	x0, x20
+0x1bb31fa80:  54 80 1e 94   bl	_AirPlayReceiverServerGetDispatchQueue_stub
+0x1bb31fa84:  fd 03 1d aa   mov	fp, fp
+0x1bb31fa88:  aa 82 1e 94   bl	_objc_retainAutoreleasedReturnValue_stub
+0x1bb31fa8c:  f5 03 00 aa   mov	x21, x0
+0x1bb31fa90:  a4 20 1d 90   adrp	x4, 0x1f5733000
+0x1bb31fa94:  84 20 00 91   add	x4, x4, #0x8 ; _ptr.__NSCFConstantString
+0x1bb31fa98:  e0 03 14 aa   mov	x0, x20
+0x1bb31fa9c:  e1 03 15 aa   mov	x1, x21
+0x1bb31faa0:  e2 03 16 aa   mov	x2, x22
+0x1bb31faa4:  03 00 80 52   mov	w3, #0
+0x1bb31faa8:  05 00 80 d2   mov	x5, #0
+0x1bb31faac:  06 00 80 d2   mov	x6, #0
+0x1bb31fab0:  07 00 80 d2   mov	x7, #0
+0x1bb31fab4:  e3 80 1e 94   bl	_CFObjectControlSync_stub
+

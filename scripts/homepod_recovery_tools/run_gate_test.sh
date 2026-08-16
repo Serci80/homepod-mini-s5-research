@@ -208,7 +208,7 @@ capture_snapshot() {
     echo "DRY_RUN mock snapshot note=$note" >"$dest/meta.txt"
     echo "CAPTURE_OK dry-run" >"$dest/CAPTURE_OK.txt"
     echo "mock HomePod idProduct=4784 UsbPowerSinkAllocation=500" >"$dest/usb_ioreg_hits.txt"
-    echo "MOCK Wohnzimmer (2) airplay" >"$dest/mdns_airplay.txt"
+    echo "MOCK <DEVICE_NAME> airplay" >"$dest/mdns_airplay.txt"
     log "DRY_RUN snapshot -> $dest"
     return 0
   fi
@@ -271,13 +271,13 @@ capture_mdns_extra() {
     set -e
   done
   set +e
-  ( dns-sd -L "Wohnzimmer (2)" _airplay._tcp local. >"$dest/mdns/airplay_L_wz2.txt" 2>&1 &
+  ( dns-sd -L "<DEVICE_NAME>" _airplay._tcp local. >"$dest/mdns/airplay_L_wz2.txt" 2>&1 &
     local sp=$!; sleep 4; kill "$sp" 2>/dev/null; wait "$sp" 2>/dev/null )
-  ( dns-sd -L "Wohnzimmer (2)" _companion-link._tcp local. >"$dest/mdns/companion_L_wz2.txt" 2>&1 &
+  ( dns-sd -L "<DEVICE_NAME>" _companion-link._tcp local. >"$dest/mdns/companion_L_wz2.txt" 2>&1 &
     local sp=$!; sleep 3; kill "$sp" 2>/dev/null; wait "$sp" 2>/dev/null )
   ( dns-sd -L "HomePodSensor 138543" _hap._tcp local. >"$dest/mdns/hap_L.txt" 2>&1 &
     local sp=$!; sleep 3; kill "$sp" 2>/dev/null; wait "$sp" 2>/dev/null )
-  ( dns-sd -G v4 Wohnzimmer-2.local >"$dest/mdns/dns_a_wz2.txt" 2>&1 &
+  ( dns-sd -G v4 <DEVICE_NAME>-2.local >"$dest/mdns/dns_a_wz2.txt" 2>&1 &
     local sp=$!; sleep 3; kill "$sp" 2>/dev/null; wait "$sp" 2>/dev/null )
   set -e
 }
@@ -358,7 +358,7 @@ full_phase_capture() {
   extract_usb_pid "$dest/snapshot"
   extract_sink "$dest/snapshot"
   # airplay visibility heuristic
-  if rg -q 'AudioAccessory5,1|Wohnzimmer\\032\(2\)|Wohnzimmer \(2\)' "$dest/mdns/airplay_L_wz2.txt" 2>/dev/null \
+  if rg -q 'AudioAccessory5,1|<DEVICE_NAME>\\032\(2\)|<DEVICE_NAME> \(2\)' "$dest/mdns/airplay_L_wz2.txt" 2>/dev/null \
     || rg -q 'model=AudioAccessory5,1' "$dest/mdns/airplay_L_wz2.txt" 2>/dev/null; then
     echo "yes" >"$dest/EXTRACTED_airplay_homepod.txt"
   elif rg -q 'can be reached' "$dest/mdns/airplay_L_wz2.txt" 2>/dev/null; then
@@ -366,7 +366,7 @@ full_phase_capture() {
   else
     echo "no_or_unknown" >"$dest/EXTRACTED_airplay_homepod.txt"
   fi
-  if rg -q 'Wohnzimmer \(2\)|@Wohnzimmer \(2\)' "$dest/mdns/raop_B.txt" 2>/dev/null; then
+  if rg -q '<DEVICE_NAME> \(2\)|@<DEVICE_NAME> \(2\)' "$dest/mdns/raop_B.txt" 2>/dev/null; then
     echo "yes" >"$dest/EXTRACTED_raop_homepod.txt"
   else
     echo "no_or_unknown" >"$dest/EXTRACTED_raop_homepod.txt"

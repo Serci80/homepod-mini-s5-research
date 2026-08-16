@@ -1,0 +1,42 @@
+   • Loading symbol cache file...
+0x1aa515634:  81 29 fc 97   bl	_AirPlayReceiverServerControl
+0x1aa515638:  97 3d 23 d0   adrp	x23, 0x1f0cc7000
+0x1aa51563c:  e0 62 09 91   add	x0, x23, #0x258 ; APAVAudioSessionManager
+0x1aa515640:  40 86 03 94   bl	_objc_msgSend$mediaSessionManager
+0x1aa515644:  b7 87 03 94   bl	_objc_msgSend$resetSession
+0x1aa515648:  e0 62 09 91   add	x0, x23, #0x258
+0x1aa51564c:  3d 86 03 94   bl	_objc_msgSend$mediaSessionManager
+0x1aa515650:  68 06 40 f9   ldr	x8, [x19, #0x8]
+0x1aa515654:  08 cd 43 39   ldrb	w8, [x8, #0xf3]
+0x1aa515658:  1f 01 00 71   cmp	w8, #0
+0x1aa51565c:  e2 07 9f 1a   cset	w2, ne
+0x1aa515660:  70 8b 03 94   bl	_objc_msgSend$setUpSessionWithIsMixable:
+0x1aa515664:  88 d7 1e f0   adrp	x8, 0x1e8008000
+0x1aa515668:  08 71 40 f9   ldr	x8, [x8, #0xe0] ; _ptr._AVAudioSessionInterruptionNotification
+0x1aa51566c:  15 01 40 f9   ldr	x21, [x8]
+0x1aa515670:  e0 62 09 91   add	x0, x23, #0x258
+0x1aa515674:  23 81 03 94   bl	_objc_msgSend$ambientSessionManager
+0x1aa515678:  12 88 03 94   bl	_objc_msgSend$session
+0x1aa51567c:  e4 03 00 aa   mov	x4, x0
+0x1aa515680:  e0 03 14 aa   mov	x0, x20
+0x1aa515684:  e2 03 13 aa   mov	x2, x19
+0x1aa515688:  e3 03 15 aa   mov	x3, x21
+0x1aa51568c:  9d 87 03 94   bl	_objc_msgSend$removeObserver:name:object:
+0x1aa515690:  e0 62 09 91   add	x0, x23, #0x258
+0x1aa515694:  1b 81 03 94   bl	_objc_msgSend$ambientSessionManager
+0x1aa515698:  a2 87 03 94   bl	_objc_msgSend$resetSession
+0x1aa51569c:  e0 62 09 91   add	x0, x23, #0x258
+0x1aa5156a0:  18 81 03 94   bl	_objc_msgSend$ambientSessionManager
+0x1aa5156a4:  22 00 80 52   mov	w2, #0x1
+0x1aa5156a8:  5e 8b 03 94   bl	_objc_msgSend$setUpSessionWithIsMixable:
+0x1aa5156ac:  68 22 29 f0   adrp	x8, 0x1fc964000
+0x1aa5156b0:  16 81 1d 91   add	x22, x8, #0x760 ; _handleAVAudioSessionInterruption:
+0x1aa5156b4:  e0 62 09 91   add	x0, x23, #0x258
+0x1aa5156b8:  12 81 03 94   bl	_objc_msgSend$ambientSessionManager
+0x1aa5156bc:  01 88 03 94   bl	_objc_msgSend$session
+0x1aa5156c0:  e5 03 00 aa   mov	x5, x0
+0x1aa5156c4:  e0 03 14 aa   mov	x0, x20
+0x1aa5156c8:  e2 03 13 aa   mov	x2, x19
+0x1aa5156cc:  e3 03 16 aa   mov	x3, x22
+0x1aa5156d0:  e4 03 15 aa   mov	x4, x21
+

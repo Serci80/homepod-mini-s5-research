@@ -1,0 +1,3 @@
+utc=2026-07-15T19:08:39Z
+label=03_usb_change_0x12B0_to_none
+udid=<YOUR_UDID>

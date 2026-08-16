@@ -10,14 +10,14 @@
 
 | Feld | Wert |
 |------|------|
-| Anzeigename (AirPlay) | **Wohnzimmer (2)** |
+| Anzeigename (AirPlay) | **<DEVICE_NAME>** |
 | Modell | **`AudioAccessory5,1`** (HomePod mini) |
-| mDNS-Host | `Wohnzimmer-F434F0779F9A.local` |
+| mDNS-Host | `<DEVICE_NAME>-F434F0779F9A.local` |
 | IPv4 (WLAN, en0) | **`<PRIVATE_IP>`** |
 | MAC | `<MAC_ADDRESS>` |
 | Projekt-UDID (USB) | `<REDACTED_DEVICE_ID>` |
 
-**Hinweis:** `manuela.local` → `<PRIVATE_IP>` war zum Scan-Zeitpunkt **nicht pingbar** (ARP incomplete). Frühere Bonjour-Logs ordneten **`<PRIVATE_IP>`** dem gleichen Gerät zu (USB-NCM + WLAN).
+**Hinweis:** `<DEVICE_NAME>.local` → `<PRIVATE_IP>` war zum Scan-Zeitpunkt **nicht pingbar** (ARP incomplete). Frühere Bonjour-Logs ordneten **`<PRIVATE_IP>`** dem gleichen Gerät zu (USB-NCM + WLAN).
 
 ---
 
@@ -25,16 +25,16 @@
 
 | Typ | Instanz | Ziel | Port |
 |-----|---------|------|------|
-| `_airplay._tcp` | Wohnzimmer (2) | Wohnzimmer-F434F0779F9A.local | 7000 |
-| `_raop._tcp` | 66721CA2BAB6@Wohnzimmer (2) | … | 7000 |
+| `_airplay._tcp` | <DEVICE_NAME> | <DEVICE_NAME>-F434F0779F9A.local | 7000 |
+| `_raop._tcp` | 66721CA2BAB6@<DEVICE_NAME> | … | 7000 |
 | `_hap._tcp` | HomePodSensor 138543 | … | 57534 |
-| `_companion-link._tcp` | Wohnzimmer (2) | … | 49153 |
-| `_sleep-proxy._udp` | 70-35-60-63.1 Wohnzimmer (2) | … | 59816 (UDP, Bonjour) |
-| `_meshcop._udp` | Wohnzimmer (2) | … | 49153 |
-| `_srpl-tls._tcp` | Wohnzimmer (2) | … | 853 |
+| `_companion-link._tcp` | <DEVICE_NAME> | … | 49153 |
+| `_sleep-proxy._udp` | 70-35-60-63.1 <DEVICE_NAME> | … | 59816 (UDP, Bonjour) |
+| `_meshcop._udp` | <DEVICE_NAME> | … | 49153 |
+| `_srpl-tls._tcp` | <DEVICE_NAME> | … | 853 |
 | `_trel._udp` | 8e73584b4a1930e6 | (Thread) | — |
 
-Weitere Geräte im Netz: Apple TV „Samuel“ / „Wohnzimmer“ (`AppleTV14,1`) — **nicht** der HomePod mini.
+Weitere Geräte im Netz: Apple TV „Samuel“ / „<DEVICE_NAME>“ (`AppleTV14,1`) — **nicht** der HomePod mini.
 
 ---
 
@@ -51,7 +51,7 @@ Weitere Geräte im Netz: Apple TV „Samuel“ / „Wohnzimmer“ (`AppleTV14,1`
 | Server-Banner (TCP 7000) | **`AirTunes/950.7.1`** |
 | RTSP `Public` | ANNOUNCE, SETUP, RECORD, PAUSE, … POST, GET, PUT |
 
-`GET /info` auf Port 7000 liefert **binary plist** (Gerätename „Wohnzimmer (2)“, Feature-Flags, Sender-IP).
+`GET /info` auf Port 7000 liefert **binary plist** (Gerätename „<DEVICE_NAME>“, Feature-Flags, Sender-IP).
 
 ---
 
@@ -111,7 +111,7 @@ TLS-Zertifikat Port 853: **`com.apple.dnssd-proxy`** (Apple self-signed).
 1. **Kein klassisches HTTP/HTTPS** auf 80/443 — Steuerung über AirPlay/HAP/Companion.
 2. **Port 7000** kombiniert RTSP (RAOP) und HTTP (AirPlay) — Standard Apple.
 3. **nmap-Fehlidentifikation** Port 57534 als „IKEA Tradfri“ — tatsächlich **HomeKit HAP**.
-4. **`manuela.local` / <PRIVATE_IP>`** — stale oder nur anderer Interface-Zustand; **aktiver HomePod mini auf .200**.
+4. **`<DEVICE_NAME>.local` / <PRIVATE_IP>`** — stale oder nur anderer Interface-Zustand; **aktiver HomePod mini auf .200**.
 5. **Keine `_remoted._tcp`** für den mini auf WLAN (früher nur USB-NCM `ncm`).
 
 ---

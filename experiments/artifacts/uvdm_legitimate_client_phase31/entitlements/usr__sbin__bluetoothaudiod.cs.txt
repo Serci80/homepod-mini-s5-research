@@ -1,0 +1,21 @@
+Executable=/usr/sbin/bluetoothaudiod
+Identifier=com.apple.bluetoothaudiod
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=6322 flags=0x0(none) hashes=187+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=4f3c06feef738498d49b80f11fa4c36a1f137cd1
+CandidateCDHashFull sha256=4f3c06feef738498d49b80f11fa4c36a1f137cd1c3833d45d9dd31fc134df69d
+Hash choices=sha256
+CMSDigest=4f3c06feef738498d49b80f11fa4c36a1f137cd1c3833d45d9dd31fc134df69d
+CMSDigestType=2
+CDHash=4f3c06feef738498d49b80f11fa4c36a1f137cd1
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 7:16:02 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=76

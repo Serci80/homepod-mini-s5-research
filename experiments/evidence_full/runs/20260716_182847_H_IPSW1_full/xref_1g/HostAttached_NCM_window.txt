@@ -1,0 +1,141 @@
+__got
+__DATA_CONST
+__mod_init_func
+__DATA_CONST
+__mod_term_func
+__DATA_CONST
+__const
+__DATA_CONST
+__kalloc_type
+__DATA_CONST
+__LINKEDIT
+;device-ncm-ep0outdata
+AppleUSBDeviceNCMPrivateEthernetInterface
+site.AppleUSBDeviceNCMPrivateEthernetInterface
+12111112122212121111111112222111211211121
+AppleUSBDeviceNCMData
+site.AppleUSBDeviceNCMData
+1211111212221212111111122121111111111111111111222222222211222212112
+device-ncm-data-debug
+%06lu.%06u %s::%s: 
+start
+NCM Data
+AppleUSBDeviceNCMControl
+%llx
+waitControlStart
+waitControlFinish
+device-ncm-promiscuous
+ncm-no-hide
+HiddenInterface
+SelfNamed
+%06lu.%06u %s::%s: status %d
+stop
+warning - gave up waiting: _pendingInCount %d, _pendingOutCount %d
+free
+ncm-no-remote-wake
+updateDeviceRemoteWakePolicy() returned 0x%x
+/chosen
+disable-transport-rm
+ncm-no-trm
+ncm-self-name
+%06lu.%06u %s::%s: %d
+shouldSelfNameInterface
+ncm-self-configure
+shouldSelfConfigureInterface
+ncm-self-name-unit
+getSelfNameBSDUnitNumber
+BSD Name
+%06lu.%06u %s::%s: %s
+messageGated
+kIOUSBDeviceInterfaceMessageTypeWasActivated
+kIOUSBDeviceInterfaceMessageTypeWasDeactivated
+HostAttached
+%06lu.%06u %s::%s: %s curr = %d, alt = %d
+kIOUSBDeviceInterfaceMessageTypeSetAlternateSetting
+%06lu.%06u %s::%s: %s, %s
+Enabled
+Disabled
+Link Up
+Link Down
+updateLinkState
+handleLinkChangeGated
+%06lu.%06u %s::%s: applying 0x%08x flags on interface
+%06lu.%06u %s::%s: unable to acquire ifnet pointer
+%06lu.%06u %s::%s: kNCMCommandSetNetworkAddress
+commandCallbackGated
+IOMACAddress
+%06lu.%06u %s::%s: kNCMCommandSetNTBInputSize
+%06lu.%06u %s::%s: kNCMCommandSetMaxDatagramSize
+%06lu.%06u %s::%s: kNCMCommandSetCRCMode
+%06lu.%06u %s::%s: kNCMCommandSetNTBFormat
+%06lu.%06u %s::%s: kSet_Ethernet_Packet_Filter
+i8@?0
+readBulkPipeGated
+Error allocating rxCommand
+Error reading out pipe
+bulkReadCompleteGated
+submitPacketGated
+writeZLPGated
+bulkWriteCompleteGated
+disable
+enable
+%06lu.%06u %s::%s: %s (%s)
+IONetworkStatsKey
+dequeueAndTransmitPackets
+anpi
+site.AppleUSBDeviceNCMControl
+1211111212221212111111222222222222
+device-ncm-maxntb
+device-ncm-maxseg
+ncm-control-interface-subtype
+device-mac-address
+host-mac-address
+ncm-control-use-aux
+ncm-control-ecid-mac
+%06lu.%06u %s::%s: use ECID %d
+%06lu.%06u %s::%s: device-mac-address not found for device in the device-tree, generating a fake one
+%06lu.%06u %s::%s: host-mac-address not found for host in the device-tree, generating a fake one
+AppleSynopsysOTGDevice
+DeviceDescription
+productID
+%06lu.%06u %s::%s: EP0 OUT data phase disabled due to %s
+rdar://104231430 (productID)
+rdar://104231430 (hw.target)
+%06lu.%06u %s::%s: EP0 OUT data phase %s due to %s=%d
+enabled
+disabled
+%02X%02X%02X%02X%02X%02X
+NetworkInterfaceFlags
+InterfaceDescriptionString
+NCM Control
+ncm-interrupt-ep-disabled
+%06lu.%06u %s::%s: interface interrupt disabled = %d
+Index
+unique-chip-id
+-restore
+unknown
+%u.%u.%u
+%06lu.%06u %s::%s: AppleUSBNCM host version %#x (%s)
+handleControlRequest
+__TEXT
+__cstring
+__TEXT
+__os_log
+__TEXT
+__TEXT_EXEC
+__text
+__TEXT_EXEC
+__auth_stubs
+__TEXT_EXEC
+__DATA
+__data
+__DATA
+__common
+__DATA
+__DATA_CONST
+__auth_got
+__DATA_CONST
+__got
+__DATA_CONST
+__mod_init_func
+__DATA_CONST

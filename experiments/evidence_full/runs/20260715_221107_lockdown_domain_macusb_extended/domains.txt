@@ -1,0 +1,16 @@
+com.apple.mobile.battery
+com.apple.mobile.airplay
+com.apple.mobile.power
+com.apple.mobile.network
+com.apple.mobile.wireless
+com.apple.mobile.wireless_lockdown
+com.apple.mobile.audio
+com.apple.mobile.internal
+com.apple.mobile.lockdown
+com.apple.mobile.accessory
+com.apple.mobile.hub
+com.apple.mobile.media
+com.apple.mobile.home
+com.apple.developer
+com.apple.mobile.debug
+com.apple.mobile.software_behavior

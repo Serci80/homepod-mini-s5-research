@@ -1,0 +1,21 @@
+Executable=/System/Library/PrivateFrameworks/StoreUI.framework/Versions/A/PlugIns/StoreWebBundle.bundle/Contents/MacOS/StoreWebBundle
+Identifier=com.apple.StoreWebBundle
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=625 flags=0x0(none) hashes=13+3 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=ad246d3250448a1c56084665e400300ecce1f7a8
+CandidateCDHashFull sha256=ad246d3250448a1c56084665e400300ecce1f7a837849849d44cbb6b01aca8f2
+Hash choices=sha256
+CMSDigest=ad246d3250448a1c56084665e400300ecce1f7a837849849d44cbb6b01aca8f2
+CMSDigestType=2
+CDHash=ad246d3250448a1c56084665e400300ecce1f7a8
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 8:03:39 AM
+Info.plist entries=20
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=72

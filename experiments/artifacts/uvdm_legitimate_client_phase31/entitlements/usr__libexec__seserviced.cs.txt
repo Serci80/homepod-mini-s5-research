@@ -1,0 +1,21 @@
+Executable=/usr/libexec/seserviced
+Identifier=com.apple.secureelementservice
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=12983 flags=0x0(none) hashes=395+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=55d69cacdbc15688acad22af650c5e09b961c170
+CandidateCDHashFull sha256=55d69cacdbc15688acad22af650c5e09b961c170af816c783af6e24f4fb4ea1f
+Hash choices=sha256
+CMSDigest=55d69cacdbc15688acad22af650c5e09b961c170af816c783af6e24f4fb4ea1f
+CMSDigestType=2
+CDHash=55d69cacdbc15688acad22af650c5e09b961c170
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:20:16 AM
+Info.plist entries=13
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=80

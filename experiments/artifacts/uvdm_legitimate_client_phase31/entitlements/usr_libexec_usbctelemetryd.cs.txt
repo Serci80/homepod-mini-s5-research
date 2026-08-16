@@ -1,0 +1,22 @@
+Executable=/usr/libexec/usbctelemetryd
+Identifier=com.apple.usbctelemetryd
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20500 size=601 flags=0x10000(runtime) hashes=13+2 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=c89d600e852c90811a1e9d0ecd615fd7bc2f8e67
+CandidateCDHashFull sha256=c89d600e852c90811a1e9d0ecd615fd7bc2f8e67c5f4cac3c691188c74fe812c
+Hash choices=sha256
+CMSDigest=c89d600e852c90811a1e9d0ecd615fd7bc2f8e67c5f4cac3c691188c74fe812c
+CMSDigestType=2
+CDHash=c89d600e852c90811a1e9d0ecd615fd7bc2f8e67
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 4:10:06 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Runtime Version=26.2.0
+Sealed Resources=none
+Internal requirements count=1 size=72

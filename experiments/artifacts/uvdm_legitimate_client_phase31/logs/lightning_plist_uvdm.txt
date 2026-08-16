@@ -1,0 +1,4 @@
+        "IOProviderClass" => "IOPortTransportProtocolAppleUVDM"
+        "Protocol ID" => 9
+      "IOProviderClass" => "AppleUVDMEndpoint"
+    "com.apple.driver.AppleUVDM" => "1.0.0"

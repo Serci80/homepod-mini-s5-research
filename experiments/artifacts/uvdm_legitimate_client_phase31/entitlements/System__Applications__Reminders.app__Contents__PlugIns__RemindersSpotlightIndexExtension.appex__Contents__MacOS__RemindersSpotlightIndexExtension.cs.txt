@@ -1,0 +1,21 @@
+Executable=/System/Applications/Reminders.app/Contents/PlugIns/RemindersSpotlightIndexExtension.appex/Contents/MacOS/RemindersSpotlightIndexExtension
+Identifier=com.apple.reminders.spotlightindexextension
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=964 flags=0x0(none) hashes=19+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=dcad1a8d5592a0e0f797b66f3faecf11acb2ce10
+CandidateCDHashFull sha256=dcad1a8d5592a0e0f797b66f3faecf11acb2ce109d8f39dd8166ad3ad8e70959
+Hash choices=sha256
+CMSDigest=dcad1a8d5592a0e0f797b66f3faecf11acb2ce109d8f39dd8166ad3ad8e70959
+CMSDigestType=2
+CDHash=dcad1a8d5592a0e0f797b66f3faecf11acb2ce10
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 9:10:35 AM
+Info.plist entries=22
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=92

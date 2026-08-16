@@ -1,0 +1,92 @@
+   • Loaded 3114 symbols from cache file: /Users/<USER>/Desktop/HomePod_Recovery_Research/artifacts/bus_provider_phase/kexts/com.apple.driver.AppleARMPlatform.a2s
+
+AppleARMSPMIDevice::registerRead(unsigned short, unsigned char*, unsigned int):
+0xfffffe00093368e4:  7f 23 03 d5   pacibsp
+0xfffffe00093368e8:  ff c3 00 d1   sub	sp, sp, #0x30
+0xfffffe00093368ec:  fd 7b 02 a9   stp	fp, lr, [sp, #0x20]
+0xfffffe00093368f0:  fd 83 00 91   add	fp, sp, #0x20
+0xfffffe00093368f4:  28 00 80 52   mov	w8, #0x1
+0xfffffe00093368f8:  e0 23 00 a9   stp	x0, x8, [sp]
+0xfffffe00093368fc:  ff 0b 01 a9   stp	xzr, x2, [sp, #0x10]
+0xfffffe0009336900:  e3 13 00 b9   str	w3, [sp, #0x10]
+0xfffffe0009336904:  e1 2b 00 79   strh	w1, [sp, #0x14]
+0xfffffe0009336908:  c8 00 80 52   mov	w8, #0x6
+0xfffffe000933690c:  e8 5b 00 39   strb	w8, [sp, #0x16]
+0xfffffe0009336910:  00 44 40 f9   ldr	x0, [x0, #0x88]
+0xfffffe0009336914:  10 00 40 f9   ldr	x16, [x0]
+0xfffffe0009336918:  f1 03 00 aa   mov	x17, x0
+0xfffffe000933691c:  31 b4 f9 f2   movk	x17, #0xcda1, lsl #0x30
+0xfffffe0009336920:  30 1a c1 da   autda	x16, x17
+0xfffffe0009336924:  11 29 81 d2   mov	x17, #0x948
+0xfffffe0009336928:  10 02 11 8b   add	x16, x16, x17
+0xfffffe000933692c:  08 02 40 f9   ldr	x8, [x16]
+0xfffffe0009336930:  e9 03 10 aa   mov	x9, x16
+0xfffffe0009336934:  e1 03 00 91   mov	x1, sp
+0xfffffe0009336938:  f1 03 09 aa   mov	x17, x9
+0xfffffe000933693c:  d1 1c f0 f2   movk	x17, #0x80e6, lsl #0x30
+0xfffffe0009336940:  11 09 3f d7   blraa	x8, x17
+0xfffffe0009336944:  fd 7b 42 a9   ldp	fp, lr, [sp, #0x20]
+0xfffffe0009336948:  ff c3 00 91   add	sp, sp, #0x30
+0xfffffe000933694c:  ff 0f 5f d6   retab
+
+AppleARMSPMIDevice::transferBusOwnership(unsigned int):
+0xfffffe0009336950:  5f 24 03 d5   bti	c
+0xfffffe0009336954:  e0 58 80 52   mov	w0, #0x2c7
+0xfffffe0009336958:  00 00 bc 72   movk	w0, #0xe000, lsl #0x10
+0xfffffe000933695c:  c0 03 5f d6   ret
+
+AppleARMSPMIDevice::deviceDescriptorBlockRead(unsigned char*, unsigned int):
+0xfffffe0009336960:  5f 24 03 d5   bti	c
+0xfffffe0009336964:  e0 58 80 52   mov	w0, #0x2c7
+0xfffffe0009336968:  00 00 bc 72   movk	w0, #0xe000, lsl #0x10
+0xfffffe000933696c:  c0 03 5f d6   ret
+
+AppleARMSPMIDevice::extRegisterWrite(unsigned short, unsigned char const*, unsigned long, unsigned int):
+0xfffffe0009336970:  7f 23 03 d5   pacibsp
+0xfffffe0009336974:  ff c3 00 d1   sub	sp, sp, #0x30
+0xfffffe0009336978:  fd 7b 02 a9   stp	fp, lr, [sp, #0x20]
+0xfffffe000933697c:  fd 83 00 91   add	fp, sp, #0x20
+0xfffffe0009336980:  e0 0f 00 a9   stp	x0, x3, [sp]
+0xfffffe0009336984:  ff 0b 01 a9   stp	xzr, x2, [sp, #0x10]
+0xfffffe0009336988:  e4 13 00 b9   str	w4, [sp, #0x10]
+0xfffffe000933698c:  e1 2b 00 79   strh	w1, [sp, #0x14]
+0xfffffe0009336990:  28 00 80 52   mov	w8, #0x1
+0xfffffe0009336994:  e8 5b 00 39   strb	w8, [sp, #0x16]
+0xfffffe0009336998:  00 44 40 f9   ldr	x0, [x0, #0x88]
+0xfffffe000933699c:  10 00 40 f9   ldr	x16, [x0]
+0xfffffe00093369a0:  f1 03 00 aa   mov	x17, x0
+0xfffffe00093369a4:  31 b4 f9 f2   movk	x17, #0xcda1, lsl #0x30
+0xfffffe00093369a8:  30 1a c1 da   autda	x16, x17
+0xfffffe00093369ac:  11 29 81 d2   mov	x17, #0x948
+0xfffffe00093369b0:  10 02 11 8b   add	x16, x16, x17
+0xfffffe00093369b4:  08 02 40 f9   ldr	x8, [x16]
+0xfffffe00093369b8:  e9 03 10 aa   mov	x9, x16
+0xfffffe00093369bc:  e1 03 00 91   mov	x1, sp
+0xfffffe00093369c0:  f1 03 09 aa   mov	x17, x9
+0xfffffe00093369c4:  d1 1c f0 f2   movk	x17, #0x80e6, lsl #0x30
+0xfffffe00093369c8:  11 09 3f d7   blraa	x8, x17
+0xfffffe00093369cc:  fd 7b 42 a9   ldp	fp, lr, [sp, #0x20]
+0xfffffe00093369d0:  ff c3 00 91   add	sp, sp, #0x30
+0xfffffe00093369d4:  ff 0f 5f d6   retab
+
+AppleARMSPMIDevice::extRegisterRead(unsigned short, unsigned char*, unsigned long, unsigned int):
+0xfffffe00093369d8:  7f 23 03 d5   pacibsp
+0xfffffe00093369dc:  ff c3 00 d1   sub	sp, sp, #0x30
+0xfffffe00093369e0:  fd 7b 02 a9   stp	fp, lr, [sp, #0x20]
+0xfffffe00093369e4:  fd 83 00 91   add	fp, sp, #0x20
+0xfffffe00093369e8:  e0 0f 00 a9   stp	x0, x3, [sp]
+0xfffffe00093369ec:  ff 0b 01 a9   stp	xzr, x2, [sp, #0x10]
+0xfffffe00093369f0:  e4 13 00 b9   str	w4, [sp, #0x10]
+0xfffffe00093369f4:  e1 2b 00 79   strh	w1, [sp, #0x14]
+0xfffffe00093369f8:  48 00 80 52   mov	w8, #0x2
+0xfffffe00093369fc:  e8 5b 00 39   strb	w8, [sp, #0x16]
+0xfffffe0009336a00:  00 44 40 f9   ldr	x0, [x0, #0x88]
+0xfffffe0009336a04:  10 00 40 f9   ldr	x16, [x0]
+0xfffffe0009336a08:  f1 03 00 aa   mov	x17, x0
+0xfffffe0009336a0c:  31 b4 f9 f2   movk	x17, #0xcda1, lsl #0x30
+0xfffffe0009336a10:  30 1a c1 da   autda	x16, x17
+0xfffffe0009336a14:  11 29 81 d2   mov	x17, #0x948
+0xfffffe0009336a18:  10 02 11 8b   add	x16, x16, x17
+0xfffffe0009336a1c:  08 02 40 f9   ldr	x8, [x16]
+0xfffffe0009336a20:  e9 03 10 aa   mov	x9, x16
+

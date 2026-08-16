@@ -1,0 +1,9 @@
+/Users/<USER>/Desktop/LunaPod_Export/logs/phase2/20260710_155722/rsd_port_probe.txt
+PROBE_START	rsd_port_probe	ts=2026-07-10T15:57:22Z
+PORT_BEGIN	com.apple.osanalytics.logRelay	device=ncm-1	port=59987	iface=en12
+tcp_connect	ECONNREFUSED
+PORT_END	com.apple.osanalytics.logRelay
+PORT_BEGIN	com.apple.osanalytics.logTransfer	device=ncm-1	port=59986	iface=en12
+tcp_connect	ECONNREFUSED
+PORT_END	com.apple.osanalytics.logTransfer
+PROBE_END	rc=0

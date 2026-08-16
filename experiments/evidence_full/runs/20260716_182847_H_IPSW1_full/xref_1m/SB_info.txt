@@ -1,0 +1,20 @@
+Usage:
+  ipsw dyld info <DSC> [flags]
+
+Aliases:
+  info, i
+
+Flags:
+  -c, --closures   Dump program launch closures
+      --delta      Delta two DSC's image's versions
+      --diff       Diff two DSC's images
+  -d, --dlopen     Dump all dylibs and bundles with dlopen closures
+  -l, --dylibs     List dylibs and their versions
+  -h, --help       help for info
+  -j, --json       Output as JSON
+  -s, --sig        Print code signature
+
+Global Flags:
+      --color           colorize output
+      --config string   config file (default is $HOME/.config/ipsw/config.yaml)
+      --no-color        disable colorize output

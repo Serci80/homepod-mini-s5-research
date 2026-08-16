@@ -1,0 +1,21 @@
+Executable=/Applications/Adobe Acrobat Reader.app/Contents/Helpers/Adobe Acrobat Reader Helper.app/Contents/XPCServices/AdobeAcrobatHelper.xpc/Contents/MacOS/AdobeAcrobatHelper
+Identifier=com.adobe.acrobat.PrivilegedHelper
+Format=bundle with Mach-O universal (x86_64 arm64)
+CodeDirectory v=20500 size=1518 flags=0x10000(runtime) hashes=40+3 location=embedded
+Hash type=sha256 size=32
+CandidateCDHash sha256=148669707a5e6616100a4406fcd1b4319f681fc7
+CandidateCDHashFull sha256=148669707a5e6616100a4406fcd1b4319f681fc77b1c19c3425a2fa95962970f
+Hash choices=sha256
+CMSDigest=148669707a5e6616100a4406fcd1b4319f681fc77b1c19c3425a2fa95962970f
+CMSDigestType=2
+CDHash=148669707a5e6616100a4406fcd1b4319f681fc7
+Signature size=8991
+Authority=Developer ID Application: Adobe Inc. (JQ525L2MZD)
+Authority=Developer ID Certification Authority
+Authority=Apple Root CA
+Timestamp=22 Jul 2026 at 1:24:42 AM
+Info.plist entries=21
+TeamIdentifier=JQ525L2MZD
+Runtime Version=26.0.0
+Sealed Resources version=2 rules=13 files=1
+Internal requirements count=1 size=180

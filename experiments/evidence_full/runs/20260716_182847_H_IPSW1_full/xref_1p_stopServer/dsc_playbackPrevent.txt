@@ -1,0 +1,5 @@
+   • Searching for strings: playbackPrevent
+0x1aa5cab7e: "com.apple.airplay.playbackPrevent"	image=AirPlayReceiver
+0x1aa5ee4e8: "_playbackPreventNotifyToken"	image=AirPlayReceiver
+0x1aa5f42f7: "{?="mediaAudioSessions"^{__CFSet}"mediaVideoSessions"^{__CFSet}"screenSessions"^{__CFSet}"auxAudioSessions"^{__CFSet}"isAmbientAudioActive"C"isMediaAudioActive"C"isVideoActive"C"isScreenActive"C"playbackPrevented"C"wifiDiagnosticExtension"@"DEExtension""wifiDECaptureUUID"@"NSString""stalledSessionCount"Q"activeNANLinkRetainCount"I"volumeSliderValue"f"isMuted"C"isHandlingMRCommands"C"receiverSessionCount"Q"mediaAVAudioSessionID"I"nowPlaying"(?="singlePrimary"{?="isAirPlayReceiverMRNowPlayingApp"C}"multiPrimaries"{?="nowPlayingSessionStarted"C"mainMediaReceiverSession"^{OpaqueAPReceiverRequestProcessor}})}"	image=AirPlayReceiver
+0x0: "_OBJC_IVAR_$_AirPlayReceiverPlatform._playbackPreventNotifyToken"	offset=0x1118a711	mapping=sub_cache (.symbols)

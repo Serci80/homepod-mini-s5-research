@@ -1,0 +1,4 @@
+Lookup ncm._remoted._tcp.local.
+DATE: ---Fri 10 Jul 2026---
+13:31:20.296  ...STARTING...
+13:31:20.298  ncm._remoted._tcp.local. can be reached at <DEVICE_NAME>.local.:57549 (interface 22)

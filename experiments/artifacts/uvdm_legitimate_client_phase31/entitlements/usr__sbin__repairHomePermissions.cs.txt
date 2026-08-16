@@ -1,0 +1,21 @@
+Executable=/usr/sbin/repairHomePermissions
+Identifier=com.apple.repairHomePermissions
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=600 flags=0x0(none) hashes=13+2 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=f4d082863a2452590242b675dacde581063df3f9
+CandidateCDHashFull sha256=f4d082863a2452590242b675dacde581063df3f96d07b2534ee347d8cf07ad16
+Hash choices=sha256
+CMSDigest=f4d082863a2452590242b675dacde581063df3f96d07b2534ee347d8cf07ad16
+CMSDigestType=2
+CDHash=f4d082863a2452590242b675dacde581063df3f9
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 6:07:44 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=80

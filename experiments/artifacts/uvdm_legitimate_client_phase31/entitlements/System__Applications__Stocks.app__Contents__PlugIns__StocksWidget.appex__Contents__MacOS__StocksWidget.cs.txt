@@ -1,0 +1,21 @@
+Executable=/System/Applications/Stocks.app/Contents/PlugIns/StocksWidget.appex/Contents/MacOS/StocksWidget
+Identifier=com.apple.stocks.widget
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=9904 flags=0x0(none) hashes=299+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=1dfe0f89e2d62517a1e3ff6dbb98f90d237e2425
+CandidateCDHashFull sha256=1dfe0f89e2d62517a1e3ff6dbb98f90d237e2425f2d6c8975e8fc0b42eae7645
+Hash choices=sha256
+CMSDigest=1dfe0f89e2d62517a1e3ff6dbb98f90d237e2425f2d6c8975e8fc0b42eae7645
+CMSDigestType=2
+CDHash=1dfe0f89e2d62517a1e3ff6dbb98f90d237e2425
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=11 Nov 2025 at 8:56:15 AM
+Info.plist entries=25
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=72

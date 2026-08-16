@@ -1,0 +1,21 @@
+Executable=/System/Library/Extensions/AppleSyntheticGameController.kext/Contents/PlugIns/AppleSyntheticGameController.plugin/Contents/MacOS/AppleSyntheticGameController
+Identifier=com.apple.AppleSyntheticGameControllerLib
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=1378 flags=0x0(none) hashes=36+3 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=135a00326df900ebfe1dbb60016d5044cbbd8e97
+CandidateCDHashFull sha256=135a00326df900ebfe1dbb60016d5044cbbd8e97f740a635bf4e9164b34f5131
+Hash choices=sha256
+CMSDigest=135a00326df900ebfe1dbb60016d5044cbbd8e97f740a635bf4e9164b34f5131
+CMSDigestType=2
+CDHash=135a00326df900ebfe1dbb60016d5044cbbd8e97
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=19 Nov 2025 at 6:04:58 AM
+Info.plist entries=24
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=92

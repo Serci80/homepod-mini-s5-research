@@ -1,0 +1,21 @@
+Executable=/usr/libexec/apache2/mod_socache_shmcb.so
+Identifier=com.apple.mod_socache_shmcb
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=724 flags=0x0(none) hashes=17+2 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=e27aa77a1a663682dfb195d58a50c3b7c394279e
+CandidateCDHashFull sha256=e27aa77a1a663682dfb195d58a50c3b7c394279e7dcce6a811512d639e848a0d
+Hash choices=sha256
+CMSDigest=e27aa77a1a663682dfb195d58a50c3b7c394279e7dcce6a811512d639e848a0d
+CMSDigestType=2
+CDHash=e27aa77a1a663682dfb195d58a50c3b7c394279e
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:13:34 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=76

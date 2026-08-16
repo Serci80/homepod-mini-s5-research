@@ -1,0 +1,21 @@
+Executable=/usr/libexec/ApplicationFirewall/Firewall
+Identifier=com.apple.Firewall
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=459 flags=0x0(none) hashes=9+2 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=2bc97fd82d1c105d59711e6b2a09424c5b92ea27
+CandidateCDHashFull sha256=2bc97fd82d1c105d59711e6b2a09424c5b92ea27d689f84f75f8c717196a1b2b
+Hash choices=sha256
+CMSDigest=2bc97fd82d1c105d59711e6b2a09424c5b92ea27d689f84f75f8c717196a1b2b
+CMSDigestType=2
+CDHash=2bc97fd82d1c105d59711e6b2a09424c5b92ea27
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=19 Nov 2025 at 6:20:01 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=68

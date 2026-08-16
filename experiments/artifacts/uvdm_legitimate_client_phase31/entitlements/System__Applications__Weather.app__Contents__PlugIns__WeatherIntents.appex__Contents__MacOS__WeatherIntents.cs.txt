@@ -1,0 +1,21 @@
+Executable=/System/Applications/Weather.app/Contents/PlugIns/WeatherIntents.appex/Contents/MacOS/WeatherIntents
+Identifier=com.apple.weather.WeatherIntents
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=1497 flags=0x0(none) hashes=36+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=a908e3982517c4e60033da16e94a741161bab29d
+CandidateCDHashFull sha256=a908e3982517c4e60033da16e94a741161bab29dd416472f156fdb442c1fe8ae
+Hash choices=sha256
+CMSDigest=a908e3982517c4e60033da16e94a741161bab29dd416472f156fdb442c1fe8ae
+CMSDigestType=2
+CDHash=a908e3982517c4e60033da16e94a741161bab29d
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 10:27:46 AM
+Info.plist entries=24
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=80

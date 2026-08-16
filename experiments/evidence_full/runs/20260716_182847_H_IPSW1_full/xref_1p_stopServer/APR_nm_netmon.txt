@@ -1,0 +1,6 @@
+00000001aa563fc0 t -[APAdvertiserBTLEManager netInterfaceMonitor]
+00000001aa563fb8 t -[APAdvertiserBTLEManager setNetInterfaceMonitor:]
+                 U _OBJC_CLASS_$_CUNetInterfaceMonitor
+00000001edef2ba0 s _OBJC_IVAR_$_APAdvertiserBTLEManager._netInterfaceMonitor
+00000001aa5f6fe0 s _objc_msgSend$netInterfaceMonitor
+00000001aa5f7fc0 s _objc_msgSend$setNetInterfaceMonitor:

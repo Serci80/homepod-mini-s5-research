@@ -1,0 +1,23 @@
+if_nameindex [(1, 'lo0'), (2, 'gif0'), (3, 'stf0'), (4, 'anpi0'), (5, 'anpi1'), (6, 'en3'), (7, 'en4'), (8, 'en1'), (9, 'en2'), (10, 'ap1'), (11, 'en0'), (12, 'bridge0'), (13, 'awdl0'), (14, 'llw0'), (15, 'utun0'), (16, 'utun1'), (17, 'utun2'), (18, 'utun3'), (19, 'utun4'), (20, 'en12'), (21, 'en13'), (22, 'utun5')]
+getaddrinfo all:
+  (<AddressFamily.AF_INET6: 30>, <SocketKind.SOCK_STREAM: 1>, 6, '', ('<PRIVATE_IPV6>', 54164, 0, 11))
+  (<AddressFamily.AF_INET6: 30>, <SocketKind.SOCK_STREAM: 1>, 6, '', ('<PRIVATE_IPV6>', 54164, 0, 20))
+  (<AddressFamily.AF_INET6: 30>, <SocketKind.SOCK_STREAM: 1>, 6, '', ('<PRIVATE_IPV6>', 54164, 0, 21))
+  (<AddressFamily.AF_INET: 2>, <SocketKind.SOCK_STREAM: 1>, 6, '', ('<PRIVATE_IP>', 54164))
+  (<AddressFamily.AF_INET: 2>, <SocketKind.SOCK_STREAM: 1>, 6, '', ('<PRIVATE_IP>', 54164))
+  (<AddressFamily.AF_INET6: 30>, <SocketKind.SOCK_STREAM: 1>, 6, '', ('<PRIVATE_IPV6>', 54164, 0, 0))
+  (<AddressFamily.AF_INET6: 30>, <SocketKind.SOCK_STREAM: 1>, 6, '', ('<PRIVATE_IPV6>', 54164, 0, 0))
+CONNECTED ('<PRIVATE_IPV6>', 54164, 0, 11) local ('<PRIVATE_IPV6>', 51117, 0, 11)
+TCP_OK_NO_HAP_PAYLOAD
+CONNECTED ('<PRIVATE_IPV6>', 54164, 0, 20) local ('<PRIVATE_IPV6>', 51118, 0, 20)
+TCP_OK_NO_HAP_PAYLOAD
+CONNECTED ('<PRIVATE_IPV6>', 54164, 0, 21) local ('<PRIVATE_IPV6>', 51119, 0, 21)
+TCP_OK_NO_HAP_PAYLOAD
+CONNECTED ('<PRIVATE_IP>', 54164) local ('<PRIVATE_IP>', 51120)
+TCP_OK_NO_HAP_PAYLOAD
+CONNECTED ('<PRIVATE_IP>', 54164) local ('<PRIVATE_IP>', 51121)
+TCP_OK_NO_HAP_PAYLOAD
+CONNECTED ('<PRIVATE_IPV6>', 54164, 0, 0) local ('<PRIVATE_IPV6>', 51122, 0, 0)
+TCP_OK_NO_HAP_PAYLOAD
+CONNECTED ('<PRIVATE_IPV6>', 54164, 0, 0) local ('<PRIVATE_IPV6>', 51123, 0, 0)
+TCP_OK_NO_HAP_PAYLOAD

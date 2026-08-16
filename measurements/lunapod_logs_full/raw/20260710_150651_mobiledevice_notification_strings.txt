@@ -1,0 +1,11 @@
+%@.shim.remote
+.shim.remote
+AMDSecureObserveNotification(%@) failed: 0x%x
+ObserveNotification
+PostNotification
+Proxy shutdown complete..
+com.apple.mobile.insecure_notification_proxy
+com.apple.mobile.notification_proxy
+serv_conn %p; failure shutdown %d: %d
+sock %3d: shutdown(%s) complete
+sock %3d: shutdown(%s) failed: %s

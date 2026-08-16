@@ -1,0 +1,20 @@
+Executable=/Applications/OneDrive.app/Contents/PlugIns/quick/libmodelsplugin_debug.dylib
+Identifier=libmodelsplugin_debug
+Format=Mach-O universal (x86_64 arm64)
+CodeDirectory v=20400 size=697 flags=0x0(none) hashes=16+2 location=embedded
+Hash type=sha256 size=32
+CandidateCDHash sha256=af3d634ec4b8e823462767146199677a101da6f9
+CandidateCDHashFull sha256=af3d634ec4b8e823462767146199677a101da6f9716e282e1651f3f014552c61
+Hash choices=sha256
+CMSDigest=af3d634ec4b8e823462767146199677a101da6f9716e282e1651f3f014552c61
+CMSDigestType=2
+CDHash=af3d634ec4b8e823462767146199677a101da6f9
+Signature size=9012
+Authority=Developer ID Application: Microsoft Corporation (UBF8T346G9)
+Authority=Developer ID Certification Authority
+Authority=Apple Root CA
+Timestamp=14 Dec 2024 at 6:09:48 AM
+Info.plist=not bound
+TeamIdentifier=UBF8T346G9
+Sealed Resources=none
+Internal requirements count=1 size=184

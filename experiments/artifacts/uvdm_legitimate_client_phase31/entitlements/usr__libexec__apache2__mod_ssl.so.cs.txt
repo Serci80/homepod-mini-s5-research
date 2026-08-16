@@ -1,0 +1,21 @@
+Executable=/usr/libexec/apache2/mod_ssl.so
+Identifier=com.apple.mod_ssl
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=3114 flags=0x0(none) hashes=92+2 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=c4e180b3194213822f7a06d3b759e6bd27f64637
+CandidateCDHashFull sha256=c4e180b3194213822f7a06d3b759e6bd27f646375639b1c4aa6d2b4888a0ac10
+Hash choices=sha256
+CMSDigest=c4e180b3194213822f7a06d3b759e6bd27f646375639b1c4aa6d2b4888a0ac10
+CMSDigestType=2
+CDHash=c4e180b3194213822f7a06d3b759e6bd27f64637
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:13:22 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=68

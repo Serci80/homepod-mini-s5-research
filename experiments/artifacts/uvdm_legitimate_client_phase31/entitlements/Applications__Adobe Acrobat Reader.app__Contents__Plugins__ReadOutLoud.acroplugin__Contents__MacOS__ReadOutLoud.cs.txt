@@ -1,0 +1,21 @@
+Executable=/Applications/Adobe Acrobat Reader.app/Contents/Plugins/ReadOutLoud.acroplugin/Contents/MacOS/ReadOutLoud
+Identifier=com.adobe.AcrobatPlugin.ReadOutLoud
+Format=bundle with Mach-O universal (x86_64 arm64)
+CodeDirectory v=20500 size=2511 flags=0x10000(runtime) hashes=71+3 location=embedded
+Hash type=sha256 size=32
+CandidateCDHash sha256=0de1486068343ef11cc4934ddf012433751e1ceb
+CandidateCDHashFull sha256=0de1486068343ef11cc4934ddf012433751e1ceb358a3dea783374ea5fb22c9d
+Hash choices=sha256
+CMSDigest=0de1486068343ef11cc4934ddf012433751e1ceb358a3dea783374ea5fb22c9d
+CMSDigestType=2
+CDHash=0de1486068343ef11cc4934ddf012433751e1ceb
+Signature size=8991
+Authority=Developer ID Application: Adobe Inc. (JQ525L2MZD)
+Authority=Developer ID Certification Authority
+Authority=Apple Root CA
+Timestamp=22 Jul 2026 at 1:22:49 AM
+Info.plist entries=24
+TeamIdentifier=JQ525L2MZD
+Runtime Version=26.0.0
+Sealed Resources version=2 rules=13 files=23
+Internal requirements count=1 size=180

@@ -1,0 +1,2 @@
+ERROR: Unable to connect to device
+exit:0

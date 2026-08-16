@@ -1,0 +1,7 @@
+49763:Run In RestoreOS
+50762:[0x%llx][%llx][%s::%s]: Run In RestoreOS = %u, Run In BootedOS = %u - In %s, skipping image loading for %s
+50763:RestoreOS
+52789:%lldus ** AppleUSBCController<%p> - _isRestoreOS: %s
+52790:** AppleUSBCController<%p> - _isRestoreOS: %s
+52994:%lldus ** AppleUSBCController<%p>::updateCachedRegisters - _isRestoreOS: %s
+52995:** AppleUSBCController<%p>::updateCachedRegisters - _isRestoreOS: %s

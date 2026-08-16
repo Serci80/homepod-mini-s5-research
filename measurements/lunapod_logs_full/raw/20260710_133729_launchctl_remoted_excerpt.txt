@@ -1,0 +1,9 @@
+	path = /System/Library/LaunchDaemons/com.apple.remoted.plist
+	state = running
+	program = /usr/libexec/remoted
+	pid = 115
+	endpoints = {
+		state = active
+		state = active
+	job state = running
+	properties = keepalive | supports transactions | inferred program | system service | exponential throttling | tle system

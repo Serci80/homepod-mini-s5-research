@@ -1,0 +1,40 @@
+/Users/<USER>/Desktop/LunaPod_Export/docs/homepod_remotectl_properties.md:121:- `com.apple.mobile.insecure_notification_proxy.remote`
+/Users/<USER>/Desktop/LunaPod_Export/docs/homepod_remotectl_properties.md:122:- `com.apple.mobile.lockdown.remote.untrusted`
+/Users/<USER>/Desktop/LunaPod_Export/docs/homepod_remotectl_properties.md:123:- `com.apple.osanalytics.logTransfer`
+/Users/<USER>/Desktop/LunaPod_Export/docs/homepod_remotectl_properties.md:124:- `com.apple.internal.dt.coredevice.untrusted.tunnelservice`
+/Users/<USER>/Desktop/LunaPod_Export/docs/homepod_remotectl_properties.md:125:- `com.apple.mobile.insecure_notification_proxy.shim.remote`
+/Users/<USER>/Desktop/LunaPod_Export/docs/homepod_remotectl_properties.md:129:- `com.apple.osanalytics.logTransfer`
+/Users/<USER>/Desktop/LunaPod_Export/docs/homepod_lockdown_getvalue_probe.md:8:**Zielservice:** `com.apple.mobile.lockdown.remote.untrusted`
+/Users/<USER>/Desktop/LunaPod_Export/docs/homepod_lockdown_getvalue_probe.md:14:Eine echte Lockdown-`GetValue`-Abfrage über den sichtbaren untrusted-Lockdown-Pfad erfordert zwingend eine **neue Verbindung/Session** zum Service `com.apple.mobile.lockdown.remote.untrusted`.
+/Users/<USER>/Desktop/LunaPod_Export/docs/homepod_lockdown_getvalue_probe.md:46:| Service-String in `MobileDevice` | `com.apple.mobile.lockdown.remote.untrusted` |
+/Users/<USER>/Desktop/LunaPod_Export/docs/homepod_lockdown_getvalue_probe.md:53:Begründung: Jeder Aufruf von `AMDeviceCopyValue` / `AMDeviceCopyValueWithError` setzt laut Host-API-Kette typischerweise `AMDeviceConnect` und `AMDeviceStartSession` voraus; für RSD-Geräte führt das zur Session gegen `com.apple.mobile.lockdown.remote.untrusted`. Das wäre Regel 5.
+/Users/<USER>/Desktop/LunaPod_Export/docs/homepod_lockdown_getvalue_probe.md:72:remotectl get-property ncm-1 com.apple.mobile.lockdown.remote.untrusted <Property>
+/Users/<USER>/Desktop/LunaPod_Export/docs/homepod_lockdown_getvalue_probe.md:73:remotectl netcat ncm-device ncm-1 com.apple.mobile.lockdown.remote.untrusted
+/Users/<USER>/Desktop/LunaPod_Export/docs/homepod_lockdown_getvalue_probe.md:86:| RSD-Service | `com.apple.mobile.lockdown.remote.untrusted` (Version 1, UsesRemoteXPC false) |
+/Users/<USER>/Desktop/LunaPod_Export/docs/homepod_lockdown_getvalue_probe.md:122:| `remotectl get-property … lockdown.remote.untrusted …` | Service-Argument → Service-Session |
+/Users/<USER>/Desktop/LunaPod_Export/docs/homepod_remotectl_inventory.md:143:| `com.apple.mobile.insecure_notification_proxy.remote` | Version 1; `UsesRemoteXPC => true` |
+/Users/<USER>/Desktop/LunaPod_Export/docs/homepod_remotectl_inventory.md:144:| `com.apple.mobile.lockdown.remote.untrusted` | Version 1; `UsesRemoteXPC => false` |
+/Users/<USER>/Desktop/LunaPod_Export/docs/homepod_remotectl_inventory.md:145:| `com.apple.osanalytics.logTransfer` | `UsesRemoteXPC => true` |
+/Users/<USER>/Desktop/LunaPod_Export/docs/homepod_remotectl_inventory.md:146:| `com.apple.internal.dt.coredevice.untrusted.tunnelservice` | Version 2; `UsesRemoteXPC => true` |
+/Users/<USER>/Desktop/LunaPod_Export/docs/homepod_remotectl_inventory.md:147:| `com.apple.mobile.insecure_notification_proxy.shim.remote` | `UsesRemoteXPC => false` |
+/Users/<USER>/Desktop/LunaPod_Export/docs/homepod_remotectl_inventory.md:151:- `com.apple.osanalytics.logTransfer`
+/Users/<USER>/Desktop/LunaPod_Export/docs/homepod_remotectl_inventory.md:165:- `com.apple.osanalytics.logTransfer`
+/Users/<USER>/Desktop/LunaPod_Export/docs/homepod_remotectl_inventory.md:179:| `ncm-1` | `en12` | `com.apple.osanalytics.logTransfer` | `54059` |
+/Users/<USER>/Desktop/LunaPod_Export/docs/homepod_lockdown_domains.md:157:Keine Service-Namen oder ServiceVersion-Felder in den abgefragten Domains. `AMDeviceStartService` nicht aufgerufen.
+/Users/<USER>/Desktop/LunaPod_Export/docs/homepod_lockdown_domains.md:163:| `com.apple.mobile.lockdown.remote.untrusted` | RSD |
+/Users/<USER>/Desktop/LunaPod_Export/docs/homepod_lockdown_domains.md:164:| `com.apple.internal.dt.coredevice.untrusted.tunnelservice` | RSD |
+/Users/<USER>/Desktop/LunaPod_Export/docs/homepod_lockdown_domains.md:165:| `com.apple.mobile.insecure_notification_proxy.remote` | RSD |
+/Users/<USER>/Desktop/LunaPod_Export/docs/homepod_lockdown_domains.md:166:| `com.apple.mobile.insecure_notification_proxy.shim.remote` | RSD |
+/Users/<USER>/Desktop/LunaPod_Export/docs/homepod_lockdown_domains.md:167:| `com.apple.osanalytics.logTransfer` | RSD |
+/Users/<USER>/Desktop/LunaPod_Export/docs/homepod_lockdown_domains.md:169:Local Services: `com.apple.osanalytics.logTransfer`, `com.apple.osanalytics.logRelay`.
+/Users/<USER>/Desktop/LunaPod_Export/docs/homepod_lockdown_inventory.md:25:| Service | ServiceVersion | UsesRemoteXPC |
+/Users/<USER>/Desktop/LunaPod_Export/docs/homepod_lockdown_inventory.md:27:| `com.apple.mobile.lockdown.remote.untrusted` | `1` | `false` |
+/Users/<USER>/Desktop/LunaPod_Export/docs/homepod_lockdown_inventory.md:28:| `com.apple.internal.dt.coredevice.untrusted.tunnelservice` | `2` | `true` |
+/Users/<USER>/Desktop/LunaPod_Export/docs/homepod_lockdown_inventory.md:29:| `com.apple.mobile.insecure_notification_proxy.remote` | `1` | `true` |
+/Users/<USER>/Desktop/LunaPod_Export/docs/homepod_lockdown_inventory.md:30:| `com.apple.mobile.insecure_notification_proxy.shim.remote` | — | `false` |
+/Users/<USER>/Desktop/LunaPod_Export/docs/homepod_lockdown_inventory.md:31:| `com.apple.osanalytics.logTransfer` | — | `true` |
+/Users/<USER>/Desktop/LunaPod_Export/docs/homepod_lockdown_inventory.md:35:- `com.apple.osanalytics.logTransfer`
+/Users/<USER>/Desktop/LunaPod_Export/docs/homepod_lockdown_inventory.md:51:| `dumpstate` / `show` | Service `com.apple.internal.dt.coredevice.untrusted.tunnelservice` vorhanden (Version 2, UsesRemoteXPC true) |
+/Users/<USER>/Desktop/LunaPod_Export/docs/homepod_lockdown_inventory.md:52:| `dump-local-ports` | nur `logTransfer` Port `54059`, `logRelay` Port `54060` auf `en12` |
+/Users/<USER>/Desktop/LunaPod_Export/docs/homepod_lockdown_inventory.md:54:Weitere Tunnel-Endpunkte, Tunnel-IPs, Tunnel-Ports oder Session-<SESSION_REDACTED>: **nicht ermittelt** (keine Session zum tunnelservice geöffnet).
+/Users/<USER>/Desktop/LunaPod_Export/docs/homepod_lockdown_inventory.md:126:| `com.apple.mobile.lockdown.remote.untrusted` | `MobileDevice.framework` |

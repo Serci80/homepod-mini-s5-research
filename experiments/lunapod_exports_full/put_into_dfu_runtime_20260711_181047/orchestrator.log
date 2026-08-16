@@ -1,0 +1,56 @@
+[2026-07-11T18:10:47Z] Baue put_into_dfu_once…
+[2026-07-11T18:10:47Z] Starte beobachtenden Trace (Hintergrund)…
+[2026-07-11T18:11:10Z] Trace aktiv: /Users/<USER>/Desktop/LunaPod_Export/exports/recovery_trace_20260711_181047
+unified_log_stream	92903
+usb_poll	92905
+coredevice_poll	92908
+[2026-07-11T18:11:10Z] Preflight: Restorable-Gerät + MRE-Runtime…
+[2026-07-11T18:11:10Z] USB before: vid=0x05AC pid=0x12B0 product=HomePod
+[2026-07-11T18:11:10Z] Warte auf ausdrückliche Nutzerfreigabe.
+[2026-07-11T18:16:01Z] Preflight abschließen: Rebuild + notifications-only
+[2026-07-11T18:16:01Z] Build OK: /Users/<USER>/Desktop/LunaPod_Export/tools/put_into_dfu_once
+[2026-07-11T18:16:01Z] USB before: 
+[2026-07-11T18:16:02Z] Preflight exit code: 139
+[2026-07-11T18:16:02Z] SIGSEGV erkannt — sichere Crashlogs seit 2026-07-11T18:16:01Z
+[2026-07-11T18:16:24Z] Preflight abschließen: Rebuild + notifications-only
+[2026-07-11T18:16:24Z] Build OK: /Users/<USER>/Desktop/LunaPod_Export/tools/put_into_dfu_once
+[2026-07-11T18:16:24Z] USB before: 
+[2026-07-11T18:17:27Z] Preflight exit code: 5
+[2026-07-11T18:17:27Z] Preflight fehlgeschlagen (rc=5)
+[2026-07-11T18:21:05Z] Preflight abschließen: Rebuild + notifications-only
+[2026-07-11T18:21:05Z] Build OK: /Users/<USER>/Desktop/LunaPod_Export/tools/put_into_dfu_once
+[2026-07-11T18:21:05Z] USB before: 
+[2026-07-11T18:23:10Z] Preflight exit code: 0
+[2026-07-11T18:23:10Z] Preflight abgeschlossen — DFU-BEFEHL BEREIT, NOCH NICHT GESENDET
+[2026-07-11T18:23:10Z] HINWEIS: Kein Restorable-Callback (Gerät bereits attached; Notifications nur bei Übergang)
+[2026-07-11T18:29:21Z] Phase 2 start — OUTDIR=/Users/<USER>/Desktop/LunaPod_Export/exports/put_into_dfu_runtime_20260711_181047 UDID=<YOUR_UDID>
+[2026-07-11T18:29:21Z] Build OK
+[2026-07-11T18:29:28Z] SIGSEGV — abgebrochen
+[2026-07-11T18:30:06Z] Phase 2 start — OUTDIR=/Users/<USER>/Desktop/LunaPod_Export/exports/put_into_dfu_runtime_20260711_181047 UDID=<YOUR_UDID>
+[2026-07-11T18:30:06Z] Build OK
+[2026-07-11T18:30:12Z] SIGSEGV — abgebrochen
+[2026-07-11T18:31:46Z] Phase 2 start — OUTDIR=/Users/<USER>/Desktop/LunaPod_Export/exports/put_into_dfu_runtime_20260711_181047 UDID=<YOUR_UDID>
+[2026-07-11T18:31:46Z] Build OK
+[2026-07-11T18:31:58Z] SIGSEGV — abgebrochen
+[2026-07-11T18:32:33Z] Phase 2 start — OUTDIR=/Users/<USER>/Desktop/LunaPod_Export/exports/put_into_dfu_runtime_20260711_181047 UDID=<YOUR_UDID>
+[2026-07-11T18:32:33Z] Build OK
+[2026-07-11T18:32:58Z] API-Prozess beendet rc=1 — beobachte 120s
+[2026-07-11T18:34:58Z] Phase 2 abgeschlossen
+[2026-07-11T18:34:58Z] Trace gestoppt: /Users/<USER>/Desktop/LunaPod_Export/exports/recovery_trace_20260711_181047
+[2026-07-11T18:35:24Z] Phase 2 start — OUTDIR=/Users/<USER>/Desktop/LunaPod_Export/exports/put_into_dfu_runtime_20260711_181047 UDID=<YOUR_UDID>
+[2026-07-11T18:35:24Z] Build OK
+[2026-07-11T18:35:24Z] Gerät bereits in Recovery (0x1281) — EnterRecovery wird übersprungen
+[2026-07-11T18:41:36Z] API-Prozess beendet rc=1 — beobachte 120s
+[2026-07-11T18:43:36Z] Phase 2 abgeschlossen
+[2026-07-11T18:43:36Z] Trace gestoppt: /Users/<USER>/Desktop/LunaPod_Export/exports/recovery_trace_20260711_181047
+[2026-07-11T18:56:35Z] Phase 2 start — OUTDIR=/Users/<USER>/Desktop/LunaPod_Export/exports/put_into_dfu_runtime_20260711_181047 UDID=<YOUR_UDID>
+[2026-07-11T18:56:35Z] Build OK
+[2026-07-11T19:02:58Z] API-Prozess beendet rc=1 — beobachte 120s
+[2026-07-11T19:04:58Z] Phase 2 abgeschlossen
+[2026-07-11T19:04:58Z] Trace gestoppt: /Users/<USER>/Desktop/LunaPod_Export/exports/recovery_trace_20260711_181047
+[2026-07-11T19:25:08Z] Phase 2 start — OUTDIR=/Users/<USER>/Desktop/LunaPod_Export/exports/put_into_dfu_runtime_20260711_181047 UDID=<YOUR_UDID>
+[2026-07-11T19:25:09Z] Build OK
+[2026-07-11T19:25:09Z] Gerät bereits in Recovery (0x1281) — EnterRecovery wird übersprungen
+[2026-07-11T19:25:09Z] API-Prozess beendet rc=0 — beobachte 120s
+[2026-07-11T19:27:10Z] Phase 2 abgeschlossen
+[2026-07-11T19:27:10Z] Trace gestoppt: /Users/<USER>/Desktop/LunaPod_Export/exports/recovery_trace_20260711_181047

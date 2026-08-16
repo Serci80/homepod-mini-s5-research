@@ -1,0 +1,21 @@
+Executable=/System/Library/PrivateFrameworks/DiagnosticExtensions.framework/PlugIns/com.apple.DiagnosticExtensions.sysdiagnose.appex/Contents/MacOS/com.apple.DiagnosticExtensions.sysdiagnose
+Identifier=com.apple.DiagnosticExtensions.sysdiagnose
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=803 flags=0x0(none) hashes=14+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=d78678c0b7e9d3808db4e1c052bebf8c22005c54
+CandidateCDHashFull sha256=d78678c0b7e9d3808db4e1c052bebf8c22005c545b9655f9e5ca99c36cdb13f6
+Hash choices=sha256
+CMSDigest=d78678c0b7e9d3808db4e1c052bebf8c22005c545b9655f9e5ca99c36cdb13f6
+CMSDigestType=2
+CDHash=d78678c0b7e9d3808db4e1c052bebf8c22005c54
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 4:50:46 AM
+Info.plist entries=22
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=92

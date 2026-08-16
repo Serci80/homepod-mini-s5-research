@@ -1,0 +1,35 @@
+552:Mode Pemulihan Maco
+1033:Mode Pemulihan HomePod_
+1274:Mode Pemulihan iPhoneo
+1281:Mode Pemulihan iPodo
+1394:Mode Pemulihan iPado
+18204:Mac Recovery Modeo
+18258:lYour Mac has detected a connected Mac in DFU mode. You must restore the connected Mac before it can be used.o
+18287:eYour Mac has detected an iPhone in recovery mode. You must restore this iPhone before it can be used.o
+18482:`Your Mac has detected an iPhone in DFU mode. You must restore this iPhone before it can be used.o
+18504:aYour Mac has detected an iPod in recovery mode. You must restore this iPod before it can be used.o
+18514:aYour Mac has detected an iPad in recovery mode. You must restore this iPad before it can be used._
+18628:HomePod Recovery Mode_
+18834:iPhone Recovery Modeo
+18839:iPod Recovery Modeo
+18949:iPad Recovery Modeo
+18962:gYour Mac has detected an HomePod in recovery mode. You must restore this HomePod before it can be used._
+18977:qYour Mac has detected a connected Mac in recovery mode. You must restore the connected Mac before it can be used.[Disc Numbero
+19114:bYour Mac has detected an HomePod in DFU mode. You must restore this HomePod before it can be used.o
+19147:\Your Mac has detected an iPod in DFU mode. You must restore this iPod before it can be used.o
+19205:dYou must restore this iPod with iPod Reset Utility before it can be used. For help, click More Info._
+19235:AThis HomePod is connected, but requires additional power to play.UMusico
+19297:\Your Mac has detected an iPad in DFU mode. You must restore this iPad before it can be used.o
+28461:fYour Mac has detected a HomePod in recovery mode. You must restore this HomePod before it can be used._
+28472:aYour Mac has detected a HomePod in DFU mode. You must restore this HomePod before it can be used.o
+28480:@This HomePod is connected but requires additional power to play.o
+31554:Mac-Wiederherstellungsmoduso
+31600:Dein Mac hat ein iPhone im Wiederherstellungsmodus erkannt. Du musst dieses iPhone wiederherstellen, damit es verwendet werden kann.o
+31724:Dein Mac hat einen iPod im Wiederherstellungsmodus erkannt. Du musst diesen iPod wiederherstellen, damit er verwendet werden kann.o
+31729:Dein Mac hat ein iPad im Wiederherstellungsmodus erkannt. Du musst dieses iPad wiederherstellen, damit es verwendet werden kann._
+31775:HomePod-Wiederherstellungsmodus\keine Videoso
+31882:iPhone-Wiederherstellungsmoduso
+31884:iPod-Wiederherstellungsmoduso
+31937:iPad-WiederherstellungsmodusX%S Folgeo
+31940:Dein Mac hat einen HomePod im Wiederherstellungsmodus erkannt. Du musst diesen HomePod wiederherstellen, damit er verwendet werden kann.o
+31949:Dein Mac hat einen verbundenen Mac im Wiederherstellungsmodus erkannt. Du musst den verbundenen Mac wiederherstellen, damit er verwendet werden kann.[Disc-Nummero

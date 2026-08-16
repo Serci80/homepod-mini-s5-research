@@ -1,0 +1,21 @@
+Executable=/System/Library/Frameworks/AudioToolbox.framework/XPCServices/AUHostingServiceXPC_arrow.xpc/Contents/MacOS/AUHostingServiceXPC_arrow
+Identifier=com.apple.audio.AUHostingService.arm64e
+Format=bundle with Mach-O thin (arm64e)
+CodeDirectory v=20400 size=1376 flags=0x0(none) hashes=32+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=6734c4e4902a2d870a98dabead6c5bbfb01a9e86
+CandidateCDHashFull sha256=6734c4e4902a2d870a98dabead6c5bbfb01a9e86654b41411a393a64c33415fc
+Hash choices=sha256
+CMSDigest=6734c4e4902a2d870a98dabead6c5bbfb01a9e86654b41411a393a64c33415fc
+CMSDigestType=2
+CDHash=6734c4e4902a2d870a98dabead6c5bbfb01a9e86
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:05:38 AM
+Info.plist entries=23
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=88

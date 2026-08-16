@@ -1,0 +1,21 @@
+Executable=/usr/sbin/gssd
+Identifier=com.apple.gssd
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=1223 flags=0x0(none) hashes=28+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=ced519430b4c222bf8bd43f7b381c5c02ab6fb0a
+CandidateCDHashFull sha256=ced519430b4c222bf8bd43f7b381c5c02ab6fb0ac27ec77cb3920af2e8123c7b
+Hash choices=sha256
+CMSDigest=ced519430b4c222bf8bd43f7b381c5c02ab6fb0ac27ec77cb3920af2e8123c7b
+CMSDigestType=2
+CDHash=ced519430b4c222bf8bd43f7b381c5c02ab6fb0a
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 4:31:00 AM
+Info.plist entries=2
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=64

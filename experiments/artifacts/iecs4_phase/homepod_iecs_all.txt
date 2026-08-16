@@ -1,0 +1,9 @@
+53170:%lldus AppleUSBCController<%p>::challengeCrypto - wrote kIECSRegisterData1: %s
+53171:AppleUSBCController<%p>::challengeCrypto - wrote kIECSRegisterData1: %s
+53176:%lldus AppleUSBCController<%p>::challengeCrypto - wrote kIECSRegisterCommand: %s
+53177:AppleUSBCController<%p>::challengeCrypto - wrote kIECSRegisterCommand: %s
+53178:%lldus AppleUSBCController<%p>::challengeCrypto - read kIECSRegisterCommand: %s
+53179:AppleUSBCController<%p>::challengeCrypto - read kIECSRegisterCommand: %s
+53264:%lldus !!!!! AppleUSBCController<%p>::hpmIECSCommand - had to retry as status = 0x%X (remaing retries: %u)
+53265:!!!!! AppleUSBCController<%p>::hpmIECSCommand - had to retry as status = 0x%X (remaing retries: %u)
+75611:IECS Protocol

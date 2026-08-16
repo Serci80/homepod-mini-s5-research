@@ -1,0 +1,315 @@
+{
+  "test": "TEST-003",
+  "method": "dns-sd -B/-L/-Z/-G read-only",
+  "window": "START_UTC=2026-07-12T14:26:59Z\nSTART_LOCAL=2026-07-12 16:26:59 +0200\nEND_UTC=2026-07-12T14:27:55Z\nEND_LOCAL=2026-07-12 16:27:55 +0200\n",
+  "interface_index_11": "en0 (Wi-Fi)",
+  "services": {
+    "MacBook Air von <USER>": {
+      "hostname_target": "MacBook-Air-von-<USER>-2.local.",
+      "port": 49585,
+      "interface_index": 11,
+      "txt_order": [
+        "rpBA",
+        "rpAD",
+        "rpFl",
+        "rpHN",
+        "rpMac",
+        "rpVr"
+      ],
+      "txt": {
+        "rpBA": "<MAC_REDACTED>",
+        "rpAD": "293430c9d490",
+        "rpFl": "0x20040",
+        "rpHN": "8648300679a5",
+        "rpMac": "0",
+        "rpVr": "715.2"
+      },
+      "txt_raw": "rpBA=<MAC_REDACTED> rpAD=293430c9d490 rpFl=0x20040 rpHN=8648300679a5 rpMac=0 rpVr=715.2",
+      "txt_size_bytes_raw": 90,
+      "txt_per_key_size": {
+        "rpBA": 22,
+        "rpAD": 17,
+        "rpFl": 12,
+        "rpHN": 17,
+        "rpMac": 7,
+        "rpVr": 10
+      },
+      "txt_sum_keyvalue_bytes": 85,
+      "source": "L_pass1_MacBook.txt"
+    },
+    "<DEVICE_NAME>": {
+      "hostname_target": "<DEVICE_NAME>.local.",
+      "port": 49156,
+      "interface_index": 11,
+      "txt_order": [
+        "rpMac",
+        "rpHN",
+        "rpFl",
+        "rpHA",
+        "rpMd",
+        "rpVr",
+        "rpAD",
+        "rpHI",
+        "rpBA",
+        "rpMRtID"
+      ],
+      "txt": {
+        "rpMac": "2",
+        "rpHN": "5455473364e8",
+        "rpFl": "0x36782",
+        "rpHA": "589f9b97a416",
+        "rpMd": "AppleTV14,1",
+        "rpVr": "715.2",
+        "rpAD": "f33c6c37bda7",
+        "rpHI": "9fb3dcdde591",
+        "rpBA": "<MAC_REDACTED>",
+        "rpMRtID": "<UUID_REDACTED>"
+      },
+      "txt_raw": "rpMac=2 rpHN=5455473364e8 rpFl=0x36782 rpHA=589f9b97a416 rpMd=AppleTV14,1 rpVr=715.2 rpAD=f33c6c37bda7 rpHI=9fb3dcdde591 rpBA=<MAC_REDACTED> rpMRtID=<UUID_REDACTED>",
+      "txt_size_bytes_raw": 188,
+      "txt_per_key_size": {
+        "rpMac": 7,
+        "rpHN": 17,
+        "rpFl": 12,
+        "rpHA": 17,
+        "rpMd": 16,
+        "rpVr": 10,
+        "rpAD": 17,
+        "rpHI": 17,
+        "rpBA": 22,
+        "rpMRtID": 44
+      },
+      "txt_sum_keyvalue_bytes": 179,
+      "source": "L_pass1_<DEVICE_NAME>.txt"
+    },
+    "<DEVICE_NAME>": {
+      "hostname_target": "<DEVICE_NAME>-2.local.",
+      "port": 49153,
+      "interface_index": 11,
+      "txt_order": [
+        "rpMac",
+        "rpHN",
+        "rpFl",
+        "rpHA",
+        "rpMd",
+        "rpVr",
+        "rpAD",
+        "rpHI",
+        "rpBA"
+      ],
+      "txt": {
+        "rpMac": "2",
+        "rpHN": "46fd14d221e1",
+        "rpFl": "0x62792",
+        "rpHA": "5d6d6b7ced41",
+        "rpMd": "AudioAccessory5,1",
+        "rpVr": "715.2",
+        "rpAD": "d5999d40d219",
+        "rpHI": "bf9740af4829",
+        "rpBA": "<MAC_REDACTED>"
+      },
+      "txt_raw": "rpMac=2 rpHN=46fd14d221e1 rpFl=0x62792 rpHA=5d6d6b7ced41 rpMd=AudioAccessory5,1 rpVr=715.2 rpAD=d5999d40d219 rpHI=bf9740af4829 rpBA=<MAC_REDACTED>",
+      "txt_size_bytes_raw": 149,
+      "txt_per_key_size": {
+        "rpMac": 7,
+        "rpHN": 17,
+        "rpFl": 12,
+        "rpHA": 17,
+        "rpMd": 22,
+        "rpVr": 10,
+        "rpAD": 17,
+        "rpHI": 17,
+        "rpBA": 22
+      },
+      "txt_sum_keyvalue_bytes": 141,
+      "source": "L_pass1_<DEVICE_NAME>_2.txt"
+    },
+    "Samuel": {
+      "hostname_target": "Samuel.local.",
+      "port": 49153,
+      "interface_index": 11,
+      "txt_order": [
+        "rpMac",
+        "rpHN",
+        "rpFl",
+        "rpMd",
+        "rpVr",
+        "rpMRtID",
+        "rpAD",
+        "rpBA"
+      ],
+      "txt": {
+        "rpMac": "2",
+        "rpHN": "5ed9cdcfa739",
+        "rpFl": "0x36782",
+        "rpMd": "AppleTV14,1",
+        "rpVr": "715.2",
+        "rpMRtID": "<UUID_REDACTED>",
+        "rpAD": "4db5f81ef8f8",
+        "rpBA": "<MAC_REDACTED>"
+      },
+      "txt_raw": "rpMac=2 rpHN=5ed9cdcfa739 rpFl=0x36782 rpMd=AppleTV14,1 rpVr=715.2 rpMRtID=<UUID_REDACTED> rpAD=4db5f81ef8f8 rpBA=<MAC_REDACTED>",
+      "txt_size_bytes_raw": 152,
+      "txt_per_key_size": {
+        "rpMac": 7,
+        "rpHN": 17,
+        "rpFl": 12,
+        "rpMd": 16,
+        "rpVr": 10,
+        "rpMRtID": 44,
+        "rpAD": 17,
+        "rpBA": 22
+      },
+      "txt_sum_keyvalue_bytes": 145,
+      "source": "L_pass1_Samuel.txt"
+    }
+  },
+  "browse_interfaces": {
+    "MacBook Air von <USER>": [
+      1,
+      11
+    ],
+    "<DEVICE_NAME>": [
+      11
+    ],
+    "<DEVICE_NAME>": [
+      11
+    ],
+    "Samuel": [
+      11
+    ]
+  },
+  "ips": {
+    "<DEVICE_NAME>": {
+      "ip": "<PRIVATE_IP>",
+      "a_ttl": 4500,
+      "a_hostname": "<REDACTED_HOST_OR_NETWORK>"
+    },
+    "<DEVICE_NAME>": {
+      "ip": "<PRIVATE_IP>",
+      "a_ttl": 4500,
+      "a_hostname": "<REDACTED_HOST_OR_NETWORK>"
+    },
+    "Samuel": {
+      "ip": "<PRIVATE_IP>",
+      "a_ttl": 4500,
+      "a_hostname": "<REDACTED_HOST_OR_NETWORK>"
+    }
+  },
+  "intra_test": {
+    "companion_pass1_eq_pass2": true,
+    "airplay_pass1_eq_pass2": true,
+    "companion_pass1": {
+      "rpMac": "2",
+      "rpHN": "46fd14d221e1",
+      "rpFl": "0x62792",
+      "rpHA": "5d6d6b7ced41",
+      "rpMd": "AudioAccessory5,1",
+      "rpVr": "715.2",
+      "rpAD": "d5999d40d219",
+      "rpHI": "bf9740af4829",
+      "rpBA": "<MAC_REDACTED>"
+    },
+    "companion_pass2": {
+      "rpMac": "2",
+      "rpHN": "46fd14d221e1",
+      "rpFl": "0x62792",
+      "rpHA": "5d6d6b7ced41",
+      "rpMd": "AudioAccessory5,1",
+      "rpVr": "715.2",
+      "rpAD": "d5999d40d219",
+      "rpHI": "bf9740af4829",
+      "rpBA": "<MAC_REDACTED>"
+    },
+    "airplay_gid_btaddr_pass1": {
+      "gid": "<UUID_REDACTED>+<UUID_REDACTED>",
+      "btaddr": "<MAC_REDACTED>"
+    },
+    "airplay_gid_btaddr_pass2": {
+      "gid": "<UUID_REDACTED>+<UUID_REDACTED>",
+      "btaddr": "<MAC_REDACTED>"
+    }
+  },
+  "vs_TEST001_companion": {
+    "new_keys": [],
+    "vanished_keys": [],
+    "changed": {
+      "rpAD": {
+        "TEST-001": "b32dbc95174b",
+        "TEST-003": "d5999d40d219"
+      },
+      "rpBA": {
+        "TEST-001": "<MAC_REDACTED>",
+        "TEST-003": "<MAC_REDACTED>"
+      },
+      "rpHA": {
+        "TEST-001": "7aee3281d43d",
+        "TEST-003": "5d6d6b7ced41"
+      },
+      "rpHI": {
+        "TEST-001": "15bc28f4b3de",
+        "TEST-003": "bf9740af4829"
+      },
+      "rpHN": {
+        "TEST-001": "2afd0511998d",
+        "TEST-003": "46fd14d221e1"
+      }
+    },
+    "unchanged": [
+      "rpFl",
+      "rpMac",
+      "rpMd",
+      "rpVr"
+    ]
+  },
+  "vs_145408_companion": {
+    "new_keys": [],
+    "vanished_keys": [],
+    "changed": {
+      "rpAD": {
+        "14:58": "97c4c8c9c35c",
+        "TEST-003": "d5999d40d219"
+      },
+      "rpBA": {
+        "14:58": "<MAC_REDACTED>",
+        "TEST-003": "<MAC_REDACTED>"
+      },
+      "rpHA": {
+        "14:58": "4cf2d277a0da",
+        "TEST-003": "5d6d6b7ced41"
+      },
+      "rpHI": {
+        "14:58": "e3eb3d896e69",
+        "TEST-003": "bf9740af4829"
+      },
+      "rpHN": {
+        "14:58": "60df2ed8a7b3",
+        "TEST-003": "46fd14d221e1"
+      }
+    },
+    "unchanged": [
+      "rpFl",
+      "rpMac",
+      "rpMd",
+      "rpVr"
+    ]
+  },
+  "vs_TEST001_airplay_ids": {
+    "new_keys": [],
+    "vanished_keys": [
+      "Name"
+    ],
+    "changed": {
+      "btaddr": {
+        "TEST-001": "<MAC_REDACTED>",
+        "TEST-003": "<MAC_REDACTED>"
+      }
+    },
+    "unchanged": [
+      "gid"
+    ]
+  },
+  "reboot_test": "not_executed",
+  "txt_ttl_srv": "not_reported_by_dns-sd_-L_or_-Z",
+  "a_ttl_DEVICE_NAME_2": 4500
+}

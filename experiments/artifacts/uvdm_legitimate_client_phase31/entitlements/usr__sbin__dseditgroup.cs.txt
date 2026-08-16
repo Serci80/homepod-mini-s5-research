@@ -1,0 +1,21 @@
+Executable=/usr/sbin/dseditgroup
+Identifier=com.apple.dseditgroup
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=622 flags=0x0(none) hashes=14+2 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=0b80cf9e97dc5d0da4427d15d87cd7f0c3747656
+CandidateCDHashFull sha256=0b80cf9e97dc5d0da4427d15d87cd7f0c37476567c0bdecc0b40815f89c10170
+Hash choices=sha256
+CMSDigest=0b80cf9e97dc5d0da4427d15d87cd7f0c37476567c0bdecc0b40815f89c10170
+CMSDigestType=2
+CDHash=0b80cf9e97dc5d0da4427d15d87cd7f0c3747656
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:06:28 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=72

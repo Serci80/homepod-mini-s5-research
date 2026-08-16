@@ -1,0 +1,22 @@
+Executable=/System/Applications/Utilities/Boot Camp Assistant.app/Contents/XPCServices/bootcampassistantinstalld.xpc/Contents/MacOS/bootcampassistantinstalld
+Identifier=com.apple.bootcampassistant.installd
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20500 size=933 flags=0x10000(runtime) hashes=18+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=2dff59b463a47e803c2fd9a038f0128dc32f9e41
+CandidateCDHashFull sha256=2dff59b463a47e803c2fd9a038f0128dc32f9e416025d5d0e5f5488382ae6cba
+Hash choices=sha256
+CMSDigest=2dff59b463a47e803c2fd9a038f0128dc32f9e416025d5d0e5f5488382ae6cba
+CMSDigestType=2
+CDHash=2dff59b463a47e803c2fd9a038f0128dc32f9e41
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:43:16 AM
+Info.plist entries=22
+TeamIdentifier=not set
+Runtime Version=26.2.0
+Sealed Resources version=2 rules=13 files=1
+Internal requirements count=1 size=84

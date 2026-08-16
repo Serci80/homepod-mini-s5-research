@@ -1,0 +1,21 @@
+Executable=/Applications/Raspberry Pi Imager.app/Contents/PlugIns/quick/libqtquickscene3dplugin.dylib
+Identifier=libqtquickscene3dplugin
+Format=Mach-O universal (x86_64 arm64)
+CodeDirectory v=20500 size=739 flags=0x10000(runtime) hashes=17+2 location=embedded
+Hash type=sha256 size=32
+CandidateCDHash sha256=29bcb5492f0becca9b23df68acaf2498a7bf4aed
+CandidateCDHashFull sha256=29bcb5492f0becca9b23df68acaf2498a7bf4aed29a7f22432560e8c89b5951c
+Hash choices=sha256
+CMSDigest=29bcb5492f0becca9b23df68acaf2498a7bf4aed29a7f22432560e8c89b5951c
+CMSDigestType=2
+CDHash=29bcb5492f0becca9b23df68acaf2498a7bf4aed
+Signature size=8999
+Authority=Developer ID Application: Raspberry Pi Trading Ltd (8RDZTRXE62)
+Authority=Developer ID Certification Authority
+Authority=Apple Root CA
+Timestamp=21 Jul 2025 at 12:02:48 PM
+Info.plist=not bound
+TeamIdentifier=8RDZTRXE62
+Runtime Version=14.4.0
+Sealed Resources=none
+Internal requirements count=1 size=184

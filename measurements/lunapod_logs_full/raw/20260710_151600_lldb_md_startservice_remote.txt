@@ -1,0 +1,70 @@
+(lldb) target create "/System/Library/PrivateFrameworks/MobileDevice.framework/Versions/A/MobileDevice"
+Current executable set to '/System/Library/PrivateFrameworks/MobileDevice.framework/Versions/A/MobileDevice' (arm64e).
+(lldb) disassemble -a 0x119678 -c 60
+MobileDevice`AMDeviceSecureStartService:
+MobileDevice[0x1190f4] <+0>:   pacibsp 
+MobileDevice[0x1190f8] <+4>:   sub    sp, sp, #0x1d0
+MobileDevice[0x1190fc] <+8>:   stp    x28, x27, [sp, #0x170]
+MobileDevice[0x119100] <+12>:  stp    x26, x25, [sp, #0x180]
+MobileDevice[0x119104] <+16>:  stp    x24, x23, [sp, #0x190]
+MobileDevice[0x119108] <+20>:  stp    x22, x21, [sp, #0x1a0]
+MobileDevice[0x11910c] <+24>:  stp    x20, x19, [sp, #0x1b0]
+MobileDevice[0x119110] <+28>:  stp    x29, x30, [sp, #0x1c0]
+MobileDevice[0x119114] <+32>:  add    x29, sp, #0x1c0
+MobileDevice[0x119118] <+36>:  adrp   x8, 799
+MobileDevice[0x11911c] <+40>:  ldr    x8, [x8, #0x240]
+MobileDevice[0x119120] <+44>:  ldr    x8, [x8]
+MobileDevice[0x119124] <+48>:  stur   x8, [x29, #-0x68]
+MobileDevice[0x119128] <+52>:  str    xzr, [sp, #0x150]
+MobileDevice[0x11912c] <+56>:  add    x8, sp, #0x90
+MobileDevice[0x119130] <+60>:  movi.2d v0, #0000000000000000
+MobileDevice[0x119134] <+64>:  stp    q0, q0, [x8, #0xa0]
+MobileDevice[0x119138] <+68>:  mov    w28, #0x13                ; =19 
+MobileDevice[0x11913c] <+72>:  movk   w28, #0xe800, lsl #16
+MobileDevice[0x119140] <+76>:  stp    q0, q0, [x8, #0x80]
+MobileDevice[0x119144] <+80>:  stp    q0, q0, [x8, #0x60]
+MobileDevice[0x119148] <+84>:  stp    q0, q0, [x8, #0x40]
+MobileDevice[0x11914c] <+88>:  stp    q0, q0, [sp, #0xb0]
+MobileDevice[0x119150] <+92>:  stp    q0, q0, [sp, #0x90]
+MobileDevice[0x119154] <+96>:  str    xzr, [sp, #0x48]
+MobileDevice[0x119158] <+100>: cbz    x0, 0x1191e8              ; <+244>
+MobileDevice[0x11915c] <+104>: mov    x21, x1
+MobileDevice[0x119160] <+108>: cbz    x1, 0x1191e8              ; <+244>
+MobileDevice[0x119164] <+112>: mov    x20, x3
+MobileDevice[0x119168] <+116>: cbz    x3, 0x1191e8              ; <+244>
+MobileDevice[0x11916c] <+120>: mov    x23, x2
+MobileDevice[0x119170] <+124>: mov    x19, x0
+MobileDevice[0x119174] <+128>: add    x1, sp, #0x90
+MobileDevice[0x119178] <+132>: mov    x0, x21
+MobileDevice[0x11917c] <+136>: mov    w2, #0xc8                 ; =200 
+MobileDevice[0x119180] <+140>: mov    w3, #0x100                ; =256 
+MobileDevice[0x119184] <+144>: movk   w3, #0x800, lsl #16
+MobileDevice[0x119188] <+148>: bl     0x294fa0                  ; symbol stub for: CFStringGetCString
+MobileDevice[0x11918c] <+152>: ldr    w0, [x19, #0x10]
+MobileDevice[0x119190] <+156>: add    x1, sp, #0x90
+MobileDevice[0x119194] <+160>: nop    
+MobileDevice[0x119198] <+164>: ldrb   w8, [x19, #0x94]
+MobileDevice[0x11919c] <+168>: cmp    w8, #0x1
+MobileDevice[0x1191a0] <+172>: b.ne   0x11a02c                  ; <+3896>
+MobileDevice[0x1191a4] <+176>: mov    x0, x19
+MobileDevice[0x1191a8] <+180>: bl     0x113b14                  ; AMDeviceIsWiFiPairableRef
+MobileDevice[0x1191ac] <+184>: cbz    w0, 0x119220              ; <+300>
+MobileDevice[0x1191b0] <+188>: adrp   x8, 899
+MobileDevice[0x1191b4] <+192>: ldr    x8, [x8, #0x998]
+MobileDevice[0x1191b8] <+196>: cmn    x8, #0x1
+MobileDevice[0x1191bc] <+200>: b.ne   0x11a034                  ; <+3904>
+MobileDevice[0x1191c0] <+204>: adrp   x8, 899
+MobileDevice[0x1191c4] <+208>: ldr    x1, [x8, #0x990]
+MobileDevice[0x1191c8] <+212>: adrp   x0, -281
+MobileDevice[0x1191cc] <+216>: add    x0, x0, #0x0
+MobileDevice[0x1191d0] <+220>: adrp   x3, 700
+MobileDevice[0x1191d4] <+224>: add    x3, x3, #0xfd6            ; "Starting services on wifi pairable refs is not supported."
+MobileDevice[0x1191d8] <+228>: mov    w2, #0x10                 ; =16 
+MobileDevice[0x1191dc] <+232>: bl     0x2964c0                  ; symbol stub for: _os_log_internal
+MobileDevice[0x1191e0] <+236>: sub    w22, w28, #0x4
+(lldb) image lookup -r -n MDRemoteServiceStart
+2 matches found in /System/Library/PrivateFrameworks/MobileDevice.framework/Versions/A/MobileDevice:
+        Address: MobileDevice[0x00000000001253ec] (MobileDevice.__TEXT.__text + 1194732)
+        Summary: MobileDevice`__MDRemoteServiceStartService_block_invoke_2
+        Address: MobileDevice[0x0000000000125430] (MobileDevice.__TEXT.__text + 1194800)
+        Summary: MobileDevice`__MDRemoteServiceStartService_block_invoke

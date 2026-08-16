@@ -1,0 +1,7 @@
+[2026-07-15T20:18:54Z] stream --style compact --predicate subsystem CONTAINS "AirPlay" OR process == "sharingd" OR process CONTAINS "remoted" OR process CONTAINS "usbmux" OR composedMessage CONTAINS "HomePod" OR composedMessage CONTAINS "AirTunes" OR composedMessage CONTAINS "7000"
+[2026-07-15T20:18:54Z] 01 Mac-USB baseline
+[2026-07-15T20:19:15Z] WAIT READY → /Users/<USER>/Desktop/HomePod_Recovery_Research/evidence/runs/CUE_DC_UNPLUGGED.txt
+[2026-07-15T20:21:43Z] GOT /Users/<USER>/Desktop/HomePod_Recovery_Research/evidence/runs/CUE_DC_UNPLUGGED.txt
+[2026-07-15T20:24:15Z] WAIT READY → /Users/<USER>/Desktop/HomePod_Recovery_Research/evidence/runs/CUE_DC_REPLUGGED.txt
+[2026-07-15T20:24:18Z] GOT /Users/<USER>/Desktop/HomePod_Recovery_Research/evidence/runs/CUE_DC_REPLUGGED.txt
+[2026-07-15T20:27:52Z] DONE /Users/<USER>/Desktop/HomePod_Recovery_Research/evidence/runs/20260715_221854_decision_chain_unplug_diff

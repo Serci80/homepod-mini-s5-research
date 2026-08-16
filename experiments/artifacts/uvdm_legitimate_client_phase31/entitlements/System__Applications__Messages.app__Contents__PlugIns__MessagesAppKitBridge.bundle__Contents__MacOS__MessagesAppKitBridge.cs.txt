@@ -1,0 +1,21 @@
+Executable=/System/Applications/Messages.app/Contents/PlugIns/MessagesAppKitBridge.bundle/Contents/MacOS/MessagesAppKitBridge
+Identifier=com.apple.MessagesAppKitBridge
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=2647 flags=0x2000(library-validation) hashes=76+3 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=325cd4f13317933d0acb322520beb9e32d47134d
+CandidateCDHashFull sha256=325cd4f13317933d0acb322520beb9e32d47134dca0a569cdca571dd80ad81f7
+Hash choices=sha256
+CMSDigest=325cd4f13317933d0acb322520beb9e32d47134dca0a569cdca571dd80ad81f7
+CMSDigestType=2
+CDHash=325cd4f13317933d0acb322520beb9e32d47134d
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=11 Nov 2025 at 10:13:18 AM
+Info.plist entries=21
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=80

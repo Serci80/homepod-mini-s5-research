@@ -1,0 +1,23 @@
+Executable=/usr/sbin/kextcache
+Identifier=com.apple.kextcache
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=4108 flags=0x0(none) hashes=118+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha1=32eae4bb093720ed508cdaa1e9632c9e3bc8f2c9
+CandidateCDHashFull sha1=32eae4bb093720ed508cdaa1e9632c9e3bc8f2c9
+CandidateCDHash sha256=8a7339b7802451dc606afcdd49e9de94f8844f3b
+CandidateCDHashFull sha256=8a7339b7802451dc606afcdd49e9de94f8844f3bf646f0b9443666ed974f29f3
+Hash choices=sha1,sha256
+CMSDigest=1f337bfb409fca3bfdb7924cbc0007c0e2f834b562d42922d01c6a751cacd799
+CMSDigestType=2
+CDHash=8a7339b7802451dc606afcdd49e9de94f8844f3b
+Signature size=4523
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=19 Nov 2025 at 6:22:23 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=68

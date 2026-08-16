@@ -1,0 +1,21 @@
+Executable=/usr/libexec/backgroundassets.user
+Identifier=com.apple.backgroundassets.user
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=5400 flags=0x2000(library-validation) hashes=158+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=d04e3cb3976897a655e23dc0b78b1def516474fa
+CandidateCDHashFull sha256=d04e3cb3976897a655e23dc0b78b1def516474fac1aac662cae3afae07d84d41
+Hash choices=sha256
+CMSDigest=d04e3cb3976897a655e23dc0b78b1def516474fac1aac662cae3afae07d84d41
+CMSDigestType=2
+CDHash=d04e3cb3976897a655e23dc0b78b1def516474fa
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:37:08 AM
+Info.plist entries=17
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=80

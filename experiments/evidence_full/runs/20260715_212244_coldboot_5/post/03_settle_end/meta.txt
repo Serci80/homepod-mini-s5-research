@@ -1,0 +1,3 @@
+utc=2026-07-15T19:27:25Z
+label=03_settle_end
+udid=<YOUR_UDID>

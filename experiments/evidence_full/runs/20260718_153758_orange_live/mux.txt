@@ -1,0 +1,13 @@
+=== mux ===
+[
+    {
+        "BuildVersion": "23L471",
+        "ConnectionType": "USB",
+        "DeviceClass": "AudioAccessory",
+        "DeviceName": "<DEVICE_NAME>",
+        "Identifier": "<YOUR_UDID>",
+        "ProductType": "AudioAccessory5,1",
+        "ProductVersion": "26.5",
+        "UniqueDeviceID": "<YOUR_UDID>"
+    }
+]

@@ -1,0 +1,14 @@
+ConnectedOverUSB
+void _StopServers(AirPlayReceiverServerRef)
+-[APAdvertiserBTLEManager startMonitoringForNetworkChanges]
+[%{ptr}] Starting monitoring for network changes
+-[APAdvertiserBTLEManager startMonitoringForNetworkChanges]_block_invoke
+-[APAdvertiserBTLEManager startMonitoringForNetworkChanges]_block_invoke_2
+[%{ptr}] Stopped monitoring network changes
+-[APAdvertiserBTLEManager startMonitoringForNetworkChanges]_block_invoke_3
+[%{ptr}] Started monitoring network changes%?{end} with controlFlags:%#{flags}
+stopMonitoringForNetworkChanges
+observeValueForKeyPath:ofObject:change:context:
+startMonitoringForNetworkChanges
+v32@0:8^{AirPlayReceiverSessionPrivate={__CFRuntimeBase=QAQ}@^{AirPlayReceiverServerPrivate}^{OpaqueAPReceiverRequestProcessor}^{APReceiverSessionManagerOpaque}^v{?=^v^v^?^?^?^?^?^?}[32c][17c]^{OpaqueAPReceiverStatsCollector}@I(?={sockaddr=CC[14c]}{sockaddr_in=CCS{in_addr=I}[8c]}{sockaddr_in6=CCSI{in6_addr=(?=[16C][8S][4I])}I})(?={sockaddr=CC[14c]}{sockaddr_in=CCS{in_addr=I}[8c]}{sockaddr_in6=CCSI{in6_addr=(?=[16C][8S][4I])}I})[16C]iQ[6C]^{__CFString}^{__CFString}^{__CFString}^{__CFString}^{__CFString}QIQQ{?=^{_CCCryptor}[16C]}^{?}[16C][16C]C^vCC^{OpaqueAPSNetworkClock}CCC^{HTTPClientPrivate}Iiii^{APPairingServicesPrivate}iIIQQQIQiiC^{__CFDictionary}^{APReceiverAudioSessionPrivate}I^{OpaqueFigValeria}^{OpaqueAPReceiverUIController}I^{OpaqueAPReceiverScreenSession}dCCII^{OpaqueFigPWDKeyExchangeReceiver}C@C^{__CFString}CCCCCQ^{__CFDictionary}^{__CFArray}fCICd^{__CFDictionary}^{__CFSet}CCC^{__CFData}^{APMulticastProbeReceiverPrivate}}16i24i28
+^{AirPlayReceiverSessionPrivate={__CFRuntimeBase=QAQ}@^{AirPlayReceiverServerPrivate}^{OpaqueAPReceiverRequestProcessor}^{APReceiverSessionManagerOpaque}^v{?=^v^v^?^?^?^?^?^?}[32c][17c]^{OpaqueAPReceiverStatsCollector}@I(?={sockaddr=CC[14c]}{sockaddr_in=CCS{in_addr=I}[8c]}{sockaddr_in6=CCSI{in6_addr=(?=[16C][8S][4I])}I})(?={sockaddr=CC[14c]}{sockaddr_in=CCS{in_addr=I}[8c]}{sockaddr_in6=CCSI{in6_addr=(?=[16C][8S][4I])}I})[16C]iQ[6C]^{__CFString}^{__CFString}^{__CFString}^{__CFString}^{__CFString}QIQQ{?=^{_CCCryptor}[16C]}^{?}[16C][16C]C^vCC^{OpaqueAPSNetworkClock}CCC^{HTTPClientPrivate}Iiii^{APPairingServicesPrivate}iIIQQQIQiiC^{__CFDictionary}^{APReceiverAudioSessionPrivate}I^{OpaqueFigValeria}^{OpaqueAPReceiverUIController}I^{OpaqueAPReceiverScreenSession}dCCII^{OpaqueFigPWDKeyExchangeReceiver}C@C^{__CFString}CCCCCQ^{__CFDictionary}^{__CFArray}fCICd^{__CFDictionary}^{__CFSet}CCC^{__CFData}^{APMulticastProbeReceiverPrivate}}

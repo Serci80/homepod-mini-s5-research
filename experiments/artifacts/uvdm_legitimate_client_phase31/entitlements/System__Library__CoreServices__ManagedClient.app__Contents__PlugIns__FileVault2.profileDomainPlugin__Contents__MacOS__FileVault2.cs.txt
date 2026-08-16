@@ -1,0 +1,21 @@
+Executable=/System/Library/CoreServices/ManagedClient.app/Contents/PlugIns/FileVault2.profileDomainPlugin/Contents/MacOS/FileVault2
+Identifier=com.apple.managedclient.profileplugin.filevault2
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=969 flags=0x0(none) hashes=23+3 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=fc06ae0060b6e0f5a563300e94d273e7c3bd42e2
+CandidateCDHashFull sha256=fc06ae0060b6e0f5a563300e94d273e7c3bd42e2296cc8f98d9cd062c8806bda
+Hash choices=sha256
+CMSDigest=fc06ae0060b6e0f5a563300e94d273e7c3bd42e2296cc8f98d9cd062c8806bda
+CMSDigestType=2
+CDHash=fc06ae0060b6e0f5a563300e94d273e7c3bd42e2
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 7:53:28 AM
+Info.plist entries=20
+TeamIdentifier=not set
+Sealed Resources version=2 rules=3 files=0
+Internal requirements count=1 size=96

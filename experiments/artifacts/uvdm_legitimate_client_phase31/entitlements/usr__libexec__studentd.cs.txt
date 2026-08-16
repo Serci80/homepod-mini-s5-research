@@ -1,0 +1,21 @@
+Executable=/usr/libexec/studentd
+Identifier=com.apple.studentd
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=9483 flags=0x0(none) hashes=286+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=82fffefc0c0c8ff0c253a316fb1f37972b2d1e37
+CandidateCDHashFull sha256=82fffefc0c0c8ff0c253a316fb1f37972b2d1e37d612f44bc7d3d9555b735fb6
+Hash choices=sha256
+CMSDigest=82fffefc0c0c8ff0c253a316fb1f37972b2d1e37d612f44bc7d3d9555b735fb6
+CMSDigestType=2
+CDHash=82fffefc0c0c8ff0c253a316fb1f37972b2d1e37
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 8:09:17 AM
+Info.plist entries=16
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=68

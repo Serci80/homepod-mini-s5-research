@@ -1,0 +1,21 @@
+Executable=/System/Library/PrivateFrameworks/PhotoLibraryServices.framework/PlugIns/PhotosDiagnostics.appex/Contents/MacOS/PhotosDiagnostics
+Identifier=com.apple.PhotoLibraryServices.PhotosDiagnostics
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=777 flags=0x0(none) hashes=13+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=69023b09e577887beabd06a36aad478e7420277a
+CandidateCDHashFull sha256=69023b09e577887beabd06a36aad478e7420277a7d8bdd86a6a9c2da5bd1713f
+Hash choices=sha256
+CMSDigest=69023b09e577887beabd06a36aad478e7420277a7d8bdd86a6a9c2da5bd1713f
+CMSDigestType=2
+CDHash=69023b09e577887beabd06a36aad478e7420277a
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=11 Nov 2025 at 8:47:13 AM
+Info.plist entries=21
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=96

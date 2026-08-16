@@ -1,0 +1,21 @@
+Executable=/System/Library/CoreServices/UAUPlugins/FileStatsUAUPlugin.bundle/Contents/MacOS/FileStatsUAUPlugin
+Identifier=com.apple.FileStatsUAUPlugin
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=629 flags=0x0(none) hashes=13+3 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=b255e5a0e8ceca4090b2267abee0892084ec7f9c
+CandidateCDHashFull sha256=b255e5a0e8ceca4090b2267abee0892084ec7f9cb21094143c7ae2849f5b3d26
+Hash choices=sha256
+CMSDigest=b255e5a0e8ceca4090b2267abee0892084ec7f9cb21094143c7ae2849f5b3d26
+CMSDigestType=2
+CDHash=b255e5a0e8ceca4090b2267abee0892084ec7f9c
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:21:15 AM
+Info.plist entries=22
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=76

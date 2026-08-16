@@ -1,0 +1,8 @@
+phase=2_complete
+put_into_dfu_sent=no
+put_into_dfu_rc=na
+mre_dlsym=na
+usb_class_before_putintodfu=na
+usb_class_after_observe=class=no_device
+verdict=aborted_before_putintodfu
+note=rc_zero_alone_is_not_dfu_proof

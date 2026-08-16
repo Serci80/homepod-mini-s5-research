@@ -1,0 +1,21 @@
+Executable=/System/Library/PrivateFrameworks/SPOwner.framework/PlugIns/SearchPartyDiagnosticExtension.appex/Contents/MacOS/SearchPartyDiagnosticExtension
+Identifier=com.apple.icloud.SPOwner.SearchPartyDiagnosticExtension
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=944 flags=0x0(none) hashes=18+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=8ba5144abe3e4d0f1534b81bd9f727566f853048
+CandidateCDHashFull sha256=8ba5144abe3e4d0f1534b81bd9f727566f853048d5c8077a16aafa7cd262fddf
+Hash choices=sha256
+CMSDigest=8ba5144abe3e4d0f1534b81bd9f727566f853048d5c8077a16aafa7cd262fddf
+CMSDigestType=2
+CDHash=8ba5144abe3e4d0f1534b81bd9f727566f853048
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 7:36:56 AM
+Info.plist entries=21
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=104

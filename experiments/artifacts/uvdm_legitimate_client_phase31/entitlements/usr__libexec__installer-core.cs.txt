@@ -1,0 +1,21 @@
+Executable=/usr/libexec/installer-core
+Identifier=com.apple.installer-core
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=753 flags=0x0(none) hashes=13+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=c7cc7074cdb59e8b76d2513584eacac9b1aa1ae2
+CandidateCDHashFull sha256=c7cc7074cdb59e8b76d2513584eacac9b1aa1ae2b6fc2553ac7dbfafcb7db8fa
+Hash choices=sha256
+CMSDigest=c7cc7074cdb59e8b76d2513584eacac9b1aa1ae2b6fc2553ac7dbfafcb7db8fa
+CMSDigestType=2
+CDHash=c7cc7074cdb59e8b76d2513584eacac9b1aa1ae2
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:38:37 AM
+Info.plist entries=1
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=72

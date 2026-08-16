@@ -1,0 +1,56 @@
+1577:B16@?0^{task={lck_mtx_s=b24b8I(lck_mtx_state={?=b28b1b1b1b1SS}IQ)}{os_refcnt=AI}BBBBIIQ^{_vm_map}{queue_entry=^{queue_entry}^{queue_entry}}^{task_watchports}^v{queue_entry=^{queue_entry}^{queue_entry}}^{restartable_ranges}^{processor_set}^{affinity_space}iIiiissiQ{recount_task=^{recount_track}^{recount_usage}}{lck_mtx_s=b24b8I(lck_mtx_state={?=b28b1b1b1b1SS}IQ)}[4^{ipc_port}][14{exception_action=^{ipc_port}iiii^{label}}]{hardened_exception_action={exception_action=^{ipc_port}iiii^{label}}II}^{ipc_port}^{ipc_port}^{ipc_port}^{ipc_port}^{ipc_port}[3^{ipc_port}]^^{ipc_port}^{ipc_space}^{task_token_data}^{ledger}{queue_entry=^{queue_entry}^{queue_entry}}iI^vQQCBBBQQQQQIIIIII^{proc_ro}^{kcdata_descriptor}Q{queue_entry=^{queue_entry}^{queue_entry}}^{label}IIQQ{cpc_task=B}ACBBBBb4b4b4b4CCCCB*^{vm_shared_region}QQQ^{thread_call}{queue_entry=^{queue_entry}^{queue_entry}}ii^{bank_task}^{ipc_importance_task}{vm_extmod_statistics=qqqqqq}{task_requested_policy=b1b1b2b2b1b1b2b1b3b3b3b1b5b3b3b1b3b1b1b3b1b3b1b1b1b16}{task_effective_policy=b1b1b2b1b1b1b2b1b1b3b3b1b1b1b4b1b1b1b3b3b1b1b1b28}{task_pend_token=(?={?=b1b1b1b1b1b1b1b1b1b1b1b1b1b1}I)}b1b1b1b1b1b27AI^{io_stat_info}{task_writes_counters=QQQQ}{task_writes_counters=QQQQ}{_cpu_time_qos_stats=QQQQQQQ}{_cpu_time_qos_stats=QQQQQQQ}IIQCCCiii{queue_entry=^{queue_entry}^{queue_entry}}{lck_mtx_s=b24b8I(lck_mtx_state={?=b28b1b1b1b1SS}IQ)}b16b1b1b1b1b1b1b1b1[2^{coalition}][2{queue_entry=^{queue_entry}^{queue_entry}}]QCCCCIQ{queue_entry=^{queue_entry}^{queue_entry}}{queue_entry=^{queue_entry}^{queue_entry}}iIQ[16C]Q^{_vmobject_list_output_}Q^{vm_deferred_reclamation_metadata_s}Q{task_security_config=(?={?=b1b1b1b3b1b1b1C}I)}AQ}8
+51791:%s::%s(0x%x@0x%x): AppleHPMInterfaceType1::setPowerStateHPM(@0x%x) - SSPS executed, status = 0x%x
+51880:%s::%s(0x%x@0x%x): AppleTCControllerType1::setPowerStateHPM(@0x%x) - SSPS executed, status = 0x%x
+52002:%s::%s(0x%x@0x%x): AppleTCController::setPowerStateHPM(@0x%x) - SSPS executed, status = 0x%x
+52003:%s::%s(0x%x@0x%x): AppleTCController::setPowerStateHPM(@0x%x) - SSPS transition to 0x%x skipped, waiting for USB
+52393:%s::%s(0x%x@0x%x): AppleHPMInterface::setPowerStateHPM(@0x%x) - SSPS executed, status = 0x%x
+52394:%s::%s(0x%x@0x%x): AppleHPMInterface::setPowerStateHPM(@0x%x) - SSPS transition to 0x%x skipped, waiting for USB
+52395:%s::%s(0x%x@0x%x): SSPS blocked due to forced usb device role and UFPf
+52404:%s::%s(0x%x@0x%x): AppleHPMInterface::execute4Cc(@0x%x) - 4cc = %s
+52450:%s::%s(0x%x@0x%x): AppleHPMInterface::challengeCrypto(@0x%x) - Warning: CRYm returned !CMD, aborting
+52451:%s::%s(0x%x@0x%x): AppleHPMInterface::challengeCrypto(@0x%x) - CRYm exeucted and took ~%u ms
+52452:%s::%s(0x%x@0x%x): AppleHPMInterface::challengeCrypto(@0x%x) - CRYm aborting after ~%u ms
+52453:%s::%s(0x%x@0x%x): AppleHPMInterface::challengeCrypto(@0x%x) - Warning: CRYm timed out after ~%u, aborting
+52580:AppleHPM::atomic4cc -- UBaS/SAlr/NSup detected
+52581:AppleHPM::atomic4cc -- PD3 alert message WA error 0x%X
+52863:%lldus AppleUSBCController<%p>::setSystemPowerState - error writing kAceRegisterData1 - retrying (status = 0x%X)
+52864:AppleUSBCController<%p>::setSystemPowerState - error writing kAceRegisterData1 - retrying (status = 0x%X)
+52865:%lldus AppleUSBCController<%p>::setSystemPowerState - error executing 'SSPS': 0x%X
+52866:AppleUSBCController<%p>::setSystemPowerState - error executing 'SSPS': 0x%X
+52970:%lldus AppleUSBCController<%p>::updateCachedRegisters - kAceRegisterMode read failure - no response
+52971:AppleUSBCController<%p>::updateCachedRegisters - kAceRegisterMode read failure - no response
+53118:%lldus AppleUSBCController::configureUSBRemoteWakeup: wrote kAceRegisterData1.  status = 0x%X
+53119:AppleUSBCController::configureUSBRemoteWakeup: wrote kAceRegisterData1.  status = 0x%X
+53120:%lldus AppleUSBCController::configureUSBRemoteWakeup: sent 'USBw'.  status = 0x%X
+53121:AppleUSBCController::configureUSBRemoteWakeup: sent 'USBw'.  status = 0x%X
+53134:%lldus AppleUSBCController::configureUSBRemoteWakeup: wrote kAceRegisterData1 (USBwParams = 0x%X).  status = 0x%X
+53135:AppleUSBCController::configureUSBRemoteWakeup: wrote kAceRegisterData1 (USBwParams = 0x%X).  status = 0x%X
+53172:%lldus AppleUSBCController<%p>::challengeCrypto - wrote kAceRegisterData1: %s
+53173:AppleUSBCController<%p>::challengeCrypto - wrote kAceRegisterData1: %s
+53174:%lldus AppleUSBCController::challengeCrypto: failed to write kAceRegisterData1.  status = 0x%X
+53175:AppleUSBCController::challengeCrypto: failed to write kAceRegisterData1.  status = 0x%X
+53180:%lldus AppleUSBCController::challengeCrypto: CRYm failed to complete - unsupported?
+53181:AppleUSBCController::challengeCrypto: CRYm failed to complete - unsupported?
+53182:%lldus AppleUSBCController::challengeCrypto: CRYm took approx %u msecs to complete
+53183:AppleUSBCController::challengeCrypto: CRYm took approx %u msecs to complete
+53184:%lldus AppleUSBCController::challengeCrypto: CRYm failed to complete - timed out? (time taken: approx %u msecs)
+53185:AppleUSBCController::challengeCrypto: CRYm failed to complete - timed out? (time taken: approx %u msecs)
+53186:%lldus AppleUSBCController<%p>::challengeCrypto - error executing 'CRYm': 0x%X
+53187:AppleUSBCController<%p>::challengeCrypto - error executing 'CRYm': 0x%X
+53188:%lldus AppleUSBCController<%p>::challengeCrypto - read kAceRegisterData1: %s
+53189:AppleUSBCController<%p>::challengeCrypto - read kAceRegisterData1: %s
+53228:%lldus AppleUSBCController<%p>::usbDataMonitor - error writing kAceRegisterData1 (status: 0x%X)
+53229:AppleUSBCController<%p>::usbDataMonitor - error writing kAceRegisterData1 (status: 0x%X)
+53230:%lldus AppleUSBCController<%p>::usbDataMonitor - error executing 'USBd'
+53231:AppleUSBCController<%p>::usbDataMonitor - error executing 'USBd'
+53238:%lldus AppleUSBCController<%p>::usbDataMonitor - error writing kAceRegisterData1 (aceStatus: 0x%X)
+53239:AppleUSBCController<%p>::usbDataMonitor - error writing kAceRegisterData1 (aceStatus: 0x%X)
+53240:%lldus AppleUSBCController<%p>::usbDataDetect - error writing kAceRegisterData1 (status: 0x%X)
+53241:AppleUSBCController<%p>::usbDataDetect - error writing kAceRegisterData1 (status: 0x%X)
+53244:%lldus AppleUSBCController<%p>::usbDataDetect - error writing kAceRegisterData1 (aceStatus: 0x%X)
+53245:AppleUSBCController<%p>::usbDataDetect - error writing kAceRegisterData1 (aceStatus: 0x%X)
+53246:%lldus AppleUSBCController<%p>::usbDataDetect - error executing 'USBd'
+53247:AppleUSBCController<%p>::usbDataDetect - error executing 'USBd'
+53293:%lldus **** AppleUSBCController<%p : %p>::PowerStateThreadEntry - Waiting for USBw to disable before setting Ace power state - statusReg.bits.plugPresent = %u, dataStatusReg.bits.DataConnection = %u, dataStatusReg.bits.DPConnection = %u, _currentPowerState = %u, _usbcEnabled = %u, _remoteWakeEnabled = %u
+53294:**** AppleUSBCController<%p : %p>::PowerStateThreadEntry - Waiting for USBw to disable before setting Ace power state - statusReg.bits.plugPresent = %u, dataStatusReg.bits.DataConnection = %u, dataStatusReg.bits.DPConnection = %u, _currentPowerState = %u, _usbcEnabled = %u, _remoteWakeEnabled = %u
+53306:USBw

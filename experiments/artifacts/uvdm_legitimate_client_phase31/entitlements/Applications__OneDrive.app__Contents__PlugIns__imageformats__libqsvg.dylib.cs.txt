@@ -1,0 +1,20 @@
+Executable=/Applications/OneDrive.app/Contents/PlugIns/imageformats/libqsvg.dylib
+Identifier=libqsvg
+Format=Mach-O universal (x86_64 arm64)
+CodeDirectory v=20400 size=811 flags=0x0(none) hashes=20+2 location=embedded
+Hash type=sha256 size=32
+CandidateCDHash sha256=c17937eed59886200807ac0081b46bf867759c12
+CandidateCDHashFull sha256=c17937eed59886200807ac0081b46bf867759c12cadd928ef1c591a15ac6db2e
+Hash choices=sha256
+CMSDigest=c17937eed59886200807ac0081b46bf867759c12cadd928ef1c591a15ac6db2e
+CMSDigestType=2
+CDHash=c17937eed59886200807ac0081b46bf867759c12
+Signature size=9012
+Authority=Developer ID Application: Microsoft Corporation (UBF8T346G9)
+Authority=Developer ID Certification Authority
+Authority=Apple Root CA
+Timestamp=14 Dec 2024 at 6:09:50 AM
+Info.plist=not bound
+TeamIdentifier=UBF8T346G9
+Sealed Resources=none
+Internal requirements count=1 size=168

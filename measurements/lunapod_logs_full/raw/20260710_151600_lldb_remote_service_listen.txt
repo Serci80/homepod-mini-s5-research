@@ -1,0 +1,47 @@
+(lldb) target create "/usr/libexec/remotectl"
+Current executable set to '/usr/libexec/remotectl' (arm64e).
+(lldb) disassemble -n remote_service_listen
+RemoteServiceDiscovery`remote_service_listen:
+RemoteServiceDiscovery[0x19c405ab4] <+0>:   pacibsp 
+RemoteServiceDiscovery[0x19c405ab8] <+4>:   sub    sp, sp, #0x60
+RemoteServiceDiscovery[0x19c405abc] <+8>:   stp    x22, x21, [sp, #0x30]
+RemoteServiceDiscovery[0x19c405ac0] <+12>:  stp    x20, x19, [sp, #0x40]
+RemoteServiceDiscovery[0x19c405ac4] <+16>:  stp    x29, x30, [sp, #0x50]
+RemoteServiceDiscovery[0x19c405ac8] <+20>:  add    x29, sp, #0x50
+RemoteServiceDiscovery[0x19c405acc] <+24>:  mov    x19, x1
+RemoteServiceDiscovery[0x19c405ad0] <+28>:  mov    x20, x0
+RemoteServiceDiscovery[0x19c405ad4] <+32>:  mov    x0, x2
+RemoteServiceDiscovery[0x19c405ad8] <+36>:  bl     0x19c40c440               ; symbol stub for: objc_retain
+RemoteServiceDiscovery[0x19c405adc] <+40>:  add    x8, sp, #0x8
+RemoteServiceDiscovery[0x19c405ae0] <+44>:  adrp   x16, 304066
+RemoteServiceDiscovery[0x19c405ae4] <+48>:  ldr    x16, [x16, #0xa38]
+RemoteServiceDiscovery[0x19c405ae8] <+52>:  mov    x17, x8
+RemoteServiceDiscovery[0x19c405aec] <+56>:  movk   x17, #0x6ae1, lsl #48
+RemoteServiceDiscovery[0x19c405af0] <+60>:  pacda  x16, x17
+RemoteServiceDiscovery[0x19c405af4] <+64>:  str    x16, [sp, #0x8]
+RemoteServiceDiscovery[0x19c405af8] <+68>:  adrp   x9, 7
+RemoteServiceDiscovery[0x19c405afc] <+72>:  ldr    d0, [x9, #0xe48]
+RemoteServiceDiscovery[0x19c405b00] <+76>:  str    d0, [sp, #0x10]
+RemoteServiceDiscovery[0x19c405b04] <+80>:  add    x8, x8, #0x10
+RemoteServiceDiscovery[0x19c405b08] <+84>:  adrp   x16, 0
+RemoteServiceDiscovery[0x19c405b0c] <+88>:  add    x16, x16, #0xb60          ; __remote_service_listen_block_invoke
+RemoteServiceDiscovery[0x19c405b10] <+92>:  pacia  x16, x8
+RemoteServiceDiscovery[0x19c405b14] <+96>:  adrp   x8, 346336
+RemoteServiceDiscovery[0x19c405b18] <+100>: add    x8, x8, #0xaf8            ; __block_descriptor_40_e8_32bs_e29_v20?0"OS_remote_device"8i16l
+RemoteServiceDiscovery[0x19c405b1c] <+104>: stp    x16, x8, [sp, #0x18]
+RemoteServiceDiscovery[0x19c405b20] <+108>: str    x0, [sp, #0x28]
+RemoteServiceDiscovery[0x19c405b24] <+112>: bl     0x19c40c440               ; symbol stub for: objc_retain
+RemoteServiceDiscovery[0x19c405b28] <+116>: mov    x21, x0
+RemoteServiceDiscovery[0x19c405b2c] <+120>: add    x2, sp, #0x8
+RemoteServiceDiscovery[0x19c405b30] <+124>: mov    x0, x20
+RemoteServiceDiscovery[0x19c405b34] <+128>: mov    x1, x19
+RemoteServiceDiscovery[0x19c405b38] <+132>: bl     0x19c3fe63c               ; remote_service_listen_with_device
+RemoteServiceDiscovery[0x19c405b3c] <+136>: ldr    x0, [sp, #0x28]
+RemoteServiceDiscovery[0x19c405b40] <+140>: bl     0x19c40c430               ; symbol stub for: objc_release
+RemoteServiceDiscovery[0x19c405b44] <+144>: mov    x0, x21
+RemoteServiceDiscovery[0x19c405b48] <+148>: bl     0x19c40c430               ; symbol stub for: objc_release
+RemoteServiceDiscovery[0x19c405b4c] <+152>: ldp    x29, x30, [sp, #0x50]
+RemoteServiceDiscovery[0x19c405b50] <+156>: ldp    x20, x19, [sp, #0x40]
+RemoteServiceDiscovery[0x19c405b54] <+160>: ldp    x22, x21, [sp, #0x30]
+RemoteServiceDiscovery[0x19c405b58] <+164>: add    sp, sp, #0x60
+RemoteServiceDiscovery[0x19c405b5c] <+168>: retab  

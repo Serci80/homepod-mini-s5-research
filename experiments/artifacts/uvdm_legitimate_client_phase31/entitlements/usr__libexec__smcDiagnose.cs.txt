@@ -1,0 +1,21 @@
+Executable=/usr/libexec/smcDiagnose
+Identifier=com.apple.smcDiagnose
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=878 flags=0x0(none) hashes=17+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=ab93fe8c89c853ff89a8a9949a9f713d5e37a8da
+CandidateCDHashFull sha256=ab93fe8c89c853ff89a8a9949a9f713d5e37a8da8c4e4bea32acdf58ecb46bf7
+Hash choices=sha256
+CMSDigest=ab93fe8c89c853ff89a8a9949a9f713d5e37a8da8c4e4bea32acdf58ecb46bf7
+CMSDigestType=2
+CDHash=ab93fe8c89c853ff89a8a9949a9f713d5e37a8da
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 4:44:39 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=72

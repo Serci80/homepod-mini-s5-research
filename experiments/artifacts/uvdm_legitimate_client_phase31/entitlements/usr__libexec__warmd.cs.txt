@@ -1,0 +1,21 @@
+Executable=/usr/libexec/warmd
+Identifier=com.apple.warmd
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=2664 flags=0x0(none) hashes=73+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=ace0222b30d71f73e84429b12df444c6e5363ecf
+CandidateCDHashFull sha256=ace0222b30d71f73e84429b12df444c6e5363ecfbbce4d37d9ac759ae22b9e91
+Hash choices=sha256
+CMSDigest=ace0222b30d71f73e84429b12df444c6e5363ecfbbce4d37d9ac759ae22b9e91
+CMSDigestType=2
+CDHash=ace0222b30d71f73e84429b12df444c6e5363ecf
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:05:57 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=64

@@ -1,0 +1,2 @@
+   • Decompressing KernelManagement kernelcache
+      • Created /Users/<USER>/Desktop/HomePod_Recovery_Research/artifacts/kernel_extract/boot_kernelcache.decompressed/kernelcache.decompressed

@@ -1,0 +1,21 @@
+Executable=/System/Library/Frameworks/QuickLookUI.framework/Versions/A/PlugIns/3D.qldisplay/Contents/MacOS/3D
+Identifier=com.apple.qldisplay.3D
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=623 flags=0x0(none) hashes=13+3 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=d801b9e305236cfcc9447d8c7144a5d9e1eb0d8c
+CandidateCDHashFull sha256=d801b9e305236cfcc9447d8c7144a5d9e1eb0d8cfcae40231bafb93ff216b55f
+Hash choices=sha256
+CMSDigest=d801b9e305236cfcc9447d8c7144a5d9e1eb0d8cfcae40231bafb93ff216b55f
+CMSDigestType=2
+CDHash=d801b9e305236cfcc9447d8c7144a5d9e1eb0d8c
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 8:14:35 AM
+Info.plist entries=22
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=72

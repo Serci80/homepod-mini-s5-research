@@ -1,0 +1,10 @@
+0000000100002cf4	bl	0x10001dbdc ; symbol stub for: _xpc_remote_connection_create_with_remote_service
+0000000100003090	bl	0x10001cf5c ; symbol stub for: _getopt
+0000000100003114	bl	0x10001d69c ; symbol stub for: _remote_service_should_encrypt_socket_data
+000000010000318c	bl	0x10001d6bc ; symbol stub for: _sendmsg
+0000000100003280	bl	0x10001cf5c ; symbol stub for: _getopt
+000000010000376c	bl	0x10001cf5c ; symbol stub for: _getopt
+0000000100003ab4	add	x1, x1, #0xe54 ; literal pool for: "rsdtrampoline"
+0000000100003bd0	add	x20, x20, #0xe62 ; literal pool for: "2:"
+0000000100003c00	bl	0x10001cf5c ; symbol stub for: _getopt
+0000000100003d54	bl	0x10001d68c ; symbol stub for: _remote_service_listen

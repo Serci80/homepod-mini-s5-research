@@ -12,7 +12,7 @@ PATH="/usr/bin:/bin:/usr/sbin:/sbin:/opt/homebrew/bin:${PATH:-}"
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
 PROBE="$ROOT/tools/service_state_probe.sh"
 SNAPSHOT="$ROOT/tools/capture_state_snapshot.sh"
-UDID="${UDID:<REDACTED_DEVICE_ID>}"
+UDID="${UDID:-}"  # required: export UDID=<YOUR_UDID>
 ACCEPT=0
 DRY_RUN=0
 DWELL_SEC="${DWELL_SEC:-90}"

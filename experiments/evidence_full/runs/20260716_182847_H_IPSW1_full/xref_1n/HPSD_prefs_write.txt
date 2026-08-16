@@ -1,0 +1,40 @@
+Defaults
+SettingsUserDefaultsProvider
+AccessibilityUserDefaultsProvider
+VoiceOverTouchUserDefaultsProvider
+SiriUserDefaultsProvider
+TouchAccomodationsUserDefaultsProvider
+UserDefaultsProvider
+SettingAvailabilityUserDefaultStore
+com.apple.airplay
+ENABLED
+com.apple.airplay.prefsChanged
+Enabled
+root.general.accessibility.autoAdjustSiriVolumeEnabled
+fixUpAutoAdjustSiriVolumeEnabled:
+fixUpAutoAdjustSiriVolumeEnabledSettingFromValue:keyPath:
+root.general.accessibility.vision.voiceOver.enabled
+root.locationServices.enabled
+OTAEnabled
+CrossFadeEnabled
+TransitionsEnabled
+-[HPMediaRestrictionsSettingsManager updateSoundCheckEnabled:]
+MusicSoundCheckEnabledSetting
+For testing Bool defaults
+For testing Int defaults
+For testing Double defaults
+For testing String defaults
+tapToAccessEnabled
+VoiceTrigger Enabled
+HomePodSettingsDaemon.Defaults
+VoiceOverTouchAudioDuckingEnabled
+SoundAnalysisEnabled
+Assistant Enabled
+lightWhenUsingSiriEnabled
+StartAlertEnabled
+DoorbellChimeEnabled
+announce_enabled
+GroupSessionBoopEnabled
+, Resident Enabled: 
+TemporaryAssistantEnabled
+resetSettingsToDefaults(inScope:)

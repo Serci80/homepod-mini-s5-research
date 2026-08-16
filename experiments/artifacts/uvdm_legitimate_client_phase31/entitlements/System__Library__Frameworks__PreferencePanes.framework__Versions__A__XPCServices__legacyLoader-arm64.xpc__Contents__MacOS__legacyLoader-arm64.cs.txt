@@ -1,0 +1,21 @@
+Executable=/System/Library/Frameworks/PreferencePanes.framework/Versions/A/XPCServices/legacyLoader-arm64.xpc/Contents/MacOS/legacyLoader-arm64
+Identifier=com.apple.systempreferences.legacyLoader.arm64
+Format=bundle with Mach-O thin (arm64e)
+CodeDirectory v=20400 size=775 flags=0x0(none) hashes=13+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=762ba07ea1404233b7cf81757b6ff8e1391e5917
+CandidateCDHashFull sha256=762ba07ea1404233b7cf81757b6ff8e1391e5917a83e990de7c5c41991c4f35d
+Hash choices=sha256
+CMSDigest=762ba07ea1404233b7cf81757b6ff8e1391e5917a83e990de7c5c41991c4f35d
+CMSDigestType=2
+CDHash=762ba07ea1404233b7cf81757b6ff8e1391e5917
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 4:08:44 AM
+Info.plist entries=23
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=96

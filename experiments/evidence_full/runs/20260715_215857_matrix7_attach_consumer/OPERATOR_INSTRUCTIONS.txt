@@ -1,0 +1,6 @@
+#7 Attach während Consumer-Betrieb
+1. Mac-USB ab, Apple-Netzteil an, warten bis AirPlay funktioniert.
+2. Schreibe: attach7 power
+3. Optional Musik/AirPlay laufen lassen.
+4. DANN Mac-USB dazu stecken (notiere ob Netzteil bleibt).
+5. Schreibe: attach7 mac

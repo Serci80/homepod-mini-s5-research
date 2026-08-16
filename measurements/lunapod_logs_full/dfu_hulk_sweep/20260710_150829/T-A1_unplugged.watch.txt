@@ -1,0 +1,4 @@
+WATCH_START label=T-A1_unplugged duration_s=15 interval_s=0.2
+STATE ts=2026-07-10T15:11:07Z hp=absent absent prod=na speed=na ncm=no ifc=na apple_all=none remotectl_ncm=0
+0 irecovery_ok=no irecovery_m=ERROR: Unable to connect to device  irecovery_q=ERROR: Unable to connect to device 
+WATCH_END

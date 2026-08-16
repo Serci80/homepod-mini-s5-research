@@ -1,0 +1,21 @@
+Executable=/System/Library/PrivateFrameworks/ConfigurationProfiles.framework/XPCServices/FileVaultEscrowService.xpc/Contents/MacOS/FileVaultEscrowService
+Identifier=com.apple.managedclient.pds.FileVaultEscrow
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=1252 flags=0x2000(library-validation) hashes=28+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=d0cb79ff8d550f3e206c6f74b250715d7aa0a661
+CandidateCDHashFull sha256=d0cb79ff8d550f3e206c6f74b250715d7aa0a661fb2af5939c09195872c31ca4
+Hash choices=sha256
+CMSDigest=d0cb79ff8d550f3e206c6f74b250715d7aa0a661fb2af5939c09195872c31ca4
+CMSDigestType=2
+CDHash=d0cb79ff8d550f3e206c6f74b250715d7aa0a661
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 8:24:26 AM
+Info.plist entries=24
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=92

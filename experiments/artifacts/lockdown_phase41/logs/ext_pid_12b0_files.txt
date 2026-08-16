@@ -1,0 +1,15 @@
+/System/Library/Extensions/AGXMetal13_3.bundle/Contents/Resources/AGXMetalStatisticsExternal13_3-derived.js
+/System/Library/Extensions/AGXMetal13_3.bundle/Contents/Resources/AGXMetalStatisticsExternal13_3-counters.plist
+/System/Library/Extensions/AGXMetalG14G.bundle/Contents/Resources/AGXMetalStatisticsExternalG14G-counters.plist
+/System/Library/Extensions/AGXMetalG14G.bundle/Contents/Resources/AGXMetalStatisticsExternalG14G-derived.js
+/System/Library/Extensions/AGXMetalG14X.bundle/Contents/Resources/AGXMetalStatisticsExternalG14S-derived.js
+/System/Library/Extensions/AGXMetalG14X.bundle/Contents/Resources/AGXMetalStatisticsExternalG14D-derived.js
+/System/Library/Extensions/AGXMetalG14X.bundle/Contents/Resources/AGXMetalStatisticsExternalG14C-derived.js
+/System/Library/Extensions/AGXMetalG14X.bundle/Contents/Resources/AGXMetalStatisticsExternalG14C-counters.plist
+/System/Library/Extensions/AGXMetalG14X.bundle/Contents/Resources/AGXMetalStatisticsExternalG14S-counters.plist
+/System/Library/Extensions/AGXMetalG14X.bundle/Contents/Resources/AGXMetalStatisticsExternalG14D-counters.plist
+/System/Library/Extensions/AppleTopCase.kext/Contents/PlugIns/AppleTopCaseDriverV2.kext/Contents/Info.plist
+/System/Library/Extensions/AppleTopCase.kext/Contents/PlugIns/AppleTopCaseHIDEventDriver.kext/Contents/Info.plist
+/System/Library/Extensions/AGXMetalG13X.bundle/Contents/Resources/AGXMetalStatisticsExternalA14X-derived.js
+/System/Library/Extensions/AGXMetalG13X.bundle/Contents/Resources/AGXMetalStatisticsExternalA14X-counters.plist
+/System/Library/Extensions/IOUSBHostFamily.kext/Contents/PlugIns/AppleUSBHostiOSDevice.kext/Contents/Info.plist

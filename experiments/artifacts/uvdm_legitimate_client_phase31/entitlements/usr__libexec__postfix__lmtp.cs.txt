@@ -1,0 +1,21 @@
+Executable=/usr/libexec/postfix/lmtp
+Identifier=com.apple.lmtp
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=4103 flags=0x0(none) hashes=123+2 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=861486acca121d95bba77121b2a30345b4b45480
+CandidateCDHashFull sha256=861486acca121d95bba77121b2a30345b4b454800c7ec2772a501310106a9d33
+Hash choices=sha256
+CMSDigest=861486acca121d95bba77121b2a30345b4b454800c7ec2772a501310106a9d33
+CMSDigestType=2
+CDHash=861486acca121d95bba77121b2a30345b4b45480
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:10:32 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=64

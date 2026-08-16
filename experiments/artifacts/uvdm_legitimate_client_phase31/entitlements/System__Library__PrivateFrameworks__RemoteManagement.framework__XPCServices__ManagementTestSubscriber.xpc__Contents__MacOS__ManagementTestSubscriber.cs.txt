@@ -1,0 +1,21 @@
+Executable=/System/Library/PrivateFrameworks/RemoteManagement.framework/XPCServices/ManagementTestSubscriber.xpc/Contents/MacOS/ManagementTestSubscriber
+Identifier=com.apple.remotemanagement.ManagementTestSubscriber
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=940 flags=0x2000(library-validation) hashes=18+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=3f8f8074fcd6c4b27faf5af9aeedd61a55c4cc2b
+CandidateCDHashFull sha256=3f8f8074fcd6c4b27faf5af9aeedd61a55c4cc2b305643d7f239e5b577b08f8b
+Hash choices=sha256
+CMSDigest=3f8f8074fcd6c4b27faf5af9aeedd61a55c4cc2b305643d7f239e5b577b08f8b
+CMSDigestType=2
+CDHash=3f8f8074fcd6c4b27faf5af9aeedd61a55c4cc2b
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=12 Nov 2025 at 8:02:49 AM
+Info.plist entries=23
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=100

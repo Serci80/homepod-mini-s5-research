@@ -1,0 +1,21 @@
+Executable=/System/Library/PrivateFrameworks/DesktopServicesPriv.framework/Versions/A/XPCServices/ArchiveService.xpc/Contents/MacOS/ArchiveService
+Identifier=com.apple.desktopservices.ArchiveService
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=3073 flags=0x0(none) hashes=85+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=51d546afd21b50d6bc87bd261f45694abfa92573
+CandidateCDHashFull sha256=51d546afd21b50d6bc87bd261f45694abfa9257314f407e43b9d0f7b49f548dc
+Hash choices=sha256
+CMSDigest=51d546afd21b50d6bc87bd261f45694abfa9257314f407e43b9d0f7b49f548dc
+CMSDigestType=2
+CDHash=51d546afd21b50d6bc87bd261f45694abfa92573
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:26:04 AM
+Info.plist entries=22
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=88

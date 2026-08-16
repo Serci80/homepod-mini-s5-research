@@ -1,0 +1,65 @@
+# USB snapshot before_preflight 2026-07-11T18:11:10Z
+## ioreg
+    +-o HomePod@01100000  <class IOUSBHostDevice, id 0x1000018c1, registered, matched, active, busy 0 (266 ms), retain 55>
+        {
+          "kUSBSerialNumberString" = "<YOUR_SERIAL>"
+          "bDeviceClass" = 0
+          "UsbAppleDeviceECID" = <YOUR_ECID>
+          "bDeviceSubClass" = 0
+          "iSerialNumber" = 3
+          "IOServiceDEXTEntitlements" = (("com.apple.developer.driverkit.transport.usb"))
+          "iProduct" = 2
+          "USB Serial Number" = "<YOUR_SERIAL>"
+          "USB Vendor Name" = "Apple Inc."
+          "USBSpeed" = 3
+          "IOPowerManagement" = {"PowerOverrideOn"=Yes,"DevicePowerState"=2,"CurrentPowerState"=2,"CapabilityFlags"=32768,"MaxPowerState"=2,"DriverPowerState"=0}
+          "bNumConfigurations" = 1
+          "kUSBProductString" = "HomePod"
+          "kUSBVendorString" = "Apple Inc."
+          "USB Product Name" = "HomePod"
+          "iManufacturer" = 1
+          "idVendor" = 1452
+          "Device Speed" = 2
+          "kUSBCurrentConfiguration" = 1
+          "idProduct" = 4784
+          "bcdDevice" = 1281
+          "UsbDeviceSignature" = <ac05b0120105303030303830303630303138433332383031413334303245000000fffe02020d000a0001>
+          "sessionID" = 472794794784
+          "USB Address" = 1
+          "SupportsIPhoneOS" = Yes
+          "IOCFPlugInTypes" = {"<UUID_REDACTED>"="IOUSBHostFamily.kext/Contents/PlugIns/IOUSBLib.bundle"}
+          "USBPortType" = 5
+          "UsbPowerSinkAllocation" = 500
+          "bDeviceProtocol" = 0
+          "locationID" = 17825792
+          "kUSBAddress" = 1
+          "bcdUSB" = 528
+          "bMaxPacketSize0" = 64
+        }
+        
+## lsusb
+Bus 001 Device 001: ID 05ac:12b0  
+  bDeviceProtocol         0 
+  idVendor           0x05ac 
+  idProduct          0x12b0 
+  bcdDevice            5.01
+  iProduct                2 
+    iConfiguration          5 Apple Mobile Device + NCM
+      bInterfaceClass       255 [unknown]
+      iInterface             11 Apple USB Multiplexor
+      bInterfaceClass         2 [unknown]
+      iInterface              9 NCM Control
+      bInterfaceClass        10 [unknown]
+      iInterface             12 NCM Data
+      bInterfaceClass        10 [unknown]
+      iInterface             12 NCM Data
+      bInterfaceClass         2 [unknown]
+      iInterface              7 NCM Control
+      bInterfaceClass        10 [unknown]
+      iInterface             10 NCM Data
+      bInterfaceClass        10 [unknown]
+      iInterface             10 NCM Data
+  (Bus Powered)
+## devicectl
+Focus-RS   Focus-RS.coredevice.local   <UUID_REDACTED>   unavailable          iPhone 16 Pro (iPhone17,1)      
+HomePod    HomePod.coredevice.local    <UUID_REDACTED>   available (paired)   HomePod mini (AudioAccessory5,1)

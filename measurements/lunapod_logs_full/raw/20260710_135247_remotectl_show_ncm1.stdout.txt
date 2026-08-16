@@ -1,0 +1,70 @@
+Found ncm-1 (ncm-device)
+	State: connected (connectable)
+	UUID: <UUID_REDACTED>
+	Product Type: AudioAccessory5,1
+	OS Build: 26.5 (23L471)
+	Messaging Protocol Version: 7
+	Encrypted RemoteXPC: disabled
+	Heartbeat:
+		0 heartbeats sent, 0 received
+	Properties: {
+		AppleInternal => false
+		CPUArchitecture => arm64e
+		ChipID => 32774
+		EffectiveProductionStatusSEP => true
+		EthernetMacAddress => <MAC_REDACTED>
+		HWModel => B520AP
+		HasSEP => true
+		HumanReadableProductVersionString => 26.5
+		ThinningProductType => AudioAccessory5,1
+		LocationID => 17825792
+		IsUIBuild => true
+		RegionInfo => D/A
+		HWModelDescriptionForUserVisibility => B520AP
+		RestoreLongVersion => 23.12.471.0.0,0
+		DeviceSupportsLockdown => true
+		EffectiveSecurityModeAp => true
+		SigningFuse => true
+		SupplementalBuildVersion => 23L471
+		InterfaceName => en12
+		BuildVersion => 23L471
+		OSVersion => 26.5
+		SensitivePropertiesVisible => true
+		Image4CryptoHashMethod => sha2-384
+		MobileDeviceMinimumVersion => 1827.100.14
+		ProductName => Apple TVOS
+		ProductType => AudioAccessory5,1
+		SerialNumber => H0KFT14GPQ1H
+		BootSessionUUID => <UUID_REDACTED>
+		BoardId => 34
+		DeviceColor => 1
+		EffectiveProductionStatusAp => true
+		EffectiveSecurityModeSEP => true
+		StoreDemoMode => false
+		UniqueChipID => 6969976034639918
+		UniqueDeviceID => <YOUR_UDID>
+		ProductTypeDescForUserVisibility => AudioAccessory5,1
+		OSInstallEnvironment => false
+		RemoteXPCVersionFlags => 72057594037927942
+		CertificateProductionStatus => true
+		CertificateSecurityMode => true
+		DeviceClass => AudioAccessory
+		DeviceEnclosureColor => 1
+		ModelNumber => MY5G2
+		RegionCode => D
+		SecurityDomain => 1
+		InterfaceIndex => 22
+		HardwarePlatform => t8006
+		Image4Supported => true
+		IsVirtualDevice => false
+	}
+	Services:
+		com.apple.mobile.insecure_notification_proxy.remote
+		com.apple.mobile.lockdown.remote.untrusted
+		com.apple.osanalytics.logTransfer
+		com.apple.internal.dt.coredevice.untrusted.tunnelservice
+		com.apple.mobile.insecure_notification_proxy.shim.remote
+	Local Services:
+		com.apple.osanalytics.logTransfer
+		com.apple.osanalytics.logRelay
+

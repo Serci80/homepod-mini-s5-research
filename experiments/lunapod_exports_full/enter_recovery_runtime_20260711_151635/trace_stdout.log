@@ -1,0 +1,28 @@
+[2026-07-11T15:16:36Z] Recovery-Trace → /Users/<USER>/Desktop/LunaPod_Export/exports/recovery_trace_20260711_151636
+[2026-07-11T15:16:36Z] Snapshot: before → /Users/<USER>/Desktop/LunaPod_Export/exports/recovery_trace_20260711_151636/before
+[2026-07-11T15:16:37Z] Logger-PIDs:
+  - unified_log_stream: 80389
+  - usb_poll: 80391
+  - coredevice_poll: 80394
+[2026-07-11T15:16:37Z] Warte 20s auf Logger-Stabilität…
+[2026-07-11T15:16:57Z] Health-Check OK — alle Logger laufen.
+
+════════════════════════════════════════════════════════════
+ TRACE BEREIT
+════════════════════════════════════════════════════════════
+ Ordner:    /Users/<USER>/Desktop/LunaPod_Export/exports/recovery_trace_20260711_151636
+ Gerät:     HomePod
+ Logger:    3 Prozesse aktiv (siehe logger_pids.txt)
+
+ Nächster Schritt (manuell, separat):
+   Offiziellen Recovery-Wechsel am HomePod auslösen
+   (Finder/Apple Devices o.ä. — NICHT durch dieses Skript)
+
+ Beenden nach Beobachtung:
+   touch /Users/<USER>/Desktop/LunaPod_Export/exports/recovery_trace_20260711_151636/STOP
+   oder Ctrl+C
+
+ Warte auf ausdrückliche Freigabe / Recovery-Aktion durch Sie…
+════════════════════════════════════════════════════════════
+
+[2026-07-11T15:16:57Z] Überwachung aktiv. STOP: touch recovery_trace_20260711_151636/STOP

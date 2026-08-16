@@ -1,0 +1,21 @@
+Executable=/Applications/Microsoft Excel.app/Contents/PlugIns/ExcelWidget_mac.appex/Contents/MacOS/ExcelWidget_mac
+Identifier=com.microsoft.Excel.widgetextension
+Format=bundle with Mach-O universal (x86_64 arm64)
+CodeDirectory v=20500 size=2831 flags=0x10000(runtime) hashes=77+7 location=embedded
+Hash type=sha256 size=32
+CandidateCDHash sha256=2111da865f8f39ea703ee75b6f4950fe64e73ea4
+CandidateCDHashFull sha256=2111da865f8f39ea703ee75b6f4950fe64e73ea44275c6245cb27c89a0644d0a
+Hash choices=sha256
+CMSDigest=2111da865f8f39ea703ee75b6f4950fe64e73ea44275c6245cb27c89a0644d0a
+CMSDigestType=2
+CDHash=2111da865f8f39ea703ee75b6f4950fe64e73ea4
+Signature size=9011
+Authority=Developer ID Application: Microsoft Corporation (UBF8T346G9)
+Authority=Developer ID Certification Authority
+Authority=Apple Root CA
+Timestamp=27 Jul 2026 at 9:25:28 AM
+Info.plist entries=25
+TeamIdentifier=UBF8T346G9
+Runtime Version=26.4.0
+Sealed Resources version=2 rules=13 files=69
+Internal requirements count=1 size=196

@@ -1,0 +1,11 @@
+285:hpmDisableAppleUVDMSOP
+287:hpmDisableAppleUVDMSOPp
+298:SOP UVDM Update Count
+360:%s::%s(0x%x@0x%x): AppleHPMInterface::setCurrentModeFlags(@0x%x) - Assuming forced DFU, fRestore = 0x%x
+619:IOPortTransportProtocolAppleUVDM
+620:%s::%s(0x%x@0x%x): AppleHPM terminating AUVDM
+621:handleAppleUVDMEnumUpdated
+677:ADFU
+679:AppleHPMARMSPMI::sendHPMReset(@0x%x) - Workaround successful, out of ADFU
+815:%s::%s(0x%x@0x%x): AppleTCController::setCurrentModeFlags(@0x%x) - Assuming forced DFU, fRestore = 0x%x
+974:AppleHPMARM::startSMCDelayUVDM -- SMC key write failed 0x%x

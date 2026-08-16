@@ -1,0 +1,57 @@
+1ec09 echo
+1ec0e echo-file
+1ec18 eos-echo
+1ec7b com.apple.xpc.remoted
+1ede3 usage: remotectl echo [-v service_version] [-d (type|name|uuid|trait)]
+1ee2b usage: remotectl echo-file (type|name|uuid|trait) path
+1ee63 usage: remotectl eos-echo
+1ef09 usage: remotectl convert-bridge-version plist-in-path bin-out-path
+1f42d Unable to find service "%s"
+1f46f Unable to find device with %@
+1f5ae Encrypted RemoteXPC: %s
+1f6bc B24@?0Q8@"NSObject<OS_xpc_object>"16
+1f6e1 B24@?0r*8@"NSObject<OS_xpc_object>"16
+1f818 com.apple.internal.xpc.remote.echo
+1f8f9 v16@?0@"NSObject<OS_xpc_object>"8
+1f944 Rejecting invalid input message
+1f965 Unable to render as XPC message
+1f986 Connection cancelled, waiting for invalid error...
+1f9ba Sending %s to %s.
+1fa1a Reply: %s
+1fa5c Unable to create file transfer object
+1fa9d Sending Message: %s
+1faf4 com.apple.internal.bridgexpc.echo
+1fb2f eosecho
+1fb80 Unable to find service %s/%s
+1fb9d Unable to connect to %s/%s
+1fc3b failed to read data
+1fdc2 Unable to read plist
+1fdd7 Unable to serialize version
+1fdf6 Unable to open output file
+1fe11 Unable to write output file
+203a0  is ready for use. Hit Ctrl-C to exit.
+20dbe readSource
+20dd0 messageReceivedCompletion
+20df9 readBuffer
+20e05 OS_dispatch_source_read
+20eb2 assertion failure: "services != ((void*)0) && xpc_get_type(services) == (&_xpc_type_array)" -> %llu
+20f16 assertion failure: "local_services != ((void*)0) && xpc_get_type(local_services) == (&_xpc_type_dictionary)" -> %llu
+21b70 In state %s, rejecting new connection
+21d40 Failed to send message %@. Shutting down connection.
+21d80 Failed to send message header %@. Shutting down connection.
+21dc0 No error on connection, but Data was nil when reading header
+21e00 Header read guaranteed to be length 2 by Network.framework
+21e40 TCP connection error %@ when reading header, shutting down...
+21e80 TCP connection closed when reading header
+21eb0 TCP connection error %@ when reading message, shutting down...
+21ef0 TCP connection closed when reading message
+22010 Failed to shutdown after failed read: %@
+220c0 Expected to read %ld bytes but read %ld instead.
+2220f activate
+2222f cancel
+224a2 sendBarrier:
+224af sendMessage:
+22752 So23OS_dispatch_source_read_p
+22c71 readSource
+22c90 messageReceivedCompletion
+22ce9 readBuffer

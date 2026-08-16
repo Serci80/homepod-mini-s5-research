@@ -1,0 +1,14 @@
+0x1bb319270:  (__TEXT,__text) private	-[APRKStreamRenderer demoDeviceInfo]	
+0x1bb318aa0:  (__TEXT,__text) private	-[APRKStreamRenderer isWiredLink]	
+0x1bb31a10c:  (__TEXT,__text) private	-[APRKStreamRenderer setDemoDeviceInfo:]	
+0x1bb318990:  (__TEXT,__text) private	-[APRKStreamRenderer setIsWiredLink:]	
+0x1eeb93dd0:  (__DATA,__objc_ivar) non-external (was a private external)	OBJC_IVAR_$_APRKStreamRenderer._demoDeviceInfo	
+0x1eeb93d18:  (__DATA,__objc_ivar) non-external (was a private external)	OBJC_IVAR_$_APRKStreamRenderer._isWiredLink	
+0x1bb318b48:  (__TEXT,__text) private	___33-[APRKStreamRenderer isWiredLink]_block_invoke	
+0x1bb31935c:  (__TEXT,__text) private	___36-[APRKStreamRenderer demoDeviceInfo]_block_invoke	
+0x1bb318a88:  (__TEXT,__text) private	___37-[APRKStreamRenderer setIsWiredLink:]_block_invoke	
+0x1bb31a1ac:  (__TEXT,__text) private	___40-[APRKStreamRenderer setDemoDeviceInfo:]_block_invoke	
+0x1bb341e00:  (__TEXT,__objc_stubs) non-external (was a private external)	_objc_msgSend$setDemoDeviceInfo:	
+0x1bb341fc0:  (__TEXT,__objc_stubs) non-external (was a private external)	_objc_msgSend$setIsWiredLink:	
+              (undefined) external	_kAPReceiverUIControllerProperty_DemoDeviceInfo	 (from AirPlayReceiver)
+              (undefined) external	_kAPReceiverUIControllerProperty_IsWiredLink	 (from AirPlayReceiver)

@@ -1,0 +1,21 @@
+Executable=/usr/libexec/apache2/mod_dumpio.so
+Identifier=com.apple.mod_dumpio
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=589 flags=0x0(none) hashes=13+2 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=076cff2304537693d5db478ebf43c34196201cd2
+CandidateCDHashFull sha256=076cff2304537693d5db478ebf43c34196201cd28668ba7b32856bed2fdc55dc
+Hash choices=sha256
+CMSDigest=076cff2304537693d5db478ebf43c34196201cd28668ba7b32856bed2fdc55dc
+CMSDigestType=2
+CDHash=076cff2304537693d5db478ebf43c34196201cd2
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:13:29 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=68

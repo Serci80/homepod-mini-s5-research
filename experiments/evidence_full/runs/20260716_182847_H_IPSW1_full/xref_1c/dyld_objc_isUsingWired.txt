@@ -1,0 +1,1 @@
+   ⨯ failed to read objc_class_t at vmaddr 0x10000071194df8: failed to get methods at vmaddr: 0x1800891c8; failed to read methods at vmaddr 0x1800891c8: ObjC relative method selectors require the shared cache's selector base, which is unavailable in a standalone dylib (method list 0x1800891c8)

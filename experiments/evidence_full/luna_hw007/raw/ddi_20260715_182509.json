@@ -1,0 +1,106 @@
+{
+  "error" : {
+    "code" : 12040,
+    "domain" : "com.apple.dt.CoreDeviceError",
+    "userInfo" : {
+      "DDIBuildUpdate" : {
+        "string" : "17B100 (developerTools)"
+      },
+      "DDIPath" : {
+        "string" : "/Library/Developer/DeveloperDiskImages/tvOS_DDI"
+      },
+      "DeviceFusing" : {
+        "string" : "prod"
+      },
+      "DeviceIdentifier" : {
+        "string" : "<UUID_REDACTED>"
+      },
+      "NSLocalizedDescription" : {
+        "string" : "The developer disk image could not be mounted on this device."
+      },
+      "NSURL" : {
+        "url" : "file:///Library/Developer/DeveloperDiskImages/tvOS_DDI/"
+      },
+      "NSUnderlyingError" : {
+        "error" : {
+          "code" : -402652913,
+          "domain" : "com.apple.mobiledevice",
+          "userInfo" : {
+            "FunctionName" : {
+              "string" : "AMDeviceRemoteMountPersonalizedBundle"
+            },
+            "LineNumber" : {
+              "int" : 2127
+            },
+            "NSLocalizedDescription" : {
+              "string" : "Error mounting image: 0xe800010f (kAMDMobileImageMounterPersonalizedBundleMissingVariantError: The bundle image is missing the requested variant for this device.)"
+            },
+            "NSUnderlyingError" : {
+              "error" : {
+                "code" : -402652913,
+                "domain" : "com.apple.mobiledevice",
+                "userInfo" : {
+                  "FunctionName" : {
+                    "string" : "-[PersonalizedImage mountImage:]"
+                  },
+                  "LineNumber" : {
+                    "int" : 1793
+                  },
+                  "NSLocalizedDescription" : {
+                    "string" : "Failed to initialize image properties: 0xe800010f (kAMDMobileImageMounterPersonalizedBundleMissingVariantError: The bundle image is missing the requested variant for this device.)"
+                  },
+                  "NSUnderlyingError" : {
+                    "error" : {
+                      "code" : -402652913,
+                      "domain" : "com.apple.mobiledevice",
+                      "userInfo" : {
+                        "FunctionName" : {
+                          "string" : "-[PersonalizedImage initializeImageProperties:]"
+                        },
+                        "LineNumber" : {
+                          "int" : 1039
+                        },
+                        "NSLocalizedDescription" : {
+                          "string" : "Failed to find image for variant/identity: (variant: DeveloperDiskImage | boardID: 34 | chipID: 32774 | securityDomain: 1)."
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "Options" : {
+        "dictionary" : {
+          "MountedBundlePath" : {
+            "url" : "file:///Library/Developer/DeveloperDiskImages/tvOS_DDI/"
+          },
+          "UseCredentials" : {
+            "bool" : false
+          }
+        }
+      }
+    }
+  },
+  "info" : {
+    "arguments" : [
+      "devicectl",
+      "device",
+      "info",
+      "ddiServices",
+      "-d",
+      "<UUID_REDACTED>",
+      "-j",
+      "/Users/<USER>/Desktop/HomePod_Recovery_Research/evidence/luna_hw007/raw/ddi_20260715_182509.json"
+    ],
+    "commandType" : "devicectl.device.info.ddiServices",
+    "environment" : {
+      "TERM" : "dumb"
+    },
+    "jsonVersion" : 2,
+    "outcome" : "failed",
+    "version" : "477.39"
+  }
+}

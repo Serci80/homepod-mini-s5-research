@@ -1,0 +1,21 @@
+Executable=/usr/libexec/diskarbitrationd
+Identifier=com.apple.diskarbitrationd
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=2003 flags=0x0(none) hashes=52+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=e596f96b06720daf5d79c64ea1272477b3927eed
+CandidateCDHashFull sha256=e596f96b06720daf5d79c64ea1272477b3927eed61dd8e5f50a96118b1322342
+Hash choices=sha256
+CMSDigest=e596f96b06720daf5d79c64ea1272477b3927eed61dd8e5f50a96118b1322342
+CMSDigestType=2
+CDHash=e596f96b06720daf5d79c64ea1272477b3927eed
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:28:06 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=76

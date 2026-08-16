@@ -1,0 +1,171 @@
+=== ioreg HomePod tree ===
++-o HomePod@01100000  <class IOUSBHostDevice, id 0x100015748, registered, matched, active, busy 0 (259 ms), retain 53>
+    {
+      "kUSBSerialNumberString" = "<YOUR_SERIAL>"
+      "bDeviceClass" = 0
+      "UsbAppleDeviceECID" = <YOUR_ECID>
+      "bDeviceSubClass" = 0
+      "iSerialNumber" = 3
+      "IOServiceDEXTEntitlements" = (("com.apple.developer.driverkit.transport.usb"))
+      "iProduct" = 2
+      "USB Serial Number" = "<YOUR_SERIAL>"
+      "USB Vendor Name" = "Apple Inc."
+      "USBSpeed" = 3
+      "IOPowerManagement" = {"PowerOverrideOn"=Yes,"DevicePowerState"=2,"CurrentPowerState"=2,"CapabilityFlags"=32768,"MaxPowerState"=2,"DriverPowerState"=0}
+      "bNumConfigurations" = 1
+      "kUSBProductString" = "HomePod"
+      "kUSBVendorString" = "Apple Inc."
+      "USB Product Name" = "HomePod"
+      "iManufacturer" = 1
+      "idVendor" = 1452
+      "Device Speed" = 2
+      "kUSBCurrentConfiguration" = 1
+      "idProduct" = 4784
+      "bcdDevice" = 1281
+      "UsbDeviceSignature" = <ac05b0120105303030303830303630303138433332383031413334303245000000fffe02020d000a0001>
+      "sessionID" = 2978123424247
+      "USB Address" = 1
+      "SupportsIPhoneOS" = Yes
+      "IOCFPlugInTypes" = {"<UUID_REDACTED>"="IOUSBHostFamily.kext/Contents/PlugIns/IOUSBLib.bundle"}
+      "USBPortType" = 5
+      "UsbPowerSinkAllocation" = 500
+      "bDeviceProtocol" = 0
+      "locationID" = 17825792
+      "kUSBAddress" = 1
+      "bcdUSB" = 528
+      "bMaxPacketSize0" = 64
+    }
+    
+
+=== AppleUSBHostiOSDevice match ===
++-o AppleUSBHostiOSDevice  <class AppleUSBHostiOSDevice, id 0x10001574b, !registered, !matched, active, busy 0, retain 5>
+    {
+      "IOClass" = "AppleUSBHostiOSDevice"
+      "CFBundleIdentifier" = "com.apple.driver.usb.AppleUSBHostiOSDevice"
+      "IOProviderClass" = "IOUSBHostDevice"
+      "idProductArray" = (4752,4768,4784)
+      "idProductMask" = 65520
+      "IOProbeScore" = 99000
+      "IOMatchedAtBoot" = Yes
+      "IOMatchCategory" = "IODefaultMatchCategory"
+      "IOPersonalityPublisher" = "com.apple.driver.usb.AppleUSBHostiOSDevice"
+      "idVendor" = 1452
+      "CFBundleIdentifierKernel" = "com.apple.driver.usb.AppleUSBHostiOSDevice"
+      "IOPrimaryDriverTerminateOptions" = Yes
+    }
+    
+
+=== usbmuxd list ===
+(eval):7: no such file or directory: /opt/homebrew/bin/idevice_id
+=== irecovery ===
+ERROR: Unable to connect to device
+ERROR: Unable to connect to device
+iPhone1,1 m68ap 0x00 0x8900 iPhone 2G
+iPhone1,2 n82ap 0x04 0x8900 iPhone 3G
+iPhone2,1 n88ap 0x00 0x8920 iPhone 3Gs
+iPhone3,1 n90ap 0x00 0x8930 iPhone 4 (GSM)
+iPhone3,2 n90bap 0x04 0x8930 iPhone 4 (GSM) R2 2012
+iPhone3,3 n92ap 0x06 0x8930 iPhone 4 (CDMA)
+iPhone4,1 n94ap 0x08 0x8940 iPhone 4s
+iPhone5,1 n41ap 0x00 0x8950 iPhone 5 (GSM)
+iPhone5,2 n42ap 0x02 0x8950 iPhone 5 (Global)
+iPhone5,3 n48ap 0x0a 0x8950 iPhone 5c (GSM)
+iPhone5,4 n49ap 0x0e 0x8950 iPhone 5c (Global)
+iPhone6,1 n51ap 0x00 0x8960 iPhone 5s (GSM)
+iPhone6,2 n53ap 0x02 0x8960 iPhone 5s (Global)
+iPhone7,1 n56ap 0x04 0x7000 iPhone 6 Plus
+iPhone7,2 n61ap 0x06 0x7000 iPhone 6
+iPhone8,1 n71ap 0x04 0x8000 iPhone 6s
+iPhone8,1 n71map 0x04 0x8003 iPhone 6s
+iPhone8,2 n66ap 0x06 0x8000 iPhone 6s Plus
+iPhone8,2 n66map 0x06 0x8003 iPhone 6s Plus
+iPhone8,4 n69ap 0x02 0x8003 iPhone SE (1st gen)
+iPhone8,4 n69uap 0x02 0x8000 iPhone SE (1st gen)
+iPhone9,1 d10ap 0x08 0x8010 iPhone 7 (Global)
+iPhone9,2 d11ap 0x0a 0x8010 iPhone 7 Plus (Global)
+iPhone9,3 d101ap 0x0c 0x8010 iPhone 7 (GSM)
+iPhone9,4 d111ap 0x0e 0x8010 iPhone 7 Plus (GSM)
+iPhone10,1 d20ap 0x02 0x8015 iPhone 8 (Global)
+iPhone10,2 d21ap 0x04 0x8015 iPhone 8 Plus (Global)
+iPhone10,3 d22ap 0x06 0x8015 iPhone X (Global)
+iPhone10,4 d201ap 0x0a 0x8015 iPhone 8 (GSM)
+iPhone10,5 d211ap 0x0c 0x8015 iPhone 8 Plus (GSM)
+=== remotectl ===
+<UUID_REDACTED> ncm-1            AudioAccessory5,1 B520AP   26.5 (23L471/-) -
+Found ncm-1 (ncm-device)
+	State: connected (connectable)
+	UUID: <UUID_REDACTED>
+	Product Type: AudioAccessory5,1
+	OS Build: 26.5 (23L471)
+	Messaging Protocol Version: 7
+	Encrypted RemoteXPC: disabled
+	Heartbeat:
+		0 heartbeats sent, 0 received
+	Properties: {
+		AppleInternal => false
+		CPUArchitecture => arm64e
+		ChipID => 32774
+		EffectiveProductionStatusSEP => true
+		EthernetMacAddress => <MAC_REDACTED>
+		HWModel => B520AP
+		HasSEP => true
+		HumanReadableProductVersionString => 26.5
+		ThinningProductType => AudioAccessory5,1
+		LocationID => 17825792
+		IsUIBuild => true
+		RegionInfo => D/A
+		HWModelDescriptionForUserVisibility => B520AP
+		RestoreLongVersion => 23.12.471.0.0,0
+		DeviceSupportsLockdown => true
+		EffectiveSecurityModeAp => true
+		SigningFuse => true
+		SupplementalBuildVersion => 23L471
+		InterfaceName => en12
+		BuildVersion => 23L471
+		OSVersion => 26.5
+		SensitivePropertiesVisible => true
+		Image4CryptoHashMethod => sha2-384
+		MobileDeviceMinimumVersion => 1827.100.14
+		ProductName => Apple TVOS
+		ProductType => AudioAccessory5,1
+		SerialNumber => H0KFT14GPQ1H
+		BootSessionUUID => <UUID_REDACTED>
+		BoardId => 34
+		DeviceColor => 1
+		EffectiveProductionStatusAp => true
+		EffectiveSecurityModeSEP => true
+		StoreDemoMode => false
+		UniqueChipID => 6969976034639918
+		UniqueDeviceID => <YOUR_UDID>
+		ProductTypeDescForUserVisibility => AudioAccessory5,1
+		OSInstallEnvironment => false
+		RemoteXPCVersionFlags => 72057594037927942
+		CertificateProductionStatus => true
+		CertificateSecurityMode => true
+		DeviceClass => AudioAccessory
+		DeviceEnclosureColor => 1
+		ModelNumber => MY5G2
+		RegionCode => D
+		SecurityDomain => 1
+		InterfaceIndex => 22
+		HardwarePlatform => t8006
+		Image4Supported => true
+		IsVirtualDevice => false
+	}
+=== devicectl ===
+Name       Hostname                    Identifier                             State                Model                     
+--------   -------------------------   ------------------------------------   ------------------   --------------------------
+Focus-RS   Focus-RS.coredevice.local   <UUID_REDACTED>   unavailable          iPhone 16 Pro (iPhone17,1)
+<DEVICE_NAME>    <DEVICE_NAME>.coredevice.local    <UUID_REDACTED>   available (paired)   AudioAccessory5,1         
+=== ps bindings ===
+root               115   0.1  0.0 435355824  11248   ??  Ss    4Jun26   0:00.79 /usr/libexec/remoted
+_usbmuxd         19467   0.0  0.0 435308624   5536   ??  Ss    1:52PM   0:00.02 /Library/Apple/System/Library/PrivateFrameworks/RemotePairing.framework/Versions/A/Resources/bin/RemotePairingDataVaultHelper
+<USER>            19464   0.0  0.0 435317312   4448   ??  Ss    1:52PM   0:00.03 /Library/Apple/System/Library/PrivateFrameworks/MobileDevice.framework/Versions/A/XPCServices/MDRemoteServiceSupport.xpc/Contents/MacOS/MDRemoteServiceSupport
+<USER>              497   0.0  0.0 435367824   7792   ??  S     4Jun26   0:01.74 /System/Library/PrivateFrameworks/AMPDevices.framework/Versions/A/Support/AMPDeviceDiscoveryAgent --launchd
+<USER>              491   0.0  0.0 435359344  11792   ??  S     4Jun26   0:11.50 /System/Library/CoreServices/audioaccessoryd
+_usbmuxd           141   0.0  0.0 435366240   6384   ??  Ss    4Jun26   0:05.47 /System/Library/PrivateFrameworks/MobileDevice.framework/Versions/A/Resources/usbmuxd -launchd
+root               101   0.0  0.0 435362032   7296   ??  Ss    4Jun26   0:12.54 /System/Library/PrivateFrameworks/MediaRemote.framework/Support/mediaremoted
+root               113   0.0  0.0 435360784  11792   ??  Ss    4Jun26   0:01.33 /usr/libexec/amfid
+<USER>            67405   0.0  0.0 435299744   1392   ??  S     5:27PM   0:00.00 grep --color=auto --exclude-dir=.bzr --exclude-dir=CVS --exclude-dir=.git --exclude-dir=.hg --exclude-dir=.svn --exclude-dir=.idea --exclude-dir=.tox --exclude-dir=.venv --exclude-dir=venv -E usbmuxd|MobileDevice|lockdownd|remoted|audioaccessoryd|AMPDevices|amfid
+<USER>            19475   0.0  0.0 435317696   4208   ??  Ss    1:52PM   0:00.01 /Library/Apple/System/Library/PrivateFrameworks/MobileDevice.framework/Versions/A/XPCServices/MDRemoteServiceSupport.xpc/Contents/MacOS/MDRemoteServiceSupport
+=== lsof usbmuxd (all perms) ===

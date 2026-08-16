@@ -1,0 +1,28 @@
+# Automatic file name / presence diff (not semantic causality)
+generated=2026-07-15T17:54:04Z
+
+## before EXTRACTS
+before_usb_pid=none
+before_sink_ma=n/a
+before_airplay_homepod=no_or_unknown
+before_raop_homepod=no_or_unknown
+before_airplay=no_or_unknown
+before_raop=no_or_unknown
+before_usb_pid=none
+before_sink=n/a
+
+## after EXTRACTS
+after_airplay=no_or_unknown
+after_raop=no_or_unknown
+after_usb_pid=none
+after_sink=n/a
+
+## HostAttached / battery (if present)
+### before host
+n/a
+### after host
+n/a
+### before battery
+n/a
+### after battery
+n/a

@@ -1,0 +1,45 @@
+{
+  "device_surfaces": [
+    {
+      "id": 1,
+      "art": "USB IOUSBHostDevice",
+      "name": "HomePod",
+      "detail": "idProduct 0x12B0 BootedOS serial 00008006<YOUR_ECID>",
+      "recovery_dfu": false
+    },
+    {
+      "id": 2,
+      "art": "CoreDevice",
+      "name": "HomePod",
+      "detail": "BE5777EF\u2026 connected (no DDI) HomePod.coredevice.local",
+      "recovery_dfu": false
+    },
+    {
+      "id": 3,
+      "art": "Bonjour _companion-link",
+      "name": "HomePod",
+      "detail": "ifindex 20 (USB-NCM)",
+      "recovery_dfu": false
+    },
+    {
+      "id": 4,
+      "art": "Bonjour _companion-link",
+      "name": "HomePod",
+      "detail": "ifindex 21 (USB-NCM)",
+      "recovery_dfu": false
+    },
+    {
+      "id": 5,
+      "art": "mDNS hostname",
+      "name": "HomePod.local",
+      "detail": "resolved via companion \u2192 :49153 rpMd=AudioAccessory5,1",
+      "recovery_dfu": false
+    }
+  ],
+  "finder_recent_folders_not_exact_HomePod": [
+    "HomePod_Audio_Research_Working",
+    "HomePod_Recovery_Research",
+    "homepod_install_trace_20260711_143512",
+    "homepod_trace_20260711_124203"
+  ]
+}

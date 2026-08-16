@@ -1,0 +1,21 @@
+Executable=/usr/sbin/sendmail
+Identifier=com.apple.sendmail
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=2283 flags=0x0(none) hashes=66+2 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=1f87fb03ec80308fed7d30fa41d332050b4e1f9b
+CandidateCDHashFull sha256=1f87fb03ec80308fed7d30fa41d332050b4e1f9bfa0d520894217ce0ed3d74ec
+Hash choices=sha256
+CMSDigest=1f87fb03ec80308fed7d30fa41d332050b4e1f9bfa0d520894217ce0ed3d74ec
+CMSDigestType=2
+CDHash=1f87fb03ec80308fed7d30fa41d332050b4e1f9b
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:10:36 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=68

@@ -1,0 +1,23 @@
+Executable=/System/Library/PrivateFrameworks/Install.framework/Frameworks/DistributionKit.framework/Versions/A/XPCServices/DistributionHelper.xpc/Contents/MacOS/DistributionHelper
+Identifier=com.apple.DistributionKit.DistributionHelper
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=773 flags=0x0(none) hashes=13+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha1=597935c91227a4961045ecc5bef7e28d2b65ebd1
+CandidateCDHashFull sha1=597935c91227a4961045ecc5bef7e28d2b65ebd1
+CandidateCDHash sha256=fb9779a1865a0ee57e58510385a1ab9a6f40afe5
+CandidateCDHashFull sha256=fb9779a1865a0ee57e58510385a1ab9a6f40afe5d3822fb63312230d589fe143
+Hash choices=sha1,sha256
+CMSDigest=35084501d1f24a1f9644dfc71dff63c8b8e54465138778247c8786f910af77fd
+CMSDigestType=2
+CDHash=fb9779a1865a0ee57e58510385a1ab9a6f40afe5
+Signature size=4523
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:21:35 AM
+Info.plist entries=22
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=92

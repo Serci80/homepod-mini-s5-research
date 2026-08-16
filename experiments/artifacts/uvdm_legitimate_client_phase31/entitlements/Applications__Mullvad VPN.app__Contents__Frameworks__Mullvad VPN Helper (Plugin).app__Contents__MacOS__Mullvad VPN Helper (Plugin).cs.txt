@@ -1,0 +1,21 @@
+Executable=/Applications/Mullvad VPN.app/Contents/Frameworks/Mullvad VPN Helper (Plugin).app/Contents/MacOS/Mullvad VPN Helper (Plugin)
+Identifier=net.mullvad.vpn.helper.Plugin
+Format=app bundle with Mach-O universal (x86_64 arm64)
+CodeDirectory v=20500 size=1961 flags=0x10000(runtime) hashes=50+7 location=embedded
+Hash type=sha256 size=32
+CandidateCDHash sha256=d0e462050c6f22b13bae3032c3b236ee788e5b8e
+CandidateCDHashFull sha256=d0e462050c6f22b13bae3032c3b236ee788e5b8e37f1a01cc86593436305dc2b
+Hash choices=sha256
+CMSDigest=d0e462050c6f22b13bae3032c3b236ee788e5b8e37f1a01cc86593436305dc2b
+CMSDigestType=2
+CDHash=d0e462050c6f22b13bae3032c3b236ee788e5b8e
+Signature size=9048
+Authority=Developer ID Application: Mullvad VPN AB (CKG9MXH72F)
+Authority=Developer ID Certification Authority
+Authority=Apple Root CA
+Timestamp=15 Jun 2026 at 10:34:48 AM
+Info.plist entries=15
+TeamIdentifier=CKG9MXH72F
+Runtime Version=26.0.0
+Sealed Resources version=2 rules=13 files=0
+Internal requirements count=1 size=192

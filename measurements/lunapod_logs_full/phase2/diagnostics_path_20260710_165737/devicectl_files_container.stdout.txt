@@ -1,0 +1,2 @@
+18:57:38  Acquired tunnel connection to device.
+18:57:38  Enabling developer disk image services.

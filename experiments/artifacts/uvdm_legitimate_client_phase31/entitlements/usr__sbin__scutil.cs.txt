@@ -1,0 +1,21 @@
+Executable=/usr/sbin/scutil
+Identifier=com.apple.scutil
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=2537 flags=0x0(none) hashes=69+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=3d78f27ee02320a7c713234ba33393e080e86075
+CandidateCDHashFull sha256=3d78f27ee02320a7c713234ba33393e080e860758ec572b88fd2dac3ce65991a
+Hash choices=sha256
+CMSDigest=3d78f27ee02320a7c713234ba33393e080e860758ec572b88fd2dac3ce65991a
+CMSDigestType=2
+CDHash=3d78f27ee02320a7c713234ba33393e080e86075
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=19 Nov 2025 at 6:39:16 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=64

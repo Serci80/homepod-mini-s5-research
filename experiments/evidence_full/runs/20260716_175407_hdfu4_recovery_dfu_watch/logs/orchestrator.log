@@ -1,0 +1,5 @@
+[2026-07-16T15:54:07Z] start dfu_pid_watch 120s @ 50ms background
+[2026-07-16T15:54:09Z] EnterRecovery send-once
+[2026-07-16T15:54:35Z] SoftExit send-once
+[2026-07-16T15:54:36Z] wait for watch to finish
+[2026-07-16T15:56:07Z] DONE /Users/<USER>/Desktop/HomePod_Recovery_Research/evidence/runs/20260716_175407_hdfu4_recovery_dfu_watch

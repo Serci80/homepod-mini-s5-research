@@ -1,0 +1,21 @@
+Executable=/usr/sbin/DevToolsSecurity
+Identifier=com.apple.dt.SamplingTools.DevToolsSecurity
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=484 flags=0x2000(library-validation) hashes=9+2 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=5c62eaad3dc50bb9101374167dbd6f474de24897
+CandidateCDHashFull sha256=5c62eaad3dc50bb9101374167dbd6f474de24897f7e3db6f1145ff70fcae148d
+Hash choices=sha256
+CMSDigest=5c62eaad3dc50bb9101374167dbd6f474de24897f7e3db6f1145ff70fcae148d
+CMSDigestType=2
+CDHash=5c62eaad3dc50bb9101374167dbd6f474de24897
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 4:56:16 AM
+Info.plist entries=16
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=92

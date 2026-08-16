@@ -1,0 +1,6 @@
+shim_off=3d6722
+(lldb) target create "/System/Library/PrivateFrameworks/MobileDevice.framework/Versions/A/MobileDevice"
+Current executable set to '/System/Library/PrivateFrameworks/MobileDevice.framework/Versions/A/MobileDevice' (arm64e).
+(lldb) image lookup -a 0x3d6722
+      Address: MobileDevice[0x00000000003d6722] (MobileDevice.__TEXT.__cstring + 212134)
+      Summary: ".shim.remote"

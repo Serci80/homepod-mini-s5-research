@@ -1,0 +1,21 @@
+Executable=/System/Library/CoreServices/ManagedClient.app/Contents/PlugIns/PasscodePolicy.profileDomainPlugin/Contents/MacOS/PasscodePolicy
+Identifier=com.apple.managedclient.profileplugin.PasscodePolicy
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=1101 flags=0x0(none) hashes=27+3 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=d0c14649522611d0187279d6d2da5513ef36bc92
+CandidateCDHashFull sha256=d0c14649522611d0187279d6d2da5513ef36bc9205fe8746b39b3654e77dc176
+Hash choices=sha256
+CMSDigest=d0c14649522611d0187279d6d2da5513ef36bc9205fe8746b39b3654e77dc176
+CMSDigestType=2
+CDHash=d0c14649522611d0187279d6d2da5513ef36bc92
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 7:53:27 AM
+Info.plist entries=20
+TeamIdentifier=not set
+Sealed Resources version=2 rules=3 files=0
+Internal requirements count=1 size=100

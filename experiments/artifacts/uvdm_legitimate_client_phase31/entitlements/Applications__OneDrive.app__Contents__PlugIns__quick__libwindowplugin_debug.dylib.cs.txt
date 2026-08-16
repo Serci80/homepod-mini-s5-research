@@ -1,0 +1,20 @@
+Executable=/Applications/OneDrive.app/Contents/PlugIns/quick/libwindowplugin_debug.dylib
+Identifier=libwindowplugin_debug
+Format=Mach-O universal (x86_64 arm64)
+CodeDirectory v=20400 size=2073 flags=0x0(none) hashes=59+2 location=embedded
+Hash type=sha256 size=32
+CandidateCDHash sha256=f6227b7e0d2bfb8ef1d2c9d33522d52163ce4b44
+CandidateCDHashFull sha256=f6227b7e0d2bfb8ef1d2c9d33522d52163ce4b440348e368fe55eaec4cd8787b
+Hash choices=sha256
+CMSDigest=f6227b7e0d2bfb8ef1d2c9d33522d52163ce4b440348e368fe55eaec4cd8787b
+CMSDigestType=2
+CDHash=f6227b7e0d2bfb8ef1d2c9d33522d52163ce4b44
+Signature size=9013
+Authority=Developer ID Application: Microsoft Corporation (UBF8T346G9)
+Authority=Developer ID Certification Authority
+Authority=Apple Root CA
+Timestamp=14 Dec 2024 at 6:09:48 AM
+Info.plist=not bound
+TeamIdentifier=UBF8T346G9
+Sealed Resources=none
+Internal requirements count=1 size=184

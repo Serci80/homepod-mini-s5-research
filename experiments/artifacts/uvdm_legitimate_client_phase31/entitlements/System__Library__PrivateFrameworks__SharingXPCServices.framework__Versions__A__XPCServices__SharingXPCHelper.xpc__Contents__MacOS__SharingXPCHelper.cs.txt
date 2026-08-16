@@ -1,0 +1,21 @@
+Executable=/System/Library/PrivateFrameworks/SharingXPCServices.framework/Versions/A/XPCServices/SharingXPCHelper.xpc/Contents/MacOS/SharingXPCHelper
+Identifier=com.apple.SharingXPCHelper
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=915 flags=0x0(none) hashes=18+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=15e98a1a88efd23dac04dc9e4fdf371bee4235ed
+CandidateCDHashFull sha256=15e98a1a88efd23dac04dc9e4fdf371bee4235eda50ef9cb071bf7b78c288c7e
+Hash choices=sha256
+CMSDigest=15e98a1a88efd23dac04dc9e4fdf371bee4235eda50ef9cb071bf7b78c288c7e
+CMSDigestType=2
+CDHash=15e98a1a88efd23dac04dc9e4fdf371bee4235ed
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=11 Nov 2025 at 8:14:21 AM
+Info.plist entries=21
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=76

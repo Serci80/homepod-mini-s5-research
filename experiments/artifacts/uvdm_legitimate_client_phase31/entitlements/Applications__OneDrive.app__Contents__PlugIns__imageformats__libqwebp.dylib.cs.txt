@@ -1,0 +1,20 @@
+Executable=/Applications/OneDrive.app/Contents/PlugIns/imageformats/libqwebp.dylib
+Identifier=libqwebp
+Format=Mach-O universal (x86_64 arm64)
+CodeDirectory v=20400 size=6252 flags=0x0(none) hashes=190+2 location=embedded
+Hash type=sha256 size=32
+CandidateCDHash sha256=d6937434be8de81ef31c3ef9b66306d27fb4d93f
+CandidateCDHashFull sha256=d6937434be8de81ef31c3ef9b66306d27fb4d93fa59d8557342494174c5d9c09
+Hash choices=sha256
+CMSDigest=d6937434be8de81ef31c3ef9b66306d27fb4d93fa59d8557342494174c5d9c09
+CMSDigestType=2
+CDHash=d6937434be8de81ef31c3ef9b66306d27fb4d93f
+Signature size=9013
+Authority=Developer ID Application: Microsoft Corporation (UBF8T346G9)
+Authority=Developer ID Certification Authority
+Authority=Apple Root CA
+Timestamp=14 Dec 2024 at 6:09:50 AM
+Info.plist=not bound
+TeamIdentifier=UBF8T346G9
+Sealed Resources=none
+Internal requirements count=1 size=168

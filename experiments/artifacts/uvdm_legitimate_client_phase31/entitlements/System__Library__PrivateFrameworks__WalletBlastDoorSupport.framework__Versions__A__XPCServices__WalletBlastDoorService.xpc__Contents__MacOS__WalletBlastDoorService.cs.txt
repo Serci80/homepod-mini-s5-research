@@ -1,0 +1,21 @@
+Executable=/System/Library/PrivateFrameworks/WalletBlastDoorSupport.framework/Versions/A/XPCServices/WalletBlastDoorService.xpc/Contents/MacOS/WalletBlastDoorService
+Identifier=com.apple.WalletBlastDoorService
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=761 flags=0x0(none) hashes=13+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=1ed7f3af7453855d54b06ad747cbed322cdfb7b3
+CandidateCDHashFull sha256=1ed7f3af7453855d54b06ad747cbed322cdfb7b311911a882fbf01e1711de451
+Hash choices=sha256
+CMSDigest=1ed7f3af7453855d54b06ad747cbed322cdfb7b311911a882fbf01e1711de451
+CMSDigestType=2
+CDHash=1ed7f3af7453855d54b06ad747cbed322cdfb7b3
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=11 Nov 2025 at 9:05:39 AM
+Info.plist entries=22
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=80

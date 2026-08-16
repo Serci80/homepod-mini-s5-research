@@ -1,0 +1,21 @@
+Executable=/usr/libexec/apache2/mod_auth_basic.so
+Identifier=com.apple.mod_auth_basic
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=593 flags=0x0(none) hashes=13+2 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=14b1900988c3540ffc52ae8f78888ff62ef61e7e
+CandidateCDHashFull sha256=14b1900988c3540ffc52ae8f78888ff62ef61e7ea52e4acf43d1caff1c1ee72b
+Hash choices=sha256
+CMSDigest=14b1900988c3540ffc52ae8f78888ff62ef61e7ea52e4acf43d1caff1c1ee72b
+CMSDigestType=2
+CDHash=14b1900988c3540ffc52ae8f78888ff62ef61e7e
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:13:26 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=72

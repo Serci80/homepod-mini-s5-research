@@ -1,0 +1,21 @@
+Executable=/usr/libexec/snmpd
+Identifier=com.apple.snmpd
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=616 flags=0x0(none) hashes=14+2 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=148bff29a1b6cb819ddba72c258fb29d06d67089
+CandidateCDHashFull sha256=148bff29a1b6cb819ddba72c258fb29d06d670896b96262312f2eb25cdba0984
+Hash choices=sha256
+CMSDigest=148bff29a1b6cb819ddba72c258fb29d06d670896b96262312f2eb25cdba0984
+CMSDigestType=2
+CDHash=148bff29a1b6cb819ddba72c258fb29d06d67089
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:14:30 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=64

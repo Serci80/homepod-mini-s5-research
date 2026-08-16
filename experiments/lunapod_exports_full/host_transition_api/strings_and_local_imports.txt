@@ -1,0 +1,245 @@
+=== AMPDevicesAgent strings around EnterRecovery / PutIntoDFU / recovery ===
+1962:NSt3__110__function6__funcIZN21StoreRequestScheduler27CheckRequestMescalConditionERKNS_10shared_ptrI12StoreRequestEENS2_15ChecksPerformedEE3$_0NS_9allocatorIS9_EEFvRK18StoreMescalSessionEEE
+1963:NSt3__110__function6__baseIFvRK18StoreMescalSessionEEE
+2020:NSt3__120__shared_ptr_pointerIPN4Impl22StoreMescalSessionImplENS_10shared_ptrIS2_E27__shared_ptr_default_deleteIS2_S2_EENS_9allocatorIS2_EEEE
+2021:NSt3__110shared_ptrIN4Impl22StoreMescalSessionImplEE27__shared_ptr_default_deleteIS2_S2_EE
+2022:NSt3__114default_deleteIN4Impl22StoreMescalSessionImplEEE
+2023:N4Impl30StoreMescalSessionSetupRequestE
+2024:NSt3__120__shared_ptr_pointerIPN4Impl30StoreMescalSessionSetupRequestEZN12StoreRequest9AllocatorIS2_E6CreateIJR8ITCFDataEEENS_10shared_ptrIS2_EEDpOT_EUlS3_E_NS_9allocatorIS2_EEEE
+2025:ZN12StoreRequest9AllocatorIN4Impl30StoreMescalSessionSetupRequestEE6CreateIJR8ITCFDataEEENSt3__110shared_ptrIS2_EEDpOT_EUlPS2_E_
+2026:NSt3__110__function6__funcIZN4Impl23StoreMescalSessionCache15ContinueRefreshERKNS_8weak_ptrIS3_EERK8ITCFDataNS_10shared_ptrINS2_22StoreMescalSessionImplEEEE3$_0NS_9allocatorISE_EEFvRK9ITCFErrorRK14ITCFDictionaryEEE
+2027:ZN4Impl23StoreMescalSessionCache15ContinueRefreshERKNSt3__18weak_ptrIS0_EERK8ITCFDataNS1_10shared_ptrINS_22StoreMescalSessionImplEEEE3$_0
+2028:NSt3__110__function6__funcIZN4Impl23StoreMescalSessionCache7RefreshEvE3$_0NS_9allocatorIS4_EEFvRK8StoreBagEEE
+2029:N4Impl29StoreMescalSessionCertRequestE
+2030:NSt3__120__shared_ptr_pointerIPN4Impl29StoreMescalSessionCertRequestEZN12StoreRequest9AllocatorIS2_E6CreateIJEEENS_10shared_ptrIS2_EEDpOT_EUlS3_E_NS_9allocatorIS2_EEEE
+2031:ZN12StoreRequest9AllocatorIN4Impl29StoreMescalSessionCertRequestEE6CreateIJEEENSt3__110shared_ptrIS2_EEDpOT_EUlPS2_E_
+2032:NSt3__110__function6__funcIZZN4Impl23StoreMescalSessionCache7RefreshEvENK3$_0clERK8StoreBagEUlRK9ITCFErrorRK14ITCFDictionaryE_NS_9allocatorISE_EEFvSA_SD_EEE
+2033:ZZN4Impl23StoreMescalSessionCache7RefreshEvENK3$_0clERK8StoreBagEUlRK9ITCFErrorRK14ITCFDictionaryE_
+2034:ZN4Impl23StoreMescalSessionCache7RefreshEvE3$_0
+2035:NSt3__110__function6__funcIZN4Impl23StoreMescalSessionCache15NotifyListenersENS_10shared_ptrINS2_22StoreMescalSessionImplEEENS3_20NotifyListenersFlagsEE3$_0NS_9allocatorIS8_EEFvvEEE
+2036:ZN4Impl23StoreMescalSessionCache15NotifyListenersENSt3__110shared_ptrINS_22StoreMescalSessionImplEEENS0_20NotifyListenersFlagsEE3$_0
+2037:NSt3__120__shared_ptr_pointerIPN4Impl23StoreMescalSessionCacheENS_10shared_ptrIS2_E27__shared_ptr_default_deleteIS2_S2_EENS_9allocatorIS2_EEEE
+2038:NSt3__110shared_ptrIN4Impl23StoreMescalSessionCacheEE27__shared_ptr_default_deleteIS2_S2_EE
+2039:NSt3__114default_deleteIN4Impl23StoreMescalSessionCacheEEE
+2040:NSt3__120__shared_ptr_pointerIPZNK19StoreAppleIDSession17GetRequestHeadersEvE14CompletionDataNS_10shared_ptrIS2_E27__shared_ptr_default_deleteIS2_S2_EENS_9allocatorIS2_EEEE
+2041:NSt3__110shared_ptrIZNK19StoreAppleIDSession17GetRequestHeadersEvE14CompletionDataE27__shared_ptr_default_deleteIS2_S2_EE
+2042:NSt3__114default_deleteIZNK19StoreAppleIDSession17GetRequestHeadersEvE14CompletionDataEE
+2347:28JRAppEventNativeEventFactory
+2348:17JRAppEventFactory
+2916:24ITADIProvisioningSession
+2917:26ITADIV1ProvisioningSession
+2918:27ITADIV15ProvisioningSession
+3590:NSt3__110__function6__funcIZ20NewIPodDelayedActionIRFvP19DulcimerHandlerDatabP30IPodSoftwareUpdateSessionStateEJRbDnEEbS4_OT_DpOT0_EUlvE_NS_9allocatorISF_EEFvvEEE
+3591:Z20NewIPodDelayedActionIRFvP19DulcimerHandlerDatabP30IPodSoftwareUpdateSessionStateEJRbDnEEbS1_OT_DpOT0_EUlvE_
+3627:NSt3__110__function6__funcIZ20NewIPodDelayedActionIRFvP19DulcimerHandlerDatabP30IPodSoftwareUpdateSessionStateEJbDnEEbS4_OT_DpOT0_EUlvE_NS_9allocatorISE_EEFvvEEE
+3628:Z20NewIPodDelayedActionIRFvP19DulcimerHandlerDatabP30IPodSoftwareUpdateSessionStateEJbDnEEbS1_OT_DpOT0_EUlvE_
+3703:NSt3__110__function6__funcINS_6__bindIRFvP30DeviceActivationSessionContextP15__CFHTTPMessageiEJS4_S6_RiEEENS_9allocatorISA_EEFvvEEE
+3704:NSt3__16__bindIRFvP30DeviceActivationSessionContextP15__CFHTTPMessageiEJS2_S4_RiEEE
+3705:NSt3__118__weak_result_typeIPFvP30DeviceActivationSessionContextP15__CFHTTPMessageiEEE
+5921:mescalSession.IsReady()
+6087:Provisioning session returned error.
+6097:StoreMescalSessionSetup
+6101:StoreMescalSessionCert
+6103:appleid_session
+6106:AKAppleIDSession
+6107:com.apple.iTunes.StoreAppleIDSession
+6108:StoreAppleIDSessionImpl::sDispatchQueue != nullptr
+6110:StoreAppleIDSession::IsSupported()
+6112:StoreAppleIDSessionImpl::sSession
+6116:mMescalSession != nullptr
+6990:gDiskArbSession != nullptr
+7508:nullptr != inFactory
+7528:nullptr == sAppEventFactory
+7535:nullptr != factory
+8060:kCGSSessionOnConsoleKey
+8061:sSessionID != 0
+8505:AMRestorableDeviceSetLogFileURL(mRestorableDeviceRef, logFileCFURL, ((CFStringRef) __builtin___CFStringMakeConstantString ("" "HostLogType" "")))
+8515:(UInt32)(mDFUDeviceRef != nullptr) + (UInt32)(mRecoveryDeviceRef != nullptr) + (UInt32)(mRestorableDeviceRef != nullptr) + (UInt32)(mMobileDeviceRef != nullptr) == 1
+8519:mRestorableDeviceRef == nullptr
+8520:mRestorableDeviceRef != nullptr
+8591:mPreemptiveDFUDeviceRef == nullptr && mPreemptiveRecoveryDeviceRef == nullptr && mPreemptiveRestoreDeviceRef == nullptr && mPreemptiveRestorableDeviceRef != nullptr
+8593:mPreemptiveRestorableDeviceRef == nullptr
+8607:restorableDeviceState != kAMRestorableDeviceStateUnknown
+8613:AMPDevicesAgent: Entering recovery mode, device %p
+8684:sys.UserSessionActivated
+8685:sys.UserSessionDeactivated
+9162:restorableDeviceRef
+9582:EditingSessionID
+10080:session != __null
+10084:sDASession != nullptr
+10378:VVViTSLOpenSyncSession
+10379:VVViTSLCloseSyncSession
+10395:mSessionCount != 0
+10400:sessionRef != nullptr
+10542:editingSessionID
+10559:(outChangeDataVar->mValidFields & kAMPLPlaylistChangeDataValidField_Var_EditingSessionID) != kAMPLPlaylistChangeDataValidFields_Var_None
+11602:AudioAccessory
+12501:mExportSession == __null
+12503:mExportSession != __null
+13044:editing-session-id
+13160:v24@?0@"AVAssetExportSession"8@"NSDictionary"16
+18295:activationSessionInfo.get()
+19423:mNuanceSession == nullptr
+19424:mSessionRefCount == 0
+19431:mSessionRefCount != 0
+19539:AMRestorableDeviceCopyRestoreModeDevice
+19541:sessionIterator != sMobileDeviceSessions.end()
+19542:sessionIterator->second.refCount != 0
+19543:sMobileDeviceStopSessionAndDisconnectTimer != kInvalidEventLoopTimerID
+19603:AMDeviceConnectAndStartSession failed (0x%08X)
+19604:AMDeviceEnterRecovery failed (0x%08X)
+19655:SessionFailure
+19672:BackupSessionFailure
+19700:timer == sMobileDeviceStopSessionAndDisconnectTimer
+19747:FactoryActivated
+19984:(UInt32)(device->dfuDeviceRef != nullptr) + (UInt32)(device->recoveryDeviceRef != nullptr) + (UInt32)(device->restorableDeviceRef != nullptr) + (UInt32)(device->podRef != nullptr) <= 1
+19989:createProgressDevice || (((dfuDeviceRef != nullptr) ^ (recoveryDeviceRef != nullptr) ^ (restorableDeviceRef != nullptr)) && ((dfuDeviceRef == nullptr) || (recoveryDeviceRef == nullptr) || (restorableDeviceRef == nullptr)))
+20000:mAMRestorableClientID != kMobileDeviceAMRestorableInvalidClientID
+20001:::AMRestorableDeviceUnregisterForNotifications( mAMRestorableClientID )
+20002:mRestorableBootedOSDevicesArray != nullptr
+20007:outNeedsEntitlementUpdate != nullptr
+20015:((dfuDeviceRef != nullptr) ^ (recoveryDeviceRef != nullptr) ^ (restorableDeviceRef != nullptr)) && ((dfuDeviceRef == nullptr) || (recoveryDeviceRef == nullptr) || (restorableDeviceRef == nullptr))
+20017:candidateRestorableDeviceRef
+20019:deviceEvent == kAMRestorableDeviceEventDiscovered || deviceEvent == kAMRestorableDeviceEventDisappeared
+20020:handler.mAMRestorableClientID != kMobileDeviceAMRestorableInvalidClientID
+20026:BootedOS
+20033:AMRestorableDeviceEnableExtraDFUDevices(deviceInfoDictionaryArray)
+20045:outEntitlementLevelIsSufficient != nullptr
+20565:sessionID
+20765:Request %{public}s(%d) needs Mescal session.
+20781:Scheduler was destroyed. Cannot set Mescal session in request %{public}s(%d)
+20782:Request %{public}s(%d) was cancelled. Cannot set Mescal session.
+20789:Error initializing Mescal session. Invalid data received.
+20790:StoreMescalSessionCache has gone away while setting up a Mescal context.
+21402:airtraffic> GrappaHostVerify failed (%d) with session id %u
+21405:airtraffic> GrappaHostSign failed (%d) with session id %u
+21513:AMDeviceConnectAndStartSession failed (0x%08X)
+21753:NULL export session returned! info %{public}@
+22162:entitlement test failed
+22168:activation> creating activation session info for device %{public}@
+22173:activation> failed to create activation session info for device %{public}@ (0x%08X)
+22174:activation> sending activation session request for device %{public}@
+22175:activation> completed activation session request for device %{public}@, status = %d, HTTP status = %u
+22176:activation> missing session info in response
+22177:activation> creating activation info for device %{public}@, session info length = %d
+22317:MobileDevice session for device %{public}@ (%p) timed out, disconnecting and reconnecting
+22361:AMDeviceStopSession returned 0x%08X for device %{public}@ (%p), ignoring
+22362:AMDeviceStopSession failed (0x%08X) for device %{public}@ (%p)
+22366:AMDeviceStartSession failed (0x%08X) for device %{public}@ (%p)
+22370:MobileDeviceCopyStringValueNoSession failed for %{public}@ (0x%08X) for device %{public}@ (%p)
+22378:AMDeviceCreateActivationSessionInfo failed (0x%08X) for device %{public}@ (%p)
+22408:Restorable product type ID is 0x%x
+22418:ignore-devices pref is set, ignoring restorable device
+22419:%{public}s is running; ignoring restorable device
+22420:mobile device is being restored by other process; ignoring restorable device
+22421:non-foreground user and idle; ignoring restorable device
+22424:Duplicate BootedOS appearance!
+22538:sync> failed to start session with device (%d / 0x%08X), initiating pairing
+22736:unsupported device class
+22839:T@"AVAssetExportSession",&,N,V_currentAVAssetExportSession
+22887:setCurrentAVAssetExportSession:
+22996:_currentAVAssetExportSession
+23214:currentAVAssetExportSession
+23236:defaultSessionConfiguration
+23535:objectIDForBootedOSDevice:
+23536:objectIDForDevice:onlyBootedOSMode:onlySetupComplete:
+23537:objectIDForRestorableDevice:
+23626:processRequestBlockOnMainThread:forDevice:onlyBootedOSMode:waitForDevice:withTimeoutBlock:
+23673:requestExportSessionForVideo:options:exportPreset:resultHandler:
+23716:sessionWithConfiguration:delegate:delegateQueue:
+24182:valueForEntitlement:
+24321:@"AVAssetExportSession"
+
+=== MobileDevice strings: PutIntoDFU / RebootToRecovery context ===
+193:DATA[ *kitchenmountedactual dialectmainly _blank'installexpertsif(typeIt also&copy; ">Termsborn inOptionseasterntalkingconcerngained ongoingjustifycriticsfactoryits ownassaultinvitedlastinghis ownhref="/" rel="developconcertdiagramdollarsclusterphp?id=alcohol);})();using a><span>vesselsrevivalAddressamateurandroidallegedillnesswalkingcentersqualifymatchesunifiedextinctDefensedied in
+2714:DATA[ *kitchenmountedactual dialectmainly _blank'installexpertsif(typeIt also&copy; ">Termsborn inOptionseasterntalkingconcerngained ongoingjustifycriticsfactoryits ownassaultinvitedlastinghis ownhref="/" rel="developconcertdiagramdollarsclusterphp?id=alcohol);})();using a><span>vesselsrevivalAddressamateurandroidallegedillnesswalkingcentersqualifymatchesunifiedextinctDefensedied in
+4940:UseFactoryService
+4973:com.apple.streaming_zip_conduit_factory
+7862:bootability bundle and dmg are missing, skipping for factory variant
+7999:AMRestorableDeviceRef
+8023:Factory - SA
+8024:factorysa
+8025:Factory - FA
+8026:factoryfa
+8229:The device has uncollected factory logs
+8685:Can't get DFU file for NULL options
+8759:Checking for uncollected factory logs on device....
+8761:Device has uncollected factory logs, aborting restore...
+9036:Factory
+9037:macOS Factory
+9191:SkipFactoryPreflightPersonalization
+9208:Factory - Software Download
+9249:RequestFactoryPrereleaseGlobalTrust
+9250:Ap,FactoryPrereleaseGlobalTrust
+9262:BasebandFactoryActivationKeyID
+9264:BasebandEnableFactoryDebug
+9806:Can't restore DFU device with NULL prepared boot options
+9814:Can't restore Port DFU device with NULL prepared boot options
+9840:Entering recovery mode
+10099:EnterRecovery
+10514:FactoryDiskImage
+10736:Could not enter recovery mode for device %u: %s
+10905:[MDRemoteServiceRebootToRecovery] MDRemoteServiceProxy returned an error: %@
+11485:Creating factory restore marker
+12090:Can't return DFU mode device from NULL restorable
+12096:Can't return DFU mode device for NULL restorable
+12097:Can't return DFU device since device is not in DFU mode
+12114:AMRestorableDeviceCopyPSDProbe
+12130:Can't add DFU devices with NULL dictionary
+12206:AMRestorableDevice
+12211:Failed to register AMRestorableDevice with CF Runtime
+12261:Can't generate fake tracking identifier for device that's not of type recovery or DFU
+12273:Failed to allocate AMRestorableDeviceRef
+12628:Can't generate fake tracking identifier for device that's not of type recovery, DFU, or Port DFU
+12730:mdrsDevice:%p attached to restorableDevice:%p, ECID:0x%lX
+12732:AMRestorableDeviceReboot
+12734:AMRestorableDeviceRebootToRecovery
+12735:AMRestorableDeviceCopyProperties
+12755:mdrsDevice:%p detached from restorableDevice:%p, ECID:0x%lX
+12826:Can't restore NULL AMRestorableDeviceRef
+12829:Can't restore device in this state - please reboot into Recovery or DFU
+12904:Failed to copy AMDevice from AMRestorableDevice
+12941:Can't get AMDeviceRef since device is not in state kAMRestorableDeviceStateBootedOS
+12943:Can't reboot with NULL restorableDevice
+12944:Can't reboot with NULL mdrsDevice
+12945:Can't reboot to recovery with NULL restorableDevice
+12946:Can't reboot to recovery with NULL mdrsDevice
+12947:Can't copy properties with NULL restorableDevice
+12948:Can't copy properties with NULL mdrsDevice
+12949:Failed to get properties from mdrsDevice
+14588:BbFactoryDebugEnable
+15386:BbFactoryActivationManifestKeyHash
+16183:_AMAuthInstallBundleSetBasebandFactoryDebugEnable
+16445:baseband fusing is being attempted but the Factory Debug entitlement was not requested. Please enable Factory Debug to fuse.
+16545:failed to add factory activation key hash to DER file
+16637:failed to add factory debug enable to DER file
+18554:size of factoryPostflightState or cometRootKeyId doesn't match
+18578:factory_postflight
+18587:FactoryPostflight revision: 
+18655:SE,FactoryMode
+
+=== CoreDevice strings PutIntoDFU ===
+202:EnterDFUAction
+296:EnterDFUCapability
+417:EnterDFU
+1520:com.apple.coredevice.action.enterdfu
+2012:Failed to put the device into DFU mode.
+2314:AudioAccessory1,2
+2316:AudioAccessory99,1
+3291:$s10CoreDevice8EnterDFUP
+4790:portDFU
+
+=== AMPDevices.framework imports ===
+no AMPDevices binary or no hits
+
+=== MobileDeviceUpdater imports ===
+_AMRestorableDeviceCopyAMDevice
+_AMRestorableDeviceCopyProductString
+_AMRestorableDeviceCopyUserFriendlyName
+_AMRestorableDeviceGetBoardID
+_AMRestorableDeviceGetChipID
+_AMRestorableDeviceGetState
+_AMRestorableDeviceNeedsUpdatedFramework
+_AMRestorableDeviceRegisterForNotifications
+_AMRestorableDeviceUnregisterForNotifications
+_kAMRestorableInvalidClientID

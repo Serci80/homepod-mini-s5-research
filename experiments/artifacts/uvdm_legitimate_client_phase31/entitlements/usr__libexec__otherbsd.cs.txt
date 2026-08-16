@@ -1,0 +1,21 @@
+Executable=/usr/libexec/otherbsd
+Identifier=com.apple.xpc.otherbsd
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=783 flags=0x0(none) hashes=14+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=ae9ece1baca77cfb016f0a00645d926f7181e7eb
+CandidateCDHashFull sha256=ae9ece1baca77cfb016f0a00645d926f7181e7eb03b7c1c9c45f9bfba5d74c72
+Hash choices=sha256
+CMSDigest=ae9ece1baca77cfb016f0a00645d926f7181e7eb03b7c1c9c45f9bfba5d74c72
+CMSDigestType=2
+CDHash=ae9ece1baca77cfb016f0a00645d926f7181e7eb
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 4:52:53 AM
+Info.plist entries=18
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=72

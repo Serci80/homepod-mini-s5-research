@@ -1,0 +1,680 @@
+=== AMPDevicesAgent SM + restore decision strings ===
+%{public}s of ECID 0x%016llX product type ID 0x%x %{public}s mode; %{public}susing MobileRestore
+( ((downloadManager) != __null) && (((downloadManager)->magic == 'down') ? true : HandleAssert(AssertCategory::None, "Assertion failure (expected to be true)", "(downloadManager)->magic == 'down'", "/AppleInternal/Library/BuildRoots/4~CB8fugAV789BpdCinTSmux8ZhujjWmzxSfQpt-0/Library/Caches/com.apple.xbs/Sources/Devices/iTunes/Application/DownloadManager.cpp", 10539, true)) )
+( ((downloadManager) != __null) && (((downloadManager)->magic == 'down') ? true : HandleAssert(AssertCategory::None, "Assertion failure (expected to be true)", "(downloadManager)->magic == 'down'", "/AppleInternal/Library/BuildRoots/4~CB8fugAV789BpdCinTSmux8ZhujjWmzxSfQpt-0/Library/Caches/com.apple.xbs/Sources/Devices/iTunes/Application/DownloadManager.cpp", 11359, true)) )
+( ((inDM) != __null) && (((inDM)->magic == 'down') ? true : HandleAssert(AssertCategory::None, "Assertion failure (expected to be true)", "(inDM)->magic == 'down'", "/AppleInternal/Library/BuildRoots/4~CB8fugAV789BpdCinTSmux8ZhujjWmzxSfQpt-0/Library/Caches/com.apple.xbs/Sources/Devices/iTunes/Application/DownloadManager.cpp", 15704, true)) )
+( ((inDM) != __null) && (((inDM)->magic == 'down') ? true : HandleAssert(AssertCategory::None, "Assertion failure (expected to be true)", "(inDM)->magic == 'down'", "/AppleInternal/Library/BuildRoots/4~CB8fugAV789BpdCinTSmux8ZhujjWmzxSfQpt-0/Library/Caches/com.apple.xbs/Sources/Devices/iTunes/Application/DownloadManager.cpp", 15762, true)) )
+( ((inDM) != __null) && (((inDM)->magic == 'down') ? true : HandleAssert(AssertCategory::None, "Assertion failure (expected to be true)", "(inDM)->magic == 'down'", "/AppleInternal/Library/BuildRoots/4~CB8fugAV789BpdCinTSmux8ZhujjWmzxSfQpt-0/Library/Caches/com.apple.xbs/Sources/Devices/iTunes/Application/DownloadManager.cpp", 18087, true)) )
+( ((inItem)->isContainer == false) && ((inItem)->leaf.downloadTransport.transportKind == kDownloadTransportKind_HTTP) )
+( ((inWorkTaskInfo) != __null) && (((inWorkTaskInfo)->magic == 'dwti') ? true : HandleAssert(AssertCategory::None, "Assertion failure (expected to be true)", "(inWorkTaskInfo)->magic == 'dwti'", "/AppleInternal/Library/BuildRoots/4~CB8fugAV789BpdCinTSmux8ZhujjWmzxSfQpt-0/Library/Caches/com.apple.xbs/Sources/Devices/iTunes/Application/DownloadManager.cpp", 8485, true)) )
+((UInt32)(deviceRef != nullptr) + (UInt32)(dfuDeviceRef != nullptr) + (UInt32)(recoveryDeviceRef != nullptr)) == 1
+((UInt32)(mMobileDeviceRef != nullptr) + (UInt32)(mDFUDeviceRef != nullptr) + (UInt32)(mRecoveryDeviceRef != nullptr)) == 1
+((databaseData->magic == 'db  ') ? true : HandleAssert(AssertCategory::None, "Assertion failure (expected to be true)", "databaseData->magic == 'db  '", "/AppleInternal/Library/BuildRoots/4~CB8fugAV789BpdCinTSmux8ZhujjWmzxSfQpt-0/Library/Caches/com.apple.xbs/Sources/Devices/iTunes/Application/Plugins.cpp", 699, true))
+((dfuDeviceRef != nullptr) ^ (recoveryDeviceRef != nullptr) ^ (restorableDeviceRef != nullptr)) && ((dfuDeviceRef == nullptr) || (recoveryDeviceRef == nullptr) || (restorableDeviceRef == nullptr))
+((handlerData != nullptr) ^ (recoveryDeviceRef != nullptr) ^ (dfuDeviceRef != nullptr)) && ((handlerData == nullptr) || (recoveryDeviceRef == nullptr) || (dfuDeviceRef == nullptr))
+((itemState > kDownloadItemState_DownloadPending) && (itemState < kDownloadItemState_DoneSuccessful)) || (itemState == kDownloadItemState_Init)
+((mPreemptiveDFUDeviceRef != nullptr) && (mPreemptiveRecoveryDeviceRef == nullptr) && (mPreemptiveRestoreDeviceRef == nullptr)) || ((mPreemptiveDFUDeviceRef == nullptr) && (mPreemptiveRecoveryDeviceRef != nullptr) && (mPreemptiveRestoreDeviceRef == nullptr)) || ((mPreemptiveDFUDeviceRef == nullptr) && (mPreemptiveRecoveryDeviceRef == nullptr) && (mPreemptiveRestoreDeviceRef != nullptr))
+((mobileDeviceDFUProductTypeID != 0) && (mobileDeviceRecoveryProductTypeID == 0)) || ((mobileDeviceDFUProductTypeID == 0) && (mobileDeviceRecoveryProductTypeID != 0))
+((plugin->magic == 'db  ') ? true : HandleAssert(AssertCategory::None, "Assertion failure (expected to be true)", "plugin->magic == 'db  '", "/AppleInternal/Library/BuildRoots/4~CB8fugAV789BpdCinTSmux8ZhujjWmzxSfQpt-0/Library/Caches/com.apple.xbs/Sources/Devices/iTunes/Application/Plugins.cpp", 120, true))
+((plugin->magic == 'encd') ? true : HandleAssert(AssertCategory::None, "Assertion failure (expected to be true)", "plugin->magic == 'encd'", "/AppleInternal/Library/BuildRoots/4~CB8fugAV789BpdCinTSmux8ZhujjWmzxSfQpt-0/Library/Caches/com.apple.xbs/Sources/Devices/iTunes/Application/Plugins.cpp", 103, true))
+((plugin->magic == 'plug') ? true : HandleAssert(AssertCategory::None, "Assertion failure (expected to be true)", "plugin->magic == 'plug'", "/AppleInternal/Library/BuildRoots/4~CB8fugAV789BpdCinTSmux8ZhujjWmzxSfQpt-0/Library/Caches/com.apple.xbs/Sources/Devices/iTunes/Application/Plugins.cpp", 84, true))
+((stream->magic == 'strm') ? true : HandleAssert(AssertCategory::None, "Assertion failure (expected to be true)", "stream->magic == 'strm'", "/AppleInternal/Library/BuildRoots/4~CB8fugAV789BpdCinTSmux8ZhujjWmzxSfQpt-0/Library/Caches/com.apple.xbs/Sources/Devices/Utilities/StreamUtilities.cpp", 21, true))
+((thisController->mPreemptiveDFUDeviceRef != nullptr) && (thisController->mPreemptiveRecoveryDeviceRef == nullptr) && (thisController->mPreemptiveMobileDeviceRef == nullptr)) || ((thisController->mPreemptiveDFUDeviceRef == nullptr) && (thisController->mPreemptiveRecoveryDeviceRef != nullptr) && (thisController->mPreemptiveMobileDeviceRef == nullptr)) || ((thisController->mPreemptiveDFUDeviceRef == nullptr) && (thisController->mPreemptiveRecoveryDeviceRef == nullptr) && (thisController->mPreemptiveMobileDeviceRef != nullptr))
+(UInt32)(device->deviceInfo.versionInfo.dfuProductTypeID != 0) + (UInt32)(device->deviceInfo.versionInfo.recoveryProductTypeID != 0) == 1
+(UInt32)(device->dfuDeviceRef != nullptr) + (UInt32)(device->recoveryDeviceRef != nullptr) + (UInt32)(device->restorableDeviceRef != nullptr) + (UInt32)(device->podRef != nullptr) <= 1
+(UInt32)(mDFUDeviceRef != nullptr) + (UInt32)(mRecoveryDeviceRef != nullptr) + (UInt32)(mRestorableDeviceRef != nullptr) + (UInt32)(mMobileDeviceRef != nullptr) == 1
+(device->recoveryPhase == RawIPodDevice::kRebooting) && (device->recoverySubState == RawIPodDevice::kWaitingForPostOperationAppearance)
+(device->recoveryPhase == RawIPodDevice::kSendingDFUFirmware) && (device->recoverySubState == RawIPodDevice::kWaitingForOperationCompletion)
+(deviceSoftwareType == kDeviceSoftwareTypeCarrierInfo) || (deviceUpdaterFamilyInfo.mobileDeviceDFUProductTypeID != 0)
+(deviceSoftwareType == kDeviceSoftwareTypeUpdate) || (deviceSoftwareType == kDeviceSoftwareTypeRestore) || (deviceSoftwareType == kDeviceSoftwareTypePurchasedUpgrade)
+(deviceSoftwareType == kDeviceSoftwareTypeWTF) || (deviceSoftwareType == kDeviceSoftwareTypeRecovery) || (deviceSoftwareType == kDeviceSoftwareTypeCarrierInfo) || (deviceSoftwareType == kDeviceSoftwareTypeDFUFirmware)
+(deviceUpdaterFamilyInfo.mobileDeviceDFUProductTypeID != 0) || (deviceUpdaterFamilyInfo.mobileDeviceRecoveryProductTypeID != 0)
+(inItem->downloadTargetType == 0) || (inItem->downloadTargetType == kDownloadDataDeliveryType_Pending)
+(isRetry == false && (mState == kRestoringWaitingForDownload || mState == kUpdatingWaitingForDownload || mState == kDownloadOnlyWaitingForDownload)) || (isRetry && (mState == kRestoringWaitingForController || mState == kUpdatingWaitingForController))
+(mState == kDownloadOnlyWaitingForDownload) || (mState == kUpdatingWaitingForDownload) || (mState == kRestoringWaitingForDownload)
+(mState == kRestoringWaitingForDFUToSecondDFURestore) || (mState == kRestoringWaitingForSecondDFUToRecoveryModeRestore) || (mState == kRestoringWaitingForRecoveryToSecondRecoveryModeRestore) || (mState == kRestoringWaitingForSecondRecoveryToRestoreModeRestore) || (mState == kRestoringWaitingForRestoreModeRestore)
+(mState == kRestoringWaitingForQueue) || (mState == kUpdatingWaitingForQueue) || (mState == kDownloadOnlyWaitingForQueue)
+(mState == kUpdating) || (mState == kRestoringWaitingForRecoveryModeAppearance) || (mState == kRestoringWaitingForMobileRestoreRestore)
+(mState == kUpdatingWaitingForDownload) || (mState == kRestoringWaitingForDownload) || (mState == kUpdatingWaitingForController) || (mState == kRestoringWaitingForController)
+(timeoutInMicros < 0x7FFFFFFFFFFFFFFFull) || ((completion->options & kCooperativeCompletionSupportsMultipleNotifies) != 0)
+(updateRestoreDeviceClass == kUpdateRestoreDeviceClassTraditionalIPod) || (updateRestoreDeviceClass == kUpdateRestoreDeviceClassMobileDevice)
+(userBoughtPurchasedUpgrade == false) || (optionalCarrierInfoWebBundleInfo == nullptr)
+*outDFUDeviceRef != nullptr
+-[AMPDevicesClientBroadcaster didCompleteEraseForDeviceWithIdentifier:withError:]
+-[AMPDevicesClientBroadcaster didStartEraseForDeviceWithIdentifier:]
+17JRAppEventFactory
+28JRAppEventNativeEventFactory
+48FindUpdateRestoreActionDelegateByObjectIDFunctor
+74IsUpdateRestoreActionDelegateWaitingForPromptToUnlockDeviceUserFlowFunctor
+::AMRecoveryModeDeviceReboot(mRecoveryDeviceRef) == kAMRestoreNoError
+::AMRecoveryModeDeviceReboot(recoveryDeviceRef) == kAMRestoreNoError
+::AMRecoveryModeDeviceSetAutoBoot(mRecoveryDeviceRef, false) == kAMRestoreNoError
+::AMRecoveryModeDeviceSetAutoBoot(recoveryDeviceRef, true) == kAMRestoreNoError
+::GetNewestKnownMobileDeviceRecoveryBundleInfoForProductType(deviceSoftwareType, 0, mDeviceUpdaterFamilyInfo, &webBundleInfo, nullptr)
+ADIProvisioningErase failed with error %d.
+AM*CopyAuthInstallPreflightOptions server not reachable
+AMDeviceEnterRecovery failed (0x%08X)
+AMDeviceSecureUpgradeApplication failed (0x%08X) for device %{public}@ (%p)
+AMPDevicesAgent: Entering recovery mode, device %p
+AMPDevicesAgent: Using MobileRestore state machine
+AMPDevicesAgent: Using iTunes state machine
+AMPDevicesAgent: Waiting for post-restore appearance
+AMRestorableDeviceCopyRestoreModeDevice
+AMRestorableDeviceEnableExtraDFUDevices(deviceInfoDictionaryArray)
+AMSEraseDevice failed (%d) for device %{public}@
+ATErrorTimeout
+AudioAccessory
+AuthInstallEnableSso
+AuthInstallRestoreBehavior
+AuthInstallSigningServerHost
+AuthInstallSigningServerPort
+AuthInstallSigningServerURL
+AuthInstallVariant
+BootedOS
+DFU product type ID is 0x%x
+DeviceClass
+Duplicate BootedOS appearance!
+ERROR: DFU restore complete callback called when device in phase %u, substate %u
+Erase
+EraseDevice
+EraseMobileDeviceFiber
+EraseMobileDeviceThread
+FactoryActivated
+Failed to register for MobileRestore notifications!
+Failed to unregister with MobileRestore!
+Family ID
+GetNewestKnownMobileDeviceRecoveryBundleInfoForProductType(deviceSoftwareType, securityEpoch, deviceUpdaterFamilyInfo, &webBundleInfo, nullptr)
+IntegratedCircuitCardIdentity
+IntegratedCircuitCardIdentity2
+InternationalMobileEquipmentIdentity
+InternationalMobileEquipmentIdentity2
+InternationalMobileSubscriberIdentity
+InternationalMobileSubscriberIdentity2
+IsAppleIOSDeviceClass(deviceClass)
+IsSoftwareRestoreOnlyDeviceClass(deviceClass) == false
+IsSoftwareRestoreOnlyDeviceClass(handlerData->deviceClass) == false
+IsSoftwareUpdateRestoreDeviceClass(deviceClass)
+IsSoftwareUpdateRestoreDeviceClass(mDeviceClass)
+JRCFTypeGetUInt32(value, &dfuOneProductTypeID)
+MbP?NSt3__110__function6__funcINS_17reference_wrapperI40CallFunctorWithStatusOnMainThreadFunctorEENS_9allocatorIS4_EEFvvEEE
+MobileDeviceGetDeviceClass failed (0x%08X) for device %{public}@
+MobileDeviceReverseDFUProductTypeIDs
+MobileDeviceUpgradeApplication failed (%08X)
+NSt3__110__function6__funcI48FindUpdateRestoreActionDelegateByObjectIDFunctorNS_9allocatorIS2_EEFbP40IIPodSoftwareUpdateRestoreActionDelegateEEE
+NSt3__110__function6__funcI74IsUpdateRestoreActionDelegateWaitingForPromptToUnlockDeviceUserFlowFunctorNS_9allocatorIS2_EEFbP40IIPodSoftwareUpdateRestoreActionDelegateEEE
+NSt3__110__function6__funcINS_6__bindIPFvjP24MobileDeviceEraseContextEJRKNS_12placeholders4__phILi1EEERS4_EEENS_9allocatorISD_EEFvjEEE
+NSt3__110__function6__funcINS_6__bindIRFv17ITIPodDeviceClassttEJRS3_RtS7_EEENS_9allocatorIS8_EEFvvEEE
+NSt3__110__function6__funcINS_6__bindIRFvj17ITIPodDeviceClassEJRjRS3_EEENS_9allocatorIS8_EEFvvEEE
+NSt3__110__function6__funcINS_6__bindIRFvj17ITIPodDeviceClassPK14__CFDictionaryEJRjRS3_S6_EEENS_9allocatorISB_EEFvvEEE
+NSt3__110__function6__funcIZN15CRawIPodHandler46PromptRecoveryModeUpdateOrRestoreDelayedActionEjE3$_0NS_9allocatorIS3_EEFvR13AskUserParamsEEE
+NSt3__110__function6__funcIZN15CRawIPodHandler46PromptRecoveryModeUpdateOrRestoreDelayedActionEjE3$_1NS_9allocatorIS3_EEFNS_10shared_ptrI12ProgressInfoEEvEEE
+NSt3__110__function6__funcIZN15CRawIPodHandler46PromptRecoveryModeUpdateOrRestoreDelayedActionEjE3$_2NS_9allocatorIS3_EEFNS_10shared_ptrI12ProgressInfoEEvEEE
+NSt3__110__function6__funcIZN40CIPodSoftwareUpdateRestoreActionDelegate31SetStateAndPerformRestoreActionENS2_5StateEPsE3$_0NS_9allocatorIS5_EEFPK14__CFDictionaryvEEE
+NSt3__110__function6__funcIZZN15CRawIPodHandler46PromptRecoveryModeUpdateOrRestoreDelayedActionEjENK3$_0clER13AskUserParamsEUlNS_10shared_ptrI8JRDialogEEsE_NS_9allocatorIS9_EEFvS8_sEEE
+NSt3__117reference_wrapperI40CallFunctorWithStatusOnMainThreadFunctorEE
+NSt3__118__weak_result_typeI40CallFunctorWithStatusOnMainThreadFunctorEE
+NSt3__118__weak_result_typeIPFv17ITIPodDeviceClassttEEE
+NSt3__118__weak_result_typeIPFvj17ITIPodDeviceClassEEE
+NSt3__118__weak_result_typeIPFvj17ITIPodDeviceClassPK14__CFDictionaryEEE
+NSt3__118__weak_result_typeIPFvjP24MobileDeviceEraseContextEEE
+NSt3__122__weak_result_type_impI40CallFunctorWithStatusOnMainThreadFunctorLb1EEE
+NSt3__134__binary_function_keep_layout_baseIj17ITIPodDeviceClassvEE
+NSt3__134__binary_function_keep_layout_baseIjP24MobileDeviceEraseContextvEE
+NSt3__134__maybe_derive_from_unary_functionI40CallFunctorWithStatusOnMainThreadFunctorLb0EEE
+NSt3__135__maybe_derive_from_binary_functionI40CallFunctorWithStatusOnMainThreadFunctorLb0EEE
+NSt3__16__bindIPFvjP24MobileDeviceEraseContextEJRKNS_12placeholders4__phILi1EEERS2_EEE
+NSt3__16__bindIRFv17ITIPodDeviceClassttEJRS1_RtS5_EEE
+NSt3__16__bindIRFvj17ITIPodDeviceClassEJRjRS1_EEE
+NSt3__16__bindIRFvj17ITIPodDeviceClassPK14__CFDictionaryEJRjRS1_S4_EEE
+NeedsIPodUpgrade
+PostSoftwareUpdateSystemNotification( handlerData->objectID, handlerData->deviceClass, (newUserSoftwareVersion != nullptr ? newUserSoftwareVersion->ToString() : ITString()) )
+RestoreTimeout
+SupportedProductTypeIDs
+SupportedProductTypes
+Timeout getting request headers from secondary cooperative thread.
+Updater Family ID
+ValidateIPodDeviceInfo(deviceInfo, podRef, deviceClass, volumeSpecValid ? &volumeSpec : nullptr)
+Variant
+ZN15CRawIPodHandler46PromptRecoveryModeUpdateOrRestoreDelayedActionEjE3$_0
+ZN15CRawIPodHandler46PromptRecoveryModeUpdateOrRestoreDelayedActionEjE3$_1
+ZN15CRawIPodHandler46PromptRecoveryModeUpdateOrRestoreDelayedActionEjE3$_2
+ZN40CIPodSoftwareUpdateRestoreActionDelegate31SetStateAndPerformRestoreActionENS_5StateEPsE3$_0
+ZZN15CRawIPodHandler46PromptRecoveryModeUpdateOrRestoreDelayedActionEjENK3$_0clER13AskUserParamsEUlNSt3__110shared_ptrI8JRDialogEEsE_
+airtraffic> cannot accept application "%{public}@" ("%{public}@") (%{public}s) (user id = %llu, downloader id = %llu, family id = %llu, key id = %llu)
+artworkDownloadDSID
+buildVariant
+clientRef != nullptr && ((clientRef->magic == 'clie') ? true : HandleAssert(AssertCategory::None, "Assertion failure (expected to be true)", "clientRef->magic == 'clie'", "/AppleInternal/Library/BuildRoots/4~CB8fugAV789BpdCinTSmux8ZhujjWmzxSfQpt-0/Library/Caches/com.apple.xbs/Sources/Devices/iTunes/iPod/iPodSupport.cpp", 1304, true))
+createProgressDevice == false || progressDeviceFamilyID != kIPodUnknownFamilyID || progressDeviceDeviceClassHint != kITIPodDeviceClassUnknown
+createProgressDevice || (((dfuDeviceRef != nullptr) ^ (recoveryDeviceRef != nullptr) ^ (restorableDeviceRef != nullptr)) && ((dfuDeviceRef == nullptr) || (recoveryDeviceRef == nullptr) || (restorableDeviceRef == nullptr)))
+device %{public}@ not in booted OS mode (%d)
+device->dfuDeviceClass == kDFUDeviceClassMobileDevice
+device->dfuDeviceRef == nullptr
+deviceClass
+deviceClass != 0
+deviceClass != __null
+deviceClass != kITIPodDeviceClassUnknown
+deviceClass != nullptr
+deviceClass == kITIPodDeviceClassAppleIPod
+deviceClassIsSupported
+deviceUpdaterFamilyInfo.mobileDeviceRecoveryProductTypeID == 0
+dfuDeviceRef != nullptr
+didCompleteEraseForDeviceWithIdentifier:withError:
+didStartEraseForDeviceWithIdentifier:
+dontAskDownloadArtwork
+dontWarnBonjourTimeout
+enqueueRequestBlock:forDevice:withTimeout:withTimeoutBlock:
+erase error %d (%s)
+erase not in progress for device %{public}@
+erase> %d%%
+handlerData->deviceClass == kITIPodDeviceClassAppleIPod
+handlerData->waitingForSyncLock == false
+iPod->deviceClass != kITIPodDeviceClassUnknown
+iPodDFU-%04X-%08X
+iPodDeviceClass
+inItem->category != kDownloadCategory_Unknown
+inItem->downloadTargetType == kDownloadDataDeliveryType_File
+inLeafInfo->downloadItem->downloadTargetType == kDownloadDataDeliveryType_File
+inLeafInfo->downloadItem->status != kDownloadMgrErr_SegmentHashMismatch
+inParam1 == (void *)kDownloadDataDeliveryType_File
+inParams->mDataDeliveryType == kDownloadDataDeliveryType_File
+info != nullptr && ((info->magic == 'srai') ? true : HandleAssert(AssertCategory::None, "Assertion failure (expected to be true)", "info->magic == 'srai'", "/AppleInternal/Library/BuildRoots/4~CB8fugAV789BpdCinTSmux8ZhujjWmzxSfQpt-0/Library/Caches/com.apple.xbs/Sources/Devices/Utilities/StreamUtilities.cpp", 2453, true))
+info != nullptr && ((info->magic == 'srai') ? true : HandleAssert(AssertCategory::None, "Assertion failure (expected to be true)", "info->magic == 'srai'", "/AppleInternal/Library/BuildRoots/4~CB8fugAV789BpdCinTSmux8ZhujjWmzxSfQpt-0/Library/Caches/com.apple.xbs/Sources/Devices/Utilities/StreamUtilities.cpp", 752, true))
+ipsw-variant
+isEraseInProgressForDevice:withReply:
+itemState > kDownloadItemState_Init
+kRestoringPreparingForReboot
+kRestoringWaitingForDFUToSecondDFURestore
+kRestoringWaitingForMobileRestoreCommitStashBag
+kRestoringWaitingForMobileRestoreRestore
+kRestoringWaitingForPostRebootDFUOrRecoveryModeAppearance
+kRestoringWaitingForRecoveryModeAppearance
+kRestoringWaitingForRecoveryToSecondRecoveryModeRestore
+kRestoringWaitingForRestoreModeAppearance
+kRestoringWaitingForRestoreModeRestore
+kRestoringWaitingForSecondDFUAppearance
+kRestoringWaitingForSecondDFUToRecoveryModeRestore
+kRestoringWaitingForSecondRecoveryModeAppearance
+kRestoringWaitingForSecondRecoveryToRestoreModeRestore
+kUpdating
+mDeviceClass != kITIPodDeviceClassAppleTV
+mNextState == kRestoring || mNextState == kRestoringWaitingForDownload
+mPreemptiveDFUDeviceRef == nullptr && mPreemptiveRecoveryDeviceRef == nullptr && mPreemptiveRestoreDeviceRef == nullptr && mPreemptiveRestorableDeviceRef != nullptr
+mRestorableBootedOSDevicesArray != nullptr
+mState != kRestoring
+mState != kUpdating
+mState == kRestoringWaitingForDownload || mState == kUpdatingWaitingForDownload || mState == kDownloadOnlyWaitingForDownload
+mState == kRestoringWaitingForMobileRestoreCommitStashBag
+not ready for shutdown; connected recovery/dfu devices
+nullptr != factory
+nullptr != inFactory
+nullptr == sAppEventFactory
+objectIDForBootedOSDevice:
+objectIDForDevice:onlyBootedOSMode:onlySetupComplete:
+openAndWaitWithUpgrade:error:
+outDeviceClass != nullptr
+outRecoveryProductTypeID != nullptr
+processRequestBlockOnMainThread:forDevice:onlyBootedOSMode:waitForDevice:withTimeoutBlock:
+processRequestBlockOnMainThread:withTimeoutBlock:
+productTypeID != 0
+productTypeIDNumber != nullptr
+productTypeIDString != nullptr
+productTypeIDsArray != nullptr
+productTypeIDsDictionary != nullptr
+recoveryProductTypeID != 0
+recoveryProductTypeIDsDictionary != nullptr
+registerForEraseProgressForDevice:withReply:
+restore> calling erase
+restore> returned from erase
+restoreDevice:fromBackup:withPassword:setPasswordInKeychain:eraseDevice:withReply:
+sAFCVolumeRestoreModeAppearanceCallback == callback
+sAFCVolumeRestoreModeAppearanceCallback == nullptr
+scData->IsWaitingForCompletion() == true
+setEmbeddedIntegratedCircuitCardIdentity:
+setIntegratedCircuitCardIdentity2:
+setIntegratedCircuitCardIdentity:
+setInternationalMobileEquipmentIdentity2:
+setInternationalMobileEquipmentIdentity:
+setInternationalMobileSubscriberIdentity2:
+setInternationalMobileSubscriberIdentity:
+setRecoveryModeTitle:
+setup> device id %016llX, family id %u, software version %{public}s, build version %{public}s, serial number %{public}s
+setup> device id %016llX, product type %{public}s, product version %{public}s, build version %{public}s, family id %u, serial number %{public}s
+setup> iTunesPrefs.plist not found, assuming device was erased
+setup> restoring erased device %{public}@ from backup "%{public}@"
+software-upgrade
+speech> family id changed (%u vs. %u)
+state == kRestoring || state == kRestoringWaitingForDownload
+support> transitioning from USB to WiFi
+support> transitioning from WiFi to USB
+thisController->mState == kUpdating
+timeoutInMicros <= 0x7FFFFFFFFFFFFFFFull
+unknown family ID; using MobileRestore
+updateRestoreDeviceClass == kUpdateRestoreDeviceClassMobileDevice
+updateRestoreDeviceClass == kUpdateRestoreDeviceClassTraditionalIPod
+updateRestoreDeviceParams.updateRestoreDeviceClass == kUpdateRestoreDeviceClassMobileDevice
+upgrade
+upgrade-keybag
+upgradeHLSSubscriptionKey
+userHasActivatedFullScreenVisualizer
+variantOptionsDict != nullptr && JRCFDictionaryGetUInt32( variantOptionsDict, ((CFStringRef) __builtin___CFStringMakeConstantString ("" "AssetParts" "")), &assetParts )
+waitForProperty:onObject:withTimeout:withMainThreadCallback:progressInfo:resultObject:
+
+=== AMPDeviceDiscoveryAgent ===
+((stream->magic == 'strm') ? true : HandleAssert(AssertCategory::None, "Assertion failure (expected to be true)", "stream->magic == 'strm'", "/AppleInternal/Library/BuildRoots/4~CB8fugAV789BpdCinTSmux8ZhujjWmzxSfQpt-0/Library/Caches/com.apple.xbs/Sources/Devices/Utilities/StreamUtilities.cpp", 21, true))
+(timeoutInMicros < 0x7FFFFFFFFFFFFFFFull) || ((completion->options & kCooperativeCompletionSupportsMultipleNotifies) != 0)
+AMRestorableDeviceRegisterForNotificationsForDevices failed: %{public}@
+AMRestoreEnableExtraDFUDevices(): %d
+ATTACHED
+AudioAccessory
+BootedOS
+DISAPPEARED
+DeviceClass
+Ignoring restorable device event due to running application: %{public}@
+ProductType
+Recovery
+Registered for restorable device notifications
+RestorableDevice
+T@"NSMutableDictionary",&,N,V_restorableDeviceDisappearanceDictionary
+TI,N,V_productTypeID
+Ti,N,V_restorableClientID
+Unregistered for restorable device notifications
+_productTypeID
+_restorableClientID
+_restorableDeviceDisappearanceDictionary
+clearing AMPDeviceModeErase for device %{public}@
+device attached
+deviceAttached:
+deviceClass
+didCompleteEraseForDeviceWithIdentifier:withError:
+didRemoveDeviceWithIdentifier:hasRecoveryDevice:
+didStartEraseForDeviceWithIdentifier:
+erase completed
+erase started
+handleIPodDFURestorableDeviceEvent: %{public}@ %{public}@
+handleIPodDFURestorableDeviceEvent:withDevice:
+handleRestorableDeviceEvent: %{public}@ %{public}@ %{public}@ %{public}@
+handleRestorableDeviceEvent:withDevice:
+handleiPodDiskDisappeared:
+iPod DFU disappeared
+iPod DFU discovered
+iPod disk disappeared
+iPod disk disappeared: %{public}@
+iPodDFU-%04X-%08X
+ignoring DFU device event; update/restore in progress for this device
+ignoring eject request for device %{public}@ due to AMPDeviceModeErase
+ignoring kAMDeviceAttached action for device %p; unsupported device class "%{public}@"
+ignoring kAMDeviceAttached action for wrong droid
+ignoring kAMDeviceAttached action; WiFi syncing not enabled
+ignoring kAMDeviceAttached action; update/restore in progress for this device
+ignoring kAMDeviceAttached for device %p; nil device name/class
+ignoring kAMDeviceDetached action for device %{public}@ due to AMPDeviceModeErase
+ignoring restorable device event; unknown device class
+ignoring restorable device event; unsupported device
+ignoring restorable device event; update/restore in progress for this device
+info != nullptr && ((info->magic == 'srai') ? true : HandleAssert(AssertCategory::None, "Assertion failure (expected to be true)", "info->magic == 'srai'", "/AppleInternal/Library/BuildRoots/4~CB8fugAV789BpdCinTSmux8ZhujjWmzxSfQpt-0/Library/Caches/com.apple.xbs/Sources/Devices/Utilities/StreamUtilities.cpp", 2453, true))
+info != nullptr && ((info->magic == 'srai') ? true : HandleAssert(AssertCategory::None, "Assertion failure (expected to be true)", "info->magic == 'srai'", "/AppleInternal/Library/BuildRoots/4~CB8fugAV789BpdCinTSmux8ZhujjWmzxSfQpt-0/Library/Caches/com.apple.xbs/Sources/Devices/Utilities/StreamUtilities.cpp", 752, true))
+isDeviceClassSupported:
+kAMDeviceAttached %{public}@
+productType
+productTypeID
+productTypeID = %u, productType = %{public}@, deviceClass = %{public}@
+received erase completed notification for device %{public}@
+received erase started notification for device %{public}@
+recovery mode
+registerForEraseProgressForDevice:withReply:
+registerForRestorableDeviceNotifications
+restorable disappeared
+restorable discovered
+restorableClientID
+restorableDeviceDisappearanceDictionary
+setDeviceClass:
+setProductType:
+setProductTypeID:
+setRestorableClientID:
+setRestorableDeviceDisappearanceDictionary:
+setting AMPDeviceModeErase for device %{public}@
+shouldIgnoreRestorableDeviceEvent:
+switching to recovery mode for device %{public}@
+timeoutInMicros <= 0x7FFFFFFFFFFFFFFFull
+unregisterForRestorableDeviceNotifications
+v28@0:8i16^{__AMRestorableDevice=}20
+
+=== MobileDevice restore orchestration ===
+%@ not found in buildIdentity
+%@: Recovery mode failed (result = %d)
+%@: Recovery mode succeeded
+%s [input]: BuildIdentity %s 
+%s: AMAuthInstallBundleCopyBuildIdentityForVariant() failed: %d
+%s: AMAuthInstallBundleCopyBuildIdentityForVariant() returned a NULL srcBuildIdentity
+%s: Couldn't find variant in restoreOptions ,continue to check if recoveryOS variant present.
+%s: Found MacOSVariant - setting as recovery variant: %@
+%s: Found variant: %@
+%s: _AMAuthInstallBundleCopyOverrideBuildIdentity() failed: %d
+%s: buildIdentity is NULL
+%s: buildIdentityCallback is NULL
+%s: buildIdentityTags is NULL
+%s: buildIdentityTags is NULL or of invalid type
+%s: failed to copy build variant
+%s: failed to copy variant
+%s: variant is NULL
+%sDFU mode device disconnected with ECID: 0x%lX
+'%@' not found in buildIdentity
+--restore_variant
+-[Ace3RestoreInfoFirmwareCopierBackDeploy firmwareKeyFromBuildIdentityDict:deviceInfo:]
+/AppleInternal/Applications/AppleConnect.app/Contents/Frameworks
+/AppleInternal/Applications/AppleConnect.app/Contents/Frameworks/SSOClient.framework
+/AppleInternal/BuildRoot/Library/Caches/com.apple.xbs/Sources/AppleFileConduit/AppleFileConduit-284.82.1/afc.c
+/AppleInternal/BuildRoot/Library/Caches/com.apple.xbs/Sources/AppleFileConduit/AppleFileConduit-284.82.1/client-async.c
+/AppleInternal/BuildRoot/Library/Caches/com.apple.xbs/Sources/AppleFileConduit/AppleFileConduit-284.82.1/client-sync.c
+/AppleInternal/BuildRoot/Library/Caches/com.apple.xbs/Sources/AppleFileConduit/AppleFileConduit-284.82.1/connection.c
+/AppleInternal/BuildRoot/Library/Caches/com.apple.xbs/Sources/AppleFileConduit/AppleFileConduit-284.82.1/platform.c
+/AppleInternal/BuildRoot/Library/Caches/com.apple.xbs/Sources/MobileDevice/MobileDevice-1827.100.17.100.1/Source/AMDevicePowerAssertion.c
+/AppleInternal/BuildRoot/Library/Caches/com.apple.xbs/Sources/MobileInstallation/MobileInstallation-1513.80.6/patch.c
+/AppleInternal/BuildRoot/Library/Caches/com.apple.xbs/Sources/PurpleReverseProxy/PurpleReverseProxy-104.40.3/Common/RPSocket.cpp
+/AppleInternal/BuildRoot/Library/Caches/com.apple.xbs/Sources/PurpleReverseProxy/PurpleReverseProxy-104.40.3/Common/Utilities.c
+/AppleInternal/BuildRoot/Library/Caches/com.apple.xbs/Sources/PurpleReverseProxy/PurpleReverseProxy-104.40.3/ReverseProxyHost/ReverseProxyHost.c
+/AppleInternal/BuildRoot/Library/Caches/com.apple.xbs/Sources/PurpleReverseProxy/PurpleReverseProxy-104.40.3/Socks5/Socks5Server.c
+/AppleInternal/Library/Frameworks
+/AppleInternal/XBS/Bundles/XBS.bundle/Contents/Resources/CBL/usr/local/cbl/Frameworks
+/System/AppleInternal/Library/Frameworks
+21AMBootedOSDeviceProxy
+<!DOCTYPE html PUBLIC "nt-Type" content="text/<meta http-equiv="Conteransitional//EN" "http:<html xmlns="http://www-//W3C//DTD XHTML 1.0 TDTD/xhtml1-transitional//www.w3.org/TR/xhtml1/pe = 'text/javascript';<meta name="descriptionparentNode.insertBefore<input type="hidden" najs" type="text/javascri(document).ready(functiscript type="text/javasimage" content="http://UA-Compatible" content=tml; charset=utf-8" />
+<Recovery Mode Device %p>
+<div id Official worldwide.aria-labelthe planetand it wasd" value="looking atbeneficialare in themonitoringreportedlythe modernworking onallowed towhere the innovative</a></div>soundtracksearchFormtend to beinput id="opening ofrestrictedadopted byaddressingtheologianmethods ofvariant ofChristian very largeautomotiveby far therange frompursuit offollow thebrought toin Englandagree thataccused ofcomes frompreventingdiv style=his or hertremendousfreedom ofconcerning0 1em 1em;Basketball/style.cssan earliereven after/" title=".com/indextaking thepittsburghcontent">
+AMAuthInstallBundleCopyBuildIdentityForVariant
+AMAuthInstallBundleCopyBuildIdentityForVariant failed
+AMAuthInstallBundleCopyBuildIdentityForVariant failed (err: %d)
+AMAuthInstallBundleCopyBuildIdentityForVariant failed to create buildIdentity
+AMAuthInstallBundleCopyBuildIdentityForVariant failed.
+AMAuthInstallBundleCopyBuildIdentityForVariant returned NULL
+AMAuthInstallBundleCopyFullPathForBuildIdentityKey
+AMAuthInstallBundleCopyPublishedVariantsArray
+AMAuthInstallBundleCopyPublishedVariantsArray failed
+AMAuthInstallBundleCopyPublishedVariantsArray returned NULL
+AMAuthInstallBundleCreateURLForKeyEntryInBuildIdentity
+AMAuthInstallBundleGetBuildIdentityVersionData
+AMAuthInstallGetFirstVariantInBundle
+AMAuthInstallSetMacOSVariantIsPresent failed to set Mac OS varaint present status.
+AMAuthInstallSetMacOSVariantIsPresent failed to set Mac OS variantlibusbrestore/AMRAuthInstall.c is present.
+AMAuthInstallSetRecoveryOSVariant failed to set  recovery OS variant.
+AMAuthInstallSetRecoveryOSVariant failed to set recovery OS variant for restore
+AMAuthInstallUpdaterCopyBuildIdentityTags
+AMBootedOSResolveSystemRestoreImageOptions
+AMBootedOSResolveTrustCacheOptions
+AMDeviceSecureUpgradeApplication failed: 0x%08x (%d)
+AMRAuthInstallCopyBootedOSTrustObjectOverride failed
+AMRAuthInstallCopyBuildIdentity failed
+AMRAuthInstallCopyBuildIdentity failed to create buildIdentity
+AMRAuthInstallCopyBuildIdentity failed to create buildIdentity.
+AMRAuthInstallCopyRecoveryOSVariant
+AMRAuthInstallCopyVariant failed
+AMRestorePerformRestoreModeRestoreWithError failed with error: %ld
+AMSEraseDeviceRequest
+Ace is in ADFU mode, trying to read mode again after 1000ms
+Ap,FactoryPrereleaseGlobalTrust
+ApInRomDFU
+Apple Mobile Device (DFU Mode)
+Apple Mobile Device (Recovery Mode)
+AppleInternalProfile
+AppleTCONDP835RestoreInfoCreateRequest: BuildIdentity is NULL in input options
+AppleTCONDP855RestoreInfoCreateRequest: BuildIdentity is NULL in input options
+AudioAccessory
+AudioAccessory1,1
+AudioAccessory1,2
+AudioAccessory5,1
+AudioAccessory6,1
+AudioAccessory99,1
+AudioAccessory99,2
+AuthInstallRecoveryOSVariant
+AuthInstallVariant
+AuthInstallVariant not found in restore options
+BMU,ForceFirmwareUpgrade
+Bad protocol upgrade message
+BasebandEnableFactoryDebug
+BasebandFactoryActivationKeyID
+BbEraseAllEnable
+BbFactoryActivationManifestKeyHash
+BbFactoryDebugEnable
+BootedOS
+BootedOS device. Asking it for its minimum supported framework version.
+BootedOSFDRTrustData
+BootedOSFDRTrustObject
+BuildIdentity
+BuildIdentity is NULL in input options
+BuildIdentityApplyOverrides
+BuildIdentityDict
+BuildIdentityDictV2
+BuildIdentityOverride
+BuildIdentityTags
+Can't check production status on NULL restore mode device
+Can't copy URL for bundle resource without variant
+Can't copy env variable since device is not in recovery mode
+Can't copy restore bundle URL with NULL variant
+Can't copy supported variants with NULL args
+Can't copy supported variants with NULL board config
+Can't copy supported variants without metadata
+Can't create pre-manifest without variant
+Can't get AMDeviceRef since device is not in state kAMRestorableDeviceStateBootedOS
+Can't get var size without variant of behavior
+Can't get variants config with NULL content
+Can't handle FUD request without variant
+Can't handle all flash request without variant
+Can't handle request without variant
+Can't resolve recovery OS variant with NULL proxy
+Can't restore BootedOS (RSD) device with NULL boot options
+Can't restore BootedOS device with NULL boot options
+Can't restore device in this state - please reboot into Recovery or DFU
+Can't return DFU device since device is not in DFU mode
+Can't return DFU mode device for NULL restorable
+Can't return DFU mode device from NULL restorable
+Can't return recovery mode device for device in different state
+Can't return recovery mode device from NULL restorable
+Can't return restore mode device from NULL restorable
+Can't send blind command since device is not in recovery mode
+Can't send command since device is not in recovery mode
+Can't send dump_console command since device is not in recovery mode
+Can't send file since device is not in recovery mode
+Checking for uncollected factory logs on device....
+Copyright javascriptconditionseverything<p class="technologybackground<a class="management&copy; 201javaScriptcharactersbreadcrumbthemselveshorizontalgovernmentCaliforniaactivitiesdiscoveredNavigationtransitionconnectionnavigationappearance</title><mcheckbox" techniquesprotectionapparentlyas well asunt', 'UA-resolutionoperationstelevisiontranslatedWashingtonnavigator. = window.impression&lt;br&gt;literaturepopulationbgcolor="#especially content="productionnewsletterpropertiesdefinitionleadershipTechnologyParliamentcomparisonul class=".indexOf("conclusiondiscussioncomponentsbiologicalRevolution_containerunderstoodnoscript><permissioneach otheratmosphere onfocus="<form id="processingthis.valuegenerationConferencesubsequentwell-knownvariationsreputationphenomenondisciplinelogo.png" (document,boundariesexpressionsettlementBackgroundout of theenterprise("https:" unescape("password" democratic<a href="/wrapper">
+Could not enter recovery mode for device %u: %s
+Could not upgrade package on device, error: %s, pathToApplication: %@
+Couldn't find Recovery OS Variant.
+Couldn't find recovery OS variant , continue without recovery OS install
+Couldn't find recovery OS variant in the restore variant based on the behavior based variant.
+Couldn't find recovery OS variant in the restore variant.
+CreateDataFromFile: Missing kAppleTCONDP835BuildIdentityPathKey
+CreateDataFromFile: Missing kAppleTCONDP855BuildIdentityPathKey
+CreateFileData: Missing kSavageBuildIdentityInfoKey
+CreateFileData: Missing kSavageBuildIdentityPathKey
+CreateFileData: Missing kSavageOptionBuildIdentity
+Creating factory restore marker
+Creating timer to monitor transition
+DATA[ *kitchenmountedactual dialectmainly _blank'installexpertsif(typeIt also&copy; ">Termsborn inOptionseasterntalkingconcerngained ongoingjustifycriticsfactoryits ownassaultinvitedlastinghis ownhref="/" rel="developconcertdiagramdollarsclusterphp?id=alcohol);})();using a><span>vesselsrevivalAddressamateurandroidallegedillnesswalkingcentersqualifymatchesunifiedextinctDefensedied in
+DFU mode device
+DFU mode device connected with ECID: 0x%llX
+Device Transition timeout has been overridden by PRDoc. It's now %d seconds
+Device disappeared during transition
+Device disappeared while preparing restore (either device gone offline while waiting for restore to commence, or USB connection was lost
+Device disconnected before transition
+Device disconnected during transition
+Device has uncollected factory logs, aborting restore...
+Device is not in restore mode
+Device never disconnected during transition
+DeviceClass
+DeviceClass: %@
+Did not find a recognizable Filesystem. Assuming HFS variant/LwVM.
+EnterRecovery
+Entering AMRestorePerformTADRestore
+Entering recovery mode
+Erase
+Error processing client request for protocol upgrade
+FDRBootedOSTrustObjectFile
+Factory
+Factory - FA
+Factory - SA
+Factory - Software Download
+FactoryDiskImage
+FactoryPostflight revision: 
+Failed to allocate supported variants array
+Failed to copy auth install options in DFU mode.
+Failed to copy auth install options in Port DFU mode.
+Failed to copy preflight options during recovery mode restore.
+Failed to copy supported variants for board config
+Failed to create recovery OS variant , no recovery variant in options nor restore variant.
+Failed to find buildIdentity for undefined main os variant therefor couldn't set recovery OS variant
+Failed to find image for variant/identity: (variant: %@ | boardID: %@ | chipID: %@ | securityDomain: %@).
+Failed to get DeviceClass from Info in BuildIdentity, continuing...
+Failed to get Variant from Info in BuildIdentity, continuing...
+Failed to get copy of variant.
+Failed to get field key path %@ from the buildIdentity
+Failed to get kAMAuthInstallBuildIdentityProductMarketingVersion path from the buildIdentity
+Failed to get recovery path and variant from restore options.
+Failed to get recovery variant.
+Failed to locate build identity for device and variant
+Failed to read build variant.
+Failed to remove timer when transitioning device returned
+Failed to restore device in DFU mode.
+Failed to restore device in Port DFU mode.
+Failed to restore device in recovery mode, libusbrestore error:%d
+Failed to retrieve DeviceClass.
+Failed to retrieve DeviceClass: 0x%08x (%s: %@)
+Failed to setup timer to watch device transition
+First message is not a protocol upgrade, assuming Mux socket
+ForceFirmwareUpgrade
+Found restore behavior %@ , removing the variant to use the defined behavior.
+Found unsupported restore behavior %@ , ignoreing the behavior.
+Gave up waiting for device to transition from %@ state to %@ state. 
+Getting baseband firmware from variant: %@
+Image matching variant '%@/%@' is already mounted.
+Info.DeviceClass
+Info.MacOSVariant
+Info.RecoveryVariant
+Info.Variant
+Info.VariantContents.DFU
+Info.VariantContents.Firmware
+Info.VariantContents.RestoreKernelCache
+Info.VariantSupportsGlobalSigning
+Insufficient space for upgrade install
+MacOS variant present, using MacOS restore path
+MacOSVariantPresent
+Missing kT200BuildIdentityInfoKey
+Missing kT200BuildIdentityPathKey
+Missing kT200OptionBuildIdentity
+No recovery variant found in bundle, continue without recovery OS installation.
+No variants exist for board config
+No variants exist for device
+Port DFU mode device connected at locationID: 0x%llX
+PortDFU mode device
+Preparing device connected again but it was never in disconnected state?!? This is a bug! - either we got a duplicate connect event, or never got the disconnect event.
+Preparing device connected again, waiting for prepare to complete
+Preparing to mount %@ on %@ (deviceClass: %@ ecid: %@ trustcache: %@)
+Probably forced into DFU mode externally
+Recovery mode device connected with ECID: 0x%lX
+Recovery mode device disconnected with ECID: 0x%lX
+RecoveryOSBuildIdentityOverride
+RequestFactoryPrereleaseGlobalTrust
+Restore Behavior specified - skipping recovery variant: %@
+SE,FactoryMode
+SavageUpdaterCreateRequest: BuildIdentity is NULL in input options
+SkipFactoryPreflightPersonalization
+T@"NSString",&,N,V_imageVariant
+T@"NSString",C,N,V_deviceClass
+The but notdensityBritainChineselack oftributeIreland" data-factorsreceivethat isLibraryhusbandin factaffairsCharlesradicalbroughtfindinglanding:lang="return leadersplannedpremiumpackageAmericaEdition]&quot;Messageneed tovalue="complexlookingstationbelievesmaller-mobilerecordswant tokind ofFirefoxyou aresimilarstudiedmaximumheadingrapidlyclimatekingdomemergedamountsfoundedpioneerformuladynastyhow to SupportrevenueeconomyResultsbrothersoldierlargelycalling.&quot;AccountEdward segmentRobert effortsPacificlearnedup withheight:we haveAngelesnations_searchappliedacquiremassivegranted: falsetreatedbiggestbenefitdrivingStudiesminimumperhapsmorningsellingis usedreversevariant role="missingachievepromotestudentsomeoneextremerestorebottom:evolvedall thesitemapenglishway to  AugustsymbolsCompanymattersmusicalagainstserving})();
+The device has uncollected factory logs
+Third Party Client: buildIdentity
+Third Party Client: buildIdentityDict
+Timer fired to timeout transitioning device
+TransitionTimeout
+Transitioning
+Transitioning device returned, continuing restore.
+URLSession:taskIsWaitingForConnectivity:
+USBDeviceClassName
+Unexpected protocol upgrade type
+Unexpected/unsupported async command '%@' sent by device.  Upgrade your restore tools?
+Unexpected/unsupported command '%@' sent by device.  Upgrade your restore tools?
+Unknown Async Command: Upgrade restore tools?
+Unknown Command: Upgrade restore tools?
+Update install not possible to this variant
+Upgrade
+Upgrade restores using an HFS restore volume when FormatForAPFS => True are not supported.
+UseFactoryService
+Variant
+Variant %@ doesn't exist for %@
+VariantSupportsGlobalSigning isn't set, will tolerate failure to obtain global manifest
+_AMAuthInstallBundleCopyOverrideBuildIdentity
+_AMAuthInstallBundleCopyOverrideBuildIdentityRecoveryOS
+_AMAuthInstallBundleGetMatchingSoftwareCoprocessorBuildIdentity
+_AMAuthInstallBundleSetBasebandFactoryDebugEnable
+_AMRestoreModeDeviceResolveSystemRestoreImage: failed to resolve system restore Image
+_AMRestoreModeDeviceResolveSystemRestoreImage: failed to resolve trust cache
+_UpgradeCallbacksToCurrent
+__isPlatformOrVariantPlatformVersionAtLeast
+_createRecoveryMinPartitionSize failure - no recovery variant in restore options.
+_deviceClass
+_handleBuildIdentityRequest
+_imageVariant
+_resolveBundlePathOptions for restore mode failed
+_resolveBundlePathOptions(true) for recovery mode failed
+_resolveSystemRestoreImageOptions
+_resolveSystemRestoreImageOptions failed
+bDeviceClass
+baseband fusing is being attempted but the Factory Debug entitlement was not requested. Please enable Factory Debug to fuse.
+bootability bundle and dmg are missing, skipping for factory variant
+buildIdentity is NULL
+buildIdentityTags = %@
+buildIdentityTags not an array
+com.apple.mobiledevice.automation_upgrade.connect
+com.apple.mobiledevice.automation_upgrade.discovery
+com.apple.streaming_zip_conduit_factory
+couldn't find source bundle path or variant for source boot object request
+couldn't find variant for source boot object request
+deviceClass
+entertainmentunderstanding = function().jpg" width="configuration.png" width="<body class="Math.random()contemporary United Statescircumstances.appendChild(organizations<span class=""><img src="/distinguishedthousands of communicationclear"></div>investigationfavicon.ico" margin-right:based on the Massachusettstable border=internationalalso known aspronunciationbackground:#fpadding-left:For example, miscellaneous&lt;/math&gt;psychologicalin particularearch" type="form method="as opposed toSupreme Courtoccasionally Additionally,North Americapx;backgroundopportunitiesEntertainment.toLowerCase(manufacturingprofessional combined withFor instance,consisting of" maxlength="return false;consciousnessMediterraneanextraordinaryassassinationsubsequently button type="the number ofthe original comprehensiverefers to the</ul>
+eraseInstall
+factory_postflight
+factoryfa
+factorysa
+failed to add erase all enable to DER file
+failed to add factory activation key hash to DER file
+failed to add factory debug enable to DER file
+failed to copy build variant %d
+failed to copy device identity or variant name for global manifest request
+failed to copy variant
+failed to find key FDRSupport in variant
+failed to find published variants in bundle: %@
+failed to find varinat in AMRAuthInstallCopyVariant
+failed to get restore bundle path, couldn't set recovery OS variant
+failed to translate restore bundle path to URL, couldn't set recovery OS variant
+fatal recovery mode radio error
+firmwareKeyFromBuildIdentityDict:deviceInfo:
+fwData and buildIdentity are nullptr
+imageVariant
+initWithDevice:bundleURL:imageVariant:options:
+initWithDevice:remoteDevice:bundleURL:imageVariant:options:
+initWithRemoteDevice:bundleURL:imageVariant:options:
+kAMAuthInstallErrorBadBuildIdentity
+kAMDMobileImageMounterPersonalizedBundleMissingVariantError
+kAMDMobileImageMounterPersonalizedVariantAlreadyMountedError
+kSEOptionBuildIdentity
+macOS Factory
+no BuildIdentity specified, skipping the baseband update.
+no recovery OS variant found in BuildManifest.plist
+no variant found in BuildManifest.plist
+no variant published for this device (chipID=0x%08X boardID=0x%X secDom=%d bbChipId=0x%08X) in build manifest
+publishedVariants is not a CFArray
+recovery mode device
+requested recovery OS variant: %@
+requested restore behavior: %@
+requested variant: %@
+rtKitKeyFromBuildIdentityDict:
+searching for variant %@ (%d recovery)
+setDeviceClass:
+setImageVariant:
+size of factoryPostflightState or cometRootKeyId doesn't match
+updaterTags missing buildIdentityTags
+validateDeviceInfoAgainstBuildIdentity
+variant
+variant != NULL
+variant "%@" isn't published for this device (chipID=0x%08X boardID=0x%X secDom=%d bbChipId=0x%08X) in build manifest
+variant not specified, will use first variant found for this device in build manifest
+x-intnt-buildvariant

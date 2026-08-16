@@ -1,0 +1,26 @@
+4:	inet6 ::1 prefixlen 128 
+5:	inet6 <PRIVATE_IPV6>lo0 prefixlen 64 scopeid 0x1 
+12:	ether <MAC_REDACTED>
+17:	ether <MAC_REDACTED>
+22:	ether <MAC_REDACTED>
+28:	ether <MAC_REDACTED>
+34:	ether <MAC_REDACTED>
+39:	ether <MAC_REDACTED>
+44:	ether <MAC_REDACTED>
+50:	ether <MAC_REDACTED>
+51:	inet6 <PRIVATE_IPV6>n0 prefixlen 64 secured scopeid 0xb 
+58:	ether <MAC_REDACTED>
+73:	ether <MAC_REDACTED>
+74:	inet6 <PRIVATE_IPV6>wdl0 prefixlen 64 scopeid 0xd 
+80:	ether <MAC_REDACTED>
+81:	inet6 <PRIVATE_IPV6>llw0 prefixlen 64 scopeid 0xe 
+87:	inet6 <PRIVATE_IPV6>utun1 prefixlen 64 scopeid 0x10 
+90:	inet6 <PRIVATE_IPV6>utun2 prefixlen 64 scopeid 0x11 
+93:	inet6 <PRIVATE_IPV6>utun3 prefixlen 64 scopeid 0x12 
+96:	inet6 <PRIVATE_IPV6>utun4 prefixlen 64 scopeid 0x13 
+98:en13: flags=8863<UP,BROADCAST,SMART,RUNNING,SIMPLEX,MULTICAST> mtu 1500
+100:	ether <MAC_REDACTED>
+101:	inet6 <PRIVATE_IPV6>n13 prefixlen 64 secured scopeid 0x14 
+106:en12: flags=8863<UP,BROADCAST,SMART,RUNNING,SIMPLEX,MULTICAST> mtu 1500
+108:	ether <MAC_REDACTED>
+109:	inet6 <PRIVATE_IPV6>n12 prefixlen 64 scopeid 0x15 

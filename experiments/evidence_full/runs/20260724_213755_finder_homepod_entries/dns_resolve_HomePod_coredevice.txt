@@ -1,0 +1,6 @@
+DATE: ---Fri 24 Jul 2026---
+21:38:58.858  ...STARTING...
+Timestamp     A/R  Flags         IF  Hostname                               Address                                      TTL
+21:38:58.859  Add  40000003      -1  HomePod.coredevice.local.              <PRIVATE_IPV6><0>  4500
+21:38:58.859  Add  40000002      -1  HomePod.coredevice.local.              <PRIVATE_IPV6><0>  4500
+21:38:58.977  Add  2              0  HomePod.coredevice.local.              0.0.0.0                                      60   No Such Record

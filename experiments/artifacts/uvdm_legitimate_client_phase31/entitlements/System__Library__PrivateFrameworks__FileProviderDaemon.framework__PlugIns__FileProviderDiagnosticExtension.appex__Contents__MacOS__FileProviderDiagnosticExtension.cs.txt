@@ -1,0 +1,21 @@
+Executable=/System/Library/PrivateFrameworks/FileProviderDaemon.framework/PlugIns/FileProviderDiagnosticExtension.appex/Contents/MacOS/FileProviderDiagnosticExtension
+Identifier=com.apple.FileProviderDaemon.diagnostic
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=928 flags=0x0(none) hashes=18+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=bdcea0c898b9f8787842fad7b881b83fcf62401d
+CandidateCDHashFull sha256=bdcea0c898b9f8787842fad7b881b83fcf62401d047cc19c182fb48a94501683
+Hash choices=sha256
+CMSDigest=bdcea0c898b9f8787842fad7b881b83fcf62401d047cc19c182fb48a94501683
+CMSDigestType=2
+CDHash=bdcea0c898b9f8787842fad7b881b83fcf62401d
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 8:08:55 AM
+Info.plist entries=24
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=88

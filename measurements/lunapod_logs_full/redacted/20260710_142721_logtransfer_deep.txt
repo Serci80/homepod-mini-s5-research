@@ -1,0 +1,3 @@
+==== /System/Library/PrivateFrameworks/OSAnalytics.framework/Versions/A/OSAnalytics ====
+==== /System/Library/PrivateFrameworks/OSAnalyticsPrivate.framework/Versions/A/OSAnalyticsPrivate ====
+==== /usr/libexec/remoted ====

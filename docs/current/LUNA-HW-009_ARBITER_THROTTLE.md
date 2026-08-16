@@ -16,8 +16,8 @@
 | Composite: Mux + 2× NCM → usbmuxd + en12/en13 | HW-008 `ioreg_homepod_r_*`; iface map |
 | Sink: **`UsbPowerSinkAllocation=500`**, Host **`kUSBBusCurrentAllocation=500`**, Port-Limit 3000 mA | HW-008 `power_pd_*`; HW-002 `hpm_power_*` / `power_*` |
 | Lockdown: **`HostAttached=true`**, **`TrustedHostAttached=true`**, **`ExternalConnected=true`**, `HasBattery=false` | HW-008 plists |
-| Unter dokumentiertem Mac-USB (2026-07-15): HomePod **`Wohnzimmer (2)` wirbt kein `_airplay`/`_raop`** | HW-007 `mdns_air_raop_browse_*`; HW-002 `dns_airplay_*` |
-| „Wohnzimmer“ AirPlay am 15.07. = **AppleTV14,1**, nicht HomePod | `airplay_resolve_20260715_183432.txt` |
+| Unter dokumentiertem Mac-USB (2026-07-15): HomePod **`<DEVICE_NAME>` wirbt kein `_airplay`/`_raop`** | HW-007 `mdns_air_raop_browse_*`; HW-002 `dns_airplay_*` |
+| „<DEVICE_NAME>“ AirPlay am 15.07. = **AppleTV14,1**, nicht HomePod | `airplay_resolve_20260715_183432.txt` |
 | Trotzdem über USB-NCM: **HAP :54164** und **Companion :49153** TCP OK | HW-007/008 `hap_companion_ncm_*`, `ncm_services_*` |
 | CoreDevice: connected, paired, DevMode on, **kein DDI** | `devicectl_*` |
 | **Kein** A/B Power-only vs Mac-USB in den Artefakten | HW-008/007 todos; DFU-Hulk Split-Tests SKIP |
@@ -76,7 +76,7 @@ Es gibt nur den Zustand „Mac = Datenhost + Stromquelle“. Kein Messpunkt mit 
 
 ## 6. Fehlende Daten (genau)
 
-1. **Kontrollierter Power-only-Lauf** (Apple-USB-C-Netzteil, Kabel ohne/kein Mac-Host): LED-Notiz, Zeitstempel, dns-sd `_airplay`/`_raop` für `Wohnzimmer (2)` / `AudioAccessory5,1`, optional Foto LED.  
+1. **Kontrollierter Power-only-Lauf** (Apple-USB-C-Netzteil, Kabel ohne/kein Mac-Host): LED-Notiz, Zeitstempel, dns-sd `_airplay`/`_raop` für `<DEVICE_NAME>` / `AudioAccessory5,1`, optional Foto LED.  
 2. **Sofort danach Mac-USB-Baseline** denselben Tag: dieselben Beobachtungen + Lockdown HostAttached/ExternalConnected + ioreg 500 mA.  
 3. PD-CC-/PDO-Trace (optional, nicht für Erstentscheid nötig).  
 4. Dokumentierte Stromquelle für Jul-12-AirPlay-Captures (nachträglich nicht rekonstruierbar).  
@@ -95,7 +95,7 @@ Es gibt nur den Zustand „Mac = Datenhost + Stromquelle“. Kein Messpunkt mit 
 | 0 | Baseline-Notiz: derzeit Mac-USB, LED, AirPlay-Browse 15 s speichern | ja | Restore/Unpair |
 | 1 | Mac-USB **vollständig** trennen | ja | Splitter/Y-Kabel |
 | 2 | **Nur** Apple-USB-C-Netzteil + normalem USB-C-Kabel anstecken | ja | Passives Y; Charge-Through |
-| 3 | 60–90 s warten; LED notieren (Farbe/Blink); `dns-sd -B _airplay._tcp` + Resolve wenn `Wohnzimmer (2)` / model AudioAccessory | ja | |
+| 3 | 60–90 s warten; LED notieren (Farbe/Blink); `dns-sd -B _airplay._tcp` + Resolve wenn `<DEVICE_NAME>` / model AudioAccessory | ja | |
 | 4 | Netzteil trennen; Mac-USB wie bisher; 60–90 s; LED; AirPlay-Browse; optional Lockdown HostAttached/battery + `UsbPowerSinkAllocation` | ja | |
 
 ### Erwartungen → Schluss

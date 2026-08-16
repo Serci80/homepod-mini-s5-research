@@ -1,0 +1,1 @@
+Usage: /Users/<USER>/Desktop/HomePod_Recovery_Research/../LunaPod_Export/tools/lockdown_domain_sweep --outdir DIR [--udid UDID] [--run-id ID] [--pass N] [--domains FILE]

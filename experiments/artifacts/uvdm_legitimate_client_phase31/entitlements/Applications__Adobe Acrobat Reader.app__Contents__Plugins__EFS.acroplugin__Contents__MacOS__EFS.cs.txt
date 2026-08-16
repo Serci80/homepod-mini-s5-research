@@ -1,0 +1,21 @@
+Executable=/Applications/Adobe Acrobat Reader.app/Contents/Plugins/EFS.acroplugin/Contents/MacOS/EFS
+Identifier=com.adobe.AcrobatPlugin.EFS
+Format=bundle with Mach-O universal (x86_64 arm64)
+CodeDirectory v=20500 size=2535 flags=0x10000(runtime) hashes=72+3 location=embedded
+Hash type=sha256 size=32
+CandidateCDHash sha256=57fed6eda28df062356b5495a31d741156ae7c63
+CandidateCDHashFull sha256=57fed6eda28df062356b5495a31d741156ae7c6344ad3497a8c1f826dde0f9f5
+Hash choices=sha256
+CMSDigest=57fed6eda28df062356b5495a31d741156ae7c6344ad3497a8c1f826dde0f9f5
+CMSDigestType=2
+CDHash=57fed6eda28df062356b5495a31d741156ae7c63
+Signature size=8989
+Authority=Developer ID Application: Adobe Inc. (JQ525L2MZD)
+Authority=Developer ID Certification Authority
+Authority=Apple Root CA
+Timestamp=22 Jul 2026 at 1:23:37 AM
+Info.plist entries=25
+TeamIdentifier=JQ525L2MZD
+Runtime Version=26.0.0
+Sealed Resources version=2 rules=13 files=22
+Internal requirements count=1 size=180

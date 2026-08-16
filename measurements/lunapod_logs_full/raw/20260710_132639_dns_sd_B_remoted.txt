@@ -1,0 +1,5 @@
+Browsing for _remoted._tcp.local.
+DATE: ---Fri 10 Jul 2026---
+13:29:12.491  ...STARTING...
+Timestamp     A/R    Flags  if Domain               Service Type         Instance Name
+13:29:12.492  Add        2  22 local.               _remoted._tcp.       ncm

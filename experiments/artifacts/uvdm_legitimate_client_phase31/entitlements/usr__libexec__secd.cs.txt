@@ -1,0 +1,21 @@
+Executable=/usr/libexec/secd
+Identifier=com.apple.secd
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=32967 flags=0x2000(library-validation) hashes=1020+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=3ea18f17b1a1d12dfadc94f202268750361e8043
+CandidateCDHashFull sha256=3ea18f17b1a1d12dfadc94f202268750361e80437cf827c1bec468784667318f
+Hash choices=sha256
+CMSDigest=3ea18f17b1a1d12dfadc94f202268750361e80437cf827c1bec468784667318f
+CMSDigestType=2
+CDHash=3ea18f17b1a1d12dfadc94f202268750361e8043
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 6:01:58 AM
+Info.plist entries=19
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=64

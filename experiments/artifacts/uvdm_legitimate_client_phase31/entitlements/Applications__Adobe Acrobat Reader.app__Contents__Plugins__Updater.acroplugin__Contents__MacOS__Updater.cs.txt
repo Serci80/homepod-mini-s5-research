@@ -1,0 +1,21 @@
+Executable=/Applications/Adobe Acrobat Reader.app/Contents/Plugins/Updater.acroplugin/Contents/MacOS/Updater
+Identifier=com.adobe.AcrobatPlugin.Updater
+Format=bundle with Mach-O universal (x86_64 arm64)
+CodeDirectory v=20500 size=1995 flags=0x10000(runtime) hashes=55+3 location=embedded
+Hash type=sha256 size=32
+CandidateCDHash sha256=7d1199452c0475aa3bf1dd8ec9689941dca2fbe8
+CandidateCDHashFull sha256=7d1199452c0475aa3bf1dd8ec9689941dca2fbe85e501e65a0293b7e484f59bb
+Hash choices=sha256
+CMSDigest=7d1199452c0475aa3bf1dd8ec9689941dca2fbe85e501e65a0293b7e484f59bb
+CMSDigestType=2
+CDHash=7d1199452c0475aa3bf1dd8ec9689941dca2fbe8
+Signature size=8991
+Authority=Developer ID Application: Adobe Inc. (JQ525L2MZD)
+Authority=Developer ID Certification Authority
+Authority=Apple Root CA
+Timestamp=22 Jul 2026 at 1:22:27 AM
+Info.plist entries=25
+TeamIdentifier=JQ525L2MZD
+Runtime Version=26.0.0
+Sealed Resources version=2 rules=13 files=24
+Internal requirements count=1 size=180

@@ -1,0 +1,21 @@
+Executable=/System/Library/PrivateFrameworks/AppleVirtualPlatform.framework/Versions/A/PlugIns/com.apple.AppleVirtualPlatform.Identity.Virtio.vzplugin/Contents/MacOS/com.apple.Virtualization.AppleVirtualPlatformIdentity
+Identifier=com.apple.AppleVirtualPlatform.Identity.Virtio
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=1543 flags=0x0(none) hashes=37+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=d0ed2f3043d0dc3762feebc20ea454193215641e
+CandidateCDHashFull sha256=d0ed2f3043d0dc3762feebc20ea454193215641e2d66722a2d56bf561edc2555
+Hash choices=sha256
+CMSDigest=d0ed2f3043d0dc3762feebc20ea454193215641e2d66722a2d56bf561edc2555
+CMSDigestType=2
+CDHash=d0ed2f3043d0dc3762feebc20ea454193215641e
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:11:49 AM
+Info.plist entries=23
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=96

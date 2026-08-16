@@ -1,0 +1,21 @@
+Executable=/System/Applications/Reminders.app/Contents/PlugIns/RemindersSharingExtension.appex/Contents/MacOS/RemindersSharingExtension
+Identifier=com.apple.reminders.sharingextension
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=4989 flags=0x0(none) hashes=145+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=b463b4bc424ee9496d5e741ad313d6f96a594da1
+CandidateCDHashFull sha256=b463b4bc424ee9496d5e741ad313d6f96a594da162ea468919577a1c7adb8ca5
+Hash choices=sha256
+CMSDigest=b463b4bc424ee9496d5e741ad313d6f96a594da162ea468919577a1c7adb8ca5
+CMSDigestType=2
+CDHash=b463b4bc424ee9496d5e741ad313d6f96a594da1
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 9:10:35 AM
+Info.plist entries=24
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=84

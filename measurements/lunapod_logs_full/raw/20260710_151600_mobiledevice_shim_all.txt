@@ -1,0 +1,141 @@
+%@.shim.remote
+%s was called without specifying an options dictionary containing kLookupReturnAttributesKey. This usage is inefficient and may cause performance problems. Break on AMDeviceSlowLookupBreak to debug.
+%s: Failed to get remote_device_t from AMDeviceRef using AMDeviceCopyRemoteDeviceWithError() : %s
+.shim.remote
+/AppleInternal/Library/BuildRoots/4~CCwXugBgz166T3wM1JzWBk7rCu1a3RatKiAtQg8/Library/Caches/com.apple.xbs/Sources/MobileDevice/Source/AMDevicePowerAssertion.c
+13AMDeviceProxy
+15AMDeviceProxyCFIP17__AMDFUModeDeviceE
+15AMDeviceProxyCFIP18__AMRTADModeDeviceE
+15AMDeviceProxyCFIP20__AMBootedModeDeviceE
+15AMDeviceProxyCFIP21__AMPortDFUModeDeviceE
+15AMDeviceProxyCFIP21__AMRestoreModeDeviceE
+15AMDeviceProxyCFIP22__AMRecoveryModeDeviceE
+15AMDeviceProxyCFIP23__MDRemoteServiceDeviceE
+15AMDeviceProxyCFIP9_AMDeviceE
+@24@0:8^{_AMDevice={__CFRuntimeBase=QAQ}IIS^{__CFString}^{__CFString}i^{_lockconn}^{__CFString}{_opaque_pthread_mutex_t=q[56c]}^{__CFString}IBi^v^{__CFData}^{_AMDevice}^{_AMDevice}^{__CFDictionary}i^v^{__CFString}@?^{_AMDServiceConnection}^v^v^v^v}16
+@24@0:8^{_AMDeviceNotificationContext={__CFRuntimeBase=QAQ}i^{__CFArray}^{USBMuxListener}^{__CFRunLoopSource}{_opaque_pthread_mutex_t=q[56c]}^vBBBBBBB^?^v}16
+@28@0:8^{_AMDevice={__CFRuntimeBase=QAQ}IIS^{__CFString}^{__CFString}i^{_lockconn}^{__CFString}{_opaque_pthread_mutex_t=q[56c]}^{__CFString}IBi^v^{__CFData}^{_AMDevice}^{_AMDevice}^{__CFDictionary}i^v^{__CFString}@?^{_AMDServiceConnection}^v^v^v^v}16i24
+@32@0:8^{_AMDeviceNotificationContext={__CFRuntimeBase=QAQ}i^{__CFArray}^{USBMuxListener}^{__CFRunLoopSource}{_opaque_pthread_mutex_t=q[56c]}^vBBBBBBB^?^v}16^i24
+@48@0:8^{_AMDevice={__CFRuntimeBase=QAQ}IIS^{__CFString}^{__CFString}i^{_lockconn}^{__CFString}{_opaque_pthread_mutex_t=q[56c]}^{__CFString}IBi^v^{__CFData}^{_AMDevice}^{_AMDevice}^{__CFDictionary}i^v^{__CFString}@?^{_AMDServiceConnection}^v^v^v^v}16@24@32@40
+@56@0:8^{_AMDevice={__CFRuntimeBase=QAQ}IIS^{__CFString}^{__CFString}i^{_lockconn}^{__CFString}{_opaque_pthread_mutex_t=q[56c]}^{__CFString}IBi^v^{__CFData}^{_AMDevice}^{_AMDevice}^{__CFDictionary}i^v^{__CFString}@?^{_AMDServiceConnection}^v^v^v^v}16@24@32@40@48
+AMDSecureObserveNotification(%@) failed: 0x%x
+AMDevice
+AMDevice %p {UDID = %@, %@, endpointType = %@}
+AMDevice %p {UDID = %@, Companion UDID = %@}
+AMDevice %p {UDID = %@, device ID = %d, %@}
+AMDeviceBrowseApplications
+AMDeviceConnect
+AMDeviceConnect err %d
+AMDeviceConnect error: 0x%08x (%d)
+AMDeviceConnect failed
+AMDeviceConnect failed: 0x%08x
+AMDeviceConnect failed: 0x%08x (%d)
+AMDeviceConnect failed: 0x%08x (%s)
+AMDeviceConnect failed: 0x%x
+AMDeviceConnect() failed
+AMDeviceCopyDeviceIdentifier failed
+AMDeviceCopyFDRPreflightOptions
+AMDeviceCopyFile failed (%s): %d
+AMDeviceCopyValueWithError returned wrong type: %@ (%lu)
+AMDeviceCopyValueWithError: 0x%08x
+AMDeviceCreateCopy
+AMDeviceCreateCopy failed
+AMDeviceCreateSRPConnection failed: %d (%@)
+AMDeviceDisconnect
+AMDeviceDisconnect failed: 0x%08x
+AMDeviceLookupApplicationArchives
+AMDeviceLookupApplications
+AMDeviceLookupApplications error: 0x%08x (%d)
+AMDeviceMountPersonalizedBundle
+AMDeviceNotification
+AMDeviceNotification %p
+AMDevicePairWithCallback failed: 0x%x, %@
+AMDevicePowerAssertion %p { Name: '%@'; Details: '%@'; Length: %.1lf seconds }
+AMDevicePowerAssertionClass
+AMDevicePreflightOperation
+AMDevicePreflightOperation %p { }
+AMDeviceRemoteMountPersonalizedBundle
+AMDeviceRemoteValidatePairingRecord
+AMDeviceRequestAbbreviatedSendSync
+AMDeviceSecureArchiveApplication
+AMDeviceSecureCheckCapabilitiesMatch
+AMDeviceSecureInstallApplication
+AMDeviceSecureInstallApplication failed: 
+AMDeviceSecureRemoveApplicationArchive
+AMDeviceSecureRestoreApplication
+AMDeviceSecureStartService
+AMDeviceSecureStartService (%@) failed: 0x%08x (%s)
+AMDeviceSecureStartService failed
+AMDeviceSecureStartService failed: 0x%x
+AMDeviceSecureStartService(%@) err %d
+AMDeviceSecureTransferPath
+AMDeviceSecureUninstallApplication
+AMDeviceSecureUpgradeApplication failed: 0x%08x (%d)
+AMDeviceSetValue(UntrustedHostBUID) failed: 0x%x
+AMDeviceShowPinCodeRequestCallback already registered
+AMDeviceStartSession
+AMDeviceStartSession err %d
+AMDeviceStartSession error: 0x%08x (%d)
+AMDeviceStartSession failed
+AMDeviceStartSession failed: 0x%08x
+AMDeviceStartSession failed: 0x%08x (%d)
+AMDeviceStartSession failed: 0x%08x (%s)
+AMDeviceStartSession() failed: 0x%x
+AMDeviceStopSession
+AMDeviceStopSession failed: 0x%08x
+AMDeviceTransferApplication
+AMDeviceTransferPath failed: 0x%08x
+AMDeviceWakeupOperation
+AMDeviceWakeupOperation %p { service: '%s' }
+Can't get AMDeviceRef since device is not in state kAMRestorableDeviceStateBootedOS
+Can't get AMDeviceRef with NULL proxy
+Can't get AMDeviceRef with NULL restorable
+Can't get restorable with NULL AMDeviceRef
+Can't locate restorable device since AMDevice has no mux ID
+Can't lookup restorable with NULL AMDeviceRef
+Failed to allocate AMDeviceNotification.
+Failed to copy AMDevice from AMRestorableDevice
+Failed to get AMDevice
+Failed to get device type for AMDeviceRef: 0x%x
+Failed to get remote device for AMDeviceRef.
+Failed to get remote_device_t from AMDeviceRef using AMDeviceCopyRemoteDeviceWithError() : %s
+MDRemotePairingAMDeviceSet
+No untrusted remote device for indirect AMDeviceRef.
+ObserveNotification
+PostNotification
+StartService
+T^{_AMDevice={__CFRuntimeBase=QAQ}IIS^{__CFString}^{__CFString}i^{_lockconn}^{__CFString}{_opaque_pthread_mutex_t=q[56c]}^{__CFString}IBi^v^{__CFData}^{_AMDevice}^{_AMDevice}^{__CFDictionary}i^v^{__CFString}@?^{_AMDServiceConnection}^v^v^v^v},N,V_device
+T^{_AMDevice={__CFRuntimeBase=QAQ}IIS^{__CFString}^{__CFString}i^{_lockconn}^{__CFString}{_opaque_pthread_mutex_t=q[56c]}^{__CFString}IBi^v^{__CFData}^{_AMDevice}^{_AMDevice}^{__CFDictionary}i^v^{__CFString}@?^{_AMDServiceConnection}^v^v^v^v},N,V_network
+T^{_AMDevice={__CFRuntimeBase=QAQ}IIS^{__CFString}^{__CFString}i^{_lockconn}^{__CFString}{_opaque_pthread_mutex_t=q[56c]}^{__CFString}IBi^v^{__CFData}^{_AMDevice}^{_AMDevice}^{__CFDictionary}i^v^{__CFString}@?^{_AMDServiceConnection}^v^v^v^v},N,V_networkPairable
+T^{_AMDevice={__CFRuntimeBase=QAQ}IIS^{__CFString}^{__CFString}i^{_lockconn}^{__CFString}{_opaque_pthread_mutex_t=q[56c]}^{__CFString}IBi^v^{__CFData}^{_AMDevice}^{_AMDevice}^{__CFDictionary}i^v^{__CFString}@?^{_AMDServiceConnection}^v^v^v^v},N,V_usb
+T^{_AMDeviceNotificationContext={__CFRuntimeBase=QAQ}i^{__CFArray}^{USBMuxListener}^{__CFRunLoopSource}{_opaque_pthread_mutex_t=q[56c]}^vBBBBBBB^?^v},N,V_note
+T^{_AMDeviceNotificationContext={__CFRuntimeBase=QAQ}i^{__CFArray}^{USBMuxListener}^{__CFRunLoopSource}{_opaque_pthread_mutex_t=q[56c]}^vBBBBBBB^?^v},V_note
+There is no remote device available for this AMDeviceRef.
+^{_AMDevice={__CFRuntimeBase=QAQ}IIS^{__CFString}^{__CFString}i^{_lockconn}^{__CFString}{_opaque_pthread_mutex_t=q[56c]}^{__CFString}IBi^v^{__CFData}^{_AMDevice}^{_AMDevice}^{__CFDictionary}i^v^{__CFString}@?^{_AMDServiceConnection}^v^v^v^v}
+^{_AMDevice={__CFRuntimeBase=QAQ}IIS^{__CFString}^{__CFString}i^{_lockconn}^{__CFString}{_opaque_pthread_mutex_t=q[56c]}^{__CFString}IBi^v^{__CFData}^{_AMDevice}^{_AMDevice}^{__CFDictionary}i^v^{__CFString}@?^{_AMDServiceConnection}^v^v^v^v}16@0:8
+^{_AMDeviceNotificationContext={__CFRuntimeBase=QAQ}i^{__CFArray}^{USBMuxListener}^{__CFRunLoopSource}{_opaque_pthread_mutex_t=q[56c]}^vBBBBBBB^?^v}
+^{_AMDeviceNotificationContext={__CFRuntimeBase=QAQ}i^{__CFArray}^{USBMuxListener}^{__CFRunLoopSource}{_opaque_pthread_mutex_t=q[56c]}^vBBBBBBB^?^v}16@0:8
+_AMDeviceConnectByAddressAndPort
+_AMDeviceCopyRemoteDeviceWithError
+_AMDeviceCreateWithRPDevice
+_AMDeviceCreateWithRemoteDeviceUUIDAndTypeWithError
+_AMDeviceCreateWithRemoteDeviceWithError
+_AMDeviceLookupApplication
+_AMDeviceProxyIsStashbagRequired - Can only check for required stashbag if device is booted to OS
+_AMDeviceProxyIsStashbagRequired - proxy is NULL
+_AMDeviceProxySetApParameters Failed
+_AMDeviceSecureInstallTheBundleAlready failed: 0x%08x
+_AMDeviceUpdateOldPackage failed: %d
+amdErr = AMDeviceConnect(tmpDevice) == 0 
+amdErr = AMDeviceStartSession(tmpDevice) == 0 
+com.apple.mobile.insecure_notification_proxy
+com.apple.mobile.notification_proxy
+i28@0:8^{_AMDevice={__CFRuntimeBase=QAQ}IIS^{__CFString}^{__CFString}i^{_lockconn}^{__CFString}{_opaque_pthread_mutex_t=q[56c]}^{__CFString}IBi^v^{__CFData}^{_AMDevice}^{_AMDevice}^{__CFDictionary}i^v^{__CFString}@?^{_AMDServiceConnection}^v^v^v^v}16i24
+kAMDStartServiceError
+startService:forUUID:type:withReply:
+startService:forUUID:withReply:
+tmpDevice = AMDeviceCreateCopy(targetDevice)
+v24@0:8^{_AMDevice={__CFRuntimeBase=QAQ}IIS^{__CFString}^{__CFString}i^{_lockconn}^{__CFString}{_opaque_pthread_mutex_t=q[56c]}^{__CFString}IBi^v^{__CFData}^{_AMDevice}^{_AMDevice}^{__CFDictionary}i^v^{__CFString}@?^{_AMDServiceConnection}^v^v^v^v}16
+v24@0:8^{_AMDeviceNotificationContext={__CFRuntimeBase=QAQ}i^{__CFArray}^{USBMuxListener}^{__CFRunLoopSource}{_opaque_pthread_mutex_t=q[56c]}^vBBBBBBB^?^v}16
+v28@0:8i16^{_AMDevice={__CFRuntimeBase=QAQ}IIS^{__CFString}^{__CFString}i^{_lockconn}^{__CFString}{_opaque_pthread_mutex_t=q[56c]}^{__CFString}IBi^v^{__CFData}^{_AMDevice}^{_AMDevice}^{__CFDictionary}i^v^{__CFString}@?^{_AMDServiceConnection}^v^v^v^v}20
+v32@?0^{_AMDevice={__CFRuntimeBase=QAQ}IIS^{__CFString}^{__CFString}i^{_lockconn}^{__CFString}{_opaque_pthread_mutex_t=q[56c]}^{__CFString}IBi^v^{__CFData}^{_AMDevice}^{_AMDevice}^{__CFDictionary}i^v^{__CFString}@?^{_AMDServiceConnection}^v^v^v^v}8I16i20^?24

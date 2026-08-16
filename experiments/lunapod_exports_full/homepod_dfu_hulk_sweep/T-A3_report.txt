@@ -1,0 +1,12 @@
+======== TEST_REPORT T-A3 ========
+title=USB data disconnect
+status=SKIPPED
+skip_reason=Hardware not supported
+hardware_mode=single_usb_c
+hardware_label=Single USB-C (Power + Data)
+detail=Erfordert getrennte Strom-/Datenpfade — auf Single USB-C ist USB-Trennung = Stromverlust.
+time_end=2026-07-10T15:33:52Z
+
+--- Bewertung ---
+Nicht aussagekräftig auf diesem Hardwareaufbau — Test übersprungen.
+======== END_REPORT T-A3 ========

@@ -1,0 +1,29 @@
+[2026-07-15T19:07:50Z] === T0 BEFORE (BootedOS expected) ===
+[2026-07-15T19:07:50Z] PROBE begin label=01_before_bootedos
+[2026-07-15T19:08:12Z] PROBE end label=01_before_bootedos :: # Service probe: 01_before_bootedos @ 2026-07-15T19:07:50Z USB pid=0x12B0 sink=500 NCM ifaces=2 ioreg=1 CoreDevice=connected AirPlay Browse=0 Resolve=1 flags=0x180404 RAOP Browse=0 Resolve=1 sf=0x180404 Companion Resolve=1 port=49153 HAP Resolve=1 port=65266 RTSP :7000 ok=0 
+[2026-07-15T19:08:34Z] === T1 EnterRecovery ===
+[2026-07-15T19:08:35Z] === T2 Poll until Recovery PID or timeout ===
+[2026-07-15T19:08:39Z] USB PID change 0x12B0 -> none — immediate service probe
+[2026-07-15T19:08:39Z] PROBE begin label=03_usb_change_0x12B0_to_none
+[2026-07-15T19:09:05Z] PROBE end label=03_usb_change_0x12B0_to_none :: # Service probe: 03_usb_change_0x12B0_to_none @ 2026-07-15T19:08:39Z USB pid=none sink=na NCM ifaces=0 ioreg=0 CoreDevice=available AirPlay Browse=0 Resolve=1 flags=0x180404 RAOP Browse=0 Resolve=1 sf=0x180404 Companion Resolve=1 port=49153 HAP Resolve=1 port=65266 RTSP :7000 ok=0 
+[2026-07-15T19:10:02Z] WARN: Recovery PID not observed within poll window — probe anyway
+[2026-07-15T19:10:02Z] PROBE begin label=04_recovery_NOT_seen_timeout
+[2026-07-15T19:10:21Z] PROBE end label=04_recovery_NOT_seen_timeout :: # Service probe: 04_recovery_NOT_seen_timeout @ 2026-07-15T19:10:02Z USB pid=none sink=na NCM ifaces=0 ioreg=0 CoreDevice=available AirPlay Browse=0 Resolve=1 flags=0x180404 RAOP Browse=0 Resolve=1 sf=0x180404 Companion Resolve=1 port=49153 HAP Resolve=1 port=65266 RTSP :7000 ok=0 
+[2026-07-15T19:10:21Z] === T3 Recovery dwell 90s ===
+[2026-07-15T19:11:06Z] PROBE begin label=05_recovery_mid_dwell
+[2026-07-15T19:11:25Z] PROBE end label=05_recovery_mid_dwell :: # Service probe: 05_recovery_mid_dwell @ 2026-07-15T19:11:06Z USB pid=none sink=na NCM ifaces=0 ioreg=0 CoreDevice=available AirPlay Browse=0 Resolve=1 flags=0x180404 RAOP Browse=0 Resolve=1 sf=0x180404 Companion Resolve=1 port=49153 HAP Resolve=1 port=65266 RTSP :7000 ok=0 
+[2026-07-15T19:12:11Z] PROBE begin label=06_recovery_end_dwell
+[2026-07-15T19:12:30Z] PROBE end label=06_recovery_end_dwell :: # Service probe: 06_recovery_end_dwell @ 2026-07-15T19:12:11Z USB pid=none sink=na NCM ifaces=0 ioreg=0 CoreDevice=available AirPlay Browse=0 Resolve=1 flags=0x180404 RAOP Browse=0 Resolve=1 sf=0x180404 Companion Resolve=1 port=49153 HAP Resolve=1 port=65266 RTSP :7000 ok=0 
+[2026-07-15T19:12:30Z] === T4 Soft exit attempt ===
+[2026-07-15T19:12:30Z] === T5 Post-exit USB watch + probes on change ===
+[2026-07-15T19:12:30Z] PROBE begin label=08_immediate_after_soft_exit
+[2026-07-15T19:12:55Z] PROBE end label=08_immediate_after_soft_exit :: # Service probe: 08_immediate_after_soft_exit @ 2026-07-15T19:12:30Z USB pid=none sink=na NCM ifaces=0 ioreg=0 CoreDevice=available AirPlay Browse=0 Resolve=1 flags=0x180404 RAOP Browse=0 Resolve=1 sf=0x180404 Companion Resolve=1 port=49153 HAP Resolve=1 port=65266 RTSP :7000 ok=0 
+[2026-07-15T19:12:58Z] USB PID change after exit none -> 0x12B0
+[2026-07-15T19:12:58Z] PROBE begin label=09_postexit_change_none_to_0x12B0
+[2026-07-15T19:13:21Z] PROBE end label=09_postexit_change_none_to_0x12B0 :: # Service probe: 09_postexit_change_none_to_0x12B0 @ 2026-07-15T19:12:58Z USB pid=0x12B0 sink=500 NCM ifaces=2 ioreg=1 CoreDevice=available AirPlay Browse=0 Resolve=1 flags=0x180404 RAOP Browse=0 Resolve=1 sf=0x180404 Companion Resolve=1 port=49153 HAP Resolve=1 port=61535 RTSP :7000 ok=0 
+[2026-07-15T19:13:21Z] BootedOS returned
+[2026-07-15T19:13:21Z] PROBE begin label=10_bootedos_returned
+[2026-07-15T19:13:43Z] PROBE end label=10_bootedos_returned :: # Service probe: 10_bootedos_returned @ 2026-07-15T19:13:21Z USB pid=0x12B0 sink=500 NCM ifaces=2 ioreg=1 CoreDevice=connected AirPlay Browse=0 Resolve=1 flags=0x180404 RAOP Browse=0 Resolve=1 sf=0x180404 Companion Resolve=1 port=49153 HAP Resolve=1 port=61541 RTSP :7000 ok=0 
+[2026-07-15T19:13:43Z] PROBE begin label=11_final
+[2026-07-15T19:14:04Z] PROBE end label=11_final :: # Service probe: 11_final @ 2026-07-15T19:13:43Z USB pid=0x12B0 sink=500 NCM ifaces=2 ioreg=1 CoreDevice=connected AirPlay Browse=0 Resolve=1 flags=0x180404 RAOP Browse=0 Resolve=1 sf=0x180404 Companion Resolve=1 port=49153 HAP Resolve=1 port=61541 RTSP :7000 ok=0 
+[2026-07-15T19:14:04Z] DONE run=/Users/<USER>/Desktop/HomePod_Recovery_Research/evidence/runs/20260715_210750_G2_recovery_matrix

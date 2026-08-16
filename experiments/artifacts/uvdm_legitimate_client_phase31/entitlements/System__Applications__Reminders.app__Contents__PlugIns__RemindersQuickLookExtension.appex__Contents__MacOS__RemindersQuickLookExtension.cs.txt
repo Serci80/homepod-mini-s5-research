@@ -1,0 +1,21 @@
+Executable=/System/Applications/Reminders.app/Contents/PlugIns/RemindersQuickLookExtension.appex/Contents/MacOS/RemindersQuickLookExtension
+Identifier=com.apple.reminders.quicklookextension
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=799 flags=0x0(none) hashes=14+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=4d75f6f2196f6716acb4484050438df44fa3143e
+CandidateCDHashFull sha256=4d75f6f2196f6716acb4484050438df44fa3143e25d0bd99c02028d048765f85
+Hash choices=sha256
+CMSDigest=4d75f6f2196f6716acb4484050438df44fa3143e25d0bd99c02028d048765f85
+CMSDigestType=2
+CDHash=4d75f6f2196f6716acb4484050438df44fa3143e
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 9:10:35 AM
+Info.plist entries=21
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=88

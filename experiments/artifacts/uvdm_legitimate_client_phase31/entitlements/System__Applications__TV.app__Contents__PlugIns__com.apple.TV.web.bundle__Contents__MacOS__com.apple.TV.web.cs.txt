@@ -1,0 +1,22 @@
+Executable=/System/Applications/TV.app/Contents/PlugIns/com.apple.TV.web.bundle/Contents/MacOS/com.apple.TV.web
+Identifier=com.apple.TV.web
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20500 size=2481 flags=0x12000(library-validation,runtime) hashes=71+3 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=ac019e3e3f07f07bafd87e5ce14fed9b2c5a85c1
+CandidateCDHashFull sha256=ac019e3e3f07f07bafd87e5ce14fed9b2c5a85c1006175c25b6135b3eb9e19b1
+Hash choices=sha256
+CMSDigest=ac019e3e3f07f07bafd87e5ce14fed9b2c5a85c1006175c25b6135b3eb9e19b1
+CMSDigestType=2
+CDHash=ac019e3e3f07f07bafd87e5ce14fed9b2c5a85c1
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=10 Nov 2025 at 5:39:37 AM
+Info.plist entries=22
+TeamIdentifier=not set
+Runtime Version=26.2.0
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=64

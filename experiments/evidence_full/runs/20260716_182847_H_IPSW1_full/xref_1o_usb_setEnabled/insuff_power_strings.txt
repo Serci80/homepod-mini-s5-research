@@ -1,0 +1,30 @@
+%@power constrained? %lu
+%@Insufficient power detected. Not launching setup.
+%@Is Internal: %d, Ignore Insufficient Power Mode: %d, Simulate Insufficient Power: %d
+%@%s: insufficientPower %d
+insufficientPowerCount
+InsufficientPowerCount
+Siri Mic max power constrained level
+Siri Mic TTS power constrained level
+IgnoreInsufficientPowerMode
+InsufficientPowerCheckCadence
+Insufficient Power Check Cadence
+Power Constrained Music Volume Level
+Override power constrained mode (-1 means ignore)
+SimulateInsufficientPower
+InsufficientPower
+-[HPAInsufficientPower drawSurface]
+-[HPAInsufficientPower _handleInsufficientPower:]
+HPAInsufficientPower
+InsufficientPower
+HPAInsufficientPower
+enableInsufficientPowerDisplay:
+TB,N,V_insufficientPower
+_checkInsufficientPower
+_handleInsufficientPower:
+_insufficientPower
+applyInsufficientPowerState:
+insufficientPower
+insufficientPowerToBoot
+logInsufficientPowerState:
+setInsufficientPower:

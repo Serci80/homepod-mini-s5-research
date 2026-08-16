@@ -1,0 +1,80 @@
++-o AppleHPMARMSPMI  <class AppleHPMARMSPMI, id 0x10000053c, registered, matched, active, busy 0 (257 ms), retain 12>
+  | {
+  |   "IOClass" = "AppleHPMARMSPMI"
+  |   "CFBundleIdentifier" = "com.apple.driver.AppleHPM"
+  |   "IOProviderClass" = "AppleARMSPMIDevice"
+  |   "IOCFPlugInTypes" = {"<UUID_REDACTED>"="AppleHPM.kext/Contents/PlugIns/AppleHPMLib.plugin"}
+  |   "IOPowerManagement" = {"ChildrenPowerState"=1,"CurrentPowerState"=1,"CapabilityFlags"=32768,"MaxPowerState"=1,"DriverPowerState"=1}
+  |   "IOUserClientClass" = "AppleHPMUserClient"
+  |   "IOProbeScore" = 0
+  |   "IONameMatch" = "usbc,sn201202x,spmi"
+  |   "IOMatchedAtBoot" = Yes
+  |   "IOMatchCategory" = "IODefaultMatchCategory"
+  |   "HPM RTPC Enabled" = Yes
+  |   "RID" = 0
+  |   "HPM In RTPC" = Yes
+  |   "IONameMatched" = "usbc,sn201202x,spmi"
+  |   "IOPersonalityPublisher" = "com.apple.driver.AppleHPM"
+  |   "CFBundleIdentifierKernel" = "com.apple.driver.AppleHPM"
+  | }
+  | 
+  +-o AppleHPMDeviceHALType3@C  <class AppleHPMDeviceHALType3, id 0x100000540, registered, matched, active, busy 0 (257 ms), retain 9>
+  | | {
+  | |   "I2C Read Failed" = No
+  | |   "HPM Mode Register on Boot" = <"APP ">
+  | |   "Status Reg" = 276988653
+  | |   "Version" = 3171072
+  | |   "Revision" = 34
+  | |   "Data Status Reg" = 18446744071562068081
+  | |   "CF VID Status Reg" = <03000044440000000000000000000000000000034001>
+  | |   "RID" = 0
+  | |   "UUID" = "48ADC225-CC20-BE12-B281-2A2EFB1E5903"
+  | |   "Address" = 12
+  | |   "Device ID" = 33628197
+  | |   "Revision ID" = 164
+  | |   "Vendor ID" = 40
+  | | }
+  | | 
+  | +-o Port-USB-C@1  <class AppleHPMInterfaceType10, id 0x100000867, registered, matched, active, busy 0 (195 ms), retain 41>
+  |   | {
+  |   |   "IOAccessoryActivePowerMode" = 1
+  |   |   "PortTypeDescription" = "USB-C"
+  |   |   "FeaturesEnabled" = ("TRM","LDCM","Power In")
+  |   |   "IOPersonalityPublisher" = "com.apple.driver.AppleHPM"
+  |   |   "FW Version" = <00633000>
+  |   |   "ActiveCable" = No
+  |   |   "IOAccessoryPowerMode" = 1
+  |   |   "IOMatchCategory" = "IODefaultMatchCategory"
+  |   |   "ConnectionCount" = 4
+  |   |   "LDCM_StateDescription" = "Idle"
+  |   |   "AuthorizationPending" = No
+  |   |   "IOAccessoryUSBConnectType" = 4
+  |   |   "Pin Configuration" = {"sbu1"=0,"tx1"=1,"rx2"=0,"tx2"=0,"sbu2"=0,"rx1"=2}
+  |   |   "SOPPID" = <"w">
+  |   |   "IOMatchedAtBoot" = Yes
+  |   |   "IOProbeScore" = 110
+  |   |   "IOClass" = "AppleHPMInterfaceType10"
+  |   |   "IOAccessoryPowerCurrentLimits" = (0,0,0,0,0)
+  |   |   "LDCM_State" = 1
+  |   |   "IOGeneralInterest" = "IOCommand is not serializable"
+  |   |   "IOAccessoryPrimaryDevicePort" = 1
+  |   |   "Boot Flags" = <410210000180031e00000000>
+  |   |   "OpticalCable" = No
+  |   |   "Description" = "Port-USB-C@1"
+  |   |   "HPM Mode Block Active" = No
+  |   |   "CFBundleIdentifier" = "com.apple.driver.AppleHPM"
+  |   |   "BuiltIn" = Yes
+  |   |   "LDCM_UserOverrideActive" = No
+  |   |   "AppLoaded Count" = 1
+  |   |   "IOAccessoryManagerType" = 3
+  |   |   "SOPMfgString" = "HomePod"
+  |   |   "TransportsProvisioned" = ("CC","USB3","USB2")
+  |   |   "Overcurrent Count" = 0
+  |   |   "LDCMPin" = 1
+  |   |   "IOAccessoryUSBSuperSpeedActive" = Yes
+  |   |   "IOAccessorySleepPowerCurrentLimit" = 0
+  |   |   "AuthorizationRequired" = Yes
+  |   |   "Metadata" = {}
+  |   |   "IOAccessoryUSBConnectString" = "Device"
+  |   |   "TransportsSupported" = ("CC","USB2","USB3","CIO","DisplayPort")
+  |   |   "IOAccessoryUSBConnectTypePublished" = 4

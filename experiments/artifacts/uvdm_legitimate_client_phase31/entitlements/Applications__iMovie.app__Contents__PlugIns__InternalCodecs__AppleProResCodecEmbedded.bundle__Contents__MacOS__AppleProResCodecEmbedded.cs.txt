@@ -1,0 +1,21 @@
+Executable=/Applications/iMovie.app/Contents/PlugIns/InternalCodecs/AppleProResCodecEmbedded.bundle/Contents/MacOS/AppleProResCodecEmbedded
+Identifier=com.apple.proapps.AppleProResCodecEmbedded
+Format=bundle with Mach-O universal (x86_64 arm64)
+CodeDirectory v=20400 size=7854 flags=0x0(none) hashes=238+3 location=embedded
+Hash type=sha256 size=32
+CandidateCDHash sha1=02937657b2092e79946eb5061ab6fbc0cbd1cd6d
+CandidateCDHashFull sha1=02937657b2092e79946eb5061ab6fbc0cbd1cd6d
+CandidateCDHash sha256=2dd1a8bea131da8f064d178b1bc77eed64f42453
+CandidateCDHashFull sha256=2dd1a8bea131da8f064d178b1bc77eed64f42453285ba7837cbdeea9e1161006
+Hash choices=sha1,sha256
+CMSDigest=858fe7bb9b1c1e8df125e87f7633bcb26c784b043990658537b122d1ac14479a
+CMSDigestType=2
+CDHash=2dd1a8bea131da8f064d178b1bc77eed64f42453
+Signature size=4797
+Authority=Apple Mac OS Application Signing
+Authority=Apple Worldwide Developer Relations Certification Authority
+Authority=Apple Root CA
+Info.plist entries=22
+TeamIdentifier=PTN9T2S29T
+Sealed Resources version=2 rules=13 files=1
+Internal requirements count=1 size=244

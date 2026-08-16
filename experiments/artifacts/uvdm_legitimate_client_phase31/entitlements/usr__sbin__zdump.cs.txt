@@ -1,0 +1,21 @@
+Executable=/usr/sbin/zdump
+Identifier=com.apple.zdump
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=456 flags=0x0(none) hashes=9+2 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=a839ed5deaef89796910d87aada02b9e1d8579e7
+CandidateCDHashFull sha256=a839ed5deaef89796910d87aada02b9e1d8579e7980c7ae03cc02be6663e6d0f
+Hash choices=sha256
+CMSDigest=a839ed5deaef89796910d87aada02b9e1d8579e7980c7ae03cc02be6663e6d0f
+CMSDigestType=2
+CDHash=a839ed5deaef89796910d87aada02b9e1d8579e7
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 4:16:28 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=64

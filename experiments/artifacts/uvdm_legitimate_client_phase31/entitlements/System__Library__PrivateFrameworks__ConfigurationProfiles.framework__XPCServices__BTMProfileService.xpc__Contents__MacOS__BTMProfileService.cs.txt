@@ -1,0 +1,21 @@
+Executable=/System/Library/PrivateFrameworks/ConfigurationProfiles.framework/XPCServices/BTMProfileService.xpc/Contents/MacOS/BTMProfileService
+Identifier=com.apple.BTMProfileService
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=756 flags=0x2000(library-validation) hashes=13+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=c66d241d22cc358e3978f667b1ddcd115b9dae4c
+CandidateCDHashFull sha256=c66d241d22cc358e3978f667b1ddcd115b9dae4c584e7018e57521d1c2ad159b
+Hash choices=sha256
+CMSDigest=c66d241d22cc358e3978f667b1ddcd115b9dae4c584e7018e57521d1c2ad159b
+CMSDigestType=2
+CDHash=c66d241d22cc358e3978f667b1ddcd115b9dae4c
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 8:05:51 AM
+Info.plist entries=22
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=76

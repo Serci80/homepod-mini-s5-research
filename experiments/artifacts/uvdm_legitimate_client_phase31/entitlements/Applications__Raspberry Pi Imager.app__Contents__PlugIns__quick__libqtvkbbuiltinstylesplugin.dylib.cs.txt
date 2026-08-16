@@ -1,0 +1,21 @@
+Executable=/Applications/Raspberry Pi Imager.app/Contents/PlugIns/quick/libqtvkbbuiltinstylesplugin.dylib
+Identifier=libqtvkbbuiltinstylesplugin
+Format=Mach-O universal (x86_64 arm64)
+CodeDirectory v=20500 size=3303 flags=0x10000(runtime) hashes=97+2 location=embedded
+Hash type=sha256 size=32
+CandidateCDHash sha256=c789aaa2f11e1bdc2d49149253c895ebb15afc8c
+CandidateCDHashFull sha256=c789aaa2f11e1bdc2d49149253c895ebb15afc8cfbe940f2a908baf958c95e1f
+Hash choices=sha256
+CMSDigest=c789aaa2f11e1bdc2d49149253c895ebb15afc8cfbe940f2a908baf958c95e1f
+CMSDigestType=2
+CDHash=c789aaa2f11e1bdc2d49149253c895ebb15afc8c
+Signature size=8998
+Authority=Developer ID Application: Raspberry Pi Trading Ltd (8RDZTRXE62)
+Authority=Developer ID Certification Authority
+Authority=Apple Root CA
+Timestamp=21 Jul 2025 at 12:02:47 PM
+Info.plist=not bound
+TeamIdentifier=8RDZTRXE62
+Runtime Version=14.4.0
+Sealed Resources=none
+Internal requirements count=1 size=188

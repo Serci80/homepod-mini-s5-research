@@ -1,0 +1,3 @@
+=== osascript HomeKit ===
+102:106: syntax error: Klassenname erwartet, aber Identifier gefunden. (-2741)
+=== shortcuts list ===

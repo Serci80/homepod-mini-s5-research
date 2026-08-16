@@ -1,0 +1,67 @@
+   • Loading symbol cache file...
+
+_HTTPServer_Start
+0x1843f5db8:  7f 23 03 d5   pacibsp
+0x1843f5dbc:  ff 03 01 d1   sub	sp, sp, #0x40
+0x1843f5dc0:  f6 57 01 a9   stp	x22, x21, [sp, #0x10]
+0x1843f5dc4:  f4 4f 02 a9   stp	x20, x19, [sp, #0x20]
+0x1843f5dc8:  fd 7b 03 a9   stp	fp, lr, [sp, #0x30]
+0x1843f5dcc:  fd c3 00 91   add	fp, sp, #0x30
+0x1843f5dd0:  f3 03 00 aa   mov	x19, x0
+0x1843f5dd4:  08 00 80 12   mov	w8, #0xffffffff
+0x1843f5dd8:  e8 23 01 29   stp	w8, w8, [sp, #0x8]
+0x1843f5ddc:  a0 02 00 f0   adrp	x0, 0x18444c000
+0x1843f5de0:  00 48 3f 91   add	x0, x0, #0xfd2 ; "HTTPServer"
+0x1843f5de4:  01 00 80 d2   mov	x1, #0
+0x1843f5de8:  6e d2 00 94   bl	j__dispatch_queue_create
+0x1843f5dec:  60 3a 00 f9   str	x0, [x19, #0x70]
+0x1843f5df0:  00 0c 00 b4   cbz	x0, loc_1843f5f70 ; ⤵ 0x180
+0x1843f5df4:  e1 03 13 aa   mov	x1, x19
+0x1843f5df8:  8e d2 00 94   bl	j__dispatch_set_context
+0x1843f5dfc:  60 3a 40 f9   ldr	x0, [x19, #0x70]
+0x1843f5e00:  10 00 00 b0   adrp	x16, 0x1843f6000
+0x1843f5e04:  10 e2 1e 91   add	x16, x16, #0x7b8
+0x1843f5e08:  f0 23 c1 da   paciza	x16
+0x1843f5e0c:  e1 03 10 aa   mov	x1, x16
+0x1843f5e10:  8c d2 00 94   bl	j__dispatch_set_finalizer_f
+0x1843f5e14:  f5 03 13 aa   mov	x21, x19
+0x1843f5e18:  a8 0e 48 b8   ldr	w8, [x21, #0x80]!
+0x1843f5e1c:  a9 12 7a 29   ldp	w9, w4, [x21, #-0x30]
+0x1843f5e20:  3f 01 00 71   cmp	w9, #0
+0x1843f5e24:  04 b9 40 7a   ccmp	w8, #0, #0x4, lt
+0x1843f5e28:  22 d5 88 5a   csneg	w2, w9, w8, le
+0x1843f5e2c:  e5 33 00 91   add	x5, sp, #0xc
+0x1843f5e30:  e6 23 00 91   add	x6, sp, #0x8
+0x1843f5e34:  20 00 80 52   mov	w0, #0x1
+0x1843f5e38:  c1 00 80 52   mov	w1, #0x6
+0x1843f5e3c:  e3 03 15 aa   mov	x3, x21
+0x1843f5e40:  88 37 00 94   bl	0x184403c60
+0x1843f5e44:  f6 0f 40 b9   ldr	w22, [sp, #0xc]
+0x1843f5e48:  80 00 00 34   cbz	w0, loc_1843f5e58 ; ⤵ 0x10
+0x1843f5e4c:  f4 03 00 aa   mov	x20, x0
+0x1843f5e50:  36 01 f8 36   tbz	w22, #0x1f, loc_1843f5e74 ; ⤵ 0x24
+0x1843f5e54:  36 00 00 14   b	loc_1843f5f2c ; ⤵ 0xd8
+0x1843f5e58:  ; loc_1843f5e58
+0x1843f5e58:  f6 01 f8 37   tbnz	w22, #0x1f, loc_1843f5e94 ; ⤵ 0x3c
+0x1843f5e5c:  62 22 02 91   add	x2, x19, #0x88
+0x1843f5e60:  e0 03 13 aa   mov	x0, x19
+0x1843f5e64:  e1 03 16 aa   mov	x1, x22
+0x1843f5e68:  44 00 00 94   bl	0x1843f5f78
+0x1843f5e6c:  f4 03 00 aa   mov	x20, x0
+0x1843f5e70:  20 01 00 34   cbz	w0, loc_1843f5e94 ; ⤵ 0x24
+0x1843f5e74:  ; loc_1843f5e74
+0x1843f5e74:  e0 03 16 aa   mov	x0, x22
+0x1843f5e78:  fa d1 00 94   bl	j__close
+0x1843f5e7c:  80 05 00 34   cbz	w0, loc_1843f5f2c ; ⤵ 0xb0
+0x1843f5e80:  b8 58 a9 94   bl	j____error
+0x1843f5e84:  08 00 40 b9   ldr	w8, [x0]
+0x1843f5e88:  28 05 00 34   cbz	w8, loc_1843f5f2c ; ⤵ 0xa4
+0x1843f5e8c:  b5 58 a9 94   bl	j____error
+0x1843f5e90:  27 00 00 14   b	loc_1843f5f2c ; ⤵ 0x9c
+0x1843f5e94:  ; loc_1843f5e94
+0x1843f5e94:  e1 0b 40 b9   ldr	w1, [sp, #0x8]
+0x1843f5e98:  01 01 f8 37   tbnz	w1, #0x1f, loc_1843f5eb8 ; ⤵ 0x20
+0x1843f5e9c:  62 82 02 91   add	x2, x19, #0xa0
+0x1843f5ea0:  e0 03 13 aa   mov	x0, x19
+0x1843f5ea4:  35 00 00 94   bl	0x1843f5f78
+

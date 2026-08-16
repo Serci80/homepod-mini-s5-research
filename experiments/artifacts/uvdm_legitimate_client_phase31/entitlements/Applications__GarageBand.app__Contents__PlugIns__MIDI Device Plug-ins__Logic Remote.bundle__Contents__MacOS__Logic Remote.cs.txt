@@ -1,0 +1,22 @@
+Executable=/Applications/GarageBand.app/Contents/PlugIns/MIDI Device Plug-ins/Logic Remote.bundle/Contents/MacOS/Logic Remote
+Identifier=com.apple.music.apps.midi.device.plugin.Logic-Remote
+Format=bundle with Mach-O universal (x86_64 arm64)
+CodeDirectory v=20500 size=544 flags=0x10000(runtime) hashes=9+3 location=embedded
+Hash type=sha256 size=32
+CandidateCDHash sha1=d9e09cdcfa34c85445e9d9c8c316213c13ed0e52
+CandidateCDHashFull sha1=d9e09cdcfa34c85445e9d9c8c316213c13ed0e52
+CandidateCDHash sha256=7c7a80135b8b19d06284368f3f5111fe74071761
+CandidateCDHashFull sha256=7c7a80135b8b19d06284368f3f5111fe740717616d9fdeee85509fea8af69b3f
+Hash choices=sha1,sha256
+CMSDigest=78d3fb99d1869544463d09e7c7f9d707f0da560d33e663afc174f4e104c465e4
+CMSDigestType=2
+CDHash=7c7a80135b8b19d06284368f3f5111fe74071761
+Signature size=4797
+Authority=Apple Mac OS Application Signing
+Authority=Apple Worldwide Developer Relations Certification Authority
+Authority=Apple Root CA
+Info.plist entries=23
+TeamIdentifier=F3LWYJ7GM7
+Runtime Version=15.0.0
+Sealed Resources version=2 rules=13 files=11
+Internal requirements count=1 size=252

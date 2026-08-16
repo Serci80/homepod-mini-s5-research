@@ -1,0 +1,21 @@
+Executable=/System/Library/PrivateFrameworks/AppleMediaServicesUI.framework/Versions/A/XPCServices/AMSEngagementViewExtension.xpc/Contents/MacOS/AMSEngagementViewExtension
+Identifier=com.apple.AppleMediaServicesUI.EngagementViewExtension
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=1135 flags=0x0(none) hashes=24+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=13e8ed1594836e51514211a18199d7bc907a5a00
+CandidateCDHashFull sha256=13e8ed1594836e51514211a18199d7bc907a5a009cd99e23169ca291a4160873
+Hash choices=sha256
+CMSDigest=13e8ed1594836e51514211a18199d7bc907a5a009cd99e23169ca291a4160873
+CMSDigestType=2
+CDHash=13e8ed1594836e51514211a18199d7bc907a5a00
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=12 Nov 2025 at 6:43:38 AM
+Info.plist entries=22
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=104

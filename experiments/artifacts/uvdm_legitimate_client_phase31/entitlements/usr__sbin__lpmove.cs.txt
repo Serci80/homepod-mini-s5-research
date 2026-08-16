@@ -1,0 +1,21 @@
+Executable=/usr/sbin/lpmove
+Identifier=com.apple.lpmove
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=457 flags=0x0(none) hashes=9+2 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=2e6e32f91b6eac70446e2822c5714efe7a06b6de
+CandidateCDHashFull sha256=2e6e32f91b6eac70446e2822c5714efe7a06b6de81b7a12561b3567e16b769c7
+Hash choices=sha256
+CMSDigest=2e6e32f91b6eac70446e2822c5714efe7a06b6de81b7a12561b3567e16b769c7
+CMSDigestType=2
+CDHash=2e6e32f91b6eac70446e2822c5714efe7a06b6de
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 4:57:23 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=64

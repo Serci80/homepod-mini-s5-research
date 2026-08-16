@@ -1,0 +1,159 @@
+   • Loaded 359 symbols from cache file: /Users/<USER>/Desktop/HomePod_Recovery_Research/artifacts/bus_provider_phase/kexts/com.apple.driver.AppleSPMI.a2s
+
+AppleSPMIController::performPayloadlessTransaction(AppleARMSPMICommand*, bool):
+0xfffffe000a3b2f64:  7f 23 03 d5   pacibsp
+0xfffffe000a3b2f68:  ff 83 02 d1   sub	sp, sp, #0xa0
+0xfffffe000a3b2f6c:  fc 6f 04 a9   stp	x28, x27, [sp, #0x40]
+0xfffffe000a3b2f70:  fa 67 05 a9   stp	x26, x25, [sp, #0x50]
+0xfffffe000a3b2f74:  f8 5f 06 a9   stp	x24, x23, [sp, #0x60]
+0xfffffe000a3b2f78:  f6 57 07 a9   stp	x22, x21, [sp, #0x70]
+0xfffffe000a3b2f7c:  f4 4f 08 a9   stp	x20, x19, [sp, #0x80]
+0xfffffe000a3b2f80:  fd 7b 09 a9   stp	fp, lr, [sp, #0x90]
+0xfffffe000a3b2f84:  fd 43 02 91   add	fp, sp, #0x90
+0xfffffe000a3b2f88:  54 58 80 52   mov	w20, #0x2c2
+0xfffffe000a3b2f8c:  14 00 bc 72   movk	w20, #0xe000, lsl #0x10
+0xfffffe000a3b2f90:  35 58 40 39   ldrb	w21, [x1, #0x16]
+0xfffffe000a3b2f94:  bf 46 00 71   cmp	w21, #0x11
+0xfffffe000a3b2f98:  88 34 00 54   b.hi	loc_fffffe000a3b3628 ; ⤵ 0x690
+0xfffffe000a3b2f9c:  f6 03 02 aa   mov	x22, x2
+0xfffffe000a3b2fa0:  f7 03 01 aa   mov	x23, x1
+0xfffffe000a3b2fa4:  f3 03 00 aa   mov	x19, x0
+0xfffffe000a3b2fa8:  00 64 47 f9   ldr	x0, [x0, #0xec8]
+0xfffffe000a3b2fac:  10 00 40 f9   ldr	x16, [x0]
+0xfffffe000a3b2fb0:  f1 03 00 aa   mov	x17, x0
+0xfffffe000a3b2fb4:  11 33 e0 f2   movk	x17, #0x198, lsl #0x30
+0xfffffe000a3b2fb8:  30 1a c1 da   autda	x16, x17
+0xfffffe000a3b2fbc:  08 02 40 f9   ldr	x8, [x16]
+0xfffffe000a3b2fc0:  e9 03 10 aa   mov	x9, x16
+0xfffffe000a3b2fc4:  f1 03 09 aa   mov	x17, x9
+0xfffffe000a3b2fc8:  71 29 e2 f2   movk	x17, #0x114b, lsl #0x30
+0xfffffe000a3b2fcc:  11 09 3f d7   blraa	x8, x17
+0xfffffe000a3b2fd0:  f8 03 00 aa   mov	x24, x0
+0xfffffe000a3b2fd4:  68 fe 40 b9   ldr	w8, [x19, #0xfc]
+0xfffffe000a3b2fd8:  9a 94 fe 90   adrp	x26, 0xfffffe0007642000
+0xfffffe000a3b2fdc:  5a 2b 33 91   add	x26, x26, #0xcca ; "performPayloadlessTransaction"
+0xfffffe000a3b2fe0:  28 06 18 36   tbz	w8, #0x3, loc_fffffe000a3b30a4 ; ⤵ 0xc4
+0xfffffe000a3b2fe4:  fb 12 40 b9   ldr	w27, [x23, #0x10]
+0xfffffe000a3b2fe8:  a8 02 28 36   tbz	w8, #0x5, loc_fffffe000a3b303c ; ⤵ 0x54
+0xfffffe000a3b2fec:  60 6a 40 f9   ldr	x0, [x19, #0xd0]
+0xfffffe000a3b2ff0:  10 00 40 f9   ldr	x16, [x0]
+0xfffffe000a3b2ff4:  f1 03 00 aa   mov	x17, x0
+0xfffffe000a3b2ff8:  31 b4 f9 f2   movk	x17, #0xcda1, lsl #0x30
+0xfffffe000a3b2ffc:  30 1a c1 da   autda	x16, x17
+0xfffffe000a3b3000:  11 2d 80 d2   mov	x17, #0x168
+0xfffffe000a3b3004:  10 02 11 8b   add	x16, x16, x17
+0xfffffe000a3b3008:  08 02 40 f9   ldr	x8, [x16]
+0xfffffe000a3b300c:  e9 03 10 aa   mov	x9, x16
+0xfffffe000a3b3010:  f1 03 09 aa   mov	x17, x9
+0xfffffe000a3b3014:  f1 30 e5 f2   movk	x17, #0x2987, lsl #0x30
+0xfffffe000a3b3018:  11 09 3f d7   blraa	x8, x17
+0xfffffe000a3b301c:  f5 ef 01 a9   stp	x21, x27, [sp, #0x18]
+0xfffffe000a3b3020:  08 73 80 52   mov	w8, #0x398
+0xfffffe000a3b3024:  fa a3 00 a9   stp	x26, x8, [sp, #0x8]
+0xfffffe000a3b3028:  e0 03 00 f9   str	x0, [sp]
+0xfffffe000a3b302c:  60 94 fe f0   adrp	x0, 0xfffffe0007642000
+0xfffffe000a3b3030:  00 ec 24 91   add	x0, x0, #0x93b ; "[%s]:%s:%d: cmd:%u opts: 0x%08X\n"
+0xfffffe000a3b3034:  41 fc b1 97   bl	0xfffffe0009032138
+0xfffffe000a3b3038:  68 fe 40 b9   ldr	w8, [x19, #0xfc]
+0xfffffe000a3b303c:  ; loc_fffffe000a3b303c
+0xfffffe000a3b303c:  48 03 20 36   tbz	w8, #0x4, loc_fffffe000a3b30a4 ; ⤵ 0x68
+0xfffffe000a3b3040:  79 82 40 f9   ldr	x25, [x19, #0x100]
+0xfffffe000a3b3044:  60 6a 40 f9   ldr	x0, [x19, #0xd0]
+0xfffffe000a3b3048:  10 00 40 f9   ldr	x16, [x0]
+0xfffffe000a3b304c:  f1 03 00 aa   mov	x17, x0
+0xfffffe000a3b3050:  31 b4 f9 f2   movk	x17, #0xcda1, lsl #0x30
+0xfffffe000a3b3054:  30 1a c1 da   autda	x16, x17
+0xfffffe000a3b3058:  11 2d 80 d2   mov	x17, #0x168
+0xfffffe000a3b305c:  10 02 11 8b   add	x16, x16, x17
+0xfffffe000a3b3060:  08 02 40 f9   ldr	x8, [x16]
+0xfffffe000a3b3064:  e9 03 10 aa   mov	x9, x16
+0xfffffe000a3b3068:  f1 03 09 aa   mov	x17, x9
+0xfffffe000a3b306c:  f1 30 e5 f2   movk	x17, #0x2987, lsl #0x30
+0xfffffe000a3b3070:  11 09 3f d7   blraa	x8, x17
+0xfffffe000a3b3074:  f5 ef 01 a9   stp	x21, x27, [sp, #0x18]
+0xfffffe000a3b3078:  08 73 80 52   mov	w8, #0x398
+0xfffffe000a3b307c:  fa a3 00 a9   stp	x26, x8, [sp, #0x8]
+0xfffffe000a3b3080:  e0 03 00 f9   str	x0, [sp]
+0xfffffe000a3b3084:  60 94 fe d0   adrp	x0, 0xfffffe0007641000
+0xfffffe000a3b3088:  00 80 23 91   add	x0, x0, #0x8e0 ; "\xcf\xfa\xed\xfe\f"
+0xfffffe000a3b308c:  83 94 fe b0   adrp	x3, 0xfffffe0007644000
+0xfffffe000a3b3090:  63 fc 12 91   add	x3, x3, #0x4bf ; AppleSPMIController::performPayloadlessTransaction(AppleARMSPMICommand*, bool)::_os_log_fmt
+0xfffffe000a3b3094:  e1 03 19 aa   mov	x1, x25
+0xfffffe000a3b3098:  02 00 80 52   mov	w2, #0
+0xfffffe000a3b309c:  07 50 b1 97   bl	0xfffffe00090070b8
+0xfffffe000a3b30a0:  68 fe 40 b9   ldr	w8, [x19, #0xfc]
+0xfffffe000a3b30a4:  ; loc_fffffe000a3b30a4
+0xfffffe000a3b30a4:  fc 2a 40 79   ldrh	w28, [x23, #0x14]
+0xfffffe000a3b30a8:  fb 0e 40 f9   ldr	x27, [x23, #0x18]
+0xfffffe000a3b30ac:  ff 3b 00 b9   str	wzr, [sp, #0x38]
+0xfffffe000a3b30b0:  28 06 18 36   tbz	w8, #0x3, loc_fffffe000a3b3174 ; ⤵ 0xc4
+0xfffffe000a3b30b4:  c8 02 28 36   tbz	w8, #0x5, loc_fffffe000a3b310c ; ⤵ 0x58
+0xfffffe000a3b30b8:  60 6a 40 f9   ldr	x0, [x19, #0xd0]
+0xfffffe000a3b30bc:  10 00 40 f9   ldr	x16, [x0]
+0xfffffe000a3b30c0:  f1 03 00 aa   mov	x17, x0
+0xfffffe000a3b30c4:  31 b4 f9 f2   movk	x17, #0xcda1, lsl #0x30
+0xfffffe000a3b30c8:  30 1a c1 da   autda	x16, x17
+0xfffffe000a3b30cc:  11 2d 80 d2   mov	x17, #0x168
+0xfffffe000a3b30d0:  10 02 11 8b   add	x16, x16, x17
+0xfffffe000a3b30d4:  08 02 40 f9   ldr	x8, [x16]
+0xfffffe000a3b30d8:  e9 03 10 aa   mov	x9, x16
+0xfffffe000a3b30dc:  f1 03 09 aa   mov	x17, x9
+0xfffffe000a3b30e0:  f1 30 e5 f2   movk	x17, #0x2987, lsl #0x30
+0xfffffe000a3b30e4:  11 09 3f d7   blraa	x8, x17
+0xfffffe000a3b30e8:  e8 06 40 f9   ldr	x8, [x23, #0x8]
+0xfffffe000a3b30ec:  fc a3 01 a9   stp	x28, x8, [sp, #0x18]
+0xfffffe000a3b30f0:  48 74 80 52   mov	w8, #0x3a2
+0xfffffe000a3b30f4:  fa a3 00 a9   stp	x26, x8, [sp, #0x8]
+0xfffffe000a3b30f8:  e0 03 00 f9   str	x0, [sp]
+0xfffffe000a3b30fc:  60 94 fe f0   adrp	x0, 0xfffffe0007642000
+0xfffffe000a3b3100:  00 ec 2e 91   add	x0, x0, #0xbbb ; "[%s]:%s:%d: address 0x%X length:%u\n"
+0xfffffe000a3b3104:  0d fc b1 97   bl	0xfffffe0009032138
+0xfffffe000a3b3108:  68 fe 40 b9   ldr	w8, [x19, #0xfc]
+0xfffffe000a3b310c:  ; loc_fffffe000a3b310c
+0xfffffe000a3b310c:  48 03 20 36   tbz	w8, #0x4, loc_fffffe000a3b3174 ; ⤵ 0x68
+0xfffffe000a3b3110:  79 82 40 f9   ldr	x25, [x19, #0x100]
+0xfffffe000a3b3114:  60 6a 40 f9   ldr	x0, [x19, #0xd0]
+0xfffffe000a3b3118:  10 00 40 f9   ldr	x16, [x0]
+0xfffffe000a3b311c:  f1 03 00 aa   mov	x17, x0
+0xfffffe000a3b3120:  31 b4 f9 f2   movk	x17, #0xcda1, lsl #0x30
+0xfffffe000a3b3124:  30 1a c1 da   autda	x16, x17
+0xfffffe000a3b3128:  11 2d 80 d2   mov	x17, #0x168
+0xfffffe000a3b312c:  10 02 11 8b   add	x16, x16, x17
+0xfffffe000a3b3130:  08 02 40 f9   ldr	x8, [x16]
+0xfffffe000a3b3134:  e9 03 10 aa   mov	x9, x16
+0xfffffe000a3b3138:  f1 03 09 aa   mov	x17, x9
+0xfffffe000a3b313c:  f1 30 e5 f2   movk	x17, #0x2987, lsl #0x30
+0xfffffe000a3b3140:  11 09 3f d7   blraa	x8, x17
+0xfffffe000a3b3144:  e8 06 40 f9   ldr	x8, [x23, #0x8]
+0xfffffe000a3b3148:  fc a3 01 a9   stp	x28, x8, [sp, #0x18]
+0xfffffe000a3b314c:  48 74 80 52   mov	w8, #0x3a2
+0xfffffe000a3b3150:  fa a3 00 a9   stp	x26, x8, [sp, #0x8]
+0xfffffe000a3b3154:  e0 03 00 f9   str	x0, [sp]
+0xfffffe000a3b3158:  60 94 fe d0   adrp	x0, 0xfffffe0007641000
+0xfffffe000a3b315c:  00 80 23 91   add	x0, x0, #0x8e0 ; "\xcf\xfa\xed\xfe\f"
+0xfffffe000a3b3160:  83 94 fe b0   adrp	x3, 0xfffffe0007644000
+0xfffffe000a3b3164:  63 80 13 91   add	x3, x3, #0x4e0 ; AppleSPMIController::performPayloadlessTransaction(AppleARMSPMICommand*, bool)::_os_log_fmt
+0xfffffe000a3b3168:  e1 03 19 aa   mov	x1, x25
+0xfffffe000a3b316c:  02 00 80 52   mov	w2, #0
+0xfffffe000a3b3170:  d2 4f b1 97   bl	0xfffffe00090070b8
+0xfffffe000a3b3174:  ; loc_fffffe000a3b3174
+0xfffffe000a3b3174:  e8 2a 40 79   ldrh	w8, [x23, #0x14]
+0xfffffe000a3b3178:  68 25 00 35   cbnz	w8, loc_fffffe000a3b3624 ; ⤵ 0x4ac
+0xfffffe000a3b317c:  e8 06 40 f9   ldr	x8, [x23, #0x8]
+0xfffffe000a3b3180:  bf 1e 00 71   cmp	w21, #0x7
+0xfffffe000a3b3184:  81 01 00 54   b.ne	loc_fffffe000a3b31b4 ; ⤵ 0x30
+0xfffffe000a3b3188:  1f 05 00 f1   cmp	x8, #0x1
+0xfffffe000a3b318c:  c1 24 00 54   b.ne	loc_fffffe000a3b3624 ; ⤵ 0x498
+0xfffffe000a3b3190:  68 03 40 39   ldrb	w8, [x27]
+0xfffffe000a3b3194:  09 00 90 52   mov	w9, #0x8000
+0xfffffe000a3b3198:  df 02 00 71   cmp	w22, #0
+0xfffffe000a3b319c:  29 11 9f 1a   csel	w9, w9, wzr, ne
+0xfffffe000a3b31a0:  28 61 08 2a   orr	w8, w9, w8, lsl #0x18
+0xfffffe000a3b31a4:  69 96 41 b9   ldr	w9, [x19, #0x194]
+0xfffffe000a3b31a8:  08 21 09 2a   orr	w8, w8, w9, lsl #0x8
+0xfffffe000a3b31ac:  17 01 19 32   orr	w23, w8, #0x80
+0xfffffe000a3b31b0:  0c 00 00 14   b	loc_fffffe000a3b31e0 ; ⤵ 0x30
+0xfffffe000a3b31b4:  ; loc_fffffe000a3b31b4
+0xfffffe000a3b31b4:  88 23 00 b5   cbnz	x8, loc_fffffe000a3b3624 ; ⤵ 0x470
+0xfffffe000a3b31b8:  08 00 90 52   mov	w8, #0x8000
+

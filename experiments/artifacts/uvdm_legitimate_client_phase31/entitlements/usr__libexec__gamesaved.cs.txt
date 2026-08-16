@@ -1,0 +1,21 @@
+Executable=/usr/libexec/gamesaved
+Identifier=com.apple.gamesaved
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=2700 flags=0x0(none) hashes=74+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=a7aba76f80bf9398eff48e8924c331e0dc664d2c
+CandidateCDHashFull sha256=a7aba76f80bf9398eff48e8924c331e0dc664d2c520948b8d11b30b869bf9688
+Hash choices=sha256
+CMSDigest=a7aba76f80bf9398eff48e8924c331e0dc664d2c520948b8d11b30b869bf9688
+CMSDigestType=2
+CDHash=a7aba76f80bf9398eff48e8924c331e0dc664d2c
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:24:22 AM
+Info.plist entries=13
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=68

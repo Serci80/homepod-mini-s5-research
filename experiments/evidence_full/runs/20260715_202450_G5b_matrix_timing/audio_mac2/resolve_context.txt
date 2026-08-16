@@ -1,0 +1,10 @@
+utc=2026-07-15T18:49:51Z
+=== airplay_L ===
+DNSServiceResolve failed -65563 (Service Not Running)
+Lookup <DEVICE_NAME>._airplay._tcp.local.
+=== companion_L ===
+DNSServiceResolve failed -65563 (Service Not Running)
+Lookup <DEVICE_NAME>._companion-link._tcp.local.
+=== hap_L ===
+DNSServiceResolve failed -65563 (Service Not Running)
+Lookup HomePodSensor 138543._hap._tcp.local.

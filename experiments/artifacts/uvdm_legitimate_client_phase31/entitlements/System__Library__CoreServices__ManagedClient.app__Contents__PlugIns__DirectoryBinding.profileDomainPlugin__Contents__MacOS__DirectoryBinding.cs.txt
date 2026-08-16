@@ -1,0 +1,21 @@
+Executable=/System/Library/CoreServices/ManagedClient.app/Contents/PlugIns/DirectoryBinding.profileDomainPlugin/Contents/MacOS/DirectoryBinding
+Identifier=com.apple.managedclient.profileplugin.DirectoryBinding
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=943 flags=0x0(none) hashes=22+3 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=faa3a8e7044cfb04c63d558906138c7f1494d15c
+CandidateCDHashFull sha256=faa3a8e7044cfb04c63d558906138c7f1494d15cd6d290d8c2d763efd13e2eee
+Hash choices=sha256
+CMSDigest=faa3a8e7044cfb04c63d558906138c7f1494d15cd6d290d8c2d763efd13e2eee
+CMSDigestType=2
+CDHash=faa3a8e7044cfb04c63d558906138c7f1494d15c
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 7:53:28 AM
+Info.plist entries=21
+TeamIdentifier=not set
+Sealed Resources version=2 rules=3 files=0
+Internal requirements count=1 size=104

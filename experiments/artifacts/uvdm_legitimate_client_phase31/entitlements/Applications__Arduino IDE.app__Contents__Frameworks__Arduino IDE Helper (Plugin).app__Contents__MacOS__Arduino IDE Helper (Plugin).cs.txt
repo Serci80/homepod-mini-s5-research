@@ -1,0 +1,21 @@
+Executable=/Applications/Arduino IDE.app/Contents/Frameworks/Arduino IDE Helper (Plugin).app/Contents/MacOS/Arduino IDE Helper (Plugin)
+Identifier=cc.arduino.IDE2.helper.Plugin
+Format=app bundle with Mach-O thin (arm64)
+CodeDirectory v=20500 size=1321 flags=0x10000(runtime) hashes=30+7 location=embedded
+Hash type=sha256 size=32
+CandidateCDHash sha256=ea525776a1eddae11e3117c7095bf719a5bbbaec
+CandidateCDHashFull sha256=ea525776a1eddae11e3117c7095bf719a5bbbaec6a79969953989dbbd220ecba
+Hash choices=sha256
+CMSDigest=ea525776a1eddae11e3117c7095bf719a5bbbaec6a79969953989dbbd220ecba
+CMSDigestType=2
+CDHash=ea525776a1eddae11e3117c7095bf719a5bbbaec
+Signature size=9041
+Authority=Developer ID Application: ARDUINO SA (7KT7ZWMCJT)
+Authority=Developer ID Certification Authority
+Authority=Apple Root CA
+Timestamp=17 Dec 2025 at 5:04:34 PM
+Info.plist entries=14
+TeamIdentifier=7KT7ZWMCJT
+Runtime Version=14.0.0
+Sealed Resources version=2 rules=13 files=0
+Internal requirements count=1 size=192

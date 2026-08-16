@@ -8,7 +8,7 @@ ROOT="$(cd "$(dirname "$0")/.." && pwd)"
 # shellcheck disable=SC1091
 source "$ROOT/tools/env_mobile.sh" 2>/dev/null || true
 
-UDID="${UDID:<REDACTED_DEVICE_ID>}"
+UDID="${UDID:-}"  # required: export UDID=<YOUR_UDID>
 LUNA="${LUNA:-/Users/<USER>/Desktop/LunaPod_Export}"
 STAMP="$(date +%Y%m%d_%H%M%S)"
 OUT="${OUT:-$ROOT/evidence/runs/${STAMP}_hunt_1227_exec}"

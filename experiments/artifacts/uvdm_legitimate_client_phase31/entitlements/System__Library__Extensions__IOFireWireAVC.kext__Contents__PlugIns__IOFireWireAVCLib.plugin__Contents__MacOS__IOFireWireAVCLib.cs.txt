@@ -1,0 +1,21 @@
+Executable=/System/Library/Extensions/IOFireWireAVC.kext/Contents/PlugIns/IOFireWireAVCLib.plugin/Contents/MacOS/IOFireWireAVCLib
+Identifier=com.apple.IOFireWireAVCLib
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=851 flags=0x0(none) hashes=20+3 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=61667c78a91a725d92db3977b06e68a2c91f16ee
+CandidateCDHashFull sha256=61667c78a91a725d92db3977b06e68a2c91f16ee03bf44ab91023bb682a8048a
+Hash choices=sha256
+CMSDigest=61667c78a91a725d92db3977b06e68a2c91f16ee03bf44ab91023bb682a8048a
+CMSDigestType=2
+CDHash=61667c78a91a725d92db3977b06e68a2c91f16ee
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 3:07:11 AM
+Info.plist entries=24
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=76

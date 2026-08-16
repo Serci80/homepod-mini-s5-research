@@ -1,0 +1,21 @@
+Executable=/usr/libexec/apache2/mod_ratelimit.so
+Identifier=com.apple.mod_ratelimit
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=592 flags=0x0(none) hashes=13+2 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=650ba0134fa9ddd7cafa7380091906dc2c3af3dc
+CandidateCDHashFull sha256=650ba0134fa9ddd7cafa7380091906dc2c3af3dc3c270e026d15f59a6eb0d3a5
+Hash choices=sha256
+CMSDigest=650ba0134fa9ddd7cafa7380091906dc2c3af3dc3c270e026d15f59a6eb0d3a5
+CMSDigestType=2
+CDHash=650ba0134fa9ddd7cafa7380091906dc2c3af3dc
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:13:29 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=72

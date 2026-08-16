@@ -1,0 +1,23 @@
+Executable=/Applications/Affinity Photo.app/Contents/PlugIns/RetouchExtension.appex/Contents/MacOS/RetouchExtension
+Identifier=com.seriflabs.affinityphoto.RetouchingExtension
+Format=bundle with Mach-O universal (x86_64 arm64)
+CodeDirectory v=20500 size=3163 flags=0x10000(runtime) hashes=87+7 location=embedded
+Hash type=sha256 size=32
+CandidateCDHash sha1=b1fb748bd005f6393e79c2e6ba7ea275e7f9b5e2
+CandidateCDHashFull sha1=b1fb748bd005f6393e79c2e6ba7ea275e7f9b5e2
+CandidateCDHash sha256=ee9086bec07c676501629d0999a93aa54b75bf8c
+CandidateCDHashFull sha256=ee9086bec07c676501629d0999a93aa54b75bf8c83c3d3773af9e0452d5d5ae8
+Hash choices=sha1,sha256
+CMSDigest=56c57f0db05addebf95c3e479fe7b2378c33b37c7719d7f744538bbd11493aab
+CMSDigestType=2
+CDHash=ee9086bec07c676501629d0999a93aa54b75bf8c
+Signature size=9026
+Authority=Developer ID Application: Serif (Europe) Ltd. (6LVTQB9699)
+Authority=Developer ID Certification Authority
+Authority=Apple Root CA
+Timestamp=2 Nov 2023 at 11:10:37 AM
+Info.plist entries=23
+TeamIdentifier=6LVTQB9699
+Runtime Version=13.0.0
+Sealed Resources version=2 rules=13 files=81
+Internal requirements count=1 size=240

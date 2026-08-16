@@ -46,7 +46,7 @@ Offizielle Apple-Firmware über Finder ({mode}). Kein unsigned Flash.
 """)
 (run/"g3_accept.txt").write_text("I ACCEPT RESTORE RISK\n")
 (run/"OPERATOR_FINDER.txt").write_text(f"""FINDER {mode.upper()} (offiziell):
-1. HomePod Wohnzimmer (2) im Finder unter Orte wählen.
+1. HomePod <DEVICE_NAME> im Finder unter Orte wählen.
 2. UPDATE: Aktualisieren — oder RESTORE: HomePod wiederherstellen.
 3. Warten bis fertig.
 4. Dann: echo READY > {root}/evidence/runs/CUE_G3_DONE.txt

@@ -1,0 +1,22 @@
+Executable=/usr/libexec/rosetta/translate_tool
+Identifier=com.apple.translate_tool
+Format=Mach-O thin (arm64e)
+CodeDirectory v=20500 size=601 flags=0x13300(hard,kill,enforcement,library-validation,runtime) hashes=13+2 location=embedded
+Platform identifier=13
+Hash type=sha256 size=32
+CandidateCDHash sha256=bdb97a3094e95c730bf4baa4846877851c1dc637
+CandidateCDHashFull sha256=bdb97a3094e95c730bf4baa4846877851c1dc63790012770d36b28490f406609
+Hash choices=sha256
+CMSDigest=bdb97a3094e95c730bf4baa4846877851c1dc63790012770d36b28490f406609
+CMSDigestType=2
+CDHash=bdb97a3094e95c730bf4baa4846877851c1dc637
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:32:45 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Runtime Version=26.2.0
+Sealed Resources=none
+Internal requirements count=1 size=72

@@ -1,0 +1,21 @@
+Executable=/usr/libexec/postfix/bounce
+Identifier=com.apple.bounce
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=2857 flags=0x0(none) hashes=84+2 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=d095de0f704dddfb537bbe7d510b5dbfeea56ce7
+CandidateCDHashFull sha256=d095de0f704dddfb537bbe7d510b5dbfeea56ce7e88c745acd86d1c29a621ea6
+Hash choices=sha256
+CMSDigest=d095de0f704dddfb537bbe7d510b5dbfeea56ce7e88c745acd86d1c29a621ea6
+CMSDigestType=2
+CDHash=d095de0f704dddfb537bbe7d510b5dbfeea56ce7
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:10:32 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=64

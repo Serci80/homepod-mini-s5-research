@@ -1,0 +1,21 @@
+Executable=/usr/sbin/nlcontrol
+Identifier=com.apple.nlcontrol
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=2476 flags=0x0(none) hashes=72+2 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=349582c617e0f762e329cf56792bb3d6fe57c2f2
+CandidateCDHashFull sha256=349582c617e0f762e329cf56792bb3d6fe57c2f24dabaa31b5f5b14dd692e3c1
+Hash choices=sha256
+CMSDigest=349582c617e0f762e329cf56792bb3d6fe57c2f24dabaa31b5f5b14dd692e3c1
+CMSDigestType=2
+CDHash=349582c617e0f762e329cf56792bb3d6fe57c2f2
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 4:48:34 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=68

@@ -1,0 +1,3 @@
+/Users/<USER>/Desktop/HomePod_Recovery_Research/firmware/mock_a.ipsw
+/Users/<USER>/Desktop/HomePod_Recovery_Research/firmware/mock_b.ipsw
+/Users/<USER>/Desktop/LunaPod_Export/exports/ipsw_AudioAccessory5,1_23L471/AudioAccessory5,1_26.5_23L471_Restore.ipsw

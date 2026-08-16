@@ -1,0 +1,8 @@
+0x1aa4eed80:  (__TEXT,__text) private	___APAdvertiserUpdateNANLinkStatus_block_invoke	
+0x1aa4eecdc:  (__TEXT,__text) external	_APAdvertiserUpdateNANLinkStatus	
+0x1e8f51e30:  (__DATA_CONST,__const) external	_kAPReceiverUIControllerProperty_IsWiredLink	
+              (undefined) external	_BonjourAdvertiserUpdateLinkStatusNAN	 (from CoreUtils)
+              (undefined) external	_strncmp_prefix	 (from CoreUtils)
+              (undefined) external	_strncmpx	 (from CoreUtils)
+0x1aa4eecdc:  regular	_APAdvertiserUpdateNANLinkStatus
+0x1e8f51e30:  regular	_kAPReceiverUIControllerProperty_IsWiredLink

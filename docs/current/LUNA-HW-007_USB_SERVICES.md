@@ -1,6 +1,6 @@
 # LUNA-HW-007 – USB Hardware-Control Deep Dive (Evidenz)
 
-**Gerät:** Wohnzimmer (2) · AudioAccessory5,1 · B520AP · 26.5/23L471 · paired · DevMode on · **kein DDI**  
+**Gerät:** <DEVICE_NAME> · AudioAccessory5,1 · B520AP · 26.5/23L471 · paired · DevMode on · **kein DDI**  
 **Constraint:** kein Restore/Flash/Reset/Unpair · Manus HomePod unversehrt  
 **Capture:** `evidence/luna_hw007/` · TS in `raw/LATEST_TS.txt`
 
@@ -65,12 +65,12 @@ Host-prozesse (`audioaccessoryd`, `homed`, `mediaremoted`) sind Orakel-Kandidate
 | Dienst | Instanz | Hinweis |
 |---|---|---|
 | `_hap._tcp` | **HomePodSensor 138543** | Temp/Feuchte-Proxy · Port **54164** |
-| `_airplay._tcp` / `_raop._tcp` | Wohnzimmer | Lautsprecher-Pfad (Wi‑Fi if11 + ggf. weiter) |
-| `_companion-link._tcp` | Wohnzimmer (2) | **en13 (if21)** · `rpMd=AudioAccessory5,1` · Port **49153** |
+| `_airplay._tcp` / `_raop._tcp` | <DEVICE_NAME> | Lautsprecher-Pfad (Wi‑Fi if11 + ggf. weiter) |
+| `_companion-link._tcp` | <DEVICE_NAME> | **en13 (if21)** · `rpMd=AudioAccessory5,1` · Port **49153** |
 
 ### Praxis: HAP TCP über USB-NCM
 `connect()` erfolgreich auf:
-- **en12 (if20)** und **en13 (if21)** → `Wohnzimmer-2.local:54164`
+- **en12 (if20)** und **en13 (if21)** → `<DEVICE_NAME>-2.local:54164`
 - zusätzlich WLAN/LAN
 
 **Payload:** bewusst **kein** HAP-Pairing/Write — nur TCP-Beweis. Sensor-Characteristics laufen über HomeKit-Pairing (`homed`).
@@ -108,7 +108,7 @@ Kleinste fehlende Baustein: **DDI-Variant** für B520AP → dann RSD debug/diagn
 
 ### Lautsprecher
 - **Pfad (korrigiert 20260715_183432):** HomePod wirbt **kein** `_airplay`/`_raop`.  
-  „Wohnzimmer“ AirPlay = **AppleTV14,1** (Verwechslung). Companion :49153 über NCM = TCP OK, kein Amp.
+  „<DEVICE_NAME>“ AirPlay = **AppleTV14,1** (Verwechslung). Companion :49153 über NCM = TCP OK, kein Amp.
 - **Status:** 🔴 aktuell kein HomePod-AirPlay; 🟡 Companion/MediaRemote als Restkandidat
 - **Barriere:** kein USB-PCM; kein advertisiertes HomePod-AirPlay im USB-versorgten Zustand  
 - Details: `docs/LUNA-HW-007_PATH_MATRIX.md`
@@ -154,6 +154,6 @@ Kleinste fehlende Baustein: **DDI-Variant** für B520AP → dann RSD debug/diagn
 ---
 
 ## Nächster kleinster Schritt (sicher)
-1. Home-App: Temp/Feuchte von „Wohnzimmer“ ablesen und Screenshot/Log (User)  
+1. Home-App: Temp/Feuchte von „<DEVICE_NAME>“ ablesen und Screenshot/Log (User)  
 2. Optional: **ein** kurzer AirPlay-Testton (User bestätigt)  
 3. Kein DDI-Hack; warten/suchen auf **offizielle** Personalized DDI für B520AP falls jemals veröffentlicht

@@ -1,0 +1,21 @@
+Executable=/usr/sbin/systemkeychain
+Identifier=com.apple.systemkeychain
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=1393 flags=0x0(none) hashes=33+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=31e4e3e3caf385122b421412aa493177c2b57c0e
+CandidateCDHashFull sha256=31e4e3e3caf385122b421412aa493177c2b57c0e33cb1ede7692238c9fd9fe86
+Hash choices=sha256
+CMSDigest=31e4e3e3caf385122b421412aa493177c2b57c0e33cb1ede7692238c9fd9fe86
+CMSDigestType=2
+CDHash=31e4e3e3caf385122b421412aa493177c2b57c0e
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 4:21:07 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=72

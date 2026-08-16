@@ -1,0 +1,3337 @@
+{
+  "ProductType_hint": "AudioAccessory5,1",
+  "Build": "23L773",
+  "ProductVersion_hint": "26.6",
+  "identities": [
+    {
+      "Info": {
+        "RestoreBehavior": "Erase",
+        "Variant": "Customer Erase Install (IPSW)",
+        "DeviceClass": "b520ap",
+        "BuildNumber": "23L773"
+      },
+      "ApBoardID": "0x22",
+      "ApChipID": "0x8006",
+      "ApSecurityDomain": "0x01",
+      "Manifest": {
+        "ACIBT": {
+          "Info": {
+            "Path": "Firmware/ACIBTFirmware/BT_FW_m9.im4p",
+            "IsLoadedByiBoot": true,
+            "Personalize": true,
+            "RestoreRequestRules": [
+              {
+                "Actions": {
+                  "EPRO": false
+                },
+                "Conditions": {
+                  "ApRawProductionMode": false,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "EPRO": true
+                },
+                "Conditions": {
+                  "ApRawProductionMode": true,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "EPRO": false
+                },
+                "Conditions": {
+                  "ApDemotionPolicyOverride": "Demote",
+                  "ApRawProductionMode": true,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "ESEC": false
+                },
+                "Conditions": {
+                  "ApRawSecurityMode": false,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "ESEC": true
+                },
+                "Conditions": {
+                  "ApRawSecurityMode": true,
+                  "ApRequiresImage4": true
+                }
+              }
+            ]
+          },
+          "Digest_sha1_or_raw_hex": "8cbcbc0e9fb162c23d0e3d2866854afb96e25ff81eb33fd95f7ed54738cddb98b6e500d9b72f62546cd5a373051f4310",
+          "Trusted": true,
+          "EPRO": null,
+          "ESEC": null
+        },
+        "ACIWIFI": {
+          "Info": {
+            "Path": "Firmware/aciwififirmware/wifi_armv7r_m9_rtkit_image.im4p",
+            "IsLoadedByiBoot": true,
+            "Personalize": true,
+            "RestoreRequestRules": [
+              {
+                "Actions": {
+                  "EPRO": false
+                },
+                "Conditions": {
+                  "ApRawProductionMode": false,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "EPRO": true
+                },
+                "Conditions": {
+                  "ApRawProductionMode": true,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "EPRO": false
+                },
+                "Conditions": {
+                  "ApDemotionPolicyOverride": "Demote",
+                  "ApRawProductionMode": true,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "ESEC": false
+                },
+                "Conditions": {
+                  "ApRawSecurityMode": false,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "ESEC": true
+                },
+                "Conditions": {
+                  "ApRawSecurityMode": true,
+                  "ApRequiresImage4": true
+                }
+              }
+            ]
+          },
+          "Digest_sha1_or_raw_hex": "f449f0fd0ba7234b6a968cd79dd3a6a208e7155da91e3493e860b657967de066df7f9d321ecaeb5f82a70e4cf59f0f9d",
+          "Trusted": true,
+          "EPRO": null,
+          "ESEC": null
+        },
+        "ANE": {
+          "Info": {
+            "Path": "Firmware/ane/h11_ane_fw_mercury.im4p",
+            "IsLoadedByiBoot": true,
+            "Personalize": true,
+            "RestoreRequestRules": [
+              {
+                "Actions": {
+                  "EPRO": false
+                },
+                "Conditions": {
+                  "ApRawProductionMode": false,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "EPRO": true
+                },
+                "Conditions": {
+                  "ApRawProductionMode": true,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "EPRO": false
+                },
+                "Conditions": {
+                  "ApDemotionPolicyOverride": "Demote",
+                  "ApRawProductionMode": true,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "ESEC": false
+                },
+                "Conditions": {
+                  "ApRawSecurityMode": false,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "ESEC": true
+                },
+                "Conditions": {
+                  "ApRawSecurityMode": true,
+                  "ApRequiresImage4": true
+                }
+              }
+            ]
+          },
+          "Digest_sha1_or_raw_hex": "8881b95c074e8a0bccf966e1ff211d6dac45a43ae8c34a41a8e851125350633bd6873d6e05f1bd12841873b182a65790",
+          "Trusted": true,
+          "EPRO": null,
+          "ESEC": null
+        },
+        "AOP": {
+          "Info": {
+            "Path": "Firmware/AOP/aopfw-b520aop.RELEASE.im4p",
+            "IsLoadedByiBoot": true,
+            "Personalize": true,
+            "RestoreRequestRules": [
+              {
+                "Actions": {
+                  "EPRO": false
+                },
+                "Conditions": {
+                  "ApRawProductionMode": false,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "EPRO": true
+                },
+                "Conditions": {
+                  "ApRawProductionMode": true,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "EPRO": false
+                },
+                "Conditions": {
+                  "ApDemotionPolicyOverride": "Demote",
+                  "ApRawProductionMode": true,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "ESEC": false
+                },
+                "Conditions": {
+                  "ApRawSecurityMode": false,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "ESEC": true
+                },
+                "Conditions": {
+                  "ApRawSecurityMode": true,
+                  "ApRequiresImage4": true
+                }
+              }
+            ]
+          },
+          "Digest_sha1_or_raw_hex": "5eab33fb42a663677fad77b3cd8ef5ff07f346937c38e01c25e6eb177157833de3e7f2be7dd4b2c38f3ad35a15372a31",
+          "Trusted": true,
+          "EPRO": null,
+          "ESEC": null
+        },
+        "Ap,SystemVolumeCanonicalMetadata": {
+          "Info": {
+            "Path": "Firmware/094-97802-085.dmg.aea.mtree",
+            "IsLoadedByiBoot": false,
+            "Personalize": true,
+            "RestoreRequestRules": [
+              {
+                "Actions": {
+                  "EPRO": false
+                },
+                "Conditions": {
+                  "ApCurrentProductionMode": false,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "EPRO": true
+                },
+                "Conditions": {
+                  "ApCurrentProductionMode": true,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "EPRO": false
+                },
+                "Conditions": {
+                  "ApCurrentProductionMode": true,
+                  "ApDemotionPolicyOverride": "Demote",
+                  "ApInRomDFU": true,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "ESEC": false
+                },
+                "Conditions": {
+                  "ApRawSecurityMode": false,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "ESEC": true
+                },
+                "Conditions": {
+                  "ApRawSecurityMode": true,
+                  "ApRequiresImage4": true
+                }
+              }
+            ]
+          },
+          "Digest_sha1_or_raw_hex": "4f4e6d8ef77b2c48cc1de2766dc9a6cda904e311ab53ab4e9b38d44e620349b2143d118f3bc64dfe1455a436231d2f79",
+          "Trusted": true,
+          "EPRO": null,
+          "ESEC": null
+        },
+        "DeviceTree": {
+          "Info": {
+            "Path": "Firmware/all_flash/DeviceTree.b520ap.im4p",
+            "IsLoadedByiBoot": false,
+            "IsFirmwarePayload": true,
+            "Personalize": true,
+            "RestoreRequestRules": [
+              {
+                "Actions": {
+                  "EPRO": false
+                },
+                "Conditions": {
+                  "ApRawProductionMode": false,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "EPRO": true
+                },
+                "Conditions": {
+                  "ApRawProductionMode": true,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "EPRO": false
+                },
+                "Conditions": {
+                  "ApDemotionPolicyOverride": "Demote",
+                  "ApRawProductionMode": true,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "ESEC": false
+                },
+                "Conditions": {
+                  "ApRawSecurityMode": false,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "ESEC": true
+                },
+                "Conditions": {
+                  "ApRawSecurityMode": true,
+                  "ApRequiresImage4": true
+                }
+              }
+            ]
+          },
+          "Digest_sha1_or_raw_hex": "23b1a559e0e20ff0ab25dd0ff929d03d6b4c30f919a7272e17c17cf1a37a4ae8252c4ca96618dae5ad98f5d395c316cf",
+          "Trusted": true,
+          "EPRO": null,
+          "ESEC": null
+        },
+        "GFX": {
+          "Info": {
+            "Path": "Firmware/agx/armfw_g11m.im4p",
+            "IsLoadedByiBoot": true,
+            "Personalize": true,
+            "RestoreRequestRules": [
+              {
+                "Actions": {
+                  "EPRO": false
+                },
+                "Conditions": {
+                  "ApRawProductionMode": false,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "EPRO": true
+                },
+                "Conditions": {
+                  "ApRawProductionMode": true,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "EPRO": false
+                },
+                "Conditions": {
+                  "ApDemotionPolicyOverride": "Demote",
+                  "ApRawProductionMode": true,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "ESEC": false
+                },
+                "Conditions": {
+                  "ApRawSecurityMode": false,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "ESEC": true
+                },
+                "Conditions": {
+                  "ApRawSecurityMode": true,
+                  "ApRequiresImage4": true
+                }
+              }
+            ]
+          },
+          "Digest_sha1_or_raw_hex": "cb621c87b53c0c85e3ded429e9efd3c25922cb6ae2f5bc40b4c39bf11e889603765ba811b3d3c69e41c30c641c5c51ca",
+          "Trusted": true,
+          "EPRO": null,
+          "ESEC": null
+        },
+        "KernelCache": {
+          "Info": {
+            "Path": "kernelcache.release.b520",
+            "IsLoadedByiBoot": false,
+            "Personalize": true,
+            "RestoreRequestRules": [
+              {
+                "Actions": {
+                  "EPRO": false
+                },
+                "Conditions": {
+                  "ApRawProductionMode": false,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "EPRO": true
+                },
+                "Conditions": {
+                  "ApRawProductionMode": true,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "EPRO": false
+                },
+                "Conditions": {
+                  "ApDemotionPolicyOverride": "Demote",
+                  "ApRawProductionMode": true,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "ESEC": false
+                },
+                "Conditions": {
+                  "ApRawSecurityMode": false,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "ESEC": true
+                },
+                "Conditions": {
+                  "ApRawSecurityMode": true,
+                  "ApRequiresImage4": true
+                }
+              }
+            ]
+          },
+          "Digest_sha1_or_raw_hex": "164647f698c4a2dbd8f6245ecdb65e6d0240fd8891fd2357572db1583755570c90e651fa6d1698cb433feef669c127bd",
+          "Trusted": true,
+          "EPRO": null,
+          "ESEC": null
+        },
+        "LLB": {
+          "Info": {
+            "Path": "Firmware/all_flash/LLB.b520.RELEASE.im4p",
+            "IsLoadedByiBoot": false,
+            "IsFirmwarePayload": true,
+            "Personalize": true,
+            "RestoreRequestRules": [
+              {
+                "Actions": {
+                  "DPRO": true
+                },
+                "Conditions": {
+                  "ApDemotionPolicyOverride": "Demote",
+                  "ApRawProductionMode": true
+                }
+              },
+              {
+                "Actions": {
+                  "EPRO": false
+                },
+                "Conditions": {
+                  "ApRawProductionMode": false,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "EPRO": true
+                },
+                "Conditions": {
+                  "ApRawProductionMode": true,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "EPRO": false
+                },
+                "Conditions": {
+                  "ApDemotionPolicyOverride": "Demote",
+                  "ApRawProductionMode": true,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "ESEC": false
+                },
+                "Conditions": {
+                  "ApRawSecurityMode": false,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "ESEC": true
+                },
+                "Conditions": {
+                  "ApRawSecurityMode": true,
+                  "ApRequiresImage4": true
+                }
+              }
+            ]
+          },
+          "Digest_sha1_or_raw_hex": "bf837baeda52ce813da565ee573e94eec794e8bbaf4f420632f4ccaf13e09e8c4a6328bf10b085efa5d0e277c6852428",
+          "Trusted": true,
+          "EPRO": null,
+          "ESEC": null
+        },
+        "RestoreDeviceTree": {
+          "Info": {
+            "Path": "Firmware/all_flash/DeviceTree.b520ap.im4p",
+            "IsLoadedByiBoot": false,
+            "Personalize": true,
+            "RestoreRequestRules": [
+              {
+                "Actions": {
+                  "EPRO": false
+                },
+                "Conditions": {
+                  "ApCurrentProductionMode": false,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "EPRO": true
+                },
+                "Conditions": {
+                  "ApCurrentProductionMode": true,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "EPRO": false
+                },
+                "Conditions": {
+                  "ApCurrentProductionMode": true,
+                  "ApDemotionPolicyOverride": "Demote",
+                  "ApInRomDFU": true,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "ESEC": false
+                },
+                "Conditions": {
+                  "ApRawSecurityMode": false,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "ESEC": true
+                },
+                "Conditions": {
+                  "ApRawSecurityMode": true,
+                  "ApRequiresImage4": true
+                }
+              }
+            ]
+          },
+          "Digest_sha1_or_raw_hex": "7b9a1f7a0f5a59a5adc44c2945636f77b4de09ae0372ed216a00ef97047ec3639b7facc78b528b1d1728a33c6a39dca1",
+          "Trusted": true,
+          "EPRO": null,
+          "ESEC": null
+        },
+        "RestoreKernelCache": {
+          "Info": {
+            "Path": "kernelcache.release.b520",
+            "IsLoadedByiBoot": false,
+            "Personalize": true,
+            "RestoreRequestRules": [
+              {
+                "Actions": {
+                  "EPRO": false
+                },
+                "Conditions": {
+                  "ApCurrentProductionMode": false,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "EPRO": true
+                },
+                "Conditions": {
+                  "ApCurrentProductionMode": true,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "EPRO": false
+                },
+                "Conditions": {
+                  "ApCurrentProductionMode": true,
+                  "ApDemotionPolicyOverride": "Demote",
+                  "ApInRomDFU": true,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "ESEC": false
+                },
+                "Conditions": {
+                  "ApRawSecurityMode": false,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "ESEC": true
+                },
+                "Conditions": {
+                  "ApRawSecurityMode": true,
+                  "ApRequiresImage4": true
+                }
+              }
+            ]
+          },
+          "Digest_sha1_or_raw_hex": "218ab1d3cbb11da04d0304378cd6191e8ab5b81e2d9662ed0b2893b9297e2dcd59fddc39842b411c3f8927696e99a6bf",
+          "Trusted": true,
+          "EPRO": null,
+          "ESEC": null
+        },
+        "RestoreRTP": {
+          "Info": {
+            "Path": "Firmware/rtpfw.im4p",
+            "IsLoadedByiBoot": true,
+            "Personalize": true,
+            "RestoreRequestRules": [
+              {
+                "Actions": {
+                  "EPRO": false
+                },
+                "Conditions": {
+                  "ApRawProductionMode": false,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "EPRO": true
+                },
+                "Conditions": {
+                  "ApRawProductionMode": true,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "EPRO": false
+                },
+                "Conditions": {
+                  "ApDemotionPolicyOverride": "Demote",
+                  "ApRawProductionMode": true,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "ESEC": false
+                },
+                "Conditions": {
+                  "ApRawSecurityMode": false,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "ESEC": true
+                },
+                "Conditions": {
+                  "ApRawSecurityMode": true,
+                  "ApRequiresImage4": true
+                }
+              }
+            ]
+          },
+          "Digest_sha1_or_raw_hex": "4b4b554632c7dbe060c9a565c1fec28c8433bcac680337a7941e54bedf178237ddbc0f699cdf1984260285eb5222746c",
+          "Trusted": true,
+          "EPRO": null,
+          "ESEC": null
+        },
+        "RestoreRamDisk": {
+          "Info": {
+            "Path": "094-97887-085.dmg",
+            "IsLoadedByiBoot": false,
+            "Personalize": true,
+            "RestoreRequestRules": [
+              {
+                "Actions": {
+                  "EPRO": false
+                },
+                "Conditions": {
+                  "ApCurrentProductionMode": false,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "EPRO": true
+                },
+                "Conditions": {
+                  "ApCurrentProductionMode": true,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "EPRO": false
+                },
+                "Conditions": {
+                  "ApCurrentProductionMode": true,
+                  "ApDemotionPolicyOverride": "Demote",
+                  "ApInRomDFU": true,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "ESEC": false
+                },
+                "Conditions": {
+                  "ApRawSecurityMode": false,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "ESEC": true
+                },
+                "Conditions": {
+                  "ApRawSecurityMode": true,
+                  "ApRequiresImage4": true
+                }
+              }
+            ]
+          },
+          "Digest_sha1_or_raw_hex": "f797141ae4756a5e735b5ad1d876ebf5e23efd9206b5338b5be3f78b612ce077afc34f39cc79f2aa5283913dceec287a",
+          "Trusted": true,
+          "EPRO": null,
+          "ESEC": null
+        },
+        "RestoreSEP": {
+          "Info": {
+            "Path": "Firmware/all_flash/sep-firmware.b520.RELEASE.im4p",
+            "IsLoadedByiBoot": false,
+            "Personalize": true,
+            "RestoreRequestRules": [
+              {
+                "Actions": {
+                  "ESEC": false
+                },
+                "Conditions": {
+                  "ApRawSecurityMode": false
+                }
+              },
+              {
+                "Actions": {
+                  "ESEC": true
+                },
+                "Conditions": {
+                  "ApRawSecurityMode": true
+                }
+              },
+              {
+                "Actions": {
+                  "DSEC": true,
+                  "ESEC": false
+                },
+                "Conditions": {
+                  "ApDemotionPolicyOverride": "",
+                  "ApRawProductionMode": false,
+                  "ApRawSecurityMode": true
+                }
+              },
+              {
+                "Actions": {
+                  "DSEC": true,
+                  "ESEC": false
+                },
+                "Conditions": {
+                  "ApDemotionPolicyOverride": "Demote",
+                  "ApRawProductionMode": false,
+                  "ApRawSecurityMode": true
+                }
+              },
+              {
+                "Actions": {
+                  "EPRO": false
+                },
+                "Conditions": {
+                  "ApRawProductionMode": false
+                }
+              },
+              {
+                "Actions": {
+                  "EPRO": true
+                },
+                "Conditions": {
+                  "ApRawProductionMode": true
+                }
+              }
+            ]
+          },
+          "Digest_sha1_or_raw_hex": "b2dc53142f29b3db17fd514249d039c5bfa4ff5824474363af8210d92325ee2ca0e688a0729f00f3e15467fbbbdeabb4",
+          "Trusted": true,
+          "EPRO": null,
+          "ESEC": null
+        },
+        "RestoreTrustCache": {
+          "Info": {
+            "Path": "Firmware/094-97887-085.dmg.trustcache",
+            "IsLoadedByiBoot": true,
+            "Personalize": true,
+            "RestoreRequestRules": [
+              {
+                "Actions": {
+                  "EPRO": false
+                },
+                "Conditions": {
+                  "ApCurrentProductionMode": false,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "EPRO": true
+                },
+                "Conditions": {
+                  "ApCurrentProductionMode": true,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "EPRO": false
+                },
+                "Conditions": {
+                  "ApCurrentProductionMode": true,
+                  "ApDemotionPolicyOverride": "Demote",
+                  "ApInRomDFU": true,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "ESEC": false
+                },
+                "Conditions": {
+                  "ApRawSecurityMode": false,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "ESEC": true
+                },
+                "Conditions": {
+                  "ApRawSecurityMode": true,
+                  "ApRequiresImage4": true
+                }
+              }
+            ]
+          },
+          "Digest_sha1_or_raw_hex": "de426ac124ee26b442b110676222a09cbd623ee9be188f8127382d562217c7f1a4c054738bc2a9a208a374f932e5f8fc",
+          "Trusted": true,
+          "EPRO": null,
+          "ESEC": null
+        },
+        "SEP": {
+          "Info": {
+            "Path": "Firmware/all_flash/sep-firmware.b520.RELEASE.im4p",
+            "IsLoadedByiBoot": false,
+            "Personalize": true,
+            "RestoreRequestRules": [
+              {
+                "Actions": {
+                  "ESEC": false
+                },
+                "Conditions": {
+                  "ApRawSecurityMode": false
+                }
+              },
+              {
+                "Actions": {
+                  "ESEC": true
+                },
+                "Conditions": {
+                  "ApRawSecurityMode": true
+                }
+              },
+              {
+                "Actions": {
+                  "DSEC": true,
+                  "ESEC": false
+                },
+                "Conditions": {
+                  "ApDemotionPolicyOverride": "",
+                  "ApRawProductionMode": false,
+                  "ApRawSecurityMode": true
+                }
+              },
+              {
+                "Actions": {
+                  "DSEC": true,
+                  "ESEC": false
+                },
+                "Conditions": {
+                  "ApDemotionPolicyOverride": "Demote",
+                  "ApRawProductionMode": false,
+                  "ApRawSecurityMode": true
+                }
+              },
+              {
+                "Actions": {
+                  "EPRO": false
+                },
+                "Conditions": {
+                  "ApRawProductionMode": false
+                }
+              },
+              {
+                "Actions": {
+                  "EPRO": true
+                },
+                "Conditions": {
+                  "ApRawProductionMode": true
+                }
+              }
+            ]
+          },
+          "Digest_sha1_or_raw_hex": "febe53c31de970edd4ef26a90904c09933a8e1d2df8f81ad8a495344eb622d685f1df9fdd6c4d4389ff2a776b1c00b83",
+          "Trusted": true,
+          "EPRO": null,
+          "ESEC": null
+        },
+        "SIO": {
+          "Info": {
+            "Path": "Firmware/SmartIOFirmware_ASCv2.im4p",
+            "IsLoadedByiBoot": true,
+            "Personalize": true,
+            "RestoreRequestRules": [
+              {
+                "Actions": {
+                  "EPRO": false
+                },
+                "Conditions": {
+                  "ApRawProductionMode": false,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "EPRO": true
+                },
+                "Conditions": {
+                  "ApRawProductionMode": true,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "EPRO": false
+                },
+                "Conditions": {
+                  "ApDemotionPolicyOverride": "Demote",
+                  "ApRawProductionMode": true,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "ESEC": false
+                },
+                "Conditions": {
+                  "ApRawSecurityMode": false,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "ESEC": true
+                },
+                "Conditions": {
+                  "ApRawSecurityMode": true,
+                  "ApRequiresImage4": true
+                }
+              }
+            ]
+          },
+          "Digest_sha1_or_raw_hex": "7305fb7bef0b7c6708e27ef58cba9d3d9871d3c5b0c22bb9ec67b2cd903425bdec7e7d6be7845f58b6884ee907184e6c",
+          "Trusted": true,
+          "EPRO": null,
+          "ESEC": null
+        },
+        "StaticTrustCache": {
+          "Info": {
+            "Path": "Firmware/094-97802-085.dmg.aea.trustcache",
+            "IsLoadedByiBoot": false,
+            "Personalize": true,
+            "RestoreRequestRules": [
+              {
+                "Actions": {
+                  "EPRO": false
+                },
+                "Conditions": {
+                  "ApCurrentProductionMode": false,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "EPRO": true
+                },
+                "Conditions": {
+                  "ApCurrentProductionMode": true,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "EPRO": false
+                },
+                "Conditions": {
+                  "ApCurrentProductionMode": true,
+                  "ApDemotionPolicyOverride": "Demote",
+                  "ApInRomDFU": true,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "ESEC": false
+                },
+                "Conditions": {
+                  "ApRawSecurityMode": false,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "ESEC": true
+                },
+                "Conditions": {
+                  "ApRawSecurityMode": true,
+                  "ApRequiresImage4": true
+                }
+              }
+            ]
+          },
+          "Digest_sha1_or_raw_hex": "938445894903654047c2e3d437495e8cc76c47c71990b21626b54861e3427665a63107683c145fc1fa745e4080f97122",
+          "Trusted": true,
+          "EPRO": null,
+          "ESEC": null
+        },
+        "iBEC": {
+          "Info": {
+            "Path": "Firmware/dfu/iBEC.b520.RELEASE.im4p",
+            "IsLoadedByiBoot": false,
+            "Personalize": true,
+            "RestoreRequestRules": [
+              {
+                "Actions": {
+                  "EPRO": false
+                },
+                "Conditions": {
+                  "ApCurrentProductionMode": false,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "EPRO": true
+                },
+                "Conditions": {
+                  "ApCurrentProductionMode": true,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "EPRO": false
+                },
+                "Conditions": {
+                  "ApCurrentProductionMode": true,
+                  "ApDemotionPolicyOverride": "Demote",
+                  "ApInRomDFU": true,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "ESEC": false
+                },
+                "Conditions": {
+                  "ApRawSecurityMode": false,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "ESEC": true
+                },
+                "Conditions": {
+                  "ApRawSecurityMode": true,
+                  "ApRequiresImage4": true
+                }
+              }
+            ]
+          },
+          "Digest_sha1_or_raw_hex": "4e715f831d8c4fd944ccff584ae8a14b790948885f878e74b38135730800c5301f94fb60cdcc437e9ed14f281abd0387",
+          "Trusted": true,
+          "EPRO": null,
+          "ESEC": null
+        },
+        "iBSS": {
+          "Info": {
+            "Path": "Firmware/dfu/iBSS.b520.RELEASE.im4p",
+            "IsLoadedByiBoot": false,
+            "Personalize": true,
+            "RestoreRequestRules": [
+              {
+                "Actions": {
+                  "DPRO": true
+                },
+                "Conditions": {
+                  "ApDemotionPolicyOverride": "Demote",
+                  "ApRawProductionMode": true
+                }
+              },
+              {
+                "Actions": {
+                  "EPRO": false
+                },
+                "Conditions": {
+                  "ApCurrentProductionMode": false,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "EPRO": true
+                },
+                "Conditions": {
+                  "ApCurrentProductionMode": true,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "EPRO": false
+                },
+                "Conditions": {
+                  "ApCurrentProductionMode": true,
+                  "ApDemotionPolicyOverride": "Demote",
+                  "ApInRomDFU": true,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "ESEC": false
+                },
+                "Conditions": {
+                  "ApRawSecurityMode": false,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "ESEC": true
+                },
+                "Conditions": {
+                  "ApRawSecurityMode": true,
+                  "ApRequiresImage4": true
+                }
+              }
+            ]
+          },
+          "Digest_sha1_or_raw_hex": "4a34a62d811b201e02ac4eb5e9a19f96640cb2a8894b47c31dae837a9ce162461c0e54d88b52d3c8d026268596b73e9f",
+          "Trusted": true,
+          "EPRO": null,
+          "ESEC": null
+        }
+      }
+    },
+    {
+      "Info": {
+        "RestoreBehavior": "Update",
+        "Variant": "Customer Upgrade Install (IPSW)",
+        "DeviceClass": "b520ap",
+        "BuildNumber": "23L773"
+      },
+      "ApBoardID": "0x22",
+      "ApChipID": "0x8006",
+      "ApSecurityDomain": "0x01",
+      "Manifest": {
+        "ACIBT": {
+          "Info": {
+            "Path": "Firmware/ACIBTFirmware/BT_FW_m9.im4p",
+            "IsLoadedByiBoot": true,
+            "Personalize": true,
+            "RestoreRequestRules": [
+              {
+                "Actions": {
+                  "EPRO": false
+                },
+                "Conditions": {
+                  "ApRawProductionMode": false,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "EPRO": true
+                },
+                "Conditions": {
+                  "ApRawProductionMode": true,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "EPRO": false
+                },
+                "Conditions": {
+                  "ApDemotionPolicyOverride": "Demote",
+                  "ApRawProductionMode": true,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "ESEC": false
+                },
+                "Conditions": {
+                  "ApRawSecurityMode": false,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "ESEC": true
+                },
+                "Conditions": {
+                  "ApRawSecurityMode": true,
+                  "ApRequiresImage4": true
+                }
+              }
+            ]
+          },
+          "Digest_sha1_or_raw_hex": "8cbcbc0e9fb162c23d0e3d2866854afb96e25ff81eb33fd95f7ed54738cddb98b6e500d9b72f62546cd5a373051f4310",
+          "Trusted": true,
+          "EPRO": null,
+          "ESEC": null
+        },
+        "ACIWIFI": {
+          "Info": {
+            "Path": "Firmware/aciwififirmware/wifi_armv7r_m9_rtkit_image.im4p",
+            "IsLoadedByiBoot": true,
+            "Personalize": true,
+            "RestoreRequestRules": [
+              {
+                "Actions": {
+                  "EPRO": false
+                },
+                "Conditions": {
+                  "ApRawProductionMode": false,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "EPRO": true
+                },
+                "Conditions": {
+                  "ApRawProductionMode": true,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "EPRO": false
+                },
+                "Conditions": {
+                  "ApDemotionPolicyOverride": "Demote",
+                  "ApRawProductionMode": true,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "ESEC": false
+                },
+                "Conditions": {
+                  "ApRawSecurityMode": false,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "ESEC": true
+                },
+                "Conditions": {
+                  "ApRawSecurityMode": true,
+                  "ApRequiresImage4": true
+                }
+              }
+            ]
+          },
+          "Digest_sha1_or_raw_hex": "f449f0fd0ba7234b6a968cd79dd3a6a208e7155da91e3493e860b657967de066df7f9d321ecaeb5f82a70e4cf59f0f9d",
+          "Trusted": true,
+          "EPRO": null,
+          "ESEC": null
+        },
+        "ANE": {
+          "Info": {
+            "Path": "Firmware/ane/h11_ane_fw_mercury.im4p",
+            "IsLoadedByiBoot": true,
+            "Personalize": true,
+            "RestoreRequestRules": [
+              {
+                "Actions": {
+                  "EPRO": false
+                },
+                "Conditions": {
+                  "ApRawProductionMode": false,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "EPRO": true
+                },
+                "Conditions": {
+                  "ApRawProductionMode": true,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "EPRO": false
+                },
+                "Conditions": {
+                  "ApDemotionPolicyOverride": "Demote",
+                  "ApRawProductionMode": true,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "ESEC": false
+                },
+                "Conditions": {
+                  "ApRawSecurityMode": false,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "ESEC": true
+                },
+                "Conditions": {
+                  "ApRawSecurityMode": true,
+                  "ApRequiresImage4": true
+                }
+              }
+            ]
+          },
+          "Digest_sha1_or_raw_hex": "8881b95c074e8a0bccf966e1ff211d6dac45a43ae8c34a41a8e851125350633bd6873d6e05f1bd12841873b182a65790",
+          "Trusted": true,
+          "EPRO": null,
+          "ESEC": null
+        },
+        "AOP": {
+          "Info": {
+            "Path": "Firmware/AOP/aopfw-b520aop.RELEASE.im4p",
+            "IsLoadedByiBoot": true,
+            "Personalize": true,
+            "RestoreRequestRules": [
+              {
+                "Actions": {
+                  "EPRO": false
+                },
+                "Conditions": {
+                  "ApRawProductionMode": false,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "EPRO": true
+                },
+                "Conditions": {
+                  "ApRawProductionMode": true,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "EPRO": false
+                },
+                "Conditions": {
+                  "ApDemotionPolicyOverride": "Demote",
+                  "ApRawProductionMode": true,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "ESEC": false
+                },
+                "Conditions": {
+                  "ApRawSecurityMode": false,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "ESEC": true
+                },
+                "Conditions": {
+                  "ApRawSecurityMode": true,
+                  "ApRequiresImage4": true
+                }
+              }
+            ]
+          },
+          "Digest_sha1_or_raw_hex": "5eab33fb42a663677fad77b3cd8ef5ff07f346937c38e01c25e6eb177157833de3e7f2be7dd4b2c38f3ad35a15372a31",
+          "Trusted": true,
+          "EPRO": null,
+          "ESEC": null
+        },
+        "Ap,SystemVolumeCanonicalMetadata": {
+          "Info": {
+            "Path": "Firmware/094-97802-085.dmg.aea.mtree",
+            "IsLoadedByiBoot": false,
+            "Personalize": true,
+            "RestoreRequestRules": [
+              {
+                "Actions": {
+                  "EPRO": false
+                },
+                "Conditions": {
+                  "ApCurrentProductionMode": false,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "EPRO": true
+                },
+                "Conditions": {
+                  "ApCurrentProductionMode": true,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "EPRO": false
+                },
+                "Conditions": {
+                  "ApCurrentProductionMode": true,
+                  "ApDemotionPolicyOverride": "Demote",
+                  "ApInRomDFU": true,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "ESEC": false
+                },
+                "Conditions": {
+                  "ApRawSecurityMode": false,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "ESEC": true
+                },
+                "Conditions": {
+                  "ApRawSecurityMode": true,
+                  "ApRequiresImage4": true
+                }
+              }
+            ]
+          },
+          "Digest_sha1_or_raw_hex": "4f4e6d8ef77b2c48cc1de2766dc9a6cda904e311ab53ab4e9b38d44e620349b2143d118f3bc64dfe1455a436231d2f79",
+          "Trusted": true,
+          "EPRO": null,
+          "ESEC": null
+        },
+        "DeviceTree": {
+          "Info": {
+            "Path": "Firmware/all_flash/DeviceTree.b520ap.im4p",
+            "IsLoadedByiBoot": false,
+            "IsFirmwarePayload": true,
+            "Personalize": true,
+            "RestoreRequestRules": [
+              {
+                "Actions": {
+                  "EPRO": false
+                },
+                "Conditions": {
+                  "ApRawProductionMode": false,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "EPRO": true
+                },
+                "Conditions": {
+                  "ApRawProductionMode": true,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "EPRO": false
+                },
+                "Conditions": {
+                  "ApDemotionPolicyOverride": "Demote",
+                  "ApRawProductionMode": true,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "ESEC": false
+                },
+                "Conditions": {
+                  "ApRawSecurityMode": false,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "ESEC": true
+                },
+                "Conditions": {
+                  "ApRawSecurityMode": true,
+                  "ApRequiresImage4": true
+                }
+              }
+            ]
+          },
+          "Digest_sha1_or_raw_hex": "23b1a559e0e20ff0ab25dd0ff929d03d6b4c30f919a7272e17c17cf1a37a4ae8252c4ca96618dae5ad98f5d395c316cf",
+          "Trusted": true,
+          "EPRO": null,
+          "ESEC": null
+        },
+        "GFX": {
+          "Info": {
+            "Path": "Firmware/agx/armfw_g11m.im4p",
+            "IsLoadedByiBoot": true,
+            "Personalize": true,
+            "RestoreRequestRules": [
+              {
+                "Actions": {
+                  "EPRO": false
+                },
+                "Conditions": {
+                  "ApRawProductionMode": false,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "EPRO": true
+                },
+                "Conditions": {
+                  "ApRawProductionMode": true,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "EPRO": false
+                },
+                "Conditions": {
+                  "ApDemotionPolicyOverride": "Demote",
+                  "ApRawProductionMode": true,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "ESEC": false
+                },
+                "Conditions": {
+                  "ApRawSecurityMode": false,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "ESEC": true
+                },
+                "Conditions": {
+                  "ApRawSecurityMode": true,
+                  "ApRequiresImage4": true
+                }
+              }
+            ]
+          },
+          "Digest_sha1_or_raw_hex": "cb621c87b53c0c85e3ded429e9efd3c25922cb6ae2f5bc40b4c39bf11e889603765ba811b3d3c69e41c30c641c5c51ca",
+          "Trusted": true,
+          "EPRO": null,
+          "ESEC": null
+        },
+        "KernelCache": {
+          "Info": {
+            "Path": "kernelcache.release.b520",
+            "IsLoadedByiBoot": false,
+            "Personalize": true,
+            "RestoreRequestRules": [
+              {
+                "Actions": {
+                  "EPRO": false
+                },
+                "Conditions": {
+                  "ApRawProductionMode": false,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "EPRO": true
+                },
+                "Conditions": {
+                  "ApRawProductionMode": true,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "EPRO": false
+                },
+                "Conditions": {
+                  "ApDemotionPolicyOverride": "Demote",
+                  "ApRawProductionMode": true,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "ESEC": false
+                },
+                "Conditions": {
+                  "ApRawSecurityMode": false,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "ESEC": true
+                },
+                "Conditions": {
+                  "ApRawSecurityMode": true,
+                  "ApRequiresImage4": true
+                }
+              }
+            ]
+          },
+          "Digest_sha1_or_raw_hex": "164647f698c4a2dbd8f6245ecdb65e6d0240fd8891fd2357572db1583755570c90e651fa6d1698cb433feef669c127bd",
+          "Trusted": true,
+          "EPRO": null,
+          "ESEC": null
+        },
+        "LLB": {
+          "Info": {
+            "Path": "Firmware/all_flash/LLB.b520.RELEASE.im4p",
+            "IsLoadedByiBoot": false,
+            "IsFirmwarePayload": true,
+            "Personalize": true,
+            "RestoreRequestRules": [
+              {
+                "Actions": {
+                  "DPRO": true
+                },
+                "Conditions": {
+                  "ApDemotionPolicyOverride": "Demote",
+                  "ApRawProductionMode": true
+                }
+              },
+              {
+                "Actions": {
+                  "EPRO": false
+                },
+                "Conditions": {
+                  "ApRawProductionMode": false,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "EPRO": true
+                },
+                "Conditions": {
+                  "ApRawProductionMode": true,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "EPRO": false
+                },
+                "Conditions": {
+                  "ApDemotionPolicyOverride": "Demote",
+                  "ApRawProductionMode": true,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "ESEC": false
+                },
+                "Conditions": {
+                  "ApRawSecurityMode": false,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "ESEC": true
+                },
+                "Conditions": {
+                  "ApRawSecurityMode": true,
+                  "ApRequiresImage4": true
+                }
+              }
+            ]
+          },
+          "Digest_sha1_or_raw_hex": "bf837baeda52ce813da565ee573e94eec794e8bbaf4f420632f4ccaf13e09e8c4a6328bf10b085efa5d0e277c6852428",
+          "Trusted": true,
+          "EPRO": null,
+          "ESEC": null
+        },
+        "RestoreDeviceTree": {
+          "Info": {
+            "Path": "Firmware/all_flash/DeviceTree.b520ap.im4p",
+            "IsLoadedByiBoot": false,
+            "Personalize": true,
+            "RestoreRequestRules": [
+              {
+                "Actions": {
+                  "EPRO": false
+                },
+                "Conditions": {
+                  "ApCurrentProductionMode": false,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "EPRO": true
+                },
+                "Conditions": {
+                  "ApCurrentProductionMode": true,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "EPRO": false
+                },
+                "Conditions": {
+                  "ApCurrentProductionMode": true,
+                  "ApDemotionPolicyOverride": "Demote",
+                  "ApInRomDFU": true,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "ESEC": false
+                },
+                "Conditions": {
+                  "ApRawSecurityMode": false,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "ESEC": true
+                },
+                "Conditions": {
+                  "ApRawSecurityMode": true,
+                  "ApRequiresImage4": true
+                }
+              }
+            ]
+          },
+          "Digest_sha1_or_raw_hex": "7b9a1f7a0f5a59a5adc44c2945636f77b4de09ae0372ed216a00ef97047ec3639b7facc78b528b1d1728a33c6a39dca1",
+          "Trusted": true,
+          "EPRO": null,
+          "ESEC": null
+        },
+        "RestoreKernelCache": {
+          "Info": {
+            "Path": "kernelcache.release.b520",
+            "IsLoadedByiBoot": false,
+            "Personalize": true,
+            "RestoreRequestRules": [
+              {
+                "Actions": {
+                  "EPRO": false
+                },
+                "Conditions": {
+                  "ApCurrentProductionMode": false,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "EPRO": true
+                },
+                "Conditions": {
+                  "ApCurrentProductionMode": true,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "EPRO": false
+                },
+                "Conditions": {
+                  "ApCurrentProductionMode": true,
+                  "ApDemotionPolicyOverride": "Demote",
+                  "ApInRomDFU": true,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "ESEC": false
+                },
+                "Conditions": {
+                  "ApRawSecurityMode": false,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "ESEC": true
+                },
+                "Conditions": {
+                  "ApRawSecurityMode": true,
+                  "ApRequiresImage4": true
+                }
+              }
+            ]
+          },
+          "Digest_sha1_or_raw_hex": "218ab1d3cbb11da04d0304378cd6191e8ab5b81e2d9662ed0b2893b9297e2dcd59fddc39842b411c3f8927696e99a6bf",
+          "Trusted": true,
+          "EPRO": null,
+          "ESEC": null
+        },
+        "RestoreRTP": {
+          "Info": {
+            "Path": "Firmware/rtpfw.im4p",
+            "IsLoadedByiBoot": true,
+            "Personalize": true,
+            "RestoreRequestRules": [
+              {
+                "Actions": {
+                  "EPRO": false
+                },
+                "Conditions": {
+                  "ApRawProductionMode": false,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "EPRO": true
+                },
+                "Conditions": {
+                  "ApRawProductionMode": true,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "EPRO": false
+                },
+                "Conditions": {
+                  "ApDemotionPolicyOverride": "Demote",
+                  "ApRawProductionMode": true,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "ESEC": false
+                },
+                "Conditions": {
+                  "ApRawSecurityMode": false,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "ESEC": true
+                },
+                "Conditions": {
+                  "ApRawSecurityMode": true,
+                  "ApRequiresImage4": true
+                }
+              }
+            ]
+          },
+          "Digest_sha1_or_raw_hex": "4b4b554632c7dbe060c9a565c1fec28c8433bcac680337a7941e54bedf178237ddbc0f699cdf1984260285eb5222746c",
+          "Trusted": true,
+          "EPRO": null,
+          "ESEC": null
+        },
+        "RestoreRamDisk": {
+          "Info": {
+            "Path": "094-98058-085.dmg",
+            "IsLoadedByiBoot": false,
+            "Personalize": true,
+            "RestoreRequestRules": [
+              {
+                "Actions": {
+                  "EPRO": false
+                },
+                "Conditions": {
+                  "ApCurrentProductionMode": false,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "EPRO": true
+                },
+                "Conditions": {
+                  "ApCurrentProductionMode": true,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "EPRO": false
+                },
+                "Conditions": {
+                  "ApCurrentProductionMode": true,
+                  "ApDemotionPolicyOverride": "Demote",
+                  "ApInRomDFU": true,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "ESEC": false
+                },
+                "Conditions": {
+                  "ApRawSecurityMode": false,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "ESEC": true
+                },
+                "Conditions": {
+                  "ApRawSecurityMode": true,
+                  "ApRequiresImage4": true
+                }
+              }
+            ]
+          },
+          "Digest_sha1_or_raw_hex": "25b0ada28ca415c6e0d3f4c75651424b5712600f2a2d992d5fc0ed36177c9ef3cf562a12ad2867227f7eee38a0cc57d4",
+          "Trusted": true,
+          "EPRO": null,
+          "ESEC": null
+        },
+        "RestoreSEP": {
+          "Info": {
+            "Path": "Firmware/all_flash/sep-firmware.b520.RELEASE.im4p",
+            "IsLoadedByiBoot": false,
+            "Personalize": true,
+            "RestoreRequestRules": [
+              {
+                "Actions": {
+                  "ESEC": false
+                },
+                "Conditions": {
+                  "ApRawSecurityMode": false
+                }
+              },
+              {
+                "Actions": {
+                  "ESEC": true
+                },
+                "Conditions": {
+                  "ApRawSecurityMode": true
+                }
+              },
+              {
+                "Actions": {
+                  "DSEC": true,
+                  "ESEC": false
+                },
+                "Conditions": {
+                  "ApDemotionPolicyOverride": "",
+                  "ApRawProductionMode": false,
+                  "ApRawSecurityMode": true
+                }
+              },
+              {
+                "Actions": {
+                  "DSEC": true,
+                  "ESEC": false
+                },
+                "Conditions": {
+                  "ApDemotionPolicyOverride": "Demote",
+                  "ApRawProductionMode": false,
+                  "ApRawSecurityMode": true
+                }
+              },
+              {
+                "Actions": {
+                  "EPRO": false
+                },
+                "Conditions": {
+                  "ApRawProductionMode": false
+                }
+              },
+              {
+                "Actions": {
+                  "EPRO": true
+                },
+                "Conditions": {
+                  "ApRawProductionMode": true
+                }
+              }
+            ]
+          },
+          "Digest_sha1_or_raw_hex": "b2dc53142f29b3db17fd514249d039c5bfa4ff5824474363af8210d92325ee2ca0e688a0729f00f3e15467fbbbdeabb4",
+          "Trusted": true,
+          "EPRO": null,
+          "ESEC": null
+        },
+        "RestoreTrustCache": {
+          "Info": {
+            "Path": "Firmware/094-98058-085.dmg.trustcache",
+            "IsLoadedByiBoot": true,
+            "Personalize": true,
+            "RestoreRequestRules": [
+              {
+                "Actions": {
+                  "EPRO": false
+                },
+                "Conditions": {
+                  "ApCurrentProductionMode": false,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "EPRO": true
+                },
+                "Conditions": {
+                  "ApCurrentProductionMode": true,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "EPRO": false
+                },
+                "Conditions": {
+                  "ApCurrentProductionMode": true,
+                  "ApDemotionPolicyOverride": "Demote",
+                  "ApInRomDFU": true,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "ESEC": false
+                },
+                "Conditions": {
+                  "ApRawSecurityMode": false,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "ESEC": true
+                },
+                "Conditions": {
+                  "ApRawSecurityMode": true,
+                  "ApRequiresImage4": true
+                }
+              }
+            ]
+          },
+          "Digest_sha1_or_raw_hex": "970ea1f67da1a451e324a791f2913eb520827034da35fbb893fda5959a9e2a1ef94985e71a9b54a9c47dfe9963497160",
+          "Trusted": true,
+          "EPRO": null,
+          "ESEC": null
+        },
+        "SEP": {
+          "Info": {
+            "Path": "Firmware/all_flash/sep-firmware.b520.RELEASE.im4p",
+            "IsLoadedByiBoot": false,
+            "Personalize": true,
+            "RestoreRequestRules": [
+              {
+                "Actions": {
+                  "ESEC": false
+                },
+                "Conditions": {
+                  "ApRawSecurityMode": false
+                }
+              },
+              {
+                "Actions": {
+                  "ESEC": true
+                },
+                "Conditions": {
+                  "ApRawSecurityMode": true
+                }
+              },
+              {
+                "Actions": {
+                  "DSEC": true,
+                  "ESEC": false
+                },
+                "Conditions": {
+                  "ApDemotionPolicyOverride": "",
+                  "ApRawProductionMode": false,
+                  "ApRawSecurityMode": true
+                }
+              },
+              {
+                "Actions": {
+                  "DSEC": true,
+                  "ESEC": false
+                },
+                "Conditions": {
+                  "ApDemotionPolicyOverride": "Demote",
+                  "ApRawProductionMode": false,
+                  "ApRawSecurityMode": true
+                }
+              },
+              {
+                "Actions": {
+                  "EPRO": false
+                },
+                "Conditions": {
+                  "ApRawProductionMode": false
+                }
+              },
+              {
+                "Actions": {
+                  "EPRO": true
+                },
+                "Conditions": {
+                  "ApRawProductionMode": true
+                }
+              }
+            ]
+          },
+          "Digest_sha1_or_raw_hex": "febe53c31de970edd4ef26a90904c09933a8e1d2df8f81ad8a495344eb622d685f1df9fdd6c4d4389ff2a776b1c00b83",
+          "Trusted": true,
+          "EPRO": null,
+          "ESEC": null
+        },
+        "SIO": {
+          "Info": {
+            "Path": "Firmware/SmartIOFirmware_ASCv2.im4p",
+            "IsLoadedByiBoot": true,
+            "Personalize": true,
+            "RestoreRequestRules": [
+              {
+                "Actions": {
+                  "EPRO": false
+                },
+                "Conditions": {
+                  "ApRawProductionMode": false,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "EPRO": true
+                },
+                "Conditions": {
+                  "ApRawProductionMode": true,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "EPRO": false
+                },
+                "Conditions": {
+                  "ApDemotionPolicyOverride": "Demote",
+                  "ApRawProductionMode": true,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "ESEC": false
+                },
+                "Conditions": {
+                  "ApRawSecurityMode": false,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "ESEC": true
+                },
+                "Conditions": {
+                  "ApRawSecurityMode": true,
+                  "ApRequiresImage4": true
+                }
+              }
+            ]
+          },
+          "Digest_sha1_or_raw_hex": "7305fb7bef0b7c6708e27ef58cba9d3d9871d3c5b0c22bb9ec67b2cd903425bdec7e7d6be7845f58b6884ee907184e6c",
+          "Trusted": true,
+          "EPRO": null,
+          "ESEC": null
+        },
+        "StaticTrustCache": {
+          "Info": {
+            "Path": "Firmware/094-97802-085.dmg.aea.trustcache",
+            "IsLoadedByiBoot": false,
+            "Personalize": true,
+            "RestoreRequestRules": [
+              {
+                "Actions": {
+                  "EPRO": false
+                },
+                "Conditions": {
+                  "ApCurrentProductionMode": false,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "EPRO": true
+                },
+                "Conditions": {
+                  "ApCurrentProductionMode": true,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "EPRO": false
+                },
+                "Conditions": {
+                  "ApCurrentProductionMode": true,
+                  "ApDemotionPolicyOverride": "Demote",
+                  "ApInRomDFU": true,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "ESEC": false
+                },
+                "Conditions": {
+                  "ApRawSecurityMode": false,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "ESEC": true
+                },
+                "Conditions": {
+                  "ApRawSecurityMode": true,
+                  "ApRequiresImage4": true
+                }
+              }
+            ]
+          },
+          "Digest_sha1_or_raw_hex": "938445894903654047c2e3d437495e8cc76c47c71990b21626b54861e3427665a63107683c145fc1fa745e4080f97122",
+          "Trusted": true,
+          "EPRO": null,
+          "ESEC": null
+        },
+        "iBEC": {
+          "Info": {
+            "Path": "Firmware/dfu/iBEC.b520.RELEASE.im4p",
+            "IsLoadedByiBoot": false,
+            "Personalize": true,
+            "RestoreRequestRules": [
+              {
+                "Actions": {
+                  "EPRO": false
+                },
+                "Conditions": {
+                  "ApCurrentProductionMode": false,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "EPRO": true
+                },
+                "Conditions": {
+                  "ApCurrentProductionMode": true,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "EPRO": false
+                },
+                "Conditions": {
+                  "ApCurrentProductionMode": true,
+                  "ApDemotionPolicyOverride": "Demote",
+                  "ApInRomDFU": true,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "ESEC": false
+                },
+                "Conditions": {
+                  "ApRawSecurityMode": false,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "ESEC": true
+                },
+                "Conditions": {
+                  "ApRawSecurityMode": true,
+                  "ApRequiresImage4": true
+                }
+              }
+            ]
+          },
+          "Digest_sha1_or_raw_hex": "4e715f831d8c4fd944ccff584ae8a14b790948885f878e74b38135730800c5301f94fb60cdcc437e9ed14f281abd0387",
+          "Trusted": true,
+          "EPRO": null,
+          "ESEC": null
+        },
+        "iBSS": {
+          "Info": {
+            "Path": "Firmware/dfu/iBSS.b520.RELEASE.im4p",
+            "IsLoadedByiBoot": false,
+            "Personalize": true,
+            "RestoreRequestRules": [
+              {
+                "Actions": {
+                  "DPRO": true
+                },
+                "Conditions": {
+                  "ApDemotionPolicyOverride": "Demote",
+                  "ApRawProductionMode": true
+                }
+              },
+              {
+                "Actions": {
+                  "EPRO": false
+                },
+                "Conditions": {
+                  "ApCurrentProductionMode": false,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "EPRO": true
+                },
+                "Conditions": {
+                  "ApCurrentProductionMode": true,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "EPRO": false
+                },
+                "Conditions": {
+                  "ApCurrentProductionMode": true,
+                  "ApDemotionPolicyOverride": "Demote",
+                  "ApInRomDFU": true,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "ESEC": false
+                },
+                "Conditions": {
+                  "ApRawSecurityMode": false,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "ESEC": true
+                },
+                "Conditions": {
+                  "ApRawSecurityMode": true,
+                  "ApRequiresImage4": true
+                }
+              }
+            ]
+          },
+          "Digest_sha1_or_raw_hex": "4a34a62d811b201e02ac4eb5e9a19f96640cb2a8894b47c31dae837a9ce162461c0e54d88b52d3c8d026268596b73e9f",
+          "Trusted": true,
+          "EPRO": null,
+          "ESEC": null
+        }
+      }
+    },
+    {
+      "Info": {
+        "RestoreBehavior": "Erase",
+        "Variant": "Recovery Customer Install",
+        "DeviceClass": "b520ap",
+        "BuildNumber": "23L773"
+      },
+      "ApBoardID": "0x22",
+      "ApChipID": "0x8006",
+      "ApSecurityDomain": "0x01",
+      "Manifest": {
+        "ACIBT": {
+          "Info": {
+            "Path": "Firmware/ACIBTFirmware/BT_FW_m9.im4p",
+            "IsLoadedByiBoot": true,
+            "Personalize": true,
+            "RestoreRequestRules": [
+              {
+                "Actions": {
+                  "EPRO": false
+                },
+                "Conditions": {
+                  "ApRawProductionMode": false,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "EPRO": true
+                },
+                "Conditions": {
+                  "ApRawProductionMode": true,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "EPRO": false
+                },
+                "Conditions": {
+                  "ApDemotionPolicyOverride": "Demote",
+                  "ApRawProductionMode": true,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "ESEC": false
+                },
+                "Conditions": {
+                  "ApRawSecurityMode": false,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "ESEC": true
+                },
+                "Conditions": {
+                  "ApRawSecurityMode": true,
+                  "ApRequiresImage4": true
+                }
+              }
+            ]
+          },
+          "Digest_sha1_or_raw_hex": "8cbcbc0e9fb162c23d0e3d2866854afb96e25ff81eb33fd95f7ed54738cddb98b6e500d9b72f62546cd5a373051f4310",
+          "Trusted": true,
+          "EPRO": null,
+          "ESEC": null
+        },
+        "ACIWIFI": {
+          "Info": {
+            "Path": "Firmware/aciwififirmware/wifi_armv7r_m9_rtkit_image.im4p",
+            "IsLoadedByiBoot": true,
+            "Personalize": true,
+            "RestoreRequestRules": [
+              {
+                "Actions": {
+                  "EPRO": false
+                },
+                "Conditions": {
+                  "ApRawProductionMode": false,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "EPRO": true
+                },
+                "Conditions": {
+                  "ApRawProductionMode": true,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "EPRO": false
+                },
+                "Conditions": {
+                  "ApDemotionPolicyOverride": "Demote",
+                  "ApRawProductionMode": true,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "ESEC": false
+                },
+                "Conditions": {
+                  "ApRawSecurityMode": false,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "ESEC": true
+                },
+                "Conditions": {
+                  "ApRawSecurityMode": true,
+                  "ApRequiresImage4": true
+                }
+              }
+            ]
+          },
+          "Digest_sha1_or_raw_hex": "f449f0fd0ba7234b6a968cd79dd3a6a208e7155da91e3493e860b657967de066df7f9d321ecaeb5f82a70e4cf59f0f9d",
+          "Trusted": true,
+          "EPRO": null,
+          "ESEC": null
+        },
+        "AOP": {
+          "Info": {
+            "Path": "Firmware/AOP/aopfw-b520aop.RELEASE.im4p",
+            "IsLoadedByiBoot": true,
+            "Personalize": true,
+            "RestoreRequestRules": [
+              {
+                "Actions": {
+                  "EPRO": false
+                },
+                "Conditions": {
+                  "ApRawProductionMode": false,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "EPRO": true
+                },
+                "Conditions": {
+                  "ApRawProductionMode": true,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "EPRO": false
+                },
+                "Conditions": {
+                  "ApDemotionPolicyOverride": "Demote",
+                  "ApRawProductionMode": true,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "ESEC": false
+                },
+                "Conditions": {
+                  "ApRawSecurityMode": false,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "ESEC": true
+                },
+                "Conditions": {
+                  "ApRawSecurityMode": true,
+                  "ApRequiresImage4": true
+                }
+              }
+            ]
+          },
+          "Digest_sha1_or_raw_hex": "5eab33fb42a663677fad77b3cd8ef5ff07f346937c38e01c25e6eb177157833de3e7f2be7dd4b2c38f3ad35a15372a31",
+          "Trusted": true,
+          "EPRO": null,
+          "ESEC": null
+        },
+        "Ap,SystemVolumeCanonicalMetadata": {
+          "Info": {
+            "Path": "Firmware/094-97932-085.dmg.aea.mtree",
+            "IsLoadedByiBoot": false,
+            "Personalize": true,
+            "RestoreRequestRules": [
+              {
+                "Actions": {
+                  "EPRO": false
+                },
+                "Conditions": {
+                  "ApCurrentProductionMode": false,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "EPRO": true
+                },
+                "Conditions": {
+                  "ApCurrentProductionMode": true,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "EPRO": false
+                },
+                "Conditions": {
+                  "ApCurrentProductionMode": true,
+                  "ApDemotionPolicyOverride": "Demote",
+                  "ApInRomDFU": true,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "ESEC": false
+                },
+                "Conditions": {
+                  "ApRawSecurityMode": false,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "ESEC": true
+                },
+                "Conditions": {
+                  "ApRawSecurityMode": true,
+                  "ApRequiresImage4": true
+                }
+              }
+            ]
+          },
+          "Digest_sha1_or_raw_hex": "fa91277785d358eb3d9b56d9ccd57ca418e180c6c1371330101ddc92b8d7b5b42b3f0eca52664876ace3aaab7a6f040a",
+          "Trusted": true,
+          "EPRO": null,
+          "ESEC": null
+        },
+        "DeviceTree": {
+          "Info": {
+            "Path": "Firmware/all_flash/DeviceTree.b520ap.im4p",
+            "IsLoadedByiBoot": false,
+            "IsFirmwarePayload": true,
+            "Personalize": true,
+            "RestoreRequestRules": [
+              {
+                "Actions": {
+                  "EPRO": false
+                },
+                "Conditions": {
+                  "ApRawProductionMode": false,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "EPRO": true
+                },
+                "Conditions": {
+                  "ApRawProductionMode": true,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "EPRO": false
+                },
+                "Conditions": {
+                  "ApDemotionPolicyOverride": "Demote",
+                  "ApRawProductionMode": true,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "ESEC": false
+                },
+                "Conditions": {
+                  "ApRawSecurityMode": false,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "ESEC": true
+                },
+                "Conditions": {
+                  "ApRawSecurityMode": true,
+                  "ApRequiresImage4": true
+                }
+              }
+            ]
+          },
+          "Digest_sha1_or_raw_hex": "23b1a559e0e20ff0ab25dd0ff929d03d6b4c30f919a7272e17c17cf1a37a4ae8252c4ca96618dae5ad98f5d395c316cf",
+          "Trusted": true,
+          "EPRO": null,
+          "ESEC": null
+        },
+        "GFX": {
+          "Info": {
+            "Path": "Firmware/agx/armfw_g11m.im4p",
+            "IsLoadedByiBoot": true,
+            "Personalize": true,
+            "RestoreRequestRules": [
+              {
+                "Actions": {
+                  "EPRO": false
+                },
+                "Conditions": {
+                  "ApRawProductionMode": false,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "EPRO": true
+                },
+                "Conditions": {
+                  "ApRawProductionMode": true,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "EPRO": false
+                },
+                "Conditions": {
+                  "ApDemotionPolicyOverride": "Demote",
+                  "ApRawProductionMode": true,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "ESEC": false
+                },
+                "Conditions": {
+                  "ApRawSecurityMode": false,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "ESEC": true
+                },
+                "Conditions": {
+                  "ApRawSecurityMode": true,
+                  "ApRequiresImage4": true
+                }
+              }
+            ]
+          },
+          "Digest_sha1_or_raw_hex": "cb621c87b53c0c85e3ded429e9efd3c25922cb6ae2f5bc40b4c39bf11e889603765ba811b3d3c69e41c30c641c5c51ca",
+          "Trusted": true,
+          "EPRO": null,
+          "ESEC": null
+        },
+        "KernelCache": {
+          "Info": {
+            "Path": "kernelcache.release.b520",
+            "IsLoadedByiBoot": false,
+            "Personalize": true,
+            "RestoreRequestRules": [
+              {
+                "Actions": {
+                  "EPRO": false
+                },
+                "Conditions": {
+                  "ApRawProductionMode": false,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "EPRO": true
+                },
+                "Conditions": {
+                  "ApRawProductionMode": true,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "EPRO": false
+                },
+                "Conditions": {
+                  "ApDemotionPolicyOverride": "Demote",
+                  "ApRawProductionMode": true,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "ESEC": false
+                },
+                "Conditions": {
+                  "ApRawSecurityMode": false,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "ESEC": true
+                },
+                "Conditions": {
+                  "ApRawSecurityMode": true,
+                  "ApRequiresImage4": true
+                }
+              }
+            ]
+          },
+          "Digest_sha1_or_raw_hex": "164647f698c4a2dbd8f6245ecdb65e6d0240fd8891fd2357572db1583755570c90e651fa6d1698cb433feef669c127bd",
+          "Trusted": true,
+          "EPRO": null,
+          "ESEC": null
+        },
+        "RestoreKernelCache": {
+          "Info": {
+            "Path": "kernelcache.release.b520",
+            "IsLoadedByiBoot": false,
+            "Personalize": true,
+            "RestoreRequestRules": [
+              {
+                "Actions": {
+                  "EPRO": false
+                },
+                "Conditions": {
+                  "ApCurrentProductionMode": false,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "EPRO": true
+                },
+                "Conditions": {
+                  "ApCurrentProductionMode": true,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "EPRO": false
+                },
+                "Conditions": {
+                  "ApCurrentProductionMode": true,
+                  "ApDemotionPolicyOverride": "Demote",
+                  "ApInRomDFU": true,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "ESEC": false
+                },
+                "Conditions": {
+                  "ApRawSecurityMode": false,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "ESEC": true
+                },
+                "Conditions": {
+                  "ApRawSecurityMode": true,
+                  "ApRequiresImage4": true
+                }
+              }
+            ]
+          },
+          "Digest_sha1_or_raw_hex": "218ab1d3cbb11da04d0304378cd6191e8ab5b81e2d9662ed0b2893b9297e2dcd59fddc39842b411c3f8927696e99a6bf",
+          "Trusted": true,
+          "EPRO": null,
+          "ESEC": null
+        },
+        "RestoreRamDisk": {
+          "Info": {
+            "Path": "094-97887-085.dmg",
+            "IsLoadedByiBoot": false,
+            "Personalize": true,
+            "RestoreRequestRules": [
+              {
+                "Actions": {
+                  "EPRO": false
+                },
+                "Conditions": {
+                  "ApCurrentProductionMode": false,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "EPRO": true
+                },
+                "Conditions": {
+                  "ApCurrentProductionMode": true,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "EPRO": false
+                },
+                "Conditions": {
+                  "ApCurrentProductionMode": true,
+                  "ApDemotionPolicyOverride": "Demote",
+                  "ApInRomDFU": true,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "ESEC": false
+                },
+                "Conditions": {
+                  "ApRawSecurityMode": false,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "ESEC": true
+                },
+                "Conditions": {
+                  "ApRawSecurityMode": true,
+                  "ApRequiresImage4": true
+                }
+              }
+            ]
+          },
+          "Digest_sha1_or_raw_hex": "f797141ae4756a5e735b5ad1d876ebf5e23efd9206b5338b5be3f78b612ce077afc34f39cc79f2aa5283913dceec287a",
+          "Trusted": true,
+          "EPRO": null,
+          "ESEC": null
+        },
+        "RestoreTrustCache": {
+          "Info": {
+            "Path": "Firmware/094-97887-085.dmg.trustcache",
+            "IsLoadedByiBoot": true,
+            "Personalize": true,
+            "RestoreRequestRules": [
+              {
+                "Actions": {
+                  "EPRO": false
+                },
+                "Conditions": {
+                  "ApCurrentProductionMode": false,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "EPRO": true
+                },
+                "Conditions": {
+                  "ApCurrentProductionMode": true,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "EPRO": false
+                },
+                "Conditions": {
+                  "ApCurrentProductionMode": true,
+                  "ApDemotionPolicyOverride": "Demote",
+                  "ApInRomDFU": true,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "ESEC": false
+                },
+                "Conditions": {
+                  "ApRawSecurityMode": false,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "ESEC": true
+                },
+                "Conditions": {
+                  "ApRawSecurityMode": true,
+                  "ApRequiresImage4": true
+                }
+              }
+            ]
+          },
+          "Digest_sha1_or_raw_hex": "de426ac124ee26b442b110676222a09cbd623ee9be188f8127382d562217c7f1a4c054738bc2a9a208a374f932e5f8fc",
+          "Trusted": true,
+          "EPRO": null,
+          "ESEC": null
+        },
+        "SIO": {
+          "Info": {
+            "Path": "Firmware/SmartIOFirmware_ASCv2.im4p",
+            "IsLoadedByiBoot": true,
+            "Personalize": true,
+            "RestoreRequestRules": [
+              {
+                "Actions": {
+                  "EPRO": false
+                },
+                "Conditions": {
+                  "ApRawProductionMode": false,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "EPRO": true
+                },
+                "Conditions": {
+                  "ApRawProductionMode": true,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "EPRO": false
+                },
+                "Conditions": {
+                  "ApDemotionPolicyOverride": "Demote",
+                  "ApRawProductionMode": true,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "ESEC": false
+                },
+                "Conditions": {
+                  "ApRawSecurityMode": false,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "ESEC": true
+                },
+                "Conditions": {
+                  "ApRawSecurityMode": true,
+                  "ApRequiresImage4": true
+                }
+              }
+            ]
+          },
+          "Digest_sha1_or_raw_hex": "7305fb7bef0b7c6708e27ef58cba9d3d9871d3c5b0c22bb9ec67b2cd903425bdec7e7d6be7845f58b6884ee907184e6c",
+          "Trusted": true,
+          "EPRO": null,
+          "ESEC": null
+        },
+        "StaticTrustCache": {
+          "Info": {
+            "Path": "Firmware/094-97932-085.dmg.aea.trustcache",
+            "IsLoadedByiBoot": false,
+            "Personalize": true,
+            "RestoreRequestRules": [
+              {
+                "Actions": {
+                  "EPRO": false
+                },
+                "Conditions": {
+                  "ApCurrentProductionMode": false,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "EPRO": true
+                },
+                "Conditions": {
+                  "ApCurrentProductionMode": true,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "EPRO": false
+                },
+                "Conditions": {
+                  "ApCurrentProductionMode": true,
+                  "ApDemotionPolicyOverride": "Demote",
+                  "ApInRomDFU": true,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "ESEC": false
+                },
+                "Conditions": {
+                  "ApRawSecurityMode": false,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "ESEC": true
+                },
+                "Conditions": {
+                  "ApRawSecurityMode": true,
+                  "ApRequiresImage4": true
+                }
+              }
+            ]
+          },
+          "Digest_sha1_or_raw_hex": "032f1153aa4ed5ae3164f4a5495dd882fc3f6493df804614c169e223c42ec132d2d8bfe944ed4340017315c0b2cd822b",
+          "Trusted": true,
+          "EPRO": null,
+          "ESEC": null
+        },
+        "iBEC": {
+          "Info": {
+            "Path": "Firmware/dfu/iBEC.b520.RELEASE.im4p",
+            "IsLoadedByiBoot": false,
+            "Personalize": true,
+            "RestoreRequestRules": [
+              {
+                "Actions": {
+                  "EPRO": false
+                },
+                "Conditions": {
+                  "ApCurrentProductionMode": false,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "EPRO": true
+                },
+                "Conditions": {
+                  "ApCurrentProductionMode": true,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "EPRO": false
+                },
+                "Conditions": {
+                  "ApCurrentProductionMode": true,
+                  "ApDemotionPolicyOverride": "Demote",
+                  "ApInRomDFU": true,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "ESEC": false
+                },
+                "Conditions": {
+                  "ApRawSecurityMode": false,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "ESEC": true
+                },
+                "Conditions": {
+                  "ApRawSecurityMode": true,
+                  "ApRequiresImage4": true
+                }
+              }
+            ]
+          },
+          "Digest_sha1_or_raw_hex": "4e715f831d8c4fd944ccff584ae8a14b790948885f878e74b38135730800c5301f94fb60cdcc437e9ed14f281abd0387",
+          "Trusted": true,
+          "EPRO": null,
+          "ESEC": null
+        },
+        "iBSS": {
+          "Info": {
+            "Path": "Firmware/dfu/iBSS.b520.RELEASE.im4p",
+            "IsLoadedByiBoot": false,
+            "Personalize": true,
+            "RestoreRequestRules": [
+              {
+                "Actions": {
+                  "DPRO": true
+                },
+                "Conditions": {
+                  "ApDemotionPolicyOverride": "Demote",
+                  "ApRawProductionMode": true
+                }
+              },
+              {
+                "Actions": {
+                  "EPRO": false
+                },
+                "Conditions": {
+                  "ApCurrentProductionMode": false,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "EPRO": true
+                },
+                "Conditions": {
+                  "ApCurrentProductionMode": true,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "EPRO": false
+                },
+                "Conditions": {
+                  "ApCurrentProductionMode": true,
+                  "ApDemotionPolicyOverride": "Demote",
+                  "ApInRomDFU": true,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "ESEC": false
+                },
+                "Conditions": {
+                  "ApRawSecurityMode": false,
+                  "ApRequiresImage4": true
+                }
+              },
+              {
+                "Actions": {
+                  "ESEC": true
+                },
+                "Conditions": {
+                  "ApRawSecurityMode": true,
+                  "ApRequiresImage4": true
+                }
+              }
+            ]
+          },
+          "Digest_sha1_or_raw_hex": "4a34a62d811b201e02ac4eb5e9a19f96640cb2a8894b47c31dae837a9ce162461c0e54d88b52d3c8d026268596b73e9f",
+          "Trusted": true,
+          "EPRO": null,
+          "ESEC": null
+        }
+      }
+    }
+  ]
+}

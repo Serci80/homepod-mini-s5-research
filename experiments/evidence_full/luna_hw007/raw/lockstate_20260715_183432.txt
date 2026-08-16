@@ -1,0 +1,6 @@
+18:35:09  Acquired tunnel connection to device.
+18:35:09  Acquired usage assertion.
+Current device lock state:
+• deviceIdentifier: <UUID_REDACTED>
+• passcodeRequired: false
+• unlockedSinceBoot: true

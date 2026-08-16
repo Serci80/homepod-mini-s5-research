@@ -1,0 +1,21 @@
+Executable=/System/Library/PrivateFrameworks/CSCSupport.framework/Versions/A/XPCServices/CSCMountService.xpc/Contents/MacOS/CSCMountService
+Identifier=com.apple.CSCMountService
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=914 flags=0x0(none) hashes=18+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=48d83d17c4d625a5c7b4f442ea6f660f286f2f60
+CandidateCDHashFull sha256=48d83d17c4d625a5c7b4f442ea6f660f286f2f6065de3829487f4d1a1b53bf20
+Hash choices=sha256
+CMSDigest=48d83d17c4d625a5c7b4f442ea6f660f286f2f6065de3829487f4d1a1b53bf20
+CMSDigestType=2
+CDHash=48d83d17c4d625a5c7b4f442ea6f660f286f2f60
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 4:11:37 AM
+Info.plist entries=21
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=76

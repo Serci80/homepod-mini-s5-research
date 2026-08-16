@@ -1,0 +1,21 @@
+Executable=/usr/libexec/milod
+Identifier=com.apple.milod
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=744 flags=0x2000(library-validation) hashes=13+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=01a2ce4ef8b0ce094e045f0d27e8c2c9bde74c00
+CandidateCDHashFull sha256=01a2ce4ef8b0ce094e045f0d27e8c2c9bde74c00b1ba6f44132e78b22020a8e2
+Hash choices=sha256
+CMSDigest=01a2ce4ef8b0ce094e045f0d27e8c2c9bde74c00b1ba6f44132e78b22020a8e2
+CMSDigestType=2
+CDHash=01a2ce4ef8b0ce094e045f0d27e8c2c9bde74c00
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:43:13 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=64

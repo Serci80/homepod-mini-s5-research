@@ -1,0 +1,22 @@
+Executable=/Applications/GarageBand.app/Contents/Frameworks/MADSPPlugInPublic.framework/Versions/A/MADSPPlugInPublic
+Identifier=com.apple.music.apps.MADSPPlugInPublic
+Format=bundle with Mach-O universal (x86_64 arm64)
+CodeDirectory v=20500 size=690 flags=0x10000(runtime) hashes=14+3 location=embedded
+Hash type=sha256 size=32
+CandidateCDHash sha1=acad89cfde9d1af8b8f3880e0c3e0fe9eb0b6046
+CandidateCDHashFull sha1=acad89cfde9d1af8b8f3880e0c3e0fe9eb0b6046
+CandidateCDHash sha256=e57524b70d03babb139aaff8c815fe0ed1d5842a
+CandidateCDHashFull sha256=e57524b70d03babb139aaff8c815fe0ed1d5842a12fd0068db186b165c21fd8a
+Hash choices=sha1,sha256
+CMSDigest=90aee8a834a2744397eebacb42ec3e3bada157b96cfeeec909a50f90fd604093
+CMSDigestType=2
+CDHash=e57524b70d03babb139aaff8c815fe0ed1d5842a
+Signature size=4797
+Authority=Apple Mac OS Application Signing
+Authority=Apple Worldwide Developer Relations Certification Authority
+Authority=Apple Root CA
+Info.plist entries=23
+TeamIdentifier=F3LWYJ7GM7
+Runtime Version=15.0.0
+Sealed Resources version=2 rules=13 files=6
+Internal requirements count=1 size=240

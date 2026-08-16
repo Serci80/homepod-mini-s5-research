@@ -1,0 +1,21 @@
+Executable=/usr/libexec/smcupdater
+Identifier=com.apple.smcupdater
+Format=Mach-O thin (x86_64)
+CodeDirectory v=20400 size=397 flags=0x0(none) hashes=7+2 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=8404412da57fc06de50a1c5b5419b6eb3517e872
+CandidateCDHashFull sha256=8404412da57fc06de50a1c5b5419b6eb3517e8725a229666c97fd27fd66ae7b1
+Hash choices=sha256
+CMSDigest=8404412da57fc06de50a1c5b5419b6eb3517e8725a229666c97fd27fd66ae7b1
+CMSDigestType=2
+CDHash=8404412da57fc06de50a1c5b5419b6eb3517e872
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 4:08:46 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=68

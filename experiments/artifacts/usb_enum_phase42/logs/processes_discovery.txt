@@ -1,0 +1,23 @@
+=== launchctl AMP / usbmux / lockdown-related ===
+-	0	com.apple.amp.mediasharingd
+1010	0	com.apple.devicecheckd
+-	0	com.apple.appkit.xpc.ColorSampler
+-	0	com.apple.CoreDevice.remotepairingd
+-	0	com.apple.AMPLibraryAgent
+1359	0	com.apple.amsondevicestoraged
+-	0	com.apple.security.XPCTimeStampingService
+484	0	com.apple.AMPDeviceDiscoveryAgent
+1013	0	com.apple.MobileAccessoryUpdater.fudHelperAgent
+495	0	com.apple.mobiletimerd
+950	0	com.apple.lockdownmoded
+695	0	com.apple.mobilerepaird
+-	0	com.apple.AMPArtworkAgent
+-	0	com.apple.CoreDevice.CoreDeviceService
+-	0	com.apple.mobiledeviceupdater
+-	0	com.apple.AMPSystemPlayerAgent
+-	0	com.apple.icloud.findmydeviced.findmydevice-user-agent
+12449	0	com.apple.configurator.launchagent.DeviceService-810
+-	0	com.apple.AMPDevicesAgent
+=== AMPDevicesAgent running? ===
+<USER>              484   0.0  0.0 435368000   4496   ??  S     5:26PM   0:00.11 /System/Library/PrivateFrameworks/AMPDevices.framework/Versions/A/Support/AMPDeviceDiscoveryAgent --launchd
+_usbmuxd           141   0.0  0.0 435365872   3696   ??  Ss    5:26PM   0:00.32 /System/Library/PrivateFrameworks/MobileDevice.framework/Versions/A/Resources/usbmuxd -launchd

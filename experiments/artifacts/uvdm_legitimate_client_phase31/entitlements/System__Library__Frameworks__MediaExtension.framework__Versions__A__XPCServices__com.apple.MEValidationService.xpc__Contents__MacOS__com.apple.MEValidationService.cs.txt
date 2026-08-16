@@ -1,0 +1,21 @@
+Executable=/System/Library/Frameworks/MediaExtension.framework/Versions/A/XPCServices/com.apple.MEValidationService.xpc/Contents/MacOS/com.apple.MEValidationService
+Identifier=com.apple.MEValidationService
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=790 flags=0x0(none) hashes=14+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=fbc20f93f1afedd15b81d5e39ae9aa852a4dbb88
+CandidateCDHashFull sha256=fbc20f93f1afedd15b81d5e39ae9aa852a4dbb88e4f402980ed53e073701cdad
+Hash choices=sha256
+CMSDigest=fbc20f93f1afedd15b81d5e39ae9aa852a4dbb88e4f402980ed53e073701cdad
+CMSDigestType=2
+CDHash=fbc20f93f1afedd15b81d5e39ae9aa852a4dbb88
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=15 Nov 2025 at 3:45:58 AM
+Info.plist entries=22
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=80

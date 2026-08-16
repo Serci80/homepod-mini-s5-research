@@ -1,0 +1,19 @@
+=== Finder undefined symbols (recovery) ===
+_BURegisterRequestRestoreImages
+_BURegisterTimeMachineRestore
+_BUTimeMachineSetRestoreAllowed
+_CGContextRestoreGState
+_OBJC_CLASS_$_TLUFloatingRestoreIcon
+_kNodeRestoreImagesKey
+_kNodeRestoreRectKey
+_BURegisterRequestRestoreImages
+_BURegisterTimeMachineRestore
+_BUTimeMachineSetRestoreAllowed
+_CGContextRestoreGState
+_OBJC_CLASS_$_TLUFloatingRestoreIcon
+_kNodeRestoreImagesKey
+_kNodeRestoreRectKey
+(file: /System/Library/CoreServices/Finder.app/Contents/MacOS/Finder)
+/System/Library/CoreServices/Finder.app/Contents/MacOS/Finder: Mach-O universal binary with 2 architectures: [x86_64:Mach-O 64-bit executable x86_64] [arm64e]
+/System/Library/CoreServices/Finder.app/Contents/MacOS/Finder (for architecture x86_64):	Mach-O 64-bit executable x86_64
+/System/Library/CoreServices/Finder.app/Contents/MacOS/Finder (for architecture arm64e):	Mach-O 64-bit executable arm64e

@@ -1,0 +1,1 @@
+mock HomePod idProduct=4784 UsbPowerSinkAllocation=500

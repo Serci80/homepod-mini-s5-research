@@ -1,0 +1,9 @@
+9:000000010001ec09  echo
+10:000000010001ec0e  echo-file
+11:000000010001ec18  eos-echo
+35:000000010001ede3  usage: remotectl echo [-v service_version] [-d (type|name|uuid|trait)]\n
+36:000000010001ee2b  usage: remotectl echo-file (type|name|uuid|trait) path\n
+37:000000010001ee63  usage: remotectl eos-echo\n
+137:000000010001f818  com.apple.internal.xpc.remote.echo
+164:000000010001faf4  com.apple.internal.bridgexpc.echo
+166:000000010001fb2f  eosecho

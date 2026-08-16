@@ -1,0 +1,3 @@
+USB Lockdown: no_matching_device (devicectl unavailable)
+WLAN: <PRIVATE_IP> up, ports 7000+62078 open
+Cannot send authenticated OTA/Lockdown update commands without USB (or wireless paired AMDevice).

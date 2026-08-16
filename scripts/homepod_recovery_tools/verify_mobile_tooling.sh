@@ -5,7 +5,7 @@ LOG="/Users/<USER>/Desktop/HomePod_Recovery_Research/evidence/runs/20260716_1828
 {
   echo "utc=$(date -u +%Y-%m-%dT%H:%M:%SZ)"
   echo "cwd=$PWD"
-  source /Users/<USER>/Desktop/HomePod_Recovery_Research/tools/env_mobile.sh
+  source "/Users/<USER>/Desktop/HomePod_Recovery_Research/tools/env_mobile.sh"
   echo "python=$(command -v python3)"
   python3 -V
   echo "pymobiledevice3=$(command -v pymobiledevice3)"

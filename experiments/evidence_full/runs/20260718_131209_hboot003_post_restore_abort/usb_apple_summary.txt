@@ -1,0 +1,2 @@
+count_apple=1
+name=Apple idProduct=0x1281 product=Apple Mobile Device (Recovery Mode)

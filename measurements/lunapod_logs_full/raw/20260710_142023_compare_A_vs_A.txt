@@ -1,0 +1,159 @@
+# NANDInfo differential analysis
+hypothesis	16-byte LE records: u32 field0, u32 field1, u64 value
+
+## snapshot A
+path	/Users/<USER>/Desktop/LunaPod_Export/private/nand/snapshots/NANDInfo_A.bin
+size	35216
+sha256	bfe7afc180ec190f705093abbf3a7c43125524dfbae9aafa16bcfe899a442590
+records	2201
+## field0 histogram (A)
+unique	589
+  0	0x0	count=1545
+  2	0x2	count=7
+  1	0x1	count=6
+  3	0x3	count=4
+  4	0x4	count=4
+  8	0x8	count=4
+  24	0x18	count=4
+  61	0x3d	count=4
+  5	0x5	count=3
+  7	0x7	count=3
+  11	0xb	count=3
+  17	0x11	count=3
+  28	0x1c	count=3
+  27	0x1b	count=2
+  10	0xa	count=2
+  12	0xc	count=2
+  13	0xd	count=2
+  14	0xe	count=2
+  30	0x1e	count=2
+  36	0x24	count=2
+  41	0x29	count=2
+  42	0x2a	count=2
+  45	0x2d	count=2
+  335	0x14f	count=2
+  49	0x31	count=2
+  57	0x39	count=2
+  69	0x45	count=2
+  72	0x48	count=2
+  81	0x51	count=2
+  20260	0x4f24	count=2
+  … (559 more)
+## field1 histogram (A)
+unique	18
+  0	0x0	count=1851
+  1	0x1	count=295
+  10	0xa	count=9
+  5	0x5	count=9
+  2	0x2	count=8
+  4	0x4	count=6
+  16	0x10	count=6
+  8	0x8	count=4
+  32	0x20	count=3
+  6	0x6	count=2
+  100	0x64	count=1
+  160	0xa0	count=1
+  161020	0x274fc	count=1
+  22	0x16	count=1
+  30	0x1e	count=1
+  45	0x2d	count=1
+  256	0x100	count=1
+  64	0x40	count=1
+
+## snapshot A_copy
+path	/Users/<USER>/Desktop/LunaPod_Export/private/nand/snapshots/NANDInfo_A.bin
+size	35216
+sha256	bfe7afc180ec190f705093abbf3a7c43125524dfbae9aafa16bcfe899a442590
+records	2201
+## field0 histogram (A_copy)
+unique	589
+  0	0x0	count=1545
+  2	0x2	count=7
+  1	0x1	count=6
+  3	0x3	count=4
+  4	0x4	count=4
+  8	0x8	count=4
+  24	0x18	count=4
+  61	0x3d	count=4
+  5	0x5	count=3
+  7	0x7	count=3
+  11	0xb	count=3
+  17	0x11	count=3
+  28	0x1c	count=3
+  27	0x1b	count=2
+  10	0xa	count=2
+  12	0xc	count=2
+  13	0xd	count=2
+  14	0xe	count=2
+  30	0x1e	count=2
+  36	0x24	count=2
+  41	0x29	count=2
+  42	0x2a	count=2
+  45	0x2d	count=2
+  335	0x14f	count=2
+  49	0x31	count=2
+  57	0x39	count=2
+  69	0x45	count=2
+  72	0x48	count=2
+  81	0x51	count=2
+  20260	0x4f24	count=2
+  … (559 more)
+## field1 histogram (A_copy)
+unique	18
+  0	0x0	count=1851
+  1	0x1	count=295
+  10	0xa	count=9
+  5	0x5	count=9
+  2	0x2	count=8
+  4	0x4	count=6
+  16	0x10	count=6
+  8	0x8	count=4
+  32	0x20	count=3
+  6	0x6	count=2
+  100	0x64	count=1
+  160	0xa0	count=1
+  161020	0x274fc	count=1
+  22	0x16	count=1
+  30	0x1e	count=1
+  45	0x2d	count=1
+  256	0x100	count=1
+  64	0x40	count=1
+
+## pair A → A_copy
+records_compared	2201
+identical	2201
+changed	0
+zeroed	0
+newly_set	0
+
+### changed records (A → A_copy)
+
+## constant across all snapshots
+count	2201
+idx=0	off=0x0	field0=1(0x1) field1=1(0x1) value=9223372036854775809(0x8000000000000001)
+idx=1	off=0x10	field0=2(0x2) field1=1(0x1) value=293221137(0x117a3311)
+idx=2	off=0x20	field0=3(0x3) field1=1(0x1) value=240913391(0xe5c0bef)
+idx=3	off=0x30	field0=4(0x4) field1=1(0x1) value=888648279(0x34f7b257)
+idx=4	off=0x40	field0=5(0x5) field1=1(0x1) value=572045777(0x2218b9d1)
+idx=5	off=0x50	field0=6(0x6) field1=1(0x1) value=30866011(0x1d6fa5b)
+idx=6	off=0x60	field0=27(0x1b) field1=1(0x1) value=285736491(0x1107fe2b)
+idx=7	off=0x70	field0=99(0x63) field1=1(0x1) value=0(0x0)
+idx=8	off=0x80	field0=107(0x6b) field1=1(0x1) value=0(0x0)
+idx=9	off=0x90	field0=191(0xbf) field1=1(0x1) value=278245626(0x1095b0fa)
+idx=10	off=0xa0	field0=7(0x7) field1=1(0x1) value=1376922750(0x52122c7e)
+idx=11	off=0xb0	field0=8(0x8) field1=1(0x1) value=2131668(0x2086d4)
+idx=12	off=0xc0	field0=9(0x9) field1=1(0x1) value=128(0x80)
+idx=13	off=0xd0	field0=10(0xa) field1=1(0x1) value=617(0x269)
+idx=14	off=0xe0	field0=11(0xb) field1=1(0x1) value=512(0x200)
+idx=15	off=0xf0	field0=12(0xc) field1=1(0x1) value=3428544(0x3450c0)
+idx=16	off=0x100	field0=13(0xd) field1=1(0x1) value=4198400(0x401000)
+idx=17	off=0x110	field0=14(0xe) field1=10(0xa) value=210978841(0xc934819)
+idx=18	off=0x120	field0=23375014(0x164aca6) field1=0(0x0) value=48228664(0x2dfe938)
+idx=19	off=0x130	field0=5922136(0x5a5d58) field1=0(0x0) value=1626550(0x18d1b6)
+… (2181 more constant records)
+
+## monotone counter candidates
+count	0
+(none with constant field0/field1 and strictly changing monotone value)
+
+# END

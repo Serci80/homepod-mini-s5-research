@@ -1,0 +1,2 @@
+device pid=0x12B0 name=HomePod loc=17825792
+count=1

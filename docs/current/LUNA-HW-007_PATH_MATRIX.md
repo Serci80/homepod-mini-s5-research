@@ -1,6 +1,6 @@
 # LUNA-HW-007 – Vollständige Pfad- & Möglichkeitsmatrix
 
-**Gerät:** Wohnzimmer (2) · AudioAccessory5,1 · B520AP · 26.5/23L471  
+**Gerät:** <DEVICE_NAME> · AudioAccessory5,1 · B520AP · 26.5/23L471  
 **TS-Lauf:** `20260715_183432` (+ Prior `20260715_182509`)  
 **Constraint:** kein Restore/Flash/Reset/Unpair · Manus HomePod unversehrt
 
@@ -30,7 +30,7 @@ Mac
  ├─ USB NCM ─────► HAP :54164 ──► Temp/Feuchte (HomeKit-Crypto fehlt hier)
  ├─ USB NCM ─────► Companion-Link :49153 ──► Rapport (nicht Amp/LED)
  ├─ USB Tunnel ──► CoreDevice Shims ──► blockiert ohne DDI
- ├─ Wi‑Fi ───────► AirPlay/RAOP ──► ⚠️ aktuell NUR AppleTV „Wohnzimmer“, NICHT HomePod
+ ├─ Wi‑Fi ───────► AirPlay/RAOP ──► ⚠️ aktuell NUR AppleTV „<DEVICE_NAME>“, NICHT HomePod
  └─ Host Apps ───► Home / homed / mediaremoted ──► User-legitim, nicht USB-Rohdienst
 ```
 
@@ -83,9 +83,9 @@ Keiner der startbaren Mux-Dienste ist ein LED-/Speaker-/Mic-/Sensor-RPC.
 | Dienst | Instanz | Port | en12/en13 | Bewertung |
 |---|---|---|---|---|
 | `_hap._tcp` | HomePodSensor 138543 | **54164** | TCP **OK** | Sensor-Pfad · Characteristic braucht HomeKit |
-| `_companion-link._tcp` | Wohnzimmer (2) · `rpMd=AudioAccessory5,1` | **49153** | TCP **OK** | Continuity/Rapport · kein Amp-Direct |
+| `_companion-link._tcp` | <DEVICE_NAME> · `rpMd=AudioAccessory5,1` | **49153** | TCP **OK** | Continuity/Rapport · kein Amp-Direct |
 | `_airplay` / `_raop` HomePod | **nicht präsent** | — | — | HomePod wirbt aktuell **kein** AirPlay |
-| `_airplay` „Wohnzimmer“ | **AppleTV14,1** | 7000 | Wi‑Fi if11 | **Falschzuordnung vermeiden** |
+| `_airplay` „<DEVICE_NAME>“ | **AppleTV14,1** | 7000 | Wi‑Fi if11 | **Falschzuordnung vermeiden** |
 
 Korrektur gegenüber früherem HW-007-Entwurf: Lautsprecher-Pfad über AirPlay zum **HomePod** ist im aktuellen USB-versorgten Zustand **nicht nachgewiesen**.
 
@@ -135,7 +135,7 @@ Korrektur gegenüber früherem HW-007-Entwurf: Lautsprecher-Pfad über AirPlay z
 | USB Audio | nein | 🔴 |
 | Lockdown `mobile.audio` / airplay / music | keys=0 | 🔴 |
 | AirPlay/RAOP zum HomePod | **nicht** advertisiert | 🔴 (aktuell) |
-| AirPlay „Wohnzimmer“ | = Apple TV, nicht HomePod | ⚠️ Verwechslung |
+| AirPlay „<DEVICE_NAME>“ | = Apple TV, nicht HomePod | ⚠️ Verwechslung |
 | Companion :49153 USB | TCP OK, Protokoll ≠ Amp | 🟡 |
 | Home Music / MediaRemote (Host UI) | legitim möglich, nicht USB-Dienst | 🟡 User-Pfad |
 
@@ -176,7 +176,7 @@ Korrektur gegenüber früherem HW-007-Entwurf: Lautsprecher-Pfad über AirPlay z
 
 ## 8. Offene, realistischste nächste Schritte (safe)
 
-1. **Sensorwert:** Home-App Temp/Feuchte von Wohnzimmer (2) lesen → 🟢-Nachweis Characteristic  
+1. **Sensorwert:** Home-App Temp/Feuchte von <DEVICE_NAME> lesen → 🟢-Nachweis Characteristic  
 2. **HAP über NCM:** nur mit bestehender HomeKit-Session/`homed` (kein neues Pairing erzwingen)  
 3. **AirPlay-Zustand klären:** HomePod vom Mac-USB trennen (Batterie/AC) und prüfen, ob `_airplay` für AudioAccessory erscheint — **ohne** HomeKit zu entfernen  
 4. **DDI:** warten/finden auf offizielle Personalized DDI Variant (boardID 34, chipID 32774)  

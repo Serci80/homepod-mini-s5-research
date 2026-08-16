@@ -1,0 +1,21 @@
+Executable=/System/Library/PrivateFrameworks/PreferencePanesSupport.framework/PlugIns/AdvertisingExtension.appex/Contents/MacOS/AdvertisingExtension
+Identifier=com.apple.preferencepane.security.AdvertisingExtension
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=783 flags=0x0(none) hashes=13+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=425ad19df46692a9cf62a2ac4168c0d42a31f055
+CandidateCDHashFull sha256=425ad19df46692a9cf62a2ac4168c0d42a31f055f6e3de894b1dfd9350a79e9e
+Hash choices=sha256
+CMSDigest=425ad19df46692a9cf62a2ac4168c0d42a31f055f6e3de894b1dfd9350a79e9e
+CMSDigestType=2
+CDHash=425ad19df46692a9cf62a2ac4168c0d42a31f055
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 8:01:58 AM
+Info.plist entries=27
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=104

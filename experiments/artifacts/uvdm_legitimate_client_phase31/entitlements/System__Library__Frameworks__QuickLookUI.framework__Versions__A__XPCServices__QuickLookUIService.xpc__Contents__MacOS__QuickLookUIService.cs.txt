@@ -1,0 +1,21 @@
+Executable=/System/Library/Frameworks/QuickLookUI.framework/Versions/A/XPCServices/QuickLookUIService.xpc/Contents/MacOS/QuickLookUIService
+Identifier=com.apple.quicklook.QuickLookUIService
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=1215 flags=0x0(none) hashes=27+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=f83002994442c94f9148d75c400c4881935711c2
+CandidateCDHashFull sha256=f83002994442c94f9148d75c400c4881935711c20d4e3b8cba7ec7ce3d80b35f
+Hash choices=sha256
+CMSDigest=f83002994442c94f9148d75c400c4881935711c20d4e3b8cba7ec7ce3d80b35f
+CMSDigestType=2
+CDHash=f83002994442c94f9148d75c400c4881935711c2
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 8:02:43 AM
+Info.plist entries=25
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=88

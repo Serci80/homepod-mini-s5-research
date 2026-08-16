@@ -1,0 +1,130 @@
+   • Loading symbol cache file...
+
+-[SBSoundBoard activityManager:requestsSubsystem:enabled:]
+0x19f1f69dc:  7f 23 03 d5   pacibsp
+0x19f1f69e0:  ff c3 01 d1   sub	sp, sp, #0x70
+0x19f1f69e4:  f8 5f 03 a9   stp	x24, x23, [sp, #0x30]
+0x19f1f69e8:  f6 57 04 a9   stp	x22, x21, [sp, #0x40]
+0x19f1f69ec:  f4 4f 05 a9   stp	x20, x19, [sp, #0x50]
+0x19f1f69f0:  fd 7b 06 a9   stp	fp, lr, [sp, #0x60]
+0x19f1f69f4:  fd 83 01 91   add	fp, sp, #0x60
+0x19f1f69f8:  f3 03 04 aa   mov	x19, x4
+0x19f1f69fc:  f5 03 03 aa   mov	x21, x3
+0x19f1f6a00:  f4 03 00 aa   mov	x20, x0
+0x19f1f6a04:  a8 74 24 b0   adrp	x8, 0x1e808b000
+0x19f1f6a08:  08 e9 44 f9   ldr	x8, [x8, #0x9d0] ; _ptr.___stack_chk_guard
+0x19f1f6a0c:  08 01 40 f9   ldr	x8, [x8]
+0x19f1f6a10:  e8 17 00 f9   str	x8, [sp, #0x28]
+0x19f1f6a14:  d7 5c fb 97   bl	_SBLogHandleSBSoundBoard
+0x19f1f6a18:  fd 03 1d aa   mov	fp, fp
+0x19f1f6a1c:  9d 64 b2 94   bl	_objc_retainAutoreleasedReturnValue_stub
+0x19f1f6a20:  f6 03 00 aa   mov	x22, x0
+0x19f1f6a24:  01 00 80 52   mov	w1, #0
+0x19f1f6a28:  0e 65 b2 94   bl	_os_log_type_enabled_stub
+0x19f1f6a2c:  60 04 00 34   cbz	w0, loc_19f1f6ab8 ; ⤵ 0x8c
+0x19f1f6a30:  a8 06 00 d1   sub	x8, x21, #0x1
+0x19f1f6a34:  1f 15 00 f1   cmp	x8, #0x5
+0x19f1f6a38:  82 0e 00 54   b.hs	loc_19f1f6c08 ; ⤵ 0x1d0
+0x19f1f6a3c:  e9 d4 24 b0   adrp	x9, 0x1e8c93000
+0x19f1f6a40:  29 61 0c 91   add	x9, x9, #0x318
+0x19f1f6a44:  37 79 68 f8   ldr	x23, [x9, x8, lsl #0x3]
+0x19f1f6a48:  b2 64 b2 94   bl	_objc_retain_x23_stub
+0x19f1f6a4c:  28 63 2a b0   adrp	x8, 0x1f3e5b000
+0x19f1f6a50:  08 21 29 91   add	x8, x8, #0xa48 ; _ptr.__NSCFConstantString
+0x19f1f6a54:  29 63 2a b0   adrp	x9, 0x1f3e5b000
+0x19f1f6a58:  29 a1 28 91   add	x9, x9, #0xa28 ; _ptr.__NSCFConstantString
+0x19f1f6a5c:  6a 02 00 90   adrp	x10, 0x19f242000
+0x19f1f6a60:  40 c5 40 fd   ldr	d0, [x10, #0x188]
+0x19f1f6a64:  e0 03 00 bd   str	s0, [sp]
+0x19f1f6a68:  0a 63 2a f0   adrp	x10, 0x1f3e59000
+0x19f1f6a6c:  4a 21 31 91   add	x10, x10, #0xc48 ; _ptr.__NSCFConstantString
+0x19f1f6a70:  ea 43 00 f8   stur	x10, [sp, #0x4]
+0x19f1f6a74:  7f 02 00 71   cmp	w19, #0
+0x19f1f6a78:  0a 08 81 52   mov	w10, #0x840
+0x19f1f6a7c:  ea 1b 00 79   strh	w10, [sp, #0xc]
+0x19f1f6a80:  f7 e3 00 f8   stur	x23, [sp, #0xe]
+0x19f1f6a84:  28 11 88 9a   csel	x8, x9, x8, ne
+0x19f1f6a88:  ea 2f 00 79   strh	w10, [sp, #0x16]
+0x19f1f6a8c:  e8 0f 00 f9   str	x8, [sp, #0x18]
+0x19f1f6a90:  20 f6 ff b0   adrp	x0, 0x19f0bb000
+0x19f1f6a94:  00 00 00 91   add	x0, x0, #0 ; "\xcf\xfa\xed\xfe\f"
+0x19f1f6a98:  03 03 00 d0   adrp	x3, 0x19f258000
+0x19f1f6a9c:  63 58 3d 91   add	x3, x3, #0xf56 ; "%@Flipping main switch for subsystem '%@' to %@\n"
+0x19f1f6aa0:  e4 03 00 91   mov	x4, sp
+0x19f1f6aa4:  e1 03 16 aa   mov	x1, x22
+0x19f1f6aa8:  02 00 80 52   mov	w2, #0
+0x19f1f6aac:  05 04 80 52   mov	w5, #0x20
+0x19f1f6ab0:  c4 62 b2 94   bl	__os_log_impl_stub
+0x19f1f6ab4:  4b 64 b2 94   bl	_objc_release_x23_stub
+0x19f1f6ab8:  ; loc_19f1f6ab8
+0x19f1f6ab8:  46 64 b2 94   bl	_objc_release_x22_stub
+0x19f1f6abc:  bf 0a 00 f1   cmp	x21, #0x2
+0x19f1f6ac0:  0d 02 00 54   b.le	loc_19f1f6b00 ; ⤵ 0x40
+0x19f1f6ac4:  bf 0e 00 f1   cmp	x21, #0x3
+0x19f1f6ac8:  c0 02 00 54   b.eq	loc_19f1f6b20 ; ⤵ 0x58
+0x19f1f6acc:  bf 12 00 f1   cmp	x21, #0x4
+0x19f1f6ad0:  00 03 00 54   b.eq	loc_19f1f6b30 ; ⤵ 0x60
+0x19f1f6ad4:  bf 16 00 f1   cmp	x21, #0x5
+0x19f1f6ad8:  e1 07 00 54   b.ne	loc_19f1f6bd4 ; ⤵ 0xfc
+0x19f1f6adc:  c8 d4 24 d0   adrp	x8, 0x1e8c90000
+0x19f1f6ae0:  00 45 43 f9   ldr	x0, [x8, #0x688] ; "Xr\xb5p"
+0x19f1f6ae4:  a2 06 80 52   mov	w2, #0x35
+0x19f1f6ae8:  a6 ae 02 94   bl	_objc_msgSend$boolForDefault:
+0x19f1f6aec:  c0 03 00 34   cbz	w0, loc_19f1f6b64 ; ⤵ 0x78
+0x19f1f6af0:  e0 03 14 aa   mov	x0, x20
+0x19f1f6af4:  e2 03 13 aa   mov	x2, x19
+0x19f1f6af8:  2a dc 02 94   bl	_objc_msgSend$setWifiEnabled:
+0x19f1f6afc:  36 00 00 14   b	loc_19f1f6bd4 ; ⤵ 0xd8
+0x19f1f6b00:  ; loc_19f1f6b00
+0x19f1f6b00:  bf 06 00 f1   cmp	x21, #0x1
+0x19f1f6b04:  80 02 00 54   b.eq	loc_19f1f6b54 ; ⤵ 0x50
+0x19f1f6b08:  bf 0a 00 f1   cmp	x21, #0x2
+0x19f1f6b0c:  41 06 00 54   b.ne	loc_19f1f6bd4 ; ⤵ 0xc8
+0x19f1f6b10:  80 12 40 f9   ldr	x0, [x20, #0x20]
+0x19f1f6b14:  62 02 00 52   eor	w2, w19, #0x1
+0x19f1f6b18:  a2 e2 02 94   bl	_objc_msgSend$temporarilyDisableManualSiri:
+0x19f1f6b1c:  2e 00 00 14   b	loc_19f1f6bd4 ; ⤵ 0xb8
+0x19f1f6b20:  ; loc_19f1f6b20
+0x19f1f6b20:  b3 05 00 37   tbnz	w19, #0, loc_19f1f6bd4 ; ⤵ 0xb4
+0x19f1f6b24:  e0 03 14 aa   mov	x0, x20
+0x19f1f6b28:  c6 df 02 94   bl	_objc_msgSend$stopMediaPlayback
+0x19f1f6b2c:  2a 00 00 14   b	loc_19f1f6bd4 ; ⤵ 0xa8
+0x19f1f6b30:  ; loc_19f1f6b30
+0x19f1f6b30:  e0 03 14 aa   mov	x0, x20
+0x19f1f6b34:  d3 b6 02 94   bl	_objc_msgSend$displayService
+0x19f1f6b38:  fd 03 1d aa   mov	fp, fp
+0x19f1f6b3c:  55 64 b2 94   bl	_objc_retainAutoreleasedReturnValue_stub
+0x19f1f6b40:  f4 03 00 aa   mov	x20, x0
+0x19f1f6b44:  e2 03 13 aa   mov	x2, x19
+0x19f1f6b48:  66 da 02 94   bl	_objc_msgSend$setSufficientPower:
+0x19f1f6b4c:  19 64 b2 94   bl	_objc_release_x20_stub
+0x19f1f6b50:  21 00 00 14   b	loc_19f1f6bd4 ; ⤵ 0x84
+0x19f1f6b54:  ; loc_19f1f6b54
+0x19f1f6b54:  e0 03 14 aa   mov	x0, x20
+0x19f1f6b58:  e2 03 13 aa   mov	x2, x19
+0x19f1f6b5c:  99 b7 02 94   bl	_objc_msgSend$enableAirPlay:
+0x19f1f6b60:  1d 00 00 14   b	loc_19f1f6bd4 ; ⤵ 0x74
+0x19f1f6b64:  ; loc_19f1f6b64
+0x19f1f6b64:  83 5c fb 97   bl	_SBLogHandleSBSoundBoard
+0x19f1f6b68:  fd 03 1d aa   mov	fp, fp
+0x19f1f6b6c:  49 64 b2 94   bl	_objc_retainAutoreleasedReturnValue_stub
+0x19f1f6b70:  f3 03 00 aa   mov	x19, x0
+0x19f1f6b74:  01 00 80 52   mov	w1, #0
+0x19f1f6b78:  ba 64 b2 94   bl	_os_log_type_enabled_stub
+0x19f1f6b7c:  a0 02 00 34   cbz	w0, loc_19f1f6bd0 ; ⤵ 0x54
+0x19f1f6b80:  68 02 00 90   adrp	x8, 0x19f242000
+0x19f1f6b84:  00 c1 40 fd   ldr	d0, [x8, #0x180]
+0x19f1f6b88:  e0 03 00 bd   str	s0, [sp]
+0x19f1f6b8c:  08 63 2a f0   adrp	x8, 0x1f3e59000
+0x19f1f6b90:  08 21 31 91   add	x8, x8, #0xc48 ; _ptr.__NSCFConstantString
+0x19f1f6b94:  e8 43 00 f8   stur	x8, [sp, #0x4]
+0x19f1f6b98:  08 04 81 52   mov	w8, #0x820
+0x19f1f6b9c:  e8 1b 00 79   strh	w8, [sp, #0xc]
+0x19f1f6ba0:  88 03 00 b0   adrp	x8, 0x19f267000
+0x19f1f6ba4:  08 dd 0b 91   add	x8, x8, #0x2f7 ; "-[SBSoundBoard activityManager:requestsSubsystem:enabled:]"
+0x19f1f6ba8:  e8 e3 00 f8   stur	x8, [sp, #0xe]
+0x19f1f6bac:  20 f6 ff b0   adrp	x0, 0x19f0bb000
+0x19f1f6bb0:  00 00 00 91   add	x0, x0, #0 ; "\xcf\xfa\xed\xfe\f"
+0x19f1f6bb4:  03 03 00 d0   adrp	x3, 0x19f258000
+0x19f1f6bb8:  63 1c 3e 91   add	x3, x3, #0xf87 ; "%@%s being asked to turn on Wifi when EnableWifi is set to false"
+

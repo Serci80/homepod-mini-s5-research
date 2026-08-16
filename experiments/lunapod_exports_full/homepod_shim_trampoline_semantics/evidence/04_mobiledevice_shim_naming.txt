@@ -1,0 +1,30 @@
+# MobileDevice — Shim-Namensbildung AMDeviceSecureStartService
+# Binary: MobileDevice.framework/MobileDevice
+# Log: logs/raw/20260710_151600_lldb_mobiledevice_remote_start.txt
+
+## RSD-Erkennung
+MobileDevice[0x11939c]: bl _AMDeviceIsBackedByRSD
+MobileDevice[0x1193cc]: add x1, #0x440         ; Options key (SkipAppendServiceName @ 0x3d52d9)
+
+## Shim-Suffix wenn Boolean false
+MobileDevice[0x1195e8]: bl CFBooleanGetValue
+MobileDevice[0x1195f0]: cbnz w0, 0x119678      ; true -> skip append
+MobileDevice[0x1195f8]: bl CFStringHasSuffix     ; check ".shim.remote"
+MobileDevice[0x119638]: add x3, #0x72f         ; "Appending %s to a service name that already has this suffix."
+MobileDevice[0x119658]: add x2, #0x8e0         ; format "%@.shim.remote"
+MobileDevice[0x119660]: bl CFStringCreateWithFormat
+
+## Remote start
+MobileDevice[0x11967c]: bl MDRemoteServiceDeviceProviderCopyRemoteDevice
+MobileDevice[0x1196b8]: bl objc_msgSend$synchronousRemoteObjectProxyWithErrorHandler:
+
+## FD-Rückgabe block_invoke_2 @ 0x1253ec
+MobileDevice[0x125410]: bl objc_msgSend$fileDescriptor
+MobileDevice[0x125414]: bl dup
+MobileDevice[0x12541c]: str w0, [x8]           ; out_fd
+
+## Strings
+%@.shim.remote
+.shim.remote
+SkipAppendServiceName
+com.apple.mobile.insecure_notification_proxy

@@ -1,0 +1,21 @@
+Executable=/System/Library/PrivateFrameworks/DASDelegate.framework/Versions/A/XPCServices/DASDelegateService.xpc/Contents/MacOS/DASDelegateService
+Identifier=com.apple.DASDelegateService
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=757 flags=0x0(none) hashes=13+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=4ab0a369d4ad8bb03a7d89ba4fb9415a5f564d6c
+CandidateCDHashFull sha256=4ab0a369d4ad8bb03a7d89ba4fb9415a5f564d6cb3c4917bc123abe3533b965f
+Hash choices=sha256
+CMSDigest=4ab0a369d4ad8bb03a7d89ba4fb9415a5f564d6cb3c4917bc123abe3533b965f
+CMSDigestType=2
+CDHash=4ab0a369d4ad8bb03a7d89ba4fb9415a5f564d6c
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:23:16 AM
+Info.plist entries=22
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=76

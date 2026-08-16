@@ -1,0 +1,5 @@
+Usage: pymobiledevice3 lockdown get [OPTIONS]
+Try 'pymobiledevice3 lockdown get -h' for help.
+╭─ Error ──────────────────────────────────────────────────────────────────────╮
+│ Got unexpected extra argument (DeveloperModeStatus)                          │
+╰──────────────────────────────────────────────────────────────────────────────╯

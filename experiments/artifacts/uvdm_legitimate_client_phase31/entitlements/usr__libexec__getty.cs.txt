@@ -1,0 +1,21 @@
+Executable=/usr/libexec/getty
+Identifier=com.apple.getty
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=584 flags=0x0(none) hashes=13+2 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=d00661a7c9794c891cd0328894801219dbae2088
+CandidateCDHashFull sha256=d00661a7c9794c891cd0328894801219dbae2088772337916812294a587b6af4
+Hash choices=sha256
+CMSDigest=d00661a7c9794c891cd0328894801219dbae2088772337916812294a587b6af4
+CMSDigestType=2
+CDHash=d00661a7c9794c891cd0328894801219dbae2088
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 4:16:32 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=64

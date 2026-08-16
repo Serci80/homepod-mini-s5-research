@@ -1,0 +1,21 @@
+Executable=/Applications/Raspberry Pi Imager.app/Contents/PlugIns/geometryloaders/libgltfgeometryloader.dylib
+Identifier=libgltfgeometryloader
+Format=Mach-O universal (x86_64 arm64)
+CodeDirectory v=20500 size=1089 flags=0x10000(runtime) hashes=28+2 location=embedded
+Hash type=sha256 size=32
+CandidateCDHash sha256=132150842fc384205718c9c5f2c5ce38d84777d2
+CandidateCDHashFull sha256=132150842fc384205718c9c5f2c5ce38d84777d2fd21a8adfc78ebe3e8fcb1ab
+Hash choices=sha256
+CMSDigest=132150842fc384205718c9c5f2c5ce38d84777d2fd21a8adfc78ebe3e8fcb1ab
+CMSDigestType=2
+CDHash=132150842fc384205718c9c5f2c5ce38d84777d2
+Signature size=8998
+Authority=Developer ID Application: Raspberry Pi Trading Ltd (8RDZTRXE62)
+Authority=Developer ID Certification Authority
+Authority=Apple Root CA
+Timestamp=21 Jul 2025 at 12:02:41 PM
+Info.plist=not bound
+TeamIdentifier=8RDZTRXE62
+Runtime Version=15.0.0
+Sealed Resources=none
+Internal requirements count=1 size=184

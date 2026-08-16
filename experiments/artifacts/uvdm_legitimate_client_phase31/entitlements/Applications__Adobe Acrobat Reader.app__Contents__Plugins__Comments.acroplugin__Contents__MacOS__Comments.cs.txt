@@ -1,0 +1,21 @@
+Executable=/Applications/Adobe Acrobat Reader.app/Contents/Plugins/Comments.acroplugin/Contents/MacOS/Comments
+Identifier=com.adobe.AcrobatPlugin.Comments
+Format=bundle with Mach-O universal (x86_64 arm64)
+CodeDirectory v=20500 size=68460 flags=0x10000(runtime) hashes=2132+3 location=embedded
+Hash type=sha256 size=32
+CandidateCDHash sha256=96e78c584da49a77237c79d9989f559e8e74a343
+CandidateCDHashFull sha256=96e78c584da49a77237c79d9989f559e8e74a343c18575ef2697974388d0dafb
+Hash choices=sha256
+CMSDigest=96e78c584da49a77237c79d9989f559e8e74a343c18575ef2697974388d0dafb
+CMSDigestType=2
+CDHash=96e78c584da49a77237c79d9989f559e8e74a343
+Signature size=8991
+Authority=Developer ID Application: Adobe Inc. (JQ525L2MZD)
+Authority=Developer ID Certification Authority
+Authority=Apple Root CA
+Timestamp=22 Jul 2026 at 1:23:50 AM
+Info.plist entries=24
+TeamIdentifier=JQ525L2MZD
+Runtime Version=26.0.0
+Sealed Resources version=2 rules=13 files=171
+Internal requirements count=1 size=180

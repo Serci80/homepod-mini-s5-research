@@ -1,0 +1,27 @@
+# Interactive Hulk Mode — STANDBY (Phase 2 aktiv)
+
+**Stand:** Interactive Hulk abgeschlossen; USB-Ebene ausreichend kartiert.  
+**Phase 2:** Service Mapping — siehe `docs/phase2_archivar.md`
+
+## Single USB-C (letzter empfohlener Lauf — nur bei Bedarf)
+# Mac USB-C liefert Strom + Daten; kein separates Netzteil.
+cd /Users/<USER>/Desktop/LunaPod_Export
+HARDWARE_MODE=single_usb_c ./tools/run_dfu_hulk_sweep.sh
+
+# Interaktive Hardware-Auswahl beim Start (Default: Single USB-C)
+./tools/run_dfu_hulk_sweep.sh
+
+# Getrennte Versorgung (Netzteil + USB-Daten)
+HARDWARE_MODE=split_power_data ./tools/run_dfu_hulk_sweep.sh
+
+# USB-Watcher einzeln (200 ms, Alerts + Snapshots)
+./tools/watch_homepod_usb_mode.sh 30 logs/my_watch.txt 0.2 logs/snapshots my_label
+
+# Legacy: nur USB-Überwachung ohne Operator-Pausen
+AUTOMATED=1 HARDWARE_MODE=single_usb_c ./tools/run_dfu_hulk_sweep.sh
+
+# Optionale Umgebungsvariablen
+# WATCH_INTERVAL=0.2
+# HARDWARE_MODE=single_usb_c | split_power_data
+# IRECOVERY=/opt/homebrew/bin/irecovery
+# REMOTECTL=/usr/libexec/remotectl

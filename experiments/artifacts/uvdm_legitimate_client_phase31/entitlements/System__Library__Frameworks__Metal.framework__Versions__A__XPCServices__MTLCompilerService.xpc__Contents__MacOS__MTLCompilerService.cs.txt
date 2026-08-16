@@ -1,0 +1,21 @@
+Executable=/System/Library/Frameworks/Metal.framework/Versions/A/XPCServices/MTLCompilerService.xpc/Contents/MacOS/MTLCompilerService
+Identifier=com.apple.MTLCompilerService
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=1141 flags=0x0(none) hashes=25+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=cb6fbdeec0052229bbd2e9f559fa7cc3d45952ee
+CandidateCDHashFull sha256=cb6fbdeec0052229bbd2e9f559fa7cc3d45952ee1a8b38ef2fab5923bf6ee047
+Hash choices=sha256
+CMSDigest=cb6fbdeec0052229bbd2e9f559fa7cc3d45952ee1a8b38ef2fab5923bf6ee047
+CMSDigestType=2
+CDHash=cb6fbdeec0052229bbd2e9f559fa7cc3d45952ee
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 6:42:06 AM
+Info.plist entries=21
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=76

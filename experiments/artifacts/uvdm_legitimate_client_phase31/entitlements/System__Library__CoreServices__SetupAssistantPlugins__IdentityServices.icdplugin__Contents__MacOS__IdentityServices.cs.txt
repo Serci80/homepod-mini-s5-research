@@ -1,0 +1,21 @@
+Executable=/System/Library/CoreServices/SetupAssistantPlugins/IdentityServices.icdplugin/Contents/MacOS/IdentityServices
+Identifier=com.apple.identityservices.macbuddyplugin
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=674 flags=0x0(none) hashes=14+3 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=4c237238461afa2f34f63a2a0764990cf71d9bee
+CandidateCDHashFull sha256=4c237238461afa2f34f63a2a0764990cf71d9bee588be60e58e76e449fdc2279
+Hash choices=sha256
+CMSDigest=4c237238461afa2f34f63a2a0764990cf71d9bee588be60e58e76e449fdc2279
+CMSDigestType=2
+CDHash=4c237238461afa2f34f63a2a0764990cf71d9bee
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:02:22 AM
+Info.plist entries=21
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=92

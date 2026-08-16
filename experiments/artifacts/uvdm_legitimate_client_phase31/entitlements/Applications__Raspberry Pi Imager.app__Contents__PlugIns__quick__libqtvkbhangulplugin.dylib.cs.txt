@@ -1,0 +1,21 @@
+Executable=/Applications/Raspberry Pi Imager.app/Contents/PlugIns/quick/libqtvkbhangulplugin.dylib
+Identifier=libqtvkbhangulplugin
+Format=Mach-O universal (x86_64 arm64)
+CodeDirectory v=20500 size=928 flags=0x10000(runtime) hashes=23+2 location=embedded
+Hash type=sha256 size=32
+CandidateCDHash sha256=6db2f93b7709c837a9c8b0194b38284a424b3005
+CandidateCDHashFull sha256=6db2f93b7709c837a9c8b0194b38284a424b3005d8caf894ba4df7369845f4a2
+Hash choices=sha256
+CMSDigest=6db2f93b7709c837a9c8b0194b38284a424b3005d8caf894ba4df7369845f4a2
+CMSDigestType=2
+CDHash=6db2f93b7709c837a9c8b0194b38284a424b3005
+Signature size=8999
+Authority=Developer ID Application: Raspberry Pi Trading Ltd (8RDZTRXE62)
+Authority=Developer ID Certification Authority
+Authority=Apple Root CA
+Timestamp=21 Jul 2025 at 12:02:50 PM
+Info.plist=not bound
+TeamIdentifier=8RDZTRXE62
+Runtime Version=14.4.0
+Sealed Resources=none
+Internal requirements count=1 size=180

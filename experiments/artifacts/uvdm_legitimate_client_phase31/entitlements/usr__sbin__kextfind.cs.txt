@@ -1,0 +1,23 @@
+Executable=/usr/sbin/kextfind
+Identifier=com.apple.kextfind
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=907 flags=0x0(none) hashes=23+2 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha1=944a7a6878f066dd823fa461bd22d755acbe105b
+CandidateCDHashFull sha1=944a7a6878f066dd823fa461bd22d755acbe105b
+CandidateCDHash sha256=9e26377c0cc1fff89757d6cc2f4327600d3a31b2
+CandidateCDHashFull sha256=9e26377c0cc1fff89757d6cc2f4327600d3a31b21e3a2d0965786fefb7f7898f
+Hash choices=sha1,sha256
+CMSDigest=d94c516032542cc0879641031bd5e97a29b26eb77e7f933ebdfba6f48f0f9aba
+CMSDigestType=2
+CDHash=9e26377c0cc1fff89757d6cc2f4327600d3a31b2
+Signature size=4523
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=19 Nov 2025 at 6:22:21 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=68

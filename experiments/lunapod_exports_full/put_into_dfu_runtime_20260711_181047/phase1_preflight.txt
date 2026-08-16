@@ -1,0 +1,41 @@
+PROBE_START	put_into_dfu_once
+TARGET_PRODUCT_TYPE	AudioAccessory5,1
+TARGET_UDID	<YOUR_UDID>
+AMRestorableDeviceRegisterForNotifications	1
+RESTORABLE_CALLBACK type=88282608 device=0x0
+MATCH udid=<YOUR_UDID>
+SELECTED_UDID	<YOUR_UDID>
+INTERFACE_TYPE	1
+RESTORABLE_WAIT_SEC	120
+RESTORABLE_SOURCE	notifications_only
+RESTORABLE_MATCH	no
+RESTORABLE_NOTE	no_callback_for_already_attached_device_expected
+MODE	preflight
+MRE_DYLIB_PATH	/Library/Apple/usr/appleinternal/lib/libMobileRestoreInternalExtensions.dylib
+MRE_DYLIB_PRESENT	no
+MREPutIntoDFU_DLSYM	NULL
+MREPutIntoDFU_WEAK_IMPORT	NULL
+MRE_RUNTIME_EXPECTED	no_op_expected
+AMDeviceIsPaired	1
+AMDeviceConnect	0x00000000	kAMDSuccess
+AMDeviceStartSession	0x00000000	kAMDSuccess
+LOCKDOWN_KEY	ProductType	AudioAccessory5,1
+LOCKDOWN_KEY	DeviceClass	AudioAccessory
+LOCKDOWN_KEY	DeviceName	HomePod
+LOCKDOWN_KEY	ProductVersion	26.5
+LOCKDOWN_KEY	BuildVersion	23L471
+LOCKDOWN_KEY	HardwareModel	B520AP
+LOCKDOWN_KEY	BoardId	34
+LOCKDOWN_KEY	ChipID	32774
+LOCKDOWN_KEY	PasswordProtected	false
+LOCKDOWN_KEY	DeviceSupportsLockdown	true
+PRODUCT_TYPE_CHECK	AudioAccessory5,1
+AMDeviceStopSession	0x00000000	kAMDSuccess
+AMDeviceDisconnect	0x00000000	kAMDSuccess
+DEVICE_SNAPSHOT	before_call	state=na	product=AudioAccessory5,1	udid=(via_lockdown)	usb_pid=0x12B0	ecid=<YOUR_ECID>
+API_AVAILABILITY	before_call	skipped_no_restorable_ref
+BOOTEDOS_PID_EXPECTED	0x12B0
+RESTORABLE_STATE_BOOTEDOS_EXPECTED	3
+PUT_INTO_DFU_SENT	no
+AMRestorableDeviceUnregisterForNotifications	0x00000001
+PROBE_END	rc=0x00000000	name=kAMDSuccess

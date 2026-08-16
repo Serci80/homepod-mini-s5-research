@@ -1,0 +1,46 @@
+   • Loading symbol cache file...
+0x1aa518538:  04 1e 25 f0   adrp	x4, 0x1f48db000
+0x1aa51853c:  84 00 3a 91   add	x4, x4, #0xe80 ; _ptr.__NSCFConstantString
+0x1aa518540:  30 f8 ff f0   adrp	x16, 0x1aa41f000
+0x1aa518544:  10 e2 30 91   add	x16, x16, #0xc38 ; _AirPlayReceiverServerControl
+0x1aa518548:  f0 23 c1 da   paciza	x16
+0x1aa51854c:  e2 03 10 aa   mov	x2, x16
+0x1aa518550:  03 01 80 52   mov	w3, #0x8
+0x1aa518554:  05 00 80 d2   mov	x5, #0
+0x1aa518558:  06 00 80 d2   mov	x6, #0
+0x1aa51855c:  07 00 80 d2   mov	x7, #0
+0x1aa518560:  d8 88 15 95   bl	_CFObjectControlAsync_stub
+0x1aa518564:  fd 7b 41 a9   ldp	fp, lr, [sp, #0x10]
+0x1aa518568:  ff 83 00 91   add	sp, sp, #0x20
+0x1aa51856c:  ff 0f 5f d6   retab
+
+___AirPlayReceiverServerPlatformInitialize_block_invoke_5
+0x1aa518570:  7f 23 03 d5   pacibsp
+0x1aa518574:  f8 5f bc a9   stp	x24, x23, [sp, #-0x40]!
+0x1aa518578:  f6 57 01 a9   stp	x22, x21, [sp, #0x10]
+0x1aa51857c:  f4 4f 02 a9   stp	x20, x19, [sp, #0x20]
+0x1aa518580:  fd 7b 03 a9   stp	fp, lr, [sp, #0x30]
+0x1aa518584:  fd c3 00 91   add	fp, sp, #0x30
+0x1aa518588:  f3 03 04 aa   mov	x19, x4
+0x1aa51858c:  f5 03 03 aa   mov	x21, x3
+0x1aa518590:  f4 03 02 aa   mov	x20, x2
+0x1aa518594:  f6 03 01 aa   mov	x22, x1
+0x1aa518598:  f7 03 00 aa   mov	x23, x0
+0x1aa51859c:  a8 d7 1e b0   adrp	x8, 0x1e800d000
+0x1aa5185a0:  00 e9 43 f9   ldr	x0, [x8, #0x7d0] ; _ptr.NSNull
+0x1aa5185a4:  9f 7a 03 94   bl	_objc_msgSend$null
+0x1aa5185a8:  bf 02 00 eb   cmp	x21, x0
+0x1aa5185ac:  a4 1a 40 fa   ccmp	x21, #0, #0x4, ne
+0x1aa5185b0:  61 00 00 54   b.ne	loc_1aa5185bc ; ⤵ 0xc
+0x1aa5185b4:  15 00 80 d2   mov	x21, #0
+0x1aa5185b8:  07 00 00 14   b	loc_1aa5185d4 ; ⤵ 0x1c
+0x1aa5185bc:  ; loc_1aa5185bc
+0x1aa5185bc:  e0 03 15 aa   mov	x0, x21
+0x1aa5185c0:  8c 88 15 95   bl	_CFGetTypeID_stub
+0x1aa5185c4:  f8 03 00 aa   mov	x24, x0
+0x1aa5185c8:  3e 88 15 95   bl	_CFDictionaryGetTypeID_stub
+0x1aa5185cc:  1f 03 00 eb   cmp	x24, x0
+0x1aa5185d0:  01 02 00 54   b.ne	loc_1aa518610 ; ⤵ 0x40
+0x1aa5185d4:  ; loc_1aa5185d4
+0x1aa5185d4:  e0 12 40 f9   ldr	x0, [x23, #0x20]
+

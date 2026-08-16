@@ -1,0 +1,14 @@
+/Users/<USER>/Desktop/HomePod_Recovery_Research/evidence/runs/20260716_182847_H_IPSW1_full/ipsw_tool/fs/23L471__AudioAccessory5,1/usr/libexec/airplayd
+/Users/<USER>/Desktop/HomePod_Recovery_Research/evidence/runs/20260716_182847_H_IPSW1_full/ipsw_tool/fs/23L471__AudioAccessory5,1/usr/libexec/tvairplayd
+/Users/<USER>/Desktop/HomePod_Recovery_Research/evidence/runs/20260716_182847_H_IPSW1_full/ipsw_tool/fs/23L471__AudioAccessory5,1/usr/sbin/fairplayd.T2
+/Users/<USER>/Desktop/HomePod_Recovery_Research/evidence/runs/20260716_182847_H_IPSW1_full/ipsw_tool/fs/23L471__AudioAccessory5,1/System/Library/LifecyclePolicy/DomainAttributes/com.apple.mediaremote.plist
+/Users/<USER>/Desktop/HomePod_Recovery_Research/evidence/runs/20260716_182847_H_IPSW1_full/ipsw_tool/fs/23L471__AudioAccessory5,1/System/Library/LifecyclePolicy/DomainAttributes/com.apple.TVAirPlay.plist
+/Users/<USER>/Desktop/HomePod_Recovery_Research/evidence/runs/20260716_182847_H_IPSW1_full/ipsw_tool/fs/23L471__AudioAccessory5,1/System/Library/Preferences/Logging/Subsystems/com.apple.amp.mediaremote.plist
+/Users/<USER>/Desktop/HomePod_Recovery_Research/evidence/runs/20260716_182847_H_IPSW1_full/ipsw_tool/fs/23L471__AudioAccessory5,1/System/Library/Preferences/Logging/Subsystems/com.apple.amp.mediaremote.verbose.plist
+/Users/<USER>/Desktop/HomePod_Recovery_Research/evidence/runs/20260716_182847_H_IPSW1_full/ipsw_tool/fs/23L471__AudioAccessory5,1/System/Library/PrivateFrameworks/MediaRemote.framework/Support/mediaremoted
+/Users/<USER>/Desktop/HomePod_Recovery_Research/evidence/runs/20260716_182847_H_IPSW1_full/ipsw_tool/fs/23L471__AudioAccessory5,1/System/Library/FeatureFlags/Domain/TVAirPlay.plist
+/Users/<USER>/Desktop/HomePod_Recovery_Research/evidence/runs/20260716_182847_H_IPSW1_full/ipsw_tool/fs/23L471__AudioAccessory5,1/System/Library/FeatureFlags/Domain/AirPlay.plist
+/Users/<USER>/Desktop/HomePod_Recovery_Research/evidence/runs/20260716_182847_H_IPSW1_full/ipsw_tool/fs/23L471__AudioAccessory5,1/System/Library/LaunchDaemons/com.apple.mediaremoted.plist
+/Users/<USER>/Desktop/HomePod_Recovery_Research/evidence/runs/20260716_182847_H_IPSW1_full/ipsw_tool/fs/23L471__AudioAccessory5,1/System/Library/LaunchDaemons/com.apple.fairplayd.T2.plist
+/Users/<USER>/Desktop/HomePod_Recovery_Research/evidence/runs/20260716_182847_H_IPSW1_full/ipsw_tool/fs/23L471__AudioAccessory5,1/System/Library/LaunchDaemons/com.apple.tvairplayd.plist
+/Users/<USER>/Desktop/HomePod_Recovery_Research/evidence/runs/20260716_182847_H_IPSW1_full/ipsw_tool/fs/23L471__AudioAccessory5,1/System/Library/LaunchDaemons/com.apple.airplayd.plist

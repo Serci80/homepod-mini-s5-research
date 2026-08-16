@@ -1,0 +1,11 @@
+{
+  "pid": "0x1281",
+  "device_hex": "1201000200000040ac058112000002030401",
+  "config_hex": "0902390002010580fa0904000001fe010200070504020002000904010000ffff51000904010102ffff51060705810200020007050202000200",
+  "strings": {
+    "manufacturer": "Apple Inc.",
+    "product": "Apple Mobile Device (Recovery Mode)",
+    "serial": "SDOM:01 CPID:8006 CPRV:11 CPFM:03 SCEP:01 BDID:22 ECID:<YOUR_ECID> IBFL:3C SRNM:[<YOUR_SERIAL>]",
+    "index1": " NONC:<YOUR_APNONCE> SNON:<YOUR_SEPNONCE>"
+  }
+}

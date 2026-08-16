@@ -1,0 +1,21 @@
+Executable=/usr/libexec/PowerUIAgent
+Identifier=com.apple.PowerUIAgent
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=751 flags=0x0(none) hashes=13+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=a41372ec8380993a58983992a07a7ce014b44c2e
+CandidateCDHashFull sha256=a41372ec8380993a58983992a07a7ce014b44c2efbdb68e4d3730db7f3ea0648
+Hash choices=sha256
+CMSDigest=a41372ec8380993a58983992a07a7ce014b44c2efbdb68e4d3730db7f3ea0648
+CMSDigestType=2
+CDHash=a41372ec8380993a58983992a07a7ce014b44c2e
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 7:59:11 AM
+Info.plist entries=15
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=72

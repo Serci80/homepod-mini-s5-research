@@ -1,0 +1,21 @@
+Executable=/System/Library/PrivateFrameworks/AppleNeuralEngine.framework/XPCServices/ANECompilerService.xpc/Contents/MacOS/ANECompilerService
+Identifier=com.apple.ANECompilerService
+Format=bundle with Mach-O thin (arm64e)
+CodeDirectory v=20400 size=1749 flags=0x0(none) hashes=44+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=b64973710fba4a69e81cf7be507529d85078fecf
+CandidateCDHashFull sha256=b64973710fba4a69e81cf7be507529d85078fecf54c687c02bea4de65b8c1002
+Hash choices=sha256
+CMSDigest=b64973710fba4a69e81cf7be507529d85078fecf54c687c02bea4de65b8c1002
+CMSDigestType=2
+CDHash=b64973710fba4a69e81cf7be507529d85078fecf
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 4:44:06 AM
+Info.plist entries=20
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=76

@@ -1,0 +1,61 @@
+Gathering device information…
+WARNING: Unable to retrieve complete information for this device. The best available information will be returned.
+         Error: The developer disk image could not be mounted on this device.
+Current device information:
+• identifier: <UUID_REDACTED>
+• tags: 
+▿ hardwareProperties:
+    • cpuType: arm64e (type: 16777228, subtype: 2)
+    • deviceType: homePod
+    • ecid: <YOUR_ECID>
+    • hardwareModel: B520AP
+    • isProductionFused: true
+    • marketingName: HomePod mini
+    • platform: tvOS
+    • productType: AudioAccessory5,1
+    • reality: physical
+    • serialNumber: <YOUR_SERIAL>
+    ▿ supportedCPUTypes:
+        • arm64e (type: 16777228, subtype: 2)
+        • arm64 (type: 16777228, subtype: 0)
+    • supportedDeviceFamilies: [5]
+    • thinningProductType: AudioAccessory5,1
+    • udid: <YOUR_UDID>
+▿ deviceProperties:
+    • bootState: booted
+    • ddiServicesAvailable: false
+    • developerModeStatus: enabled
+    • hasInternalOSBuild: false
+    • name: <DEVICE_NAME>
+    • osBuildUpdate: 23L471
+    • osVersionNumber: 26.5
+▿ connectionProperties:
+    • authenticationType: manualPairing
+    • isMobileDeviceOnly: false
+    • lastConnectionDate: 2026-07-11 14:11:14 +0000
+    ▿ localHostnames:
+        • <DEVICE_NAME>.coredevice.local
+        • <UUID_REDACTED>.coredevice.local
+        • <YOUR_UDID>.coredevice.local
+    ▿ potentialHostnames:
+        • <DEVICE_NAME>.coredevice.local
+        • <UUID_REDACTED>.coredevice.local
+        • <YOUR_UDID>.coredevice.local
+    • pairingState: paired
+    • transportType: wired
+    • tunnelTransportProtocol: tcp
+    • tunnelIPAddress: <PRIVATE_IPV6>
+    • tunnelState: connected
+▿ capabilities:
+    • Acquire Usage Assertion (com.apple.coredevice.feature.acquireusageassertion)
+    • Create Service Connection (com.apple.dt.serviceconnection.create)
+    • Create Service Socket (com.apple.dt.servicesocket.create)
+    • Disconnect from Device (com.apple.coredevice.feature.disconnectdevice)
+    • Enable Developer Disk Image Services (com.apple.coredevice.feature.enableddiservices)
+    • Get Lock State (com.apple.coredevice.feature.getlockstate)
+    • Modify Tags (com.apple.coredevice.feature.tags)
+    • Modify credentials for default users for a device (com.apple.coredevice.feature.default.user.credentials)
+    • Post Darwin Notification (com.apple.dt.customer.postdarwinnotification)
+    • Service Hub Profile (com.apple.dt.profile)
+    • Unpair Device (com.apple.coredevice.feature.unpairdevice)
+• visibilityClass: default

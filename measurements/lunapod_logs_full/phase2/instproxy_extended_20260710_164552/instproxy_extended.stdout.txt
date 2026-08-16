@@ -1,0 +1,3 @@
+PROBE_START	installation_proxy_extended_probe
+service	com.apple.mobile.installation_proxy
+mode	read_only

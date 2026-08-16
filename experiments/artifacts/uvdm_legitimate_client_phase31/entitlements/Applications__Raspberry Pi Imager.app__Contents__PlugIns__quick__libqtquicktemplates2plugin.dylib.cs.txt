@@ -1,0 +1,21 @@
+Executable=/Applications/Raspberry Pi Imager.app/Contents/PlugIns/quick/libqtquicktemplates2plugin.dylib
+Identifier=libqtquicktemplates2plugin
+Format=Mach-O universal (x86_64 arm64)
+CodeDirectory v=20500 size=742 flags=0x10000(runtime) hashes=17+2 location=embedded
+Hash type=sha256 size=32
+CandidateCDHash sha256=f8b24fa625816db0e23544559e95672c6d28435d
+CandidateCDHashFull sha256=f8b24fa625816db0e23544559e95672c6d28435dd98572889df96c742eb717a1
+Hash choices=sha256
+CMSDigest=f8b24fa625816db0e23544559e95672c6d28435dd98572889df96c742eb717a1
+CMSDigestType=2
+CDHash=f8b24fa625816db0e23544559e95672c6d28435d
+Signature size=8998
+Authority=Developer ID Application: Raspberry Pi Trading Ltd (8RDZTRXE62)
+Authority=Developer ID Certification Authority
+Authority=Apple Root CA
+Timestamp=21 Jul 2025 at 12:03:03 PM
+Info.plist=not bound
+TeamIdentifier=8RDZTRXE62
+Runtime Version=14.4.0
+Sealed Resources=none
+Internal requirements count=1 size=188

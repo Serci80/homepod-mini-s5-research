@@ -1,0 +1,6 @@
+=== UVDM HomePod live exercise ===
+uid=501 euid=501 write=YES
+
+Found HomePod DataEP endpoint
+IOServiceOpen: 0xe00002c2 ((iokit/common) invalid argument)
+Cannot proceed without UserClient connection.

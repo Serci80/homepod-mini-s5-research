@@ -1,0 +1,21 @@
+Executable=/Applications/willhaben.app/Wrapper/willhaben.app/PlugIns/PushServiceExtension.appex/PushServiceExtension
+Identifier=at.willhaben.mobileapp.pushservice
+Format=bundle with Mach-O thin (arm64)
+CodeDirectory v=20500 size=3630 flags=0x0(none) hashes=51+7 location=embedded
+Hash type=sha256 size=32
+CandidateCDHash sha1=812cc17a7ff85b777272a1ec238d543e18d33d94
+CandidateCDHashFull sha1=812cc17a7ff85b777272a1ec238d543e18d33d94
+CandidateCDHash sha256=7dff267e4247f9b73198d6b5fa1cd8c41ce84ff6
+CandidateCDHashFull sha256=7dff267e4247f9b73198d6b5fa1cd8c41ce84ff6f4bf11225eeacd9332f15883
+Hash choices=sha1,sha256
+CMSDigest=3fc36de314d4632606346fc103f71530220d5a54904cd75ab47a2760b211469b
+CMSDigestType=2
+CDHash=7dff267e4247f9b73198d6b5fa1cd8c41ce84ff6
+Signature size=4384
+Authority=Apple iPhone OS Application Signing
+Authority=Apple iPhone Certification Authority
+Authority=Apple Root CA
+Info.plist entries=30
+TeamIdentifier=7FMM3Q538Q
+Sealed Resources version=2 rules=11 files=5
+Internal requirements count=1 size=116

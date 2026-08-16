@@ -1,0 +1,9 @@
+0x22008006 570458118
+>>16 0x2200 &0xffff 0x8006
+CPID<<16|BDID 0x80060022
+match False
+pid 0x1227 ==? False
+pid 0x1281 ==? False
+pid 0x12ac ==? False
+pid 0x12b0 ==? False
+pid 0x12ad ==? False

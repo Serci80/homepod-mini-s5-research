@@ -1,0 +1,21 @@
+Executable=/System/Library/PrivateFrameworks/RecoveryOS.framework/Versions/A/XPCServices/recoveryos_lockout_service.xpc/Contents/MacOS/recoveryos_lockout_service
+Identifier=com.apple.recoveryos-lockout-service
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=1085 flags=0x0(none) hashes=23+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=253b143682c1c52943a5d96c762717fa68ed5efc
+CandidateCDHashFull sha256=253b143682c1c52943a5d96c762717fa68ed5efcf7cb11b04c3e71e011d4e7b1
+Hash choices=sha256
+CMSDigest=253b143682c1c52943a5d96c762717fa68ed5efcf7cb11b04c3e71e011d4e7b1
+CMSDigestType=2
+CDHash=253b143682c1c52943a5d96c762717fa68ed5efc
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:11:21 AM
+Info.plist entries=22
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=84

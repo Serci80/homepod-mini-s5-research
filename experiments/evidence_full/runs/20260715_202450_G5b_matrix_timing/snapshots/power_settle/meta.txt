@@ -1,0 +1,4 @@
+ts_local=2026-07-15 20:33:34 +0200
+ts_utc=2026-07-15T18:33:34Z
+note=G5b power-only settled
+host=MacBook Air von <USER>

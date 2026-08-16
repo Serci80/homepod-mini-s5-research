@@ -1,0 +1,6 @@
+PING <PRIVATE_IP> (<PRIVATE_IP>): 56 data bytes
+64 bytes from <PRIVATE_IP>: icmp_seq=0 ttl=64 time=12.517 ms
+
+--- <PRIVATE_IP> ping statistics ---
+1 packets transmitted, 1 packets received, 0.0% packet loss
+round-trip min/avg/max/stddev = 12.517/12.517/12.517/0.000 ms

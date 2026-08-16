@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>DeviceMap</key>
+	<array>
+		<dict>
+			<key>BDID</key>
+			<integer>34</integer>
+			<key>BoardConfig</key>
+			<string>b520ap</string>
+			<key>CPID</key>
+			<integer>32774</integer>
+			<key>Platform</key>
+			<string>t8006</string>
+			<key>SCEP</key>
+			<integer>0</integer>
+			<key>SDOM</key>
+			<integer>1</integer>
+		</dict>
+	</array>
+	<key>ProductBuildVersion</key>
+	<string>23L471</string>
+	<key>ProductVersion</key>
+	<string>26.5</string>
+	<key>SupportedProductTypeIDs</key>
+	<dict>
+		<key>DFU</key>
+		<array>
+			<integer>570458118</integer>
+		</array>
+		<key>Recovery</key>
+		<array>
+			<integer>570458118</integer>
+		</array>
+	</dict>
+	<key>SupportedProductTypes</key>
+	<array>
+		<string>AudioAccessory5,1</string>
+	</array>
+	<key>SystemRestoreImageFileSystems</key>
+	<dict>
+		<key>094-55306-084.dmg.aea</key>
+		<string>APFS</string>
+		<key>094-55588-081.dmg.aea</key>
+		<string>APFS</string>
+	</dict>
+</dict>
+</plist>

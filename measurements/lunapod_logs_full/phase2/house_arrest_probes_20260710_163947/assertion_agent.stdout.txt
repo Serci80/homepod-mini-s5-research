@@ -1,0 +1,11 @@
+PROBE_START	assertion_<SESSION_REDACTED>
+service	com.apple.mobile.assertion_agent
+mode	incomplete_create_no_assertion_held
+note	CommandCreateAssertion without required keys — expect error
+SecureStart_rc	0
+socket_fd	10
+idle_recv_500ms_bytes	0
+send_rc	0
+receive_socket_rc	2
+response_dict	null
+PROBE_END	rc=0

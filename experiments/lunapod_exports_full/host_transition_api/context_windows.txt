@@ -1,0 +1,430 @@
+=== CoreDeviceService imports ===
+_AMRestorableDeviceRegisterForNotifications
+
+=== CoreDeviceService EnterDFU strings ===
+EnterDFUAction
+com.apple.coredevice.action.enterdfu
+
+=== AMPDevicesAgent: order of EnterRecovery vs SetAutoBoot (nearby strings dump via strings -a context is hard; use rg -C via python) ===
+--- around 'Entering recovery mode' @str#23855 ---
+  23847: ((thisController->mPreemptiveDFUDeviceRef != nullptr) && (thisController->mPreemptiveRecoveryDeviceRef == nullptr) && (thisController->mPreemptiveMobileDeviceRe
+  23848: error != kAMRestoreNoError || thisController->mOptionsDictionary != nullptr
+  23849: restorableDeviceState != kAMRestorableDeviceStateUnknown
+  23852: (mState == kUpdating) || (mState == kRestoringWaitingForRecoveryModeAppearance) || (mState == kRestoringWaitingForMobileRestoreRestore)
+  23855: AMPDevicesAgent: Entering recovery mode, device %p
+  23857: ::AMRecoveryModeDeviceSetAutoBoot(mRecoveryDeviceRef, false) == kAMRestoreNoError
+  23858: ::AMRecoveryModeDeviceReboot(mRecoveryDeviceRef) == kAMRestoreNoError
+  23864: ::AMRecoveryModeDeviceSetAutoBoot(recoveryDeviceRef, true) == kAMRestoreNoError
+  23865: ::AMRecoveryModeDeviceReboot(recoveryDeviceRef) == kAMRestoreNoError
+
+--- around 'AMDeviceEnterRecovery failed' @str#34579 ---
+  34578: AMDeviceConnectAndStartSession failed (0x%08X)
+  34579: AMDeviceEnterRecovery failed (0x%08X)
+
+--- around 'AMRecoveryModeDeviceSetAutoBoot' @str#23857 ---
+  23849: restorableDeviceState != kAMRestorableDeviceStateUnknown
+  23852: (mState == kUpdating) || (mState == kRestoringWaitingForRecoveryModeAppearance) || (mState == kRestoringWaitingForMobileRestoreRestore)
+  23855: AMPDevicesAgent: Entering recovery mode, device %p
+  23857: ::AMRecoveryModeDeviceSetAutoBoot(mRecoveryDeviceRef, false) == kAMRestoreNoError
+  23858: ::AMRecoveryModeDeviceReboot(mRecoveryDeviceRef) == kAMRestoreNoError
+  23864: ::AMRecoveryModeDeviceSetAutoBoot(recoveryDeviceRef, true) == kAMRestoreNoError
+  23865: ::AMRecoveryModeDeviceReboot(recoveryDeviceRef) == kAMRestoreNoError
+
+--- around 'AMDeviceConnectAndStartSession failed' @str#34578 ---
+  34578: AMDeviceConnectAndStartSession failed (0x%08X)
+  34579: AMDeviceEnterRecovery failed (0x%08X)
+
+--- around 'AMRestorableDeviceRestore' @str#38716 ---
+  38708: _AMRestorableDeviceEnableExtraDFUDevices
+  38709: _AMRestorableDeviceGetBoardID
+  38710: _AMRestorableDeviceGetChipID
+  38711: _AMRestorableDeviceGetECID
+  38712: _AMRestorableDeviceGetProductType
+  38713: _AMRestorableDeviceGetState
+  38714: _AMRestorableDeviceRegisterForNotifications
+  38715: _AMRestorableDeviceRegisterForNotificationsForDevices
+  38716: _AMRestorableDeviceRestore
+  38717: _AMRestorableDeviceSetLogFileURL
+  38718: _AMRestorableDeviceTriggerUpdateForBoardAndChipIDWithPrompt
+  38719: _AMRestorableDeviceUnregisterForNotifications
+  38720: _AMRestorableGetCheckpointData
+  38721: _AMRestorableGetIdentifyingErrorCode
+  38722: _AMRestorableSetLogLevel
+  38723: _AMRestoreCreateDefaultOptions
+  38724: _AMRestoreDisableFileLogging
+  38725: _AMRestoreEnableExtraDFUDevices
+  38726: _AMRestoreEnableFileLogging
+  38727: _AMRestoreModeDeviceCopyEcid
+
+--- around 'Using MobileRestore' @str#23745 ---
+  23745: AMPDevicesAgent: Using MobileRestore state machine
+  23748: AMRestorableDeviceSetLogFileURL(mRestorableDeviceRef, logFileCFURL, ((CFStringRef) __builtin___CFStringMakeConstantString ("" "HostLogType" "")))
+
+
+=== MobileDevice: PutIntoDFU nearby strings ===
+--- @10046: EnterRecovery ---
+  10034: send_session_start
+  10035: lockconn_enable_ssl failed and device %u (%@) is valid...disconnect and reconnect
+  10036: lockconn_enable_ssl failed and device is invalid
+  10037: SessionID
+  10038: StartSession
+  10039: StopSession
+  10046: EnterRecovery
+  10055: SSL_ERROR_SYSCALL internal (%s)
+
+--- @38011: EnterRecovery ---
+  38000: StartSession
+  38001: SessionID
+  38002: lockconn_enable_ssl failed and device is invalid
+  38003: lockconn_enable_ssl failed and device %u (%@) is valid...disconnect and reconnect
+  38004: StopSession
+  38011: EnterRecovery
+  38015: InternalError
+  38028: SessionActive
+  38029: SessionInactive
+  38030: MissingSessionID
+
+--- @40688: AMRestorableDeviceRebootToRecovery ---
+  40673: __thr_AMRecoveryDeviceDisconnected
+  40674: Recovery mode device disconnected with ECID: 0x%lX
+  40684: mdrsDevice:%p attached to restorableDevice:%p, ECID:0x%lX
+  40685: Failed to allocate changes dictionary
+  40686: AMRestorableDeviceReboot
+  40688: AMRestorableDeviceRebootToRecovery
+  40689: AMRestorableDeviceCopyProperties
+  40690: Device API Availability is NULL, this is a bug!
+  40692: Failed to allocate room for changes keys
+  40693: Failed to allocate room for changes values
+  40695: Device registered clients is NULL, this is a bug!
+  40696: Can't send notification with NULL clientID
+  40697: Can't send notification with NULL clientExt
+  40698: Can't send notification with NULL clientExt callback
+  40699: Can't send notification with NULL restorable device
+  40700: Can't send notification with NULL apiAvailability
+  40701: Can't send notification with invalid clientID
+  40702: Can't send notification without matching client
+  40703: Failed to create dictionary copy from apiAvailability dictionary
+  40704: Failed to create new event for API availability update
+  40706: Failed to create ecid key for RSD device
+
+--- @40898: Can't reboot to recovery with NULL restorableDevice ---
+  40883: Can't get ChipID from NULL proxy
+  40885: Can't get BoardID from NULL proxy
+  40887: Can't get security domain from NULL proxy
+  40888: Can't get effective fusing info from NULL proxy
+  40889: Can't get board config from NULL device
+  40890: Can't get device name from NULL device
+  40891: Can't get device name from NULL deviceMap
+  40892: Can't get AMDeviceRef with NULL restorable
+  40893: Can't get AMDeviceRef with NULL proxy
+  40894: Can't get AMDeviceRef since device is not in state kAMRestorableDeviceStateBootedOS
+  40895: Unexpected backing device for booted OS proxy
+  40896: Can't reboot with NULL restorableDevice
+  40897: Can't reboot with NULL mdrsDevice
+  40898: Can't reboot to recovery with NULL restorableDevice
+  40899: Can't reboot to recovery with NULL mdrsDevice
+  40900: Can't copy properties with NULL restorableDevice
+  40901: Can't copy properties with NULL mdrsDevice
+  40902: Failed to get properties from mdrsDevice
+  40903: Can't set global log with NULL args
+  40904: Failed to open write stream for global log file
+  40905: Failed to open write stream to global log file
+  40906: Can't set log URL for NULL device
+  40907: Can't set NULL log URL for log
+  40908: Can't set log URL without type
+  40909: Failed to allocate log info dict
+  40910: Can't check if NULL device is production fused
+  40911: Can't check NULL proxy for production fused status
+  40912: Can't set proxy callback on NULL device
+  40913: You can't set the proxy credentials callback while a restore is in progress
+  40914: Can't copy preflight options with NULL device
+  40915: Can't copy preflight options with NULL base options
+  40916: Can't get product ID for NULL device
+  40917: Can't get product ID for NULL proxy
+
+--- @40899: Can't reboot to recovery with NULL mdrsDevice ---
+  40885: Can't get BoardID from NULL proxy
+  40887: Can't get security domain from NULL proxy
+  40888: Can't get effective fusing info from NULL proxy
+  40889: Can't get board config from NULL device
+  40890: Can't get device name from NULL device
+  40891: Can't get device name from NULL deviceMap
+  40892: Can't get AMDeviceRef with NULL restorable
+  40893: Can't get AMDeviceRef with NULL proxy
+  40894: Can't get AMDeviceRef since device is not in state kAMRestorableDeviceStateBootedOS
+  40895: Unexpected backing device for booted OS proxy
+  40896: Can't reboot with NULL restorableDevice
+  40897: Can't reboot with NULL mdrsDevice
+  40898: Can't reboot to recovery with NULL restorableDevice
+  40899: Can't reboot to recovery with NULL mdrsDevice
+  40900: Can't copy properties with NULL restorableDevice
+  40901: Can't copy properties with NULL mdrsDevice
+  40902: Failed to get properties from mdrsDevice
+  40903: Can't set global log with NULL args
+  40904: Failed to open write stream for global log file
+  40905: Failed to open write stream to global log file
+  40906: Can't set log URL for NULL device
+  40907: Can't set NULL log URL for log
+  40908: Can't set log URL without type
+  40909: Failed to allocate log info dict
+  40910: Can't check if NULL device is production fused
+  40911: Can't check NULL proxy for production fused status
+  40912: Can't set proxy callback on NULL device
+  40913: You can't set the proxy credentials callback while a restore is in progress
+  40914: Can't copy preflight options with NULL device
+  40915: Can't copy preflight options with NULL base options
+  40916: Can't get product ID for NULL device
+  40917: Can't get product ID for NULL proxy
+  40918: Can't get product type for NULL device
+
+--- @48994: A_MREPutIntoDFU ---
+  48979: A_TADFU_Device_Manufacturer_String
+  48980: A_TADFU_Device_Nonce_String
+  48981: A_TADFU_Device_Payload_Base_Address
+  48982: A_TADFU_Device_Payload_Capacity
+  48983: A_TADFU_Device_ProductID
+  48984: A_TADFU_Device_Product_String
+  48985: A_TADFU_Device_Serial_Number_String
+  48986: A_TADFU_Device_VendorID
+  48987: A_tadfu_transport_client_complete_dfu
+  48988: A_tadfu_transport_client_create_with_device_discovery_callbacks
+  48989: A_tadfu_transport_client_download_data
+  48990: A_tadfu_transport_client_usable
+  48991: A_MREAstrisCreateConnection
+  48992: A_MREAstrisGetConnectionStatus
+  48993: A_MREAstrisReleaseConnection
+  48994: A_MREPutIntoDFU
+  48995: A_MRESerialDeviceCopyPanicDump
+  48996: A_MRESerialDeviceDidPanic
+
+--- @49434: A_MREPutIntoDFU ---
+  49431: A_MREAstrisCreateConnection
+  49432: A_MREAstrisGetConnectionStatus
+  49433: A_MREAstrisReleaseConnection
+  49434: A_MREPutIntoDFU
+  49435: A_MRESerialDeviceCopyPanicDump
+  49436: A_MRESerialDeviceCopyPanicDumpWithConnection
+  49437: A_MRESerialDeviceDidPanic
+  49438: A_MRESerialDeviceDidPanicWithConnection
+
+--- @50819: PutIntoDFU ---
+  50816: EnableExtraDFUDevices
+  50819: PutIntoDFU
+
+--- @53354: _AMRestorableDevicePutIntoDFU ---
+  53339: _AMRestorableDeviceGetElapsedRestoreTime
+  53340: _AMRestorableDeviceGetFusingInfo
+  53341: _AMRestorableDeviceGetLocationID
+  53342: _AMRestorableDeviceGetProductID
+  53343: _AMRestorableDeviceGetProductType
+  53344: _AMRestorableDeviceGetRecoveryModeDevice
+  53345: _AMRestorableDeviceGetRestoreOperationsQueue
+  53346: _AMRestorableDeviceGetSecurityDomain
+  53347: _AMRestorableDeviceGetStartingState
+  53348: _AMRestorableDeviceGetStartingStateWithVersion
+  53349: _AMRestorableDeviceGetState
+  53350: _AMRestorableDeviceGetStateWithVersion
+  53351: _AMRestorableDeviceGetTypeID
+  53352: _AMRestorableDeviceIsInDeviceClass
+  53353: _AMRestorableDeviceNeedsUpdatedFramework
+  53354: _AMRestorableDevicePutIntoDFU
+  53355: _AMRestorableDeviceReboot
+  53356: _AMRestorableDeviceRebootToRecovery
+  53357: _AMRestorableDeviceRegisterForAPIAvailabilityNotifications
+  53358: _AMRestorableDeviceRegisterForNotifications
+  53359: _AMRestorableDeviceRegisterForNotificationsForDevices
+  53360: _AMRestorableDeviceRestore
+  53361: _AMRestorableDeviceRestoreWithError
+  53362: _AMRestorableDeviceSendBlindCommand
+  53363: _AMRestorableDeviceSendCommand
+  53364: _AMRestorableDeviceSendFile
+  53365: _AMRestorableDeviceSetLogFileURL
+  53366: _AMRestorableDeviceSetPreparing
+  53367: _AMRestorableDeviceSetProxyCredentialsCallback
+  53368: _AMRestorableDeviceStartWatchingSerialLog
+  53369: _AMRestorableDeviceStopWatchingSerialLog
+  53370: _AMRestorableDeviceTriggerUpdateForBoardAndChipIDWithPrompt
+  53371: _AMRestorableDeviceTriggerUpdateForDeviceWithPrompt
+  53372: _AMRestorableDeviceUndoSetPreparing
+  53373: _AMRestorableDeviceUnregisterForAPIAvailabilityNotifications
+
+--- @55113: _MREPutIntoDFU ---
+  55110: _MREAstrisCreateConnection
+  55111: _MREAstrisGetConnectionStatus
+  55112: _MREAstrisReleaseConnection
+  55113: _MREPutIntoDFU
+  55114: _MRESerialDeviceCopyPanicDump
+  55115: _MRESerialDeviceCopyPanicDumpWithConnection
+  55116: _MRESerialDeviceDidPanic
+  55117: _MRESerialDeviceDidPanicWithConnection
+
+--- @78330: EnterRecovery ---
+  78319: StartSession
+  78320: SessionID
+  78321: lockconn_enable_ssl failed and device is invalid
+  78322: lockconn_enable_ssl failed and device %u (%@) is valid...disconnect and reconnect
+  78323: StopSession
+  78330: EnterRecovery
+  78334: InternalError
+  78347: SessionActive
+  78348: SessionInactive
+  78349: MissingSessionID
+
+--- @80932: AMRestorableDeviceRebootToRecovery ---
+  80917: __thr_AMRecoveryDeviceDisconnected
+  80918: Recovery mode device disconnected with ECID: 0x%lX
+  80928: mdrsDevice:%p attached to restorableDevice:%p, ECID:0x%lX
+  80929: Failed to allocate changes dictionary
+  80930: AMRestorableDeviceReboot
+  80932: AMRestorableDeviceRebootToRecovery
+  80933: AMRestorableDeviceCopyProperties
+  80934: Device API Availability is NULL, this is a bug!
+  80936: Failed to allocate room for changes keys
+  80937: Failed to allocate room for changes values
+  80939: Device registered clients is NULL, this is a bug!
+  80940: Can't send notification with NULL clientID
+  80941: Can't send notification with NULL clientExt
+  80942: Can't send notification with NULL clientExt callback
+  80943: Can't send notification with NULL restorable device
+  80944: Can't send notification with NULL apiAvailability
+  80945: Can't send notification with invalid clientID
+  80946: Can't send notification without matching client
+  80947: Failed to create dictionary copy from apiAvailability dictionary
+  80948: Failed to create new event for API availability update
+  80950: Failed to create ecid key for RSD device
+
+--- @81141: Can't reboot to recovery with NULL restorableDevice ---
+  81126: Can't get ChipID from NULL proxy
+  81128: Can't get BoardID from NULL proxy
+  81130: Can't get security domain from NULL proxy
+  81131: Can't get effective fusing info from NULL proxy
+  81132: Can't get board config from NULL device
+  81133: Can't get device name from NULL device
+  81134: Can't get device name from NULL deviceMap
+  81135: Can't get AMDeviceRef with NULL restorable
+  81136: Can't get AMDeviceRef with NULL proxy
+  81137: Can't get AMDeviceRef since device is not in state kAMRestorableDeviceStateBootedOS
+  81138: Unexpected backing device for booted OS proxy
+  81139: Can't reboot with NULL restorableDevice
+  81140: Can't reboot with NULL mdrsDevice
+  81141: Can't reboot to recovery with NULL restorableDevice
+  81142: Can't reboot to recovery with NULL mdrsDevice
+  81143: Can't copy properties with NULL restorableDevice
+  81144: Can't copy properties with NULL mdrsDevice
+  81145: Failed to get properties from mdrsDevice
+  81146: Can't set global log with NULL args
+  81147: Failed to open write stream for global log file
+  81148: Failed to open write stream to global log file
+  81149: Can't set log URL for NULL device
+  81150: Can't set NULL log URL for log
+  81151: Can't set log URL without type
+  81152: Failed to allocate log info dict
+  81153: Can't check if NULL device is production fused
+  81154: Can't check NULL proxy for production fused status
+  81155: Can't set proxy callback on NULL device
+  81156: You can't set the proxy credentials callback while a restore is in progress
+  81157: Can't copy preflight options with NULL device
+  81158: Can't copy preflight options with NULL base options
+  81159: Can't get product ID for NULL device
+  81160: Can't get product ID for NULL proxy
+
+--- @81142: Can't reboot to recovery with NULL mdrsDevice ---
+  81128: Can't get BoardID from NULL proxy
+  81130: Can't get security domain from NULL proxy
+  81131: Can't get effective fusing info from NULL proxy
+  81132: Can't get board config from NULL device
+  81133: Can't get device name from NULL device
+  81134: Can't get device name from NULL deviceMap
+  81135: Can't get AMDeviceRef with NULL restorable
+  81136: Can't get AMDeviceRef with NULL proxy
+  81137: Can't get AMDeviceRef since device is not in state kAMRestorableDeviceStateBootedOS
+  81138: Unexpected backing device for booted OS proxy
+  81139: Can't reboot with NULL restorableDevice
+  81140: Can't reboot with NULL mdrsDevice
+  81141: Can't reboot to recovery with NULL restorableDevice
+  81142: Can't reboot to recovery with NULL mdrsDevice
+  81143: Can't copy properties with NULL restorableDevice
+  81144: Can't copy properties with NULL mdrsDevice
+  81145: Failed to get properties from mdrsDevice
+  81146: Can't set global log with NULL args
+  81147: Failed to open write stream for global log file
+  81148: Failed to open write stream to global log file
+  81149: Can't set log URL for NULL device
+  81150: Can't set NULL log URL for log
+  81151: Can't set log URL without type
+  81152: Failed to allocate log info dict
+  81153: Can't check if NULL device is production fused
+  81154: Can't check NULL proxy for production fused status
+  81155: Can't set proxy callback on NULL device
+  81156: You can't set the proxy credentials callback while a restore is in progress
+  81157: Can't copy preflight options with NULL device
+  81158: Can't copy preflight options with NULL base options
+  81159: Can't get product ID for NULL device
+  81160: Can't get product ID for NULL proxy
+  81161: Can't get product type for NULL device
+
+--- @89865: _MREPutIntoDFU ---
+  89858: _tadfu_transport_client_complete_dfu
+  89859: _tadfu_transport_client_create_with_device_discovery_callbacks
+  89860: _tadfu_transport_client_download_data
+  89861: _tadfu_transport_client_usable
+  89862: _MREAstrisCreateConnection
+  89863: _MREAstrisGetConnectionStatus
+  89864: _MREAstrisReleaseConnection
+  89865: _MREPutIntoDFU
+  89866: _MRESerialDeviceCopyPanicDump
+  89867: _MRESerialDeviceCopyPanicDumpWithConnection
+  89868: _MRESerialDeviceDidPanic
+  89869: _MRESerialDeviceDidPanicWithConnection
+
+--- @90753: PutIntoDFU ---
+  90750: EnableExtraDFUDevices
+  90753: PutIntoDFU
+
+--- @93573: _AMRestorableDevicePutIntoDFU ---
+  93558: _AMRestorableDeviceGetElapsedRestoreTime
+  93559: _AMRestorableDeviceGetFusingInfo
+  93560: _AMRestorableDeviceGetLocationID
+  93561: _AMRestorableDeviceGetProductID
+  93562: _AMRestorableDeviceGetProductType
+  93563: _AMRestorableDeviceGetRecoveryModeDevice
+  93564: _AMRestorableDeviceGetRestoreOperationsQueue
+  93565: _AMRestorableDeviceGetSecurityDomain
+  93566: _AMRestorableDeviceGetStartingState
+  93567: _AMRestorableDeviceGetStartingStateWithVersion
+  93568: _AMRestorableDeviceGetState
+  93569: _AMRestorableDeviceGetStateWithVersion
+  93570: _AMRestorableDeviceGetTypeID
+  93571: _AMRestorableDeviceIsInDeviceClass
+  93572: _AMRestorableDeviceNeedsUpdatedFramework
+  93573: _AMRestorableDevicePutIntoDFU
+  93574: _AMRestorableDeviceReboot
+  93575: _AMRestorableDeviceRebootToRecovery
+  93576: _AMRestorableDeviceRegisterForAPIAvailabilityNotifications
+  93577: _AMRestorableDeviceRegisterForNotifications
+  93578: _AMRestorableDeviceRegisterForNotificationsForDevices
+  93579: _AMRestorableDeviceRestore
+  93580: _AMRestorableDeviceRestoreWithError
+  93581: _AMRestorableDeviceSendBlindCommand
+  93582: _AMRestorableDeviceSendCommand
+  93583: _AMRestorableDeviceSendFile
+  93584: _AMRestorableDeviceSetLogFileURL
+  93585: _AMRestorableDeviceSetPreparing
+  93586: _AMRestorableDeviceSetProxyCredentialsCallback
+  93587: _AMRestorableDeviceStartWatchingSerialLog
+  93588: _AMRestorableDeviceStopWatchingSerialLog
+  93589: _AMRestorableDeviceTriggerUpdateForBoardAndChipIDWithPrompt
+  93590: _AMRestorableDeviceTriggerUpdateForDeviceWithPrompt
+  93591: _AMRestorableDeviceUndoSetPreparing
+  93592: _AMRestorableDeviceUnregisterForAPIAvailabilityNotifications
+
+--- @95333: _MREPutIntoDFU ---
+  95330: _MREAstrisCreateConnection
+  95331: _MREAstrisGetConnectionStatus
+  95332: _MREAstrisReleaseConnection
+  95333: _MREPutIntoDFU
+  95334: _MRESerialDeviceCopyPanicDump
+  95335: _MRESerialDeviceCopyPanicDumpWithConnection
+  95336: _MRESerialDeviceDidPanic
+  95337: _MRESerialDeviceDidPanicWithConnection
+

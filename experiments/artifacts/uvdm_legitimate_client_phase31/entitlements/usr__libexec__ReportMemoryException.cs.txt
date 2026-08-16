@@ -1,0 +1,21 @@
+Executable=/usr/libexec/ReportMemoryException
+Identifier=com.apple.ReportMemoryException
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=1208 flags=0x0(none) hashes=27+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=8b56f66e79dc1ada656d1781cb61e487541a3299
+CandidateCDHashFull sha256=8b56f66e79dc1ada656d1781cb61e487541a329926541ecca77fcdbd304e4311
+Hash choices=sha256
+CMSDigest=8b56f66e79dc1ada656d1781cb61e487541a329926541ecca77fcdbd304e4311
+CMSDigestType=2
+CDHash=8b56f66e79dc1ada656d1781cb61e487541a3299
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 4:50:58 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=80

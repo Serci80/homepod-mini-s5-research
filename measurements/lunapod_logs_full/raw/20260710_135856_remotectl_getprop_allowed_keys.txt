@@ -1,0 +1,12 @@
+ProductType=AudioAccessory5,1
+ProductVersion=EXIT:66
+BuildVersion=23L471
+DeviceClass=AudioAccessory
+HardwareModel=EXIT:66
+HWModel=B520AP
+BoardId=34
+ChipID=32774
+PasswordProtected=EXIT:66
+DeviceName=EXIT:66
+ProtocolVersion=EXIT:66
+OSVersion=26.5

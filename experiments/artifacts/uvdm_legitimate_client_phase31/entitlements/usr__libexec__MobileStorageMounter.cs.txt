@@ -1,0 +1,21 @@
+Executable=/usr/libexec/MobileStorageMounter
+Identifier=com.apple.MobileStorageMounter
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=2519 flags=0x0(none) hashes=68+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=5684a3a2b24f28c9c5452ce673fc6fb74a28141d
+CandidateCDHashFull sha256=5684a3a2b24f28c9c5452ce673fc6fb74a28141d6a12b0877683965ab1e2fa19
+Hash choices=sha256
+CMSDigest=5684a3a2b24f28c9c5452ce673fc6fb74a28141d6a12b0877683965ab1e2fa19
+CMSDigestType=2
+CDHash=5684a3a2b24f28c9c5452ce673fc6fb74a28141d
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 4:13:52 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=80

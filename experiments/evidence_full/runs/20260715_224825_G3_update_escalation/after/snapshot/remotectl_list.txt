@@ -1,0 +1,2 @@
+<UUID_REDACTED> ncm-1            AudioAccessory5,1 B520AP   26.5 (23L471/-) -
+<UUID_REDACTED> coredevice-10    AudioAccessory5,1 B520AP   26.5 (23L471/-) -

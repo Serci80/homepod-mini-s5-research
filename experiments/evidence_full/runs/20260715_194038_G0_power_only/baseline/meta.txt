@@ -1,0 +1,4 @@
+ts_local=2026-07-15 19:40:51 +0200
+ts_utc=2026-07-15T17:40:51Z
+note=G0 restart wired baseline Mac-USB
+host=MacBook Air von <USER>

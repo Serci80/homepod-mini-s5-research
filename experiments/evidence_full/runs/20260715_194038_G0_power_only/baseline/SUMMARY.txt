@@ -1,0 +1,92 @@
+ts=2026-07-15T17:41:38Z
+=== USB keys ===
+15:  |   "kUSBProductString" = "HomePod"
+20:  |   "Device Speed" = 2
+22:  |   "idProduct" = 4784
+30:  |   "UsbPowerSinkAllocation" = 500
+34:  |   "bcdUSB" = 528
+43:  |     "idProductArray" = (4752,4768,4784)
+44:  |     "idProductMask" = 65520
+58:  | |   "bInterfaceProtocol" = 2
+60:  | |   "idProduct" = 4784
+64:  | |   "bInterfaceClass" = 255
+65:  | |   "bInterfaceSubClass" = 254
+70:  | |   "bInterfaceNumber" = 0
+92:  | |   "bInterfaceProtocol" = 0
+94:  | |   "idProduct" = 4784
+98:  | |   "bInterfaceClass" = 2
+99:  | |   "bInterfaceSubClass" = 13
+104:  | |   "bInterfaceNumber" = 1
+120:  |       "bInterfaceClass" = 2
+123:  |       "bInterfaceSubClass" = 13
+125:  |       "bInterfaceProtocol" = "*"
+132:  | |   "bInterfaceProtocol" = 1
+134:  | |   "idProduct" = 4784
+139:  | |   "bInterfaceClass" = 10
+140:  | |   "bInterfaceSubClass" = 0
+145:  | |   "bInterfaceNumber" = 2
+175:  |   |   "bInterfaceProtocol" = 1
+176:  |   |   "idProduct" = 4784
+194:  |   |   "bInterfaceSubClass" = 0
+198:  |   |   "bInterfaceClass" = 10
+249:  | |   "bInterfaceProtocol" = 0
+251:  | |   "idProduct" = 4784
+255:  | |   "bInterfaceClass" = 2
+256:  | |   "bInterfaceSubClass" = 13
+261:  | |   "bInterfaceNumber" = 3
+277:  |       "bInterfaceClass" = 2
+280:  |       "bInterfaceSubClass" = 13
+282:  |       "bInterfaceProtocol" = "*"
+289:    |   "bInterfaceProtocol" = 1
+291:    |   "idProduct" = 4784
+296:    |   "bInterfaceClass" = 10
+297:    |   "bInterfaceSubClass" = 0
+302:    |   "bInterfaceNumber" = 4
+334:      |   "bInterfaceProtocol" = 1
+335:      |   "idProduct" = 4784
+353:      |   "bInterfaceSubClass" = 0
+357:      |   "bInterfaceClass" = 10
+=== Sink ===
+  |   "UsbPowerSinkAllocation" = 500
+=== HostAttached ===
+  "BuildVersion" => "23L471"
+  "FirmwareVersion" => "iBoot-13822.120.5"
+  "HostAttached" => true
+  "ProductType" => "AudioAccessory5,1"
+  "TrustedHostAttached" => true
+=== Battery ===
+{
+  "BatteryCurrentCapacity" => 100
+  "BatteryIsCharging" => false
+  "ExternalChargeCapable" => true
+  "ExternalConnected" => true
+  "GasGaugeCapability" => false
+  "HasBattery" => false
+}
+=== AirPlay browse ===
+19:41:14.648  Add        3  11 local.               _airplay._tcp.       <DEVICE_NAME>
+19:41:14.648  Add        3  20 local.               _airplay._tcp.       MacBook Air von <USER>
+19:41:14.648  Add        3   1 local.               _airplay._tcp.       MacBook Air von <USER>
+19:41:14.648  Add        3  11 local.               _airplay._tcp.       MacBook Air von <USER>
+19:41:14.648  Add        3  21 local.               _airplay._tcp.       MacBook Air von <USER>
+19:41:14.648  Add        2  11 local.               _airplay._tcp.       Samuel
+=== AirPlay resolve WZ2 ===
+=== HAP ===
+19:41:24.676  Add        3  20 local.               _hap._tcp.           HomePodSensor 138543
+19:41:24.676  Add        3  21 local.               _hap._tcp.           HomePodSensor 138543
+19:41:24.676  Add        2  11 local.               _hap._tcp.           HomePodSensor 138543
+=== Companion ===
+19:41:29.687  Add        3  11 local.               _companion-link._tcp. <DEVICE_NAME>
+19:41:29.687  Add        3  20 local.               _companion-link._tcp. MacBook Air von <USER>
+19:41:29.687  Add        3   1 local.               _companion-link._tcp. MacBook Air von <USER>
+19:41:29.687  Add        3  21 local.               _companion-link._tcp. MacBook Air von <USER>
+19:41:29.687  Add        3  20 local.               _companion-link._tcp. <DEVICE_NAME>
+19:41:29.687  Add        3  21 local.               _companion-link._tcp. <DEVICE_NAME>
+19:41:29.687  Add        3  11 local.               _companion-link._tcp. <DEVICE_NAME>
+19:41:29.687  Add        3  11 local.               _companion-link._tcp. MacBook Air von <USER>
+19:41:29.687  Add        2  11 local.               _companion-link._tcp. Samuel
+=== Device ===
+Name             Hostname                        Identifier                             State                Model                           
+--------------   -----------------------------   ------------------------------------   ------------------   --------------------------------
+Focus-RS         Focus-RS.coredevice.local       <UUID_REDACTED>   unavailable          iPhone 16 Pro (iPhone17,1)      
+<DEVICE_NAME>   <DEVICE_NAME>-2.coredevice.local   <UUID_REDACTED>   connected (no DDI)   HomePod mini (AudioAccessory5,1)

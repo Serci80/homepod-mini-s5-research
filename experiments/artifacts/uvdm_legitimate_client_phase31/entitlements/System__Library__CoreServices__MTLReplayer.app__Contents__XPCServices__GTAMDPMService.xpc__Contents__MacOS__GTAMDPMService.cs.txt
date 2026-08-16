@@ -1,0 +1,21 @@
+Executable=/System/Library/CoreServices/MTLReplayer.app/Contents/XPCServices/GTAMDPMService.xpc/Contents/MacOS/GTAMDPMService
+Identifier=com.apple.gputools.GTAMDPMService
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=762 flags=0x0(none) hashes=13+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=402d74a1a32e9f8bdba8702701a2da29567e2e0a
+CandidateCDHashFull sha256=402d74a1a32e9f8bdba8702701a2da29567e2e0a05dc66a24003b3f11842df3f
+Hash choices=sha256
+CMSDigest=402d74a1a32e9f8bdba8702701a2da29567e2e0a05dc66a24003b3f11842df3f
+CMSDigestType=2
+CDHash=402d74a1a32e9f8bdba8702701a2da29567e2e0a
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 6:36:34 AM
+Info.plist entries=22
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=84

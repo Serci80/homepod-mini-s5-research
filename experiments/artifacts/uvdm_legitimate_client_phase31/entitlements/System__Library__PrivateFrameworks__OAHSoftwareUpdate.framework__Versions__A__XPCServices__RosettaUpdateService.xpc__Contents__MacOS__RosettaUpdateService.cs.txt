@@ -1,0 +1,21 @@
+Executable=/System/Library/PrivateFrameworks/OAHSoftwareUpdate.framework/Versions/A/XPCServices/RosettaUpdateService.xpc/Contents/MacOS/RosettaUpdateService
+Identifier=com.apple.RosettaUpdateService
+Format=bundle with Mach-O thin (arm64e)
+CodeDirectory v=20400 size=919 flags=0x0(none) hashes=18+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=ce9b127dfd95e1e7c73695b10e3ff8c9ab507b20
+CandidateCDHashFull sha256=ce9b127dfd95e1e7c73695b10e3ff8c9ab507b20d60ff4359cb2ccf1cd65b63d
+Hash choices=sha256
+CMSDigest=ce9b127dfd95e1e7c73695b10e3ff8c9ab507b20d60ff4359cb2ccf1cd65b63d
+CMSDigestType=2
+CDHash=ce9b127dfd95e1e7c73695b10e3ff8c9ab507b20
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:31:29 AM
+Info.plist entries=22
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=80

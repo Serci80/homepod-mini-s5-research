@@ -1,0 +1,48 @@
+51889:AppleHPMIECS
+51898:hpmDisableAppleUVDMSOP
+51900:hpmDisableAppleUVDMSOPp
+52226:IOPortTransportProtocolAppleUVDM
+52228:handleAppleUVDMEnumUpdated
+52643:AppleHPMARMSPMI::writeIECSReg - 0x%X exceeding max length of 64
+52644:AppleHPMARMSPMI::readIECSReg - 0x%X exceeding max length of 64
+53264:%lldus !!!!! AppleUSBCController<%p>::hpmIECSCommand - had to retry as status = 0x%X (remaing retries: %u)
+53265:!!!!! AppleUSBCController<%p>::hpmIECSCommand - had to retry as status = 0x%X (remaing retries: %u)
+75508:AppleUVDMUserClient
+75509:site.AppleUVDMUserClient
+75511:%s::%s - Provider not an AppleUVDMEndpoint
+75517:com.apple.private.AppleUVDMUserClient.access
+75545:AppleUVDMEndpointInterface
+75546:site.AppleUVDMEndpointInterface
+75577:AppleUVDMEndpoint
+75578:site.AppleUVDMEndpoint
+75583:%s::%s - [%s] Provider not IOPortTransportProtocolAppleUVDM
+75589:AppleUVDMUserClient
+75594:AppleUVDM.kext/PlugIns/AppleUVDMLib.plugin
+75605:Protocol ID
+75607:EP Unused
+75609:Charger FW Update Protocol
+75611:IECS Protocol
+75612:Diagnostic Tester
+75624:AppleUVDMAceInterface
+75625:site.AppleUVDMAceInterface
+75629:%s::%s - No AppleUVDM version
+75661:IOPortTransportProtocolAppleUVDM
+75662:site.IOPortTransportProtocolAppleUVDM
+75676:AppleUVDM
+75725:AppleUVDMPDControllerInterface
+75726:site.AppleUVDMPDControllerInterface
+182369:<string>AppleUVDM</string>
+182374:<string>com.apple.driver.AppleUVDM</string>
+182378:<string>AppleUVDM</string>
+182444:<string>/System/Library/Extensions/AppleUVDM.kext</string>
+182448:<string>AppleUVDM</string>
+182462:<string>AppleUVDMDriver</string>
+182467:<string>com.apple.driver.AppleUVDMDriver</string>
+182471:<string>AppleUVDMDriver</string>
+182502:<key>AppleUVDMDriver</key>
+182505:<string>com.apple.driver.AppleUVDMDriver</string>
+182507:<string>IOPortTransportProtocolAppleUVDM</string>
+182509:<string>com.apple.driver.AppleUVDMDriver</string>
+182522:<key>com.apple.driver.AppleUVDM</key>
+182554:<string>/System/Library/Extensions/AppleUVDMDriver.kext</string>
+182558:<string>AppleUVDMDriver</string>

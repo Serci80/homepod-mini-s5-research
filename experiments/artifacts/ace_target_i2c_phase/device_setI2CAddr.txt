@@ -1,0 +1,90 @@
+
+AppleHPMDevice::setI2CAddress(unsigned int):
+0xfffffe0009e03bb4:  7f 23 03 d5   pacibsp
+0xfffffe0009e03bb8:  f6 57 bd a9   stp	x22, x21, [sp, #-0x30]!
+0xfffffe0009e03bbc:  f4 4f 01 a9   stp	x20, x19, [sp, #0x10]
+0xfffffe0009e03bc0:  fd 7b 02 a9   stp	fp, lr, [sp, #0x20]
+0xfffffe0009e03bc4:  fd 83 00 91   add	fp, sp, #0x20
+0xfffffe0009e03bc8:  f4 03 00 aa   mov	x20, x0
+0xfffffe0009e03bcc:  95 57 80 52   mov	w21, #0x2bc
+0xfffffe0009e03bd0:  15 00 bc 72   movk	w21, #0xe000, lsl #0x10
+0xfffffe0009e03bd4:  01 88 00 b9   str	w1, [x0, #0x88]
+0xfffffe0009e03bd8:  e0 03 01 2a   mov	w0, w1
+0xfffffe0009e03bdc:  01 04 80 52   mov	w1, #0x20
+0xfffffe0009e03be0:  fd b5 c7 97   bl	OSNumber::withNumber(unsigned long long, unsigned int)
+0xfffffe0009e03be4:  60 04 00 b4   cbz	x0, loc_fffffe0009e03c70 ; ⤵ 0x8c
+0xfffffe0009e03be8:  f3 03 00 aa   mov	x19, x0
+0xfffffe0009e03bec:  90 02 40 f9   ldr	x16, [x20]
+0xfffffe0009e03bf0:  f1 03 14 aa   mov	x17, x20
+0xfffffe0009e03bf4:  31 b4 f9 f2   movk	x17, #0xcda1, lsl #0x30
+0xfffffe0009e03bf8:  30 1a c1 da   autda	x16, x17
+0xfffffe0009e03bfc:  11 51 80 d2   mov	x17, #0x288
+0xfffffe0009e03c00:  10 02 11 8b   add	x16, x16, x17
+0xfffffe0009e03c04:  08 02 40 f9   ldr	x8, [x16]
+0xfffffe0009e03c08:  e9 03 10 aa   mov	x9, x16
+0xfffffe0009e03c0c:  a1 b5 fe d0   adrp	x1, 0xfffffe00074b9000
+0xfffffe0009e03c10:  21 08 28 91   add	x1, x1, #0xa02 ; "Address"
+0xfffffe0009e03c14:  e0 03 14 aa   mov	x0, x20
+0xfffffe0009e03c18:  e2 03 13 aa   mov	x2, x19
+0xfffffe0009e03c1c:  f1 03 09 aa   mov	x17, x9
+0xfffffe0009e03c20:  71 ea ff f2   movk	x17, #0xff53, lsl #0x30
+0xfffffe0009e03c24:  11 09 3f d7   blraa	x8, x17
+0xfffffe0009e03c28:  f1 03 13 aa   mov	x17, x19
+0xfffffe0009e03c2c:  1f 00 00 71   cmp	w0, #0
+0xfffffe0009e03c30:  f4 13 95 1a   csel	w20, wzr, w21, ne
+0xfffffe0009e03c34:  70 02 40 f9   ldr	x16, [x19]
+0xfffffe0009e03c38:  31 b4 f9 f2   movk	x17, #0xcda1, lsl #0x30
+0xfffffe0009e03c3c:  30 1a c1 da   autda	x16, x17
+0xfffffe0009e03c40:  f1 03 10 aa   mov	x17, x16
+0xfffffe0009e03c44:  f1 47 c1 da   xpacd	x17
+0xfffffe0009e03c48:  1f 02 11 eb   cmp	x16, x17
+0xfffffe0009e03c4c:  40 00 00 54   b.eq	loc_fffffe0009e03c54 ; ⤵ 0x8
+0xfffffe0009e03c50:  40 8e 38 d4   brk	#0xc472
+0xfffffe0009e03c54:  ; loc_fffffe0009e03c54
+0xfffffe0009e03c54:  08 a2 00 91   add	x8, x16, #0x28
+0xfffffe0009e03c58:  09 16 40 f9   ldr	x9, [x16, #0x28]
+0xfffffe0009e03c5c:  e0 03 13 aa   mov	x0, x19
+0xfffffe0009e03c60:  f1 03 08 aa   mov	x17, x8
+0xfffffe0009e03c64:  f1 50 e7 f2   movk	x17, #0x3a87, lsl #0x30
+0xfffffe0009e03c68:  31 09 3f d7   blraa	x9, x17
+0xfffffe0009e03c6c:  02 00 00 14   b	loc_fffffe0009e03c74 ; ⤵ 0x8
+0xfffffe0009e03c70:  ; loc_fffffe0009e03c70
+0xfffffe0009e03c70:  b4 02 00 32   orr	w20, w21, #0x1
+0xfffffe0009e03c74:  ; loc_fffffe0009e03c74
+0xfffffe0009e03c74:  e0 03 14 aa   mov	x0, x20
+0xfffffe0009e03c78:  fd 7b 42 a9   ldp	fp, lr, [sp, #0x20]
+0xfffffe0009e03c7c:  f4 4f 41 a9   ldp	x20, x19, [sp, #0x10]
+0xfffffe0009e03c80:  f6 57 c3 a8   ldp	x22, x21, [sp], #0x30
+0xfffffe0009e03c84:  ff 0f 5f d6   retab
+
+AppleHPMDevice::getI2CAddress():
+0xfffffe0009e03c88:  5f 24 03 d5   bti	c
+0xfffffe0009e03c8c:  00 88 40 b9   ldr	w0, [x0, #0x88]
+0xfffffe0009e03c90:  c0 03 5f d6   ret
+
+AppleHPMDevice::setRID(unsigned char):
+0xfffffe0009e03c94:  7f 23 03 d5   pacibsp
+0xfffffe0009e03c98:  f6 57 bd a9   stp	x22, x21, [sp, #-0x30]!
+0xfffffe0009e03c9c:  f4 4f 01 a9   stp	x20, x19, [sp, #0x10]
+0xfffffe0009e03ca0:  fd 7b 02 a9   stp	fp, lr, [sp, #0x20]
+0xfffffe0009e03ca4:  fd 83 00 91   add	fp, sp, #0x20
+0xfffffe0009e03ca8:  f4 03 00 aa   mov	x20, x0
+0xfffffe0009e03cac:  95 57 80 52   mov	w21, #0x2bc
+0xfffffe0009e03cb0:  15 00 bc 72   movk	w21, #0xe000, lsl #0x10
+0xfffffe0009e03cb4:  01 30 02 39   strb	w1, [x0, #0x8c]
+0xfffffe0009e03cb8:  e0 03 01 2a   mov	w0, w1
+0xfffffe0009e03cbc:  01 04 80 52   mov	w1, #0x20
+0xfffffe0009e03cc0:  c5 b5 c7 97   bl	OSNumber::withNumber(unsigned long long, unsigned int)
+0xfffffe0009e03cc4:  60 04 00 b4   cbz	x0, loc_fffffe0009e03d50 ; ⤵ 0x8c
+0xfffffe0009e03cc8:  f3 03 00 aa   mov	x19, x0
+0xfffffe0009e03ccc:  90 02 40 f9   ldr	x16, [x20]
+0xfffffe0009e03cd0:  f1 03 14 aa   mov	x17, x20
+0xfffffe0009e03cd4:  31 b4 f9 f2   movk	x17, #0xcda1, lsl #0x30
+0xfffffe0009e03cd8:  30 1a c1 da   autda	x16, x17
+0xfffffe0009e03cdc:  11 51 80 d2   mov	x17, #0x288
+0xfffffe0009e03ce0:  10 02 11 8b   add	x16, x16, x17
+0xfffffe0009e03ce4:  08 02 40 f9   ldr	x8, [x16]
+0xfffffe0009e03ce8:  e9 03 10 aa   mov	x9, x16
+0xfffffe0009e03cec:  a1 b5 fe d0   adrp	x1, 0xfffffe00074b9000
+0xfffffe0009e03cf0:  21 28 28 91   add	x1, x1, #0xa0a ; "RID"
+

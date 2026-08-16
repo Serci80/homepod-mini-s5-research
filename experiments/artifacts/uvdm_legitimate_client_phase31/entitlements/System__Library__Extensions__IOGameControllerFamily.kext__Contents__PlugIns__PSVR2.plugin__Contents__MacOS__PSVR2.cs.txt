@@ -1,0 +1,21 @@
+Executable=/System/Library/Extensions/IOGameControllerFamily.kext/Contents/PlugIns/PSVR2.plugin/Contents/MacOS/PSVR2
+Identifier=com.apple.GameController.PSVR2PlugIn
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=1053 flags=0x0(none) hashes=26+3 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=ae750c6ad08e646fbff568fd131d25e3d4556287
+CandidateCDHashFull sha256=ae750c6ad08e646fbff568fd131d25e3d45562871d049f9d22dea3f1ab760b76
+Hash choices=sha256
+CMSDigest=ae750c6ad08e646fbff568fd131d25e3d45562871d049f9d22dea3f1ab760b76
+CMSDigestType=2
+CDHash=ae750c6ad08e646fbff568fd131d25e3d4556287
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=19 Nov 2025 at 6:04:57 AM
+Info.plist entries=23
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=84

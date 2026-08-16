@@ -1,0 +1,74 @@
+100098:%s::%s(): [%s@%s: %s%s%s] Handling metadata changes... (shouldReregisterService: %s, m_handleMetadataChangesRecursionCount: %u)
+100298:%s::%s(): [%s@%s: %s%s%s] Handling metadata changes... (shouldReregisterService: %s)
+100383:%s::%s(): [%s@%s: %s%s%s] Handling metadata changes... (shouldReregisterService: %s)
+102281:registerService
+104105:%s: createDevice failed
+113474:soft-disconnect-interval
+113508:%s@%s: %s::%s: IOUSBDeviceController::joinPowerPlane
+113631:GoOffAndOnBus
+113632:%s@%s: %s::%s: received kIOUSBDeviceCommandGoOffAndOnBus from "%s"
+113633:ForceOffBusEnable
+113635:ForceOffBusDisable
+113637:%s@%s: %s::%s: ignoring kIOUSBDeviceCommandForceOffBusDisable from "%s" as we are already off bus
+113764:%s@%s: %s::%s: IOUSBDeviceController::joinPowerPlane
+113766:%s@%s: %s::%s: IOUSBDeviceController::hardwareException: Type: 0x%08x %s
+113793:%s@%s: %s::%s: received kIOUSBDeviceCommandGoOffAndOnBus from "%s"
+113796:%s@%s: %s::%s: ignoring kIOUSBDeviceCommandForceOffBusDisable from "%s" as we are already off bus
+113869:AppleSynopsysOTGDevice
+113870:site.AppleSynopsysOTGDevice
+113878:AppleSynopsysOTGDevice.cpp
+113889:AppleSynopsysOTGDevice-debug
+113903:%s@%s: %s::%s: AppleSynopsysOTGDevice::start : failed to start provider 
+113908:AppleSynopsysOTGDevice::start : registers at %p, %p physical
+113928:%s@%s: %s::%s: going on bus
+113976:%s@%s: %s::%s: Not on bus 
+114016:handleUSBConnectionDone
+114093:%s@%s: %s::%s: AppleSynopsysOTGDevice::start : failed to start provider 
+114115:%s@%s: %s::%s: going on bus
+114156:%s@%s: %s::%s: Not on bus 
+114461:registerService
+114693:registerService_block_invoke
+114699:registerService_block_invoke_2
+114703:registerService_block_invoke_3
+114741:%s@%s: %s::%s: unable to enumerate a device during shutdown or termination
+114753:createDevice
+114766:enumerateDeviceComplete_block_invoke
+114767:%s@%s: %s::%s: enumerated stale device
+114768:%s@%s: %s::%s: enumerated 0x%04x/%04x/%04x (%s / %u) at %s
+115060:%s@%s: %s::%s: waiting for previous setConfiguration
+115061:setConfigurationGated
+115174:createDevice_block_invoke
+115631:%s@%s: %s::%s: unable to enumerate a device during shutdown or termination
+115651:%s@%s: %s::%s: enumerated stale device
+115652:%s@%s: %s::%s: enumerated 0x%04x/%04x/%04x (%s / %u) at %s
+115858:%s@%s: %s::%s: waiting for previous setConfiguration
+13907:%s: not registry member at registerService()
+141029:UAppleSynopsysOTGDevice
+188795:<string>AppleSynopsysOTGDevice</string>
+188797:<string>com.apple.driver.AppleSynopsysOTGDevice</string>
+188801:<string>AppleSynopsysOTGDevice</string>
+188834:<key>AppleSynopsysOTGDevice</key>
+188837:<string>com.apple.driver.AppleSynopsysOTGDevice</string>
+188843:<string>com.apple.driver.AppleSynopsysOTGDevice</string>
+188888:<string>/System/Library/Extensions/IOUSBDeviceFamily.kext/PlugIns/AppleSynopsysOTGDevice.kext</string>
+188892:<string>AppleSynopsysOTGDevice</string>
+27986:startDevice
+51038:enumerate
+58316:_controller->startDevice failed
+59868:virtual void AppleMobileApNonce::registerService(IOOptionBits)
+72423:void AppleSmartIODMA::_setConfiguration(AppleSmartIODMAConfig *)
+74977:AppleSynopsysOTGDevice
+75113:%s@%s: %s::%s: device has failed to enumerate, port status is 0x%08x
+75165:%s@%s: %s::%s: device has failed to enumerate, port status is 0x%08x
+75312:enumerateDeviceComplete
+95749:registerService
+95750:registerServiceGated
+96678:enumerateElements
+96686:enumerateBasicAudioElements
+96688:enumerateAudioChannelLayoutElements
+96690:enumerateBasicColorElements
+96693:enumerateBasicTimingElements
+96695:enumerateColorElements
+96700:enumerateDolbyVisionColorElements
+98094:registerService
+99978:%s::%s(): [%s%s%s] Handling metadata changes... (shouldReregisterService: %s)

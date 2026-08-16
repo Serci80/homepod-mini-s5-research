@@ -1,0 +1,3 @@
+  "HostAttached" => true
+  "ProductType" => "AudioAccessory5,1"
+  "TrustedHostAttached" => true

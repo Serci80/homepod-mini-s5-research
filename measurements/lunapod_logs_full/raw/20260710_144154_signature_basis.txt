@@ -1,0 +1,13 @@
+Signatures derived locally:
+- remote_service_create_connected_socket(service) -> int fd|-1
+  (remotectl netcat wrapper @0x1000067b4; cmn w0,#1 for -1)
+- xpc_remote_connection_create_with_connected_fd(fd, queue, version_flags, mode_flags)
+  (remoted call site: failsafe_version_flags, mode_flags=0)
+- xpc_remote_connection_create_with_remote_service(service, queue, flags)
+  (remotectl echo: flags=0)
+- xpc_remote_connection_set_event_handler(conn, void(^)(xpc_object_t))
+  (remotectl echo handlers use xpc_get_type / XPC_TYPE_ERROR)
+- remote_device_copy_service(device, const char *name) -> service|NULL, errno=3 on not found
+  (RSD log string "service not found"; sets errno to 3)
+- remote_device_type_parse("ncm-device") == 8 (runtime probe)
+- CONNECTED state == 2 (remotectl cmp w0,#2; state_get_description)

@@ -1,0 +1,21 @@
+Executable=/usr/libexec/peakpowermanagerd
+Identifier=com.apple.peakpowermanagerd
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=1556 flags=0x0(none) hashes=38+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=129d684919cb62c3f898030139d7562289493f63
+CandidateCDHashFull sha256=129d684919cb62c3f898030139d7562289493f63be52e1053ea482531a70e043
+Hash choices=sha256
+CMSDigest=129d684919cb62c3f898030139d7562289493f63be52e1053ea482531a70e043
+CMSDigestType=2
+CDHash=129d684919cb62c3f898030139d7562289493f63
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 4:09:12 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=76

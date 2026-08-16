@@ -1,0 +1,12 @@
+==== /System/Library/PrivateFrameworks/AMPDevices.framework/Versions/A/Support/AMPDevicesAgent ====
+::AMRestorableDeviceUnregisterForNotifications( mAMRestorableClientID )
+AMDeviceEnterRecovery failed (0x%08X)
+AMRestorableDeviceCopyRestoreModeDevice
+AMRestorableDeviceEnableExtraDFUDevices(deviceInfoDictionaryArray)
+AMRestorableDeviceSetLogFileURL(mRestorableDeviceRef, logFileCFURL, ((CFStringRef) __builtin___CFStringMakeConstantString ("" "HostLogType" "")))
+deviceEvent == kAMRestorableDeviceEventDiscovered || deviceEvent == kAMRestorableDeviceEventDisappeared
+handler.mAMRestorableClientID != kMobileDeviceAMRestorableInvalidClientID
+mAMRestorableClientID != kMobileDeviceAMRestorableInvalidClientID
+restorableDeviceState != kAMRestorableDeviceStateUnknown
+==== /Applications/Apple Configurator.app/Contents/MacOS/Apple Configurator ====
+enterRecovery:

@@ -1,0 +1,21 @@
+Executable=/usr/libexec/create_automation_image_overlay
+Identifier=com.apple.create-automation-image-overlay
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=610 flags=0x0(none) hashes=13+2 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=c0e7a74d0df1654ea236b374bdfbcf61ad210dc7
+CandidateCDHashFull sha256=c0e7a74d0df1654ea236b374bdfbcf61ad210dc7dec5a444510e3e723df51e45
+Hash choices=sha256
+CMSDigest=c0e7a74d0df1654ea236b374bdfbcf61ad210dc7dec5a444510e3e723df51e45
+CMSDigestType=2
+CDHash=c0e7a74d0df1654ea236b374bdfbcf61ad210dc7
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 4:11:46 AM
+Info.plist entries=19
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=92

@@ -1,0 +1,21 @@
+Executable=/System/Library/Frameworks/Automator.framework/Versions/A/XPCServices/com.apple.automator.actionLoader.x86_64.xpc/Contents/MacOS/com.apple.automator.actionLoader.x86_64
+Identifier=com.apple.automator.actionLoader.x86_64
+Format=bundle with Mach-O thin (x86_64)
+CodeDirectory v=20400 size=1440 flags=0x0(none) hashes=34+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=0234404ec986859101f4b7a847df34da0dd6a421
+CandidateCDHashFull sha256=0234404ec986859101f4b7a847df34da0dd6a421f5eb7c82181cd8c1951a5bc1
+Hash choices=sha256
+CMSDigest=0234404ec986859101f4b7a847df34da0dd6a421f5eb7c82181cd8c1951a5bc1
+CMSDigestType=2
+CDHash=0234404ec986859101f4b7a847df34da0dd6a421
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:28:04 AM
+Info.plist entries=27
+TeamIdentifier=not set
+Sealed Resources version=2 rules=3 files=0
+Internal requirements count=1 size=88

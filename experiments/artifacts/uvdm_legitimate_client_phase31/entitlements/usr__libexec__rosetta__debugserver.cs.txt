@@ -1,0 +1,22 @@
+Executable=/usr/libexec/rosetta/debugserver
+Identifier=com.apple.debugserver
+Format=Mach-O thin (arm64e)
+CodeDirectory v=20500 size=3510 flags=0x12300(hard,kill,library-validation,runtime) hashes=99+7 location=embedded
+Platform identifier=13
+Hash type=sha256 size=32
+CandidateCDHash sha256=77e8328ea9755a7af93e9a5b8d19236569d7b530
+CandidateCDHashFull sha256=77e8328ea9755a7af93e9a5b8d19236569d7b53057cbb24e4884f5f93c5817cc
+Hash choices=sha256
+CMSDigest=77e8328ea9755a7af93e9a5b8d19236569d7b53057cbb24e4884f5f93c5817cc
+CMSDigestType=2
+CDHash=77e8328ea9755a7af93e9a5b8d19236569d7b530
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:32:58 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Runtime Version=26.2.0
+Sealed Resources=none
+Internal requirements count=1 size=72

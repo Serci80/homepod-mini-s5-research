@@ -1,0 +1,21 @@
+Executable=/System/Library/PrivateFrameworks/SonicKit.framework/Versions/A/PlugIns/SonicDiagnostics.appex/Contents/MacOS/SonicDiagnostics
+Identifier=com.apple.SonicKit.diagnostics
+Format=app bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=791 flags=0x0(none) hashes=14+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=49f676e69fe5779176d34b18db803f1dccdab8e5
+CandidateCDHashFull sha256=49f676e69fe5779176d34b18db803f1dccdab8e5115bbdfc81c0ed3b6e9841d9
+Hash choices=sha256
+CMSDigest=49f676e69fe5779176d34b18db803f1dccdab8e5115bbdfc81c0ed3b6e9841d9
+CMSDigestType=2
+CDHash=49f676e69fe5779176d34b18db803f1dccdab8e5
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 6:15:39 AM
+Info.plist entries=22
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=80

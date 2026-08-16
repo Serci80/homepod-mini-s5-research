@@ -1,0 +1,21 @@
+Executable=/usr/sbin/sntpd
+Identifier=com.apple.sntpd
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=456 flags=0x0(none) hashes=9+2 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=af31722b90ca14781a6b1ab0446fedd0829727d2
+CandidateCDHashFull sha256=af31722b90ca14781a6b1ab0446fedd0829727d2bda0752a3160898b2b1257e8
+Hash choices=sha256
+CMSDigest=af31722b90ca14781a6b1ab0446fedd0829727d2bda0752a3160898b2b1257e8
+CMSDigestType=2
+CDHash=af31722b90ca14781a6b1ab0446fedd0829727d2
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 2:39:59 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=64

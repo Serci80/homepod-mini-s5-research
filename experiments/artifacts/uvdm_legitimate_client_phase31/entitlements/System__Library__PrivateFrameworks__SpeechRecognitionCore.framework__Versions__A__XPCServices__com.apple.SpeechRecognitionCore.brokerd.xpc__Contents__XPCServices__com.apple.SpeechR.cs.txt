@@ -1,0 +1,21 @@
+Executable=/System/Library/PrivateFrameworks/SpeechRecognitionCore.framework/Versions/A/XPCServices/com.apple.SpeechRecognitionCore.brokerd.xpc/Contents/XPCServices/com.apple.SpeechRecognitionCore.speechrecognitiond.xpc/Contents/MacOS/com.apple.SpeechRecognitionCore.speechrecognitiond
+Identifier=com.apple.SpeechRecognitionCore.speechrecognitiond
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=74283 flags=0x0(none) hashes=2310+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=d975dc58d4ab0b423c45eca0e829f5e5f148a2e0
+CandidateCDHashFull sha256=d975dc58d4ab0b423c45eca0e829f5e5f148a2e063989da658e7f97da504e236
+Hash choices=sha256
+CMSDigest=d975dc58d4ab0b423c45eca0e829f5e5f148a2e063989da658e7f97da504e236
+CMSDigestType=2
+CDHash=d975dc58d4ab0b423c45eca0e829f5e5f148a2e0
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 8:17:28 AM
+Info.plist entries=24
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=100

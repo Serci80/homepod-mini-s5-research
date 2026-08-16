@@ -1,0 +1,3 @@
+count 1
+PID=0x12B0 bus=1 addr=1
+  desc 1201100200000040ac05b012010501020301 idProduct 0x12b0

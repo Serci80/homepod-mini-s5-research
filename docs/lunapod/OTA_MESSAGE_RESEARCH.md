@@ -119,7 +119,7 @@ https://updates.cdn-apple.com/.../patches/.../com_apple_MobileAsset_SoftwareUpda
 | Check | 2026-07-12 ~15:32 |
 |-------|-------------------|
 | CoreDevice | **`unavailable`** — Live-Lockdown-OTA-Baseline **blockiert** |
-| WLAN Mini | zuletzt `<PRIVATE_IP>` / AirPlay „Wohnzimmer (2)“ |
+| WLAN Mini | zuletzt `<PRIVATE_IP>` / AirPlay „<DEVICE_NAME>“ |
 | software_update Archiv (2026-07-10) | `{}` |
 
 **Nächster Operator-Schritt:** USB anschließen → Phase 0 ausführen.
@@ -152,7 +152,7 @@ https://updates.cdn-apple.com/.../patches/.../com_apple_MobileAsset_SoftwareUpda
 OUT=exports/ota_announce_baseline_$(date +%Y%m%d_%H%M%S)
 mkdir -p "$OUT"
 # GetValue domains + global version keys → $OUT
-# dns-sd -L "Wohnzimmer (2)" _airplay._tcp local. → $OUT/airplay_txt.txt
+# dns-sd -L "<DEVICE_NAME>" _airplay._tcp local. → $OUT/airplay_txt.txt
 # notification observe 60s → $OUT/notif.txt
 ```
 
@@ -167,7 +167,7 @@ mkdir -p "$OUT"
 
 | Feld | Vorher (~14:56) | TEST-001 (~15:58) |
 |------|-----------------|-------------------|
-| AirPlay-Host | `Wohnzimmer-F434F0779F9A.local` | **`Wohnzimmer-2.local`** (beide → `<PRIVATE_IP>`) |
+| AirPlay-Host | `<DEVICE_NAME>-F434F0779F9A.local` | **`<DEVICE_NAME>-2.local`** (beide → `<PRIVATE_IP>`) |
 | `btaddr` | `62:37:92:…` | rotiert (`57:13:0B:…`) — kein Firmware-Signal |
 | `gid` | UUID-Paar A | UUID-Paar B — rotiert |
 | Companion `rpHN`/`rpHA`/`rpBA`/… | Set A | Set B — ephemer |

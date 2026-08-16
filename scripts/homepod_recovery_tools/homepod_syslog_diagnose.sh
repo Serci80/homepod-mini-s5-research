@@ -5,7 +5,7 @@ set -euo pipefail
 cd "$(dirname "$0")/.."
 source tools/env_mobile.sh
 export PYTHONWARNINGS=ignore
-UDID="${UDID:<REDACTED_DEVICE_ID>}"
+UDID="${UDID:-}"  # required: export UDID=<YOUR_UDID>
 OUT="evidence/runs/$(date +%Y%m%d_%H%M%S)_syslog_diagnose"
 mkdir -p "$OUT"
 

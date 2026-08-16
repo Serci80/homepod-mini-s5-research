@@ -1,0 +1,80 @@
+NSt3__110__function6__funcIZN15CRawIPodHandler46PromptRecoveryModeUpdateOrRestoreDelayedActionEjE3$_0NS_9allocatorIS3_EEFvR13AskUserParamsEEE
+NSt3__110__function6__funcIZZN15CRawIPodHandler46PromptRecoveryModeUpdateOrRestoreDelayedActionEjENK3$_0clER13AskUserParamsEUlNS_10shared_ptrI8JRDialogEEsE_NS_9allocatorIS9_EEFvS8_sEEE
+ZZN15CRawIPodHandler46PromptRecoveryModeUpdateOrRestoreDelayedActionEjENK3$_0clER13AskUserParamsEUlNSt3__110shared_ptrI8JRDialogEEsE_
+ZN15CRawIPodHandler46PromptRecoveryModeUpdateOrRestoreDelayedActionEjE3$_0
+NSt3__110__function6__funcIZN15CRawIPodHandler46PromptRecoveryModeUpdateOrRestoreDelayedActionEjE3$_1NS_9allocatorIS3_EEFNS_10shared_ptrI12ProgressInfoEEvEEE
+ZN15CRawIPodHandler46PromptRecoveryModeUpdateOrRestoreDelayedActionEjE3$_1
+NSt3__110__function6__funcIZN15CRawIPodHandler46PromptRecoveryModeUpdateOrRestoreDelayedActionEjE3$_2NS_9allocatorIS3_EEFNS_10shared_ptrI12ProgressInfoEEvEEE
+ZN15CRawIPodHandler46PromptRecoveryModeUpdateOrRestoreDelayedActionEjE3$_2
+!hasRoot_
+inEventDataSrcSize > 0
+nullptr != inEventDataSrc
+inEventDataDestSize >= inEventDataSrcSize
+kRestoringWaitingForSecondDFUToRecoveryModeRestore
+kRestoringWaitingForRecoveryModeAppearance
+kRestoringWaitingForRecoveryToSecondRecoveryModeRestore
+kRestoringWaitingForSecondRecoveryModeAppearance
+kRestoringWaitingForSecondRecoveryToRestoreModeRestore
+kRestoringWaitingForPostRebootDFUOrRecoveryModeAppearance
+(UInt32)(mDFUDeviceRef != nullptr) + (UInt32)(mRecoveryDeviceRef != nullptr) + (UInt32)(mRestorableDeviceRef != nullptr) + (UInt32)(mMobileDeviceRef != nullptr) == 1
+(mRebootDeviceAndWait == false) || (mRecoveryDeviceRef != nullptr)
+((UInt32)(mMobileDeviceRef != nullptr) + (UInt32)(mDFUDeviceRef != nullptr) + (UInt32)(mRecoveryDeviceRef != nullptr)) == 1
+mPreemptiveDFUDeviceRef == nullptr && mPreemptiveRecoveryDeviceRef == nullptr && mPreemptiveRestoreDeviceRef == nullptr && mPreemptiveRestorableDeviceRef != nullptr
+(mState == kRestoringWaitingForDFUToSecondDFURestore) || (mState == kRestoringWaitingForSecondDFUToRecoveryModeRestore) || (mState == kRestoringWaitingForRecoveryToSecondRecoveryModeRestore) || (mState == kRestoringWaitingForSecondRecoveryToRestoreModeRestore) || (mState == kRestoringWaitingForRestoreModeRestore)
+((mPreemptiveDFUDeviceRef != nullptr) && (mPreemptiveRecoveryDeviceRef == nullptr) && (mPreemptiveRestoreDeviceRef == nullptr)) || ((mPreemptiveDFUDeviceRef == nullptr) && (mPreemptiveRecoveryDeviceRef != nullptr) && (mPreemptiveRestoreDeviceRef == nullptr)) || ((mPreemptiveDFUDeviceRef == nullptr) && (mPreemptiveRecoveryDeviceRef == nullptr) && (mPreemptiveRestoreDeviceRef != nullptr))
+((thisController->mPreemptiveDFUDeviceRef != nullptr) && (thisController->mPreemptiveRecoveryDeviceRef == nullptr) && (thisController->mPreemptiveMobileDeviceRef == nullptr)) || ((thisController->mPreemptiveDFUDeviceRef == nullptr) && (thisController->mPreemptiveRecoveryDeviceRef != nullptr) && (thisController->mPreemptiveMobileDeviceRef == nullptr)) || ((thisController->mPreemptiveDFUDeviceRef == nullptr) && (thisController->mPreemptiveRecoveryDeviceRef == nullptr) && (thisController->mPreemptiveMobileDeviceRef != nullptr))
+error != kAMRestoreNoError || thisController->mOptionsDictionary != nullptr
+(mState == kUpdating) || (mState == kRestoringWaitingForRecoveryModeAppearance) || (mState == kRestoringWaitingForMobileRestoreRestore)
+AMPDevicesAgent: Entering recovery mode, device %p
+mRecoveryDeviceRef != nullptr
+::AMRecoveryModeDeviceSetAutoBoot(mRecoveryDeviceRef, false) == kAMRestoreNoError
+::AMRecoveryModeDeviceReboot(mRecoveryDeviceRef) == kAMRestoreNoError
+::AMRecoveryModeDeviceSetAutoBoot(recoveryDeviceRef, true) == kAMRestoreNoError
+::AMRecoveryModeDeviceReboot(recoveryDeviceRef) == kAMRestoreNoError
+((handlerData != nullptr) ^ (recoveryDeviceRef != nullptr) ^ (dfuDeviceRef != nullptr)) && ((handlerData == nullptr) || (recoveryDeviceRef == nullptr) || (dfuDeviceRef == nullptr))
+Recovery
+outRecoveryBundleFileSpec != nullptr
+GetNewestKnownMobileDeviceRecoveryBundleInfoForProductType(deviceSoftwareType, securityEpoch, deviceUpdaterFamilyInfo, &webBundleInfo, nullptr)
+Recovery.ipsw
+((mobileDeviceDFUProductTypeID != 0) && (mobileDeviceRecoveryProductTypeID == 0)) || ((mobileDeviceDFUProductTypeID == 0) && (mobileDeviceRecoveryProductTypeID != 0))
+RecoverySoftwareVersions
+deviceUpdaterFamilyInfo.mobileDeviceRecoveryProductTypeID == 0
+(deviceSoftwareType == kDeviceSoftwareTypeWTF) || (deviceSoftwareType == kDeviceSoftwareTypeRecovery) || (deviceSoftwareType == kDeviceSoftwareTypeCarrierInfo) || (deviceSoftwareType == kDeviceSoftwareTypeDFUFirmware)
+(deviceUpdaterFamilyInfo.mobileDeviceDFUProductTypeID != 0) || (deviceUpdaterFamilyInfo.mobileDeviceRecoveryProductTypeID != 0)
+recoverySoftwareVersionsParentDictionary != nullptr
+outRecoveryProductTypeID != nullptr
+recoveryProductTypeIDsDictionary != nullptr
+mInitState == InitState::kInitialized
+::GetNewestKnownMobileDeviceRecoveryBundleInfoForProductType(deviceSoftwareType, 0, mDeviceUpdaterFamilyInfo, &webBundleInfo, nullptr)
+mState == ServiceState::eRunningMinimal
+mState == ServiceState::eSetupMinimal
+mState == ServiceState::eInitializedMinimal
+mState != ServiceState::eUninitializing
+mState == ServiceState::eUninitializing
+AMDeviceEnterRecovery failed (0x%08X)
+recoveryProductTypeID != 0
+recoveryDeviceRef != nullptr
+(UInt32)(device->dfuDeviceRef != nullptr) + (UInt32)(device->recoveryDeviceRef != nullptr) + (UInt32)(device->restorableDeviceRef != nullptr) + (UInt32)(device->podRef != nullptr) <= 1
+*outRecoveryDeviceRef != nullptr
+createProgressDevice || (((dfuDeviceRef != nullptr) ^ (recoveryDeviceRef != nullptr) ^ (restorableDeviceRef != nullptr)) && ((dfuDeviceRef == nullptr) || (recoveryDeviceRef == nullptr) || (restorableDeviceRef == nullptr)))
+mRestorableBootedOSDevicesArray != nullptr
+((UInt32)(deviceRef != nullptr) + (UInt32)(dfuDeviceRef != nullptr) + (UInt32)(recoveryDeviceRef != nullptr)) == 1
+device->recoveryDeviceRef == nullptr
+((device->recoveryPhase == RawIPodDevice::kSendingWTF) || (device->recoveryPhase == RawIPodDevice::kSendingReWTF)) && device->IsWaitingMobileDevice()
+(device->recoveryPhase == RawIPodDevice::kSendingReWTF) || (device->securityEpochForReWTF == 0)
+(device->recoveryPhase == RawIPodDevice::kSendingDFUFirmware) && (device->recoverySubState == RawIPodDevice::kWaitingForOperationCompletion)
+(device->recoveryPhase == RawIPodDevice::kRebooting) && (device->recoverySubState == RawIPodDevice::kWaitingForPostOperationAppearance)
+((dfuDeviceRef != nullptr) ^ (recoveryDeviceRef != nullptr) ^ (restorableDeviceRef != nullptr)) && ((dfuDeviceRef == nullptr) || (recoveryDeviceRef == nullptr) || (restorableDeviceRef == nullptr))
+recovery
+RestoreOS
+BootedOS
+(UInt32)(device->deviceInfo.versionInfo.dfuProductTypeID != 0) + (UInt32)(device->deviceInfo.versionInfo.recoveryProductTypeID != 0) == 1
+(deviceSoftwareType == kDeviceSoftwareTypeWTF) || (deviceSoftwareType == kDeviceSoftwareTypeRecovery) || (deviceSoftwareType == kDeviceSoftwareTypeCarrierInfo) || (deviceSoftwareType == kDeviceSoftwareTypeAny)
+mState == ClientState::eLoaded || mState == ClientState::eUnloading
+-[AMPDevicesClientBroadcaster didChangeSyncAllowedState:forDeviceWithIdentifier:]
+-[AMPDevicesClientBroadcaster didChangeSyncErrorState:forDeviceWithIdentifier:]
+-[AMPDevicesClientBroadcaster didRemoveDeviceWithIdentifier:hasRecoveryDevice:]
+device removed; no recovery device
+utilities> SetApplicationRunState() is not advancing the run state (state: %u
+**ERROR**: WaitForLockedCompletionTimedMicros() wait timed out and shutdown is signaled! ccp:%{public}s state:%d
+cec> dispatching cloud edit state changed. cmdID:%llu newState:%d finalStatus:%d options:%c

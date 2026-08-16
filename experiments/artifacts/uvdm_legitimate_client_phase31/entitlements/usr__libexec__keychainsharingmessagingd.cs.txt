@@ -1,0 +1,21 @@
+Executable=/usr/libexec/keychainsharingmessagingd
+Identifier=com.apple.keychainsharingmessagingd
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=1884 flags=0x0(none) hashes=48+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=1bbbffd21f7b0e2e39803a326a33c25a3ddea6a2
+CandidateCDHashFull sha256=1bbbffd21f7b0e2e39803a326a33c25a3ddea6a2353284714230054e1d9a88af
+Hash choices=sha256
+CMSDigest=1bbbffd21f7b0e2e39803a326a33c25a3ddea6a2353284714230054e1d9a88af
+CMSDigestType=2
+CDHash=1bbbffd21f7b0e2e39803a326a33c25a3ddea6a2
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 6:07:10 AM
+Info.plist entries=17
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=84

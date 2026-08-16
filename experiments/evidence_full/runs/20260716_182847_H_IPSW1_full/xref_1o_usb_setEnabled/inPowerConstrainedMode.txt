@@ -1,0 +1,62 @@
+   • Loading symbol cache file...
+
+-[HPActivityManager inPowerConstrainedMode]
+0x19f0c48e8:  7f 23 03 d5   pacibsp
+0x19f0c48ec:  e9 23 bc 6d   stp	d9, d8, [sp, #-0x40]!
+0x19f0c48f0:  f6 57 01 a9   stp	x22, x21, [sp, #0x10]
+0x19f0c48f4:  f4 4f 02 a9   stp	x20, x19, [sp, #0x20]
+0x19f0c48f8:  fd 7b 03 a9   stp	fp, lr, [sp, #0x30]
+0x19f0c48fc:  fd c3 00 91   add	fp, sp, #0x30
+0x19f0c4900:  f3 03 00 aa   mov	x19, x0
+0x19f0c4904:  68 de 24 90   adrp	x8, 0x1e8c90000
+0x19f0c4908:  00 ed 43 f9   ldr	x0, [x8, #0x7d8] ; "0\x9f\xb5p"
+0x19f0c490c:  4d 84 07 94   bl	_objc_msgSend$hasInternalPowerAdapter
+0x19f0c4910:  60 00 00 36   tbz	w0, #0, loc_19f0c491c ; ⤵ 0xc
+0x19f0c4914:  00 00 80 52   mov	w0, #0
+0x19f0c4918:  1c 00 00 14   b	loc_19f0c4988 ; ⤵ 0x70
+0x19f0c491c:  ; loc_19f0c491c
+0x19f0c491c:  75 de 24 90   adrp	x21, 0x1e8c90000
+0x19f0c4920:  a0 46 43 f9   ldr	x0, [x21, #0x688] ; "Xr\xb5p"
+0x19f0c4924:  42 0d 80 52   mov	w2, #0x6a
+0x19f0c4928:  4e 89 07 94   bl	_objc_msgSend$integerForDefault:
+0x19f0c492c:  60 00 f8 b7   tbnz	x0, #0x3f, loc_19f0c4938 ; ⤵ 0xc
+0x19f0c4930:  1f 00 00 f1   cmp	x0, #0
+0x19f0c4934:  14 00 00 14   b	loc_19f0c4984 ; ⤵ 0x50
+0x19f0c4938:  ; loc_19f0c4938
+0x19f0c4938:  e0 03 13 aa   mov	x0, x19
+0x19f0c493c:  f1 ae 07 94   bl	_objc_msgSend$volumeManager
+0x19f0c4940:  fd 03 1d aa   mov	fp, fp
+0x19f0c4944:  d3 2c b7 94   bl	_objc_retainAutoreleasedReturnValue_stub
+0x19f0c4948:  f4 03 00 aa   mov	x20, x0
+0x19f0c494c:  f5 ae 07 94   bl	_objc_msgSend$volumeNow
+0x19f0c4950:  08 1c a0 4e   mov	v8.16b, v0.16b
+0x19f0c4954:  97 2c b7 94   bl	_objc_release_x20_stub
+0x19f0c4958:  a0 46 43 f9   ldr	x0, [x21, #0x688]
+0x19f0c495c:  22 0d 80 52   mov	w2, #0x69
+0x19f0c4960:  40 89 07 94   bl	_objc_msgSend$integerForDefault:
+0x19f0c4964:  00 00 22 9e   scvtf	s0, x0
+0x19f0c4968:  08 59 a8 52   mov	w8, #0x42c80000
+0x19f0c496c:  01 01 27 1e   fmov	s1, w8
+0x19f0c4970:  09 18 21 1e   fdiv	s9, s0, s1
+0x19f0c4974:  e0 03 13 aa   mov	x0, x19
+0x19f0c4978:  ca 72 07 94   bl	_objc_msgSend$activeMediaCount
+0x19f0c497c:  00 21 29 1e   fcmp	s8, s9
+0x19f0c4980:  04 a8 40 fa   ccmp	x0, #0, #0x4, ge
+0x19f0c4984:  ; loc_19f0c4984
+0x19f0c4984:  e0 07 9f 1a   cset	w0, ne
+0x19f0c4988:  ; loc_19f0c4988
+0x19f0c4988:  fd 7b 43 a9   ldp	fp, lr, [sp, #0x30]
+0x19f0c498c:  f4 4f 42 a9   ldp	x20, x19, [sp, #0x20]
+0x19f0c4990:  f6 57 41 a9   ldp	x22, x21, [sp, #0x10]
+0x19f0c4994:  e9 23 c4 6c   ldp	d9, d8, [sp], #0x40
+0x19f0c4998:  ff 0f 5f d6   retab
+
+-[HPActivityManager volumeManager]
+0x19f0c499c:  00 68 40 f9   ldr	x0, [x0, #0xd0]
+0x19f0c49a0:  c0 03 5f d6   ret
+
+-[SBVolumeManager volumeNow]
+0x19f0c49a4:  7f 23 03 d5   pacibsp
+0x19f0c49a8:  e9 23 bd 6d   stp	d9, d8, [sp, #-0x30]!
+0x19f0c49ac:  f4 4f 01 a9   stp	x20, x19, [sp, #0x10]
+

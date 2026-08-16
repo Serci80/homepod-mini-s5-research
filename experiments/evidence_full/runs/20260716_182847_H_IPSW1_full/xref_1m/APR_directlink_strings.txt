@@ -1,0 +1,2 @@
+IsWiredLink
+%{ptr}: direct wired link on %@

@@ -1,0 +1,23 @@
+Executable=/Applications/Affinity Photo.app/Contents/PlugIns/MiniatureExtension.appex/Contents/MacOS/MiniatureExtension
+Identifier=com.seriflabs.affinityphoto.MiniatureExtension
+Format=bundle with Mach-O universal (x86_64 arm64)
+CodeDirectory v=20500 size=2874 flags=0x10000(runtime) hashes=78+7 location=embedded
+Hash type=sha256 size=32
+CandidateCDHash sha1=88244e5bce54b5917b4b789e207ee488b99925ff
+CandidateCDHashFull sha1=88244e5bce54b5917b4b789e207ee488b99925ff
+CandidateCDHash sha256=eb517fdcbc0c1a46e8164d124c751a7b6ed4b7e6
+CandidateCDHashFull sha256=eb517fdcbc0c1a46e8164d124c751a7b6ed4b7e6dca58d5e672cdaf5b59ab241
+Hash choices=sha1,sha256
+CMSDigest=6ce63e174b1a30fad1c06bd8bc23adc39bd9609ca0b98bb3ada22c78449099a2
+CMSDigestType=2
+CDHash=eb517fdcbc0c1a46e8164d124c751a7b6ed4b7e6
+Signature size=9026
+Authority=Developer ID Application: Serif (Europe) Ltd. (6LVTQB9699)
+Authority=Developer ID Certification Authority
+Authority=Apple Root CA
+Timestamp=2 Nov 2023 at 11:10:36 AM
+Info.plist entries=23
+TeamIdentifier=6LVTQB9699
+Runtime Version=13.0.0
+Sealed Resources version=2 rules=13 files=77
+Internal requirements count=1 size=240

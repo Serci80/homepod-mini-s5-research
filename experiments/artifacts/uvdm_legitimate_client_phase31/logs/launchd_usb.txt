@@ -1,0 +1,10 @@
+=== /System/Library/LaunchDaemons/com.apple.usbctelemetryd.plist ===
+  "Label" => "com.apple.usbctelemetryd"
+  "ProgramArguments" => [
+=== /System/Library/LaunchDaemons/com.apple.usbpowerd.plist ===
+  "Label" => "com.apple.usbpowerd"
+  "Program" => "/usr/libexec/usbpowerd"
+=== /System/Library/LaunchDaemons/com.apple.accessoryd.plist ===
+  "Label" => "com.apple.accessoryd"
+  "MachServices" => {
+  "ProgramArguments" => [

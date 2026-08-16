@@ -1,0 +1,21 @@
+Executable=/usr/libexec/srp-mdns-proxy
+Identifier=com.apple.srp-mdns-proxy
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=6289 flags=0x0(none) hashes=186+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=b85546316ab70376081a764c8997687424d302d1
+CandidateCDHashFull sha256=b85546316ab70376081a764c8997687424d302d1b0f393f3c964e8d615d75e59
+Hash choices=sha256
+CMSDigest=b85546316ab70376081a764c8997687424d302d1b0f393f3c964e8d615d75e59
+CMSDigestType=2
+CDHash=b85546316ab70376081a764c8997687424d302d1
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:25:41 AM
+Info.plist entries=13
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=72

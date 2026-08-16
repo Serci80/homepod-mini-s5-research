@@ -1,0 +1,21 @@
+Executable=/usr/libexec/handwritingd
+Identifier=com.apple.handwritingd
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=1871 flags=0x0(none) hashes=48+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=8094da6f7b651080f9b3ceffdc4ec38d068e5bea
+CandidateCDHashFull sha256=8094da6f7b651080f9b3ceffdc4ec38d068e5bea74629eb030068c5703a8033b
+Hash choices=sha256
+CMSDigest=8094da6f7b651080f9b3ceffdc4ec38d068e5bea74629eb030068c5703a8033b
+CMSDigestType=2
+CDHash=8094da6f7b651080f9b3ceffdc4ec38d068e5bea
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 8:16:40 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=72

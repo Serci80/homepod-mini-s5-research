@@ -1,0 +1,52 @@
+   • Loading symbol cache file...
+
+-[PBSAirPlaySettings profileConnectionDidReceiveEffectiveSettingsChangedNotification:userInfo:]
+0x1d33d1264:  57 86 01 14   b	_objc_msgSend$_updateSettings
+
+-[PBSAirPlaySettings _enabled]
+0x1d33d1268:  7f 23 03 d5   pacibsp
+0x1d33d126c:  f4 4f be a9   stp	x20, x19, [sp, #-0x20]!
+0x1d33d1270:  fd 7b 01 a9   stp	fp, lr, [sp, #0x10]
+0x1d33d1274:  fd 43 00 91   add	fp, sp, #0x10
+0x1d33d1278:  f3 03 00 aa   mov	x19, x0
+0x1d33d127c:  a9 83 01 94   bl	_objc_msgSend$_isAirPlayAllowed
+0x1d33d1280:  60 01 00 34   cbz	w0, loc_1d33d12ac ; ⤵ 0x2c
+0x1d33d1284:  60 0a 40 f9   ldr	x0, [x19, #0x10]
+0x1d33d1288:  c2 1e 12 f0   adrp	x2, 0x1f77ac000
+0x1d33d128c:  42 00 34 91   add	x2, x2, #0xd00 ; _ptr.__NSCFConstantString
+0x1d33d1290:  fd 7b 41 a9   ldp	fp, lr, [sp, #0x10]
+0x1d33d1294:  f4 4f c2 a8   ldp	x20, x19, [sp], #0x20
+0x1d33d1298:  ff 23 03 d5   autibsp
+0x1d33d129c:  d0 07 1e ca   eor	x16, lr, lr, lsl #0x1
+0x1d33d12a0:  50 00 f0 b6   tbz	x16, #0x3e, loc_1d33d12a8 ; ⤵ 0x8
+0x1d33d12a4:  20 8e 38 d4   brk	#0xc471
+0x1d33d12a8:  ; loc_1d33d12a8
+0x1d33d12a8:  8e 8b 01 14   b	_objc_msgSend$boolForKey:
+0x1d33d12ac:  ; loc_1d33d12ac
+0x1d33d12ac:  fd 7b 41 a9   ldp	fp, lr, [sp, #0x10]
+0x1d33d12b0:  f4 4f c2 a8   ldp	x20, x19, [sp], #0x20
+0x1d33d12b4:  ff 0f 5f d6   retab
+
+-[PBSAirPlaySettings _isAirPlayAllowed]
+0x1d33d12b8:  7f 23 03 d5   pacibsp
+0x1d33d12bc:  f4 4f be a9   stp	x20, x19, [sp, #-0x20]!
+0x1d33d12c0:  fd 7b 01 a9   stp	fp, lr, [sp, #0x10]
+0x1d33d12c4:  fd 43 00 91   add	fp, sp, #0x10
+0x1d33d12c8:  48 64 0a b0   adrp	x8, 0x1e805a000
+0x1d33d12cc:  00 9d 46 f9   ldr	x0, [x8, #0xd38] ; _ptr.MCProfileConnection
+0x1d33d12d0:  cc a9 01 94   bl	_objc_msgSend$sharedConnection
+0x1d33d12d4:  fd 03 1d aa   mov	fp, fp
+0x1d33d12d8:  3a f5 fe 94   bl	_objc_retainAutoreleasedReturnValue_stub
+0x1d33d12dc:  f3 03 00 aa   mov	x19, x0
+0x1d33d12e0:  c8 98 01 94   bl	_objc_msgSend$isAirPlayIncomingRequestsAllowed
+0x1d33d12e4:  f4 03 00 aa   mov	x20, x0
+0x1d33d12e8:  fa f4 fe 94   bl	_objc_release_x19_stub
+0x1d33d12ec:  e0 03 14 aa   mov	x0, x20
+0x1d33d12f0:  fd 7b 41 a9   ldp	fp, lr, [sp, #0x10]
+0x1d33d12f4:  f4 4f c2 a8   ldp	x20, x19, [sp], #0x20
+0x1d33d12f8:  ff 0f 5f d6   retab
+
+-[PBSAirPlaySettings _isSettingsModificationAllowed]
+0x1d33d12fc:  7f 23 03 d5   pacibsp
+0x1d33d1300:  f4 4f be a9   stp	x20, x19, [sp, #-0x20]!
+

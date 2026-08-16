@@ -1,0 +1,21 @@
+Executable=/Applications/iMovie.app/Contents/Frameworks/Ozone.framework/Versions/A/PlugIns/Particles.ozp/Contents/MacOS/Particles
+Identifier=com.apple.motion.Particles
+Format=bundle with Mach-O universal (x86_64 arm64)
+CodeDirectory v=20400 size=12990 flags=0x0(none) hashes=399+3 location=embedded
+Hash type=sha256 size=32
+CandidateCDHash sha1=4453b84d1efa971bdcfee27ec2e2418d3ef496ec
+CandidateCDHashFull sha1=4453b84d1efa971bdcfee27ec2e2418d3ef496ec
+CandidateCDHash sha256=c7f33c1e953ee627ddb6024519617901b0cd5c04
+CandidateCDHashFull sha256=c7f33c1e953ee627ddb6024519617901b0cd5c04fa670bcfacf5c96f43182f17
+Hash choices=sha1,sha256
+CMSDigest=ee6272ca84a67e08888860bf0c41410284cec8c689db9bffcfb3321db29e6210
+CMSDigestType=2
+CDHash=c7f33c1e953ee627ddb6024519617901b0cd5c04
+Signature size=4797
+Authority=Apple Mac OS Application Signing
+Authority=Apple Worldwide Developer Relations Certification Authority
+Authority=Apple Root CA
+Info.plist entries=21
+TeamIdentifier=PTN9T2S29T
+Sealed Resources version=2 rules=13 files=131
+Internal requirements count=1 size=228

@@ -1,0 +1,3 @@
+   • Searching for strings: _StopServers
+0x1aa5d29f9: "void _StopServers(AirPlayReceiverServerRef)"	image=AirPlayReceiver
+0x0: "__StopServers"	offset=0x1117df82	mapping=sub_cache (.symbols)

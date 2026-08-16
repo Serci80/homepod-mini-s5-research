@@ -1,0 +1,2 @@
+/Users/<USER>/Desktop/HomePod_Recovery_Research/evidence/runs/20260716_182847_H_IPSW1_full/strings/kernelcache_decompressed.strings.txt
+/Users/<USER>/Desktop/HomePod_Recovery_Research/evidence/runs/20260716_182847_H_IPSW1_full/strings/KERNEL_KEYWORD_HITS.md

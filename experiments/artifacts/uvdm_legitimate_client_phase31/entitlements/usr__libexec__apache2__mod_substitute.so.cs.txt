@@ -1,0 +1,21 @@
+Executable=/usr/libexec/apache2/mod_substitute.so
+Identifier=com.apple.mod_substitute
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=721 flags=0x0(none) hashes=17+2 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=abb6c146b51e508843df4b9d615da584baa02de2
+CandidateCDHashFull sha256=abb6c146b51e508843df4b9d615da584baa02de23d938b018411f15d46f9ec84
+Hash choices=sha256
+CMSDigest=abb6c146b51e508843df4b9d615da584baa02de23d938b018411f15d46f9ec84
+CMSDigestType=2
+CDHash=abb6c146b51e508843df4b9d615da584baa02de2
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:13:26 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=72

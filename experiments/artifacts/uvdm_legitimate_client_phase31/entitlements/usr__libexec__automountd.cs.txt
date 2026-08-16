@@ -1,0 +1,21 @@
+Executable=/usr/libexec/automountd
+Identifier=com.apple.automountd
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=1613 flags=0x0(none) hashes=40+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=4cb65662a1a375553352faebdde77d9804a50425
+CandidateCDHashFull sha256=4cb65662a1a375553352faebdde77d9804a504256e557ad3018126ed5236346e
+Hash choices=sha256
+CMSDigest=4cb65662a1a375553352faebdde77d9804a504256e557ad3018126ed5236346e
+CMSDigestType=2
+CDHash=4cb65662a1a375553352faebdde77d9804a50425
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=19 Nov 2025 at 6:03:32 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=68

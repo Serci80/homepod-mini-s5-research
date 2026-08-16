@@ -1,0 +1,28 @@
++-o DataEP1  <class AppleUVDMEndpoint, id 0x100000a4e, registered, matched, active, busy 0 (1 ms), retain 5>
+    {
+      "Number of VDOs" = 0
+      "IOCFPlugInTypes" = {"<UUID_REDACTED>"="AppleUVDM.kext/Contents/PlugIns/AppleUVDMLib.plugin"}
+      "SOPType" = "SOP"
+      "EP Length" = 76
+      "IOUserClientClass" = "AppleUVDMUserClient"
+      "Protocol Type" = "IECS Protocol"
+      "Protocol ID" = 4
+    }
+    
+
++-o DataEP1  <class AppleUVDMEndpoint, id 0x10000114b, registered, matched, active, busy 0 (0 ms), retain 5>
+    {
+      "IOCFPlugInTypes" = {"<UUID_REDACTED>"="AppleUVDM.kext/Contents/PlugIns/AppleUVDMLib.plugin"}
+      "IOUserClientClass" = "AppleUVDMUserClient"
+      "SOPType" = "SOP"
+    }
+    
+
++-o DataEP2  <class AppleUVDMEndpoint, id 0x10000114c, registered, matched, active, busy 0 (0 ms), retain 5>
+    {
+      "IOCFPlugInTypes" = {"<UUID_REDACTED>"="AppleUVDM.kext/Contents/PlugIns/AppleUVDMLib.plugin"}
+      "IOUserClientClass" = "AppleUVDMUserClient"
+      "SOPType" = "SOP"
+    }
+    
+

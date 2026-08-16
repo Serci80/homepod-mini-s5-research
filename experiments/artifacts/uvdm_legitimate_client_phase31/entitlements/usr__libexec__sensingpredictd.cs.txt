@@ -1,0 +1,21 @@
+Executable=/usr/libexec/sensingpredictd
+Identifier=com.apple.sensingpredictd
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=594 flags=0x0(none) hashes=13+2 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=03f7eb9ed3f9c2efd42564a3d1a4b391414b713b
+CandidateCDHashFull sha256=03f7eb9ed3f9c2efd42564a3d1a4b391414b713ba78ed21353454d858cb61d1b
+Hash choices=sha256
+CMSDigest=03f7eb9ed3f9c2efd42564a3d1a4b391414b713ba78ed21353454d858cb61d1b
+CMSDigestType=2
+CDHash=03f7eb9ed3f9c2efd42564a3d1a4b391414b713b
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:37:50 AM
+Info.plist entries=17
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=76

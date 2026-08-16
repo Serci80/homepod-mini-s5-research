@@ -1,0 +1,11 @@
+SWEEP_START	lockdown_domain_sweep
+RUN_ID	dchain
+PASS	1
+OUTDIR	/Users/<USER>/Desktop/HomePod_Recovery_Research/evidence/runs/20260715_220938_decision_chain_probe/lockdown
+DOMAINS_FILE	/Users/<USER>/Desktop/HomePod_Recovery_Research/evidence/runs/20260715_220938_decision_chain_probe/lockdown/domains.txt
+DOMAIN_COUNT	1
+TARGET_PRODUCT_TYPE	AudioAccessory5,1
+PAIRING_REQUIRED	yes
+DDI_REQUIRED	no
+DEVELOPER_MODE_REQUIRED	no_for_lockdown_getvalue
+FATAL	subscribe_failed	-402653085

@@ -1,0 +1,21 @@
+Executable=/System/Applications/Home.app/Contents/PlugIns/HomeEnergyWidgetsExtension.appex/Contents/MacOS/HomeEnergyWidgetsExtension
+Identifier=com.apple.Home.HomeEnergyWidgets
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=2361 flags=0x0(none) hashes=63+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=bd1aeff78d4fb18cf7e0aa458e987fa873c5d84c
+CandidateCDHashFull sha256=bd1aeff78d4fb18cf7e0aa458e987fa873c5d84c85f37f5b8d7c49581d3d8f51
+Hash choices=sha256
+CMSDigest=bd1aeff78d4fb18cf7e0aa458e987fa873c5d84c85f37f5b8d7c49581d3d8f51
+CMSDigestType=2
+CDHash=bd1aeff78d4fb18cf7e0aa458e987fa873c5d84c
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=12 Nov 2025 at 7:49:06 AM
+Info.plist entries=26
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=80

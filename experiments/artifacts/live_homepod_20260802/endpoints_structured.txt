@@ -1,0 +1,28 @@
+protocol_blocks=2
+
+=== Protocol 1:  <class IOPortTransportProtocolAppleUVDM, id 0x100000a4c, registered, matched, active, busy 0 (1 ms), retain 10> ===
+  Product: "HomePod"
+  Product ID: 30464
+  Vendor ID: 1452
+  EP Length: 44
+  Number of Data EPs: 1
+  Number of VDOs: 3
+  Serial Number: "<YOUR_SERIAL>"
+  Description: "Port-USB-C@1/CC/SOP/AppleUVDM"
+  ProtocolName: "AppleUVDM"
+  -- DataEP1 --
+
+=== Protocol 2:  <class IOPortTransportProtocolAppleUVDM, id 0x100001149, registered, matched, active, busy 0 (2 ms), retain 12> ===
+  Product: "0"
+  EP Length: 512
+  Number of Data EPs: 2
+  Number of VDOs: 9
+  Firmware Version: "01050068"
+  User String: "20W USB-C Power Adapter"
+  Serial Number: "<YOUR_SERIAL>"
+  Description: "Port-USB-C@2/CC/SOP/AppleUVDM"
+  ProtocolName: "AppleUVDM"
+  -- DataEP1 --
+     SOPType: "SOP"
+     IOUserClientClass: "AppleUVDMUserClient"
+  -- DataEP2 --

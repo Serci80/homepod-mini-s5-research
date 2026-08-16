@@ -1,0 +1,39 @@
+(lldb) target create "/usr/libexec/remotectl"
+Current executable set to '/usr/libexec/remotectl' (arm64e).
+(lldb) settings set target.load-script-from-symbol-file false
+(lldb) image lookup -n remote_service_create_connected_socket -v
+1 match found in /System/Library/PrivateFrameworks/RemoteServiceDiscovery.framework/Versions/A/RemoteServiceDiscovery:
+        Address: RemoteServiceDiscovery[0x000000019c4003c4] (RemoteServiceDiscovery.__TEXT.__text + 17580)
+        Summary: RemoteServiceDiscovery`remote_service_create_connected_socket
+         Module: file = "/System/Library/PrivateFrameworks/RemoteServiceDiscovery.framework/Versions/A/RemoteServiceDiscovery", arch = "arm64e"
+         Symbol: id = {0x0000032f}, range = [0x000000019c4003c4-0x000000019c400454), name="remote_service_create_connected_socket"
+
+(lldb) image lookup -n xpc_remote_connection_create_with_remote_service -v
+1 match found in /System/Library/PrivateFrameworks/RemoteXPC.framework/Versions/A/RemoteXPC:
+        Address: RemoteXPC[0x000000019c412e80] (RemoteXPC.__TEXT.__text + 0)
+        Summary: RemoteXPC`xpc_remote_connection_create_with_remote_service
+         Module: file = "/System/Library/PrivateFrameworks/RemoteXPC.framework/Versions/A/RemoteXPC", arch = "arm64e"
+         Symbol: id = {0x00000273}, range = [0x000000019c412e80-0x000000019c413018), name="xpc_remote_connection_create_with_remote_service"
+
+(lldb) image lookup -n remote_device_copy_service -v
+1 match found in /System/Library/PrivateFrameworks/RemoteServiceDiscovery.framework/Versions/A/RemoteServiceDiscovery:
+        Address: RemoteServiceDiscovery[0x000000019c3fd568] (RemoteServiceDiscovery.__TEXT.__text + 5712)
+        Summary: RemoteServiceDiscovery`remote_device_copy_service
+         Module: file = "/System/Library/PrivateFrameworks/RemoteServiceDiscovery.framework/Versions/A/RemoteServiceDiscovery", arch = "arm64e"
+         Symbol: id = {0x00000309}, range = [0x000000019c3fd568-0x000000019c3fd960), name="remote_device_copy_service"
+
+(lldb) image lookup -n remote_device_browse_present -v
+1 match found in /System/Library/PrivateFrameworks/RemoteServiceDiscovery.framework/Versions/A/RemoteServiceDiscovery:
+        Address: RemoteServiceDiscovery[0x000000019c40463c] (RemoteServiceDiscovery.__TEXT.__text + 34596)
+        Summary: RemoteServiceDiscovery`remote_device_browse_present
+         Module: file = "/System/Library/PrivateFrameworks/RemoteServiceDiscovery.framework/Versions/A/RemoteServiceDiscovery", arch = "arm64e"
+         Symbol: id = {0x000002f6}, range = [0x000000019c40463c-0x000000019c4046cc), name="remote_device_browse_present"
+
+(lldb) image lookup -n xpc_remote_connection_set_event_handler -v
+1 match found in /System/Library/PrivateFrameworks/RemoteXPC.framework/Versions/A/RemoteXPC:
+        Address: RemoteXPC[0x000000019c41327c] (RemoteXPC.__TEXT.__text + 1020)
+        Summary: RemoteXPC`xpc_remote_connection_set_event_handler
+         Module: file = "/System/Library/PrivateFrameworks/RemoteXPC.framework/Versions/A/RemoteXPC", arch = "arm64e"
+         Symbol: id = {0x0000027c}, range = [0x000000019c41327c-0x000000019c4132e8), name="xpc_remote_connection_set_event_handler"
+
+(lldb) quit

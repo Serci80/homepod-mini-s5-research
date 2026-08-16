@@ -1,0 +1,21 @@
+Executable=/usr/libexec/metrickitd
+Identifier=com.apple.metrickitd
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=749 flags=0x0(none) hashes=13+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=6deab4b34d19ab02dc2516693c510f63b9267081
+CandidateCDHashFull sha256=6deab4b34d19ab02dc2516693c510f63b92670814a35776f13124c07484e359d
+Hash choices=sha256
+CMSDigest=6deab4b34d19ab02dc2516693c510f63b92670814a35776f13124c07484e359d
+CMSDigestType=2
+CDHash=6deab4b34d19ab02dc2516693c510f63b9267081
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 4:46:22 AM
+Info.plist entries=19
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=68

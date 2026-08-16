@@ -1,0 +1,21 @@
+Executable=/System/Library/PrivateFrameworks/SiriGeo.framework/PlugIns/SiriGeoIntentExtension.appex/Contents/MacOS/SiriGeoIntentExtension
+Identifier=com.apple.siri.SiriGeo.SiriGeoIntentExtension
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=1222 flags=0x0(none) hashes=27+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=a7d16c4b51851445c96422842d0226d048abe5cf
+CandidateCDHashFull sha256=a7d16c4b51851445c96422842d0226d048abe5cfe2ad143449799e58fa24071e
+Hash choices=sha256
+CMSDigest=a7d16c4b51851445c96422842d0226d048abe5cfe2ad143449799e58fa24071e
+CMSDigestType=2
+CDHash=a7d16c4b51851445c96422842d0226d048abe5cf
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 8:34:41 AM
+Info.plist entries=22
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=96

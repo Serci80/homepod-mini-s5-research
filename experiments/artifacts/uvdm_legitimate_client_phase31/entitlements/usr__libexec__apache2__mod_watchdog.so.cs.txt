@@ -1,0 +1,21 @@
+Executable=/usr/libexec/apache2/mod_watchdog.so
+Identifier=com.apple.mod_watchdog
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=623 flags=0x0(none) hashes=14+2 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=48ec3e5287e7276268718d9511161da28916f4cd
+CandidateCDHashFull sha256=48ec3e5287e7276268718d9511161da28916f4cd4cc48658b6e314ba357b4939
+Hash choices=sha256
+CMSDigest=48ec3e5287e7276268718d9511161da28916f4cd4cc48658b6e314ba357b4939
+CMSDigestType=2
+CDHash=48ec3e5287e7276268718d9511161da28916f4cd
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:13:30 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=72

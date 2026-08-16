@@ -1,0 +1,3 @@
+utc=2026-07-15T19:43:23Z
+label=09_cd_connected
+udid=<YOUR_UDID>

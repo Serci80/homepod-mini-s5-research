@@ -1,0 +1,21 @@
+Executable=/System/Library/Extensions/AppleBacklightExpert.kext/PlugIns/IOBacklight.bundle/Contents/MacOS/IOBacklight
+Identifier=com.apple.iokit.user.IOBacklight
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=793 flags=0x0(none) hashes=18+3 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=0bba28c1530d6dbb2b41083b4b6db3d8a469101d
+CandidateCDHashFull sha256=0bba28c1530d6dbb2b41083b4b6db3d8a469101dea9958780805129346373008
+Hash choices=sha256
+CMSDigest=0bba28c1530d6dbb2b41083b4b6db3d8a469101dea9958780805129346373008
+CMSDigestType=2
+CDHash=0bba28c1530d6dbb2b41083b4b6db3d8a469101d
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 4:08:35 AM
+Info.plist entries=20
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=80

@@ -1,0 +1,21 @@
+Executable=/System/Library/PrivateFrameworks/BookKit.framework/Versions/A/XPCServices/com.apple.BKAgentService.xpc/Contents/MacOS/com.apple.BKAgentService
+Identifier=com.apple.BKAgentService
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=5009 flags=0x0(none) hashes=146+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=8a2e42bdff00322bb980a1689a36b903e16dd5d7
+CandidateCDHashFull sha256=8a2e42bdff00322bb980a1689a36b903e16dd5d79036505dcebcabadcab058db
+Hash choices=sha256
+CMSDigest=8a2e42bdff00322bb980a1689a36b903e16dd5d79036505dcebcabadcab058db
+CMSDigestType=2
+CDHash=8a2e42bdff00322bb980a1689a36b903e16dd5d7
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 8:04:21 AM
+Info.plist entries=22
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=72

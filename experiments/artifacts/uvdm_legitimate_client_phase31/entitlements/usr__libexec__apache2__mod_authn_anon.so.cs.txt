@@ -1,0 +1,21 @@
+Executable=/usr/libexec/apache2/mod_authn_anon.so
+Identifier=com.apple.mod_authn_anon
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=593 flags=0x0(none) hashes=13+2 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=dbfe16f1decf4ecc4c9c0a1c4d3161e053388ba1
+CandidateCDHashFull sha256=dbfe16f1decf4ecc4c9c0a1c4d3161e053388ba12519c4d8954fd5865749b0d7
+Hash choices=sha256
+CMSDigest=dbfe16f1decf4ecc4c9c0a1c4d3161e053388ba12519c4d8954fd5865749b0d7
+CMSDigestType=2
+CDHash=dbfe16f1decf4ecc4c9c0a1c4d3161e053388ba1
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:13:22 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=72

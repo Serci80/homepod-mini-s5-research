@@ -1,0 +1,13 @@
+2026-07-12 16:04:59.404572 ARP, Request who-has <PRIVATE_IP> (<MAC_REDACTED>) tell <PRIVATE_IP>, length 46
+2026-07-12 16:04:59.404574 IP <PRIVATE_IP>.5353 > <PRIVATE_IP>.5353: 0 PTR (QU)? _companion-link._tcp.local. (44)
+2026-07-12 16:04:59.404615 ARP, Reply <PRIVATE_IP> is-at <MAC_REDACTED>, length 28
+2026-07-12 16:04:59.505335 IP <PRIVATE_IP>.5353 > <PRIVATE_IP>.5353: 0*- [0q] 1/0/6 PTR MacBook Air von <USER>._companion-link._tcp.local. (375)
+2026-07-12 16:04:59.626225 IP <PRIVATE_IP>.5353 > 224.0.0.251.5353: 0*- [0q] 3/0/14 PTR <DEVICE_NAME>._airplay._tcp.local., TXT "model=B520AP", PTR HomePodSensor 138543._hap._tcp.local. (1142)
+2026-07-12 16:05:00.243137 IP <PRIVATE_IP>.5353 > 224.0.0.251.5353: 0*- [0q] 3/0/11 PTR 70-35-60-63.1 <DEVICE_NAME>._sleep-proxy._udp.local., PTR <DEVICE_NAME>._companion-link._tcp.local., TXT "model=B520AP" (571)
+2026-07-12 16:06:19.701995 IP <PRIVATE_IP>.5353 > 224.0.0.251.5353: 0 [2q] PTR (QM)? _trel._udp.local. PTR (QM)? _srpl-tls._tcp.local. (55)
+2026-07-12 16:06:19.907210 IP <PRIVATE_IP>.5353 > 224.0.0.251.5353: 0*- [0q] 3/0/11 TXT "model=B520AP", PTR cef7d93585dd2535._trel._udp.local., PTR <DEVICE_NAME>._srpl-tls._tcp.local. (529)
+2026-07-12 16:10:08.057614 IP <PRIVATE_IP>.5353 > 224.0.0.251.5353: 0*- [0q] 2/0/0 PTR <DEVICE_NAME>._companion-link._tcp.local., TXT "model=B520AP" (120)
+2026-07-12 16:10:54.344212 IP <PRIVATE_IP>.5353 > 224.0.0.251.5353: 0 TXT (QM)? Samuel._companion-link._tcp.local. (51)
+2026-07-12 16:12:12.782605 IP <PRIVATE_IP>.5353 > 224.0.0.251.5353: 0*- [0q] 3/0/1 (Cache flush) AAAA <PRIVATE_IPV6>, (Cache flush) AAAA <PRIVATE_IPV6>, (Cache flush) AAAA <PRIVATE_IPV6> (134)
+2026-07-12 16:12:13.294528 IP <PRIVATE_IP>.5353 > 224.0.0.251.5353: 0*- [0q] 2/0/0 PTR <DEVICE_NAME>._companion-link._tcp.local., TXT "model=B520AP" (120)
+2026-07-12 16:12:32.136601 IP <PRIVATE_IP>.5353 > 224.0.0.251.5353: 0*- [0q] 2/0/3 TXT "model=B520AP", PTR <DEVICE_NAME>._meshcop._udp.local. (340)

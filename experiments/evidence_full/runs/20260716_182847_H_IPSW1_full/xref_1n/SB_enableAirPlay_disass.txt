@@ -1,0 +1,45 @@
+   • Loading symbol cache file...
+0x19f1f3044:  00 d8 17 91   add	x0, x0, #0x5f6
+0x19f1f3048:  32 72 b2 94   bl	_notify_post_stub
+0x19f1f304c:  d9 72 b2 94   bl	_objc_release_x20_stub
+0x19f1f3050:  e0 07 40 f9   ldr	x0, [sp, #0x8]
+0x19f1f3054:  fd 7b 42 a9   ldp	fp, lr, [sp, #0x20]
+0x19f1f3058:  f4 4f 41 a9   ldp	x20, x19, [sp, #0x10]
+0x19f1f305c:  ff c3 00 91   add	sp, sp, #0x30
+0x19f1f3060:  ff 23 03 d5   autibsp
+0x19f1f3064:  d0 07 1e ca   eor	x16, lr, lr, lsl #0x1
+0x19f1f3068:  50 00 f0 b6   tbz	x16, #0x3e, loc_19f1f3070 ; ⤵ 0x8
+0x19f1f306c:  20 8e 38 d4   brk	#0xc471
+0x19f1f3070:  ; loc_19f1f3070
+0x19f1f3070:  c0 72 b2 14   b	_objc_release_x0_stub
+
+-[SBSoundBoard removeProfileByIdentifier:completion:]
+0x19f1f3074:  7f 23 03 d5   pacibsp
+0x19f1f3078:  ff 83 01 d1   sub	sp, sp, #0x60
+0x19f1f307c:  f6 57 03 a9   stp	x22, x21, [sp, #0x30]
+0x19f1f3080:  f4 4f 04 a9   stp	x20, x19, [sp, #0x40]
+0x19f1f3084:  fd 7b 05 a9   stp	fp, lr, [sp, #0x50]
+0x19f1f3088:  fd 43 01 91   add	fp, sp, #0x50
+0x19f1f308c:  f3 03 03 aa   mov	x19, x3
+0x19f1f3090:  f4 03 02 aa   mov	x20, x2
+0x19f1f3094:  0b 73 b2 94   bl	_objc_retain_x19_stub
+0x19f1f3098:  e8 d4 24 b0   adrp	x8, 0x1e8c90000
+0x19f1f309c:  15 ed 43 f9   ldr	x21, [x8, #0x7d8] ; "0\x9f\xb5p"
+0x19f1f30a0:  e8 23 00 91   add	x8, sp, #0x8
+0x19f1f30a4:  d0 74 24 90   adrp	x16, 0x1e808b000
+0x19f1f30a8:  10 d6 44 f9   ldr	x16, [x16, #0x9a8] ; _ptr.__NSStackBlock__
+0x19f1f30ac:  f1 03 08 aa   mov	x17, x8
+0x19f1f30b0:  31 5c ed f2   movk	x17, #0x6ae1, lsl #0x30
+0x19f1f30b4:  30 0a c1 da   pacda	x16, x17
+0x19f1f30b8:  f0 07 00 f9   str	x16, [sp, #0x8]
+0x19f1f30bc:  69 02 00 f0   adrp	x9, 0x19f242000
+0x19f1f30c0:  20 b9 40 fd   ldr	d0, [x9, #0x170]
+0x19f1f30c4:  e0 0b 00 fd   str	d0, [sp, #0x10]
+0x19f1f30c8:  08 41 00 91   add	x8, x8, #0x10
+0x19f1f30cc:  10 00 00 90   adrp	x16, 0x19f1f3000
+0x19f1f30d0:  10 72 04 91   add	x16, x16, #0x11c ; ___53-[SBSoundBoard removeProfileByIdentifier:completion:]_block_invoke
+0x19f1f30d4:  10 01 c1 da   pacia	x16, x8
+0x19f1f30d8:  e8 d4 24 f0   adrp	x8, 0x1e8c92000
+0x19f1f30dc:  08 81 29 91   add	x8, x8, #0xa60 ; data_1e8c92a60 (SoundBoardFramework/__DATA_CONST.__const)
+0x19f1f30e0:  f0 a3 01 a9   stp	x16, x8, [sp, #0x18]
+

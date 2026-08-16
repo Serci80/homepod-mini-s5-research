@@ -1,0 +1,45 @@
+# AppleUVDM class map — from ipsw kernel cpp + nm (boot kernelcache)
+# sizes = OSObject instance size from ipsw cpp
+
+AppleUVDMUserClient
+  kext: com.apple.driver.AppleUVDM
+  parent: IOUserClient (via IOUserClient2022 dispatch path)
+  size: 0xf0
+  init: 0xfffffe000a84bdf4
+  vtab: 0xfffffe00082262c0
+  meta: 0xfffffe000c88fed8
+
+AppleUVDMEndpointInterface
+  kext: com.apple.driver.AppleUVDM
+  size: 0x90
+  vtab: 0xfffffe0008226ec0
+  note: abstract/interface; UserClient::start safeMetaCasts provider to this
+
+AppleUVDMEndpoint
+  kext: com.apple.driver.AppleUVDMDriver
+  parent: AppleUVDMEndpointInterface (meta parent chain)
+  size: 0xc0
+  vtab: 0xfffffe0008227b88
+  IOUserClientClass property → AppleUVDMUserClient
+
+IOPortTransportProtocolAppleUVDM
+  kext: com.apple.driver.AppleUVDMDriver
+  parent: IOPortTransportProtocol
+  size: 0x130
+  provider: IOPortTransportComponentCC
+
+AppleUVDMAceInterface
+  kext: com.apple.driver.AppleUVDMDriver
+  size: 0x20
+  note: ACE-related UVDM ops; implements getTransportParameters concrete 4-byte fill
+
+AppleUVDMPDControllerInterface
+  kext: com.apple.driver.AppleUVDMDriver
+  size: 0x20
+  note: PD controller interface; lockBus/unlockBus
+
+AppleHPMIECS
+  kext: com.apple.driver.AppleHPM
+  size: 0x108
+  methods: hpmIECSRead/Write; related AppleHPMARMI2C::readIECSReg/writeIECSReg
+  relation to UVDM: shared IECS naming; NOT same class as AppleUVDMEndpoint (STARKE INFERENZ: parallel IECS stack for local HPM vs UVDM remote EP)

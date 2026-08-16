@@ -1,0 +1,22 @@
+Executable=/System/Library/Frameworks/iTunesLibrary.framework/Versions/A/XPCServices/AMPAppSysPlayerService.xpc/Contents/MacOS/AMPAppSysPlayerService
+Identifier=com.apple.Music.MPMusicPlayerApplicationControllerInternal
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20500 size=1339 flags=0x12000(library-validation,runtime) hashes=30+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=508611774f7a3ace65bddcfabbaaaa3fa22d91e4
+CandidateCDHashFull sha256=508611774f7a3ace65bddcfabbaaaa3fa22d91e4a22ab4d37841c83379fab179
+Hash choices=sha256
+CMSDigest=508611774f7a3ace65bddcfabbaaaa3fa22d91e4a22ab4d37841c83379fab179
+CMSDigestType=2
+CDHash=508611774f7a3ace65bddcfabbaaaa3fa22d91e4
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=10 Nov 2025 at 5:11:24 AM
+Info.plist entries=22
+TeamIdentifier=not set
+Runtime Version=26.2.0
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=108

@@ -1,0 +1,111 @@
+   • Loading symbol cache file...
+
+_APReceiverSystemInfoCopyProperty
+0x1aa422048:  7f 23 03 d5   pacibsp
+0x1aa42204c:  ff c3 02 d1   sub	sp, sp, #0xb0
+0x1aa422050:  f4 4f 09 a9   stp	x20, x19, [sp, #0x90]
+0x1aa422054:  fd 7b 0a a9   stp	fp, lr, [sp, #0xa0]
+0x1aa422058:  fd 83 02 91   add	fp, sp, #0xa0
+0x1aa42205c:  f3 03 04 aa   mov	x19, x4
+0x1aa422060:  a8 c3 00 d1   sub	x8, fp, #0x30
+0x1aa422064:  bf 23 3d a9   stp	xzr, x8, [fp, #-0x30]
+0x1aa422068:  a8 0c 00 d0   adrp	x8, 0x1aa5b8000
+0x1aa42206c:  00 69 44 fd   ldr	d0, [x8, #0x8d0]
+0x1aa422070:  a0 03 1e fc   stur	d0, [fp, #-0x20]
+0x1aa422074:  bf 83 1e b8   stur	wzr, [fp, #-0x18]
+0x1aa422078:  e8 43 01 91   add	x8, sp, #0x50
+0x1aa42207c:  ff 23 05 a9   stp	xzr, x8, [sp, #0x50]
+0x1aa422080:  e0 33 00 fd   str	d0, [sp, #0x60]
+0x1aa422084:  ff 37 00 f9   str	xzr, [sp, #0x68]
+0x1aa422088:  60 06 00 b4   cbz	x0, loc_1aa422154 ; ⤵ 0xcc
+0x1aa42208c:  82 06 00 b4   cbz	x2, loc_1aa42215c ; ⤵ 0xd0
+0x1aa422090:  08 08 40 f9   ldr	x8, [x0, #0x10]
+0x1aa422094:  e9 23 00 91   add	x9, sp, #0x8
+0x1aa422098:  50 e3 1e b0   adrp	x16, 0x1e808b000
+0x1aa42209c:  10 d6 44 f9   ldr	x16, [x16, #0x9a8] ; _ptr.__NSStackBlock__
+0x1aa4220a0:  f1 03 09 aa   mov	x17, x9
+0x1aa4220a4:  31 5c ed f2   movk	x17, #0x6ae1, lsl #0x30
+0x1aa4220a8:  30 0a c1 da   pacda	x16, x17
+0x1aa4220ac:  f0 07 00 f9   str	x16, [sp, #0x8]
+0x1aa4220b0:  aa 0c 00 d0   adrp	x10, 0x1aa5b8000
+0x1aa4220b4:  40 65 44 fd   ldr	d0, [x10, #0x8c8]
+0x1aa4220b8:  e0 0b 00 fd   str	d0, [sp, #0x10]
+0x1aa4220bc:  29 41 00 91   add	x9, x9, #0x10
+0x1aa4220c0:  10 00 00 90   adrp	x16, 0x1aa422000
+0x1aa4220c4:  10 22 07 91   add	x16, x16, #0x1c8 ; ___APReceiverSystemInfoCopyProperty_block_invoke
+0x1aa4220c8:  30 01 c1 da   pacia	x16, x9
+0x1aa4220cc:  69 59 1f f0   adrp	x9, 0x1e8f51000
+0x1aa4220d0:  29 61 16 91   add	x9, x9, #0x598 ; data_1e8f51598 (AirPlayReceiver/__DATA_CONST.__const)
+0x1aa4220d4:  f0 a7 01 a9   stp	x16, x9, [sp, #0x18]
+0x1aa4220d8:  a9 c3 00 d1   sub	x9, fp, #0x30
+0x1aa4220dc:  e0 8b 03 a9   stp	x0, x2, [sp, #0x38]
+0x1aa4220e0:  e3 27 00 f9   str	x3, [sp, #0x48]
+0x1aa4220e4:  ea 43 01 91   add	x10, sp, #0x50
+0x1aa4220e8:  e9 ab 02 a9   stp	x9, x10, [sp, #0x28]
+0x1aa4220ec:  e1 23 00 91   add	x1, sp, #0x8
+0x1aa4220f0:  e0 03 08 aa   mov	x0, x8
+0x1aa4220f4:  aa 89 05 94   bl	j__dispatch_sync
+0x1aa4220f8:  a8 83 5d f8   ldur	x8, [fp, #-0x28]
+0x1aa4220fc:  00 19 40 b9   ldr	w0, [x8, #0x18]
+0x1aa422100:  08 44 40 11   add	w8, w0, #0x11, lsl #0xc
+0x1aa422104:  1f 65 25 31   cmn	w8, #0x959
+0x1aa422108:  40 00 00 54   b.eq	loc_1aa422110 ; ⤵ 0x8
+0x1aa42210c:  e0 03 00 35   cbnz	w0, loc_1aa422188 ; ⤵ 0x7c
+0x1aa422110:  ; loc_1aa422110
+0x1aa422110:  93 00 00 b4   cbz	x19, loc_1aa422120 ; ⤵ 0x10
+0x1aa422114:  a8 83 5d f8   ldur	x8, [fp, #-0x28]
+0x1aa422118:  08 19 40 b9   ldr	w8, [x8, #0x18]
+0x1aa42211c:  68 02 00 b9   str	w8, [x19]
+0x1aa422120:  ; loc_1aa422120
+0x1aa422120:  e8 2f 40 f9   ldr	x8, [sp, #0x58]
+0x1aa422124:  13 0d 40 f9   ldr	x19, [x8, #0x18]
+0x1aa422128:  e0 43 01 91   add	x0, sp, #0x50
+0x1aa42212c:  01 01 80 52   mov	w1, #0x8
+0x1aa422130:  90 67 19 95   bl	j___Block_object_dispose
+0x1aa422134:  a0 c3 00 d1   sub	x0, fp, #0x30
+0x1aa422138:  01 01 80 52   mov	w1, #0x8
+0x1aa42213c:  8d 67 19 95   bl	j___Block_object_dispose
+0x1aa422140:  e0 03 13 aa   mov	x0, x19
+0x1aa422144:  fd 7b 4a a9   ldp	fp, lr, [sp, #0xa0]
+0x1aa422148:  f4 4f 49 a9   ldp	x20, x19, [sp, #0x90]
+0x1aa42214c:  ff c3 02 91   add	sp, sp, #0xb0
+0x1aa422150:  ff 0f 5f d6   retab
+0x1aa422154:  ; loc_1aa422154
+0x1aa422154:  22 a8 80 52   mov	w2, #0x541
+0x1aa422158:  02 00 00 14   b	loc_1aa422160 ; ⤵ 0x8
+0x1aa42215c:  ; loc_1aa42215c
+0x1aa42215c:  42 a8 80 52   mov	w2, #0x542
+0x1aa422160:  ; loc_1aa422160
+0x1aa422160:  61 0d 00 90   adrp	x1, 0x1aa5ce000
+0x1aa422164:  21 f8 02 91   add	x1, x1, #0xbe ; "APReceiverSystemInfoCopyProperty"
+0x1aa422168:  00 00 80 52   mov	w0, #0
+0x1aa42216c:  03 00 80 52   mov	w3, #0
+0x1aa422170:  e4 5d 19 95   bl	j__APSLogErrorAt
+0x1aa422174:  a8 83 5d f8   ldur	x8, [fp, #-0x28]
+0x1aa422178:  69 d5 9c 52   mov	w9, #0xe6ab
+0x1aa42217c:  c9 ff bf 72   movk	w9, #0xfffe, lsl #0x10
+0x1aa422180:  09 19 00 b9   str	w9, [x8, #0x18]
+0x1aa422184:  e3 ff ff 17   b	loc_1aa422110 ; ⤴ -0x74
+0x1aa422188:  ; loc_1aa422188
+0x1aa422188:  61 0d 00 90   adrp	x1, 0x1aa5ce000
+0x1aa42218c:  21 f8 02 91   add	x1, x1, #0xbe ; "APReceiverSystemInfoCopyProperty"
+0x1aa422190:  62 a9 80 52   mov	w2, #0x54b
+0x1aa422194:  03 00 80 52   mov	w3, #0
+0x1aa422198:  da 5d 19 95   bl	j__APSLogErrorAt
+0x1aa42219c:  dd ff ff 17   b	loc_1aa422110 ; ⤴ -0x8c
+0x1aa4221a0:  01 00 00 14   b	loc_1aa4221a4 ; ⤵ 0x4
+0x1aa4221a4:  ; loc_1aa4221a4
+0x1aa4221a4:  f3 03 00 aa   mov	x19, x0
+0x1aa4221a8:  e0 43 01 91   add	x0, sp, #0x50
+0x1aa4221ac:  01 01 80 52   mov	w1, #0x8
+0x1aa4221b0:  70 67 19 95   bl	j___Block_object_dispose
+0x1aa4221b4:  a0 c3 00 d1   sub	x0, fp, #0x30
+0x1aa4221b8:  01 01 80 52   mov	w1, #0x8
+0x1aa4221bc:  6d 67 19 95   bl	j___Block_object_dispose
+0x1aa4221c0:  e0 03 13 aa   mov	x0, x19
+0x1aa4221c4:  7f 67 19 95   bl	j___Unwind_Resume
+0x1aa4221c8:  7f 23 03 d5   pacibsp
+0x1aa4221cc:  fa 67 bb a9   stp	x26, x25, [sp, #-0x50]!
+0x1aa4221d0:  f8 5f 01 a9   stp	x24, x23, [sp, #0x10]
+0x1aa4221d4:  f6 57 02 a9   stp	x22, x21, [sp, #0x20]
+

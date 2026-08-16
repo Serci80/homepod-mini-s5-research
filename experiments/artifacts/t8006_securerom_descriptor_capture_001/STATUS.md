@@ -7,8 +7,16 @@
 | Soft-DFU Operator | ACK + `MODE: DFU` | FAKT (`20260807_170022`) |
 | Capture | GET_DESCRIPTOR only | FAKT `capture_meta.txt` |
 | Nach Capture noch DFU | `irecovery -q` OK | FAKT |
-| Rohbytes | `raw_descriptors.bin` (625 B) | FAKT |
-| Decode + Vergleich | `decoded_descriptors.md` | FAKT |
+| Rohbytes | `raw_descriptors.bin` | **INKONSISTENT / nicht verifizierbar** |
+| Decode + Vergleich | `decoded_descriptors.md` | FAKT (Decode vorhanden) |
+
+### Provenienz-Hinweis zu den Rohbytes
+
+- `capture_meta.txt` dokumentiert `raw_descriptors_len=329`.
+- Ältere Statuszeilen nannten `625 B`.
+- Die referenzierte `raw_descriptors.bin` fehlt sowohl in der Public Copy als auch im aktuellen Originalordner.
+- Der veröffentlichte Decode bleibt technisch brauchbar; der Rohartefakt-Hash ist derzeit **nicht** nachprüfbar.
+- Private Nonce-Bytebereiche in Stringdeskriptoren sind in `descriptors_hex.md` / Decode zu anonymisieren bzw. bereits als Struktur zu lesen; Geräte-IDs nur als Platzhalter.
 
 ## Kernfunde
 

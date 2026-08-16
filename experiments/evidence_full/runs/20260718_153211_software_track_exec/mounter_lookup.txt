@@ -1,0 +1,5 @@
+Usage: pymobiledevice3 mounter lookup [OPTIONS] IMAGE_TYPE
+Try 'pymobiledevice3 mounter lookup -h' for help.
+╭─ Error ──────────────────────────────────────────────────────────────────────╮
+│ Missing argument 'IMAGE_TYPE'.                                               │
+╰──────────────────────────────────────────────────────────────────────────────╯

@@ -1,0 +1,99 @@
+{
+  "official_on_bus_sequence": [
+    {
+      "step": 1,
+      "actor": "AppleUSBCController",
+      "cond": "plugPresent && hardware enabled",
+      "anti": "handleAccessoryDetect: forcing disconnected as hardware not enabled"
+    },
+    {
+      "step": 2,
+      "actor": "AppleUSBCController::setSystemPowerState",
+      "cmd": "SSPS",
+      "cond": "AppleAceHWMaxPowerState",
+      "anti": "USB Mode: Forced Disconnected (SPS != AppleAceHWMaxPowerState)"
+    },
+    {
+      "step": 3,
+      "actor": "AppleUSBCController::handleAccessoryUSBMode",
+      "goal": "USB Mode: UFP (connected to host) / Ace is a USB Device",
+      "anti": [
+        "Forced Disconnected (Not yet operating)",
+        "USB Mode: Disabled",
+        "No USB Link",
+        "DFUf does not claim DataConnection"
+      ]
+    },
+    {
+      "step": 4,
+      "actor": "AppleUSBCController::usbDataConnect",
+      "args": "type=..., connected=true",
+      "related_4cc": [
+        "USBd (detect/monitor)",
+        "USBw (remote wake only)"
+      ]
+    },
+    {
+      "step": 5,
+      "actor": "interrupt/updateCachedRegisters",
+      "signal": "updatedUSB \u2192 requesting reprobe"
+    },
+    {
+      "step": 6,
+      "actor": "IOAccessoryManager",
+      "msg": "kIOAccessoryManagerMessageUSBConnectChange"
+    },
+    {
+      "step": 7,
+      "actor": "IOUSBDeviceController",
+      "cmd": "ForceOffBusDisable (if previously ForceOffBusEnable)"
+    },
+    {
+      "step": 8,
+      "actor": "AppleSynopsysOTGDevice::goOnBus",
+      "log": "PHY power on \u2192 going on bus",
+      "anti": [
+        "going away from bus",
+        "cable not connected",
+        "ForceOffBus still held"
+      ]
+    },
+    {
+      "step": 9,
+      "actor": "Host",
+      "observe": "XHCI Connect + ENUMDONE \u2192 AppleUSBDeviceMux/NCM \u2192 PID 0x12B0"
+    }
+  ],
+  "official_reentry_vectors": [
+    {
+      "name": "Cold boot / full power cycle with data cable",
+      "basis": "resets ACE SPS + UDC soft-disconnect; historically BootedOS 0x12B0 (H-BOOT-014)",
+      "label": "STARKE_INFERENZ_as_primary_official_recovery"
+    },
+    {
+      "name": "Darwin ACE self-heal via interrupt reprobe",
+      "basis": "interruptAction updatedUSB\u2192reprobe; requires Ace MaxPower + DataConnection again",
+      "label": "BELEGT_mechanism_UNBEKANNT_if_reachable_from_current_soft_state"
+    },
+    {
+      "name": "IOUSBDeviceController ForceOffBusDisable / GoOffAndOnBus",
+      "basis": "USBDeviceCommand setProperties path",
+      "label": "BELEGT_API_internal_requester_unknown"
+    },
+    {
+      "name": "iBoot Recovery USB 0x1281",
+      "basis": "iBoot own gadget; EnterRecovery needs existing Mux OR hardware strap/DFU path",
+      "label": "BELEGT_existence_chicken_egg_for_CC_only"
+    },
+    {
+      "name": "restoreOS 0x12AC",
+      "basis": "_isRestoreOS in AppleUSBCController; entered via restore after Recovery/DFU",
+      "label": "BELEGT_flag_not_live_reachable_without_USB_or_DFU"
+    }
+  ],
+  "not_official": [
+    "UVDM Perform 0x12",
+    "macvdmtool actions",
+    "AppleHPM host-side forcing"
+  ]
+}

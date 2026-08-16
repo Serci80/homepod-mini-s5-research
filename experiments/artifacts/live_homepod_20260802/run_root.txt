@@ -1,0 +1,77 @@
+uid=0 euid=0
+=== live_probe HomePod UVDM ===
+
+=== PROTOCOL[0] name=AppleUVDM id=0x100000a4c uid=0 euid=0 ===
+    Product = "HomePod"
+    Product ID = 30464 (0x7700)
+    Vendor ID = 1452 (0x5ac)
+    EP Length = 44 (0x2c)
+    Number of VDOs = 3 (0x3)
+    Number of Data EPs = 1 (0x1)
+    Serial Number = "<YOUR_SERIAL>"
+    Manufacturer = "Apple Inc."
+    Description = "Port-USB-C@1/CC/SOP/AppleUVDM"
+    ProtocolName = "AppleUVDM"
+    IOClass = "IOPortTransportProtocolAppleUVDM"
+    CFBundleIdentifier = "com.apple.driver.AppleUVDMDriver"
+    Metadata = <dict 0 keys>
+  IOServiceOpen(type=0) protocol → 0xe00002c7 ((iokit/common) unsupported function)
+  IOServiceOpen(type=1) protocol → 0xe00002c7 ((iokit/common) unsupported function)
+  IOServiceOpen(type=2) protocol → 0xe00002c7 ((iokit/common) unsupported function)
+  IOServiceOpen(type=3) protocol → 0xe00002c7 ((iokit/common) unsupported function)
+
+=== ENDPOINT[0.0] name=DataEP1 id=0x100000a4e uid=0 euid=0 ===
+    Protocol Type = "IECS Protocol"
+    Protocol ID = 4 (0x4)
+    EP Length = 76 (0x4c)
+    SOPType = "SOP"
+    IOUserClientClass = "AppleUVDMUserClient"
+    Number of VDOs = 0 (0x0)
+  IOServiceOpen(type=0) endpoint → 0xe00002c1 ((iokit/common) privilege violation)
+  IOServiceOpen(type=1) endpoint → 0xe00002c1 ((iokit/common) privilege violation)
+  IOServiceOpen(type=2) endpoint → 0xe00002c1 ((iokit/common) privilege violation)
+  IOServiceOpen(type=3) endpoint → 0xe00002c1 ((iokit/common) privilege violation)
+  IOCreatePlugInInterface → 0xe00002be score=0 plug=0x0
+
+=== PROTOCOL[1] name=AppleUVDM id=0x100001149 uid=0 euid=0 ===
+    Product = "0"
+    EP Length = 512 (0x200)
+    Number of VDOs = 9 (0x9)
+    Number of Data EPs = 2 (0x2)
+    Firmware Version = "01050068"
+    Hardware Version = "1.0"
+    User String = "20W USB-C Power Adapter"
+    Serial Number = "<YOUR_SERIAL>"
+    Model = "0x700F"
+    Manufacturer = "0x05AC"
+    Vendor = "Apple Inc."
+    Description = "Port-USB-C@2/CC/SOP/AppleUVDM"
+    ProtocolName = "AppleUVDM"
+    IOClass = "IOPortTransportProtocolAppleUVDM"
+    CFBundleIdentifier = "com.apple.driver.AppleUVDMDriver"
+    Unknown = "194cf380000b2b07"
+    Metadata = <dict 0 keys>
+  IOServiceOpen(type=0) protocol → 0xe00002c7 ((iokit/common) unsupported function)
+  IOServiceOpen(type=1) protocol → 0xe00002c7 ((iokit/common) unsupported function)
+  IOServiceOpen(type=2) protocol → 0xe00002c7 ((iokit/common) unsupported function)
+  IOServiceOpen(type=3) protocol → 0xe00002c7 ((iokit/common) unsupported function)
+
+=== ENDPOINT[1.0] name=DataEP1 id=0x10000114b uid=0 euid=0 ===
+    SOPType = "SOP"
+    IOUserClientClass = "AppleUVDMUserClient"
+  IOServiceOpen(type=0) endpoint → 0xe00002c1 ((iokit/common) privilege violation)
+  IOServiceOpen(type=1) endpoint → 0xe00002c1 ((iokit/common) privilege violation)
+  IOServiceOpen(type=2) endpoint → 0xe00002c1 ((iokit/common) privilege violation)
+  IOServiceOpen(type=3) endpoint → 0xe00002c1 ((iokit/common) privilege violation)
+  IOCreatePlugInInterface → 0xe00002be score=0 plug=0x0
+
+=== ENDPOINT[1.1] name=DataEP2 id=0x10000114c uid=0 euid=0 ===
+    SOPType = "SOP"
+    IOUserClientClass = "AppleUVDMUserClient"
+  IOServiceOpen(type=0) endpoint → 0xe00002c1 ((iokit/common) privilege violation)
+  IOServiceOpen(type=1) endpoint → 0xe00002c1 ((iokit/common) privilege violation)
+  IOServiceOpen(type=2) endpoint → 0xe00002c1 ((iokit/common) privilege violation)
+  IOServiceOpen(type=3) endpoint → 0xe00002c1 ((iokit/common) privilege violation)
+  IOCreatePlugInInterface → 0xe00002be score=0 plug=0x0
+
+Done.

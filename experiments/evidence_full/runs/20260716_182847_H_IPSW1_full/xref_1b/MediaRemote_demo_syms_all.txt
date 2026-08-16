@@ -1,0 +1,10 @@
+0x189ca22d0:  (__TEXT,__text) private	-[MRPlayerPath isHomepodDemoApplication]	
+0x189d1e4d4:  (__TEXT,__text) private	-[MRUserSettings homepodDemoMode]	
+0x189d1e4dc:  (__TEXT,__text) private	-[MRUserSettings setHomepodDemoMode:]	
+0x189e8ab70:  (__TEXT,__text) private	MRProcessIsHomePodCannedDemo.cold.1	
+0x1ed181418:  (__DATA,__bss) private	MRProcessIsHomePodCannedDemo.isChannelDemo	
+0x1f072bef8:  (__DATA_DIRTY,__bss) private	MRProcessIsHomePodCannedDemo.onceToken	
+0x1ed17d9a4:  (__DATA,__objc_ivar) non-external (was a private external)	OBJC_IVAR_$_MRUserSettings._homepodDemoMode	
+0x189d55a30:  (__TEXT,__text) private	___MRProcessIsHomePodCannedDemo_block_invoke	
+0x189d559f8:  (__TEXT,__text) external	_MRProcessIsHomePodCannedDemo	
+0x189d559f8:  regular	_MRProcessIsHomePodCannedDemo

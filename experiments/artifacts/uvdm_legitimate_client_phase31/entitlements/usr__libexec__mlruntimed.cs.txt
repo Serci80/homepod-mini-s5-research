@@ -1,0 +1,21 @@
+Executable=/usr/libexec/mlruntimed
+Identifier=com.apple.mlruntimed
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=941 flags=0x0(none) hashes=19+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=f865e874934ecc4a7949531b1e25e8c3df97b130
+CandidateCDHashFull sha256=f865e874934ecc4a7949531b1e25e8c3df97b130d1386bd79b5824dad8515ac8
+Hash choices=sha256
+CMSDigest=f865e874934ecc4a7949531b1e25e8c3df97b130d1386bd79b5824dad8515ac8
+CMSDigestType=2
+CDHash=f865e874934ecc4a7949531b1e25e8c3df97b130
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 4:44:37 AM
+Info.plist entries=22
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=68

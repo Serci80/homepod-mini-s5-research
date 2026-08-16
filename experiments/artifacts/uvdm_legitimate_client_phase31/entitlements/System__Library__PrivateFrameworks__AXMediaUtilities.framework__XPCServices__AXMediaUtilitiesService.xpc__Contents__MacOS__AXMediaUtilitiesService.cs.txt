@@ -1,0 +1,21 @@
+Executable=/System/Library/PrivateFrameworks/AXMediaUtilities.framework/XPCServices/AXMediaUtilitiesService.xpc/Contents/MacOS/AXMediaUtilitiesService
+Identifier=com.apple.AXMediaUtilitiesService
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=858 flags=0x0(none) hashes=20+3 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=0685ea7d2bcef714c02cec26cab076a8c3bb4bdd
+CandidateCDHashFull sha256=0685ea7d2bcef714c02cec26cab076a8c3bb4bddcc1ab9e96ee063c7c6fe9739
+Hash choices=sha256
+CMSDigest=0685ea7d2bcef714c02cec26cab076a8c3bb4bddcc1ab9e96ee063c7c6fe9739
+CMSDigestType=2
+CDHash=0685ea7d2bcef714c02cec26cab076a8c3bb4bdd
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 7:37:32 AM
+Info.plist entries=21
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=84

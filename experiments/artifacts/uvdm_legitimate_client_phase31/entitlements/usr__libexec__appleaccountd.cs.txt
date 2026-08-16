@@ -1,0 +1,21 @@
+Executable=/usr/libexec/appleaccountd
+Identifier=com.apple.appleaccountd
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=33520 flags=0x0(none) hashes=1037+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=17c6286d06b51c5a3ebd4d3783b6910c3c5f0297
+CandidateCDHashFull sha256=17c6286d06b51c5a3ebd4d3783b6910c3c5f02976d4e4d9e76510b0409294f0c
+Hash choices=sha256
+CMSDigest=17c6286d06b51c5a3ebd4d3783b6910c3c5f02976d4e4d9e76510b0409294f0c
+CMSDigestType=2
+CDHash=17c6286d06b51c5a3ebd4d3783b6910c3c5f0297
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 8:21:12 AM
+Info.plist entries=26
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=72

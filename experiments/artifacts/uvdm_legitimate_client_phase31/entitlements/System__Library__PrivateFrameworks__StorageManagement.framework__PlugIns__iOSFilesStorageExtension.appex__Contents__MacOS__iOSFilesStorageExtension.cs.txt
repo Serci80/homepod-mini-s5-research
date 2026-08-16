@@ -1,0 +1,21 @@
+Executable=/System/Library/PrivateFrameworks/StorageManagement.framework/PlugIns/iOSFilesStorageExtension.appex/Contents/MacOS/iOSFilesStorageExtension
+Identifier=com.apple.STMExtension.iOSFiles
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=1080 flags=0x0(none) hashes=23+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=01fa1cb1282c92a00a4753a1f587fbe2cd39c9c4
+CandidateCDHashFull sha256=01fa1cb1282c92a00a4753a1f587fbe2cd39c9c42b572a51f333ec6bb0fe793b
+Hash choices=sha256
+CMSDigest=01fa1cb1282c92a00a4753a1f587fbe2cd39c9c42b572a51f333ec6bb0fe793b
+CMSDigestType=2
+CDHash=01fa1cb1282c92a00a4753a1f587fbe2cd39c9c4
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:17:11 AM
+Info.plist entries=25
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=80

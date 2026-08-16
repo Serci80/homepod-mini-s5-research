@@ -1,0 +1,21 @@
+Executable=/System/Library/CoreServices/ManagedClient.app/Contents/PlugIns/Dock.profileDomainPlugin/Contents/MacOS/Dock
+Identifier=com.apple.managedclient.profileplugin.dock
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=803 flags=0x0(none) hashes=18+3 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=7a1d38461c4210cdbe53c2862c290bf0494f4be3
+CandidateCDHashFull sha256=7a1d38461c4210cdbe53c2862c290bf0494f4be305423af087486f59304c2de8
+Hash choices=sha256
+CMSDigest=7a1d38461c4210cdbe53c2862c290bf0494f4be305423af087486f59304c2de8
+CMSDigestType=2
+CDHash=7a1d38461c4210cdbe53c2862c290bf0494f4be3
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 7:53:28 AM
+Info.plist entries=20
+TeamIdentifier=not set
+Sealed Resources version=2 rules=3 files=0
+Internal requirements count=1 size=92

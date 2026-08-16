@@ -1,0 +1,4 @@
+start_utc=2026-07-16T16:00:16Z secs=2700 interval_ms=50
+killed_early=1 end_approx=2026-07-16T16:11:55Z
+seen_1227=0
+note=Interrupted when CUE_G3_DONE; counts from partial poll.csv

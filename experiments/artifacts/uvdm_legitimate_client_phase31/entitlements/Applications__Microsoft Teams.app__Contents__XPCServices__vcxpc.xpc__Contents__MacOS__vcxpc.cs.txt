@@ -1,0 +1,23 @@
+Executable=/Applications/Microsoft Teams.app/Contents/XPCServices/vcxpc.xpc/Contents/MacOS/vcxpc
+Identifier=com.microsoft.vcxpc
+Format=bundle with Mach-O universal (x86_64 arm64)
+CodeDirectory v=20500 size=2751 flags=0x10000(runtime) hashes=74+8 location=embedded
+Hash type=sha256 size=32
+CandidateCDHash sha256=43a97698b1a0ed0b336f7dc80279a6a0f661e637
+CandidateCDHashFull sha256=43a97698b1a0ed0b336f7dc80279a6a0f661e637bb783bd1737d957688a7ab26
+Hash choices=sha256
+CMSDigest=43a97698b1a0ed0b336f7dc80279a6a0f661e637bb783bd1737d957688a7ab26
+CMSDigestType=2
+Launch Constraints:
+	Has Self Launch Constraints
+CDHash=43a97698b1a0ed0b336f7dc80279a6a0f661e637
+Signature size=9013
+Authority=Developer ID Application: Microsoft Corporation (UBF8T346G9)
+Authority=Developer ID Certification Authority
+Authority=Apple Root CA
+Timestamp=15 Apr 2026 at 7:09:52 AM
+Info.plist entries=10
+TeamIdentifier=UBF8T346G9
+Runtime Version=15.5.0
+Sealed Resources version=2 rules=13 files=0
+Internal requirements count=1 size=180

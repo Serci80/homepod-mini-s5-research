@@ -1,0 +1,21 @@
+Executable=/System/Library/Extensions/AMDRawCounterPlugin.bundle/Contents/MacOS/AMDRawCounterPlugin
+Identifier=com.apple.AMDRawCounterPlugin
+Format=bundle with Mach-O thin (x86_64)
+CodeDirectory v=20400 size=630 flags=0x0(none) hashes=13+3 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=d1874076c312ccb91a237e008eb96a0457880e7e
+CandidateCDHashFull sha256=d1874076c312ccb91a237e008eb96a0457880e7e9a1729e7051e141b8d561986
+Hash choices=sha256
+CMSDigest=d1874076c312ccb91a237e008eb96a0457880e7e9a1729e7051e141b8d561986
+CMSDigestType=2
+CDHash=d1874076c312ccb91a237e008eb96a0457880e7e
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=19 Nov 2025 at 6:35:12 AM
+Info.plist entries=21
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=80

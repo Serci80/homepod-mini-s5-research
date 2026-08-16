@@ -1,0 +1,22 @@
+00000000000e6ab0	pushq	%rbp
+00000000000e6ab1	movq	%rsp, %rbp
+00000000000e6ab4	movb	$0x1, %al
+00000000000e6ab6	cmpl	$0x1280, %edi                   ## imm = 0x1280
+00000000000e6abc	jg	0xe6ace
+00000000000e6abe	leal	-0x1226(%rdi), %ecx
+00000000000e6ac4	cmpl	$0x4, %ecx
+00000000000e6ac7	jae	0xe6ae6
+00000000000e6ac9	movzbl	%al, %eax
+00000000000e6acc	popq	%rbp
+00000000000e6acd	retq
+00000000000e6ace	cmpl	$0x1281, %edi                   ## imm = 0x1281
+00000000000e6ad4	je	0xe6ac9
+00000000000e6ad6	cmpl	$0x168a, %edi                   ## imm = 0x168A
+00000000000e6adc	je	0xe6ac9
+00000000000e6ade	cmpl	$0xf014, %edi                   ## imm = 0xF014
+00000000000e6ae4	je	0xe6ac9
+00000000000e6ae6	movzwl	%di, %eax
+00000000000e6ae9	cmpl	$0xf015, %eax                   ## imm = 0xF015
+00000000000e6aee	sete	%al
+00000000000e6af1	jmp	0xe6ac9
+__AMRUSBDeviceGetFirmwareInfo:

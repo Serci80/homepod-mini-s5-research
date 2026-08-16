@@ -1,0 +1,21 @@
+Executable=/usr/libexec/security-sysdiagnose
+Identifier=com.apple.security-sysdiagnose
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=951 flags=0x0(none) hashes=19+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=6658414135d079a7e2a244ba328551dad873bc6b
+CandidateCDHashFull sha256=6658414135d079a7e2a244ba328551dad873bc6b9ece29bcec967ac8e0be5ee2
+Hash choices=sha256
+CMSDigest=6658414135d079a7e2a244ba328551dad873bc6b9ece29bcec967ac8e0be5ee2
+CMSDigestType=2
+CDHash=6658414135d079a7e2a244ba328551dad873bc6b
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 7:35:39 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=80

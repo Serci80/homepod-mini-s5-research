@@ -1,0 +1,23 @@
+Executable=/usr/sbin/mkextunpack
+Identifier=com.apple.mkextunpack
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=622 flags=0x0(none) hashes=14+2 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha1=97a637b27b8cb289493244a25eeb1f011bd9920e
+CandidateCDHashFull sha1=97a637b27b8cb289493244a25eeb1f011bd9920e
+CandidateCDHash sha256=e8361510c28f9afe2c623a0629966e53325c851c
+CandidateCDHashFull sha256=e8361510c28f9afe2c623a0629966e53325c851c33f9892cbcabde9bc705dfbd
+Hash choices=sha1,sha256
+CMSDigest=22376421a4d29dd3790a6b6dab7faa1733e72a3b8ea381aa001b6c525450a65e
+CMSDigestType=2
+CDHash=e8361510c28f9afe2c623a0629966e53325c851c
+Signature size=4523
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=19 Nov 2025 at 6:22:24 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=72

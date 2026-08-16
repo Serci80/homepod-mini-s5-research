@@ -1,0 +1,21 @@
+Executable=/System/Library/CoreServices/UAUPlugins/InternationalAccountUpdater.bundle/Contents/MacOS/InternationalAccountUpdater
+Identifier=com.apple.InternationalAccountUpdater
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=638 flags=0x0(none) hashes=13+3 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=7fcde0f9e126187445bcb96c7bdf014a18ee04cc
+CandidateCDHashFull sha256=7fcde0f9e126187445bcb96c7bdf014a18ee04cc5a9f1cba4d491c99cfce7ffb
+Hash choices=sha256
+CMSDigest=7fcde0f9e126187445bcb96c7bdf014a18ee04cc5a9f1cba4d491c99cfce7ffb
+CMSDigestType=2
+CDHash=7fcde0f9e126187445bcb96c7bdf014a18ee04cc
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:22:17 AM
+Info.plist entries=20
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=88

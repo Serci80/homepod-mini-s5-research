@@ -1,0 +1,21 @@
+Executable=/Applications/Raspberry Pi Imager.app/Contents/PlugIns/sceneparsers/libgltfsceneexport.dylib
+Identifier=libgltfsceneexport
+Format=Mach-O universal (x86_64 arm64)
+CodeDirectory v=20500 size=2558 flags=0x10000(runtime) hashes=74+2 location=embedded
+Hash type=sha256 size=32
+CandidateCDHash sha256=295e272ce20d3760cd15dad3c5d6399526564f89
+CandidateCDHashFull sha256=295e272ce20d3760cd15dad3c5d6399526564f8955e993fae9bdb34c0edfb7cc
+Hash choices=sha256
+CMSDigest=295e272ce20d3760cd15dad3c5d6399526564f8955e993fae9bdb34c0edfb7cc
+CMSDigestType=2
+CDHash=295e272ce20d3760cd15dad3c5d6399526564f89
+Signature size=8998
+Authority=Developer ID Application: Raspberry Pi Trading Ltd (8RDZTRXE62)
+Authority=Developer ID Certification Authority
+Authority=Apple Root CA
+Timestamp=21 Jul 2025 at 12:02:39 PM
+Info.plist=not bound
+TeamIdentifier=8RDZTRXE62
+Runtime Version=15.0.0
+Sealed Resources=none
+Internal requirements count=1 size=180

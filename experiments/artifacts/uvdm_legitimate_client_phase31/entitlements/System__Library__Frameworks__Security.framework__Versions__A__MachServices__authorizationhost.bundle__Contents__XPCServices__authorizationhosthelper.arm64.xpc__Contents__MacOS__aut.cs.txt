@@ -1,0 +1,21 @@
+Executable=/System/Library/Frameworks/Security.framework/Versions/A/MachServices/authorizationhost.bundle/Contents/XPCServices/authorizationhosthelper.arm64.xpc/Contents/MacOS/authorizationhosthelper.arm64
+Identifier=com.apple.authorizationhosthelper.arm64
+Format=bundle with Mach-O thin (arm64e)
+CodeDirectory v=20400 size=1280 flags=0x0(none) hashes=29+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=392847ab7c01b9f221dd6a1ffe9e602d1bdf4380
+CandidateCDHashFull sha256=392847ab7c01b9f221dd6a1ffe9e602d1bdf4380fc9cea3fef7c20c110e0676f
+Hash choices=sha256
+CMSDigest=392847ab7c01b9f221dd6a1ffe9e602d1bdf4380fc9cea3fef7c20c110e0676f
+CMSDigestType=2
+CDHash=392847ab7c01b9f221dd6a1ffe9e602d1bdf4380
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:23:19 AM
+Info.plist entries=21
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=88

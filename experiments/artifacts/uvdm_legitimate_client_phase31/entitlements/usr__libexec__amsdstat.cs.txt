@@ -1,0 +1,21 @@
+Executable=/usr/libexec/amsdstat
+Identifier=com.apple.amsdstat
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=491 flags=0x0(none) hashes=10+2 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=cecfbbc908111a35c67ebad39bc43b59a1d4801e
+CandidateCDHashFull sha256=cecfbbc908111a35c67ebad39bc43b59a1d4801ef95f6caa296dacee57417810
+Hash choices=sha256
+CMSDigest=cecfbbc908111a35c67ebad39bc43b59a1d4801ef95f6caa296dacee57417810
+CMSDigestType=2
+CDHash=cecfbbc908111a35c67ebad39bc43b59a1d4801e
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 4:49:42 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=68

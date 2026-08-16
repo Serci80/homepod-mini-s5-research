@@ -1,0 +1,21 @@
+Executable=/usr/libexec/notification_proxy
+Identifier=com.apple.notification_proxy
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=757 flags=0x0(none) hashes=18+2 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=01b7f7d681c6b9affb92e9fc7204eeac626ce001
+CandidateCDHashFull sha256=01b7f7d681c6b9affb92e9fc7204eeac626ce0017aeb64791890d8e9c0aecad5
+Hash choices=sha256
+CMSDigest=01b7f7d681c6b9affb92e9fc7204eeac626ce0017aeb64791890d8e9c0aecad5
+CMSDigestType=2
+CDHash=01b7f7d681c6b9affb92e9fc7204eeac626ce001
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 4:08:41 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=76

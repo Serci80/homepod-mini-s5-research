@@ -1,0 +1,21 @@
+Executable=/Applications/Adobe Acrobat Reader.app/Contents/Plugins/PPKLite.acroplugin/Contents/MacOS/PPKLite
+Identifier=com.adobe.AcrobatPlugin.PPKLite
+Format=bundle with Mach-O universal (x86_64 arm64)
+CodeDirectory v=20500 size=74667 flags=0x10000(runtime) hashes=2326+3 location=embedded
+Hash type=sha256 size=32
+CandidateCDHash sha256=4be88269caf9b834b48489ec0eecee65ecf6251c
+CandidateCDHashFull sha256=4be88269caf9b834b48489ec0eecee65ecf6251ccc989e8510e540cbd70f0b39
+Hash choices=sha256
+CMSDigest=4be88269caf9b834b48489ec0eecee65ecf6251ccc989e8510e540cbd70f0b39
+CMSDigestType=2
+CDHash=4be88269caf9b834b48489ec0eecee65ecf6251c
+Signature size=8990
+Authority=Developer ID Application: Adobe Inc. (JQ525L2MZD)
+Authority=Developer ID Certification Authority
+Authority=Apple Root CA
+Timestamp=22 Jul 2026 at 1:22:52 AM
+Info.plist entries=25
+TeamIdentifier=JQ525L2MZD
+Runtime Version=26.0.0
+Sealed Resources version=2 rules=13 files=146
+Internal requirements count=1 size=180

@@ -1,18 +1,18 @@
 === dscacheutil HomePod host ===
-name: wohnzimmer-f434f0779f9a.local
+name: <DEVICE_NAME>-f434f0779f9a.local
 ipv6_address: fe80:b::87a:61df:cca2:c6a2
 ipv6_address: fdc8:1f49:e6f7:438a:6:fdb3:bc21:1735
 ipv6_address: fdc8:1f49:e6f7:438a:1c4d:e9dd:c00d:340b
 
-name: wohnzimmer-f434f0779f9a.local
+name: <DEVICE_NAME>-f434f0779f9a.local
 ip_address: <PRIVATE_IP>
 
-=== dscacheutil Wohnzimmer-2 ===
-=== dscacheutil Wohnzimmer ===
-name: wohnzimmer.local
+=== dscacheutil <DEVICE_NAME>-2 ===
+=== dscacheutil <DEVICE_NAME> ===
+name: <DEVICE_NAME>.local
 ipv6_address: fe80:b::140d:4cd4:e108:cff6
 ipv6_address: fdc8:1f49:e6f7:438a:83d:ab3a:a28:99a1
 
-name: wohnzimmer.local
+name: <DEVICE_NAME>.local
 ip_address: <PRIVATE_IP>
 

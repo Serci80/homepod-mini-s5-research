@@ -1,0 +1,2 @@
+start_utc=2026-07-15T18:25:13Z label=MAC1 total=120s interval=10s
+end_utc=2026-07-15T18:27:24Z

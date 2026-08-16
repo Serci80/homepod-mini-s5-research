@@ -1,0 +1,22 @@
+Executable=/usr/libexec/rosetta/oahd
+Identifier=com.apple.oahd
+Format=Mach-O thin (arm64e)
+CodeDirectory v=20500 size=1071 flags=0x13300(hard,kill,enforcement,library-validation,runtime) hashes=23+7 location=embedded
+Platform identifier=13
+Hash type=sha256 size=32
+CandidateCDHash sha256=57608cf167578e3a2cad4ca5731acbdc0e5b9cf0
+CandidateCDHashFull sha256=57608cf167578e3a2cad4ca5731acbdc0e5b9cf0b196f822ca515fc851021fe3
+Hash choices=sha256
+CMSDigest=57608cf167578e3a2cad4ca5731acbdc0e5b9cf0b196f822ca515fc851021fe3
+CMSDigestType=2
+CDHash=57608cf167578e3a2cad4ca5731acbdc0e5b9cf0
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:32:57 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Runtime Version=26.2.0
+Sealed Resources=none
+Internal requirements count=1 size=64

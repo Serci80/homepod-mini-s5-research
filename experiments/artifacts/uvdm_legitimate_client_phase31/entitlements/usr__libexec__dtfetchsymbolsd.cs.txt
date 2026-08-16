@@ -1,0 +1,21 @@
+Executable=/usr/libexec/dtfetchsymbolsd
+Identifier=com.apple.dtfetchsymbolsd
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=1010 flags=0x0(none) hashes=21+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=5b7f1e96ccf7dc1edc83445b9746a601086a31e8
+CandidateCDHashFull sha256=5b7f1e96ccf7dc1edc83445b9746a601086a31e853290c1fd5c387809bf7e3b8
+Hash choices=sha256
+CMSDigest=5b7f1e96ccf7dc1edc83445b9746a601086a31e853290c1fd5c387809bf7e3b8
+CMSDigestType=2
+CDHash=5b7f1e96ccf7dc1edc83445b9746a601086a31e8
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 4:13:26 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=76

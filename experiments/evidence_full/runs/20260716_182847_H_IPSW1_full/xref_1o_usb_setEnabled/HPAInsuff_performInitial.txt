@@ -1,0 +1,54 @@
+   • Loading symbol cache file...
+
+-[HPAInsufficientPower performInitialSystemRequests]
+0x19f21a0d0:  7f 23 03 d5   pacibsp
+0x19f21a0d4:  ff 43 01 d1   sub	sp, sp, #0x50
+0x19f21a0d8:  f4 4f 03 a9   stp	x20, x19, [sp, #0x30]
+0x19f21a0dc:  fd 7b 04 a9   stp	fp, lr, [sp, #0x40]
+0x19f21a0e0:  fd 03 01 91   add	fp, sp, #0x40
+0x19f21a0e4:  f3 03 00 aa   mov	x19, x0
+0x19f21a0e8:  46 33 02 94   bl	_objc_msgSend$insufficientPower
+0x19f21a0ec:  e2 03 00 aa   mov	x2, x0
+0x19f21a0f0:  e0 03 13 aa   mov	x0, x19
+0x19f21a0f4:  03 14 02 94   bl	_objc_msgSend$_handleInsufficientPower:
+0x19f21a0f8:  a0 63 00 d1   sub	x0, fp, #0x18
+0x19f21a0fc:  e1 03 13 aa   mov	x1, x19
+0x19f21a100:  78 d6 b1 94   bl	_objc_initWeak_stub
+0x19f21a104:  e0 03 13 aa   mov	x0, x19
+0x19f21a108:  fe 3c 02 94   bl	_objc_msgSend$powerCheckTimer
+0x19f21a10c:  fd 03 1d aa   mov	fp, fp
+0x19f21a110:  e0 d6 b1 94   bl	_objc_retainAutoreleasedReturnValue_stub
+0x19f21a114:  f3 03 00 aa   mov	x19, x0
+0x19f21a118:  f4 03 00 91   mov	x20, sp
+0x19f21a11c:  90 73 24 b0   adrp	x16, 0x1e808b000
+0x19f21a120:  10 d6 44 f9   ldr	x16, [x16, #0x9a8] ; _ptr.__NSStackBlock__
+0x19f21a124:  f1 03 14 aa   mov	x17, x20
+0x19f21a128:  31 5c ed f2   movk	x17, #0x6ae1, lsl #0x30
+0x19f21a12c:  30 0a c1 da   pacda	x16, x17
+0x19f21a130:  f0 03 00 f9   str	x16, [sp]
+0x19f21a134:  48 01 00 90   adrp	x8, 0x19f242000
+0x19f21a138:  00 b9 40 fd   ldr	d0, [x8, #0x170]
+0x19f21a13c:  e0 07 00 fd   str	d0, [sp, #0x8]
+0x19f21a140:  88 42 00 91   add	x8, x20, #0x10
+0x19f21a144:  30 f5 ff 90   adrp	x16, 0x19f0be000
+0x19f21a148:  10 02 3f 91   add	x16, x16, #0xfc0 ; ___52-[HPAInsufficientPower performInitialSystemRequests]_block_invoke
+0x19f21a14c:  10 01 c1 da   pacia	x16, x8
+0x19f21a150:  c8 d3 24 b0   adrp	x8, 0x1e8c93000
+0x19f21a154:  08 e1 23 91   add	x8, x8, #0x8f8 ; data_1e8c938f8 (SoundBoardFramework/__DATA_CONST.__const)
+0x19f21a158:  f0 23 01 a9   stp	x16, x8, [sp, #0x10]
+0x19f21a15c:  80 82 00 91   add	x0, x20, #0x20
+0x19f21a160:  a1 63 00 d1   sub	x1, fp, #0x18
+0x19f21a164:  3f d6 b1 94   bl	_objc_copyWeak_stub
+0x19f21a168:  e2 03 00 91   mov	x2, sp
+0x19f21a16c:  e0 03 13 aa   mov	x0, x19
+0x19f21a170:  4c 51 02 94   bl	_objc_msgSend$start:
+0x19f21a174:  8b d6 b1 94   bl	_objc_release_x19_stub
+0x19f21a178:  80 82 00 91   add	x0, x20, #0x20
+0x19f21a17c:  3d d6 b1 94   bl	_objc_destroyWeak_stub
+0x19f21a180:  a0 63 00 d1   sub	x0, fp, #0x18
+0x19f21a184:  3b d6 b1 94   bl	_objc_destroyWeak_stub
+0x19f21a188:  fd 7b 44 a9   ldp	fp, lr, [sp, #0x40]
+0x19f21a18c:  f4 4f 43 a9   ldp	x20, x19, [sp, #0x30]
+0x19f21a190:  ff 43 01 91   add	sp, sp, #0x50
+0x19f21a194:  ff 0f 5f d6   retab
+

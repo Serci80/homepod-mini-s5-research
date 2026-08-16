@@ -1,0 +1,21 @@
+Executable=/Applications/Raspberry Pi Imager.app/Contents/PlugIns/sqldrivers/libqsqlodbc.dylib
+Identifier=libqsqlodbc
+Format=Mach-O universal (x86_64 arm64)
+CodeDirectory v=20500 size=1271 flags=0x10000(runtime) hashes=34+2 location=embedded
+Hash type=sha256 size=32
+CandidateCDHash sha256=8dedca7938aae54d30c921a6c11bf45cf1437a26
+CandidateCDHashFull sha256=8dedca7938aae54d30c921a6c11bf45cf1437a26fe8aee92541212d40a5ba3fd
+Hash choices=sha256
+CMSDigest=8dedca7938aae54d30c921a6c11bf45cf1437a26fe8aee92541212d40a5ba3fd
+CMSDigestType=2
+CDHash=8dedca7938aae54d30c921a6c11bf45cf1437a26
+Signature size=8998
+Authority=Developer ID Application: Raspberry Pi Trading Ltd (8RDZTRXE62)
+Authority=Developer ID Certification Authority
+Authority=Apple Root CA
+Timestamp=21 Jul 2025 at 12:03:08 PM
+Info.plist=not bound
+TeamIdentifier=8RDZTRXE62
+Runtime Version=15.0.0
+Sealed Resources=none
+Internal requirements count=1 size=172

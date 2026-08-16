@@ -1,0 +1,4 @@
+=== USB ===
+=== en0 ===
+<PRIVATE_IP>
+	inet <PRIVATE_IP> netmask 0xffffff00 broadcast <PRIVATE_IP>

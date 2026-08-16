@@ -1,0 +1,21 @@
+Executable=/Applications/Raspberry Pi Imager.app/Contents/PlugIns/imageformats/libqwebp.dylib
+Identifier=libqwebp
+Format=Mach-O universal (x86_64 arm64)
+CodeDirectory v=20500 size=4052 flags=0x10000(runtime) hashes=121+2 location=embedded
+Hash type=sha256 size=32
+CandidateCDHash sha256=325b7b6338b680aa1900ec4c3a0d56ebb18fad8b
+CandidateCDHashFull sha256=325b7b6338b680aa1900ec4c3a0d56ebb18fad8bbaf248df49de649e4f6c7c7c
+Hash choices=sha256
+CMSDigest=325b7b6338b680aa1900ec4c3a0d56ebb18fad8bbaf248df49de649e4f6c7c7c
+CMSDigestType=2
+CDHash=325b7b6338b680aa1900ec4c3a0d56ebb18fad8b
+Signature size=8999
+Authority=Developer ID Application: Raspberry Pi Trading Ltd (8RDZTRXE62)
+Authority=Developer ID Certification Authority
+Authority=Apple Root CA
+Timestamp=21 Jul 2025 at 12:03:10 PM
+Info.plist=not bound
+TeamIdentifier=8RDZTRXE62
+Runtime Version=15.0.0
+Sealed Resources=none
+Internal requirements count=1 size=168

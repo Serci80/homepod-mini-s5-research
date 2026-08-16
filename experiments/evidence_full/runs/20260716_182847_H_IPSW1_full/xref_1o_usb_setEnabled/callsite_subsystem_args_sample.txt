@@ -1,0 +1,20 @@
+==== PRE 0x19f13cacc ====
+0x19f13cac4:  43 00 80 52   mov	w3, #0x2
+0x19f13cacc:  a5 92 05 94   bl	_objc_msgSend$activity:requestsSubsystem:enabled:
+==== PRE 0x19f1ae6c0 ====
+0x19f1ae6b8:  a3 00 80 52   mov	w3, #0x5
+0x19f1ae6c0:  a8 cb 03 94   bl	_objc_msgSend$activity:requestsSubsystem:enabled:
+0x19f1ae6f0:  43 00 80 52   mov	w3, #0x2
+==== PRE 0x19f1c94c0 ====
+0x19f1c94b8:  43 00 80 52   mov	w3, #0x2
+0x19f1c94bc:  24 00 80 52   mov	w4, #0x1
+0x19f1c94c0:  28 60 03 94   bl	_objc_msgSend$activity:requestsSubsystem:enabled:
+==== PRE 0x19f1d1db4 ====
+0x19f1d1d84:  85 03 80 52   mov	w5, #0x1c
+0x19f1d1dac:  a3 00 80 52   mov	w3, #0x5
+0x19f1d1db4:  eb 3d 03 94   bl	_objc_msgSend$activity:requestsSubsystem:enabled:
+0x19f1d1dd8:  31 5c ed f2   movk	x17, #0x6ae1, lsl #0x30
+==== PRE 0x19f21a3b4 ====
+0x19f21a3ac:  a3 00 80 52   mov	w3, #0x5
+0x19f21a3b4:  6b 1c 02 94   bl	_objc_msgSend$activity:requestsSubsystem:enabled:
+0x19f21a3e0:  31 5c ed f2   movk	x17, #0x6ae1, lsl #0x30

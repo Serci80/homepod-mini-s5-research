@@ -1,0 +1,6 @@
+total 0
+drwxr-xr-x   5 <USER>  staff  160 Nov 19  2025 .
+drwxr-xr-x@ 12 <USER>  staff  384 Aug  2 21:01 ..
+drwxr-xr-x   4 <USER>  staff  128 Nov 19  2025 Library
+drwxr-xr-x@  4 <USER>  staff  128 Nov 19  2025 System
+drwxr-xr-x@  5 <USER>  staff  160 Nov 19  2025 usr

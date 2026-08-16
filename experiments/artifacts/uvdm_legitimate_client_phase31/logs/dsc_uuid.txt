@@ -1,0 +1,24 @@
+Usage:
+  ipsw dyld str <DSC> [STRING...] [flags]
+
+Examples:
+  # Perform FAST byte search for string in dyld_shared_cache
+  ❯ ipsw dsc str DSC "string1"
+  # Perform FAST byte search for multiple strings in dyld_shared_cache
+  ❯ ipsw dsc str DSC "string1" "string2"
+  # Perform FAST byte search for strings from stdin in dyld_shared_cache
+  ❯ cat strings.txt | ipsw dsc str DSC
+  # Perform SLOW regex search for string in dyld_shared_cache
+  ❯ ipsw dsc str DSC --pattern "REGEX_PATTERN"
+
+Flags:
+  -h, --help             help for str
+  -p, --pattern string   Regex match strings (SLOW)
+
+Global Flags:
+      --color           colorize output
+      --config string   config file (default is $HOME/.config/ipsw/config.yaml)
+      --no-color        disable colorize output
+  -V, --verbose         verbose output
+
+   ⨯ unknown flag: --string   

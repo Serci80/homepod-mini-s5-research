@@ -1,0 +1,11 @@
+=== PrivateFrameworks AirPlay* ===
+/System/Library/PrivateFrameworks/AirPlayReceiver.framework
+/System/Library/PrivateFrameworks/AirPlayRoutePrediction.framework
+/System/Library/PrivateFrameworks/AirPlaySender.framework
+/System/Library/PrivateFrameworks/AirPlaySupport.framework
+/System/Library/PrivateFrameworks/AirPlaySenderKit.framework
+/System/Library/PrivateFrameworks/AirPlayReceiverKit.framework
+=== mediaremoted isUsingWiredEthernet context ===
+homepodDemoMode
+isUsingWiredEthernet
+setHomepodDemoMode:

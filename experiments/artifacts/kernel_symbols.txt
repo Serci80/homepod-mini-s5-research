@@ -1,0 +1,1804 @@
+                 U _IOFreeData
+                 U _IOLog
+                 U _IOMallocData
+                 U _IOSleep
+                 U _OSObject_typed_operator_delete
+                 U _OSObject_typed_operator_new
+                 U OSMetaClass::_RESERVEDOSMetaClass0()
+                 U OSMetaClass::_RESERVEDOSMetaClass1()
+                 U OSMetaClass::_RESERVEDOSMetaClass2()
+                 U OSMetaClass::_RESERVEDOSMetaClass3()
+                 U OSMetaClass::_RESERVEDOSMetaClass4()
+                 U OSMetaClass::_RESERVEDOSMetaClass5()
+                 U OSMetaClass::_RESERVEDOSMetaClass6()
+                 U OSMetaClass::_RESERVEDOSMetaClass7()
+                 U OSMetaClass::OSMetaClass(char const*, OSMetaClass const*, unsigned int)
+                 U OSMetaClass::~OSMetaClass()
+                 U IOUserClient::getService()
+                 U IOUserClient::initWithTask(task*, void*, unsigned int)
+                 U IOUserClient::connectClient(IOUserClient*)
+                 U IOUserClient::clientHasPrivilege(void*, char const*)
+                 U IOUserClient::clientMemoryForType(unsigned int, unsigned int*, IOMemoryDescriptor**)
+                 U IOUserClient::exportObjectToClient(task*, OSObject*, OSObject**)
+                 U IOUserClient::_RESERVEDIOUserClient0()
+                 U IOUserClient::_RESERVEDIOUserClient1()
+                 U IOUserClient::_RESERVEDIOUserClient2()
+                 U IOUserClient::_RESERVEDIOUserClient3()
+                 U IOUserClient::_RESERVEDIOUserClient4()
+                 U IOUserClient::_RESERVEDIOUserClient5()
+                 U IOUserClient::_RESERVEDIOUserClient6()
+                 U IOUserClient::_RESERVEDIOUserClient7()
+                 U IOUserClient::_RESERVEDIOUserClient8()
+                 U IOUserClient::_RESERVEDIOUserClient9()
+                 U IOUserClient::_RESERVEDIOUserClient10()
+                 U IOUserClient::_RESERVEDIOUserClient11()
+                 U IOUserClient::_RESERVEDIOUserClient12()
+                 U IOUserClient::_RESERVEDIOUserClient13()
+                 U IOUserClient::_RESERVEDIOUserClient14()
+                 U IOUserClient::_RESERVEDIOUserClient15()
+                 U IOUserClient::getExternalTrapForIndex(unsigned int)
+                 U IOUserClient::getNotificationSemaphore(unsigned int, semaphore**)
+                 U IOUserClient::getTargetAndTrapForIndex(IOService**, unsigned int)
+                 U IOUserClient::registerNotificationPort(ipc_port*, unsigned int, unsigned int)
+                 U IOUserClient::registerNotificationPort(ipc_port*, unsigned int, unsigned long long)
+                 U IOUserClient::getExternalMethodForIndex(unsigned int)
+                 U IOUserClient::getTargetAndMethodForIndex(IOService**, unsigned int)
+                 U IOUserClient::getExternalAsyncMethodForIndex(unsigned int)
+                 U IOUserClient::getAsyncTargetAndMethodForIndex(IOService**, unsigned int)
+                 U IOUserClient::init(OSDictionary*)
+                 U IOUserClient::init()
+                 U IOUserClient::Dispatch(IORPC)
+                 U IORegistryEntry::detachAbove(IORegistryPlane const*)
+                 U IORegistryEntry::setLocation(OSSymbol const*, IORegistryPlane const*)
+                 U IORegistryEntry::setLocation(char const*, IORegistryPlane const*)
+                 U IORegistryEntry::setProperty(OSString const*, OSObject*)
+                 U IORegistryEntry::setProperty(OSSymbol const*, OSObject*)
+                 U IORegistryEntry::setProperty(char const*, OSObject*)
+                 U IORegistryEntry::setProperty(char const*, void*, unsigned int)
+                 U IORegistryEntry::setProperty(char const*, char const*)
+                 U IORegistryEntry::setProperty(char const*, bool)
+                 U IORegistryEntry::setProperty(char const*, unsigned long long, unsigned int)
+                 U IORegistryEntry::attachToChild(IORegistryEntry*, IORegistryPlane const*)
+                 U IORegistryEntry::childFromPath(char const*, IORegistryPlane const*, char*, int*)
+                 U IORegistryEntry::setProperties(OSObject*)
+                 U IORegistryEntry::attachToParent(IORegistryEntry*, IORegistryPlane const*)
+                 U IORegistryEntry::removeProperty(OSString const*)
+                 U IORegistryEntry::removeProperty(OSSymbol const*)
+                 U IORegistryEntry::removeProperty(char const*)
+                 U IORegistryEntry::detachFromChild(IORegistryEntry*, IORegistryPlane const*)
+                 U IORegistryEntry::detachFromParent(IORegistryEntry*, IORegistryPlane const*)
+                 U IORegistryEntry::setPropertyTable(OSDictionary*)
+                 U IORegistryEntry::runPropertyAction(int (*)(OSObject*, void*, void*, void*, void*), OSObject*, void*, void*, void*, void*)
+                 U IORegistryEntry::_RESERVEDIORegistryEntry0()
+                 U IORegistryEntry::_RESERVEDIORegistryEntry1()
+                 U IORegistryEntry::_RESERVEDIORegistryEntry2()
+                 U IORegistryEntry::_RESERVEDIORegistryEntry3()
+                 U IORegistryEntry::_RESERVEDIORegistryEntry4()
+                 U IORegistryEntry::_RESERVEDIORegistryEntry5()
+                 U IORegistryEntry::_RESERVEDIORegistryEntry6()
+                 U IORegistryEntry::_RESERVEDIORegistryEntry7()
+                 U IORegistryEntry::_RESERVEDIORegistryEntry8()
+                 U IORegistryEntry::_RESERVEDIORegistryEntry9()
+                 U IORegistryEntry::_RESERVEDIORegistryEntry10()
+                 U IORegistryEntry::_RESERVEDIORegistryEntry11()
+                 U IORegistryEntry::_RESERVEDIORegistryEntry12()
+                 U IORegistryEntry::_RESERVEDIORegistryEntry13()
+                 U IORegistryEntry::_RESERVEDIORegistryEntry14()
+                 U IORegistryEntry::_RESERVEDIORegistryEntry15()
+                 U IORegistryEntry::_RESERVEDIORegistryEntry16()
+                 U IORegistryEntry::_RESERVEDIORegistryEntry17()
+                 U IORegistryEntry::_RESERVEDIORegistryEntry18()
+                 U IORegistryEntry::_RESERVEDIORegistryEntry19()
+                 U IORegistryEntry::_RESERVEDIORegistryEntry20()
+                 U IORegistryEntry::_RESERVEDIORegistryEntry21()
+                 U IORegistryEntry::_RESERVEDIORegistryEntry22()
+                 U IORegistryEntry::_RESERVEDIORegistryEntry23()
+                 U IORegistryEntry::_RESERVEDIORegistryEntry24()
+                 U IORegistryEntry::_RESERVEDIORegistryEntry25()
+                 U IORegistryEntry::_RESERVEDIORegistryEntry26()
+                 U IORegistryEntry::_RESERVEDIORegistryEntry27()
+                 U IORegistryEntry::_RESERVEDIORegistryEntry28()
+                 U IORegistryEntry::_RESERVEDIORegistryEntry29()
+                 U IORegistryEntry::_RESERVEDIORegistryEntry30()
+                 U IORegistryEntry::_RESERVEDIORegistryEntry31()
+                 U IORegistryEntry::setName(OSSymbol const*, IORegistryPlane const*)
+                 U IORegistryEntry::setName(char const*, IORegistryPlane const*)
+                 U IORegistryEntry::detachAll(IORegistryPlane const*)
+                 U OSMetaClassBase::safeMetaCast(OSMetaClassBase const*, OSMetaClass const*)
+                 U OSMetaClassBase::_RESERVEDOSMetaClassBase0()
+                 U OSMetaClassBase::_RESERVEDOSMetaClassBase1()
+                 U OSMetaClassBase::_RESERVEDOSMetaClassBase2()
+                 U OSMetaClassBase::_RESERVEDOSMetaClassBase3()
+                 U OSMetaClassBase::_RESERVEDOSMetaClassBase4()
+                 U OSMetaClassBase::_RESERVEDOSMetaClassBase5()
+                 U OSMetaClassBase::_RESERVEDOSMetaClassBase6()
+                 U OSMetaClassBase::_RESERVEDOSMetaClassBase7()
+                 U OSMetaClassBase::Dispatch(IORPC)
+                 U IOUserClient2022::gMetaClass
+                 U IOUserClient2022::externalMethod(unsigned int, IOExternalMethodArguments*, IOExternalMethodDispatch*, OSObject*, void*)
+                 U IOUserClient2022::dispatchExternalMethod(unsigned int, IOExternalMethodArgumentsOpaque*, IOExternalMethodDispatch2022 const*, unsigned long, OSObject*, void*)
+                 U IOUserClient2022::_RESERVEDIOUserClient20220()
+                 U IOUserClient2022::_RESERVEDIOUserClient20221()
+                 U IOUserClient2022::_RESERVEDIOUserClient20222()
+                 U IOUserClient2022::_RESERVEDIOUserClient20223()
+                 U IOUserClient2022::IOUserClient2022(OSMetaClass const*)
+                 U IOUserClient2022::~IOUserClient2022()
+                 U IOMemoryDescriptor::withAddressRange(unsigned long long, unsigned long long, unsigned int, task*)
+                 U OSObject::_RESERVEDOSObject0()
+                 U OSObject::_RESERVEDOSObject1()
+                 U OSObject::_RESERVEDOSObject2()
+                 U OSObject::_RESERVEDOSObject3()
+                 U OSObject::_RESERVEDOSObject4()
+                 U OSObject::_RESERVEDOSObject5()
+                 U OSObject::_RESERVEDOSObject6()
+                 U OSObject::_RESERVEDOSObject7()
+                 U OSObject::_RESERVEDOSObject8()
+                 U OSObject::_RESERVEDOSObject9()
+                 U OSObject::_RESERVEDOSObject10()
+                 U OSObject::_RESERVEDOSObject11()
+                 U OSObject::_RESERVEDOSObject12()
+                 U OSObject::_RESERVEDOSObject13()
+                 U OSObject::_RESERVEDOSObject14()
+                 U OSObject::_RESERVEDOSObject15()
+                 U IOService::adjustBusy(int)
+                 U IOService::gMetaClass
+                 U IOService::handleOpen(IOService*, unsigned int, void*)
+                 U IOService::joinPMtree(IOService*)
+                 U IOService::handleClose(IOService*, unsigned int)
+                 U IOService::didTerminate(IOService*, unsigned int, bool*)
+                 U IOService::getBusyState()
+                 U IOService::getResources()
+                 U IOService::requestProbe(unsigned int)
+                 U IOService::tellChangeUp(unsigned long)
+                 U IOService::updateReport(IOReportChannelList*, unsigned int, void*, void*)
+                 U IOService::addPowerChild(IOService*)
+                 U IOService::askChangeDown(unsigned long)
+                 U IOService::matchLocation(IOService*)
+                 U IOService::messageClient(unsigned int, OSObject*, void*, unsigned long)
+                 U IOService::newUserClient(task*, void*, unsigned int, OSDictionary*, IOUserClient**)
+                 U IOService::newUserClient(task*, void*, unsigned int, IOUserClient**)
+                 U IOService::setPowerState(unsigned long, IOService*)
+                 U IOService::willTerminate(IOService*, unsigned int)
+                 U IOService::activityTickle(unsigned long, unsigned long)
+                 U IOService::applyToClients(void (*)(IOService*, void*), void*)
+                 U IOService::causeInterrupt(int)
+                 U IOService::messageClients(unsigned int, void*, unsigned long)
+                 U IOService::tellChangeDown(unsigned long)
+                 U IOService::compareProperty(OSDictionary*, OSString const*)
+                 U IOService::compareProperty(OSDictionary*, char const*)
+                 U IOService::configureReport(IOReportChannelList*, unsigned int, void*, void*)
+                 U IOService::enableInterrupt(int)
+                 U IOService::errnoFromReturn(int)
+                 U IOService::getDeviceMemory()
+                 U IOService::nextIdleTimeout(unsigned long long, unsigned long long, unsigned int)
+                 U IOService::powerChangeDone(unsigned long)
+                 U IOService::registerService(unsigned int)
+                 U IOService::setDeviceMemory(OSArray*)
+                 U IOService::terminateClient(IOService*, unsigned int)
+                 U IOService::allowPowerChange(unsigned long)
+                 U IOService::applyToProviders(void (*)(IOService*, void*), void*)
+                 U IOService::disableInterrupt(int)
+                 U IOService::getInterruptType(int, int*)
+                 U IOService::registerInterest(OSSymbol const*, int (*)(void*, void*, unsigned int, IOService*, void*, unsigned long), void*, void*)
+                 U IOService::removePowerChild(IOPowerConnection*)
+                 U IOService::requestTerminate(IOService*, unsigned int)
+                 U IOService::stringFromReturn(int)
+                 U IOService::tellNoChangeDown(unsigned long)
+                 U IOService::addNeededResource(char const*)
+                 U IOService::applyToInterested(OSSymbol const*, void (*)(OSObject*, void*), void*)
+                 U IOService::cancelPowerChange(unsigned long)
+                 U IOService::compareProperties(OSDictionary*, OSCollection*)
+                 U IOService::getAggressiveness(unsigned long, unsigned long*)
+                 U IOService::registerInterrupt(int, OSObject*, void (*)(OSObject*, void*, IOService*, int), void*)
+                 U IOService::setAggressiveness(unsigned long, unsigned long)
+                 U IOService::lockForArbitration(bool)
+                 U IOService::matchPropertyTable(OSDictionary*)
+                 U IOService::matchPropertyTable(OSDictionary*, int*)
+                 U IOService::setIdleTimerPeriod(unsigned long)
+                 U IOService::systemWillShutdown(unsigned int)
+                 U IOService::_RESERVEDIOService0()
+                 U IOService::_RESERVEDIOService1()
+                 U IOService::_RESERVEDIOService2()
+                 U IOService::_RESERVEDIOService3()
+                 U IOService::_RESERVEDIOService4()
+                 U IOService::_RESERVEDIOService5()
+                 U IOService::_RESERVEDIOService6()
+                 U IOService::_RESERVEDIOService7()
+                 U IOService::_RESERVEDIOService8()
+                 U IOService::_RESERVEDIOService9()
+                 U IOService::registerPowerDriver(IOService*, IOPMPowerState*, unsigned long)
+                 U IOService::unregisterInterrupt(int)
+                 U IOService::_RESERVEDIOService10()
+                 U IOService::_RESERVEDIOService11()
+                 U IOService::_RESERVEDIOService12()
+                 U IOService::_RESERVEDIOService13()
+                 U IOService::_RESERVEDIOService14()
+                 U IOService::_RESERVEDIOService15()
+                 U IOService::_RESERVEDIOService16()
+                 U IOService::_RESERVEDIOService17()
+                 U IOService::_RESERVEDIOService18()
+                 U IOService::_RESERVEDIOService19()
+                 U IOService::_RESERVEDIOService20()
+                 U IOService::_RESERVEDIOService21()
+                 U IOService::_RESERVEDIOService22()
+                 U IOService::_RESERVEDIOService23()
+                 U IOService::_RESERVEDIOService24()
+                 U IOService::_RESERVEDIOService25()
+                 U IOService::_RESERVEDIOService26()
+                 U IOService::_RESERVEDIOService27()
+                 U IOService::_RESERVEDIOService28()
+                 U IOService::_RESERVEDIOService29()
+                 U IOService::_RESERVEDIOService30()
+                 U IOService::_RESERVEDIOService31()
+                 U IOService::_RESERVEDIOService32()
+                 U IOService::_RESERVEDIOService33()
+                 U IOService::_RESERVEDIOService34()
+                 U IOService::_RESERVEDIOService35()
+                 U IOService::_RESERVEDIOService36()
+                 U IOService::_RESERVEDIOService37()
+                 U IOService::_RESERVEDIOService38()
+                 U IOService::_RESERVEDIOService39()
+                 U IOService::_RESERVEDIOService40()
+                 U IOService::_RESERVEDIOService41()
+                 U IOService::_RESERVEDIOService42()
+                 U IOService::_RESERVEDIOService43()
+                 U IOService::_RESERVEDIOService44()
+                 U IOService::_RESERVEDIOService45()
+                 U IOService::_RESERVEDIOService46()
+                 U IOService::_RESERVEDIOService47()
+                 U IOService::callPlatformFunction(OSSymbol const*, bool, void*, void*, void*, void*)
+                 U IOService::callPlatformFunction(char const*, bool, void*, void*, void*, void*)
+                 U IOService::getDeviceMemoryCount()
+                 U IOService::unlockForArbitration()
+                 U IOService::powerStateDidChangeTo(unsigned long, unsigned long, IOService*)
+                 U IOService::copyClientWithCategory(OSSymbol const*)
+                 U IOService::powerStateWillChangeTo(unsigned long, unsigned long, IOService*)
+                 U IOService::acknowledgeNotification(void*, unsigned int)
+                 U IOService::requestPowerDomainState(unsigned long, IOPowerConnection*, unsigned long)
+                 U IOService::getDeviceMemoryWithIndex(unsigned int)
+                 U IOService::mapDeviceMemoryWithIndex(unsigned int, unsigned int)
+                 U IOService::powerStateForDomainState(unsigned long)
+                 U IOService::maxCapabilityForDomainState(unsigned long)
+                 U IOService::initialPowerStateForDomainState(unsigned long)
+                 U IOService::init(OSDictionary*)
+                 U IOService::init(IORegistryEntry*, IORegistryPlane const*)
+                 U IOService::stop(IOService*)
+                 U IOService::probe(IOService*, int*)
+                 U IOService::start(IOService*)
+                 U IOService::PMinit()
+                 U IOService::PMstop()
+                 U IOService::attach(IOService*)
+                 U IOService::detach(IOService*)
+                 U IOService::message(unsigned int, IOService*, void*)
+                 U IOService::Dispatch(IORPC)
+                 U IOService::finalize(unsigned int)
+                 U IOService::terminate(unsigned int)
+                 U IOService::IOService(OSMetaClass const*)
+                 U IOService::~IOService()
+                 U OSMetaClass::getMetaClass() const
+                 U OSMetaClass::taggedRetain(void const*) const
+                 U OSMetaClass::taggedRelease(void const*) const
+                 U OSMetaClass::taggedRelease(void const*, int) const
+                 U OSMetaClass::getRetainCount() const
+                 U OSMetaClass::reservedCalled(int) const
+                 U OSMetaClass::instanceConstructed() const
+                 U OSMetaClass::retain() const
+                 U OSMetaClass::release(int) const
+                 U OSMetaClass::release() const
+                 U OSMetaClass::serialize(OSSerialize*) const
+                 U IORegistryEntry::compareName(OSString*, OSString**) const
+                 U IORegistryEntry::getLocation(IORegistryPlane const*) const
+                 U IORegistryEntry::getProperty(OSString const*) const
+                 U IORegistryEntry::getProperty(OSString const*, IORegistryPlane const*, unsigned int) const
+                 U IORegistryEntry::getProperty(OSSymbol const*) const
+                 U IORegistryEntry::getProperty(OSSymbol const*, IORegistryPlane const*, unsigned int) const
+                 U IORegistryEntry::getProperty(char const*) const
+                 U IORegistryEntry::getProperty(char const*, IORegistryPlane const*, unsigned int) const
+                 U IORegistryEntry::compareNames(OSObject*, OSString**) const
+                 U IORegistryEntry::copyLocation(IORegistryPlane const*) const
+                 U IORegistryEntry::copyProperty(OSString const*) const
+                 U IORegistryEntry::copyProperty(OSString const*, IORegistryPlane const*, unsigned int) const
+                 U IORegistryEntry::copyProperty(OSSymbol const*) const
+                 U IORegistryEntry::copyProperty(OSSymbol const*, IORegistryPlane const*, unsigned int) const
+                 U IORegistryEntry::copyProperty(char const*) const
+                 U IORegistryEntry::copyProperty(char const*, IORegistryPlane const*, unsigned int) const
+                 U IORegistryEntry::getChildEntry(IORegistryPlane const*) const
+                 U IORegistryEntry::applyToParents(void (*)(IORegistryEntry*, void*), void*, IORegistryPlane const*) const
+                 U IORegistryEntry::copyChildEntry(IORegistryPlane const*) const
+                 U IORegistryEntry::getParentEntry(IORegistryPlane const*) const
+                 U IORegistryEntry::applyToChildren(void (*)(IORegistryEntry*, void*), void*, IORegistryPlane const*) const
+                 U IORegistryEntry::copyParentEntry(IORegistryPlane const*) const
+                 U IORegistryEntry::getChildIterator(IORegistryPlane const*) const
+                 U IORegistryEntry::getPathComponent(char*, int*, IORegistryPlane const*) const
+                 U IORegistryEntry::getParentIterator(IORegistryPlane const*) const
+                 U IORegistryEntry::dictionaryWithProperties() const
+                 U IORegistryEntry::getName(IORegistryPlane const*) const
+                 U IORegistryEntry::getPath(char*, int*, IORegistryPlane const*) const
+                 U IORegistryEntry::inPlane(IORegistryPlane const*) const
+                 U IORegistryEntry::isChild(IORegistryEntry*, IORegistryPlane const*, bool) const
+                 U IORegistryEntry::copyName(IORegistryPlane const*) const
+                 U IORegistryEntry::getDepth(IORegistryPlane const*) const
+                 U IORegistryEntry::isParent(IORegistryEntry*, IORegistryPlane const*, bool) const
+                 U OSMetaClassBase::isEqualTo(OSMetaClassBase const*) const
+                 U OSObject::taggedRetain(void const*) const
+                 U OSObject::taggedRelease(void const*) const
+                 U OSObject::taggedRelease(void const*, int) const
+                 U OSObject::getRetainCount() const
+                 U OSObject::retain() const
+                 U OSObject::release(int) const
+                 U OSObject::release() const
+                 U OSObject::serialize(OSSerialize*) const
+                 U IOService::isInactive() const
+                 U IOService::getProvider() const
+                 U IOService::getWorkLoop() const
+                 U IOService::handleIsOpen(IOService const*) const
+                 U IOService::getClientIterator() const
+                 U IOService::getProviderIterator() const
+                 U IOService::serializeProperties(OSSerialize*) const
+                 U IOService::getOpenClientIterator() const
+                 U IOService::getOpenProviderIterator() const
+                 U IOService::isOpen(IOService const*) const
+                 U IOService::getState() const
+                 U IOService::getClient() const
+                 U vtable for IOUserClient
+                 U vtable for IOService
+                 U ___cxa_pure_virtual
+                 U _kOSBooleanTrue
+fffffe0007d8bca8 A vtable for IOUserClient
+fffffe0007dbf6d0 A vtable for IOService
+fffffe0007dc1a40 A _kOSBooleanTrue
+fffffe00082262a0 S AppleUVDMUserClient::metaClass
+fffffe00082262a8 S AppleUVDMUserClient::superClass
+fffffe00082262b0 S vtable for AppleUVDMUserClient
+fffffe0008226c80 S vtable for AppleUVDMUserClient::MetaClass
+fffffe0008226d88 s AppleUVDMUserClient::externalMethod(unsigned int, IOExternalMethodArgumentsOpaque*)::dispatchArray
+fffffe0008226ea0 S AppleUVDMEndpointInterface::metaClass
+fffffe0008226ea8 S AppleUVDMEndpointInterface::superClass
+fffffe0008226eb0 S vtable for AppleUVDMEndpointInterface
+fffffe00082277c0 S vtable for AppleUVDMEndpointInterface::MetaClass
+fffffe00082278c8 s AppleUVDMUserClient_ktv
+fffffe0008227908 s AppleUVDMEndpointInterface_ktv
+fffffe0008fb2fa0 A OSMetaClassBase::_RESERVEDOSMetaClassBase7()
+fffffe0008fb2fd4 A OSMetaClassBase::_RESERVEDOSMetaClassBase6()
+fffffe0008fb3008 A OSMetaClassBase::_RESERVEDOSMetaClassBase5()
+fffffe0008fb303c A OSMetaClassBase::_RESERVEDOSMetaClassBase4()
+fffffe0008fb3070 A OSMetaClassBase::_RESERVEDOSMetaClassBase3()
+fffffe0008fb30a4 A OSMetaClassBase::_RESERVEDOSMetaClassBase2()
+fffffe0008fb30d8 A OSMetaClassBase::_RESERVEDOSMetaClassBase1()
+fffffe0008fb310c A OSMetaClassBase::_RESERVEDOSMetaClassBase0()
+fffffe0008fb313c A OSMetaClassBase::isEqualTo(OSMetaClassBase const*) const
+fffffe0008fb315c A OSMetaClass::_RESERVEDOSMetaClass7()
+fffffe0008fb3190 A OSMetaClass::_RESERVEDOSMetaClass6()
+fffffe0008fb31c4 A OSMetaClass::_RESERVEDOSMetaClass5()
+fffffe0008fb31f8 A OSMetaClass::_RESERVEDOSMetaClass4()
+fffffe0008fb322c A OSMetaClass::_RESERVEDOSMetaClass3()
+fffffe0008fb3260 A OSMetaClass::_RESERVEDOSMetaClass2()
+fffffe0008fb3294 A OSMetaClass::_RESERVEDOSMetaClass1()
+fffffe0008fb32c8 A OSMetaClass::_RESERVEDOSMetaClass0()
+fffffe0008fb3304 A OSMetaClass::taggedRelease(void const*, int) const
+fffffe0008fb330c A OSMetaClass::taggedRelease(void const*) const
+fffffe0008fb3314 A OSMetaClass::taggedRetain(void const*) const
+fffffe0008fb331c A OSMetaClass::getMetaClass() const
+fffffe0008fb332c A OSMetaClass::serialize(OSSerialize*) const
+fffffe0008fb3358 A OSMetaClass::release() const
+fffffe0008fb3360 A OSMetaClass::retain() const
+fffffe0008fb3368 A OSMetaClass::getRetainCount() const
+fffffe0008fb3374 A OSMetaClass::release(int) const
+fffffe0008fb364c A OSMetaClass::OSMetaClass(char const*, OSMetaClass const*, unsigned int)
+fffffe0008fb3814 A OSMetaClassBase::safeMetaCast(OSMetaClassBase const*, OSMetaClass const*)
+fffffe0008fb4320 A OSMetaClass::~OSMetaClass()
+fffffe0008fb4ddc A OSMetaClass::instanceConstructed() const
+fffffe0008fb6258 A OSMetaClass::reservedCalled(int) const
+fffffe0008fb6960 A OSObject::_RESERVEDOSObject15()
+fffffe0008fb697c A OSObject::_RESERVEDOSObject14()
+fffffe0008fb6998 A OSObject::_RESERVEDOSObject13()
+fffffe0008fb69b4 A OSObject::_RESERVEDOSObject12()
+fffffe0008fb69d0 A OSObject::_RESERVEDOSObject11()
+fffffe0008fb69ec A OSObject::_RESERVEDOSObject10()
+fffffe0008fb6a08 A OSObject::_RESERVEDOSObject9()
+fffffe0008fb6a24 A OSObject::_RESERVEDOSObject8()
+fffffe0008fb6a40 A OSObject::_RESERVEDOSObject7()
+fffffe0008fb6a5c A OSObject::_RESERVEDOSObject6()
+fffffe0008fb6a78 A OSObject::_RESERVEDOSObject5()
+fffffe0008fb6a94 A OSObject::_RESERVEDOSObject4()
+fffffe0008fb6ab0 A OSObject::_RESERVEDOSObject3()
+fffffe0008fb6acc A OSObject::_RESERVEDOSObject2()
+fffffe0008fb6ae8 A OSObject::_RESERVEDOSObject1()
+fffffe0008fb6b04 A OSObject::_RESERVEDOSObject0()
+fffffe0008fb6ba4 A OSObject::taggedRelease(void const*, int) const
+fffffe0008fb6d0c A OSObject::taggedRelease(void const*) const
+fffffe0008fb6d3c A OSObject::taggedRetain(void const*) const
+fffffe0008fb6dcc A OSObject::serialize(OSSerialize*) const
+fffffe0008fb6f88 A OSObject::release() const
+fffffe0008fb6fb8 A OSObject::retain() const
+fffffe0008fb6fe8 A OSObject::getRetainCount() const
+fffffe0008fb6ff4 A OSObject::release(int) const
+fffffe0008fb76d4 A _OSObject_typed_operator_new
+fffffe0008fb7738 A _OSObject_typed_operator_delete
+fffffe0008ff32a4 A ___cxa_pure_virtual
+fffffe0009017bb0 A IOService::Dispatch(IORPC)
+fffffe000901e7ec A IOUserClient::Dispatch(IORPC)
+fffffe0009031b84 A _IOMallocData
+fffffe0009031de4 A _IOFreeData
+fffffe0009032100 A _IOSleep
+fffffe0009032138 A _IOLog
+fffffe000903ac60 A IORegistryEntry::childFromPath(char const*, IORegistryPlane const*, char*, int*)
+fffffe000903b478 A IORegistryEntry::getPathComponent(char*, int*, IORegistryPlane const*) const
+fffffe000903b5c4 A IORegistryEntry::getPath(char*, int*, IORegistryPlane const*) const
+fffffe000903c044 A IORegistryEntry::setLocation(char const*, IORegistryPlane const*)
+fffffe000903c0f0 A IORegistryEntry::setLocation(OSSymbol const*, IORegistryPlane const*)
+fffffe000903c198 A IORegistryEntry::copyLocation(IORegistryPlane const*) const
+fffffe000903c284 A IORegistryEntry::getLocation(IORegistryPlane const*) const
+fffffe000903c330 A IORegistryEntry::setName(char const*, IORegistryPlane const*)
+fffffe000903c3dc A IORegistryEntry::setName(OSSymbol const*, IORegistryPlane const*)
+fffffe000903c4f8 A IORegistryEntry::compareName(OSString*, OSString**) const
+fffffe000903c5f0 A IORegistryEntry::compareNames(OSObject*, OSString**) const
+fffffe000903c844 A IORegistryEntry::copyName(IORegistryPlane const*) const
+fffffe000903c994 A IORegistryEntry::getName(IORegistryPlane const*) const
+fffffe000903cad8 A IORegistryEntry::detachAll(IORegistryPlane const*)
+fffffe000903d7ec A IORegistryEntry::detachAbove(IORegistryPlane const*)
+fffffe000903d938 A IORegistryEntry::detachFromChild(IORegistryEntry*, IORegistryPlane const*)
+fffffe000903db10 A IORegistryEntry::attachToChild(IORegistryEntry*, IORegistryPlane const*)
+fffffe000903dcb8 A IORegistryEntry::detachFromParent(IORegistryEntry*, IORegistryPlane const*)
+fffffe000903de90 A IORegistryEntry::attachToParent(IORegistryEntry*, IORegistryPlane const*)
+fffffe000903e2f4 A IORegistryEntry::getDepth(IORegistryPlane const*) const
+fffffe000903e4ec A IORegistryEntry::inPlane(IORegistryPlane const*) const
+fffffe000903e738 A IORegistryEntry::isParent(IORegistryEntry*, IORegistryPlane const*, bool) const
+fffffe000903e954 A IORegistryEntry::isChild(IORegistryEntry*, IORegistryPlane const*, bool) const
+fffffe000903eb70 A IORegistryEntry::getChildEntry(IORegistryPlane const*) const
+fffffe000903ebe8 A IORegistryEntry::applyToChildren(void (*)(IORegistryEntry*, void*), void*, IORegistryPlane const*) const
+fffffe000903ede0 A IORegistryEntry::getChildIterator(IORegistryPlane const*) const
+fffffe000903f070 A IORegistryEntry::getParentEntry(IORegistryPlane const*) const
+fffffe000903f0e8 A IORegistryEntry::applyToParents(void (*)(IORegistryEntry*, void*), void*, IORegistryPlane const*) const
+fffffe000903f2e0 A IORegistryEntry::getParentIterator(IORegistryPlane const*) const
+fffffe000903f570 A IORegistryEntry::setProperties(OSObject*)
+fffffe000903f6a8 A IORegistryEntry::dictionaryWithProperties() const
+fffffe000903f814 A IORegistryEntry::copyProperty(char const*) const
+fffffe000903f908 A IORegistryEntry::copyProperty(OSString const*) const
+fffffe000903f9fc A IORegistryEntry::copyProperty(OSSymbol const*) const
+fffffe000903faf0 A IORegistryEntry::getProperty(char const*, IORegistryPlane const*, unsigned int) const
+fffffe000903fd14 A IORegistryEntry::getProperty(OSString const*, IORegistryPlane const*, unsigned int) const
+fffffe000903ff38 A IORegistryEntry::getProperty(OSSymbol const*, IORegistryPlane const*, unsigned int) const
+fffffe000904015c A IORegistryEntry::getProperty(char const*) const
+fffffe00090401ec A IORegistryEntry::getProperty(OSString const*) const
+fffffe000904027c A IORegistryEntry::getProperty(OSSymbol const*) const
+fffffe0009040340 A IORegistryEntry::removeProperty(char const*)
+fffffe00090403c8 A IORegistryEntry::removeProperty(OSString const*)
+fffffe0009040450 A IORegistryEntry::removeProperty(OSSymbol const*)
+fffffe0009040510 A IORegistryEntry::setProperty(char const*, void*, unsigned int)
+fffffe0009040664 A IORegistryEntry::setProperty(char const*, unsigned long long, unsigned int)
+fffffe00090407b8 A IORegistryEntry::setProperty(char const*, bool)
+fffffe0009040890 A IORegistryEntry::setProperty(char const*, char const*)
+fffffe0009040968 A IORegistryEntry::setProperty(char const*, OSObject*)
+fffffe0009040a08 A IORegistryEntry::setProperty(OSString const*, OSObject*)
+fffffe0009040aa8 A IORegistryEntry::setProperty(OSSymbol const*, OSObject*)
+fffffe0009040c48 A IORegistryEntry::setPropertyTable(OSDictionary*)
+fffffe0009041110 A IORegistryEntry::_RESERVEDIORegistryEntry31()
+fffffe000904112c A IORegistryEntry::_RESERVEDIORegistryEntry30()
+fffffe0009041148 A IORegistryEntry::_RESERVEDIORegistryEntry29()
+fffffe0009041164 A IORegistryEntry::_RESERVEDIORegistryEntry28()
+fffffe0009041180 A IORegistryEntry::_RESERVEDIORegistryEntry27()
+fffffe000904119c A IORegistryEntry::_RESERVEDIORegistryEntry26()
+fffffe00090411b8 A IORegistryEntry::_RESERVEDIORegistryEntry25()
+fffffe00090411d4 A IORegistryEntry::_RESERVEDIORegistryEntry24()
+fffffe00090411f0 A IORegistryEntry::_RESERVEDIORegistryEntry23()
+fffffe000904120c A IORegistryEntry::_RESERVEDIORegistryEntry22()
+fffffe0009041228 A IORegistryEntry::_RESERVEDIORegistryEntry21()
+fffffe0009041244 A IORegistryEntry::_RESERVEDIORegistryEntry20()
+fffffe0009041260 A IORegistryEntry::_RESERVEDIORegistryEntry19()
+fffffe000904127c A IORegistryEntry::_RESERVEDIORegistryEntry18()
+fffffe0009041298 A IORegistryEntry::_RESERVEDIORegistryEntry17()
+fffffe00090412b4 A IORegistryEntry::_RESERVEDIORegistryEntry16()
+fffffe00090412d0 A IORegistryEntry::_RESERVEDIORegistryEntry15()
+fffffe00090412ec A IORegistryEntry::_RESERVEDIORegistryEntry14()
+fffffe0009041308 A IORegistryEntry::_RESERVEDIORegistryEntry13()
+fffffe0009041324 A IORegistryEntry::_RESERVEDIORegistryEntry12()
+fffffe0009041340 A IORegistryEntry::_RESERVEDIORegistryEntry11()
+fffffe000904135c A IORegistryEntry::_RESERVEDIORegistryEntry10()
+fffffe0009041378 A IORegistryEntry::_RESERVEDIORegistryEntry9()
+fffffe0009041394 A IORegistryEntry::_RESERVEDIORegistryEntry8()
+fffffe00090413b0 A IORegistryEntry::_RESERVEDIORegistryEntry7()
+fffffe00090413cc A IORegistryEntry::_RESERVEDIORegistryEntry6()
+fffffe00090413e8 A IORegistryEntry::_RESERVEDIORegistryEntry5()
+fffffe0009041404 A IORegistryEntry::_RESERVEDIORegistryEntry4()
+fffffe0009041420 A IORegistryEntry::_RESERVEDIORegistryEntry3()
+fffffe000904143c A IORegistryEntry::_RESERVEDIORegistryEntry2()
+fffffe0009041458 A IORegistryEntry::_RESERVEDIORegistryEntry1()
+fffffe0009041474 A IORegistryEntry::_RESERVEDIORegistryEntry0()
+fffffe0009041490 A IORegistryEntry::runPropertyAction(int (*)(OSObject*, void*, void*, void*, void*), OSObject*, void*, void*, void*, void*)
+fffffe0009041568 A IORegistryEntry::copyChildEntry(IORegistryPlane const*) const
+fffffe0009041644 A IORegistryEntry::copyParentEntry(IORegistryPlane const*) const
+fffffe0009041720 A IORegistryEntry::copyProperty(OSSymbol const*, IORegistryPlane const*, unsigned int) const
+fffffe0009041944 A IORegistryEntry::copyProperty(OSString const*, IORegistryPlane const*, unsigned int) const
+fffffe0009041b68 A IORegistryEntry::copyProperty(char const*, IORegistryPlane const*, unsigned int) const
+fffffe0009044e38 A IOService::errnoFromReturn(int)
+fffffe0009045040 A IOService::stringFromReturn(int)
+fffffe00090450c8 A IOService::newUserClient(task*, void*, unsigned int, IOUserClient**)
+fffffe00090450d8 A IOService::newUserClient(task*, void*, unsigned int, OSDictionary*, IOUserClient**)
+fffffe0009045500 A IOService::acknowledgeNotification(void*, unsigned int)
+fffffe0009045510 A IOService::applyToInterested(OSSymbol const*, void (*)(OSObject*, void*), void*)
+fffffe00090459a0 A IOService::applyToClients(void (*)(IOService*, void*), void*)
+fffffe00090459dc A IOService::applyToProviders(void (*)(IOService*, void*), void*)
+fffffe0009045a18 A IOService::registerInterest(OSSymbol const*, int (*)(void*, void*, unsigned int, IOService*, void*, unsigned long), void*, void*)
+fffffe00090463e0 A IOService::messageClients(unsigned int, void*, unsigned long)
+fffffe00090464c4 A IOService::messageClient(unsigned int, OSObject*, void*, unsigned long)
+fffffe00090467f8 A IOService::message(unsigned int, IOService*, void*)
+fffffe0009046808 A IOService::requestProbe(unsigned int)
+fffffe0009046818 A IOService::causeInterrupt(int)
+fffffe0009046c38 A IOService::disableInterrupt(int)
+fffffe0009046cf8 A IOService::enableInterrupt(int)
+fffffe0009046db8 A IOService::getInterruptType(int, int*)
+fffffe0009046ec0 A IOService::unregisterInterrupt(int)
+fffffe0009046fb8 A IOService::registerInterrupt(int, OSObject*, void (*)(OSObject*, void*, IOService*, int), void*)
+fffffe00090470dc A IOService::setDeviceMemory(OSArray*)
+fffffe000904711c A IOService::getDeviceMemory()
+fffffe00090471b8 A IOService::mapDeviceMemoryWithIndex(unsigned int, unsigned int)
+fffffe0009047248 A IOService::getDeviceMemoryWithIndex(unsigned int)
+fffffe0009047328 A IOService::getDeviceMemoryCount()
+fffffe0009047400 A IOService::getResources()
+fffffe000904740c A IOService::callPlatformFunction(char const*, bool, void*, void*, void*, void*)
+fffffe00090474ec A IOService::callPlatformFunction(OSSymbol const*, bool, void*, void*, void*, void*)
+fffffe0009047ac4 A IOService::getOpenClientIterator() const
+fffffe0009048008 A IOService::getClientIterator() const
+fffffe0009048044 A IOService::getClient() const
+fffffe0009048080 A IOService::getOpenProviderIterator() const
+fffffe0009048204 A IOService::getProviderIterator() const
+fffffe0009048240 A IOService::getWorkLoop() const
+fffffe00090482bc A IOService::getProvider() const
+fffffe0009048348 A IOService::detach(IOService*)
+fffffe000904f050 A IOService::attach(IOService*)
+fffffe000904f598 A IOService::compareProperties(OSDictionary*, OSCollection*)
+fffffe000904f770 A IOService::compareProperty(OSDictionary*, OSString const*)
+fffffe000904f87c A IOService::compareProperty(OSDictionary*, char const*)
+fffffe000904f988 A IOService::addNeededResource(char const*)
+fffffe000904fc78 A IOService::matchLocation(IOService*)
+fffffe000904fd08 A IOService::matchPropertyTable(OSDictionary*)
+fffffe000904fd14 A IOService::matchPropertyTable(OSDictionary*, int*)
+fffffe000904fd48 A IOService::adjustBusy(int)
+fffffe000904fdd4 A IOService::getBusyState()
+fffffe000904fde4 A IOService::terminateClient(IOService*, unsigned int)
+fffffe000904fe94 A IOService::unlockForArbitration()
+fffffe00090500c0 A IOService::lockForArbitration(bool)
+fffffe00090505cc A IOService::finalize(unsigned int)
+fffffe0009050bb8 A IOService::terminate(unsigned int)
+fffffe0009051f4c A IOService::handleIsOpen(IOService const*) const
+fffffe0009051f70 A IOService::handleClose(IOService*, unsigned int)
+fffffe0009051f8c A IOService::handleOpen(IOService*, unsigned int, void*)
+fffffe0009052020 A IOService::isOpen(IOService const*) const
+fffffe00090524c8 A IOService::stop(IOService*)
+fffffe00090524f0 A IOService::start(IOService*)
+fffffe00090524fc A IOService::probe(IOService*, int*)
+fffffe0009052504 A IOService::registerService(unsigned int)
+fffffe000905a30c A IOService::getState() const
+fffffe000905a318 A IOService::_RESERVEDIOService47()
+fffffe000905a334 A IOService::_RESERVEDIOService46()
+fffffe000905a350 A IOService::_RESERVEDIOService45()
+fffffe000905a36c A IOService::_RESERVEDIOService44()
+fffffe000905a388 A IOService::_RESERVEDIOService43()
+fffffe000905a3a4 A IOService::_RESERVEDIOService42()
+fffffe000905a3c0 A IOService::_RESERVEDIOService41()
+fffffe000905a3dc A IOService::_RESERVEDIOService40()
+fffffe000905a3f8 A IOService::_RESERVEDIOService39()
+fffffe000905a414 A IOService::_RESERVEDIOService38()
+fffffe000905a430 A IOService::_RESERVEDIOService37()
+fffffe000905a44c A IOService::_RESERVEDIOService36()
+fffffe000905a468 A IOService::_RESERVEDIOService35()
+fffffe000905a484 A IOService::_RESERVEDIOService34()
+fffffe000905a4a0 A IOService::_RESERVEDIOService33()
+fffffe000905a4bc A IOService::_RESERVEDIOService32()
+fffffe000905a4d8 A IOService::_RESERVEDIOService31()
+fffffe000905a4f4 A IOService::_RESERVEDIOService30()
+fffffe000905a510 A IOService::_RESERVEDIOService29()
+fffffe000905a52c A IOService::_RESERVEDIOService28()
+fffffe000905a548 A IOService::_RESERVEDIOService27()
+fffffe000905a564 A IOService::_RESERVEDIOService26()
+fffffe000905a580 A IOService::_RESERVEDIOService25()
+fffffe000905a59c A IOService::_RESERVEDIOService24()
+fffffe000905a5b8 A IOService::_RESERVEDIOService23()
+fffffe000905a5d4 A IOService::_RESERVEDIOService22()
+fffffe000905a5f0 A IOService::_RESERVEDIOService21()
+fffffe000905a60c A IOService::_RESERVEDIOService20()
+fffffe000905a628 A IOService::_RESERVEDIOService19()
+fffffe000905a644 A IOService::_RESERVEDIOService18()
+fffffe000905a660 A IOService::_RESERVEDIOService17()
+fffffe000905a67c A IOService::_RESERVEDIOService16()
+fffffe000905a698 A IOService::_RESERVEDIOService15()
+fffffe000905a6b4 A IOService::_RESERVEDIOService14()
+fffffe000905a6d0 A IOService::_RESERVEDIOService13()
+fffffe000905a6ec A IOService::_RESERVEDIOService12()
+fffffe000905a708 A IOService::_RESERVEDIOService11()
+fffffe000905a724 A IOService::_RESERVEDIOService10()
+fffffe000905a740 A IOService::_RESERVEDIOService9()
+fffffe000905a75c A IOService::_RESERVEDIOService8()
+fffffe000905a778 A IOService::_RESERVEDIOService7()
+fffffe000905a794 A IOService::_RESERVEDIOService6()
+fffffe000905a7b0 A IOService::_RESERVEDIOService5()
+fffffe000905a7cc A IOService::_RESERVEDIOService4()
+fffffe000905a7e8 A IOService::_RESERVEDIOService3()
+fffffe000905a804 A IOService::_RESERVEDIOService2()
+fffffe000905a820 A IOService::_RESERVEDIOService1()
+fffffe000905a83c A IOService::_RESERVEDIOService0()
+fffffe000905a858 A IOService::updateReport(IOReportChannelList*, unsigned int, void*, void*)
+fffffe000905ab40 A IOService::configureReport(IOReportChannelList*, unsigned int, void*, void*)
+fffffe000905ae24 A IOService::copyClientWithCategory(OSSymbol const*)
+fffffe000905aff8 A IOService::didTerminate(IOService*, unsigned int, bool*)
+fffffe000905b170 A IOService::willTerminate(IOService*, unsigned int)
+fffffe000905b208 A IOService::requestTerminate(IOService*, unsigned int)
+fffffe000905b2bc A IOService::init(IORegistryEntry*, IORegistryPlane const*)
+fffffe000905b37c A IOService::serializeProperties(OSSerialize*) const
+fffffe000905b384 A IOService::init(OSDictionary*)
+fffffe00090623a4 A IOService::IOService(OSMetaClass const*)
+fffffe00090623fc A IOService::~IOService()
+fffffe00090633cc A IOService::isInactive() const
+fffffe000906ebe0 A IOService::PMinit()
+fffffe000908417c A IOService::joinPMtree(IOService*)
+fffffe00090841c0 A IOService::PMstop()
+fffffe0009084618 A IOService::addPowerChild(IOService*)
+fffffe0009085354 A IOService::removePowerChild(IOPowerConnection*)
+fffffe00090855e4 A IOService::registerPowerDriver(IOService*, IOPMPowerState*, unsigned long)
+fffffe0009086350 A IOService::requestPowerDomainState(unsigned long, IOPowerConnection*, unsigned long)
+fffffe0009087364 A IOService::activityTickle(unsigned long, unsigned long)
+fffffe00090873d0 A IOService::setIdleTimerPeriod(unsigned long)
+fffffe00090875c4 A IOService::nextIdleTimeout(unsigned long long, unsigned long long, unsigned int)
+fffffe0009087628 A IOService::setAggressiveness(unsigned long, unsigned long)
+fffffe0009087634 A IOService::getAggressiveness(unsigned long, unsigned long*)
+fffffe0009087868 A IOService::askChangeDown(unsigned long)
+fffffe0009087878 A IOService::tellChangeDown(unsigned long)
+fffffe0009087888 A IOService::tellNoChangeDown(unsigned long)
+fffffe0009087fcc A IOService::tellChangeUp(unsigned long)
+fffffe0009087fdc A IOService::allowPowerChange(unsigned long)
+fffffe0009088070 A IOService::cancelPowerChange(unsigned long)
+fffffe0009088d44 A IOService::setPowerState(unsigned long, IOService*)
+fffffe0009088d50 A IOService::maxCapabilityForDomainState(unsigned long)
+fffffe0009088dbc A IOService::initialPowerStateForDomainState(unsigned long)
+fffffe0009088e34 A IOService::powerStateForDomainState(unsigned long)
+fffffe0009088ea0 A IOService::powerStateWillChangeTo(unsigned long, unsigned long, IOService*)
+fffffe0009088eac A IOService::powerStateDidChangeTo(unsigned long, unsigned long, IOService*)
+fffffe0009088eb8 A IOService::powerChangeDone(unsigned long)
+fffffe0009088ec0 A IOService::systemWillShutdown(unsigned int)
+fffffe00090bb7b8 A IOMemoryDescriptor::withAddressRange(unsigned long long, unsigned long long, unsigned int, task*)
+fffffe00090e63b4 A IOUserClient::getTargetAndTrapForIndex(IOService**, unsigned int)
+fffffe00090e6410 A IOUserClient::getExternalTrapForIndex(unsigned int)
+fffffe00090e641c A IOUserClient::getAsyncTargetAndMethodForIndex(IOService**, unsigned int)
+fffffe00090e6478 A IOUserClient::getTargetAndMethodForIndex(IOService**, unsigned int)
+fffffe00090e64d4 A IOUserClient::getExternalAsyncMethodForIndex(unsigned int)
+fffffe00090e64e0 A IOUserClient::getExternalMethodForIndex(unsigned int)
+fffffe00090e64ec A IOUserClient::exportObjectToClient(task*, OSObject*, OSObject**)
+fffffe00090e6558 A IOUserClient::clientMemoryForType(unsigned int, unsigned int*, IOMemoryDescriptor**)
+fffffe00090e6568 A IOUserClient::connectClient(IOUserClient*)
+fffffe00090e6578 A IOUserClient::getNotificationSemaphore(unsigned int, semaphore**)
+fffffe00090e6588 A IOUserClient::registerNotificationPort(ipc_port*, unsigned int, unsigned int)
+fffffe00090e6610 A IOUserClient::initWithTask(task*, void*, unsigned int)
+fffffe00090e683c A IOUserClient::_RESERVEDIOUserClient15()
+fffffe00090e6858 A IOUserClient::_RESERVEDIOUserClient14()
+fffffe00090e6874 A IOUserClient::_RESERVEDIOUserClient13()
+fffffe00090e6890 A IOUserClient::_RESERVEDIOUserClient12()
+fffffe00090e68ac A IOUserClient::_RESERVEDIOUserClient11()
+fffffe00090e68c8 A IOUserClient::_RESERVEDIOUserClient10()
+fffffe00090e68e4 A IOUserClient::_RESERVEDIOUserClient9()
+fffffe00090e6900 A IOUserClient::_RESERVEDIOUserClient8()
+fffffe00090e691c A IOUserClient::_RESERVEDIOUserClient7()
+fffffe00090e6938 A IOUserClient::_RESERVEDIOUserClient6()
+fffffe00090e6954 A IOUserClient::_RESERVEDIOUserClient5()
+fffffe00090e6970 A IOUserClient::_RESERVEDIOUserClient4()
+fffffe00090e698c A IOUserClient::_RESERVEDIOUserClient3()
+fffffe00090e69a8 A IOUserClient::_RESERVEDIOUserClient2()
+fffffe00090e69c4 A IOUserClient::_RESERVEDIOUserClient1()
+fffffe00090e69e0 A IOUserClient::_RESERVEDIOUserClient0()
+fffffe00090e69fc A IOUserClient::registerNotificationPort(ipc_port*, unsigned int, unsigned long long)
+fffffe00090e9140 A IOUserClient::init(OSDictionary*)
+fffffe00090e93dc A IOUserClient::init()
+fffffe00090e9ae8 A IOUserClient2022::_RESERVEDIOUserClient20223()
+fffffe00090e9b04 A IOUserClient2022::_RESERVEDIOUserClient20222()
+fffffe00090e9b20 A IOUserClient2022::_RESERVEDIOUserClient20221()
+fffffe00090e9b3c A IOUserClient2022::_RESERVEDIOUserClient20220()
+fffffe00090e9b58 A IOUserClient2022::externalMethod(unsigned int, IOExternalMethodArguments*, IOExternalMethodDispatch*, OSObject*, void*)
+fffffe00090ebc5c A IOUserClient::clientHasPrivilege(void*, char const*)
+fffffe00090ed368 A IOUserClient2022::IOUserClient2022(OSMetaClass const*)
+fffffe00090ed394 A IOUserClient2022::~IOUserClient2022()
+fffffe00090f789c A IOUserClient2022::dispatchExternalMethod(unsigned int, IOExternalMethodArgumentsOpaque*, IOExternalMethodDispatch2022 const*, unsigned long, OSObject*, void*)
+fffffe000910bce4 A OSMetaClassBase::Dispatch(IORPC)
+fffffe0009c51a50 A IOUserClient::getService()
+fffffe000a84a040 T AppleUVDMUserClient::MetaClass::MetaClass()
+fffffe000a84a088 t AppleUVDMUserClient::MetaClass::~MetaClass()
+fffffe000a84a090 T AppleUVDMUserClient::AppleUVDMUserClient(OSMetaClass const*)
+fffffe000a84a0c4 T AppleUVDMUserClient::AppleUVDMUserClient(OSMetaClass const*)
+fffffe000a84a0f8 T AppleUVDMUserClient::~AppleUVDMUserClient()
+fffffe000a84a100 T AppleUVDMUserClient::~AppleUVDMUserClient()
+fffffe000a84a108 T AppleUVDMUserClient::~AppleUVDMUserClient()
+fffffe000a84a14c T AppleUVDMUserClient::operator delete(void*, unsigned long)
+fffffe000a84a164 T AppleUVDMUserClient::getMetaClass() const
+fffffe000a84a174 T AppleUVDMUserClient::MetaClass::MetaClass()
+fffffe000a84a1bc T AppleUVDMUserClient::MetaClass::alloc() const
+fffffe000a84a224 T AppleUVDMUserClient::operator new(unsigned long)
+fffffe000a84a238 T AppleUVDMUserClient::AppleUVDMUserClient()
+fffffe000a84a290 T AppleUVDMUserClient::AppleUVDMUserClient()
+fffffe000a84a2e8 T AppleUVDMUserClient::start(IOService*)
+fffffe000a84a4dc T AppleUVDMUserClient::stop(IOService*)
+fffffe000a84a564 T AppleUVDMUserClient::free()
+fffffe000a84a5e0 T AppleUVDMUserClient::initWithTask(task*, void*, unsigned int, OSDictionary*)
+fffffe000a84a68c T AppleUVDMUserClient::open(IOService*, unsigned int, void*)
+fffffe000a84a850 T AppleUVDMUserClient::_open(OSObject*, void*, IOExternalMethodArguments*)
+fffffe000a84a8c0 T AppleUVDMUserClient::close(IOService*, unsigned int)
+fffffe000a84a9c8 T AppleUVDMUserClient::_close(OSObject*, void*, IOExternalMethodArguments*)
+fffffe000a84aa30 T AppleUVDMUserClient::terminate(unsigned int)
+fffffe000a84aaac T AppleUVDMUserClient::clientClose()
+fffffe000a84aaf4 T AppleUVDMUserClient::clientDied()
+fffffe000a84ab28 T AppleUVDMUserClient::externalMethod(unsigned int, IOExternalMethodArgumentsOpaque*)
+fffffe000a84ab44 T AppleUVDMUserClient::readAccess(OSObject*, void*, IOExternalMethodArguments*)
+fffffe000a84aea4 T AppleUVDMUserClient::readStream(OSObject*, void*, IOExternalMethodArguments*)
+fffffe000a84b454 T AppleUVDMUserClient::writeAccess(OSObject*, void*, IOExternalMethodArguments*)
+fffffe000a84b788 T AppleUVDMUserClient::writeStream(OSObject*, void*, IOExternalMethodArguments*)
+fffffe000a84baf8 T AppleUVDMUserClient::getTransportParameters(OSObject*, void*, IOExternalMethodArguments*)
+fffffe000a84bbb4 T AppleUVDMUserClient::lockBus(OSObject*, void*, IOExternalMethodArguments*)
+fffffe000a84bcbc T AppleUVDMUserClient::unlockBus(OSObject*, void*, IOExternalMethodArguments*)
+fffffe000a84bdc4 t AppleUVDMUserClient::MetaClass::~MetaClass()
+fffffe000a84bdcc t _GLOBAL__sub_I_AppleUVDMUserClient.cpp
+fffffe000a84be1c t __GLOBAL__D_a
+fffffe000a84be2c T AppleUVDMEndpointInterface::MetaClass::MetaClass()
+fffffe000a84be74 t AppleUVDMEndpointInterface::MetaClass::~MetaClass()
+fffffe000a84be7c T AppleUVDMEndpointInterface::AppleUVDMEndpointInterface(OSMetaClass const*)
+fffffe000a84beb0 T AppleUVDMEndpointInterface::~AppleUVDMEndpointInterface()
+fffffe000a84beb8 T AppleUVDMEndpointInterface::~AppleUVDMEndpointInterface()
+fffffe000a84bec0 T AppleUVDMEndpointInterface::~AppleUVDMEndpointInterface()
+fffffe000a84bec8 T AppleUVDMEndpointInterface::getMetaClass() const
+fffffe000a84bed8 T AppleUVDMEndpointInterface::MetaClass::MetaClass()
+fffffe000a84bf20 T AppleUVDMEndpointInterface::MetaClass::alloc() const
+fffffe000a84bf2c T AppleUVDMEndpointInterface::operator new(unsigned long)
+fffffe000a84bf40 T AppleUVDMEndpointInterface::operator delete(void*, unsigned long)
+fffffe000a84bf58 T AppleUVDMEndpointInterface::init()
+fffffe000a84bf7c T AppleUVDMEndpointInterface::free()
+fffffe000a84bf9c T AppleUVDMEndpointInterface::open(IOService*, unsigned int, void*)
+fffffe000a84bfbc T AppleUVDMEndpointInterface::close(IOService*, unsigned int)
+fffffe000a84bfdc T AppleUVDMEndpointInterface::_RESERVEDAppleUVDMEndpointInterface0()
+fffffe000a84bff0 T AppleUVDMEndpointInterface::_RESERVEDAppleUVDMEndpointInterface1()
+fffffe000a84c004 T AppleUVDMEndpointInterface::_RESERVEDAppleUVDMEndpointInterface2()
+fffffe000a84c018 T AppleUVDMEndpointInterface::_RESERVEDAppleUVDMEndpointInterface3()
+fffffe000a84c02c T AppleUVDMEndpointInterface::_RESERVEDAppleUVDMEndpointInterface4()
+fffffe000a84c040 T AppleUVDMEndpointInterface::_RESERVEDAppleUVDMEndpointInterface5()
+fffffe000a84c054 T AppleUVDMEndpointInterface::_RESERVEDAppleUVDMEndpointInterface6()
+fffffe000a84c068 T AppleUVDMEndpointInterface::_RESERVEDAppleUVDMEndpointInterface7()
+fffffe000a84c07c t AppleUVDMEndpointInterface::MetaClass::~MetaClass()
+fffffe000a84c084 t _GLOBAL__sub_I_AppleUVDMEndpointInterface.cpp
+fffffe000a84c0d4 t __GLOBAL__D_a
+fffffe000a84c0e4 t __start
+fffffe000a84c108 t _OSKextGetCurrentIdentifier
+fffffe000a84c11c t _OSKextGetCurrentVersionString
+fffffe000a84c130 t _OSKextGetCurrentLoadTag
+fffffe000a84c144 t __stop
+fffffe000c679f60 A IOUserClient2022::gMetaClass
+fffffe000c67a400 A IOService::gMetaClass
+fffffe000c88fe00 D _kmod_info
+fffffe000c88fec4 d __kext_apple_cc
+fffffe000c88fec8 s __realmain
+fffffe000c88fed0 s __antimain
+fffffe000c88fed8 S AppleUVDMUserClient::gMetaClass
+fffffe000c88ff00 S AppleUVDMEndpointInterface::gMetaClass
+fffffe000c88ff28 S _gAppleUVDMLogBootArgs
+fffffe000c88ff2c S _gAppleUVDMDebugBootArgs
+==== DRIVER ====
+                 U _IOFreeData
+                 U _IOLog
+                 U _IOMallocData
+                 U _IORecursiveLockAlloc
+                 U _IORecursiveLockFree
+                 U _IORecursiveLockHaveLock
+                 U _IORecursiveLockTryLock
+                 U _IORecursiveLockUnlock
+                 U _IOSleep
+                 U _OSObject_typed_operator_delete
+                 U _OSObject_typed_operator_new
+                 U _PE_parse_boot_argn
+                 U AppleHPMARM::metaClass
+                 U OSMetaClass::_RESERVEDOSMetaClass0()
+                 U OSMetaClass::_RESERVEDOSMetaClass1()
+                 U OSMetaClass::_RESERVEDOSMetaClass2()
+                 U OSMetaClass::_RESERVEDOSMetaClass3()
+                 U OSMetaClass::_RESERVEDOSMetaClass4()
+                 U OSMetaClass::_RESERVEDOSMetaClass5()
+                 U OSMetaClass::_RESERVEDOSMetaClass6()
+                 U OSMetaClass::_RESERVEDOSMetaClass7()
+                 U OSMetaClass::OSMetaClass(char const*, OSMetaClass const*, unsigned int)
+                 U OSMetaClass::~OSMetaClass()
+                 U IOPortFamily::setMetadata(OSDictionary*)
+                 U IOPortFamily::setMetadata(char const*, OSObject*)
+                 U IOPortFamily::mergeMetadata(OSDictionary*)
+                 U IOPortFamily::adjustMetadata(char const*, long long)
+                 U IOPortFamily::messageClients(unsigned int, void*, unsigned long)
+                 U IOPortFamily::removeMetadata(OSSet*)
+                 U IOPortFamily::removeMetadata(char const*)
+                 U IOPortFamily::updateMetadata(char const*, OSObject* (OSObject*) block_pointer)
+                 U IOPortFamily::updateMetadata(OSDictionary* (OSDictionary*) block_pointer)
+                 U IOPortFamily::registerService(unsigned int)
+                 U IOPortFamily::didFirstRegister()
+                 U IOPortFamily::serializeProperty(char const*, OSSerialize*)
+                 U IOPortFamily::willFirstRegister()
+                 U IOPortFamily::handleMetadataChanges(OSDictionary*, OSDictionary*, bool)
+                 U OSDictionary::withCapacity(unsigned int)
+                 U OSDictionary::metaClass
+                 U IOEventSource::openGate()
+                 U IOEventSource::closeGate()
+                 U IORegistryEntry::detachAbove(IORegistryPlane const*)
+                 U IORegistryEntry::setLocation(OSSymbol const*, IORegistryPlane const*)
+                 U IORegistryEntry::setLocation(char const*, IORegistryPlane const*)
+                 U IORegistryEntry::setProperty(OSString const*, OSObject*)
+                 U IORegistryEntry::setProperty(OSSymbol const*, OSObject*)
+                 U IORegistryEntry::setProperty(char const*, OSObject*)
+                 U IORegistryEntry::setProperty(char const*, void*, unsigned int)
+                 U IORegistryEntry::setProperty(char const*, char const*)
+                 U IORegistryEntry::setProperty(char const*, bool)
+                 U IORegistryEntry::setProperty(char const*, unsigned long long, unsigned int)
+                 U IORegistryEntry::attachToChild(IORegistryEntry*, IORegistryPlane const*)
+                 U IORegistryEntry::childFromPath(char const*, IORegistryPlane const*, char*, int*)
+                 U IORegistryEntry::attachToParent(IORegistryEntry*, IORegistryPlane const*)
+                 U IORegistryEntry::removeProperty(OSString const*)
+                 U IORegistryEntry::removeProperty(OSSymbol const*)
+                 U IORegistryEntry::removeProperty(char const*)
+                 U IORegistryEntry::detachFromChild(IORegistryEntry*, IORegistryPlane const*)
+                 U IORegistryEntry::detachFromParent(IORegistryEntry*, IORegistryPlane const*)
+                 U IORegistryEntry::setPropertyTable(OSDictionary*)
+                 U IORegistryEntry::runPropertyAction(int (*)(OSObject*, void*, void*, void*, void*), OSObject*, void*, void*, void*, void*)
+                 U IORegistryEntry::_RESERVEDIORegistryEntry0()
+                 U IORegistryEntry::_RESERVEDIORegistryEntry1()
+                 U IORegistryEntry::_RESERVEDIORegistryEntry2()
+                 U IORegistryEntry::_RESERVEDIORegistryEntry3()
+                 U IORegistryEntry::_RESERVEDIORegistryEntry4()
+                 U IORegistryEntry::_RESERVEDIORegistryEntry5()
+                 U IORegistryEntry::_RESERVEDIORegistryEntry6()
+                 U IORegistryEntry::_RESERVEDIORegistryEntry7()
+                 U IORegistryEntry::_RESERVEDIORegistryEntry8()
+                 U IORegistryEntry::_RESERVEDIORegistryEntry9()
+                 U IORegistryEntry::_RESERVEDIORegistryEntry10()
+                 U IORegistryEntry::_RESERVEDIORegistryEntry11()
+                 U IORegistryEntry::_RESERVEDIORegistryEntry12()
+                 U IORegistryEntry::_RESERVEDIORegistryEntry13()
+                 U IORegistryEntry::_RESERVEDIORegistryEntry14()
+                 U IORegistryEntry::_RESERVEDIORegistryEntry15()
+                 U IORegistryEntry::_RESERVEDIORegistryEntry16()
+                 U IORegistryEntry::_RESERVEDIORegistryEntry17()
+                 U IORegistryEntry::_RESERVEDIORegistryEntry18()
+                 U IORegistryEntry::_RESERVEDIORegistryEntry19()
+                 U IORegistryEntry::_RESERVEDIORegistryEntry20()
+                 U IORegistryEntry::_RESERVEDIORegistryEntry21()
+                 U IORegistryEntry::_RESERVEDIORegistryEntry22()
+                 U IORegistryEntry::_RESERVEDIORegistryEntry23()
+                 U IORegistryEntry::_RESERVEDIORegistryEntry24()
+                 U IORegistryEntry::_RESERVEDIORegistryEntry25()
+                 U IORegistryEntry::_RESERVEDIORegistryEntry26()
+                 U IORegistryEntry::_RESERVEDIORegistryEntry27()
+                 U IORegistryEntry::_RESERVEDIORegistryEntry28()
+                 U IORegistryEntry::_RESERVEDIORegistryEntry29()
+                 U IORegistryEntry::_RESERVEDIORegistryEntry30()
+                 U IORegistryEntry::_RESERVEDIORegistryEntry31()
+                 U IORegistryEntry::setName(OSSymbol const*, IORegistryPlane const*)
+                 U IORegistryEntry::setName(char const*, IORegistryPlane const*)
+                 U IORegistryEntry::detachAll(IORegistryPlane const*)
+                 U OSMetaClassBase::safeMetaCast(OSMetaClassBase const*, OSMetaClass const*)
+                 U OSMetaClassBase::_RESERVEDOSMetaClassBase0()
+                 U OSMetaClassBase::_RESERVEDOSMetaClassBase1()
+                 U OSMetaClassBase::_RESERVEDOSMetaClassBase2()
+                 U OSMetaClassBase::_RESERVEDOSMetaClassBase3()
+                 U OSMetaClassBase::_RESERVEDOSMetaClassBase4()
+                 U OSMetaClassBase::_RESERVEDOSMetaClassBase5()
+                 U OSMetaClassBase::_RESERVEDOSMetaClassBase6()
+                 U OSMetaClassBase::_RESERVEDOSMetaClassBase7()
+                 U OSMetaClassBase::Dispatch(IORPC)
+                 U AppleHPMCommandGate::commandGate(OSObject*, int (*)(OSObject*, void*, void*, void*, void*))
+                 U IOPortTransportProtocol::gMetaClass
+                 U IOPortTransportProtocol::updateAllProperties()
+                 U IOPortTransportProtocol::init(OSDictionary*)
+                 U IOPortTransportProtocol::IOPortTransportProtocol(OSMetaClass const*)
+                 U IOPortTransportProtocol::~IOPortTransportProtocol()
+                 U AppleUVDMEndpointInterface::gMetaClass
+                 U AppleUVDMEndpointInterface::_RESERVEDAppleUVDMEndpointInterface0()
+                 U AppleUVDMEndpointInterface::_RESERVEDAppleUVDMEndpointInterface1()
+                 U AppleUVDMEndpointInterface::_RESERVEDAppleUVDMEndpointInterface2()
+                 U AppleUVDMEndpointInterface::_RESERVEDAppleUVDMEndpointInterface3()
+                 U AppleUVDMEndpointInterface::_RESERVEDAppleUVDMEndpointInterface4()
+                 U AppleUVDMEndpointInterface::_RESERVEDAppleUVDMEndpointInterface5()
+                 U AppleUVDMEndpointInterface::_RESERVEDAppleUVDMEndpointInterface6()
+                 U AppleUVDMEndpointInterface::_RESERVEDAppleUVDMEndpointInterface7()
+                 U AppleUVDMEndpointInterface::init()
+                 U AppleUVDMEndpointInterface::AppleUVDMEndpointInterface(OSMetaClass const*)
+                 U AppleUVDMEndpointInterface::~AppleUVDMEndpointInterface()
+                 U IOPortTransportComponentCC::metaClass
+                 U OSData::withCapacity(unsigned int)
+                 U OSNumber::withNumber(unsigned long long, unsigned int)
+                 U OSNumber::metaClass
+                 U OSObject::gMetaClass
+                 U OSObject::_RESERVEDOSObject0()
+                 U OSObject::_RESERVEDOSObject1()
+                 U OSObject::_RESERVEDOSObject2()
+                 U OSObject::_RESERVEDOSObject3()
+                 U OSObject::_RESERVEDOSObject4()
+                 U OSObject::_RESERVEDOSObject5()
+                 U OSObject::_RESERVEDOSObject6()
+                 U OSObject::_RESERVEDOSObject7()
+                 U OSObject::_RESERVEDOSObject8()
+                 U OSObject::_RESERVEDOSObject9()
+                 U OSObject::_RESERVEDOSObject10()
+                 U OSObject::_RESERVEDOSObject11()
+                 U OSObject::_RESERVEDOSObject12()
+                 U OSObject::_RESERVEDOSObject13()
+                 U OSObject::_RESERVEDOSObject14()
+                 U OSObject::_RESERVEDOSObject15()
+                 U OSObject::init()
+                 U OSObject::Dispatch(IORPC)
+                 U OSObject::OSObject(OSMetaClass const*)
+                 U OSObject::~OSObject()
+                 U OSString::withCString(char const*)
+                 U OSString::withCString(char const*, unsigned long)
+                 U IOService::adjustBusy(int)
+                 U IOService::handleOpen(IOService*, unsigned int, void*)
+                 U IOService::joinPMtree(IOService*)
+                 U IOService::makeUsable()
+                 U IOService::handleClose(IOService*, unsigned int)
+                 U IOService::didTerminate(IOService*, unsigned int, bool*)
+                 U IOService::getBusyState()
+                 U IOService::getResources()
+                 U IOService::requestProbe(unsigned int)
+                 U IOService::tellChangeUp(unsigned long)
+                 U IOService::updateReport(IOReportChannelList*, unsigned int, void*, void*)
+                 U IOService::addPowerChild(IOService*)
+                 U IOService::askChangeDown(unsigned long)
+                 U IOService::matchLocation(IOService*)
+                 U IOService::messageClient(unsigned int, OSObject*, void*, unsigned long)
+                 U IOService::newUserClient(task*, void*, unsigned int, OSDictionary*, IOUserClient**)
+                 U IOService::newUserClient(task*, void*, unsigned int, IOUserClient**)
+                 U IOService::setPowerState(unsigned long, IOService*)
+                 U IOService::willTerminate(IOService*, unsigned int)
+                 U IOService::activityTickle(unsigned long, unsigned long)
+                 U IOService::applyToClients(void (*)(IOService*, void*), void*)
+                 U IOService::causeInterrupt(int)
+                 U IOService::messageClients(unsigned int, void*, unsigned long)
+                 U IOService::tellChangeDown(unsigned long)
+                 U IOService::compareProperty(OSDictionary*, OSString const*)
+                 U IOService::compareProperty(OSDictionary*, char const*)
+                 U IOService::configureReport(IOReportChannelList*, unsigned int, void*, void*)
+                 U IOService::enableInterrupt(int)
+                 U IOService::errnoFromReturn(int)
+                 U IOService::getDeviceMemory()
+                 U IOService::nextIdleTimeout(unsigned long long, unsigned long long, unsigned int)
+                 U IOService::powerChangeDone(unsigned long)
+                 U IOService::registerService(unsigned int)
+                 U IOService::setDeviceMemory(OSArray*)
+                 U IOService::terminateClient(IOService*, unsigned int)
+                 U IOService::allowPowerChange(unsigned long)
+                 U IOService::applyToProviders(void (*)(IOService*, void*), void*)
+                 U IOService::disableInterrupt(int)
+                 U IOService::getInterruptType(int, int*)
+                 U IOService::registerInterest(OSSymbol const*, int (*)(void*, void*, unsigned int, IOService*, void*, unsigned long), void*, void*)
+                 U IOService::removePowerChild(IOPowerConnection*)
+                 U IOService::requestTerminate(IOService*, unsigned int)
+                 U IOService::stringFromReturn(int)
+                 U IOService::tellNoChangeDown(unsigned long)
+                 U IOService::addNeededResource(char const*)
+                 U IOService::applyToInterested(OSSymbol const*, void (*)(OSObject*, void*), void*)
+                 U IOService::cancelPowerChange(unsigned long)
+                 U IOService::compareProperties(OSDictionary*, OSCollection*)
+                 U IOService::getAggressiveness(unsigned long, unsigned long*)
+                 U IOService::registerInterrupt(int, OSObject*, void (*)(OSObject*, void*, IOService*, int), void*)
+                 U IOService::setAggressiveness(unsigned long, unsigned long)
+                 U IOService::lockForArbitration(bool)
+                 U IOService::matchPropertyTable(OSDictionary*)
+                 U IOService::matchPropertyTable(OSDictionary*, int*)
+                 U IOService::setIdleTimerPeriod(unsigned long)
+                 U IOService::systemWillShutdown(unsigned int)
+                 U IOService::_RESERVEDIOService0()
+                 U IOService::_RESERVEDIOService1()
+                 U IOService::_RESERVEDIOService2()
+                 U IOService::_RESERVEDIOService3()
+                 U IOService::_RESERVEDIOService4()
+                 U IOService::_RESERVEDIOService5()
+                 U IOService::_RESERVEDIOService6()
+                 U IOService::_RESERVEDIOService7()
+                 U IOService::_RESERVEDIOService8()
+                 U IOService::_RESERVEDIOService9()
+                 U IOService::registerPowerDriver(IOService*, IOPMPowerState*, unsigned long)
+                 U IOService::unregisterInterrupt(int)
+                 U IOService::_RESERVEDIOService10()
+                 U IOService::_RESERVEDIOService11()
+                 U IOService::_RESERVEDIOService12()
+                 U IOService::_RESERVEDIOService13()
+                 U IOService::_RESERVEDIOService14()
+                 U IOService::_RESERVEDIOService15()
+                 U IOService::_RESERVEDIOService16()
+                 U IOService::_RESERVEDIOService17()
+                 U IOService::_RESERVEDIOService18()
+                 U IOService::_RESERVEDIOService19()
+                 U IOService::_RESERVEDIOService20()
+                 U IOService::_RESERVEDIOService21()
+                 U IOService::_RESERVEDIOService22()
+                 U IOService::_RESERVEDIOService23()
+                 U IOService::_RESERVEDIOService24()
+                 U IOService::_RESERVEDIOService25()
+                 U IOService::_RESERVEDIOService26()
+                 U IOService::_RESERVEDIOService27()
+                 U IOService::_RESERVEDIOService28()
+                 U IOService::_RESERVEDIOService29()
+                 U IOService::_RESERVEDIOService30()
+                 U IOService::_RESERVEDIOService31()
+                 U IOService::_RESERVEDIOService32()
+                 U IOService::_RESERVEDIOService33()
+                 U IOService::_RESERVEDIOService34()
+                 U IOService::_RESERVEDIOService35()
+                 U IOService::_RESERVEDIOService36()
+                 U IOService::_RESERVEDIOService37()
+                 U IOService::_RESERVEDIOService38()
+                 U IOService::_RESERVEDIOService39()
+                 U IOService::_RESERVEDIOService40()
+                 U IOService::_RESERVEDIOService41()
+                 U IOService::_RESERVEDIOService42()
+                 U IOService::_RESERVEDIOService43()
+                 U IOService::_RESERVEDIOService44()
+                 U IOService::_RESERVEDIOService45()
+                 U IOService::_RESERVEDIOService46()
+                 U IOService::_RESERVEDIOService47()
+                 U IOService::callPlatformFunction(OSSymbol const*, bool, void*, void*, void*, void*)
+                 U IOService::callPlatformFunction(char const*, bool, void*, void*, void*, void*)
+                 U IOService::getDeviceMemoryCount()
+                 U IOService::unlockForArbitration()
+                 U IOService::powerStateDidChangeTo(unsigned long, unsigned long, IOService*)
+                 U IOService::copyClientWithCategory(OSSymbol const*)
+                 U IOService::powerStateWillChangeTo(unsigned long, unsigned long, IOService*)
+                 U IOService::acknowledgeNotification(void*, unsigned int)
+                 U IOService::requestPowerDomainState(unsigned long, IOPowerConnection*, unsigned long)
+                 U IOService::getDeviceMemoryWithIndex(unsigned int)
+                 U IOService::mapDeviceMemoryWithIndex(unsigned int, unsigned int)
+                 U IOService::powerStateForDomainState(unsigned long)
+                 U IOService::maxCapabilityForDomainState(unsigned long)
+                 U IOService::initialPowerStateForDomainState(unsigned long)
+                 U IOService::init(OSDictionary*)
+                 U IOService::init(IORegistryEntry*, IORegistryPlane const*)
+                 U IOService::open(IOService*, unsigned int, void*)
+                 U IOService::stop(IOService*)
+                 U IOService::close(IOService*, unsigned int)
+                 U IOService::probe(IOService*, int*)
+                 U IOService::PMinit()
+                 U IOService::PMstop()
+                 U IOService::attach(IOService*)
+                 U IOService::detach(IOService*)
+                 U IOService::message(unsigned int, IOService*, void*)
+                 U IOService::Dispatch(IORPC)
+                 U IOService::finalize(unsigned int)
+                 U IOService::terminate(unsigned int)
+                 U OSMetaClass::getMetaClass() const
+                 U OSMetaClass::taggedRetain(void const*) const
+                 U OSMetaClass::taggedRelease(void const*) const
+                 U OSMetaClass::taggedRelease(void const*, int) const
+                 U OSMetaClass::getRetainCount() const
+                 U OSMetaClass::instanceConstructed() const
+                 U OSMetaClass::retain() const
+                 U OSMetaClass::release(int) const
+                 U OSMetaClass::release() const
+                 U OSMetaClass::serialize(OSSerialize*) const
+                 U IOPortFamily::getDescription() const
+                 U IOPortFamily::copyDescription() const
+                 U IORegistryEntry::compareName(OSString*, OSString**) const
+                 U IORegistryEntry::getLocation(IORegistryPlane const*) const
+                 U IORegistryEntry::getProperty(OSString const*) const
+                 U IORegistryEntry::getProperty(OSString const*, IORegistryPlane const*, unsigned int) const
+                 U IORegistryEntry::getProperty(OSSymbol const*) const
+                 U IORegistryEntry::getProperty(OSSymbol const*, IORegistryPlane const*, unsigned int) const
+                 U IORegistryEntry::getProperty(char const*) const
+                 U IORegistryEntry::getProperty(char const*, IORegistryPlane const*, unsigned int) const
+                 U IORegistryEntry::compareNames(OSObject*, OSString**) const
+                 U IORegistryEntry::copyLocation(IORegistryPlane const*) const
+                 U IORegistryEntry::copyProperty(OSString const*) const
+                 U IORegistryEntry::copyProperty(OSString const*, IORegistryPlane const*, unsigned int) const
+                 U IORegistryEntry::copyProperty(OSSymbol const*) const
+                 U IORegistryEntry::copyProperty(OSSymbol const*, IORegistryPlane const*, unsigned int) const
+                 U IORegistryEntry::copyProperty(char const*) const
+                 U IORegistryEntry::copyProperty(char const*, IORegistryPlane const*, unsigned int) const
+                 U IORegistryEntry::getChildEntry(IORegistryPlane const*) const
+                 U IORegistryEntry::applyToParents(void (*)(IORegistryEntry*, void*), void*, IORegistryPlane const*) const
+                 U IORegistryEntry::copyChildEntry(IORegistryPlane const*) const
+                 U IORegistryEntry::getParentEntry(IORegistryPlane const*) const
+                 U IORegistryEntry::applyToChildren(void (*)(IORegistryEntry*, void*), void*, IORegistryPlane const*) const
+                 U IORegistryEntry::copyParentEntry(IORegistryPlane const*) const
+                 U IORegistryEntry::getChildIterator(IORegistryPlane const*) const
+                 U IORegistryEntry::getPathComponent(char*, int*, IORegistryPlane const*) const
+                 U IORegistryEntry::getParentIterator(IORegistryPlane const*) const
+                 U IORegistryEntry::dictionaryWithProperties() const
+                 U IORegistryEntry::getName(IORegistryPlane const*) const
+                 U IORegistryEntry::getPath(char*, int*, IORegistryPlane const*) const
+                 U IORegistryEntry::inPlane(IORegistryPlane const*) const
+                 U IORegistryEntry::isChild(IORegistryEntry*, IORegistryPlane const*, bool) const
+                 U IORegistryEntry::copyName(IORegistryPlane const*) const
+                 U IORegistryEntry::getDepth(IORegistryPlane const*) const
+                 U IORegistryEntry::isParent(IORegistryEntry*, IORegistryPlane const*, bool) const
+                 U OSMetaClassBase::isEqualTo(OSMetaClassBase const*) const
+                 U IOPortTransportProtocol::_createDescription() const
+                 U IOPortTransportComponentCC::getAddress() const
+                 U OSObject::taggedRetain(void const*) const
+                 U OSObject::taggedRelease(void const*) const
+                 U OSObject::taggedRelease(void const*, int) const
+                 U OSObject::getRetainCount() const
+                 U OSObject::retain() const
+                 U OSObject::release(int) const
+                 U OSObject::release() const
+                 U OSObject::serialize(OSSerialize*) const
+                 U IOService::isInactive() const
+                 U IOService::getProvider() const
+                 U IOService::getWorkLoop() const
+                 U IOService::handleIsOpen(IOService const*) const
+                 U IOService::getClientIterator() const
+                 U IOService::getProviderIterator() const
+                 U IOService::serializeProperties(OSSerialize*) const
+                 U IOService::getOpenClientIterator() const
+                 U IOService::getOpenProviderIterator() const
+                 U IOService::isOpen(IOService const*) const
+                 U IOService::getState() const
+                 U IOService::getClient() const
+                 U vtable for IOPortTransportProtocol
+                 U vtable for AppleUVDMEndpointInterface
+                 U vtable for OSObject
+                 U ___cxa_pure_virtual
+                 U ___stack_chk_fail
+                 U ___stack_chk_guard
+                 U _clock_absolutetime_interval_to_deadline
+                 U _clock_get_calendar_microtime
+                 U _clock_interval_to_absolutetime_interval
+                 U _clock_interval_to_deadline
+                 U _gAppleUVDMDebugBootArgs
+                 U _gAppleUVDMLogBootArgs
+                 U _mach_absolute_time
+                 U _memcmp
+                 U _memcpy
+                 U _strlen
+                 U _thread_call_allocate
+                 U _thread_call_enter1
+                 U _thread_call_free
+fffffe0007dbff68 A OSDictionary::metaClass
+fffffe0007dbff78 A OSNumber::metaClass
+fffffe0007dc0568 A vtable for OSObject
+fffffe000802fb48 A AppleHPMARM::metaClass
+fffffe0008226eb0 A vtable for AppleUVDMEndpointInterface
+fffffe0008227b68 S AppleUVDMEndpoint::metaClass
+fffffe0008227b70 S AppleUVDMEndpoint::superClass
+fffffe0008227b78 S vtable for AppleUVDMEndpoint
+fffffe0008228488 S vtable for AppleUVDMEndpoint::MetaClass
+fffffe00082285e0 S AppleUVDMAceInterface::metaClass
+fffffe00082285e8 S AppleUVDMAceInterface::superClass
+fffffe00082285f0 S vtable for AppleUVDMAceInterface
+fffffe00082287b8 S vtable for AppleUVDMAceInterface::MetaClass
+fffffe00082288c0 S IOPortTransportProtocolAppleUVDM::metaClass
+fffffe00082288c8 S IOPortTransportProtocolAppleUVDM::superClass
+fffffe00082288d0 S vtable for IOPortTransportProtocolAppleUVDM
+fffffe0008229210 S vtable for IOPortTransportProtocolAppleUVDM::MetaClass
+fffffe0008229360 S AppleUVDMPDControllerInterface::metaClass
+fffffe0008229368 S AppleUVDMPDControllerInterface::superClass
+fffffe0008229370 S vtable for AppleUVDMPDControllerInterface
+fffffe0008229538 S vtable for AppleUVDMPDControllerInterface::MetaClass
+fffffe0008229640 s AppleUVDMEndpoint_ktv
+fffffe0008229680 s AppleUVDMAceInterface_ktv
+fffffe00082296c0 s IOPortTransportProtocolAppleUVDM_ktv
+fffffe0008229700 s AppleUVDMPDControllerInterface_ktv
+fffffe0008342c40 A IOPortTransportComponentCC::metaClass
+fffffe0008359c78 A vtable for IOPortTransportProtocol
+fffffe0008859e70 A _strlen
+fffffe000885c0b0 A ___stack_chk_fail
+fffffe000889e000 A _clock_get_calendar_microtime
+fffffe000889f63c A _clock_interval_to_deadline
+fffffe000889f74c A _clock_absolutetime_interval_to_deadline
+fffffe000891149c A _thread_call_allocate
+fffffe0008911534 A _thread_call_free
+fffffe0008911910 A _thread_call_enter1
+fffffe0008a25c6c A _mach_absolute_time
+fffffe0008a2629c A _clock_interval_to_absolutetime_interval
+fffffe0008fb2fa0 A OSMetaClassBase::_RESERVEDOSMetaClassBase7()
+fffffe0008fb2fd4 A OSMetaClassBase::_RESERVEDOSMetaClassBase6()
+fffffe0008fb3008 A OSMetaClassBase::_RESERVEDOSMetaClassBase5()
+fffffe0008fb303c A OSMetaClassBase::_RESERVEDOSMetaClassBase4()
+fffffe0008fb3070 A OSMetaClassBase::_RESERVEDOSMetaClassBase3()
+fffffe0008fb30a4 A OSMetaClassBase::_RESERVEDOSMetaClassBase2()
+fffffe0008fb30d8 A OSMetaClassBase::_RESERVEDOSMetaClassBase1()
+fffffe0008fb310c A OSMetaClassBase::_RESERVEDOSMetaClassBase0()
+fffffe0008fb313c A OSMetaClassBase::isEqualTo(OSMetaClassBase const*) const
+fffffe0008fb315c A OSMetaClass::_RESERVEDOSMetaClass7()
+fffffe0008fb3190 A OSMetaClass::_RESERVEDOSMetaClass6()
+fffffe0008fb31c4 A OSMetaClass::_RESERVEDOSMetaClass5()
+fffffe0008fb31f8 A OSMetaClass::_RESERVEDOSMetaClass4()
+fffffe0008fb322c A OSMetaClass::_RESERVEDOSMetaClass3()
+fffffe0008fb3260 A OSMetaClass::_RESERVEDOSMetaClass2()
+fffffe0008fb3294 A OSMetaClass::_RESERVEDOSMetaClass1()
+fffffe0008fb32c8 A OSMetaClass::_RESERVEDOSMetaClass0()
+fffffe0008fb3304 A OSMetaClass::taggedRelease(void const*, int) const
+fffffe0008fb330c A OSMetaClass::taggedRelease(void const*) const
+fffffe0008fb3314 A OSMetaClass::taggedRetain(void const*) const
+fffffe0008fb331c A OSMetaClass::getMetaClass() const
+fffffe0008fb332c A OSMetaClass::serialize(OSSerialize*) const
+fffffe0008fb3358 A OSMetaClass::release() const
+fffffe0008fb3360 A OSMetaClass::retain() const
+fffffe0008fb3368 A OSMetaClass::getRetainCount() const
+fffffe0008fb3374 A OSMetaClass::release(int) const
+fffffe0008fb364c A OSMetaClass::OSMetaClass(char const*, OSMetaClass const*, unsigned int)
+fffffe0008fb3814 A OSMetaClassBase::safeMetaCast(OSMetaClassBase const*, OSMetaClass const*)
+fffffe0008fb4320 A OSMetaClass::~OSMetaClass()
+fffffe0008fb4ddc A OSMetaClass::instanceConstructed() const
+fffffe0008fb6960 A OSObject::_RESERVEDOSObject15()
+fffffe0008fb697c A OSObject::_RESERVEDOSObject14()
+fffffe0008fb6998 A OSObject::_RESERVEDOSObject13()
+fffffe0008fb69b4 A OSObject::_RESERVEDOSObject12()
+fffffe0008fb69d0 A OSObject::_RESERVEDOSObject11()
+fffffe0008fb69ec A OSObject::_RESERVEDOSObject10()
+fffffe0008fb6a08 A OSObject::_RESERVEDOSObject9()
+fffffe0008fb6a24 A OSObject::_RESERVEDOSObject8()
+fffffe0008fb6a40 A OSObject::_RESERVEDOSObject7()
+fffffe0008fb6a5c A OSObject::_RESERVEDOSObject6()
+fffffe0008fb6a78 A OSObject::_RESERVEDOSObject5()
+fffffe0008fb6a94 A OSObject::_RESERVEDOSObject4()
+fffffe0008fb6ab0 A OSObject::_RESERVEDOSObject3()
+fffffe0008fb6acc A OSObject::_RESERVEDOSObject2()
+fffffe0008fb6ae8 A OSObject::_RESERVEDOSObject1()
+fffffe0008fb6b04 A OSObject::_RESERVEDOSObject0()
+fffffe0008fb6b98 A OSObject::init()
+fffffe0008fb6ba4 A OSObject::taggedRelease(void const*, int) const
+fffffe0008fb6d0c A OSObject::taggedRelease(void const*) const
+fffffe0008fb6d3c A OSObject::taggedRetain(void const*) const
+fffffe0008fb6dcc A OSObject::serialize(OSSerialize*) const
+fffffe0008fb6f88 A OSObject::release() const
+fffffe0008fb6fb8 A OSObject::retain() const
+fffffe0008fb6fe8 A OSObject::getRetainCount() const
+fffffe0008fb6ff4 A OSObject::release(int) const
+fffffe0008fb75e8 A OSObject::~OSObject()
+fffffe0008fb76d4 A _OSObject_typed_operator_new
+fffffe0008fb7738 A _OSObject_typed_operator_delete
+fffffe0008fb77f4 A OSObject::OSObject(OSMetaClass const*)
+fffffe0008fbe284 A OSData::withCapacity(unsigned int)
+fffffe0008fc17bc A OSDictionary::withCapacity(unsigned int)
+fffffe0008ff13d4 A OSNumber::withNumber(unsigned long long, unsigned int)
+fffffe0008ff32a4 A ___cxa_pure_virtual
+fffffe0008ff9810 A OSString::withCString(char const*)
+fffffe0008ff9988 A OSString::withCString(char const*, unsigned long)
+fffffe0009016898 A OSObject::Dispatch(IORPC)
+fffffe0009017bb0 A IOService::Dispatch(IORPC)
+fffffe0009031b84 A _IOMallocData
+fffffe0009031de4 A _IOFreeData
+fffffe0009032100 A _IOSleep
+fffffe0009032138 A _IOLog
+fffffe0009032920 A _IORecursiveLockAlloc
+fffffe00090329d0 A _IORecursiveLockFree
+fffffe0009032a8c A _IORecursiveLockTryLock
+fffffe0009032b10 A _IORecursiveLockUnlock
+fffffe0009032b60 A _IORecursiveLockHaveLock
+fffffe000903ac60 A IORegistryEntry::childFromPath(char const*, IORegistryPlane const*, char*, int*)
+fffffe000903b478 A IORegistryEntry::getPathComponent(char*, int*, IORegistryPlane const*) const
+fffffe000903b5c4 A IORegistryEntry::getPath(char*, int*, IORegistryPlane const*) const
+fffffe000903c044 A IORegistryEntry::setLocation(char const*, IORegistryPlane const*)
+fffffe000903c0f0 A IORegistryEntry::setLocation(OSSymbol const*, IORegistryPlane const*)
+fffffe000903c198 A IORegistryEntry::copyLocation(IORegistryPlane const*) const
+fffffe000903c284 A IORegistryEntry::getLocation(IORegistryPlane const*) const
+fffffe000903c330 A IORegistryEntry::setName(char const*, IORegistryPlane const*)
+fffffe000903c3dc A IORegistryEntry::setName(OSSymbol const*, IORegistryPlane const*)
+fffffe000903c4f8 A IORegistryEntry::compareName(OSString*, OSString**) const
+fffffe000903c5f0 A IORegistryEntry::compareNames(OSObject*, OSString**) const
+fffffe000903c844 A IORegistryEntry::copyName(IORegistryPlane const*) const
+fffffe000903c994 A IORegistryEntry::getName(IORegistryPlane const*) const
+fffffe000903cad8 A IORegistryEntry::detachAll(IORegistryPlane const*)
+fffffe000903d7ec A IORegistryEntry::detachAbove(IORegistryPlane const*)
+fffffe000903d938 A IORegistryEntry::detachFromChild(IORegistryEntry*, IORegistryPlane const*)
+fffffe000903db10 A IORegistryEntry::attachToChild(IORegistryEntry*, IORegistryPlane const*)
+fffffe000903dcb8 A IORegistryEntry::detachFromParent(IORegistryEntry*, IORegistryPlane const*)
+fffffe000903de90 A IORegistryEntry::attachToParent(IORegistryEntry*, IORegistryPlane const*)
+fffffe000903e2f4 A IORegistryEntry::getDepth(IORegistryPlane const*) const
+fffffe000903e4ec A IORegistryEntry::inPlane(IORegistryPlane const*) const
+fffffe000903e738 A IORegistryEntry::isParent(IORegistryEntry*, IORegistryPlane const*, bool) const
+fffffe000903e954 A IORegistryEntry::isChild(IORegistryEntry*, IORegistryPlane const*, bool) const
+fffffe000903eb70 A IORegistryEntry::getChildEntry(IORegistryPlane const*) const
+fffffe000903ebe8 A IORegistryEntry::applyToChildren(void (*)(IORegistryEntry*, void*), void*, IORegistryPlane const*) const
+fffffe000903ede0 A IORegistryEntry::getChildIterator(IORegistryPlane const*) const
+fffffe000903f070 A IORegistryEntry::getParentEntry(IORegistryPlane const*) const
+fffffe000903f0e8 A IORegistryEntry::applyToParents(void (*)(IORegistryEntry*, void*), void*, IORegistryPlane const*) const
+fffffe000903f2e0 A IORegistryEntry::getParentIterator(IORegistryPlane const*) const
+fffffe000903f6a8 A IORegistryEntry::dictionaryWithProperties() const
+fffffe000903f814 A IORegistryEntry::copyProperty(char const*) const
+fffffe000903f908 A IORegistryEntry::copyProperty(OSString const*) const
+fffffe000903f9fc A IORegistryEntry::copyProperty(OSSymbol const*) const
+fffffe000903faf0 A IORegistryEntry::getProperty(char const*, IORegistryPlane const*, unsigned int) const
+fffffe000903fd14 A IORegistryEntry::getProperty(OSString const*, IORegistryPlane const*, unsigned int) const
+fffffe000903ff38 A IORegistryEntry::getProperty(OSSymbol const*, IORegistryPlane const*, unsigned int) const
+fffffe000904015c A IORegistryEntry::getProperty(char const*) const
+fffffe00090401ec A IORegistryEntry::getProperty(OSString const*) const
+fffffe000904027c A IORegistryEntry::getProperty(OSSymbol const*) const
+fffffe0009040340 A IORegistryEntry::removeProperty(char const*)
+fffffe00090403c8 A IORegistryEntry::removeProperty(OSString const*)
+fffffe0009040450 A IORegistryEntry::removeProperty(OSSymbol const*)
+fffffe0009040510 A IORegistryEntry::setProperty(char const*, void*, unsigned int)
+fffffe0009040664 A IORegistryEntry::setProperty(char const*, unsigned long long, unsigned int)
+fffffe00090407b8 A IORegistryEntry::setProperty(char const*, bool)
+fffffe0009040890 A IORegistryEntry::setProperty(char const*, char const*)
+fffffe0009040968 A IORegistryEntry::setProperty(char const*, OSObject*)
+fffffe0009040a08 A IORegistryEntry::setProperty(OSString const*, OSObject*)
+fffffe0009040aa8 A IORegistryEntry::setProperty(OSSymbol const*, OSObject*)
+fffffe0009040c48 A IORegistryEntry::setPropertyTable(OSDictionary*)
+fffffe0009041110 A IORegistryEntry::_RESERVEDIORegistryEntry31()
+fffffe000904112c A IORegistryEntry::_RESERVEDIORegistryEntry30()
+fffffe0009041148 A IORegistryEntry::_RESERVEDIORegistryEntry29()
+fffffe0009041164 A IORegistryEntry::_RESERVEDIORegistryEntry28()
+fffffe0009041180 A IORegistryEntry::_RESERVEDIORegistryEntry27()
+fffffe000904119c A IORegistryEntry::_RESERVEDIORegistryEntry26()
+fffffe00090411b8 A IORegistryEntry::_RESERVEDIORegistryEntry25()
+fffffe00090411d4 A IORegistryEntry::_RESERVEDIORegistryEntry24()
+fffffe00090411f0 A IORegistryEntry::_RESERVEDIORegistryEntry23()
+fffffe000904120c A IORegistryEntry::_RESERVEDIORegistryEntry22()
+fffffe0009041228 A IORegistryEntry::_RESERVEDIORegistryEntry21()
+fffffe0009041244 A IORegistryEntry::_RESERVEDIORegistryEntry20()
+fffffe0009041260 A IORegistryEntry::_RESERVEDIORegistryEntry19()
+fffffe000904127c A IORegistryEntry::_RESERVEDIORegistryEntry18()
+fffffe0009041298 A IORegistryEntry::_RESERVEDIORegistryEntry17()
+fffffe00090412b4 A IORegistryEntry::_RESERVEDIORegistryEntry16()
+fffffe00090412d0 A IORegistryEntry::_RESERVEDIORegistryEntry15()
+fffffe00090412ec A IORegistryEntry::_RESERVEDIORegistryEntry14()
+fffffe0009041308 A IORegistryEntry::_RESERVEDIORegistryEntry13()
+fffffe0009041324 A IORegistryEntry::_RESERVEDIORegistryEntry12()
+fffffe0009041340 A IORegistryEntry::_RESERVEDIORegistryEntry11()
+fffffe000904135c A IORegistryEntry::_RESERVEDIORegistryEntry10()
+fffffe0009041378 A IORegistryEntry::_RESERVEDIORegistryEntry9()
+fffffe0009041394 A IORegistryEntry::_RESERVEDIORegistryEntry8()
+fffffe00090413b0 A IORegistryEntry::_RESERVEDIORegistryEntry7()
+fffffe00090413cc A IORegistryEntry::_RESERVEDIORegistryEntry6()
+fffffe00090413e8 A IORegistryEntry::_RESERVEDIORegistryEntry5()
+fffffe0009041404 A IORegistryEntry::_RESERVEDIORegistryEntry4()
+fffffe0009041420 A IORegistryEntry::_RESERVEDIORegistryEntry3()
+fffffe000904143c A IORegistryEntry::_RESERVEDIORegistryEntry2()
+fffffe0009041458 A IORegistryEntry::_RESERVEDIORegistryEntry1()
+fffffe0009041474 A IORegistryEntry::_RESERVEDIORegistryEntry0()
+fffffe0009041490 A IORegistryEntry::runPropertyAction(int (*)(OSObject*, void*, void*, void*, void*), OSObject*, void*, void*, void*, void*)
+fffffe0009041568 A IORegistryEntry::copyChildEntry(IORegistryPlane const*) const
+fffffe0009041644 A IORegistryEntry::copyParentEntry(IORegistryPlane const*) const
+fffffe0009041720 A IORegistryEntry::copyProperty(OSSymbol const*, IORegistryPlane const*, unsigned int) const
+fffffe0009041944 A IORegistryEntry::copyProperty(OSString const*, IORegistryPlane const*, unsigned int) const
+fffffe0009041b68 A IORegistryEntry::copyProperty(char const*, IORegistryPlane const*, unsigned int) const
+fffffe0009044e38 A IOService::errnoFromReturn(int)
+fffffe0009045040 A IOService::stringFromReturn(int)
+fffffe00090450c8 A IOService::newUserClient(task*, void*, unsigned int, IOUserClient**)
+fffffe00090450d8 A IOService::newUserClient(task*, void*, unsigned int, OSDictionary*, IOUserClient**)
+fffffe0009045500 A IOService::acknowledgeNotification(void*, unsigned int)
+fffffe0009045510 A IOService::applyToInterested(OSSymbol const*, void (*)(OSObject*, void*), void*)
+fffffe00090459a0 A IOService::applyToClients(void (*)(IOService*, void*), void*)
+fffffe00090459dc A IOService::applyToProviders(void (*)(IOService*, void*), void*)
+fffffe0009045a18 A IOService::registerInterest(OSSymbol const*, int (*)(void*, void*, unsigned int, IOService*, void*, unsigned long), void*, void*)
+fffffe00090463e0 A IOService::messageClients(unsigned int, void*, unsigned long)
+fffffe00090464c4 A IOService::messageClient(unsigned int, OSObject*, void*, unsigned long)
+fffffe00090467f8 A IOService::message(unsigned int, IOService*, void*)
+fffffe0009046808 A IOService::requestProbe(unsigned int)
+fffffe0009046818 A IOService::causeInterrupt(int)
+fffffe0009046c38 A IOService::disableInterrupt(int)
+fffffe0009046cf8 A IOService::enableInterrupt(int)
+fffffe0009046db8 A IOService::getInterruptType(int, int*)
+fffffe0009046ec0 A IOService::unregisterInterrupt(int)
+fffffe0009046fb8 A IOService::registerInterrupt(int, OSObject*, void (*)(OSObject*, void*, IOService*, int), void*)
+fffffe00090470dc A IOService::setDeviceMemory(OSArray*)
+fffffe000904711c A IOService::getDeviceMemory()
+fffffe00090471b8 A IOService::mapDeviceMemoryWithIndex(unsigned int, unsigned int)
+fffffe0009047248 A IOService::getDeviceMemoryWithIndex(unsigned int)
+fffffe0009047328 A IOService::getDeviceMemoryCount()
+fffffe0009047400 A IOService::getResources()
+fffffe000904740c A IOService::callPlatformFunction(char const*, bool, void*, void*, void*, void*)
+fffffe00090474ec A IOService::callPlatformFunction(OSSymbol const*, bool, void*, void*, void*, void*)
+fffffe0009047ac4 A IOService::getOpenClientIterator() const
+fffffe0009048008 A IOService::getClientIterator() const
+fffffe0009048044 A IOService::getClient() const
+fffffe0009048080 A IOService::getOpenProviderIterator() const
+fffffe0009048204 A IOService::getProviderIterator() const
+fffffe0009048240 A IOService::getWorkLoop() const
+fffffe00090482bc A IOService::getProvider() const
+fffffe0009048348 A IOService::detach(IOService*)
+fffffe000904f050 A IOService::attach(IOService*)
+fffffe000904f598 A IOService::compareProperties(OSDictionary*, OSCollection*)
+fffffe000904f770 A IOService::compareProperty(OSDictionary*, OSString const*)
+fffffe000904f87c A IOService::compareProperty(OSDictionary*, char const*)
+fffffe000904f988 A IOService::addNeededResource(char const*)
+fffffe000904fc78 A IOService::matchLocation(IOService*)
+fffffe000904fd08 A IOService::matchPropertyTable(OSDictionary*)
+fffffe000904fd14 A IOService::matchPropertyTable(OSDictionary*, int*)
+fffffe000904fd48 A IOService::adjustBusy(int)
+fffffe000904fdd4 A IOService::getBusyState()
+fffffe000904fde4 A IOService::terminateClient(IOService*, unsigned int)
+fffffe000904fe94 A IOService::unlockForArbitration()
+fffffe00090500c0 A IOService::lockForArbitration(bool)
+fffffe00090505cc A IOService::finalize(unsigned int)
+fffffe0009050bb8 A IOService::terminate(unsigned int)
+fffffe0009051f4c A IOService::handleIsOpen(IOService const*) const
+fffffe0009051f70 A IOService::handleClose(IOService*, unsigned int)
+fffffe0009051f8c A IOService::handleOpen(IOService*, unsigned int, void*)
+fffffe0009052020 A IOService::isOpen(IOService const*) const
+fffffe00090520d8 A IOService::close(IOService*, unsigned int)
+fffffe0009052314 A IOService::open(IOService*, unsigned int, void*)
+fffffe00090524c8 A IOService::stop(IOService*)
+fffffe00090524fc A IOService::probe(IOService*, int*)
+fffffe0009052504 A IOService::registerService(unsigned int)
+fffffe000905a30c A IOService::getState() const
+fffffe000905a318 A IOService::_RESERVEDIOService47()
+fffffe000905a334 A IOService::_RESERVEDIOService46()
+fffffe000905a350 A IOService::_RESERVEDIOService45()
+fffffe000905a36c A IOService::_RESERVEDIOService44()
+fffffe000905a388 A IOService::_RESERVEDIOService43()
+fffffe000905a3a4 A IOService::_RESERVEDIOService42()
+fffffe000905a3c0 A IOService::_RESERVEDIOService41()
+fffffe000905a3dc A IOService::_RESERVEDIOService40()
+fffffe000905a3f8 A IOService::_RESERVEDIOService39()
+fffffe000905a414 A IOService::_RESERVEDIOService38()
+fffffe000905a430 A IOService::_RESERVEDIOService37()
+fffffe000905a44c A IOService::_RESERVEDIOService36()
+fffffe000905a468 A IOService::_RESERVEDIOService35()
+fffffe000905a484 A IOService::_RESERVEDIOService34()
+fffffe000905a4a0 A IOService::_RESERVEDIOService33()
+fffffe000905a4bc A IOService::_RESERVEDIOService32()
+fffffe000905a4d8 A IOService::_RESERVEDIOService31()
+fffffe000905a4f4 A IOService::_RESERVEDIOService30()
+fffffe000905a510 A IOService::_RESERVEDIOService29()
+fffffe000905a52c A IOService::_RESERVEDIOService28()
+fffffe000905a548 A IOService::_RESERVEDIOService27()
+fffffe000905a564 A IOService::_RESERVEDIOService26()
+fffffe000905a580 A IOService::_RESERVEDIOService25()
+fffffe000905a59c A IOService::_RESERVEDIOService24()
+fffffe000905a5b8 A IOService::_RESERVEDIOService23()
+fffffe000905a5d4 A IOService::_RESERVEDIOService22()
+fffffe000905a5f0 A IOService::_RESERVEDIOService21()
+fffffe000905a60c A IOService::_RESERVEDIOService20()
+fffffe000905a628 A IOService::_RESERVEDIOService19()
+fffffe000905a644 A IOService::_RESERVEDIOService18()
+fffffe000905a660 A IOService::_RESERVEDIOService17()
+fffffe000905a67c A IOService::_RESERVEDIOService16()
+fffffe000905a698 A IOService::_RESERVEDIOService15()
+fffffe000905a6b4 A IOService::_RESERVEDIOService14()
+fffffe000905a6d0 A IOService::_RESERVEDIOService13()
+fffffe000905a6ec A IOService::_RESERVEDIOService12()
+fffffe000905a708 A IOService::_RESERVEDIOService11()
+fffffe000905a724 A IOService::_RESERVEDIOService10()
+fffffe000905a740 A IOService::_RESERVEDIOService9()
+fffffe000905a75c A IOService::_RESERVEDIOService8()
+fffffe000905a778 A IOService::_RESERVEDIOService7()
+fffffe000905a794 A IOService::_RESERVEDIOService6()
+fffffe000905a7b0 A IOService::_RESERVEDIOService5()
+fffffe000905a7cc A IOService::_RESERVEDIOService4()
+fffffe000905a7e8 A IOService::_RESERVEDIOService3()
+fffffe000905a804 A IOService::_RESERVEDIOService2()
+fffffe000905a820 A IOService::_RESERVEDIOService1()
+fffffe000905a83c A IOService::_RESERVEDIOService0()
+fffffe000905a858 A IOService::updateReport(IOReportChannelList*, unsigned int, void*, void*)
+fffffe000905ab40 A IOService::configureReport(IOReportChannelList*, unsigned int, void*, void*)
+fffffe000905ae24 A IOService::copyClientWithCategory(OSSymbol const*)
+fffffe000905aff8 A IOService::didTerminate(IOService*, unsigned int, bool*)
+fffffe000905b170 A IOService::willTerminate(IOService*, unsigned int)
+fffffe000905b208 A IOService::requestTerminate(IOService*, unsigned int)
+fffffe000905b2bc A IOService::init(IORegistryEntry*, IORegistryPlane const*)
+fffffe000905b37c A IOService::serializeProperties(OSSerialize*) const
+fffffe000905b384 A IOService::init(OSDictionary*)
+fffffe00090633cc A IOService::isInactive() const
+fffffe000906ebe0 A IOService::PMinit()
+fffffe000908417c A IOService::joinPMtree(IOService*)
+fffffe00090841c0 A IOService::PMstop()
+fffffe0009084618 A IOService::addPowerChild(IOService*)
+fffffe0009085354 A IOService::removePowerChild(IOPowerConnection*)
+fffffe00090855e4 A IOService::registerPowerDriver(IOService*, IOPMPowerState*, unsigned long)
+fffffe0009086350 A IOService::requestPowerDomainState(unsigned long, IOPowerConnection*, unsigned long)
+fffffe00090869fc A IOService::makeUsable()
+fffffe0009087364 A IOService::activityTickle(unsigned long, unsigned long)
+fffffe00090873d0 A IOService::setIdleTimerPeriod(unsigned long)
+fffffe00090875c4 A IOService::nextIdleTimeout(unsigned long long, unsigned long long, unsigned int)
+fffffe0009087628 A IOService::setAggressiveness(unsigned long, unsigned long)
+fffffe0009087634 A IOService::getAggressiveness(unsigned long, unsigned long*)
+fffffe0009087868 A IOService::askChangeDown(unsigned long)
+fffffe0009087878 A IOService::tellChangeDown(unsigned long)
+fffffe0009087888 A IOService::tellNoChangeDown(unsigned long)
+fffffe0009087fcc A IOService::tellChangeUp(unsigned long)
+fffffe0009087fdc A IOService::allowPowerChange(unsigned long)
+fffffe0009088070 A IOService::cancelPowerChange(unsigned long)
+fffffe0009088d44 A IOService::setPowerState(unsigned long, IOService*)
+fffffe0009088d50 A IOService::maxCapabilityForDomainState(unsigned long)
+fffffe0009088dbc A IOService::initialPowerStateForDomainState(unsigned long)
+fffffe0009088e34 A IOService::powerStateForDomainState(unsigned long)
+fffffe0009088ea0 A IOService::powerStateWillChangeTo(unsigned long, unsigned long, IOService*)
+fffffe0009088eac A IOService::powerStateDidChangeTo(unsigned long, unsigned long, IOService*)
+fffffe0009088eb8 A IOService::powerChangeDone(unsigned long)
+fffffe0009088ec0 A IOService::systemWillShutdown(unsigned int)
+fffffe000909ba08 A IOEventSource::openGate()
+fffffe000909ba90 A IOEventSource::closeGate()
+fffffe000910bce4 A OSMetaClassBase::Dispatch(IORPC)
+fffffe000916da30 A _PE_parse_boot_argn
+fffffe00091bb8d0 A _memcpy
+fffffe00091bc0f0 A _memcmp
+fffffe0009e02bbc A AppleHPMCommandGate::commandGate(OSObject*, int (*)(OSObject*, void*, void*, void*, void*))
+fffffe000a84be7c A AppleUVDMEndpointInterface::AppleUVDMEndpointInterface(OSMetaClass const*)
+fffffe000a84beb0 A AppleUVDMEndpointInterface::~AppleUVDMEndpointInterface()
+fffffe000a84bf58 A AppleUVDMEndpointInterface::init()
+fffffe000a84bfdc A AppleUVDMEndpointInterface::_RESERVEDAppleUVDMEndpointInterface0()
+fffffe000a84bff0 A AppleUVDMEndpointInterface::_RESERVEDAppleUVDMEndpointInterface1()
+fffffe000a84c004 A AppleUVDMEndpointInterface::_RESERVEDAppleUVDMEndpointInterface2()
+fffffe000a84c018 A AppleUVDMEndpointInterface::_RESERVEDAppleUVDMEndpointInterface3()
+fffffe000a84c02c A AppleUVDMEndpointInterface::_RESERVEDAppleUVDMEndpointInterface4()
+fffffe000a84c040 A AppleUVDMEndpointInterface::_RESERVEDAppleUVDMEndpointInterface5()
+fffffe000a84c054 A AppleUVDMEndpointInterface::_RESERVEDAppleUVDMEndpointInterface6()
+fffffe000a84c068 A AppleUVDMEndpointInterface::_RESERVEDAppleUVDMEndpointInterface7()
+fffffe000a84c170 T AppleUVDMEndpoint::MetaClass::MetaClass()
+fffffe000a84c1b8 t AppleUVDMEndpoint::MetaClass::~MetaClass()
+fffffe000a84c1c0 T AppleUVDMEndpoint::AppleUVDMEndpoint(OSMetaClass const*)
+fffffe000a84c1f4 T AppleUVDMEndpoint::AppleUVDMEndpoint(OSMetaClass const*)
+fffffe000a84c228 T AppleUVDMEndpoint::~AppleUVDMEndpoint()
+fffffe000a84c230 T AppleUVDMEndpoint::~AppleUVDMEndpoint()
+fffffe000a84c238 T AppleUVDMEndpoint::~AppleUVDMEndpoint()
+fffffe000a84c27c T AppleUVDMEndpoint::operator delete(void*, unsigned long)
+fffffe000a84c294 T AppleUVDMEndpoint::getMetaClass() const
+fffffe000a84c2a4 T AppleUVDMEndpoint::MetaClass::MetaClass()
+fffffe000a84c2ec T AppleUVDMEndpoint::MetaClass::alloc() const
+fffffe000a84c354 T AppleUVDMEndpoint::operator new(unsigned long)
+fffffe000a84c368 T AppleUVDMEndpoint::AppleUVDMEndpoint()
+fffffe000a84c3c0 T AppleUVDMEndpoint::AppleUVDMEndpoint()
+fffffe000a84c418 T AppleUVDMEndpoint::initWithSelf(IOService*)
+fffffe000a84c608 T AppleUVDMEndpoint::_createDescription() const
+fffffe000a84c91c T AppleUVDMEndpoint::initWithEPNumber(IOService*, unsigned char)
+fffffe000a84ca04 T AppleUVDMEndpoint::start(IOService*)
+fffffe000a84cb24 T AppleUVDMEndpoint::open(IOService*, unsigned int, void*)
+fffffe000a84cc1c T AppleUVDMEndpoint::close(IOService*, unsigned int)
+fffffe000a84cc3c T AppleUVDMEndpoint::free()
+fffffe000a84cd18 T AppleUVDMEndpoint::setProperties(OSObject*)
+fffffe000a84d4e4 T AppleUVDMEndpoint::getProtocolType(unsigned int)
+fffffe000a84d530 T AppleUVDMEndpoint::writeStream(unsigned char*, unsigned short, unsigned char, unsigned char*)
+fffffe000a84d6a4 T AppleUVDMEndpoint::readStream(unsigned char*, unsigned short, unsigned short*, unsigned char*, unsigned char*, unsigned char)
+fffffe000a84d830 T AppleUVDMEndpoint::readAccess(unsigned char*, unsigned char, unsigned char*, unsigned short, unsigned char*)
+fffffe000a84d9ac T AppleUVDMEndpoint::writeAccess(unsigned char*, unsigned char, unsigned short, unsigned char*)
+fffffe000a84db20 T AppleUVDMEndpoint::getTransportParameters(AppleUVDMTransportParameters*)
+fffffe000a84db58 T AppleUVDMEndpoint::lockBus(unsigned long long)
+fffffe000a84db90 T AppleUVDMEndpoint::unlockBus()
+fffffe000a84dbc8 t AppleUVDMEndpoint::MetaClass::~MetaClass()
+fffffe000a84dbd0 t _GLOBAL__sub_I_AppleUVDMEndpoint.cpp
+fffffe000a84dc20 t __GLOBAL__D_a
+fffffe000a84dc30 T AppleUVDMAceInterface::MetaClass::MetaClass()
+fffffe000a84dc78 t AppleUVDMAceInterface::MetaClass::~MetaClass()
+fffffe000a84dc80 T AppleUVDMAceInterface::AppleUVDMAceInterface(OSMetaClass const*)
+fffffe000a84dcb4 T AppleUVDMAceInterface::AppleUVDMAceInterface(OSMetaClass const*)
+fffffe000a84dce8 T AppleUVDMAceInterface::~AppleUVDMAceInterface()
+fffffe000a84dcf0 T AppleUVDMAceInterface::~AppleUVDMAceInterface()
+fffffe000a84dcf8 T AppleUVDMAceInterface::~AppleUVDMAceInterface()
+fffffe000a84dd3c T AppleUVDMAceInterface::operator delete(void*, unsigned long)
+fffffe000a84dd54 T AppleUVDMAceInterface::getMetaClass() const
+fffffe000a84dd64 T AppleUVDMAceInterface::MetaClass::MetaClass()
+fffffe000a84ddac T AppleUVDMAceInterface::MetaClass::alloc() const
+fffffe000a84de14 T AppleUVDMAceInterface::operator new(unsigned long)
+fffffe000a84de28 T AppleUVDMAceInterface::AppleUVDMAceInterface()
+fffffe000a84de80 T AppleUVDMAceInterface::AppleUVDMAceInterface()
+fffffe000a84ded8 T AppleUVDMAceInterface::createWithSOPTarget(IOPortTransportComponentCCAddress, AppleHPMARM*)
+fffffe000a84dfcc T AppleUVDMAceInterface::init()
+fffffe000a84dfec T AppleUVDMAceInterface::free()
+fffffe000a84e068 T AppleUVDMAceInterface::isUVDMModeActive()
+fffffe000a84e1d8 T AppleUVDMAceInterface::writeAccess(unsigned char, unsigned char, unsigned char*, unsigned char, unsigned short, unsigned char*)
+fffffe000a84e528 T AppleUVDMAceInterface::readAccess(unsigned char, unsigned char, unsigned char*, unsigned char, unsigned char*, unsigned short, unsigned char*)
+fffffe000a84e8c0 T AppleUVDMAceInterface::readStream(unsigned char, unsigned char, unsigned char*, unsigned short, unsigned short*, unsigned char*, unsigned char*, unsigned char)
+fffffe000a84ec84 T AppleUVDMAceInterface::writeStream(unsigned char, unsigned char, unsigned char*, unsigned short, unsigned char, unsigned char*)
+fffffe000a84eff4 T AppleUVDMAceInterface::getTransportParameters(AppleUVDMTransportParameters*)
+fffffe000a84f018 T AppleUVDMAceInterface::getAppleVDOs(unsigned char, OSDictionary*)
+fffffe000a84f620 T AppleUVDMAceInterface::setUVDMMode(bool, unsigned char*)
+fffffe000a84f760 T AppleUVDMAceInterface::resetAccess(unsigned char, unsigned char, unsigned char*)
+fffffe000a84fab4 T AppleUVDMAceInterface::isDataEPValid(bool*, unsigned char)
+fffffe000a84fbd0 T AppleUVDMAceInterface::getDataRole(bool*)
+fffffe000a84fc80 T AppleUVDMAceInterface::execute4cc(unsigned char, unsigned char*, unsigned char*, unsigned char*, unsigned char*, unsigned char*, unsigned short, unsigned short, unsigned long long, unsigned long long, unsigned int)
+fffffe000a850568 t AppleUVDMAceInterface::MetaClass::~MetaClass()
+fffffe000a850570 t _GLOBAL__sub_I_AppleUVDMAceInterface.cpp
+fffffe000a8505c0 t __GLOBAL__D_a
+fffffe000a8505d0 T IOPortTransportProtocolAppleUVDM::MetaClass::MetaClass()
+fffffe000a850618 t IOPortTransportProtocolAppleUVDM::MetaClass::~MetaClass()
+fffffe000a850620 T IOPortTransportProtocolAppleUVDM::IOPortTransportProtocolAppleUVDM(OSMetaClass const*)
+fffffe000a850660 T IOPortTransportProtocolAppleUVDM::IOPortTransportProtocolAppleUVDM(OSMetaClass const*)
+fffffe000a8506a0 T IOPortTransportProtocolAppleUVDM::~IOPortTransportProtocolAppleUVDM()
+fffffe000a8506a8 T IOPortTransportProtocolAppleUVDM::~IOPortTransportProtocolAppleUVDM()
+fffffe000a8506b0 T IOPortTransportProtocolAppleUVDM::~IOPortTransportProtocolAppleUVDM()
+fffffe000a8506f4 T IOPortTransportProtocolAppleUVDM::operator delete(void*, unsigned long)
+fffffe000a85070c T IOPortTransportProtocolAppleUVDM::getMetaClass() const
+fffffe000a85071c T IOPortTransportProtocolAppleUVDM::MetaClass::MetaClass()
+fffffe000a850764 T IOPortTransportProtocolAppleUVDM::MetaClass::alloc() const
+fffffe000a850798 T IOPortTransportProtocolAppleUVDM::operator new(unsigned long)
+fffffe000a8507ac T IOPortTransportProtocolAppleUVDM::IOPortTransportProtocolAppleUVDM()
+fffffe000a8507b4 T IOPortTransportProtocolAppleUVDM::IOPortTransportProtocolAppleUVDM()
+fffffe000a850818 T IOPortTransportProtocolAppleUVDM::protocol()
+fffffe000a8508b8 T IOPortTransportProtocolAppleUVDM::probe(IOService*, int*)
+fffffe000a85099c T IOPortTransportProtocolAppleUVDM::start(IOService*)
+fffffe000a850d5c T IOPortTransportProtocolAppleUVDM::getPDControllerInterface(AppleHPMARM*)
+fffffe000a850d98 T IOPortTransportProtocolAppleUVDM::setupPowerManagement()
+fffffe000a850eec T IOPortTransportProtocolAppleUVDM::pmStopThreadCall(thread_call*)
+fffffe000a850fb8 T IOPortTransportProtocolAppleUVDM::stop(IOService*)
+fffffe000a851194 T IOPortTransportProtocolAppleUVDM::free()
+fffffe000a851270 T IOPortTransportProtocolAppleUVDM::terminate(unsigned int)
+fffffe000a85130c T IOPortTransportProtocolAppleUVDM::getProtocolName() const
+fffffe000a85131c T IOPortTransportProtocolAppleUVDM::getAppleVDOs(unsigned char, OSDictionary*)
+fffffe000a851a7c T IOPortTransportProtocolAppleUVDM::readAccessForStart(unsigned char, unsigned char, unsigned char*, unsigned char, unsigned char*, unsigned short, unsigned char*, int, int, int)
+fffffe000a852150 T IOPortTransportProtocolAppleUVDM::getAppleVDOType(unsigned char)
+fffffe000a852178 T IOPortTransportProtocolAppleUVDM::finishStart(IOService*)
+fffffe000a852234 T IOPortTransportProtocolAppleUVDM::setAvailableEPs()
+fffffe000a8524f0 T IOPortTransportProtocolAppleUVDM::setProperties(OSObject*)
+fffffe000a8526b8 T IOPortTransportProtocolAppleUVDM::getAvailableEPs(unsigned char*)
+fffffe000a8527b8 T IOPortTransportProtocolAppleUVDM::readAccess(unsigned char, unsigned char, unsigned char*, unsigned char, unsigned char*, unsigned short, unsigned char*)
+fffffe000a85289c T IOPortTransportProtocolAppleUVDM::writeAccess(unsigned char, unsigned char, unsigned char*, unsigned char, unsigned short, unsigned char*)
+fffffe000a8529b8 T IOPortTransportProtocolAppleUVDM::readStream(unsigned char, unsigned char, unsigned char*, unsigned short, unsigned short*, unsigned char*, unsigned char*, unsigned char)
+fffffe000a852a94 T IOPortTransportProtocolAppleUVDM::writeStream(unsigned char, unsigned char, unsigned char*, unsigned short, unsigned char, unsigned char*)
+fffffe000a852b58 T IOPortTransportProtocolAppleUVDM::message(unsigned int, IOService*, void*)
+fffffe000a852be0 T IOPortTransportProtocolAppleUVDM::setPowerState(unsigned long, IOService*)
+fffffe000a852d14 T IOPortTransportProtocolAppleUVDM::poweredStart()
+fffffe000a8530f8 t IOPortTransportProtocolAppleUVDM::MetaClass::~MetaClass()
+fffffe000a853100 t IOPortFamily::getCommandGate() const
+fffffe000a85310c t _GLOBAL__sub_I_IOPortTransportProtocolAppleUVDM.cpp
+fffffe000a85315c t __GLOBAL__D_a
+fffffe000a85316c T AppleUVDMPDControllerInterface::MetaClass::MetaClass()
+fffffe000a8531b4 t AppleUVDMPDControllerInterface::MetaClass::~MetaClass()
+fffffe000a8531bc T AppleUVDMPDControllerInterface::AppleUVDMPDControllerInterface(OSMetaClass const*)
+fffffe000a8531f0 T AppleUVDMPDControllerInterface::~AppleUVDMPDControllerInterface()
+fffffe000a8531f8 T AppleUVDMPDControllerInterface::~AppleUVDMPDControllerInterface()
+fffffe000a853200 T AppleUVDMPDControllerInterface::~AppleUVDMPDControllerInterface()
+fffffe000a853208 T AppleUVDMPDControllerInterface::getMetaClass() const
+fffffe000a853218 T AppleUVDMPDControllerInterface::MetaClass::MetaClass()
+fffffe000a853260 T AppleUVDMPDControllerInterface::MetaClass::alloc() const
+fffffe000a85326c T AppleUVDMPDControllerInterface::operator new(unsigned long)
+fffffe000a853280 T AppleUVDMPDControllerInterface::operator delete(void*, unsigned long)
+fffffe000a853298 T AppleUVDMPDControllerInterface::init()
+fffffe000a853324 T AppleUVDMPDControllerInterface::free()
+fffffe000a85337c T AppleUVDMPDControllerInterface::lockBus(unsigned long long)
+fffffe000a853550 T AppleUVDMPDControllerInterface::unlockBus()
+fffffe000a8535b8 T AppleUVDMPDControllerInterface::getAppleVDOs(unsigned char, OSDictionary*)
+fffffe000a8535d8 T AppleUVDMPDControllerInterface::startSMCDelayUVDM()
+fffffe000a853610 t AppleUVDMPDControllerInterface::MetaClass::~MetaClass()
+fffffe000a853618 t _GLOBAL__sub_I_AppleUVDMPDControllerInterface.cpp
+fffffe000a853668 t __GLOBAL__D_a
+fffffe000a853678 t __start
+fffffe000a85369c t _OSKextGetCurrentIdentifier
+fffffe000a8536b0 t _OSKextGetCurrentVersionString
+fffffe000a8536c4 t _OSKextGetCurrentLoadTag
+fffffe000a8536d8 t __stop
+fffffe000af6390c A IOPortFamily::getDescription() const
+fffffe000af64ad8 A IOPortFamily::registerService(unsigned int)
+fffffe000af64d78 A IOPortFamily::messageClients(unsigned int, void*, unsigned long)
+fffffe000af64fa0 A IOPortFamily::copyDescription() const
+fffffe000af653f8 A IOPortFamily::setMetadata(OSDictionary*)
+fffffe000af65c88 A IOPortFamily::adjustMetadata(char const*, long long)
+fffffe000af663e0 A IOPortFamily::willFirstRegister()
+fffffe000af66434 A IOPortFamily::didFirstRegister()
+fffffe000af66d1c A IOPortFamily::handleMetadataChanges(OSDictionary*, OSDictionary*, bool)
+fffffe000af6775c A IOPortFamily::serializeProperty(char const*, OSSerialize*)
+fffffe000afaca50 A IOPortTransportComponentCC::getAddress() const
+fffffe000afd49fc A IOPortTransportProtocol::IOPortTransportProtocol(OSMetaClass const*)
+fffffe000afd4a30 A IOPortTransportProtocol::~IOPortTransportProtocol()
+fffffe000afd53e0 A IOPortTransportProtocol::updateAllProperties()
+fffffe000afd5720 A IOPortTransportProtocol::_createDescription() const
+fffffe000b012200 A IOPortFamily::setMetadata(char const*, OSObject*)
+fffffe000b012578 A IOPortFamily::updateMetadata(OSDictionary* (OSDictionary*) block_pointer)
+fffffe000b0128f0 A IOPortFamily::updateMetadata(char const*, OSObject* (OSObject*) block_pointer)
+fffffe000b012c50 A IOPortFamily::mergeMetadata(OSDictionary*)
+fffffe000b013160 A IOPortFamily::removeMetadata(OSSet*)
+fffffe000b01381c A IOPortFamily::removeMetadata(char const*)
+fffffe000b03ad70 A IOPortTransportProtocol::init(OSDictionary*)
+fffffe000c5fb000 A ___stack_chk_guard
+fffffe000c67a360 A OSObject::gMetaClass
+fffffe000c88ff00 A AppleUVDMEndpointInterface::gMetaClass
+fffffe000c88ff28 A _gAppleUVDMLogBootArgs
+fffffe000c88ff2c A _gAppleUVDMDebugBootArgs
+fffffe000c88ff30 D _kmod_info
+fffffe000c88fff4 d __kext_apple_cc
+fffffe000c88fff8 d AppleUVDMPowerStates
+fffffe000c8900b8 s __realmain
+fffffe000c8900c0 s __antimain
+fffffe000c8900c8 S AppleUVDMEndpoint::gMetaClass
+fffffe000c8900f0 S AppleUVDMAceInterface::gMetaClass
+fffffe000c890118 S IOPortTransportProtocolAppleUVDM::gMetaClass
+fffffe000c890140 S AppleUVDMPDControllerInterface::gMetaClass
+fffffe000c8b3498 A IOPortTransportProtocol::gMetaClass
+==== HPM IECS ====
+                 U IOThunderboltIECSNub::metaClass
+                 U IOThunderboltIECSCommand::withController(IOThunderboltController*)
+fffffe00074cb4b0 s AppleHCPM::hcpmSimulateIECSReadRegImpl(unsigned short, void*, unsigned int&)::myType
+fffffe00074cb4b4 s AppleHCPM::hcpmSimulateIECSReadRegImpl(unsigned short, void*, unsigned int&)::myDID
+fffffe00074cb4b8 s AppleHCPM::hcpmSimulateIECSReadRegImpl(unsigned short, void*, unsigned int&)::myMode
+fffffe0008015f38 S AppleHPMIECS::metaClass
+fffffe0008015f40 S AppleHPMIECS::superClass
+fffffe0008015f48 S vtable for AppleHPMIECS
+fffffe0008016960 S vtable for AppleHPMIECS::MetaClass
+fffffe000801ebf0 S AppleHPMUserClient::metaClass
+fffffe000801ebf8 S AppleHPMUserClient::superClass
+fffffe000801ec00 S vtable for AppleHPMUserClient
+fffffe000801f620 S vtable for AppleHPMUserClient::MetaClass
+fffffe0008037058 s AppleHPMIECS_ktv
+fffffe0008037358 s AppleHPMUserClient_ktv
+fffffe000867fd60 A IOThunderboltIECSNub::metaClass
+fffffe0009dfb440 T AppleHPMIECS::MetaClass::MetaClass()
+fffffe0009dfb488 t AppleHPMIECS::MetaClass::~MetaClass()
+fffffe0009dfb490 T AppleHPMIECS::AppleHPMIECS(OSMetaClass const*)
+fffffe0009dfb4c4 T AppleHPMIECS::AppleHPMIECS(OSMetaClass const*)
+fffffe0009dfb4f8 T AppleHPMIECS::~AppleHPMIECS()
+fffffe0009dfb500 T AppleHPMIECS::~AppleHPMIECS()
+fffffe0009dfb508 T AppleHPMIECS::~AppleHPMIECS()
+fffffe0009dfb54c T AppleHPMIECS::operator delete(void*, unsigned long)
+fffffe0009dfb564 T AppleHPMIECS::getMetaClass() const
+fffffe0009dfb574 T AppleHPMIECS::MetaClass::MetaClass()
+fffffe0009dfb5bc T AppleHPMIECS::MetaClass::alloc() const
+fffffe0009dfb624 T AppleHPMIECS::operator new(unsigned long)
+fffffe0009dfb638 T AppleHPMIECS::AppleHPMIECS()
+fffffe0009dfb690 T AppleHPMIECS::AppleHPMIECS()
+fffffe0009dfb6e8 T AppleHPMIECS::start(IOService*)
+fffffe0009dfb7ac T AppleHPMIECS::poweredStart()
+fffffe0009dfb7cc T AppleHPMIECS::finalize(unsigned int)
+fffffe0009dfb840 T AppleHPMIECS::free()
+fffffe0009dfb860 T AppleHPMIECS::publishHPMDevices()
+fffffe0009dfc50c T AppleHPMIECS::setRouteString(unsigned long long)
+fffffe0009dfc5e0 T AppleHPMIECS::setInUse(bool)
+fffffe0009dfc630 T AppleHPMIECS::hpmIECSWrite(unsigned long long, unsigned int, IOMemoryDescriptor*, unsigned long long, unsigned int)
+fffffe0009dfc9d0 T AppleHPMIECS::hpmIECSRead(unsigned long long, unsigned int, IOMemoryDescriptor*, unsigned long long*, unsigned int)
+fffffe0009dfcd98 t AppleHPMIECS::MetaClass::~MetaClass()
+fffffe0009dfcda0 t _GLOBAL__sub_I_AppleHPMIECS.cpp
+fffffe0009e00aac T AppleHPMARMI2C::writeIECSReg(unsigned char, unsigned char const*, unsigned long long)
+fffffe0009e00bc0 T AppleHPMARMI2C::readIECSReg(unsigned char, unsigned char*, unsigned long long)
+fffffe0009e00ef0 T AppleHPMARMI2C::hpmIECSWrite(unsigned long long, unsigned int, void*, unsigned long long, unsigned int)
+fffffe0009e0103c T AppleHPMARMI2C::hpmIECSWrite(unsigned long long, unsigned int, IOMemoryDescriptor*, unsigned long long, unsigned int)
+fffffe0009e011cc T AppleHPMARMI2C::hpmIECSRead(unsigned long long, unsigned int, void*, unsigned long long*, unsigned int)
+fffffe0009e01310 T AppleHPMARMI2C::hpmIECSRead(unsigned long long, unsigned int, IOMemoryDescriptor*, unsigned long long*, unsigned int)
+fffffe0009e02590 T AppleHPMBusController::writeIECSReg(unsigned char, unsigned char const*, unsigned long long)
+fffffe0009e02730 T AppleHPMBusController::readIECSReg(unsigned char, unsigned char*, unsigned long long)
+fffffe0009e09d54 T AppleHPMUserClient::MetaClass::MetaClass()
+fffffe0009e09d9c t AppleHPMUserClient::MetaClass::~MetaClass()
+fffffe0009e09da4 T AppleHPMUserClient::AppleHPMUserClient(OSMetaClass const*)
+fffffe0009e09dd8 T AppleHPMUserClient::AppleHPMUserClient(OSMetaClass const*)
+fffffe0009e09e0c T AppleHPMUserClient::~AppleHPMUserClient()
+fffffe0009e09e14 T AppleHPMUserClient::~AppleHPMUserClient()
+fffffe0009e09e1c T AppleHPMUserClient::~AppleHPMUserClient()
+fffffe0009e09e60 T AppleHPMUserClient::operator delete(void*, unsigned long)
+fffffe0009e09e78 T AppleHPMUserClient::getMetaClass() const
+fffffe0009e09e88 T AppleHPMUserClient::MetaClass::MetaClass()
+fffffe0009e09ed0 T AppleHPMUserClient::MetaClass::alloc() const
+fffffe0009e09f38 T AppleHPMUserClient::operator new(unsigned long)
+fffffe0009e09f4c T AppleHPMUserClient::AppleHPMUserClient()
+fffffe0009e09fa4 T AppleHPMUserClient::AppleHPMUserClient()
+fffffe0009e09ffc T AppleHPMUserClient::initWithTask(task*, void*, unsigned int, OSDictionary*)
+fffffe0009e0a0ec T AppleHPMUserClient::start(IOService*)
+fffffe0009e0a1e4 T AppleHPMUserClient::finalize(unsigned int)
+fffffe0009e0a268 T AppleHPMUserClient::externalMethod(unsigned int, IOExternalMethodArguments*, IOExternalMethodDispatch*, OSObject*, void*)
+fffffe0009e0a5ec T AppleHPMUserClient::clientClose()
+fffffe0009e0a634 T AppleHPMUserClient::clientDied()
+fffffe0009e0a668 T AppleHPMUserClient::checkArguments(IOExternalMethodArguments*, unsigned int, unsigned int, unsigned int, unsigned int)
+fffffe0009e0a77c T AppleHPMUserClient::iecsRead(IOExternalMethodArguments*)
+fffffe0009e0a994 T AppleHPMUserClient::iecsWrite(IOExternalMethodArguments*)
+fffffe0009e0ab9c T AppleHPMUserClient::iecsCommand(IOExternalMethodArguments*)
+fffffe0009e0ac70 T AppleHPMUserClient::sendVDM(IOExternalMethodArguments*)
+fffffe0009e0ae6c T AppleHPMUserClient::receiveVDM(IOExternalMethodArguments*)
+fffffe0009e0b098 T AppleHPMUserClient::receiveVDMAttention(IOExternalMethodArguments*)
+fffffe0009e0b2c4 T AppleHPMUserClient::enterExitFirmwareUpdateMode(IOExternalMethodArguments*)
+fffffe0009e0b38c T AppleHPMUserClient::forceMode(IOExternalMethodArguments*)
+fffffe0009e0b460 T AppleHPMUserClient::forceUpdateMode(IOExternalMethodArguments*)
+fffffe0009e0b52c T AppleHPMUserClient::IECSAtomicCommand(IOExternalMethodArguments*)
+fffffe0009e0bc3c T AppleHPMUserClient::enableOptions(IOExternalMethodArguments*)
+fffffe0009e0bd08 T AppleHPMUserClient::changeSSAMTransmitReceiver(IOExternalMethodArguments*)
+fffffe0009e0bdd8 T AppleHPMUserClient::updateSSAMConnection(IOExternalMethodArguments*)
+fffffe0009e0bea8 T AppleHPMUserClient::forceUSBDeviceMode(IOExternalMethodArguments*)
+fffffe0009e0bf74 t AppleHPMUserClient::MetaClass::~MetaClass()
+fffffe0009e0bf7c t _GLOBAL__sub_I_AppleHPMUserClient.cpp
+fffffe0009e2a6e4 T AppleHPMARMSPMI::writeIECSReg(unsigned char, unsigned char const*, unsigned long long)
+fffffe0009e2a810 T AppleHPMARMSPMI::readIECSReg(unsigned char, unsigned char*, unsigned long long)
+fffffe0009e2b4b0 T AppleHPMARMSPMI::hpmIECSWrite(unsigned long long, unsigned int, void*, unsigned long long, unsigned int)
+fffffe0009e2b5fc T AppleHPMARMSPMI::hpmIECSWrite(unsigned long long, unsigned int, IOMemoryDescriptor*, unsigned long long, unsigned int)
+fffffe0009e2b770 T AppleHPMARMSPMI::hpmIECSRead(unsigned long long, unsigned int, void*, unsigned long long*, unsigned int)
+fffffe0009e2b8b0 T AppleHPMARMSPMI::hpmIECSRead(unsigned long long, unsigned int, IOMemoryDescriptor*, unsigned long long*, unsigned int)
+fffffe0009e30a7c T AppleHCPM::hcpmSimulateIECSReadRegImpl(unsigned short, void*, unsigned int&)
+fffffe0009e30e2c T AppleHCPM::hcpmSimulateIECSReadRegImpl(unsigned short, IOMemoryDescriptor*, unsigned int&)
+fffffe0009e30f60 T AppleHCPM::hpmIECSRead(unsigned long long, unsigned int, IOMemoryDescriptor*, unsigned long long*, unsigned int)
+fffffe0009e30fd4 T AppleHCPM::hpmIECSRead(unsigned long long, unsigned int, void*, unsigned long long*, unsigned int)
+fffffe0009e3104c T AppleHCPM::hcpmSimulateIECSWriteImpl(unsigned int, void*, unsigned long long)
+fffffe0009e31374 T AppleHCPM::hcpmSimulateIECSWriteImpl(unsigned int, IOMemoryDescriptor*, unsigned long long)
+fffffe0009e314a8 T AppleHCPM::hpmIECSWrite(unsigned long long, unsigned int, void*, unsigned long long, unsigned int)
+fffffe0009e314e8 T AppleHCPM::hpmIECSWrite(unsigned long long, unsigned int, IOMemoryDescriptor*, unsigned long long, unsigned int)
+fffffe0009e49c44 T AppleHPMARM::writeIECSReg(unsigned char, unsigned char const*, unsigned long long)
+fffffe0009e49c50 T AppleHPMARM::readIECSReg(unsigned char, unsigned char*, unsigned long long)
+fffffe0009e49c74 T AppleHPMARM::hpmIECSWrite(unsigned long long, unsigned int, void*, unsigned long long, unsigned int)
+fffffe0009e49c80 T AppleHPMARM::hpmIECSWrite(unsigned long long, unsigned int, IOMemoryDescriptor*, unsigned long long, unsigned int)
+fffffe0009e49c8c T AppleHPMARM::hpmIECSRead(unsigned long long, unsigned int, void*, unsigned long long*, unsigned int)
+fffffe0009e49c98 T AppleHPMARM::hpmIECSRead(unsigned long long, unsigned int, IOMemoryDescriptor*, unsigned long long*, unsigned int)
+fffffe0009e52a18 T AppleHPM::hpmIECSWrite(unsigned long long, unsigned int, void*, unsigned long long, unsigned int)
+fffffe0009e52b9c T AppleHPM::hpmIECSWrite(unsigned long long, unsigned int, IOMemoryDescriptor*, unsigned long long, unsigned int)
+fffffe0009e52bac T AppleHPM::hpmIECSRead(unsigned long long, unsigned int, void*, unsigned long long*, unsigned int)
+fffffe0009e52d30 T AppleHPM::hpmIECSRead(unsigned long long, unsigned int, IOMemoryDescriptor*, unsigned long long*, unsigned int)
+fffffe0009e52d40 T AppleHPM::hpmIECSSendVDM(unsigned long long, AppleHPMSOPType, IOMemoryDescriptor*, unsigned char, unsigned int)
+fffffe0009e52eec T AppleHPM::hpmIECSReceiveVDM(unsigned long long, IOMemoryDescriptor*, unsigned char*, unsigned char*, AppleHPMSOPType*, unsigned int)
+fffffe0009e5303c T AppleHPM::hpmIECSReceiveVDMAttention(unsigned long long, IOMemoryDescriptor*, unsigned char*, unsigned char*, AppleHPMSOPType*, unsigned int)
+fffffe0009e53bd0 T AppleHPM::remoteIECSRead(unsigned long long, unsigned int, IOMemoryDescriptor*, unsigned long long*, unsigned int)
+fffffe0009e53ef4 T AppleHPM::remoteIECSWrite(unsigned long long, unsigned int, IOMemoryDescriptor*, unsigned long long, unsigned int)
+fffffe0009e54210 T AppleHPM::hpmIECSCommand(unsigned long long, unsigned int, unsigned int, unsigned int)
+fffffe000b755740 A IOThunderboltIECSCommand::withController(IOThunderboltController*)
+fffffe000c781018 S AppleHPMIECS::gMetaClass
+fffffe000c7811f8 S AppleHPMUserClient::gMetaClass

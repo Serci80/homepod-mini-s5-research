@@ -1,0 +1,5 @@
+(lldb) target create "/usr/libexec/remotectl"
+Current executable set to '/usr/libexec/remotectl' (arm64e).
+(lldb) memory read -c 0x100 -f s RemoteServiceDiscovery`remote_device_type_str
+error: invalid start address expression.
+error: address expression "RemoteServiceDiscoveryremote_device_type_str" evaluation failed

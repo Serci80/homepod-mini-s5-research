@@ -1,0 +1,22 @@
+Executable=/usr/libexec/betaenrollmentagent
+Identifier=com.apple.betaenrollmentagent
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20500 size=766 flags=0x10000(runtime) hashes=13+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=b61a984fb5fb9bec796308d137e8869fbe71d3c0
+CandidateCDHashFull sha256=b61a984fb5fb9bec796308d137e8869fbe71d3c053f615618f8ff815db84d029
+Hash choices=sha256
+CMSDigest=b61a984fb5fb9bec796308d137e8869fbe71d3c053f615618f8ff815db84d029
+CMSDigestType=2
+CDHash=b61a984fb5fb9bec796308d137e8869fbe71d3c0
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 4:44:20 AM
+Info.plist entries=13
+TeamIdentifier=not set
+Runtime Version=26.2.0
+Sealed Resources=none
+Internal requirements count=1 size=80

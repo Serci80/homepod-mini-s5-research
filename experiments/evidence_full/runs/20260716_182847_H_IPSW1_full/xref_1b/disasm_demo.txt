@@ -1,0 +1,394 @@
+######## -[MRUserSettings homepodDemoMode]
+
+-[MRUserSettings homepodDemoMode]:
+0x189d1e4d4:  00 b4 40 39   ldrb	w0, [x0, #0x2d]
+0x189d1e4d8:  c0 03 5f d6   ret
+
+-[MRUserSettings setHomepodDemoMode:]:
+0x189d1e4dc:  02 b4 00 39   strb	w2, [x0, #0x2d]
+0x189d1e4e0:  c0 03 5f d6   ret
+
+-[MRUserSettings .cxx_destruct]:
+0x189d1e4e4:  7f 23 03 d5   pacibsp
+0x189d1e4e8:  f4 4f be a9   stp	x20, x19, [sp, #-0x20]!
+0x189d1e4ec:  fd 7b 01 a9   stp	fp, lr, [sp, #0x10]
+0x189d1e4f0:  fd 43 00 91   add	fp, sp, #0x10
+0x189d1e4f4:  f3 03 00 aa   mov	x19, x0
+0x189d1e4f8:  00 80 00 91   add	x0, x0, #0x20
+0x189d1e4fc:  01 00 80 d2   mov	x1, #0
+0x189d1e500:  e1 00 06 94   bl	0x189e9e884
+0x189d1e504:  60 62 00 91   add	x0, x19, #0x18
+0x189d1e508:  01 00 80 d2   mov	x1, #0
+0x189d1e50c:  de 00 06 94   bl	0x189e9e884
+0x189d1e510:  60 42 00 91   add	x0, x19, #0x10
+0x189d1e514:  01 00 80 d2   mov	x1, #0
+0x189d1e518:  db 00 06 94   bl	0x189e9e884
+0x189d1e51c:  60 22 00 91   add	x0, x19, #0x8
+0x189d1e520:  01 00 80 d2   mov	x1, #0
+0x189d1e524:  fd 7b 41 a9   ldp	fp, lr, [sp, #0x10]
+0x189d1e528:  f4 4f c2 a8   ldp	x20, x19, [sp], #0x20
+0x189d1e52c:  ff 23 03 d5   autibsp
+0x189d1e530:  d0 07 1e ca   eor	x16, lr, lr, lsl #0x1
+0x189d1e534:  50 00 f0 b6   tbz	x16, #0x3e, loc_189d1e53c ; ⤵ 0x8
+0x189d1e538:  20 8e 38 d4   brk	#0xc471
+0x189d1e53c:  ; loc_189d1e53c
+0x189d1e53c:  d2 00 06 14   b	0x189e9e884
+
+_OUTLINED_FUNCTION_0:
+0x189d1e540:  02 00 80 52   mov	w2, #0
+0x189d1e544:  a3 a5 05 14   b	-[MRUserSettings _boolValueForKey:usingDefaultValue:]
+
+_OUTLINED_FUNCTION_1:
+0x189d1e548:  22 00 80 52   mov	w2, #0x1
+0x189d1e54c:  a1 a5 05 14   b	-[MRUserSettings _boolValueForKey:usingDefaultValue:]
+
+_OUTLINED_FUNCTION_2:
+0x189d1e550:  00 01 67 9e   fmov	d0, x8
+0x189d1e554:  88 a6 05 14   b	-[MRUserSettings _doubleValueForKey:usingDefaultValue:]
+
+_OUTLINED_FUNCTION_3:
+0x189d1e558:  00 90 64 1e   fmov	d0, #10.00000000
+0x189d1e55c:  86 a6 05 14   b	-[MRUserSettings _doubleValueForKey:usingDefaultValue:]
+
+_OUTLINED_FUNCTION_4:
+0x189d1e560:  00 d0 67 1e   fmov	d0, #30.00000000
+0x189d1e564:  84 a6 05 14   b	-[MRUserSettings _doubleValueForKey:usingDefaultValue:]
+
+_OUTLINED_FUNCTION_5:
+0x189d1e568:  00 90 63 1e   fmov	d0, #7.00000000
+0x189d1e56c:  82 a6 05 14   b	-[MRUserSettings _doubleValueForKey:usingDefaultValue:]
+
+_OUTLINED_FUNCTION_6:
+0x189d1e570:  f3 03 00 aa   mov	x19, x0
+0x189d1e574:  e8 23 00 91   add	x8, sp, #0x8
+0x189d1e578:  70 1b 2f b0   adrp	x16, 0x1e808b000
+0x189d1e57c:  10 d6 44 f9   ldr	x16, [x16, #0x9a8]
+0x189d1e580:  f1 03 08 aa   mov	x17, x8
+0x189d1e584:  31 5c ed f2   movk	x17, #0x6ae1, lsl #0x30
+0x189d1e588:  30 0a c1 da   pacda	x16, x17
+0x189d1e58c:  f0 07 00 f9   str	x16, [sp, #0x8]
+0x189d1e590:  c0 03 5f d6   ret
+
+_OUTLINED_FUNCTION_7:
+0x189d1e594:  e8 07 40 f9   ldr	x8, [sp, #0x8]
+0x189d1e598:  69 1b 2f b0   adrp	x9, 0x1e808b000
+0x189d1e59c:  29 e9 44 f9   ldr	x9, [x9, #0x9d0]
+0x189d1e5a0:  29 01 40 f9   ldr	x9, [x9]
+0x189d1e5a4:  3f 01 08 eb   cmp	x9, x8
+0x189d1e5a8:  c0 03 5f d6   ret
+
+_OUTLINED_FUNCTION_8:
+0x189d1e5ac:  f3 03 00 f9   str	x19, [sp]
+0x189d1e5b0:  a0 66 43 f9   ldr	x0, [x21, #0x6c8]
+0x189d1e5b4:  e2 03 00 91   mov	x2, sp
+0x189d1e5b8:  23 00 80 52   mov	w3, #0x1
+0x189d1e5bc:  c0 03 5f d6   ret
+
+_OUTLINED_FUNCTION_9:
+0x189d1e5c0:  68 1b 2f b0   adrp	x8, 0x1e808b000
+
+
+######## -[MRUserSettings setHomepodDemoMode:]
+   • Loaded 37039 symbols from cache file: /Users/<USER>/Desktop/HomePod_Recovery_Research/evidence/runs/20260716_182847_H_IPSW1_full/ipsw_tool/dylibs/MediaRemote.a2s
+
+-[MRUserSettings setHomepodDemoMode:]:
+0x189d1e4dc:  02 b4 00 39   strb	w2, [x0, #0x2d]
+0x189d1e4e0:  c0 03 5f d6   ret
+
+-[MRUserSettings .cxx_destruct]:
+0x189d1e4e4:  7f 23 03 d5   pacibsp
+0x189d1e4e8:  f4 4f be a9   stp	x20, x19, [sp, #-0x20]!
+0x189d1e4ec:  fd 7b 01 a9   stp	fp, lr, [sp, #0x10]
+0x189d1e4f0:  fd 43 00 91   add	fp, sp, #0x10
+0x189d1e4f4:  f3 03 00 aa   mov	x19, x0
+0x189d1e4f8:  00 80 00 91   add	x0, x0, #0x20
+0x189d1e4fc:  01 00 80 d2   mov	x1, #0
+0x189d1e500:  e1 00 06 94   bl	0x189e9e884
+0x189d1e504:  60 62 00 91   add	x0, x19, #0x18
+0x189d1e508:  01 00 80 d2   mov	x1, #0
+0x189d1e50c:  de 00 06 94   bl	0x189e9e884
+0x189d1e510:  60 42 00 91   add	x0, x19, #0x10
+0x189d1e514:  01 00 80 d2   mov	x1, #0
+0x189d1e518:  db 00 06 94   bl	0x189e9e884
+0x189d1e51c:  60 22 00 91   add	x0, x19, #0x8
+0x189d1e520:  01 00 80 d2   mov	x1, #0
+0x189d1e524:  fd 7b 41 a9   ldp	fp, lr, [sp, #0x10]
+0x189d1e528:  f4 4f c2 a8   ldp	x20, x19, [sp], #0x20
+0x189d1e52c:  ff 23 03 d5   autibsp
+0x189d1e530:  d0 07 1e ca   eor	x16, lr, lr, lsl #0x1
+0x189d1e534:  50 00 f0 b6   tbz	x16, #0x3e, loc_189d1e53c ; ⤵ 0x8
+0x189d1e538:  20 8e 38 d4   brk	#0xc471
+0x189d1e53c:  ; loc_189d1e53c
+0x189d1e53c:  d2 00 06 14   b	0x189e9e884
+
+_OUTLINED_FUNCTION_0:
+0x189d1e540:  02 00 80 52   mov	w2, #0
+0x189d1e544:  a3 a5 05 14   b	-[MRUserSettings _boolValueForKey:usingDefaultValue:]
+
+_OUTLINED_FUNCTION_1:
+0x189d1e548:  22 00 80 52   mov	w2, #0x1
+0x189d1e54c:  a1 a5 05 14   b	-[MRUserSettings _boolValueForKey:usingDefaultValue:]
+
+_OUTLINED_FUNCTION_2:
+0x189d1e550:  00 01 67 9e   fmov	d0, x8
+0x189d1e554:  88 a6 05 14   b	-[MRUserSettings _doubleValueForKey:usingDefaultValue:]
+
+_OUTLINED_FUNCTION_3:
+0x189d1e558:  00 90 64 1e   fmov	d0, #10.00000000
+0x189d1e55c:  86 a6 05 14   b	-[MRUserSettings _doubleValueForKey:usingDefaultValue:]
+
+_OUTLINED_FUNCTION_4:
+0x189d1e560:  00 d0 67 1e   fmov	d0, #30.00000000
+0x189d1e564:  84 a6 05 14   b	-[MRUserSettings _doubleValueForKey:usingDefaultValue:]
+
+_OUTLINED_FUNCTION_5:
+0x189d1e568:  00 90 63 1e   fmov	d0, #7.00000000
+0x189d1e56c:  82 a6 05 14   b	-[MRUserSettings _doubleValueForKey:usingDefaultValue:]
+
+_OUTLINED_FUNCTION_6:
+0x189d1e570:  f3 03 00 aa   mov	x19, x0
+0x189d1e574:  e8 23 00 91   add	x8, sp, #0x8
+0x189d1e578:  70 1b 2f b0   adrp	x16, 0x1e808b000
+0x189d1e57c:  10 d6 44 f9   ldr	x16, [x16, #0x9a8]
+0x189d1e580:  f1 03 08 aa   mov	x17, x8
+0x189d1e584:  31 5c ed f2   movk	x17, #0x6ae1, lsl #0x30
+0x189d1e588:  30 0a c1 da   pacda	x16, x17
+0x189d1e58c:  f0 07 00 f9   str	x16, [sp, #0x8]
+0x189d1e590:  c0 03 5f d6   ret
+
+_OUTLINED_FUNCTION_7:
+0x189d1e594:  e8 07 40 f9   ldr	x8, [sp, #0x8]
+0x189d1e598:  69 1b 2f b0   adrp	x9, 0x1e808b000
+0x189d1e59c:  29 e9 44 f9   ldr	x9, [x9, #0x9d0]
+0x189d1e5a0:  29 01 40 f9   ldr	x9, [x9]
+0x189d1e5a4:  3f 01 08 eb   cmp	x9, x8
+0x189d1e5a8:  c0 03 5f d6   ret
+
+_OUTLINED_FUNCTION_8:
+0x189d1e5ac:  f3 03 00 f9   str	x19, [sp]
+0x189d1e5b0:  a0 66 43 f9   ldr	x0, [x21, #0x6c8]
+0x189d1e5b4:  e2 03 00 91   mov	x2, sp
+0x189d1e5b8:  23 00 80 52   mov	w3, #0x1
+0x189d1e5bc:  c0 03 5f d6   ret
+
+_OUTLINED_FUNCTION_9:
+0x189d1e5c0:  68 1b 2f b0   adrp	x8, 0x1e808b000
+0x189d1e5c4:  08 e9 44 f9   ldr	x8, [x8, #0x9d0]
+0x189d1e5c8:  08 01 40 f9   ldr	x8, [x8]
+
+
+######## -[MRPlayerPath isHomepodDemoApplication]
+   • Loaded 37039 symbols from cache file: /Users/<USER>/Desktop/HomePod_Recovery_Research/evidence/runs/20260716_182847_H_IPSW1_full/ipsw_tool/dylibs/MediaRemote.a2s
+
+-[MRPlayerPath isHomepodDemoApplication]:
+0x189ca22d0:  7f 23 03 d5   pacibsp
+0x189ca22d4:  f6 57 bd a9   stp	x22, x21, [sp, #-0x30]!
+0x189ca22d8:  f4 4f 01 a9   stp	x20, x19, [sp, #0x10]
+0x189ca22dc:  fd 7b 02 a9   stp	fp, lr, [sp, #0x20]
+0x189ca22e0:  fd 83 00 91   add	fp, sp, #0x20
+0x189ca22e4:  f3 03 00 aa   mov	x19, x0
+0x189ca22e8:  46 4c 0b 94   bl	_objc_msgSend$client
+0x189ca22ec:  fd 03 1d aa   mov	fp, fp
+0x189ca22f0:  d4 ef fe 94   bl	0x18dc5e240
+0x189ca22f4:  f4 03 00 aa   mov	x20, x0
+0x189ca22f8:  72 47 0b 94   bl	_objc_msgSend$bundleIdentifier
+0x189ca22fc:  fd 03 1d aa   mov	fp, fp
+0x189ca2300:  d0 ef fe 94   bl	0x18dc5e240
+0x189ca2304:  f5 03 00 aa   mov	x21, x0
+0x189ca2308:  22 49 34 d0   adrp	x2, 0x1f25c8000
+0x189ca230c:  42 00 11 91   add	x2, x2, #0x440
+0x189ca2310:  ac 74 0b 94   bl	_objc_msgSend$isEqualToString:
+0x189ca2314:  f6 03 00 aa   mov	x22, x0
+0x189ca2318:  9a ef fe 94   bl	0x18dc5e180
+0x189ca231c:  95 ef fe 94   bl	0x18dc5e170
+0x189ca2320:  e0 03 13 aa   mov	x0, x19
+0x189ca2324:  37 4c 0b 94   bl	_objc_msgSend$client
+0x189ca2328:  fd 03 1d aa   mov	fp, fp
+0x189ca232c:  c5 ef fe 94   bl	0x18dc5e240
+0x189ca2330:  f3 03 00 aa   mov	x19, x0
+0x189ca2334:  63 47 0b 94   bl	_objc_msgSend$bundleIdentifier
+0x189ca2338:  fd 03 1d aa   mov	fp, fp
+0x189ca233c:  c1 ef fe 94   bl	0x18dc5e240
+0x189ca2340:  f4 03 00 aa   mov	x20, x0
+0x189ca2344:  22 49 34 d0   adrp	x2, 0x1f25c8000
+0x189ca2348:  42 80 11 91   add	x2, x2, #0x460
+0x189ca234c:  9d 74 0b 94   bl	_objc_msgSend$isEqualToString:
+0x189ca2350:  f5 03 00 aa   mov	x21, x0
+0x189ca2354:  87 ef fe 94   bl	0x18dc5e170
+0x189ca2358:  7e ef fe 94   bl	0x18dc5e150
+0x189ca235c:  c8 02 15 2a   orr	w8, w22, w21
+0x189ca2360:  00 01 00 12   and	w0, w8, #0x1
+0x189ca2364:  fd 7b 42 a9   ldp	fp, lr, [sp, #0x20]
+0x189ca2368:  f4 4f 41 a9   ldp	x20, x19, [sp, #0x10]
+0x189ca236c:  f6 57 c3 a8   ldp	x22, x21, [sp], #0x30
+0x189ca2370:  ff 0f 5f d6   retab
+
+-[MRPlayerPath hash]:
+0x189ca2374:  7f 23 03 d5   pacibsp
+0x189ca2378:  ff 03 07 d1   sub	sp, sp, #0x1c0
+0x189ca237c:  fa 67 17 a9   stp	x26, x25, [sp, #0x170]
+0x189ca2380:  f8 5f 18 a9   stp	x24, x23, [sp, #0x180]
+0x189ca2384:  f6 57 19 a9   stp	x22, x21, [sp, #0x190]
+0x189ca2388:  f4 4f 1a a9   stp	x20, x19, [sp, #0x1a0]
+0x189ca238c:  fd 7b 1b a9   stp	fp, lr, [sp, #0x1b0]
+0x189ca2390:  fd c3 06 91   add	fp, sp, #0x1b0
+0x189ca2394:  f4 03 00 aa   mov	x20, x0
+0x189ca2398:  48 1f 2f b0   adrp	x8, 0x1e808b000
+0x189ca239c:  08 e9 44 f9   ldr	x8, [x8, #0x9d0]
+0x189ca23a0:  08 01 40 f9   ldr	x8, [x8]
+0x189ca23a4:  a8 83 1b f8   stur	x8, [fp, #-0x48]
+0x189ca23a8:  b6 ec fe 94   bl	0x18dc5d680
+0x189ca23ac:  f5 03 01 aa   mov	x21, x1
+0x189ca23b0:  00 e4 00 6f   movi	v0.2d, #0
+0x189ca23b4:  e0 83 01 ad   stp	q0, q0, [sp, #0x30]
+0x189ca23b8:  f8 03 00 91   mov	x24, sp
+0x189ca23bc:  13 c3 00 91   add	x19, x24, #0x30
+
+
+######## _MRProcessIsHomePodCannedDemo
+   • Loaded 37039 symbols from cache file: /Users/<USER>/Desktop/HomePod_Recovery_Research/evidence/runs/20260716_182847_H_IPSW1_full/ipsw_tool/dylibs/MediaRemote.a2s
+
+_MRProcessIsHomePodCannedDemo:
+0x189d559f8:  a8 4e 33 d0   adrp	x8, 0x1f072b000
+0x189d559fc:  08 7d 47 f9   ldr	x8, [x8, #0xef8] ; MRProcessIsHomePodCannedDemo.onceToken
+0x189d55a00:  1f 05 00 b1   cmn	x8, #0x1
+0x189d55a04:  81 00 00 54   b.ne	loc_189d55a14 ; ⤵ 0x10
+0x189d55a08:  ; loc_189d55a08
+0x189d55a08:  68 a1 31 90   adrp	x8, 0x1ed181000
+0x189d55a0c:  00 61 50 39   ldrb	w0, [x8, #0x418] ; MRProcessIsHomePodCannedDemo.isChannelDemo
+0x189d55a10:  c0 03 5f d6   ret
+0x189d55a14:  ; loc_189d55a14
+0x189d55a14:  7f 23 03 d5   pacibsp
+0x189d55a18:  fd 7b bf a9   stp	fp, lr, [sp, #-0x10]!
+0x189d55a1c:  fd 03 00 91   mov	fp, sp
+0x189d55a20:  54 d4 04 94   bl	MRProcessIsHomePodCannedDemo.cold.1
+0x189d55a24:  fd 7b c1 a8   ldp	fp, lr, [sp], #0x10
+0x189d55a28:  ff 23 03 d5   autibsp
+0x189d55a2c:  f7 ff ff 17   b	loc_189d55a08 ; ⤴ -0x24
+
+___MRProcessIsHomePodCannedDemo_block_invoke:
+0x189d55a30:  7f 23 03 d5   pacibsp
+0x189d55a34:  ff c3 00 d1   sub	sp, sp, #0x30
+0x189d55a38:  f4 4f 01 a9   stp	x20, x19, [sp, #0x10]
+0x189d55a3c:  fd 7b 02 a9   stp	fp, lr, [sp, #0x20]
+0x189d55a40:  fd 83 00 91   add	fp, sp, #0x20
+0x189d55a44:  08 16 2f d0   adrp	x8, 0x1e8017000
+0x189d55a48:  00 bd 47 f9   ldr	x0, [x8, #0xf78]
+0x189d55a4c:  dd bb 08 94   bl	_objc_msgSend$processInfo
+0x189d55a50:  fd 03 1d aa   mov	fp, fp
+0x189d55a54:  fb 21 fc 94   bl	0x18dc5e240
+0x189d55a58:  f3 03 00 aa   mov	x19, x0
+0x189d55a5c:  e1 bb 08 94   bl	_objc_msgSend$processName
+0x189d55a60:  fd 03 1d aa   mov	fp, fp
+0x189d55a64:  f7 21 fc 94   bl	0x18dc5e240
+0x189d55a68:  e0 07 00 f9   str	x0, [sp, #0x8]
+0x189d55a6c:  b9 21 fc 94   bl	0x18dc5e150
+0x189d55a70:  e2 43 34 90   adrp	x2, 0x1f25d1000
+0x189d55a74:  42 80 30 91   add	x2, x2, #0xc20
+0x189d55a78:  e0 07 40 f9   ldr	x0, [sp, #0x8]
+0x189d55a7c:  91 81 08 94   bl	_objc_msgSend$containsString:
+0x189d55a80:  f3 03 00 aa   mov	x19, x0
+0x189d55a84:  e2 43 34 90   adrp	x2, 0x1f25d1000
+0x189d55a88:  42 00 31 91   add	x2, x2, #0xc40
+0x189d55a8c:  e0 07 40 f9   ldr	x0, [sp, #0x8]
+0x189d55a90:  8c 81 08 94   bl	_objc_msgSend$containsString:
+0x189d55a94:  68 02 00 2a   orr	w8, w19, w0
+0x189d55a98:  08 01 00 12   and	w8, w8, #0x1
+0x189d55a9c:  69 a1 31 90   adrp	x9, 0x1ed181000
+0x189d55aa0:  28 61 10 39   strb	w8, [x9, #0x418] ; MRProcessIsHomePodCannedDemo.isChannelDemo
+0x189d55aa4:  e0 07 40 f9   ldr	x0, [sp, #0x8]
+0x189d55aa8:  fd 7b 42 a9   ldp	fp, lr, [sp, #0x20]
+0x189d55aac:  f4 4f 41 a9   ldp	x20, x19, [sp, #0x10]
+0x189d55ab0:  ff c3 00 91   add	sp, sp, #0x30
+0x189d55ab4:  ff 23 03 d5   autibsp
+0x189d55ab8:  d0 07 1e ca   eor	x16, lr, lr, lsl #0x1
+0x189d55abc:  50 00 f0 b6   tbz	x16, #0x3e, loc_189d55ac4 ; ⤵ 0x8
+0x189d55ac0:  20 8e 38 d4   brk	#0xc471
+0x189d55ac4:  ; loc_189d55ac4
+0x189d55ac4:  97 21 fc 14   b	0x18dc5e120
+
+_MRErrorCopyDescription:
+0x189d55ac8:  e0 00 00 b4   cbz	x0, loc_189d55ae4 ; ⤵ 0x1c
+0x189d55acc:  7f 23 03 d5   pacibsp
+0x189d55ad0:  fd 7b bf a9   stp	fp, lr, [sp, #-0x10]!
+0x189d55ad4:  fd 03 00 91   mov	fp, sp
+0x189d55ad8:  e6 1d fc 94   bl	0x18dc5d270
+0x189d55adc:  fd 7b c1 a8   ldp	fp, lr, [sp], #0x10
+0x189d55ae0:  ff 23 03 d5   autibsp
+0x189d55ae4:  ; loc_189d55ae4
+0x189d55ae4:  d0 07 1e ca   eor	x16, lr, lr, lsl #0x1
+
+
+######## ___MRProcessIsHomePodCannedDemo_block_invoke
+   • Loaded 37039 symbols from cache file: /Users/<USER>/Desktop/HomePod_Recovery_Research/evidence/runs/20260716_182847_H_IPSW1_full/ipsw_tool/dylibs/MediaRemote.a2s
+
+___MRProcessIsHomePodCannedDemo_block_invoke:
+0x189d55a30:  7f 23 03 d5   pacibsp
+0x189d55a34:  ff c3 00 d1   sub	sp, sp, #0x30
+0x189d55a38:  f4 4f 01 a9   stp	x20, x19, [sp, #0x10]
+0x189d55a3c:  fd 7b 02 a9   stp	fp, lr, [sp, #0x20]
+0x189d55a40:  fd 83 00 91   add	fp, sp, #0x20
+0x189d55a44:  08 16 2f d0   adrp	x8, 0x1e8017000
+0x189d55a48:  00 bd 47 f9   ldr	x0, [x8, #0xf78]
+0x189d55a4c:  dd bb 08 94   bl	_objc_msgSend$processInfo
+0x189d55a50:  fd 03 1d aa   mov	fp, fp
+0x189d55a54:  fb 21 fc 94   bl	0x18dc5e240
+0x189d55a58:  f3 03 00 aa   mov	x19, x0
+0x189d55a5c:  e1 bb 08 94   bl	_objc_msgSend$processName
+0x189d55a60:  fd 03 1d aa   mov	fp, fp
+0x189d55a64:  f7 21 fc 94   bl	0x18dc5e240
+0x189d55a68:  e0 07 00 f9   str	x0, [sp, #0x8]
+0x189d55a6c:  b9 21 fc 94   bl	0x18dc5e150
+0x189d55a70:  e2 43 34 90   adrp	x2, 0x1f25d1000
+0x189d55a74:  42 80 30 91   add	x2, x2, #0xc20
+0x189d55a78:  e0 07 40 f9   ldr	x0, [sp, #0x8]
+0x189d55a7c:  91 81 08 94   bl	_objc_msgSend$containsString:
+0x189d55a80:  f3 03 00 aa   mov	x19, x0
+0x189d55a84:  e2 43 34 90   adrp	x2, 0x1f25d1000
+0x189d55a88:  42 00 31 91   add	x2, x2, #0xc40
+0x189d55a8c:  e0 07 40 f9   ldr	x0, [sp, #0x8]
+0x189d55a90:  8c 81 08 94   bl	_objc_msgSend$containsString:
+0x189d55a94:  68 02 00 2a   orr	w8, w19, w0
+0x189d55a98:  08 01 00 12   and	w8, w8, #0x1
+0x189d55a9c:  69 a1 31 90   adrp	x9, 0x1ed181000
+0x189d55aa0:  28 61 10 39   strb	w8, [x9, #0x418] ; MRProcessIsHomePodCannedDemo.isChannelDemo
+0x189d55aa4:  e0 07 40 f9   ldr	x0, [sp, #0x8]
+0x189d55aa8:  fd 7b 42 a9   ldp	fp, lr, [sp, #0x20]
+0x189d55aac:  f4 4f 41 a9   ldp	x20, x19, [sp, #0x10]
+0x189d55ab0:  ff c3 00 91   add	sp, sp, #0x30
+0x189d55ab4:  ff 23 03 d5   autibsp
+0x189d55ab8:  d0 07 1e ca   eor	x16, lr, lr, lsl #0x1
+0x189d55abc:  50 00 f0 b6   tbz	x16, #0x3e, loc_189d55ac4 ; ⤵ 0x8
+0x189d55ac0:  20 8e 38 d4   brk	#0xc471
+0x189d55ac4:  ; loc_189d55ac4
+0x189d55ac4:  97 21 fc 14   b	0x18dc5e120
+
+_MRErrorCopyDescription:
+0x189d55ac8:  e0 00 00 b4   cbz	x0, loc_189d55ae4 ; ⤵ 0x1c
+0x189d55acc:  7f 23 03 d5   pacibsp
+0x189d55ad0:  fd 7b bf a9   stp	fp, lr, [sp, #-0x10]!
+0x189d55ad4:  fd 03 00 91   mov	fp, sp
+0x189d55ad8:  e6 1d fc 94   bl	0x18dc5d270
+0x189d55adc:  fd 7b c1 a8   ldp	fp, lr, [sp], #0x10
+0x189d55ae0:  ff 23 03 d5   autibsp
+0x189d55ae4:  ; loc_189d55ae4
+0x189d55ae4:  d0 07 1e ca   eor	x16, lr, lr, lsl #0x1
+0x189d55ae8:  50 00 f0 b6   tbz	x16, #0x3e, loc_189d55af0 ; ⤵ 0x8
+0x189d55aec:  20 8e 38 d4   brk	#0xc471
+0x189d55af0:  ; loc_189d55af0
+0x189d55af0:  af 15 fa 17   b	_MRMediaRemoteErrorCopyDescription
+
+_MRArrayCopySingleLineDescription:
+0x189d55af4:  7f 23 03 d5   pacibsp
+0x189d55af8:  ff 83 01 d1   sub	sp, sp, #0x60
+0x189d55afc:  f6 57 03 a9   stp	x22, x21, [sp, #0x30]
+0x189d55b00:  f4 4f 04 a9   stp	x20, x19, [sp, #0x40]
+0x189d55b04:  fd 7b 05 a9   stp	fp, lr, [sp, #0x50]
+0x189d55b08:  fd 43 01 91   add	fp, sp, #0x50
+0x189d55b0c:  20 06 00 b4   cbz	x0, loc_189d55bd0 ; ⤵ 0xc4
+0x189d55b10:  f3 03 00 aa   mov	x19, x0
+0x189d55b14:  d7 21 fc 94   bl	0x18dc5e270
+0x189d55b18:  08 16 2f d0   adrp	x8, 0x1e8017000
+0x189d55b1c:  00 3d 47 f9   ldr	x0, [x8, #0xe78]
+
+

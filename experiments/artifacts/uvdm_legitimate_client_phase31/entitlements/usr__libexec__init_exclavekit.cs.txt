@@ -1,0 +1,21 @@
+Executable=/usr/libexec/init_exclavekit
+Identifier=com.apple.init_exclavekit
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=754 flags=0x0(none) hashes=13+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=5122054eb72fa5f6e4982a3753d3e146520227e1
+CandidateCDHashFull sha256=5122054eb72fa5f6e4982a3753d3e146520227e1d8f05f761cc2c429fda5d52c
+Hash choices=sha256
+CMSDigest=5122054eb72fa5f6e4982a3753d3e146520227e1d8f05f761cc2c429fda5d52c
+CMSDigestType=2
+CDHash=5122054eb72fa5f6e4982a3753d3e146520227e1
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 4:10:17 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=76

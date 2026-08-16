@@ -1,0 +1,21 @@
+Executable=/usr/sbin/postmulti
+Identifier=com.apple.postmulti
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=1868 flags=0x0(none) hashes=53+2 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=36961afaf39f88a8cc782ef665ca676906fc688a
+CandidateCDHashFull sha256=36961afaf39f88a8cc782ef665ca676906fc688acf3b70b17d925d150103bb32
+Hash choices=sha256
+CMSDigest=36961afaf39f88a8cc782ef665ca676906fc688acf3b70b17d925d150103bb32
+CMSDigestType=2
+CDHash=36961afaf39f88a8cc782ef665ca676906fc688a
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:10:34 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=68

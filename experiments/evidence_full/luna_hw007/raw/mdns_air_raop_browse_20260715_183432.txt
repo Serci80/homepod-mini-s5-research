@@ -1,0 +1,22 @@
+=== browse _airplay (6s) ===
+Browsing for _airplay._tcp.local.
+DATE: ---Wed 15 Jul 2026---
+18:36:09.398  ...STARTING...
+Timestamp     A/R    Flags  if Domain               Service Type         Instance Name
+18:36:09.398  Add        3  20 local.               _airplay._tcp.       MacBook Air von <USER>
+18:36:09.398  Add        3   1 local.               _airplay._tcp.       MacBook Air von <USER>
+18:36:09.398  Add        3  21 local.               _airplay._tcp.       MacBook Air von <USER>
+18:36:09.398  Add        3  11 local.               _airplay._tcp.       <DEVICE_NAME>
+18:36:09.398  Add        3  11 local.               _airplay._tcp.       MacBook Air von <USER>
+18:36:09.398  Add        2  11 local.               _airplay._tcp.       Samuel
+=== browse _raop (6s) ===
+Browsing for _raop._tcp.local.
+DATE: ---Wed 15 Jul 2026---
+18:36:15.416  ...STARTING...
+Timestamp     A/R    Flags  if Domain               Service Type         Instance Name
+18:36:15.417  Add        3  20 local.               _raop._tcp.          2225F1E0877F@MacBook Air von <USER>
+18:36:15.417  Add        3   1 local.               _raop._tcp.          2225F1E0877F@MacBook Air von <USER>
+18:36:15.417  Add        3  21 local.               _raop._tcp.          2225F1E0877F@MacBook Air von <USER>
+18:36:15.417  Add        3  11 local.               _raop._tcp.          2225F1E0877F@MacBook Air von <USER>
+18:36:15.417  Add        3  11 local.               _raop._tcp.          7EFC324C777A@<DEVICE_NAME>
+18:36:15.417  Add        2  11 local.               _raop._tcp.          7ABF17C758DC@Samuel

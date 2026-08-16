@@ -1,0 +1,21 @@
+Executable=/System/Library/PrivateFrameworks/ActionPredictionHeuristics.framework/Versions/A/XPCServices/HeuristicInterpreter.xpc/Contents/MacOS/HeuristicInterpreter
+Identifier=com.apple.proactive.HeuristicInterpreter
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=2145 flags=0x0(none) hashes=56+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=15f3ca3244ca3458ad1f5f54f4be9dc881b896e8
+CandidateCDHashFull sha256=15f3ca3244ca3458ad1f5f54f4be9dc881b896e8bf2f14782722f0b4c2f5ea63
+Hash choices=sha256
+CMSDigest=15f3ca3244ca3458ad1f5f54f4be9dc881b896e8bf2f14782722f0b4c2f5ea63
+CMSDigestType=2
+CDHash=15f3ca3244ca3458ad1f5f54f4be9dc881b896e8
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 8:53:11 AM
+Info.plist entries=22
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=88

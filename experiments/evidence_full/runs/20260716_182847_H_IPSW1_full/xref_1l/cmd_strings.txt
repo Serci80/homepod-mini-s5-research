@@ -1,0 +1,14 @@
+0x1aa5ca670 →    • Address location          dylib=/System/Library/PrivateFrameworks/AirPlayReceiver.framework/AirPlayReceiver section=__TEXT.__cstring
+0x1aa5ca670: "sendVolumeUpdate"
+0x1aa5d1697 →    • Address location          dylib=/System/Library/PrivateFrameworks/AirPlayReceiver.framework/AirPlayReceiver section=__TEXT.__cstring
+0x1aa5d1697: "clearPIN"
+0x1aa5cac27 →    • Address location          dylib=/System/Library/PrivateFrameworks/AirPlayReceiver.framework/AirPlayReceiver section=__TEXT.__cstring
+0x1aa5cac27: "prefsChanged"
+0x1aa5d1734 →    • Address location          dylib=/System/Library/PrivateFrameworks/AirPlayReceiver.framework/AirPlayReceiver section=__TEXT.__cstring
+0x1aa5d1734: "startServer"
+0x1aa5d1740 →    • Address location          dylib=/System/Library/PrivateFrameworks/AirPlayReceiver.framework/AirPlayReceiver section=__TEXT.__cstring
+0x1aa5d1740: "stopServer"
+0x1aa5cae88 →    • Address location          dylib=/System/Library/PrivateFrameworks/AirPlayReceiver.framework/AirPlayReceiver section=__TEXT.__cstring
+0x1aa5cae88: "updatePrefs"
+0x1aa5cdaf1 →    • Address location          dylib=/System/Library/PrivateFrameworks/AirPlayReceiver.framework/AirPlayReceiver section=__TEXT.__cstring
+0x1aa5cdaf1: "Passcode"

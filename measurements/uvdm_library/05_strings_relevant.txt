@@ -1,0 +1,2 @@
+15f8 AppleUVDMEndpoint
+160a 16AppleUVDMLibPriv

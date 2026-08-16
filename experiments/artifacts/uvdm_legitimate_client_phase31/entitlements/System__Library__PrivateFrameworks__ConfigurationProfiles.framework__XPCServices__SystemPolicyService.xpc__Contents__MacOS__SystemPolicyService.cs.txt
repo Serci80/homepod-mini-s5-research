@@ -1,0 +1,21 @@
+Executable=/System/Library/PrivateFrameworks/ConfigurationProfiles.framework/XPCServices/SystemPolicyService.xpc/Contents/MacOS/SystemPolicyService
+Identifier=com.apple.managedclient.pds.SystemPolicy
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=1409 flags=0x2000(library-validation) hashes=33+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=d97ee778bb60c74f17f65b319e8564bd089987f1
+CandidateCDHashFull sha256=d97ee778bb60c74f17f65b319e8564bd089987f1cea2c72d2c8251bb437913ab
+Hash choices=sha256
+CMSDigest=d97ee778bb60c74f17f65b319e8564bd089987f1cea2c72d2c8251bb437913ab
+CMSDigestType=2
+CDHash=d97ee778bb60c74f17f65b319e8564bd089987f1
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 8:24:24 AM
+Info.plist entries=24
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=88

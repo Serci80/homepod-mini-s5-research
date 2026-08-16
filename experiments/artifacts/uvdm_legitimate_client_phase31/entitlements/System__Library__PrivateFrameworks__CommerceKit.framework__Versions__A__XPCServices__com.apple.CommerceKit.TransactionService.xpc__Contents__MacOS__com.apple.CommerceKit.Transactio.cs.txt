@@ -1,0 +1,21 @@
+Executable=/System/Library/PrivateFrameworks/CommerceKit.framework/Versions/A/XPCServices/com.apple.CommerceKit.TransactionService.xpc/Contents/MacOS/com.apple.CommerceKit.TransactionService
+Identifier=com.apple.CommerceKit.TransactionService
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=18273 flags=0x0(none) hashes=560+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=98e18e87208d57a301247bc495be7168eca8e580
+CandidateCDHashFull sha256=98e18e87208d57a301247bc495be7168eca8e580ca03939ded94e4f90958bfe0
+Hash choices=sha256
+CMSDigest=98e18e87208d57a301247bc495be7168eca8e580ca03939ded94e4f90958bfe0
+CMSDigestType=2
+CDHash=98e18e87208d57a301247bc495be7168eca8e580
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 8:03:40 AM
+Info.plist entries=21
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=88

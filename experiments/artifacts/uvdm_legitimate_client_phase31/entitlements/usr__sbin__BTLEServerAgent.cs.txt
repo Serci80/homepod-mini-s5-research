@@ -1,0 +1,21 @@
+Executable=/usr/sbin/BTLEServerAgent
+Identifier=com.apple.BTLEServerAgent
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=4690 flags=0x0(none) hashes=136+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=368dc33391cb9837e482543c05773d05f5e82ee6
+CandidateCDHashFull sha256=368dc33391cb9837e482543c05773d05f5e82ee61e8c76d8b38aee822aaaab38
+Hash choices=sha256
+CMSDigest=368dc33391cb9837e482543c05773d05f5e82ee61e8c76d8b38aee822aaaab38
+CMSDigestType=2
+CDHash=368dc33391cb9837e482543c05773d05f5e82ee6
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 7:16:02 AM
+Info.plist entries=13
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=76

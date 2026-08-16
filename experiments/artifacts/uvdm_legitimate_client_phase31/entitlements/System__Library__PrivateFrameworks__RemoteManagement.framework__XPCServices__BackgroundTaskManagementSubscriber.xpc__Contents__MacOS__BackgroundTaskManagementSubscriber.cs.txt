@@ -1,0 +1,21 @@
+Executable=/System/Library/PrivateFrameworks/RemoteManagement.framework/XPCServices/BackgroundTaskManagementSubscriber.xpc/Contents/MacOS/BackgroundTaskManagementSubscriber
+Identifier=com.apple.BackgroundTaskManagementSubscriber
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=1253 flags=0x0(none) hashes=28+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=af9af9bcc6cbbf48369a417cb6c6ac8a6ea1edd4
+CandidateCDHashFull sha256=af9af9bcc6cbbf48369a417cb6c6ac8a6ea1edd4d8eb50f332e9ee1d66c24fae
+Hash choices=sha256
+CMSDigest=af9af9bcc6cbbf48369a417cb6c6ac8a6ea1edd4d8eb50f332e9ee1d66c24fae
+CMSDigestType=2
+CDHash=af9af9bcc6cbbf48369a417cb6c6ac8a6ea1edd4
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 8:05:51 AM
+Info.plist entries=22
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=92

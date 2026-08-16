@@ -1,0 +1,21 @@
+Executable=/usr/libexec/osaapplet
+Identifier=com.apple.osaapplet
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=460 flags=0x0(none) hashes=9+2 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=578991fc7f4b98576af721274f1beefd9d80dee3
+CandidateCDHashFull sha256=578991fc7f4b98576af721274f1beefd9d80dee32969e341d3255647ec1b2c5f
+Hash choices=sha256
+CMSDigest=578991fc7f4b98576af721274f1beefd9d80dee32969e341d3255647ec1b2c5f
+CMSDigestType=2
+CDHash=578991fc7f4b98576af721274f1beefd9d80dee3
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 4:43:45 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=68

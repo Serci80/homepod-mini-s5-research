@@ -1,0 +1,33 @@
+==== AMPDevicesAgent lockdown protocol ====
+BuildVersion
+DeviceClass
+DeviceName
+ProductType
+ProductVersion
+SerialNumber
+UniqueDeviceID
+==== AMPDevicesAgent com.apple.mobile.* ====
+com.apple.mobile.application_installed
+com.apple.mobile.application_uninstalled
+com.apple.mobile.backup
+com.apple.mobile.backup.domain_changed
+com.apple.mobile.battery
+com.apple.mobile.data_sync
+com.apple.mobile.data_sync.domain_changed
+com.apple.mobile.iTunes
+com.apple.mobile.iTunes.SQLMusicLibraryPostProcessCommands
+com.apple.mobile.iTunes.accessories
+com.apple.mobile.iTunes.store
+com.apple.mobile.installation_proxy
+com.apple.mobile.integrity_relay
+com.apple.mobile.internal
+com.apple.mobile.lockdown.activation_state
+com.apple.mobile.lockdown.device_name_changed
+com.apple.mobile.lockdown.disk_usage_changed
+com.apple.mobile.lockdown.phone_number_changed
+com.apple.mobile.notification_proxy
+com.apple.mobile.restriction
+com.apple.mobile.sync_data_class
+com.apple.mobile.tethered_sync
+com.apple.mobile.user_preferences
+com.apple.mobile.wireless_lockdown

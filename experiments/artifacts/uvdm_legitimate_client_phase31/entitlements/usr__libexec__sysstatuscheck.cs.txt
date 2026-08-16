@@ -1,0 +1,21 @@
+Executable=/usr/libexec/sysstatuscheck
+Identifier=com.apple.sysstatuscheck
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=1201 flags=0x0(none) hashes=27+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=89093e607c82e18975ff4e5ecc4da70d63d8546c
+CandidateCDHashFull sha256=89093e607c82e18975ff4e5ecc4da70d63d8546c400925f88f3b7b207a2dff75
+Hash choices=sha256
+CMSDigest=89093e607c82e18975ff4e5ecc4da70d63d8546c400925f88f3b7b207a2dff75
+CMSDigestType=2
+CDHash=89093e607c82e18975ff4e5ecc4da70d63d8546c
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=19 Nov 2025 at 6:40:03 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=72

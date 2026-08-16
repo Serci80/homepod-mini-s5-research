@@ -1,0 +1,49 @@
+   • Loading symbol cache file...
+
++[SBUtils(Model) hasInternalPowerAdapter]
+0x19f0bf4bc:  7f 23 03 d5   pacibsp
+0x19f0bf4c0:  fd 7b bf a9   stp	fp, lr, [sp, #-0x10]!
+0x19f0bf4c4:  fd 03 00 91   mov	fp, sp
+0x19f0bf4c8:  06 a0 07 94   bl	_objc_msgSend$isHomePodMini
+0x19f0bf4cc:  00 00 00 52   eor	w0, w0, #0x1
+0x19f0bf4d0:  fd 7b c1 a8   ldp	fp, lr, [sp], #0x10
+0x19f0bf4d4:  ff 0f 5f d6   retab
+
++[SBUtils(Model) isB520]
+0x19f0bf4d8:  7f 23 03 d5   pacibsp
+0x19f0bf4dc:  fd 7b bf a9   stp	fp, lr, [sp, #-0x10]!
+0x19f0bf4e0:  fd 03 00 91   mov	fp, sp
+0x19f0bf4e4:  ff 99 07 94   bl	_objc_msgSend$homePodProductType
+0x19f0bf4e8:  1f 08 00 f1   cmp	x0, #0x2
+0x19f0bf4ec:  e0 17 9f 1a   cset	w0, eq
+0x19f0bf4f0:  fd 7b c1 a8   ldp	fp, lr, [sp], #0x10
+0x19f0bf4f4:  ff 0f 5f d6   retab
+
++[SBUtils(Model) homePodProductType]
+0x19f0bf4f8:  7f 23 03 d5   pacibsp
+0x19f0bf4fc:  f4 4f be a9   stp	x20, x19, [sp, #-0x20]!
+0x19f0bf500:  fd 7b 01 a9   stp	fp, lr, [sp, #0x10]
+0x19f0bf504:  fd 43 00 91   add	fp, sp, #0x10
+0x19f0bf508:  33 00 80 52   mov	w19, #0x1
+0x19f0bf50c:  e1 3e b7 94   bl	_MGGetProductType_stub
+0x19f0bf510:  68 35 87 52   mov	w8, #0x39ab
+0x19f0bf514:  88 f2 b8 72   movk	w8, #0xc794, lsl #0x10
+0x19f0bf518:  1f 00 08 eb   cmp	x0, x8
+0x19f0bf51c:  4c 01 00 54   b.gt	loc_19f0bf544 ; ⤵ 0x28
+0x19f0bf520:  28 64 84 52   mov	w8, #0x2321
+0x19f0bf524:  c8 7a ab 72   movk	w8, #0x5bd6, lsl #0x10
+0x19f0bf528:  1f 00 08 eb   cmp	x0, x8
+0x19f0bf52c:  40 02 00 54   b.eq	loc_19f0bf574 ; ⤵ 0x48
+0x19f0bf530:  68 24 85 52   mov	w8, #0x2923
+0x19f0bf534:  e8 21 b4 72   movk	w8, #0xa10f, lsl #0x10
+0x19f0bf538:  1f 00 08 eb   cmp	x0, x8
+0x19f0bf53c:  81 01 00 54   b.ne	loc_19f0bf56c ; ⤵ 0x30
+0x19f0bf540:  0e 00 00 14   b	loc_19f0bf578 ; ⤵ 0x38
+0x19f0bf544:  ; loc_19f0bf544
+0x19f0bf544:  48 12 9d 52   mov	w8, #0xe892
+0x19f0bf548:  68 97 bf 72   movk	w8, #0xfcbb, lsl #0x10
+0x19f0bf54c:  1f 00 08 eb   cmp	x0, x8
+0x19f0bf550:  40 01 00 54   b.eq	loc_19f0bf578 ; ⤵ 0x28
+0x19f0bf554:  88 35 87 52   mov	w8, #0x39ac
+0x19f0bf558:  88 f2 b8 72   movk	w8, #0xc794, lsl #0x10
+

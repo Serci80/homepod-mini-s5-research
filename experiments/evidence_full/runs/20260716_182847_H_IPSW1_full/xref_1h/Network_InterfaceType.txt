@@ -1,0 +1,40 @@
+305:InterfaceType
+360:InterfaceType
+1559:nextHopRequiredInterfaceType
+1561:requiredInterfaceType
+1657:wifi_infrastructure
+2000:, prohibit cellular fallback
+2014:prohibitedInterfaceTypes
+2098: (due to cellular fallback)
+2099: (due to reverse cellular fallback)
+2101: (due to cellular fallback from AVConference)
+2102: (due to AirDrop using cellular)
+3035:TCP cellular fallback statistics report:    %s
+3621:com.apple.private.corewifi
+4088:nw_error_create_wifi_aware_error
+4176:nw_socks5_connection_remove_prefer_wifi_request
+4193:nw_socks5_connection_assert_prefer_wifi
+4561:nw_parameters_get_no_cellular_fallback
+4562:nw_parameters_set_no_cellular_fallback
+4682:nw_parameters_get_prohibit_cellular
+5116:network_config_cellular_blocked_observer_create
+5117:network_config_cellular_failed_observer_create
+5118:network_config_wifi_blocked_observer_create
+5134:com.apple.libnetwork.cellular_blocked
+6371:tcp_connection_set_cellular_service
+6373:tcp_connection_set_no_cellular
+6451:tcp_connection_is_cellular
+7816:requiredCompanionInterfaceType
+8032:wifi
+8033:cellular
+8035:loopback
+8533:cannot block another header: reached maximum of %u
+8612:other
+8613:wifi_awdl
+8618:nw_interface_get_loopback_index_block_invoke
+8714:activity_report_numerator_wifi
+8767:activity_report_denominator_wifi
+8808:tcp_connect_fallback_wifi_advantage_per_rtt_ms
+8990:enable_push_ulpn_wifi
+8991:enable_push_ulpn_wifi_numerator
+8992:enable_push_ulpn_wifi_denominator

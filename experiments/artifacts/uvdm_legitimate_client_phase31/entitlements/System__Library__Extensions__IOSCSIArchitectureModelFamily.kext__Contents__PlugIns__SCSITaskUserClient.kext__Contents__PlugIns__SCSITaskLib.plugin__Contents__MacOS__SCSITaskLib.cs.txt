@@ -1,0 +1,21 @@
+Executable=/System/Library/Extensions/IOSCSIArchitectureModelFamily.kext/Contents/PlugIns/SCSITaskUserClient.kext/Contents/PlugIns/SCSITaskLib.plugin/Contents/MacOS/SCSITaskLib
+Identifier=com.apple.iokit.SCSITaskLib
+Format=bundle with Mach-O universal (x86_64 arm64e arm64)
+CodeDirectory v=20400 size=948 flags=0x0(none) hashes=23+3 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=bc105a279c778c10c9d22b30c98032e3fcd77770
+CandidateCDHashFull sha256=bc105a279c778c10c9d22b30c98032e3fcd7777007a11166c2f790edbfe918e5
+Hash choices=sha256
+CMSDigest=bc105a279c778c10c9d22b30c98032e3fcd7777007a11166c2f790edbfe918e5
+CMSDigestType=2
+CDHash=bc105a279c778c10c9d22b30c98032e3fcd77770
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 3:07:14 AM
+Info.plist entries=25
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=76

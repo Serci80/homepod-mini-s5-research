@@ -1,0 +1,21 @@
+Executable=/System/Library/PrivateFrameworks/ConfigurationProfiles.framework/XPCServices/LOMXPCService.xpc/Contents/MacOS/LOMXPCService
+Identifier=com.apple.LOMXPCService
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=912 flags=0x0(none) hashes=18+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=394aa0b9bef2d2bb07395d01a0b53232e3c43d58
+CandidateCDHashFull sha256=394aa0b9bef2d2bb07395d01a0b53232e3c43d58d020dbf7a7f9a80da3107c25
+Hash choices=sha256
+CMSDigest=394aa0b9bef2d2bb07395d01a0b53232e3c43d58d020dbf7a7f9a80da3107c25
+CMSDigestType=2
+CDHash=394aa0b9bef2d2bb07395d01a0b53232e3c43d58
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 7:58:53 AM
+Info.plist entries=24
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=72

@@ -1,0 +1,60 @@
+2026-07-18 14:23:31.329 Df MobileDeviceUpdater[980:48320] (MobileDevice) Entered:_AMRecoveryDeviceDisconnected, libusbrestore-device:0x0xc972c5300
+2026-07-18 14:23:31.329 Df MobileDeviceUpdater[980:486a7] (MobileDevice) Entered:__thr_AMRecoveryDeviceDisconnected, libusbrestore-device:0x0xc972c5300
+2026-07-18 14:23:31.329 Df AMPDeviceDiscoveryAgent[487:47f2c] (MobileDevice) Recovery mode device disconnected
+2026-07-18 14:23:31.331 Df MobileDeviceUpdater[980:486a7] (MobileDevice) Recovery mode device disconnected
+2026-07-18 14:23:31.331 Df AMPDeviceDiscoveryAgent[487:13ba] (MobileDevice) failed to get productID from recovery mode device
+2026-07-18 14:23:40.340 Df MobileDeviceUpdater[980:27d4] Received XPC event - Mux device was attached: HomePod [0x1000017ec]
+2026-07-18 14:23:40.349 Df AMPDeviceDiscoveryAgent[487:486a6] [com.apple.usbmux:library] USBMuxHandleDictionary:1438 Adding event 0xb02cbcea0 to changelist.
+2026-07-18 14:23:40.349 Df AMPDeviceDiscoveryAgent[487:13ba] [com.apple.usbmux:library] USBMuxHandleDictionary:1438 Adding event 0xb02cbcea0 to changelist.
+2026-07-18 14:23:40.349 Df AMPDeviceDiscoveryAgent[487:1447] [com.apple.usbmux:library] USBMuxHandleDictionary:1438 Adding event 0xb02cbcd40 to changelist.
+2026-07-18 14:23:40.349 Df MobileDeviceUpdater[980:27e8] [com.apple.usbmux:library] USBMuxHandleDictionary:1438 Adding event 0xc972696e0 to changelist.
+2026-07-18 14:23:40.349 Df AMPDeviceDiscoveryAgent[487:13ba] [com.apple.usbmux:library] USBMuxConnectByPort:585 Connecting to port 32498 (f2, 7e)
+2026-07-18 14:23:40.548 Df MobileDeviceUpdater[980:27d4] Received XPC event - NCM device was attached: HomePod [0x1000017f1]
+2026-07-18 14:23:40.550 Df MobileDeviceUpdater[980:48840] [com.apple.xpc:connection] [0xc96c65400] activating connection: mach=false listener=false peer=false name=(anonymous)
+2026-07-18 14:23:40.551 Df MobileDeviceUpdater[980:48320] [com.apple.usbmux:library] USBMuxConnectByPort:585 Connecting to port 32498 (f2, 7e)
+2026-07-18 14:23:40.559 Df AMPDeviceDiscoveryAgent[487:4883f] [com.apple.usbmux:library] USBMuxConnectByPort:585 Connecting to port 32498 (f2, 7e)
+2026-07-18 14:23:40.571 Df MobileDeviceUpdater[980:48320] Discovered a device. Asking if the device is restorable.
+2026-07-18 14:23:40.582 Df MobileDeviceUpdater[980:48320] Known, supported, and restorable device. Continuing...
+2026-07-18 14:24:35.301 Df AMPDeviceDiscoveryAgent[487:4883f] [com.apple.usbmux:library] USBMuxHandleDictionary:1438 Adding event 0xb02cbd2a0 to changelist.
+2026-07-18 14:24:35.301 Df MobileDeviceUpdater[980:27e8] [com.apple.usbmux:library] USBMuxHandleDictionary:1438 Adding event 0xc972699e0 to changelist.
+2026-07-18 14:24:35.302 Df MobileDeviceUpdater[980:27e8] (MobileDevice) Entered:_AMMuxedDeviceDisconnected, mux-device:40
+2026-07-18 14:24:35.302 Df AMPDeviceDiscoveryAgent[487:13ba] [com.apple.usbmux:library] USBMuxHandleDictionary:1438 Adding event 0xb02cbd2a0 to changelist.
+2026-07-18 14:24:35.302 Df MobileDeviceUpdater[980:48320] (MobileDevice) Entered:__thr_AMMuxedDeviceDisconnected, mux-device:40
+2026-07-18 14:24:35.302 Df AMPDeviceDiscoveryAgent[487:1447] [com.apple.usbmux:library] USBMuxHandleDictionary:1438 Adding event 0xb02cbd2a0 to changelist.
+2026-07-18 14:24:35.302 Df AMPDeviceDiscoveryAgent[487:1447] (MobileDevice) Entered:_AMMuxedDeviceDisconnected, mux-device:40
+2026-07-18 14:24:35.302 Df MobileDeviceUpdater[980:48320] (MobileDevice) RestoreOS mode device disconnected
+2026-07-18 14:24:35.302 Df AMPDeviceDiscoveryAgent[487:4883f] (MobileDevice) Entered:__thr_AMMuxedDeviceDisconnected, mux-device:40
+2026-07-18 14:24:35.302 Df AMPDeviceDiscoveryAgent[487:4883f] (MobileDevice) RestoreOS mode device disconnected
+2026-07-18 14:24:42.347 Df MobileDeviceUpdater[980:48320] [com.apple.xpc:connection] [0xc96c65400] Re-initialization successful; calling out to event handler with XPC_ERROR_CONNECTION_INTERRUPTED
+2026-07-18 14:24:42.347 Df MobileDeviceUpdater[980:48320] [com.apple.RemoteServiceDiscovery:RemoteServiceDiscovery] ncm-2> Error on device connection: <private>
+2026-07-18 14:24:42.347 Df MobileDeviceUpdater[980:48320] [com.apple.xpc:connection] [0xc96c65400] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()
+2026-07-18 14:24:42.348 Df MobileDeviceUpdater[980:48320] [com.apple.RemoteServiceDiscovery:RemoteServiceDiscovery] ncm-2> Error on device connection: <private>
+2026-07-18 14:24:42.354 E  MobileDeviceUpdater[980:48320] [com.apple.mobiledevice:All] <private>
+2026-07-18 14:24:42.354 E  MobileDeviceUpdater[980:48320] [com.apple.mobiledevice:All] Failed to initialize device: Error Domain=com.apple.mobiledevice Code=-402652943 UserInfo={LineNumber=985, NSLocalizedDescription=<private>, FunctionName=<private>}
+2026-07-18 14:24:42.354 Df MobileDeviceUpdater[980:48320] (MobileDevice) Invalid remote service device ref.
+2026-07-18 14:24:42.354 Df MobileDeviceUpdater[980:48320] (MobileDevice) Invalid ECID passed to make key with
+2026-07-18 14:24:42.354 Df MobileDeviceUpdater[980:48320] (MobileDevice) Failed to create ecid key for RSD device
+2026-07-18 14:24:46.054 Df MobileDeviceUpdater[980:27d4] Received XPC event - Firmware device was attached: Apple Mobile Device (Recovery Mode) [0x1000017f9]
+2026-07-18 14:24:46.073 Df MobileDeviceUpdater[980:48320] (MobileDevice) Entered:_AMRecoveryDeviceConnected, libusbrestore-device:0x0xc972c5300
+2026-07-18 14:24:46.073 Df MobileDeviceUpdater[980:48320] (MobileDevice) Entered:__thr_AMRecoveryDeviceConnected, libusbrestore-device:0x0xc972c5300
+2026-07-18 14:24:46.073 Df AMPDeviceDiscoveryAgent[487:49142] (MobileDevice) Entered:_AMRecoveryDeviceConnected, libusbrestore-device:0x0xb02d4c300
+2026-07-18 14:24:46.073 Df AMPDeviceDiscoveryAgent[487:49142] (MobileDevice) Entered:__thr_AMRecoveryDeviceConnected, libusbrestore-device:0x0xb02d4c300
+2026-07-18 14:24:46.074 Df MobileDeviceUpdater[980:49280] Discovered a device. Asking if the device is restorable.
+2026-07-18 14:24:46.084 Df AMPDeviceDiscoveryAgent[487:13ba] (MobileDevice) failed to get productID from recovery mode device
+2026-07-18 14:24:46.088 Df MobileDeviceUpdater[980:49280] Known, supported, and restorable device. Continuing...
+2026-07-18 14:24:49.391 E  AMPDeviceDiscoveryAgent[487:13ba] [com.apple.amp.devices:discoveryclient] no appropriate operation (5) in progress for device <YOUR_ECID>
+2026-07-18 14:26:07.576 Df AMPDeviceDiscoveryAgent[487:49328] (MobileDevice) Entered:_AMRecoveryDeviceDisconnected, libusbrestore-device:0x0xb02d4c300
+2026-07-18 14:26:07.577 Df AMPDeviceDiscoveryAgent[487:49328] (MobileDevice) Entered:__thr_AMRecoveryDeviceDisconnected, libusbrestore-device:0x0xb02d4c300
+2026-07-18 14:26:07.578 Df MobileDeviceUpdater[980:49280] (MobileDevice) Entered:_AMRecoveryDeviceDisconnected, libusbrestore-device:0x0xc972c5300
+2026-07-18 14:26:07.578 Df AMPDeviceDiscoveryAgent[487:49328] (MobileDevice) Recovery mode device disconnected
+2026-07-18 14:26:07.578 Df MobileDeviceUpdater[980:49280] (MobileDevice) Entered:__thr_AMRecoveryDeviceDisconnected, libusbrestore-device:0x0xc972c5300
+2026-07-18 14:26:07.578 Df MobileDeviceUpdater[980:49280] (MobileDevice) Recovery mode device disconnected
+2026-07-18 14:26:07.579 Df AMPDeviceDiscoveryAgent[487:13ba] (MobileDevice) failed to get productID from recovery mode device
+2026-07-18 14:26:15.027 Df MobileDeviceUpdater[980:27d4] Received XPC event - Firmware device was attached: Apple Mobile Device (Recovery Mode) [0x100001816]
+2026-07-18 14:26:15.049 Df AMPDeviceDiscoveryAgent[487:4a08d] (MobileDevice) Entered:_AMRecoveryDeviceConnected, libusbrestore-device:0x0xb02d4c300
+2026-07-18 14:26:15.049 Df AMPDeviceDiscoveryAgent[487:4a08d] (MobileDevice) Entered:__thr_AMRecoveryDeviceConnected, libusbrestore-device:0x0xb02d4c300
+2026-07-18 14:26:15.049 Df MobileDeviceUpdater[980:4a08e] (MobileDevice) Entered:_AMRecoveryDeviceConnected, libusbrestore-device:0x0xc972c5300
+2026-07-18 14:26:15.049 Df MobileDeviceUpdater[980:4a08e] (MobileDevice) Entered:__thr_AMRecoveryDeviceConnected, libusbrestore-device:0x0xc972c5300
+2026-07-18 14:26:15.050 Df MobileDeviceUpdater[980:4a08e] Discovered a device. Asking if the device is restorable.
+2026-07-18 14:26:15.058 Df AMPDeviceDiscoveryAgent[487:13ba] (MobileDevice) failed to get productID from recovery mode device
+2026-07-18 14:26:15.064 Df MobileDeviceUpdater[980:4a08e] Known, supported, and restorable device. Continuing...

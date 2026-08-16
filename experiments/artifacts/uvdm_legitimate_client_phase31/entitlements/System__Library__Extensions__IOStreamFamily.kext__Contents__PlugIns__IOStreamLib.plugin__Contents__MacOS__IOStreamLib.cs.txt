@@ -1,0 +1,21 @@
+Executable=/System/Library/Extensions/IOStreamFamily.kext/Contents/PlugIns/IOStreamLib.plugin/Contents/MacOS/IOStreamLib
+Identifier=com.apple.IOStreamLib
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=718 flags=0x0(none) hashes=16+3 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=ea6ed5e8ae11a49d6031fe89f409bc03ed779cb7
+CandidateCDHashFull sha256=ea6ed5e8ae11a49d6031fe89f409bc03ed779cb7101ac695161d671daa5fb293
+Hash choices=sha256
+CMSDigest=ea6ed5e8ae11a49d6031fe89f409bc03ed779cb7101ac695161d671daa5fb293
+CMSDigestType=2
+CDHash=ea6ed5e8ae11a49d6031fe89f409bc03ed779cb7
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=19 Nov 2025 at 6:03:15 AM
+Info.plist entries=24
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=72

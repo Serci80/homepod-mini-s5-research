@@ -5,7 +5,7 @@
 # Usage:
 #   ./tools/service_state_probe.sh <outdir> [label]
 # Env:
-#   UDID (default HomePod mini Wohnzimmer (2))
+#   UDID (default HomePod mini <DEVICE_NAME>)
 #   AIRPLAY_NAME / RAOP_NAME / HAP_NAME / COMPANION_NAME
 #   KNOWN_IPS (space-separated fallbacks, default <PRIVATE_IP>)
 set -euo pipefail
@@ -14,11 +14,11 @@ PATH="/usr/bin:/bin:/usr/sbin:/sbin:/opt/homebrew/bin:${PATH:-}"
 OUT="${1:?outdir}"
 LABEL="${2:-probe}"
 mkdir -p "$OUT"
-UDID="${UDID:<REDACTED_DEVICE_ID>}"
-AIRPLAY_NAME="${AIRPLAY_NAME:-Wohnzimmer (2)}"
-RAOP_NAME="${RAOP_NAME:-E66BF76214D9@Wohnzimmer (2)}"
+UDID="${UDID:-}"  # required: export UDID=<YOUR_UDID>
+AIRPLAY_NAME="${AIRPLAY_NAME:-<DEVICE_NAME>}"
+RAOP_NAME="${RAOP_NAME:-E66BF76214D9@<DEVICE_NAME>}"
 HAP_NAME="${HAP_NAME:-HomePodSensor 138543}"
-COMPANION_NAME="${COMPANION_NAME:-Wohnzimmer (2)}"
+COMPANION_NAME="${COMPANION_NAME:-<DEVICE_NAME>}"
 KNOWN_IPS="${KNOWN_IPS:-<PRIVATE_IP>}"
 
 UTC="$(date -u +%Y-%m-%dT%H:%M:%SZ)"
@@ -80,7 +80,7 @@ echo "ncm_ifaces=$ncm_if ncm_ioreg=$ncm_ioreg" >"$OUT/ncm_summary.txt"
 # --- CoreDevice ---
 set +e
 xcrun devicectl list devices 2>/dev/null | tee "$OUT/devicectl_list.txt" >/dev/null
-cd_line="$(rg 'Wohnzimmer \(2\)' "$OUT/devicectl_list.txt" 2>/dev/null || echo none)"
+cd_line="$(rg '<DEVICE_NAME> \(2\)' "$OUT/devicectl_list.txt" 2>/dev/null || echo none)"
 echo "$cd_line" >"$OUT/devicectl_line.txt"
 cd_tok=unknown
 echo "$cd_line" | rg -q 'connected' && cd_tok=connected
@@ -99,8 +99,8 @@ dns_brief L "$RAOP_NAME" "$OUT/raop_L.txt" 3 "_raop._tcp"
 dns_brief L "$COMPANION_NAME" "$OUT/companion_L.txt" 3 "_companion-link._tcp"
 dns_brief L "$HAP_NAME" "$OUT/hap_L.txt" 2 "_hap._tcp"
 
-ap_b=0; rg -q 'Wohnzimmer \(2\)' "$OUT/airplay_B.txt" 2>/dev/null && ap_b=1
-ra_b=0; rg -q 'Wohnzimmer \(2\)|E66BF76214D9' "$OUT/raop_B.txt" 2>/dev/null && ra_b=1
+ap_b=0; rg -q '<DEVICE_NAME> \(2\)' "$OUT/airplay_B.txt" 2>/dev/null && ap_b=1
+ra_b=0; rg -q '<DEVICE_NAME> \(2\)|E66BF76214D9' "$OUT/raop_B.txt" 2>/dev/null && ra_b=1
 ap_r=0; rg -q 'can be reached' "$OUT/airplay_L.txt" 2>/dev/null && ap_r=1
 ra_r=0; rg -q 'can be reached' "$OUT/raop_L.txt" 2>/dev/null && ra_r=1
 comp_r=0; rg -q 'can be reached' "$OUT/companion_L.txt" 2>/dev/null && comp_r=1

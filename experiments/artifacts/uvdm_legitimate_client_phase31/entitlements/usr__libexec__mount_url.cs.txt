@@ -1,0 +1,21 @@
+Executable=/usr/libexec/mount_url
+Identifier=com.apple.mount_url
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=460 flags=0x0(none) hashes=9+2 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=ec5ecd46ed7bbe91ce6f36c4cce884baac91798c
+CandidateCDHashFull sha256=ec5ecd46ed7bbe91ce6f36c4cce884baac91798c5783a90a42918d414bbfa27c
+Hash choices=sha256
+CMSDigest=ec5ecd46ed7bbe91ce6f36c4cce884baac91798c5783a90a42918d414bbfa27c
+CMSDigestType=2
+CDHash=ec5ecd46ed7bbe91ce6f36c4cce884baac91798c
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=19 Nov 2025 at 6:03:33 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=68

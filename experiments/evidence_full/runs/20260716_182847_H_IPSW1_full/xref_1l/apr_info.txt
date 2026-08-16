@@ -1,0 +1,25 @@
+Magic         = 64-bit MachO
+Type          = DYLIB
+CPU           = AARCH64, ARM64e caps: USR00
+Commands      = 46 (Size: 6392)
+Flags         = NoUndefs, DyldLink, TwoLevel, NoReexportedDylibs, AppExtensionSafe
+000: LC_SEGMENT_64 sz=0x001e4000 off=0x00000000-0x001e4000 addr=0x1aa417000-0x1aa5fb000 r-x/r-x   __TEXT            
+	sz=0x00168cf4 off=0x000019d8-0x0016a6cc addr=0x1aa4189d8-0x1aa5816cc               __TEXT.__text            PureInstructions|SomeInstructions 
+	sz=0x000039b0 off=0x0016a6cc-0x0016e07c addr=0x1aa5816cc-0x1aa58507c               __TEXT.__auth_stubs      PureInstructions|SomeInstructions (SymbolStubs)
+	sz=0x000019ac off=0x0016e080-0x0016fa2c addr=0x1aa585080-0x1aa586a2c               __TEXT.__objc_methlist    
+	sz=0x000326fd off=0x0016fa30-0x001a212d addr=0x1aa586a30-0x1aa5b912d               __TEXT.__const            
+	sz=0x00000103 off=0x001a212d-0x001a2230 addr=0x1aa5b912d-0x1aa5b9230               __TEXT.__dlopen_cstrs     (CstringLiterals)
+	sz=0x00000868 off=0x001a2230-0x001a2a98 addr=0x1aa5b9230-0x1aa5b9a98               __TEXT.__gcc_except_tab   
+	sz=0x00032032 off=0x001a2a98-0x001d4aca addr=0x1aa5b9a98-0x1aa5ebaca               __TEXT.__cstring          (CstringLiterals)
+	sz=0x000015b8 off=0x001d4acc-0x001d6084 addr=0x1aa5ebacc-0x1aa5ed084               __TEXT.__unwind_info      
+	sz=0x00000080 off=0x001d6088-0x001d6108 addr=0x1aa5ed088-0x1aa5ed108               __TEXT.__eh_frame        NoToc|StripStaticSyms|LiveSupport (Coalesced)
+	sz=0x000002c3 off=0x001d6108-0x001d63cb addr=0x1aa5ed108-0x1aa5ed3cb               __TEXT.__objc_classname   (CstringLiterals)
+	sz=0x000058da off=0x001d63cb-0x001dbca5 addr=0x1aa5ed3cb-0x1aa5f2ca5               __TEXT.__objc_methname    (CstringLiterals)
+	sz=0x00002759 off=0x001dbca5-0x001de3fe addr=0x1aa5f2ca5-0x1aa5f53fe               __TEXT.__objc_methtype    (CstringLiterals)
+	sz=0x00003840 off=0x001de400-0x001e1c40 addr=0x1aa5f5400-0x1aa5f8c40               __TEXT.__objc_stubs      PureInstructions|SomeInstructions 
+001: LC_SEGMENT_64 sz=0x00004000 off=0x001e4000-0x001e8000 addr=0x1e8f50498-0x1e8f54498 rw-/rw-   __DATA_CONST      
+	sz=0x000008d8 off=0x001e4000-0x001e48d8 addr=0x1e8f50498-0x1e8f50d70         __DATA_CONST.__got              
+	sz=0x00001d50 off=0x001e48d8-0x001e6628 addr=0x1e8f50d70-0x1e8f52ac0         __DATA_CONST.__const            
+	sz=0x00000068 off=0x001e6628-0x001e6690 addr=0x1e8f52ac0-0x1e8f52b28         __DATA_CONST.__objc_classlist  NoDeadStrip 
+	sz=0x00000080 off=0x001e6690-0x001e6710 addr=0x1e8f52b28-0x1e8f52ba8         __DATA_CONST.__objc_protolist   
+	sz=0x00000008 off=0x001e6710-0x001e6718 addr=0x1e8f52ba8-0x1e8f52bb0         __DATA_CONST.__objc_imageinfo   

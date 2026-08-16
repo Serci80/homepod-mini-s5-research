@@ -1,0 +1,21 @@
+Executable=/usr/sbin/universalaccessd
+Identifier=com.apple.universalaccessd
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=755 flags=0x0(none) hashes=13+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=5ba20a244c33a014c68d036552725636642ef0d7
+CandidateCDHashFull sha256=5ba20a244c33a014c68d036552725636642ef0d726c93d778aef2112c38b7fc7
+Hash choices=sha256
+CMSDigest=5ba20a244c33a014c68d036552725636642ef0d726c93d778aef2112c38b7fc7
+CMSDigestType=2
+CDHash=5ba20a244c33a014c68d036552725636642ef0d7
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 7:39:27 AM
+Info.plist entries=7
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=76

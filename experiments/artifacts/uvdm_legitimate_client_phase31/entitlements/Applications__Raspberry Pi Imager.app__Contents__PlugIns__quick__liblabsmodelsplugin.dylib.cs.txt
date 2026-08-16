@@ -1,0 +1,21 @@
+Executable=/Applications/Raspberry Pi Imager.app/Contents/PlugIns/quick/liblabsmodelsplugin.dylib
+Identifier=liblabsmodelsplugin
+Format=Mach-O universal (x86_64 arm64)
+CodeDirectory v=20500 size=607 flags=0x10000(runtime) hashes=13+2 location=embedded
+Hash type=sha256 size=32
+CandidateCDHash sha256=81470fcab000d5a3466280815f50cb1ace26c0bc
+CandidateCDHashFull sha256=81470fcab000d5a3466280815f50cb1ace26c0bc2690cca655bc80f769fa6756
+Hash choices=sha256
+CMSDigest=81470fcab000d5a3466280815f50cb1ace26c0bc2690cca655bc80f769fa6756
+CMSDigestType=2
+CDHash=81470fcab000d5a3466280815f50cb1ace26c0bc
+Signature size=8998
+Authority=Developer ID Application: Raspberry Pi Trading Ltd (8RDZTRXE62)
+Authority=Developer ID Certification Authority
+Authority=Apple Root CA
+Timestamp=21 Jul 2025 at 12:02:48 PM
+Info.plist=not bound
+TeamIdentifier=8RDZTRXE62
+Runtime Version=14.4.0
+Sealed Resources=none
+Internal requirements count=1 size=180

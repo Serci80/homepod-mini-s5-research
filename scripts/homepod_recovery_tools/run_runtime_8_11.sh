@@ -5,7 +5,7 @@ set -euo pipefail
 PATH="/usr/bin:/bin:/usr/sbin:/sbin:/opt/homebrew/bin:${PATH:-}"
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
 PROBE="$ROOT/tools/service_state_probe.sh"
-UDID="${UDID:<REDACTED_DEVICE_ID>}"
+UDID="${UDID:-}"  # required: export UDID=<YOUR_UDID>
 TS="$(date +%Y%m%d_%H%M%S)"
 RUN="$ROOT/evidence/runs/${TS}_runtime_8_11"
 mkdir -p "$RUN"/{8_mux,9_coredevice,10_finder,11_ncm,logs}
@@ -64,7 +64,7 @@ xcrun devicectl device info details --device "$UDID" >"$RUN/9_coredevice/details
 # Practical A/B: gather state when CD shows connected vs after forcing re-list / wait disconnect
 # Wait and re-probe if state flips; also capture when CD says available while USB still present
 for i in 1 2 3 4 5 6; do
-  xcrun devicectl list devices 2>/dev/null | tee "$RUN/9_coredevice/list_$i.txt" | rg 'Wohnzimmer' || true
+  xcrun devicectl list devices 2>/dev/null | tee "$RUN/9_coredevice/list_$i.txt" | rg '<DEVICE_NAME>' || true
   sleep 5
 done
 probe "$RUN/9_coredevice/after_activity" "09_cd_after_activity"

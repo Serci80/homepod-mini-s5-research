@@ -1,0 +1,12 @@
+total 11928
+drwxr-xr-x   8 root  wheel       256 Nov 22  2025 .
+drwxr-xr-x   4 root  wheel       128 Nov 22  2025 ..
+drwxr-xr-x   3 root  wheel        96 Nov 22  2025 AppleMobileDeviceHelper.app
+drwxr-xr-x   3 root  wheel        96 Nov 22  2025 AppleMobileSync.app
+-rwxr-xr-x   1 root  wheel  12912352 Nov 22  2025 MobileDevice
+drwxr-xr-x  46 root  wheel      1472 Nov 22  2025 Resources
+drwxr-xr-x   4 root  wheel       128 Nov 22  2025 XPCServices
+drwxr-xr-x   3 root  wheel        96 Nov 22  2025 _CodeSignature
+/System/Library/PrivateFrameworks/MobileDevice.framework/Versions/A/MobileDevice: Mach-O universal binary with 2 architectures: [x86_64:Mach-O 64-bit dynamically linked shared library x86_64] [arm64e]
+/System/Library/PrivateFrameworks/MobileDevice.framework/Versions/A/MobileDevice (for architecture x86_64):	Mach-O 64-bit dynamically linked shared library x86_64
+/System/Library/PrivateFrameworks/MobileDevice.framework/Versions/A/MobileDevice (for architecture arm64e):	Mach-O 64-bit dynamically linked shared library arm64e

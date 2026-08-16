@@ -42,7 +42,7 @@ Stand wird nach jedem Lauf aktualisiert.
 
 ### 2026-07-15 G5b MAC1 (2 min, 5 samples)
 - USB `0x12B0` Sink 500, CoreDevice connected — stabil
-- AirPlay **Browse** Wohnzimmer (2): **0/5**
+- AirPlay **Browse** <DEVICE_NAME>: **0/5**
 - AirPlay **Resolve**: **5/5**, flags=`0x180404`
 - RAOP Browse: **0/5**, Resolve: **5/5**, sf=`0x180404`
 - HAP/Companion Resolve: **5/5**

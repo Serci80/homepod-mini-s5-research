@@ -1,0 +1,21 @@
+Executable=/System/Library/PrivateFrameworks/PrintKit.framework/Versions/A/XPCServices/com.apple.PrintKit.PrinterTool.xpc/Contents/MacOS/com.apple.PrintKit.PrinterTool
+Identifier=com.apple.PrintKit.PrinterTool
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=7191 flags=0x0(none) hashes=214+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=fe47d56ceaa11e1112bba410b1145598b5d0e7fb
+CandidateCDHashFull sha256=fe47d56ceaa11e1112bba410b1145598b5d0e7fbc89aa561345993d7bf9c19da
+Hash choices=sha256
+CMSDigest=fe47d56ceaa11e1112bba410b1145598b5d0e7fbc89aa561345993d7bf9c19da
+CMSDigestType=2
+CDHash=fe47d56ceaa11e1112bba410b1145598b5d0e7fb
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 4:48:39 AM
+Info.plist entries=23
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=80

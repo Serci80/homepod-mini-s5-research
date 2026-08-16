@@ -1,0 +1,21 @@
+Executable=/System/Applications/Mail.app/Contents/PlugIns/com.apple.mail.SpotlightIndexExtension.appex/Contents/MacOS/com.apple.mail.SpotlightIndexExtension
+Identifier=com.apple.mail.SpotlightIndexExtension
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=799 flags=0x0(none) hashes=14+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=ef30c9d3906c391e0d6c3cf8bfda84aaf97b24ca
+CandidateCDHashFull sha256=ef30c9d3906c391e0d6c3cf8bfda84aaf97b24ca63137a335ef28201a1997ed8
+Hash choices=sha256
+CMSDigest=ef30c9d3906c391e0d6c3cf8bfda84aaf97b24ca63137a335ef28201a1997ed8
+CMSDigestType=2
+CDHash=ef30c9d3906c391e0d6c3cf8bfda84aaf97b24ca
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=20 Nov 2025 at 6:56:08 AM
+Info.plist entries=23
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=88

@@ -1,0 +1,21 @@
+Executable=/Applications/Raspberry Pi Imager.app/Contents/PlugIns/sceneparsers/libassimpsceneimport.dylib
+Identifier=libassimpsceneimport
+Format=Mach-O universal (x86_64 arm64)
+CodeDirectory v=20500 size=15584 flags=0x10000(runtime) hashes=481+2 location=embedded
+Hash type=sha256 size=32
+CandidateCDHash sha256=cf7ab5aec7c82ec6389491da6c065450ed36ac55
+CandidateCDHashFull sha256=cf7ab5aec7c82ec6389491da6c065450ed36ac550b6079f6ff7c10405d784ada
+Hash choices=sha256
+CMSDigest=cf7ab5aec7c82ec6389491da6c065450ed36ac550b6079f6ff7c10405d784ada
+CMSDigestType=2
+CDHash=cf7ab5aec7c82ec6389491da6c065450ed36ac55
+Signature size=8999
+Authority=Developer ID Application: Raspberry Pi Trading Ltd (8RDZTRXE62)
+Authority=Developer ID Certification Authority
+Authority=Apple Root CA
+Timestamp=21 Jul 2025 at 12:02:39 PM
+Info.plist=not bound
+TeamIdentifier=8RDZTRXE62
+Runtime Version=15.0.0
+Sealed Resources=none
+Internal requirements count=1 size=180

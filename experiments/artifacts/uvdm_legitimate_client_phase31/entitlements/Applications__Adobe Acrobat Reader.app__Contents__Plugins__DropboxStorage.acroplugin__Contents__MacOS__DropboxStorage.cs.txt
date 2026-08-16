@@ -1,0 +1,21 @@
+Executable=/Applications/Adobe Acrobat Reader.app/Contents/Plugins/DropboxStorage.acroplugin/Contents/MacOS/DropboxStorage
+Identifier=com.adobe.AcrobatPlugin.DropboxStorage
+Format=bundle with Mach-O universal (x86_64 arm64)
+CodeDirectory v=20500 size=2898 flags=0x10000(runtime) hashes=83+3 location=embedded
+Hash type=sha256 size=32
+CandidateCDHash sha256=dd99139ea47b4c21b2a015cb4c810c2ce1ee963f
+CandidateCDHashFull sha256=dd99139ea47b4c21b2a015cb4c810c2ce1ee963f0f7ab0f31275358744a2886c
+Hash choices=sha256
+CMSDigest=dd99139ea47b4c21b2a015cb4c810c2ce1ee963f0f7ab0f31275358744a2886c
+CMSDigestType=2
+CDHash=dd99139ea47b4c21b2a015cb4c810c2ce1ee963f
+Signature size=8989
+Authority=Developer ID Application: Adobe Inc. (JQ525L2MZD)
+Authority=Developer ID Certification Authority
+Authority=Apple Root CA
+Timestamp=22 Jul 2026 at 1:23:40 AM
+Info.plist entries=25
+TeamIdentifier=JQ525L2MZD
+Runtime Version=26.0.0
+Sealed Resources version=2 rules=13 files=22
+Internal requirements count=1 size=180

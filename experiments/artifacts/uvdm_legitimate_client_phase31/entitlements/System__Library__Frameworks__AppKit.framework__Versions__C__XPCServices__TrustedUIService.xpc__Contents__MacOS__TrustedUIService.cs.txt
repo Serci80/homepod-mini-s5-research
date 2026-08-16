@@ -1,0 +1,21 @@
+Executable=/System/Library/Frameworks/AppKit.framework/Versions/C/XPCServices/TrustedUIService.xpc/Contents/MacOS/TrustedUIService
+Identifier=com.apple.appkit.xpc.TrustedUIService
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=3134 flags=0x0(none) hashes=87+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=bcd1a30c82983f7cf4689d5c1e97c668bab8b302
+CandidateCDHashFull sha256=bcd1a30c82983f7cf4689d5c1e97c668bab8b3026be6dcdf9c8640d818c3fc7d
+Hash choices=sha256
+CMSDigest=bcd1a30c82983f7cf4689d5c1e97c668bab8b3026be6dcdf9c8640d818c3fc7d
+CMSDigestType=2
+CDHash=bcd1a30c82983f7cf4689d5c1e97c668bab8b302
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=18 Nov 2025 at 6:11:18 AM
+Info.plist entries=23
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=88

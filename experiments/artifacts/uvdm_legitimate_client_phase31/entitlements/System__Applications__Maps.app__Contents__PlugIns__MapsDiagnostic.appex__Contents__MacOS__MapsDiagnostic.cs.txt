@@ -1,0 +1,21 @@
+Executable=/System/Applications/Maps.app/Contents/PlugIns/MapsDiagnostic.appex/Contents/MacOS/MapsDiagnostic
+Identifier=com.apple.Maps.DEMapsExtension
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=951 flags=0x2000(library-validation) hashes=19+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=d5e74e88129437530ab0393ee69ddfeb94bcfc4a
+CandidateCDHashFull sha256=d5e74e88129437530ab0393ee69ddfeb94bcfc4a28e13d069f6c9a90d74e6e03
+Hash choices=sha256
+CMSDigest=d5e74e88129437530ab0393ee69ddfeb94bcfc4a28e13d069f6c9a90d74e6e03
+CMSDigestType=2
+CDHash=d5e74e88129437530ab0393ee69ddfeb94bcfc4a
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 9:32:22 AM
+Info.plist entries=24
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=80

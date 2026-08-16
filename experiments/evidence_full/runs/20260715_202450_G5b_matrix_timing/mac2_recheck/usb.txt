@@ -1,0 +1,10 @@
+  |   "USB Product Name" = "HomePod"
+  |   "idProduct" = 4784
+  |   "UsbPowerSinkAllocation" = 500
+  |     "idProductArray" = (4752,4768,4784)
+  |     "idProductMask" = 65520
+  | |   "idProduct" = 4784
+  | |   "USB Product Name" = "HomePod"
+  | |   "idProduct" = 4784
+  | |   "USB Product Name" = "HomePod"
+  | |   "idProduct" = 4784

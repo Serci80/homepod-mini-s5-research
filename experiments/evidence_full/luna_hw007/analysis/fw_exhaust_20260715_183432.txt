@@ -1,0 +1,213 @@
+=== AudioAccessoryServices existence ===
+total 0
+drwxr-xr-x     5 root  wheel    160 Nov 22  2025 .
+drwxr-xr-x  2145 root  wheel  68640 Nov 22  2025 ..
+lrwxr-xr-x     1 root  wheel     39 Nov 22  2025 AudioAccessoryServices -> Versions/Current/AudioAccessoryServices
+lrwxr-xr-x     1 root  wheel     26 Nov 22  2025 Resources -> Versions/Current/Resources
+drwxr-xr-x     4 root  wheel    128 Nov 22  2025 Versions
+=== Shared cache symbols via nm if available ===
+---- /usr/libexec/audioaccessoryd ----
+MISSING
+---- /usr/libexec/sharingd ----
+### Cannot create HomePod content for unknown variant: %ld
+-[SDNotificationManager _addRequestWithID:content:type:isHomePodMini:]
+-[SDNotificationManager _addRequestWithID:content:type:isHomePodMini:]_block_invoke
+-[SDNotificationManager _homePodEnsureStarted:completion:]
+-[SDNotificationManager _homePodEnsureStarted:completion:]_block_invoke_2
+-[SDNotificationManager _homePodEnsureStarted:completion:]_block_invoke_3
+-[SDNotificationManager _homePodHandleResponse:completion:]
+-[SDNotificationManager _homePodHandoffPostIfNeeded:info:]_block_invoke
+-[SDNotificationManager _homePodHandoffRemove:reason:]
+-[SDNotificationManager _homePodHandoffRemoveAll]
+-[SDNotificationManager _homePodHandoffUpdateIfNeeded:info:]
+-[SDNotificationManager _homePodHandoffUpdateIfNeeded:info:]_block_invoke
+-[SDNotificationManager homePodHandoffContentForDevice:info:]
+AudioAccessory
+AudioAccessory5,1
+AudioAccessory6,1
+B520ish
+Duplicate HomePod Handoff request
+Forcing this device to identify as a B520
+HDSViewService.HomePodSetupFlowViewController
+HOMEPOD_HANDOFF_HEADER_DEFAULT
+HOMEPOD_HANDOFF_MESSAGE_CALL_GENERIC
+HOMEPOD_HANDOFF_MESSAGE_CALL_PEER
+HOMEPOD_HANDOFF_MESSAGE_CALL_PEER_IPAD
+HOMEPOD_HANDOFF_MESSAGE_CALL_PEER_IPHONE
+HOMEPOD_HANDOFF_MESSAGE_CALL_PEER_IPOD
+HOMEPOD_HANDOFF_MESSAGE_MEDIA_GENERIC
+HOMEPOD_HANDOFF_SUBTITLE_TALK_HOMEPOD
+HOMEPOD_HANDOFF_SUBTITLE_TRANSFER
+HOMEPOD_HANDOFF_SUBTITLE_TRANSFERRING
+HOMEPOD_HANDOFF_SUBTITLE_TRANSFERRING_GENERIC
+HOMEPOD_HANDOFF_SUBTITLE_TRANSFERRING_IPHONE
+HOMEPOD_HANDOFF_SUBTITLE_TRANSFERRING_IPOD
+Handle HomePod response: %@
+HomePod
+HomePod Notification granted: %s %@
+HomePod granted 
+HomePod identifying as B520: %s -> %s
+HomePod identifying as B620: %s -> %s
+HomePod mini Notification granted: %s %@
+HomePod model code override: %d -> %d
+HomePod requests:
+HomePod1,
+HomePodHandoffCategory
+HomePodSetup
+HomePodSetup action type is %s
+HomePodUseAMS
+HomePodUseAMSEarly
+IDS Service:           %s, %s, %ld device(s), %d AppleTV, %d Continuity, %d HomePod, iMessage %s, %ld device(s) ALEncrypted %d
+Ignoring proximity HomePodSetup with another %@
+LegacyHomePodSetup
+Requesting HomePod authorization
+Requesting HomePod mini authorization
+Sharing/SDNotificationManager/didReceiveNotificationResponse/homepod
+SharingHomePodSetup
+Starting HomePod
+Starting HomePod mini
+Testing Setup UI HomePod action=%d device=%d color=%d
+Thermal
+Triggering proximity HomePodSetup with %@
+_addRequestWithID:content:type:isHomePodMini:
+_clinkHomePodHandleRequest:responseHandler:
+_homePodEnsureStarted:completion:
+_homePodHandleResponse:completion:
+_homePodHandoffPostIfNeeded:info:
+_homePodHandoffRemove:reason:
+_homePodHandoffRemoveAll
+_homePodHandoffUpdateIfNeeded:info:
+_homePodIdentifiesAsB520
+_homePodIdentifiesAsB620
+_homePodMiniNotificationCenter
+_homePodModelCodeOverride
+_homePodNotifCenter
+_homePodNotifGranted
+_homePodRequests
+_idsBluetoothDeviceIDsForHomePods
+_idsHomePodCount
+_idsHomePodCountCache
+audioaccessory
+b520ho
+---- /System/Library/PrivateFrameworks/HomeKitDaemon.framework/Support/homed ----
+---- /usr/libexec/mediaremoted ----
+MISSING
+---- /usr/libexec/airplayd ----
+MISSING
+---- /usr/libexec/rapportd ----
+ homepod
+### Touch event report failed: %#m
+-[RPHIDDaemon _handleTouchEvent:]
+AudioAccessory
+AudioAccessory1,
+AudioAccessory1,1
+AudioAccessory5,
+AudioAccessory5,1
+AudioAccessory6,
+AudioAccessory6,1
+B520ish
+HasHomePodForce: %d -> %d
+HomePod
+HomePodSetup
+HomePodSetupV2
+HomePodsOnly
+IDS devices %d, Signed In %s, AppleTV %s, HomePod %s, iPad %s, Mac %s, Watch %s, RealityDevice %s, Handheld %d, Sessions %d 
+LegacyHomePodSetup
+SharingHomePodSetup
+Touch event: %##@
+_activeTouchEventMap
+_handleTouchEvent:
+_idsHasHomePodCache
+_prefHasHomePodForce
+hasHomePodForce
+homePodVariant
+idsHasHomePod
+---- /System/Library/Frameworks/HomeKit.framework/HomeKit ----
+MISSING
+=== MobileDevice service IDs HW-related ===
+=== CoreDevice / DTX ===
+/Library/Developer/CoreDevice
+/Library/Developer/PrivateFrameworks/CoreDeviceUtilities.framework
+/Library/Developer/PrivateFrameworks/CoreDeviceUtilities.framework/CoreDeviceUtilities
+/Library/Developer/PrivateFrameworks/CoreDevice.framework
+/Library/Developer/PrivateFrameworks/CoreDevice.framework/CoreDevice
+" failed to spawn.
+$s10CoreDevice0B25RepresentationSupportsDDIP
+$s10CoreDevice12HIDDigitizerP
+$s10CoreDevice22ManageHostDDIsProtocolP
+$s10CoreDevice24FetchDDIMetadataProtocolP
+$s10CoreDevice26AdditionalMetadataProviderP
+%ld app bundles need to be installed via IX.
+%s, Failed to load bundle for CoreDevice plugin (%s, so the plugin will be skipped. error: %@
+%s: No DDI mount information available for remote device '%s'. The OS on the device may not support providing this information.
+%s: Unexpected failure reading DDI metadata from remote device  %s: %@
+%{public}s: %{public}s Skipping CoreDevice plugin (%{public}s) since it failed additional validation.
+%{public}s: Error when creating EnableDeveloperDiskImageServicesOptions: %{public}@
+%{public}s: Failed to determine principal class of %s CoreDevice plugin (%{public}s) so the plugin will be skipped.
+%{public}s: Failed to load metadata for %{public}s since it was in an invalid format: %{public}@
+%{public}s: Failed to load metadata for %{public}s: %{public}@
+%{public}s: Ignoring CoreDevice version differences when determining if the DDI is usable. This can result in issues due to CoreDevice/DDI mismatches. (enforceDDIVersionChecks == NO)
+%{public}s: Ignoring development version differences when determining if the DDI content matches (or is more current) than the installed CoreDevice framework. This can result in issues due to CoreDevice/DDI mismatches. (ignoreDevelopmentVersionComponent == YES)
+%{public}s: Skipping %{public}s CoreDevice plugin bundle (path: %{public}s, identifier: %{public}s) since we failed to determine the plugin's modification date (error: %s. Bundle will be skipped.
+) than the installed CoreDevice framework (
+- failed to unregister DNS name '%{public}s': %d
+7details_yyYbc25assertionFulfilledHandlert
+7details_yyc25assertionFulfilledHandlert
+ActionManageHostDDIsCapabilityImplementation
+Adding information for operation from initial check-in snapshot: %s
+Additional metadata provider '%{public}s' failed to provide additional metadata for: '%{public}s'.
+AdditionalMetadataProvider
+Allowing mismatched CoreDeviceService version. Ensure installed CoreDeviceService version at /L/D/PF is compatible with this version of CoreDevice.
+An error was encountered while looking for matching DDIs in %{public}s: %{public}@
+An item in the host's provided candidate DDI had a type identifier that is not permitted.
+AssertionFulfilledMessage
+Assuming this is not an XBS build machine. Reason: Failed to spawn xbs process (%s).
+AudioAccessory1,2
+AudioAccessory99,1
+Best DDI found for platform='%{public}s' and variants='%{public}s': %{public}s
+Bug in MobileDevice: notification callback is missing notification name or context
+Bug in client of CoreDevice: Pairing challenge was answered or cancelled more than once
+CanceledCodingKeys
+ClientManager: Failed to send event to client: %s
+Comparing developer disk image versions failed.
+Copying DDI from %{public}s to %{public}s
+Copying original DDIs at %{public}s into the staged location at %{public}s
+CoreDevice failed to access to the user's SSH keys due to an error: %s
+CoreDevice was unable to enumerate the set of installed roots.
+CoreDevice/DetailedOperation.swift
+CoreDevice/MobileDeviceServiceConnection.swift
+Create new empty DDI directory at %{public}s
+DDI directory %{public}s not present. Returning empty array.
+DDI doesn't have CoreDevice project metadata. Assuming the DDI is incompatible.
+DDICoreDeviceVersion
+DDIFilename
+DDIMetadata
+DDIMetadata: developmentRevision: 
+DDIProjectMetadata
+DDIs do not exist at %{public}s.
+DetailedOperation
+Developer Disk Image Services Enabled
+Developer Mode Enabled/Not Required
+Device browser %{public}s cancelled
+DeviceInternalInstalledRoot
+DeviceRepresentationSupportsDDI
+DisableDeveloperDiskImageServicesAction
+DisabledCodingKeys
+EnableDeveloperDiskImageResult
+EnableDeveloperDiskImageServicesAction
+EnableDeveloperDiskImageServicesOptions
+EnabledCodingKeys
+Enabling developer disk image services failed on this device.
+Expanding newer DDIs into the staged location at %{public}s
+Failed to access the user provided location for candidate DDIs: %{public}@
+Failed to acquire assertion
+Failed to acquire usage assertion on device %{public}s due to error: %s
+Failed to cancel observation %{public}s due to error: %{public}@)
+Failed to clean out host DDIs. Rolling back all work: %{public}@
+Failed to clean up and restore original DDIs: %{public}@
+Failed to copy %{public}s to %{public}s: %{public}@
+Failed to copy DDI contents: %{public}s.
+Failed to copy a developer disk image to the underlying system.
+Failed to create a pair of sockets for proxying standard error from process.
+Failed to create a pair of sockets for proxying standard out from process.
+Failed to create device object

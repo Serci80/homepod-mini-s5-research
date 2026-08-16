@@ -1,0 +1,13 @@
+sample,utc,cd_state,usb_pid,rtsp_ok,browse
+1,2026-07-15T19:51:16Z,connected,observe,,
+2,2026-07-15T19:51:21Z,connected,observe,,
+3,2026-07-15T19:51:26Z,connected,observe,,
+4,2026-07-15T19:51:31Z,connected,observe,,
+5,2026-07-15T19:51:41Z,connected,disrupt_window,,
+6,2026-07-15T19:51:46Z,connected,disrupt_window,,
+7,2026-07-15T19:51:51Z,connected,disrupt_window,,
+8,2026-07-15T19:51:57Z,connected,disrupt_window,,
+9,2026-07-15T19:52:23Z,connected,settle,,
+10,2026-07-15T19:52:28Z,connected,settle,,
+11,2026-07-15T19:52:33Z,connected,settle,,
+12,2026-07-15T19:52:38Z,connected,settle,,

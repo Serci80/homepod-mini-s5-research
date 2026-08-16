@@ -1,0 +1,21 @@
+Executable=/Applications/Raspberry Pi Imager.app/Contents/PlugIns/imageformats/libqmacjp2.dylib
+Identifier=libqmacjp2
+Format=Mach-O universal (x86_64 arm64)
+CodeDirectory v=20500 size=790 flags=0x10000(runtime) hashes=19+2 location=embedded
+Hash type=sha256 size=32
+CandidateCDHash sha256=fe5aff099041d0fa7af8475babf2c40c2604962f
+CandidateCDHashFull sha256=fe5aff099041d0fa7af8475babf2c40c2604962f97bddf20f7f5610ad11b9ed7
+Hash choices=sha256
+CMSDigest=fe5aff099041d0fa7af8475babf2c40c2604962f97bddf20f7f5610ad11b9ed7
+CMSDigestType=2
+CDHash=fe5aff099041d0fa7af8475babf2c40c2604962f
+Signature size=8998
+Authority=Developer ID Application: Raspberry Pi Trading Ltd (8RDZTRXE62)
+Authority=Developer ID Certification Authority
+Authority=Apple Root CA
+Timestamp=21 Jul 2025 at 12:03:14 PM
+Info.plist=not bound
+TeamIdentifier=8RDZTRXE62
+Runtime Version=15.0.0
+Sealed Resources=none
+Internal requirements count=1 size=172

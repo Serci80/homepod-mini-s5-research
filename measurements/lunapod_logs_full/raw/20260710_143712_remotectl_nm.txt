@@ -1,0 +1,8 @@
+                 (undefined) external _remote_device_copy_service (from RemoteServiceDiscovery)
+                 (undefined) external _remote_device_copy_service_names (from RemoteServiceDiscovery)
+                 (undefined) external _remote_service_create_connected_socket (from RemoteServiceDiscovery)
+                 (undefined) external _xpc_remote_connection_create_with_remote_service (from RemoteXPC)
+                 (undefined) external _remote_device_copy_service (from RemoteServiceDiscovery)
+                 (undefined) external _remote_device_copy_service_names (from RemoteServiceDiscovery)
+                 (undefined) external _remote_service_create_connected_socket (from RemoteServiceDiscovery)
+                 (undefined) external _xpc_remote_connection_create_with_remote_service (from RemoteXPC)

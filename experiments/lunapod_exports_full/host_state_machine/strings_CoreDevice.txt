@@ -1,0 +1,19 @@
+RestorableDeviceState
+enableMobileRestoreDeviceRepresentations
+AudioAccessory1,2
+AudioAccessory99,1
+Process Termination: ignoring stale event for reused process %s using %@, waiting for %@
+Process Termination: timed out waiting for output to finish for process %s
+bootedOS
+_AMRestorableDeviceCopyProperties
+_AMRestorableDeviceCopySerialDevicePath
+_AMRestorableDeviceCopySerialDeviceSWDName
+_AMRestorableDeviceCopyUserFriendlyName
+_AMRestorableDeviceGetECID
+_AMRestorableDeviceGetStateWithVersion
+_AMRestorableDevicePutIntoDFU
+_kAMRestorableDeviceStateVersion2
+bootedOSyA2CmFWC
+19enableMobileRestoreB15RepresentationsSbv
+20$enableMobileRestoreB15RepresentationsAA0C14BackedPropertyVySbGv
+___CoreDevice_getAMRestorableDeviceStateVersion2

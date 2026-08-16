@@ -1,0 +1,21 @@
+Executable=/System/Applications/Maps.app/Contents/PlugIns/MapsAppKitBundle.bundle/Contents/MacOS/MapsAppKitBundle
+Identifier=com.apple.Maps.AppKitHelper
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=3956 flags=0x2000(library-validation) hashes=117+3 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=81d82a4fb1303ba0055cc64d2821b5a01190ceef
+CandidateCDHashFull sha256=81d82a4fb1303ba0055cc64d2821b5a01190ceefbe158ccabaa3a7e2d86ab653
+Hash choices=sha256
+CMSDigest=81d82a4fb1303ba0055cc64d2821b5a01190ceefbe158ccabaa3a7e2d86ab653
+CMSDigestType=2
+CDHash=81d82a4fb1303ba0055cc64d2821b5a01190ceef
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 9:32:22 AM
+Info.plist entries=13
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=76

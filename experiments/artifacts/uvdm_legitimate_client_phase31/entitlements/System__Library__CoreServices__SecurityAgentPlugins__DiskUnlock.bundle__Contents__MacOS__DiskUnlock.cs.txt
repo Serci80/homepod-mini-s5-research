@@ -1,0 +1,21 @@
+Executable=/System/Library/CoreServices/SecurityAgentPlugins/DiskUnlock.bundle/Contents/MacOS/DiskUnlock
+Identifier=com.apple.securityAgentPlugin.DiskUnlock
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=2177 flags=0x0(none) hashes=61+3 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=2983f27b6e18e29f31f0c326aba95ebd25020000
+CandidateCDHashFull sha256=2983f27b6e18e29f31f0c326aba95ebd25020000f80bc8cdc0ea4fb9a758fb2e
+Hash choices=sha256
+CMSDigest=2983f27b6e18e29f31f0c326aba95ebd25020000f80bc8cdc0ea4fb9a758fb2e
+CMSDigestType=2
+CDHash=2983f27b6e18e29f31f0c326aba95ebd25020000
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:07:06 AM
+Info.plist entries=20
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=88

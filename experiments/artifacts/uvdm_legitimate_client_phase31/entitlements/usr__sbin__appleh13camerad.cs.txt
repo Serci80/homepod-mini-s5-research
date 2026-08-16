@@ -1,0 +1,21 @@
+Executable=/usr/sbin/appleh13camerad
+Identifier=com.apple.appleh13camerad
+Format=Mach-O thin (arm64e)
+CodeDirectory v=20400 size=25010 flags=0x0(none) hashes=771+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=34b769b75ebaaf2177ccd22665ac62d763792c7a
+CandidateCDHashFull sha256=34b769b75ebaaf2177ccd22665ac62d763792c7aa495e0a218f0d153de86fd24
+Hash choices=sha256
+CMSDigest=34b769b75ebaaf2177ccd22665ac62d763792c7aa495e0a218f0d153de86fd24
+CMSDigestType=2
+CDHash=34b769b75ebaaf2177ccd22665ac62d763792c7a
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 6:51:33 AM
+Info.plist entries=23
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=76

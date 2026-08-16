@@ -1,0 +1,1 @@
+<DEVICE_NAME>   <DEVICE_NAME>-2.coredevice.local   <UUID_REDACTED>   unavailable   HomePod mini (AudioAccessory5,1)

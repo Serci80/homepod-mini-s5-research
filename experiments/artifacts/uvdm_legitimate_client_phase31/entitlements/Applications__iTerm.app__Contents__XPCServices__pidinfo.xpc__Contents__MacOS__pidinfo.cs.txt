@@ -1,0 +1,21 @@
+Executable=/Applications/iTerm.app/Contents/XPCServices/pidinfo.xpc/Contents/MacOS/pidinfo
+Identifier=com.iterm2.pidinfo
+Format=bundle with Mach-O universal (x86_64 arm64)
+CodeDirectory v=20500 size=2590 flags=0x10000(runtime) hashes=70+7 location=embedded
+Hash type=sha256 size=32
+CandidateCDHash sha256=b5bc85ec4821aabe8e698f916eaf5afeaeca5735
+CandidateCDHashFull sha256=b5bc85ec4821aabe8e698f916eaf5afeaeca5735311b1cb39c810a379c046a03
+Hash choices=sha256
+CMSDigest=b5bc85ec4821aabe8e698f916eaf5afeaeca5735311b1cb39c810a379c046a03
+CMSDigestType=2
+CDHash=b5bc85ec4821aabe8e698f916eaf5afeaeca5735
+Signature size=8979
+Authority=Developer ID Application: GEORGE NACHMAN (H7V7XYVQ7D)
+Authority=Developer ID Certification Authority
+Authority=Apple Root CA
+Timestamp=2 Jun 2026 at 10:12:52 PM
+Info.plist entries=21
+TeamIdentifier=H7V7XYVQ7D
+Runtime Version=26.4.0
+Sealed Resources version=2 rules=13 files=0
+Internal requirements count=1 size=212

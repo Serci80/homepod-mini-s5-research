@@ -1,0 +1,21 @@
+Executable=/System/Library/Frameworks/AudioToolbox.framework/XPCServices/com.apple.audio.InfoHelper.xpc/Contents/MacOS/com.apple.audio.InfoHelper
+Identifier=com.apple.audio.InfoHelper
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=755 flags=0x0(none) hashes=13+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=a7d1654ef8bb4a985e50a4ba729b47f522eb6d76
+CandidateCDHashFull sha256=a7d1654ef8bb4a985e50a4ba729b47f522eb6d76a792743d453b5ccf22c6c0f5
+Hash choices=sha256
+CMSDigest=a7d1654ef8bb4a985e50a4ba729b47f522eb6d76a792743d453b5ccf22c6c0f5
+CMSDigestType=2
+CDHash=a7d1654ef8bb4a985e50a4ba729b47f522eb6d76
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:07:10 AM
+Info.plist entries=22
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=76

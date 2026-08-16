@@ -1,0 +1,2 @@
+   • Searching for strings: IsAirPlayEnabled
+0x1aa5cdac1: "IsAirPlayEnabled"	image=AirPlayReceiver

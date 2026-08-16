@@ -34,7 +34,7 @@ Vollständige Zeilen: `comparison_rows.csv`. Summaries: `comparison_summaries.tx
 
 ### BEWIESEN: CoreDevice droppte **nicht** bei NCM inactive
 
-`xcrun devicectl`: Wohnzimmer (2) blieb `connected (no DDI)` während en12/en13 `status: inactive`. USB pid `0x12B0` / sink 500 durchgängig. CoreDevice-Transport hängt hier **nicht** an der NCM-Ethernet-Link-Präsenz der Host-ifaces.
+`xcrun devicectl`: <DEVICE_NAME> blieb `connected (no DDI)` während en12/en13 `status: inactive`. USB pid `0x12B0` / sink 500 durchgängig. CoreDevice-Transport hängt hier **nicht** an der NCM-Ethernet-Link-Präsenz der Host-ifaces.
 
 ### WAHRSCHEINLICH: Der beobachtete Gate-Zustand (RTSP geschlossen, Browse=0) ist **nicht** durch Host-NCM-Link-Präsenz bedingt
 

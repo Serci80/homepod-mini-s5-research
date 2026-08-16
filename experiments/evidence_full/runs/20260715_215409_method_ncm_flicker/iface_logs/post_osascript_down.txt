@@ -1,0 +1,14 @@
+=== After osascript down + sleep 2 ===
+en12: flags=8822<BROADCAST,SMART,SIMPLEX,MULTICAST> mtu 1500
+	options=404<VLAN_MTU,CHANNEL_IO>
+	ether <MAC_REDACTED>
+	nd6 options=201<PERFORMNUD,DAD>
+	media: autoselect (none)
+	status: inactive
+---
+en13: flags=8822<BROADCAST,SMART,SIMPLEX,MULTICAST> mtu 1500
+	options=404<VLAN_MTU,CHANNEL_IO>
+	ether <MAC_REDACTED>
+	nd6 options=201<PERFORMNUD,DAD>
+	media: autoselect (none)
+	status: inactive

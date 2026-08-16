@@ -1,0 +1,21 @@
+Executable=/usr/libexec/postfix/error
+Identifier=com.apple.error
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=2568 flags=0x0(none) hashes=75+2 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=6e5700629e2186a7e7e1ebbbf970ee1f6b856a54
+CandidateCDHashFull sha256=6e5700629e2186a7e7e1ebbbf970ee1f6b856a54b9a28fbf3bbe8452ebaaa592
+Hash choices=sha256
+CMSDigest=6e5700629e2186a7e7e1ebbbf970ee1f6b856a54b9a28fbf3bbe8452ebaaa592
+CMSDigestType=2
+CDHash=6e5700629e2186a7e7e1ebbbf970ee1f6b856a54
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:10:36 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=64

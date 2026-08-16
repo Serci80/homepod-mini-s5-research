@@ -1,0 +1,40 @@
+15318:IOPMUserTriggeredFullWake
+29742:%s: capacityLevel=%d.%d displayCapacity=%d.%d charging=%d PoSM=%u reducedFullChargelevel=%d.%d
+31048:kISP_PyramidFusion
+35318: dFuF
+35496: dFuF
+36259: dFuF
+40087:AppleAuthCPAID::_threadFunc
+40088:_threadFunc_block_invoke
+41249:%s::%s unexpected error. _hapticsSessionStartEndFunction is NULL
+41250:%s::%s encountered error with _hapticsSessionStartEndFunction->callFunction(%u) [errorCode : 0x%x]
+41781:%s::%s unexpected error. _hapticsSessionStartEndFunction is NULL
+41782:%s::%s encountered error with _hapticsSessionStartEndFunction->callFunction(%u) [errorCode : 0x%x]
+42096:AudioDeviceCommandFunction
+42097:site.AudioDeviceCommandFunction
+42100:/Library/Caches/com.apple.xbs/<UUID_REDACTED>/TemporaryDirectory.RNiev7/Sources/AppleAudioKextLibs/src/kext/AppleEmbedAudioLibs/AppleAudioDeviceCommandFunction/AudioDeviceCommandFunction.cpp
+42210:/Library/Caches/com.apple.xbs/<UUID_REDACTED>/TemporaryDirectory.RNiev7/Sources/AppleAudioKextLibs/src/kext/AppleEmbedAudioLibs/AppleAudioDeviceCommandFunction/AudioDeviceCommandFunctionUtility.cpp
+42217:AudioDeviceCommandFunction::Utility
+43443:_dartReleaseSIDFunction != nullptr
+44617:function-dfu
+44673:%06ld.%06d %s::%s: config.fResetDeassertToDFUDeassertMilliseconds = %d
+44685:AppleFillmoreUserClient: issuing enter DFU
+48763:unwireThreadFunction
+49441:AppleANEPerfCounterReadFunction
+49442:site.AppleANEPerfCounterReadFunction
+51026:reportBuffer->getLength() >= sizeof(ConfiguredFunctionCallRequest)
+51898:hpmDisableAppleUVDMSOP
+51900:hpmDisableAppleUVDMSOPp
+51909:SOP UVDM Update Count
+51975:%s::%s(0x%x@0x%x): AppleTCController::setCurrentModeFlags(@0x%x) - Assuming forced DFU, fRestore = 0x%x
+52226:IOPortTransportProtocolAppleUVDM
+52227:%s::%s(0x%x@0x%x): AppleHPM terminating AUVDM
+52228:handleAppleUVDMEnumUpdated
+52311:AppleHPMARM::startSMCDelayUVDM -- SMC key write failed 0x%x
+52381:%s::%s(0x%x@0x%x): AppleHPMInterface::setCurrentModeFlags(@0x%x) - Assuming forced DFU, fRestore = 0x%x
+52651:hpm-exit-dfu
+52652:ADFU
+52654:AppleHPMARMSPMI::sendHPMReset(@0x%x) - Workaround successful, out of ADFU
+52779:%lldus ** AppleUSBCController<%p> - mode = '%c%c%c%c' (looking for 'DFUf' to enable overrides)
+52780:** AppleUSBCController<%p> - mode = '%c%c%c%c' (looking for 'DFUf' to enable overrides)
+52785:%lldus AppleUSBCController<%p> - DFU work-arounds are appropriate.  Requesting conenction be latched as connected

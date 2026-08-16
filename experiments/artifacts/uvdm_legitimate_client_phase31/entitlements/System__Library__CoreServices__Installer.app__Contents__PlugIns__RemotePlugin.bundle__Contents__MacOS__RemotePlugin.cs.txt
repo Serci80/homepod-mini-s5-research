@@ -1,0 +1,21 @@
+Executable=/System/Library/CoreServices/Installer.app/Contents/PlugIns/RemotePlugin.bundle/Contents/MacOS/RemotePlugin
+Identifier=com.apple.Installer.RemotePlugin
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=793 flags=0x2000(library-validation) hashes=18+3 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=3035de027542eea3d5a2360f7a095742573f28e6
+CandidateCDHashFull sha256=3035de027542eea3d5a2360f7a095742573f28e6c652f9b4a1e972681c9c5160
+Hash choices=sha256
+CMSDigest=3035de027542eea3d5a2360f7a095742573f28e6c652f9b4a1e972681c9c5160
+CMSDigestType=2
+CDHash=3035de027542eea3d5a2360f7a095742573f28e6
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:32:13 AM
+Info.plist entries=23
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=80

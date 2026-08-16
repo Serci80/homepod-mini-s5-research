@@ -1,0 +1,200 @@
+    (iokit-user-client-class "BootPolicyUserClient"))
+ /usr/local/bin/restored_external
+ APFS (Case-sensitive, Encrypted)
+ APFS (Case-sensitive, Encrypted)_
+ com.apple.iokit.IOThunderboltLib
+!/System/Library/PrelinkedKernels/
+!com.apple.AppleDeviceQueryService
+!com.apple.AppleDeviceQuerySupport_
+!com.apple.AsyncAlgorithmsInternal_
+!com.apple.LocalAuthenticationCoreT26.5W17E6107P
+"/System/Library/CoreServices/BootX
+"com.apple.DriverKitExtensionServer_
+"com.apple.compilers.llvm.clang.1_0
+"com.apple.compilers.llvm.clang.1_0PS6.0Q1\PCIDriverKitW17E6107_
+"com.apple.compilers.llvm.clang.1_0PS6.0Q1_
+"com.apple.compilers.llvm.clang.1_0PS6.0W17E6107_
+"com.apple.compilers.llvm.clang.1_0PYappletvosT26.5V23L465_
+"com.apple.compilers.llvm.clang.1_0T26.5^com.apple.APFS
+"com.apple.compilers.llvm.clang.1_0T26.5_
+#com.apple.SoftwareUpdateCoreSupportT26.5W17E6107P
+$7C3457EF-0000-11AA-AA11-00306543ECACZmount_apfsYfsck_apfsP
+$APFS (distingue maiuscole/minuscole)
+$CoreDiagnostics.framework
+$com.apple.KernelManagementPingServer
+$com.apple.PurpleReverseProxy.ramdiskXAdaptive
+$com.apple.security.CryptoKit-PrivateT26.5W17E6107P
+$com.apple.security.SwiftASN1InternalT26.5W17E6107P
+%APFS (aakkoskoon erotteleva, salattu)_
+%s: _AMRAuthInstallBundleModifyFirmwareEntriex^
+&APFS (Sensitivitas Huruf, Terenkripsi)_
+&APFS (sensibil la majuscule/minuscule)
+&fsck.strings
+'APFS (hoofdlettergevoelig, versleuteld)_
+'com.apple.AppleConvergedFirmwareUpdaterT26.5W17E6107P
+'com.apple.MFAAuthentication.MFAANetwork
+'com.apple.security.CryptoKit-C-BridgingT26.5W17E6107P
+(/System/Library/CoreServices/.disk_label
+(/System/Library/CoreServices/ReportCrashUagent
+(allow iokit-open
+(com.apple.CoreAuthentication.SharedUtils
+(import "com.apple.corefoundation.sb")
+)APFS (Peka Huruf Besar/Kecil, Disulitkan)_
+*!DIAGNOSTIC_PATTERN_MATCHING_CRASH
+*!DIAGNOSTIC_PATTERN_MATCHING_PANIC
+*com.apple.coreos.astris.arm-adi-swdflasher
+*com.apple.coreos.astris.arm-nrf-swdflasher
+*com.apple.coreos.astris.arm-nxp-swdflasher
++com.apple.driverkitd.DriverApprovalsChanged
+,com.apple.coreos.astris.arm-stm32-swdflasher
+-/System/Library/Caches/com.apple.kext.caches/
+../../System/Library/Frameworks/Foundation.framework/Foundation
+../../System/Library/Frameworks/Network.framework/Network
+../System/Library/Filesystems/apfs.fs/fsck_apfs
+../System/Library/Filesystems/apfs.fs/hfs_convert
+../System/Library/Filesystems/apfs.fs/mount_apfs
+../System/Library/Filesystems/apfs.fs/newfs_apfs
+../System/Library/Filesystems/tmpfs.fs//mount_tmpfs
+./System/Library/CoreServices/BridgeVersion.bin
+.com.apple.LaunchServices.applicationRegistered
+/APFS (sensibil la majuscule/minuscule, criptat)_
+/System/Library/CFMSupport/
+/System/Library/Filesystems/hfs.fs//fsck_hfs
+/System/Library/Filesystems/hfs.fs//mount_hfs
+/System/Library/Filesystems/hfs.fs//newfs_hfs
+/System/Library/Frameworks/CoreTelephony.framework/CoreTelephony
+/System/Library/dyld/
+/usr/bin/afscexpand
+/usr/libexec/PurpleReverseProxyY--ramdisk
+/usr/libexec/driverkitd
+/usr/local/L4/bin/L4.
+/usr/sbin/syslogd
+/usr/standalone/
+0/System/Library/CoreServices/ServerVersion.plist
+0/System/Library/CoreServices/SystemVersion.plist
+0com.apple.LaunchServices.applicationUnregistered
+1com.apple.coreos.astris.arm-stm32l15xc-swdflasher
+2/System/Library/CoreServices/PlatformSupport.plist
+2/System/Library/CoreServices/SystemVersion.bundle/
+3APFS (distingue maiuscole/minuscole, crittografato)_
+3com.apple.UserManagementLayout.UserManagementLayout
+3com.apple.coreos.astris.arm-cypress-ccg2-swdflasher
+;;   /System/Library/PrivateFrameworks/SoftwareUpdateCoreSupport.framework/Versions/A/Resources/framework.sb
+;; BootPolicy (SUCoreDevice) access to iBoot System Container
+<=>cTAPFS_
+<key>ApfsDocID</key>
+<key>ImprecisePowerData</key>
+<key>NANDLongetivity</key>
+<key>SEPBasedICSCHealingEnabled</key>
+<key>UsePolicyGraphVerifier</key>
+<key>com.apple.diskimagesiod.cachedelete</key>
+<key>com.apple.diskimagesiod.ram.xpc</key>
+<key>com.apple.diskimagesiod.xpc</key>
+<string>/usr/libexec/diskimagesiod</string>
+<string>com.apple.diskimagesiod.ram</string>
+<string>com.apple.diskimagesiod</string>
+=/Library/Preferences/SystemConfiguration/com.apple.Boot.plist
+=apfs_vol_converter
+APFS (Case-sensitive)
+APFS (Case-sensitive)_
+APFS (Case-sensitive, kryptert)_
+APFS (Criptografado)
+APFS (Disulitkan)
+APFS (Encrypted)
+APFS (Kriptirano)
+APFS (Peka Huruf Besar/Kecil)
+APFS (Sensitivitas Huruf)
+APFS (Terenkripsi)
+APFS (aakkoskoon erotteleva)
+APFS (crittografato)
+APFS (encriptado)
+APFS (encriptat)
+APFS (hoofdlettergevoelig)
+APFS (krypterad)
+APFS (krypteret)
+APFS (kryptert)
+APFS (versleuteld)
+APFS (zaszyfrowany)
+APFS.framework
+AppleConvergedFirmwareUpdater
+AppleConvergedFirmwareUpdater.framework
+AppleConvergedFirmwareUpdaterT2630_
+AppleFirmwareUpdate
+AppleFirmwareUpdate.framework
+AppleHPMLibFactory[AppleHPMLib_
+BbFactoryActivationManifestKeyHash
+Bcom.apple.usernotifications.delegate.com.apple.DiagnosticsReporter
+Case-sensitive APFS
+Case-sensitive APFSTAPFS
+CoreDiagnostics
+CoreDiagnostics.framework
+CoreDiagnosticsT2630_
+D/System/Library/Frameworks/QuickTime.framework/Versions/A/Resources/
+DTPlatformBuildTAPFST2630_
+DTPlatformBuildTapfsT2630_
+Dfsck_apfs
+FSEncryptionNameVFSName^APFS (Criptat)
+FSEncryptionNameVFSName^APFS (cifrado)
+FSEncryptionNameVFSName^APFS (salattu)
+FSPersonalitiesTapfs
+FSfileObjectsAreCasePreservingR-yR-n_
+FSvolumeNameIsCasePreserving_
+IOHIDLibFactory_
+IOKit HID User Client Plugin_
+IOKit.framework
+IOThunderboltLibFactory
+IOThunderboltLibFactory_
+IOUSBDeviceLibFactory^IOUSBDeviceLibT2630_
+IOUSBLibFactory_
+LaunchDaemons
+MAppleConvergedFirmwareUpdater
+MallocNanoMadvisePolicy
+Msepy_
+NANDTaskScheduler.plist
+NAppleConvergedFirmwareUpdater.framework
+PX<apfs_condenser
+PersonaForDataSeparatedApps
+PurpleReverseProxy
+Rapfs_migrator
+RoseControllerLibFactory_
+TAPFS_
+YO-sEp
+Yapfs.util
+ZNandprog
+Znewfs_apfs_
+\/mach_kernel
+]/System/Library/Templates/Device/Library/Preferences/SystemConfiguration/com.apple.Boot.plist
+]GesEP
+_AMAuthInstallFusingProgramCopyResponseParameters
+_UarpRestoreLayer3FirmwareStageProgress
+_UarpRestoreLayer3FirmwareStageStatus
+_objc_msgSend$addDataSeparatedAppsWithBundleIDs:toPersona:withCompletion:
+_strsep
+aSRP7M
+apfs.fs
+apfs.util
+apfs_boot_util
+apfs_checkdigest
+apfs_checkseal
+apfs_computedigest
+apfs_condenser
+apfs_hfs_convert
+apfs_invert
+apfs_kext (2142.41.2.100.2)
+apfs_migrator
+apfs_sealvolume
+apfs_stats
+apfs_vol_converter
+com.apple.AlgorithmsInternalT26.5W17E6107P
+com.apple.AppleFSCompression
+com.apple.AppleKeyStore
+com.apple.AtomicsInternalT26.5W17E6107P
+com.apple.BinaryParsingInternalT26.5W17E6107P
+com.apple.CFNetworkS6.0TFMWKS1.0
+com.apple.CollectionsInternalT26.5W17E6107P
+com.apple.CoreAccessories
+com.apple.CoreCaptureDriverKit_
+com.apple.CoreDiagnosticsT26.5W17E6107P
+com.apple.CoreServicesInternal
+com.apple.DiskImages2
+com.apple.DiskImagesFramework

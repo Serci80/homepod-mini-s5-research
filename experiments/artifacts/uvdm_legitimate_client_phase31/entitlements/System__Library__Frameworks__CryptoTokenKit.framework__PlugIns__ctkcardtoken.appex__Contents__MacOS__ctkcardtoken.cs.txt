@@ -1,0 +1,21 @@
+Executable=/System/Library/Frameworks/CryptoTokenKit.framework/PlugIns/ctkcardtoken.appex/Contents/MacOS/ctkcardtoken
+Identifier=com.apple.CryptoTokenKit.ctkcard.ctkcardtoken
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=1254 flags=0x0(none) hashes=28+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=2fc3a546f27a0e7fa2610b8a129f59c158222b33
+CandidateCDHashFull sha256=2fc3a546f27a0e7fa2610b8a129f59c158222b333381f94f05b14b37757d3d5d
+Hash choices=sha256
+CMSDigest=2fc3a546f27a0e7fa2610b8a129f59c158222b333381f94f05b14b37757d3d5d
+CMSDigestType=2
+CDHash=2fc3a546f27a0e7fa2610b8a129f59c158222b33
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:18:42 AM
+Info.plist entries=21
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=96

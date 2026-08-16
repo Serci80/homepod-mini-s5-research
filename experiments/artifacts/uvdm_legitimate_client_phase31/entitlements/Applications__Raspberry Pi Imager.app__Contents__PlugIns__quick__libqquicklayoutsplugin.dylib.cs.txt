@@ -1,0 +1,21 @@
+Executable=/Applications/Raspberry Pi Imager.app/Contents/PlugIns/quick/libqquicklayoutsplugin.dylib
+Identifier=libqquicklayoutsplugin
+Format=Mach-O universal (x86_64 arm64)
+CodeDirectory v=20500 size=738 flags=0x10000(runtime) hashes=17+2 location=embedded
+Hash type=sha256 size=32
+CandidateCDHash sha256=eff0ef577554cbf2fb6fa746d08c40a09a5be32d
+CandidateCDHashFull sha256=eff0ef577554cbf2fb6fa746d08c40a09a5be32d15adf61e7a04898cda203f35
+Hash choices=sha256
+CMSDigest=eff0ef577554cbf2fb6fa746d08c40a09a5be32d15adf61e7a04898cda203f35
+CMSDigestType=2
+CDHash=eff0ef577554cbf2fb6fa746d08c40a09a5be32d
+Signature size=8999
+Authority=Developer ID Application: Raspberry Pi Trading Ltd (8RDZTRXE62)
+Authority=Developer ID Certification Authority
+Authority=Apple Root CA
+Timestamp=21 Jul 2025 at 12:02:53 PM
+Info.plist=not bound
+TeamIdentifier=8RDZTRXE62
+Runtime Version=14.4.0
+Sealed Resources=none
+Internal requirements count=1 size=184

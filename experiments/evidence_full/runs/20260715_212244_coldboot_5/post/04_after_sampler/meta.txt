@@ -1,0 +1,3 @@
+utc=2026-07-15T19:30:30Z
+label=04_after_sampler
+udid=<YOUR_UDID>

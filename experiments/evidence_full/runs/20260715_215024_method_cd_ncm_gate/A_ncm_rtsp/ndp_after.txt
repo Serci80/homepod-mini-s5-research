@@ -1,0 +1,4 @@
+<PRIVATE_IPV6>n12          <MAC_REDACTED>   en12 permanent R      
+<PRIVATE_IPV6>n12          <MAC_REDACTED>   en12 31s       R      
+<PRIVATE_IPV6>n13          <MAC_REDACTED>   en13 permanent R      
+<PRIVATE_IPV6>n13          <MAC_REDACTED>   en13 23h45m37s S      

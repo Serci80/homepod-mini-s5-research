@@ -1,0 +1,50 @@
+APSWirelessCoexManager [%{ptr}] %sSet critical airplay enabled: %d, duration: %d ms, criticality: %d%%
+screenLatencyCarPlayUSBMs
+InterfaceName
+IsEnabled
+APSNetworkClockAddOrUpdatePeerWithAddressAndInterfaceNameStrings
+clock_copyUsableInterface
+APSEndpointStreamAudioHoseProtocolProperty_EchoCancellationIsEnabled
+enabled
+APSSettingsSetUseXPCHelper
+APSSettingsIsFeatureEnabledInDomain
+APSSettingsSetCString
+APSSettingsSetInt64
+APSSettingsSetNumber
+APSNetworkAddressCopyInterfaceName
+APSNetworkAddressSetInterfaceName
+Boolean protectionBitsFromPrefsIfPresent(uint64_t *)_block_invoke
+Using display protection bits from prefs: 0x%llx
+APSConnectionInterfaceManager
+APSConnectionInterfaceManagerCreate
+com.apple.airplay.connectionInterfaceManager
+connectionInterfaceManager_selectInterfaceInternal
+Invalid interface
+OSStatus connectionInterfaceManager_selectInterfaceInternal(void *)
+Requested interface %d with no previous selection
+Requested interface %d while %d was already selected
+Requested the already selected interface %d
+void connectionInterfaceManager_releaseInterfaceSelection(void *)
+Releasing interface selection for token %d
+No selection token left. Releasing interface reservation
+Glitch_CoreCapturesEnabled
+Boolean APSIsOpenNANSenderEnabled(void)_block_invoke
+APSIsDirectLinkInterface
+AppleUSBNCMData
+Boolean APSIsDirectLinkInterface(CFStringRef)
+Found USB DirectLink on the network interface %@ 
+Found Thunderbolt DirectLink on the network interface %@ 
+APSIsEthernetInterface
+Boolean APSIsDemoModeEnabled(void)_block_invoke
+Demo mode enabled
+APSCopyNetworkInterfaceType
+Could not convert address %@ - local IP not IPv6 link local (%s); no local interface name available
+Converted address %@ -> %@, setting scopeID: %d%?{end} from interfaceName %@
+com.apple.airplay.prefsChanged
+[%{ptr}] devicePSGInfo cleared from prefs for device %@
+[%{ptr}] Setting devicePSGInfo prefs failed with error: %#m
+[%{ptr}] devicePSGInfo prefs updated for device.
+APSAudioProtocolDriverHoseProperty_EchoCancellationIsEnabled
+rateController:isECNEnabled:isECNCapable:
+setAllPortRemoteSyncMessageIntervals:
+setCriticalAirPlayEnabled:estimatedDuration:criticalityPercentage:

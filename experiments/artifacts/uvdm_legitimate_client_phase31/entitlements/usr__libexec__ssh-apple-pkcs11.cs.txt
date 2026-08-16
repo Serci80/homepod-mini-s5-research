@@ -1,0 +1,22 @@
+Executable=/usr/libexec/ssh-apple-pkcs11
+Identifier=com.apple.ssh-apple-pkcs11
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20500 size=6171 flags=0x10000(runtime) hashes=182+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=0e5438d82855f1bd262188f12c50ecb531b68547
+CandidateCDHashFull sha256=0e5438d82855f1bd262188f12c50ecb531b68547e747608f98deb6dd37810f60
+Hash choices=sha256
+CMSDigest=0e5438d82855f1bd262188f12c50ecb531b68547e747608f98deb6dd37810f60
+CMSDigestType=2
+CDHash=0e5438d82855f1bd262188f12c50ecb531b68547
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:08:43 AM
+Info.plist entries=17
+TeamIdentifier=not set
+Runtime Version=26.2.0
+Sealed Resources=none
+Internal requirements count=1 size=76

@@ -1,0 +1,28 @@
+                                                                                
+ Usage: pymobiledevice3 mounter [OPTIONS] COMMAND [ARGS]...                     
+                                                                                
+ Mount/Umount DeveloperDiskImage or query related info                          
+                                                                                
+╭─ Options ────────────────────────────────────────────────────────────────────╮
+│ --install-completion            Install completion for the current shell.    │
+│ --show-completion               Show completion for the current shell, to    │
+│                                 copy it or customize the installation.       │
+│ --help                -h        Show this message and exit.                  │
+╰──────────────────────────────────────────────────────────────────────────────╯
+╭─ Commands ───────────────────────────────────────────────────────────────────╮
+│ list                               list all mounted images                   │
+│ lookup                             lookup mounter image type                 │
+│ umount-developer                   unmount Developer image                   │
+│ umount-personalized                unmount Personalized image                │
+│ mount-developer                    mount developer image                     │
+│ mount-personalized                 mount personalized image                  │
+│ auto-mount                         auto-detect correct DeveloperDiskImage    │
+│                                    and mount it                              │
+│ query-developer-mode-status        Query developer mode status               │
+│ query-nonce                        Query nonce                               │
+│ query-personalization-identifiers  Query personalization identifiers         │
+│ query-personalization-manifest     Query personalization manifest            │
+│ roll-personalization-nonce                                                   │
+│ roll-cryptex-nonce                 Roll cryptex nonce (will reboot)          │
+╰──────────────────────────────────────────────────────────────────────────────╯
+

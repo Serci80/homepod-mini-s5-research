@@ -1,0 +1,2 @@
+=== IPSW entitlement rg ===
+/Users/<USER>/Desktop/HomePod_Recovery_Research/evidence/runs/20260716_182847_H_IPSW1_full/ipsw_tool/23L471__AudioAccessory5,1/kernelcache.release.AudioAccessory5,1

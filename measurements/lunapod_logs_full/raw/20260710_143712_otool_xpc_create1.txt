@@ -1,0 +1,121 @@
+0000000100001bc4	b	0x100001b98
+0000000100001bc8	cmn	w0, #0x1
+0000000100001bcc	b.eq	0x100001c04
+0000000100001bd0	cmp	w0, #0x64
+0000000100001bd4	b.ne	0x100002478
+0000000100001bd8	ldr	x1, [x26]
+0000000100001bdc	mov	w0, #0x0
+0000000100001be0	mov	x2, x24
+0000000100001be4	bl	0x100005244
+0000000100001be8	mov	x29, x29
+0000000100001bec	bl	0x10001d1ac ; symbol stub for: _objc_retainAutoreleasedReturnValue
+0000000100001bf0	mov	x25, x0
+0000000100001bf4	mov	x0, x21
+0000000100001bf8	bl	0x10001d17c ; symbol stub for: _objc_release
+0000000100001bfc	mov	x21, x25
+0000000100001c00	b	0x100001b98
+0000000100001c04	adrp	x0, 29 ; 0x10001e000
+0000000100001c08	add	x0, x0, #0xc09 ; literal pool for: "echo"
+0000000100001c0c	mov	x1, #0x0
+0000000100001c10	bl	0x10001ce1c ; symbol stub for: _dispatch_queue_create
+0000000100001c14	str	x0, [sp, #0x20]
+0000000100001c18	cbnz	x21, 0x100001c7c
+0000000100001c1c	mov	w0, #0x3
+0000000100001c20	bl	0x10001d4ec ; symbol stub for: _remote_device_copy_unique_of_type
+0000000100001c24	cbnz	x0, 0x100001c78
+0000000100001c28	adrp	x19, 35 ; 0x100024000
+0000000100001c2c	ldr	x19, [x19, #0xd20] ; literal pool symbol address: ___stderrp
+0000000100001c30	ldr	x3, [x19]
+0000000100001c34	adrp	x0, 30 ; 0x10001f000
+0000000100001c38	add	x0, x0, #0x840 ; literal pool for: "No coproc device found, falling back to external.\n"
+0000000100001c3c	mov	w1, #0x32
+0000000100001c40	mov	w2, #0x1
+0000000100001c44	bl	0x10001cf3c ; symbol stub for: _fwrite
+0000000100001c48	mov	w0, #0x5
+0000000100001c4c	bl	0x10001d4ec ; symbol stub for: _remote_device_copy_unique_of_type
+0000000100001c50	cbnz	x0, 0x100001c78
+0000000100001c54	ldr	x3, [x19]
+0000000100001c58	adrp	x0, 30 ; 0x10001f000
+0000000100001c5c	add	x0, x0, #0x873 ; literal pool for: "No external device found, falling back to loopback.\n"
+0000000100001c60	mov	w1, #0x34
+0000000100001c64	mov	w2, #0x1
+0000000100001c68	bl	0x10001cf3c ; symbol stub for: _fwrite
+0000000100001c6c	mov	w0, #0x1
+0000000100001c70	bl	0x10001d4ec ; symbol stub for: _remote_device_copy_unique_of_type
+0000000100001c74	cbz	x0, 0x100002860
+0000000100001c78	mov	x21, x0
+0000000100001c7c	mov	x0, x21
+0000000100001c80	bl	0x10001d57c ; symbol stub for: _remote_device_get_state
+0000000100001c84	cmp	w0, #0x2
+0000000100001c88	b.ne	0x1000027fc
+0000000100001c8c	adrp	x22, 30 ; 0x10001f000
+0000000100001c90	add	x22, x22, #0x818 ; literal pool for: "com.apple.internal.xpc.remote.echo"
+0000000100001c94	mov	x0, x21
+0000000100001c98	mov	x1, x22
+0000000100001c9c	bl	0x1000059b0
+0000000100001ca0	mov	x29, x29
+0000000100001ca4	bl	0x10001d1ac ; symbol stub for: _objc_retainAutoreleasedReturnValue
+0000000100001ca8	str	x0, [sp, #0x28]
+0000000100001cac	ldr	x0, [sp, #0x28]
+0000000100001cb0	cbz	x0, 0x100002818
+0000000100001cb4	ldr	x1, [sp, #0x20]
+0000000100001cb8	mov	x2, #0x0
+0000000100001cbc	bl	0x10001dbdc ; symbol stub for: _xpc_remote_connection_create_with_remote_service
+0000000100001cc0	mov	x22, x0
+0000000100001cc4	adrp	x1, 36 ; 0x100025000
+0000000100001cc8	add	x1, x1, #0x390
+0000000100001ccc	bl	0x10001dc1c ; symbol stub for: _xpc_remote_connection_set_event_handler
+0000000100001cd0	cbz	x23, 0x100001ce0
+0000000100001cd4	mov	x0, x22
+0000000100001cd8	mov	x1, x23
+0000000100001cdc	bl	0x10001dc2c ; symbol stub for: _xpc_remote_connection_set_local_service_version
+0000000100001ce0	mov	x0, x22
+0000000100001ce4	bl	0x10001dbbc ; symbol stub for: _xpc_remote_connection_activate
+0000000100001ce8	mov	x0, x22
+0000000100001cec	bl	0x10001dbec ; symbol stub for: _xpc_remote_connection_get_remote_service_version
+0000000100001cf0	cbz	x0, 0x100001d14
+0000000100001cf4	adrp	x8, 35 ; 0x100024000
+0000000100001cf8	ldr	x8, [x8, #0xd20] ; literal pool symbol address: ___stderrp
+0000000100001cfc	ldr	x8, [x8]
+0000000100001d00	str	x0, [sp]
+0000000100001d04	adrp	x1, 30 ; 0x10001f000
+0000000100001d08	add	x1, x1, #0x926 ; literal pool for: "Remote Service Version: %lld\n"
+0000000100001d0c	mov	x0, x8
+0000000100001d10	bl	0x10001cefc ; symbol stub for: _fprintf
+0000000100001d14	stur	xzr, [x29, #-0xd0]
+0000000100001d18	adrp	x28, 35 ; 0x100024000
+0000000100001d1c	ldr	x28, [x28, #0xd28] ; literal pool symbol address: ___stdinp
+0000000100001d20	ldr	x0, [x28]
+0000000100001d24	sub	x1, x29, #0xd0
+0000000100001d28	bl	0x10001cedc ; symbol stub for: _fgetln
+0000000100001d2c	mov	x2, x0
+0000000100001d30	cbz	x0, 0x100001e18
+0000000100001d34	ldur	x3, [x29, #-0xd0]
+0000000100001d38	cmp	x3, #0x2
+0000000100001d3c	b.lo	0x100001e18
+0000000100001d40	adrp	x19, 35 ; 0x100024000
+0000000100001d44	adrp	x20, 35 ; 0x100024000
+0000000100001d48	adrp	x24, 35 ; 0x100024000
+0000000100001d4c	ldr	x24, [x24, #0xd20] ; literal pool symbol address: ___stderrp
+0000000100001d50	adrp	x23, 30 ; 0x10001f000
+0000000100001d54	add	x23, x23, #0x944 ; literal pool for: "Rejecting invalid input message\n"
+0000000100001d58	ldr	x0, [x19, #0xd90]
+0000000100001d5c	mov	w4, #0x0
+0000000100001d60	bl	0x10001dd60
+0000000100001d64	mov	x29, x29
+0000000100001d68	bl	0x10001d1ac ; symbol stub for: _objc_retainAutoreleasedReturnValue
+0000000100001d6c	mov	x25, x0
+0000000100001d70	ldr	x0, [x20, #0xce8]
+0000000100001d74	mov	x2, x25
+0000000100001d78	mov	w3, #0x4
+0000000100001d7c	mov	x4, #0x0
+0000000100001d80	bl	0x10001dc60
+0000000100001d84	mov	x29, x29
+0000000100001d88	bl	0x10001d1ac ; symbol stub for: _objc_retainAutoreleasedReturnValue
+0000000100001d8c	mov	x26, x0
+0000000100001d90	cbz	x0, 0x100001dd4
+0000000100001d94	mov	x0, x26
+0000000100001d98	bl	0x10001cc5c ; symbol stub for: __CFXPCCreateXPCObjectFromCFObject
+0000000100001d9c	mov	x27, x0
+0000000100001da0	cbnz	x0, 0x100001dbc
+0000000100001da4	ldr	x3, [x24]

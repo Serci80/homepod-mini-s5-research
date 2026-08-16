@@ -1,0 +1,14 @@
+ /usr/local/bin/restored_external
+AppleHPMLibFactory[AppleHPMLib_
+BbFactoryActivationManifestKeyHash
+IOHIDLibFactory_
+IOThunderboltLibFactory
+IOThunderboltLibFactory_
+IOUSBDeviceLibFactory^IOUSBDeviceLibT2630_
+IOUSBLibFactory_
+RoseControllerLibFactory_
+com.apple.restored_external.plist
+com.apple.restored_external[Interactive
+ramrod
+restored_external
+seputil

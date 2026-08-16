@@ -1,0 +1,9 @@
+# Service probe: now_after_run @ 2026-07-15T20:28:05Z
+USB pid=none sink=na
+NCM ifaces=0 ioreg=0
+CoreDevice=none
+AirPlay Browse=0 Resolve=0 flags=
+RAOP Browse=0 Resolve=0 sf=
+Companion Resolve=0 port=na
+HAP Resolve=0 port=na
+RTSP :7000 ok=0

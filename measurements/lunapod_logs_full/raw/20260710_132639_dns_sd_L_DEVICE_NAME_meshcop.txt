@@ -1,0 +1,9 @@
+Lookup <DEVICE_NAME>._meshcop._udp.local.
+DATE: ---Fri 10 Jul 2026---
+13:31:35.307  ...STARTING...
+13:31:35.308  <DEVICE_NAME>._meshcop._udp.local. can be reached at <DEVICE_NAME>.local.:49153 (interface 11) Flags: 1
+ rv=1 vn=Apple mn=BorderRouter nn=MyHome10 xp=\&\?\~�\\\\\\x0DGS tv=1.3.0 xa=ֿIRm��\] dd=ֿIRm��\] vp=1 sb=\\\x00\\\x00\\x0F� at=\\\x00\\\x00\\\x00\\\x00\\\x00\\\x00\\\x00\\\x00 pt=\\x1DH�A sq=3 bb=� dn=DefaultDomain
+13:31:35.308  <DEVICE_NAME>._meshcop._udp.local. can be reached at <DEVICE_NAME>.local.:49153 (interface 11) Flags: 1
+ rv=1 vn=Apple mn=BorderRouter nn=MyHome10 xp=\&\?\~�\\\\\\x0DGS tv=1.3.0 xa=ֿIRm��\] dd=ֿIRm��\] vp=1 sb=\\\x00\\\x00\\x0F� at=\\\x00\\\x00\\\x00\\\x00\\\x00\\\x00\\\x00\\\x00 pt=\\x1DH�A sq=3 bb=� dn=DefaultDomain
+13:31:35.308  <DEVICE_NAME>._meshcop._udp.local. can be reached at <DEVICE_NAME>.local.:49153 (interface 11)
+ rv=1 vn=Apple mn=BorderRouter nn=MyHome10 xp=\&\?\~�\\\\\\x0DGS tv=1.3.0 xa=ֿIRm��\] dd=ֿIRm��\] vp=1 sb=\\\x00\\\x00\\x0F� at=\\\x00\\\x00\\\x00\\\x00\\\x00\\\x00\\\x00\\\x00 pt=\\x1DH�A sq=3 bb=� dn=DefaultDomain

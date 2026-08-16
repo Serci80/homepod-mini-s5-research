@@ -1,0 +1,2 @@
+usage: remotectl browse [-d (type|name|uuid)] [-t timeout]
+usage: remotectl netcat (type|name|uuid|trait) service

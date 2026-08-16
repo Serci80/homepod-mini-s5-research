@@ -1,0 +1,90 @@
+Host CoreDevice version: 477.39
+The DDI used for the iOS platform:
+• hostDDI: file:///Library/Developer/DeveloperDiskImages/iOS_DDI/
+▿ ddiMetadata:
+    • buildUpdate: 17B100
+    • contentIsCompatible: true
+    • coreDeviceVersionChecksIncludeDevelopmentRevision: true
+    • developmentRevision: 0
+    • enforcingCoreDeviceVersionChecks: true
+    • platform: iOS
+    ▿ projectMetadata:
+        • Citrine-1400
+        • CoreDevice-477.39
+        • DTDeveloperDiskImageSupport-14.0.0
+        • DTOCMock-23002
+        • GPUToolsDevice_DDI-311.2
+        • JetsamProperties-2648.0.21
+        • LiveExecutionResultsLogger-20100
+        • Mercury-65
+        • Playgrounds-11
+        • XCTest-24419
+    • isUsable: true
+    • variant: external
+WARNING: No DDI was found for the macOS platform.
+The DDI used for the tvOS platform:
+• hostDDI: file:///Library/Developer/DeveloperDiskImages/tvOS_DDI/
+▿ ddiMetadata:
+    • buildUpdate: 17B100
+    • contentIsCompatible: true
+    • coreDeviceVersionChecksIncludeDevelopmentRevision: true
+    • developmentRevision: 0
+    • enforcingCoreDeviceVersionChecks: true
+    • platform: tvOS
+    ▿ projectMetadata:
+        • Citrine-1400
+        • CoreDevice-477.39
+        • DTDeveloperDiskImageSupport-14.0.0
+        • DTOCMock-23002
+        • GPUToolsDevice_DDI-311.2
+        • JetsamProperties-2648.0.21
+        • LiveExecutionResultsLogger-20100
+        • Mercury-65
+        • Playgrounds-11
+        • XCTest-24419
+    • isUsable: true
+    • variant: external
+The DDI used for the watchOS platform:
+• hostDDI: file:///Library/Developer/DeveloperDiskImages/watchOS_DDI/
+▿ ddiMetadata:
+    • buildUpdate: 17B100
+    • contentIsCompatible: true
+    • coreDeviceVersionChecksIncludeDevelopmentRevision: true
+    • developmentRevision: 0
+    • enforcingCoreDeviceVersionChecks: true
+    • platform: watchOS
+    ▿ projectMetadata:
+        • Citrine-1400
+        • CoreDevice-477.39
+        • DTDeveloperDiskImageSupport-14.0.0
+        • DTOCMock-23002
+        • GPUToolsDevice_DDI-311.2
+        • JetsamProperties-2648.0.21
+        • LiveExecutionResultsLogger-20100
+        • Mercury-65
+        • Playgrounds-11
+        • XCTest-24419
+    • isUsable: true
+    • variant: external
+The DDI used for the visionOS platform:
+• hostDDI: file:///Library/Developer/DeveloperDiskImages/xrOS_DDI/
+▿ ddiMetadata:
+    • buildUpdate: 17B100
+    • contentIsCompatible: true
+    • coreDeviceVersionChecksIncludeDevelopmentRevision: true
+    • developmentRevision: 0
+    • enforcingCoreDeviceVersionChecks: true
+    • platform: xrOS
+    ▿ projectMetadata:
+        • Citrine-1400
+        • CoreDevice-477.39
+        • DTDeveloperDiskImageSupport-14.0.0
+        • DTOCMock-23002
+        • GPUToolsDevice_DDI-311.2
+        • JetsamProperties-2648.0.21
+        • LiveExecutionResultsLogger-20100
+        • Mercury-65
+        • Playgrounds-11
+        • XCTest-24419
+    • isUsable: true
+    • variant: external

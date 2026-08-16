@@ -1,0 +1,4 @@
+exit=255
+
+ERROR: Unable to connect to device
+

@@ -1,0 +1,89 @@
+
+AppleUVDMAceInterface::createWithSOPTarget(IOPortTransportComponentCCAddress, AppleHPMARM*):
+0xfffffe000a84ded8:  7f 23 03 d5   pacibsp
+0xfffffe000a84dedc:  f6 57 bd a9   stp	x22, x21, [sp, #-0x30]!
+0xfffffe000a84dee0:  f4 4f 01 a9   stp	x20, x19, [sp, #0x10]
+0xfffffe000a84dee4:  fd 7b 02 a9   stp	fp, lr, [sp, #0x20]
+0xfffffe000a84dee8:  fd 83 00 91   add	fp, sp, #0x20
+0xfffffe000a84deec:  f4 03 01 aa   mov	x20, x1
+0xfffffe000a84def0:  f5 03 00 aa   mov	x21, x0
+0xfffffe000a84def4:  00 02 01 f0   adrp	x0, 0xfffffe000c890000
+0xfffffe000a84def8:  00 c0 03 91   add	x0, x0, #0xf0 ; AppleUVDMAceInterface::gMetaClass
+0xfffffe000a84defc:  10 00 40 f9   ldr	x16, [x0]
+0xfffffe000a84df00:  f1 03 00 aa   mov	x17, x0
+0xfffffe000a84df04:  31 b4 f9 f2   movk	x17, #0xcda1, lsl #0x30
+0xfffffe000a84df08:  30 1a c1 da   autda	x16, x17
+0xfffffe000a84df0c:  08 8e 4a f8   ldr	x8, [x16, #0xa8]!
+0xfffffe000a84df10:  e9 03 10 aa   mov	x9, x16
+0xfffffe000a84df14:  f1 03 09 aa   mov	x17, x9
+0xfffffe000a84df18:  31 c0 e2 f2   movk	x17, #0x1601, lsl #0x30
+0xfffffe000a84df1c:  11 09 3f d7   blraa	x8, x17
+0xfffffe000a84df20:  f3 03 00 aa   mov	x19, x0
+0xfffffe000a84df24:  a0 04 00 b4   cbz	x0, loc_fffffe000a84dfb8 ; ⤵ 0x94
+0xfffffe000a84df28:  70 02 40 f9   ldr	x16, [x19]
+0xfffffe000a84df2c:  f1 03 13 aa   mov	x17, x19
+0xfffffe000a84df30:  31 b4 f9 f2   movk	x17, #0xcda1, lsl #0x30
+0xfffffe000a84df34:  30 1a c1 da   autda	x16, x17
+0xfffffe000a84df38:  08 8e 4a f8   ldr	x8, [x16, #0xa8]!
+0xfffffe000a84df3c:  e9 03 10 aa   mov	x9, x16
+0xfffffe000a84df40:  e0 03 13 aa   mov	x0, x19
+0xfffffe000a84df44:  f1 03 09 aa   mov	x17, x9
+0xfffffe000a84df48:  51 4d e9 f2   movk	x17, #0x4a6a, lsl #0x30
+0xfffffe000a84df4c:  11 09 3f d7   blraa	x8, x17
+0xfffffe000a84df50:  e0 01 00 36   tbz	w0, #0, loc_fffffe000a84df8c ; ⤵ 0x3c
+0xfffffe000a84df54:  d4 01 00 b4   cbz	x20, loc_fffffe000a84df8c ; ⤵ 0x38
+0xfffffe000a84df58:  74 0e 00 f9   str	x20, [x19, #0x18]
+0xfffffe000a84df5c:  75 0e 00 b9   str	w21, [x19, #0xc]
+0xfffffe000a84df60:  90 02 40 f9   ldr	x16, [x20]
+0xfffffe000a84df64:  f1 03 14 aa   mov	x17, x20
+0xfffffe000a84df68:  31 b4 f9 f2   movk	x17, #0xcda1, lsl #0x30
+0xfffffe000a84df6c:  30 1a c1 da   autda	x16, x17
+0xfffffe000a84df70:  08 0e 42 f8   ldr	x8, [x16, #0x20]!
+0xfffffe000a84df74:  e9 03 10 aa   mov	x9, x16
+0xfffffe000a84df78:  e0 03 14 aa   mov	x0, x20
+0xfffffe000a84df7c:  f1 03 09 aa   mov	x17, x9
+0xfffffe000a84df80:  51 c9 e5 f2   movk	x17, #0x2e4a, lsl #0x30
+0xfffffe000a84df84:  11 09 3f d7   blraa	x8, x17
+0xfffffe000a84df88:  0c 00 00 14   b	loc_fffffe000a84dfb8 ; ⤵ 0x30
+0xfffffe000a84df8c:  ; loc_fffffe000a84df8c
+0xfffffe000a84df8c:  70 02 40 f9   ldr	x16, [x19]
+0xfffffe000a84df90:  f1 03 13 aa   mov	x17, x19
+0xfffffe000a84df94:  31 b4 f9 f2   movk	x17, #0xcda1, lsl #0x30
+0xfffffe000a84df98:  30 1a c1 da   autda	x16, x17
+0xfffffe000a84df9c:  08 8e 42 f8   ldr	x8, [x16, #0x28]!
+0xfffffe000a84dfa0:  e9 03 10 aa   mov	x9, x16
+0xfffffe000a84dfa4:  e0 03 13 aa   mov	x0, x19
+0xfffffe000a84dfa8:  f1 03 09 aa   mov	x17, x9
+0xfffffe000a84dfac:  f1 50 e7 f2   movk	x17, #0x3a87, lsl #0x30
+0xfffffe000a84dfb0:  11 09 3f d7   blraa	x8, x17
+0xfffffe000a84dfb4:  13 00 80 d2   mov	x19, #0
+0xfffffe000a84dfb8:  ; loc_fffffe000a84dfb8
+0xfffffe000a84dfb8:  e0 03 13 aa   mov	x0, x19
+0xfffffe000a84dfbc:  fd 7b 42 a9   ldp	fp, lr, [sp, #0x20]
+0xfffffe000a84dfc0:  f4 4f 41 a9   ldp	x20, x19, [sp, #0x10]
+0xfffffe000a84dfc4:  f6 57 c3 a8   ldp	x22, x21, [sp], #0x30
+0xfffffe000a84dfc8:  ff 0f 5f d6   retab
+
+AppleUVDMAceInterface::init():
+0xfffffe000a84dfcc:  5f 24 03 d5   bti	c
+0xfffffe000a84dfd0:  e8 ce fe 90   adrp	x8, 0xfffffe0008229000
+0xfffffe000a84dfd4:  08 c1 0d 91   add	x8, x8, #0x370 ; vtable for AppleUVDMPDControllerInterface
+0xfffffe000a84dfd8:  01 e1 02 91   add	x1, x8, #0xb8
+0xfffffe000a84dfdc:  10 5d 40 f9   ldr	x16, [x8, #0xb8]
+0xfffffe000a84dfe0:  f1 03 01 aa   mov	x17, x1
+0xfffffe000a84dfe4:  51 4d e9 f2   movk	x17, #0x4a6a, lsl #0x30
+0xfffffe000a84dfe8:  11 0a 1f d7   braa	x16, x17
+
+AppleUVDMAceInterface::free():
+0xfffffe000a84dfec:  7f 23 03 d5   pacibsp
+0xfffffe000a84dff0:  f4 4f be a9   stp	x20, x19, [sp, #-0x20]!
+0xfffffe000a84dff4:  fd 7b 01 a9   stp	fp, lr, [sp, #0x10]
+0xfffffe000a84dff8:  fd 43 00 91   add	fp, sp, #0x10
+0xfffffe000a84dffc:  f3 03 00 aa   mov	x19, x0
+0xfffffe000a84e000:  00 0c 40 f9   ldr	x0, [x0, #0x18]
+0xfffffe000a84e004:  60 01 00 b4   cbz	x0, loc_fffffe000a84e030 ; ⤵ 0x2c
+0xfffffe000a84e008:  10 00 40 f9   ldr	x16, [x0]
+0xfffffe000a84e00c:  f1 03 00 aa   mov	x17, x0
+0xfffffe000a84e010:  31 b4 f9 f2   movk	x17, #0xcda1, lsl #0x30
+0xfffffe000a84e014:  30 1a c1 da   autda	x16, x17
+

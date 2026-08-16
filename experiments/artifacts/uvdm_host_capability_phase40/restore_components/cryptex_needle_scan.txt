@@ -1,0 +1,17 @@
+=== cryptex string scan ===
+-- os.dmg --
+MISS com.apple.private.AppleUVDMUserClient.access in os.dmg
+MISS AppleUVDMLib in os.dmg
+MISS AppleUVDMEndpoint in os.dmg
+MISS AppleUVDMUserClient in os.dmg
+MISS <UUID_REDACTED> in os.dmg
+HIT AudioAccessory in os.dmg
+HIT IECS in os.dmg
+-- app.dmg --
+MISS com.apple.private.AppleUVDMUserClient.access in app.dmg
+MISS AppleUVDMLib in app.dmg
+MISS AppleUVDMEndpoint in app.dmg
+MISS AppleUVDMUserClient in app.dmg
+MISS <UUID_REDACTED> in app.dmg
+MISS AudioAccessory in app.dmg
+MISS IECS in app.dmg

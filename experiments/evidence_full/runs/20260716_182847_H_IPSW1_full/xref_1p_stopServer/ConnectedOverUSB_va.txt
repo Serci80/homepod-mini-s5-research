@@ -1,0 +1,2 @@
+IsWiredLink cstr 0x1aa5d988e
+direct wired link cstr 0x1aa5da9e8

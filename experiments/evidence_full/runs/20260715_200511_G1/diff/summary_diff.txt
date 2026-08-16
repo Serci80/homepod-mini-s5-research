@@ -1,0 +1,50 @@
+# Automatic file name / presence diff (not semantic causality)
+generated=2026-07-15T18:07:57Z
+
+## before EXTRACTS
+before_usb_pid=0x12B0
+before_sink_ma=500
+before_airplay_homepod=yes
+before_raop_homepod=no_or_unknown
+before_airplay=yes
+before_raop=no_or_unknown
+before_usb_pid=0x12B0
+before_sink=500
+
+## after EXTRACTS
+after_airplay=yes
+after_raop=no_or_unknown
+after_usb_pid=0x12B0
+after_sink=500
+
+## HostAttached / battery (if present)
+### before host
+  "BuildVersion" => "23L471"
+  "FirmwareVersion" => "iBoot-13822.120.5"
+  "HostAttached" => true
+  "ProductType" => "AudioAccessory5,1"
+  "TrustedHostAttached" => true
+### after host
+  "BuildVersion" => "23L471"
+  "FirmwareVersion" => "iBoot-13822.120.5"
+  "HostAttached" => true
+  "ProductType" => "AudioAccessory5,1"
+  "TrustedHostAttached" => true
+### before battery
+{
+  "BatteryCurrentCapacity" => 100
+  "BatteryIsCharging" => false
+  "ExternalChargeCapable" => true
+  "ExternalConnected" => true
+  "GasGaugeCapability" => false
+  "HasBattery" => false
+}
+### after battery
+{
+  "BatteryCurrentCapacity" => 100
+  "BatteryIsCharging" => false
+  "ExternalChargeCapable" => true
+  "ExternalConnected" => true
+  "GasGaugeCapability" => false
+  "HasBattery" => false
+}

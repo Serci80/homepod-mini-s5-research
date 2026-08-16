@@ -1,0 +1,4 @@
+==== confirm lockdown.remote ====
+com.apple.mobile.lockdown.remote.trusted
+com.apple.mobile.lockdown.remote.untrusted
+com.apple.internal.dt.coredevice.untrusted.tunnelservice

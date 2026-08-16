@@ -1,0 +1,39 @@
+=== nm -u imports of transition APIs ===
+--- AMPDevicesAgent ---
+_AMDeviceEnterRecovery
+_AMRecoveryModeDeviceReboot
+_AMRecoveryModeDeviceSetAutoBoot
+_AMRestorePerformDFURestore
+_AMRestorePerformRecoveryModeRestore
+_AMRestorePerformRestoreModeRestore
+_AMDeviceEnterRecovery
+_AMRecoveryModeDeviceReboot
+_AMRecoveryModeDeviceSetAutoBoot
+_AMRestorePerformDFURestore
+_AMRestorePerformRecoveryModeRestore
+_AMRestorePerformRestoreModeRestore
+--- AMPDeviceDiscoveryAgent ---
+--- CoreDevice ---
+_AMRestorableDevicePutIntoDFU
+_AMRestorableDevicePutIntoDFU
+
+=== MobileDevice exports (T) ===
+00102492 T _AMDeviceEnterRecovery
+000680cd T _AMRecoveryModeDeviceReboot
+00067ea6 T _AMRecoveryModeDeviceSetAutoBoot
+00000000001414d5 T _AMDeviceEnterRecovery
+00000000000f46ea T _AMRecoveryModeDeviceReboot
+00000000000f4505 T _AMRecoveryModeDeviceSetAutoBoot
+0000000000171074 T _AMRestorableDevicePutIntoDFU
+0000000000171504 T _AMRestorableDeviceRebootToRecovery
+0000000000145401 T _MDRemoteServiceRebootToRecovery
+0000000000145227 T _MDRemoteServiceRebootToRecoveryWithError
+000000000012354c T _AMDeviceEnterRecovery
+00000000000d7fb4 T _AMRecoveryModeDeviceReboot
+00000000000d7da8 T _AMRecoveryModeDeviceSetAutoBoot
+00000000001524ac T _AMRestorableDevicePutIntoDFU
+0000000000152b00 T _AMRestorableDeviceRebootToRecovery
+0000000000127890 T _MDRemoteServiceRebootToRecovery
+0000000000127660 T _MDRemoteServiceRebootToRecoveryWithError
+
+=== other binaries linking MobileDevice that mention these symbols ===

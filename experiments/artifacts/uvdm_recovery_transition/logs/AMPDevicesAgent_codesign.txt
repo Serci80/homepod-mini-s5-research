@@ -1,0 +1,14 @@
+Executable=/System/Library/PrivateFrameworks/AMPDevices.framework/Versions/A/Support/AMPDevicesAgent
+Identifier=com.apple.AMPDevicesAgent
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=70450 flags=0x0(none) hashes=2191+7 location=embedded
+Platform identifier=26
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=10.11.2025 at 05:45:20
+Info.plist entries=23
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=76

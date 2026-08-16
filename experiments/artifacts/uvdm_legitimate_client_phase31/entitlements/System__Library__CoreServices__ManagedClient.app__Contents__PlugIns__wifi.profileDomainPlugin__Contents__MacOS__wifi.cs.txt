@@ -1,0 +1,21 @@
+Executable=/System/Library/CoreServices/ManagedClient.app/Contents/PlugIns/wifi.profileDomainPlugin/Contents/MacOS/wifi
+Identifier=com.apple.managedclient.profileplugin.wifi
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=1763 flags=0x0(none) hashes=48+3 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=1073090960594ca8efd723c43527d122bf92d23e
+CandidateCDHashFull sha256=1073090960594ca8efd723c43527d122bf92d23e34037e4ce7c0abeaf14bbaf4
+Hash choices=sha256
+CMSDigest=1073090960594ca8efd723c43527d122bf92d23e34037e4ce7c0abeaf14bbaf4
+CMSDigestType=2
+CDHash=1073090960594ca8efd723c43527d122bf92d23e
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 7:53:26 AM
+Info.plist entries=21
+TeamIdentifier=not set
+Sealed Resources version=2 rules=3 files=0
+Internal requirements count=1 size=92

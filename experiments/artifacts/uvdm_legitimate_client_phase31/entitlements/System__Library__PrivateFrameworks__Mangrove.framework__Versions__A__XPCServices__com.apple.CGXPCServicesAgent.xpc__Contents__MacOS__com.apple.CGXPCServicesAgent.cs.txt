@@ -1,0 +1,21 @@
+Executable=/System/Library/PrivateFrameworks/Mangrove.framework/Versions/A/XPCServices/com.apple.CGXPCServicesAgent.xpc/Contents/MacOS/com.apple.CGXPCServicesAgent
+Identifier=com.apple.CGXPCServicesAgent
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=949 flags=0x0(none) hashes=19+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=78321145411bb3876d128b7f92a256cd52c982f2
+CandidateCDHashFull sha256=78321145411bb3876d128b7f92a256cd52c982f2cdc8528764e16cd9a589ece2
+Hash choices=sha256
+CMSDigest=78321145411bb3876d128b7f92a256cd52c982f2cdc8528764e16cd9a589ece2
+CMSDigestType=2
+CDHash=78321145411bb3876d128b7f92a256cd52c982f2
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 4:10:52 AM
+Info.plist entries=22
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=76

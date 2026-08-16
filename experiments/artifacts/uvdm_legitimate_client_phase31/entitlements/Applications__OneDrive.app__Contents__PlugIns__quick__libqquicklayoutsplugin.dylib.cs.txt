@@ -1,0 +1,20 @@
+Executable=/Applications/OneDrive.app/Contents/PlugIns/quick/libqquicklayoutsplugin.dylib
+Identifier=libqquicklayoutsplugin
+Format=Mach-O universal (x86_64 arm64)
+CodeDirectory v=20400 size=2106 flags=0x0(none) hashes=60+2 location=embedded
+Hash type=sha256 size=32
+CandidateCDHash sha256=81c6be9d77ff371b37976e5cdd4cc37b433508ec
+CandidateCDHashFull sha256=81c6be9d77ff371b37976e5cdd4cc37b433508ec01bceb394732f68b921d8a77
+Hash choices=sha256
+CMSDigest=81c6be9d77ff371b37976e5cdd4cc37b433508ec01bceb394732f68b921d8a77
+CMSDigestType=2
+CDHash=81c6be9d77ff371b37976e5cdd4cc37b433508ec
+Signature size=9013
+Authority=Developer ID Application: Microsoft Corporation (UBF8T346G9)
+Authority=Developer ID Certification Authority
+Authority=Apple Root CA
+Timestamp=14 Dec 2024 at 6:09:47 AM
+Info.plist=not bound
+TeamIdentifier=UBF8T346G9
+Sealed Resources=none
+Internal requirements count=1 size=184

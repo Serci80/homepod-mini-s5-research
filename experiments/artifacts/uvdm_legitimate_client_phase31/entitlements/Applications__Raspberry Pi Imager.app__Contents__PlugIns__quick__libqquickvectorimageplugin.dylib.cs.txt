@@ -1,0 +1,21 @@
+Executable=/Applications/Raspberry Pi Imager.app/Contents/PlugIns/quick/libqquickvectorimageplugin.dylib
+Identifier=libqquickvectorimageplugin
+Format=Mach-O universal (x86_64 arm64)
+CodeDirectory v=20500 size=614 flags=0x10000(runtime) hashes=13+2 location=embedded
+Hash type=sha256 size=32
+CandidateCDHash sha256=29469d5ffcfa7aa93ee534a180c3f4aea91a3d7f
+CandidateCDHashFull sha256=29469d5ffcfa7aa93ee534a180c3f4aea91a3d7fc74a830af5972e615f90739d
+Hash choices=sha256
+CMSDigest=29469d5ffcfa7aa93ee534a180c3f4aea91a3d7fc74a830af5972e615f90739d
+CMSDigestType=2
+CDHash=29469d5ffcfa7aa93ee534a180c3f4aea91a3d7f
+Signature size=8998
+Authority=Developer ID Application: Raspberry Pi Trading Ltd (8RDZTRXE62)
+Authority=Developer ID Certification Authority
+Authority=Apple Root CA
+Timestamp=21 Jul 2025 at 12:03:00 PM
+Info.plist=not bound
+TeamIdentifier=8RDZTRXE62
+Runtime Version=14.4.0
+Sealed Resources=none
+Internal requirements count=1 size=188

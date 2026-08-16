@@ -1,0 +1,21 @@
+Executable=/usr/libexec/locationd
+Identifier=com.apple.locationd
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=73612 flags=0x2000(library-validation) hashes=2290+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=28f0699714ea6abc324b6bedce404af012a6538d
+CandidateCDHashFull sha256=28f0699714ea6abc324b6bedce404af012a6538dd661047c158130cac355c510
+Hash choices=sha256
+CMSDigest=28f0699714ea6abc324b6bedce404af012a6538dd661047c158130cac355c510
+CMSDigestType=2
+CDHash=28f0699714ea6abc324b6bedce404af012a6538d
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 10:38:45 AM
+Info.plist entries=22
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=68

@@ -1,0 +1,3 @@
+fffffe000a84cc3c T AppleUVDMEndpoint::free()
+fffffe000a84cc1c T AppleUVDMEndpoint::close(IOService*, unsigned int)
+fffffe000a84fc80 T AppleUVDMAceInterface::execute4cc(unsigned char, unsigned char*, unsigned char*, unsigned char*, unsigned char*, unsigned char*, unsigned short, unsigned short, unsigned long long, unsigned long long, unsigned int)

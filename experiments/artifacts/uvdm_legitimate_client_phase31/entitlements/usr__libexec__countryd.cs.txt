@@ -1,0 +1,21 @@
+Executable=/usr/libexec/countryd
+Identifier=com.apple.countryd
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=1035 flags=0x0(none) hashes=22+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=656dd8d87e04d68eb5c4dab56f8b0a646d509587
+CandidateCDHashFull sha256=656dd8d87e04d68eb5c4dab56f8b0a646d5095873b7a8dda6c2898b2d7bcdc5c
+Hash choices=sha256
+CMSDigest=656dd8d87e04d68eb5c4dab56f8b0a646d5095873b7a8dda6c2898b2d7bcdc5c
+CMSDigestType=2
+CDHash=656dd8d87e04d68eb5c4dab56f8b0a646d509587
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:12:44 AM
+Info.plist entries=17
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=68

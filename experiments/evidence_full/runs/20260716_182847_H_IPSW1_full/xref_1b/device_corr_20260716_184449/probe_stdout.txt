@@ -1,0 +1,10 @@
+# Service probe: H_IPSW1b_device_corr @ 2026-07-16T16:44:49Z
+USB pid=0x12B0 sink=500
+NCM ifaces=2 ioreg=1
+CoreDevice=none
+AirPlay Browse=0 Resolve=0 flags=
+RAOP Browse=0 Resolve=0 sf=
+Companion Resolve=0 port=na
+HAP Resolve=0 port=na
+RTSP :7000 ok=0
+PROBE_OK label=H_IPSW1b_device_corr out=/Users/<USER>/Desktop/HomePod_Recovery_Research/evidence/runs/20260716_182847_H_IPSW1_full/xref_1b/device_corr_20260716_184449/probe

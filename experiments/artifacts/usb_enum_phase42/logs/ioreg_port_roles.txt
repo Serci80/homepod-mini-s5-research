@@ -1,0 +1,166 @@
+=== AppleUSBHost ports / XHCI ===
+  |   "kUSBSleepPortCurrentLimit" = 3000
+  |   "kUSBWakePortCurrentLimit" = 3000
+  |   "kUSBSleepSupported" = Yes
+  +-o usb-drd0-port-hs@00100000  <class AppleUSB20XHCIARMPort, id 0x100000923, registered, matched, active, busy 0 (0 ms), retain 13>
+  |     "PortNumber" = 1
+  |     "UsbProtocolCompanion (3.x)" = "IOService:/AppleARMPE/arm-io@10F00000/AppleH16GFamilyIO/usb-drd0@2280000/AppleT8132USBXHCI@00000000/usb-drd0-port-ss@00200000"
+  |     "kUSBSleepPortCurrentLimit" = 3000
+  |     "usb-port-type" = <04000000>
+  |     "port-statistics" = {"kPortStatEOF2ViolationCurrentConnectCount"=0,"kPortStatEOF2ViolationDuringResetCount"=0,"kPortStatPowerStateTime"={"kPowerStateOff"="420980ms (3%)","kPowerStateSleep"="0ms (0%)","kPowerStateOn"="0ms (0%)","kPowerStateSuspended"="13148790ms (96%)"},"kPortStatConnectCount"=0,"kPortStatRemoteWakeCount"=0,"kPortStatEOF2ViolationRecoveryDuringResetCount"=0,"kPortStatAddressFailureCount"=0,"kPortStatEOF2ViolationCount"=0,"kPortStatEnumerationFailureCount"=0,"kPortStatOverCurrentCount"=0,"kPortStatEOF2ViolationDuringResumeCount"=0}
+  |     "name" = <"usb-drd0-port-hs">
+  |     "usb-port-number" = <01000000>
+  |     "kUSBWakePortCurrentLimit" = 3000
+  |     "port" = <01000000>
+  |     "port-status" = 5
+  |     "UsbCPortNumber" = 1
+  |     "usb-c-port-number" = <01000000>
+  |     "device_type" = <"usb-drd0-port-hs">
+  +-o usb-drd0-port-ss@00200000  <class AppleUSB30XHCIARMPort, id 0x100000928, registered, matched, active, busy 0 (1 ms), retain 11>
+        "PortNumber" = 1
+        "kUSBSleepPortCurrentLimit" = 3000
+        "usb-port-type" = <04000000>
+        "port-statistics" = {"kPortStatEOF2ViolationCurrentConnectCount"=0,"kPortStatEOF2ViolationDuringResetCount"=0,"kPortStatPowerStateTime"={"kPowerStateOff"="419669ms (3%)","kPowerStateSleep"="0ms (0%)","kPowerStateOn"="1524ms (0%)","kPowerStateSuspended"="13148897ms (96%)"},"kPortStatConnectCount"=0,"kPortStatRemoteWakeCount"=0,"kPortStatEOF2ViolationRecoveryDuringResetCount"=0,"kPortStatAddressFailureCount"=0,"kPortStatEOF2ViolationCount"=0,"kPortStatEnumerationFailureCount"=0,"kPortStatOverCurrentCount"=0,"kPortStatEOF2ViolationDuringResumeCount"=0}
+        "UsbProtocolCompanion (2.0)" = "IOService:/AppleARMPE/arm-io@10F00000/AppleH16GFamilyIO/usb-drd0@2280000/AppleT8132USBXHCI@00000000/usb-drd0-port-hs@00100000"
+        "name" = <"usb-drd0-port-ss">
+        "usb-port-number" = <02000000>
+        "kUSBWakePortCurrentLimit" = 3000
+        "port" = <02000000>
+        "port-status" = 5
+        "UsbCPortNumber" = 1
+        "usb-c-port-number" = <01000000>
+        "device_type" = <"usb-drd0-port-ss">
+        "UsbProtocolCompanion (1.x)" = "IOService:/AppleARMPE/arm-io@10F00000/AppleH16GFamilyIO/usb-drd0@2280000/AppleT8132USBXHCI@00000000/usb-drd0-port-hs@00100000"
+  |   "kUSBSleepPortCurrentLimit" = 3000
+  |   "kUSBWakePortCurrentLimit" = 3000
+  |   "kUSBSleepSupported" = Yes
+  +-o usb-drd1-port-hs@01100000  <class AppleUSB20XHCIARMPort, id 0x100000982, registered, matched, active, busy 0 (0 ms), retain 13>
+  |     "PortNumber" = 2
+  |     "UsbProtocolCompanion (3.x)" = "IOService:/AppleARMPE/arm-io@10F00000/AppleH16GFamilyIO/usb-drd1@A280000/AppleT8132USBXHCI@01000000/usb-drd1-port-ss@01200000"
+  |     "kUSBSleepPortCurrentLimit" = 3000
+  |     "usb-port-type" = <04000000>
+  |     "port-statistics" = {"kPortStatEOF2ViolationCurrentConnectCount"=0,"kPortStatEOF2ViolationDuringResetCount"=0,"kPortStatPowerStateTime"={"kPowerStateOff"="13027245ms (97%)","kPowerStateSleep"="0ms (0%)","kPowerStateOn"="0ms (0%)","kPowerStateSuspended"="306381ms (2%)"},"kPortStatConnectCount"=0,"kPortStatRemoteWakeCount"=0,"kPortStatEOF2ViolationRecoveryDuringResetCount"=0,"kPortStatAddressFailureCount"=0,"kPortStatEOF2ViolationCount"=0,"kPortStatEnumerationFailureCount"=0,"kPortStatOverCurrentCount"=0,"kPortStatEOF2ViolationDuringResumeCount"=0}
+  |     "name" = <"usb-drd1-port-hs">
+  |     "usb-port-number" = <01000000>
+  |     "kUSBWakePortCurrentLimit" = 3000
+  |     "port" = <01000000>
+  |     "port-status" = 5
+  |     "UsbCPortNumber" = 2
+  |     "usb-c-port-number" = <02000000>
+  |     "device_type" = <"usb-drd1-port-hs">
+  +-o usb-drd1-port-ss@01200000  <class AppleUSB30XHCIARMPort, id 0x100000988, registered, matched, active, busy 0 (1 ms), retain 11>
+        "PortNumber" = 2
+        "kUSBSleepPortCurrentLimit" = 3000
+        "usb-port-type" = <04000000>
+        "port-statistics" = {"kPortStatEOF2ViolationCurrentConnectCount"=0,"kPortStatEOF2ViolationDuringResetCount"=0,"kPortStatPowerStateTime"={"kPowerStateOff"="13026919ms (97%)","kPowerStateSleep"="0ms (0%)","kPowerStateOn"="305ms (0%)","kPowerStateSuspended"="306401ms (2%)"},"kPortStatConnectCount"=0,"kPortStatRemoteWakeCount"=0,"kPortStatEOF2ViolationRecoveryDuringResetCount"=0,"kPortStatAddressFailureCount"=0,"kPortStatEOF2ViolationCount"=0,"kPortStatEnumerationFailureCount"=0,"kPortStatOverCurrentCount"=0,"kPortStatEOF2ViolationDuringResumeCount"=0}
+        "UsbProtocolCompanion (2.0)" = "IOService:/AppleARMPE/arm-io@10F00000/AppleH16GFamilyIO/usb-drd1@A280000/AppleT8132USBXHCI@01000000/usb-drd1-port-hs@01100000"
+        "name" = <"usb-drd1-port-ss">
+        "usb-port-number" = <02000000>
+        "kUSBWakePortCurrentLimit" = 3000
+        "port" = <02000000>
+        "port-status" = 5
+        "UsbCPortNumber" = 2
+        "usb-c-port-number" = <02000000>
+        "device_type" = <"usb-drd1-port-ss">
+        "UsbProtocolCompanion (1.x)" = "IOService:/AppleARMPE/arm-io@10F00000/AppleH16GFamilyIO/usb-drd1@A280000/AppleT8132USBXHCI@01000000/usb-drd1-port-hs@01100000"
+=== IOPort / USB-C port 1 ===
++-o Port-USB-C@1  <class AppleHPMInterfaceType10, id 0x100000867, registered, matched, active, busy 0 (268 ms), retain 28>
+  |   "ConnectionCount" = 5
+  |   "Description" = "Port-USB-C@1"
+  |   "TransportsProvisioned" = ("CC")
+  |   "TransportsSupported" = ("CC","USB2","USB3","CIO","DisplayPort")
+  |   "PortDescription" = "Port-USB-C@1"
+  |   "TransportsUnauthorized" = ()
+  |   "ConnectionActive" = No
+  |   "PortNumber" = 1
+  |   "TransportsActive" = ()
+  +-o CC  <class IOPortTransportStateCC, id 0x1000008b0, registered, matched, active, busy 0 (205 ms), retain 9>
+  |     "TRM_TransportSupervised" = No
+  |     "ParentPortType" = 2
+  |     "ParentPortBuiltIn" = Yes
+  |     "ParentPortTypeDescription" = "USB-C"
+  |     "TransportType" = 1
+  |     "ParentBuiltInPortNumber" = 1
+  |     "IOUserClientClass" = "IOPortTransportUserClient"
+  |     "ParentPortNumber" = 1
+  |     "TransportTypeDescription" = "CC"
+  |     "TransportDescription" = "Port-USB-C@1/CC"
+  | |   "ParentPortType" = 2
+  | |   "ParentPortTypeDescription" = "USB-C"
+  | |   "ParentBuiltInPortNumber" = 1
+  | |   "ParentPortNumber" = 1
+  | |   "Description" = "Port-USB-C@1/LDCM"
+        "ParentPortTypeDescription" = "USB-C"
+        "Description" = "Port-USB-C@1/Power In"
+        "ParentBuiltInPortNumber" = 1
+        "ParentPortType" = 2
+        "ParentPortNumber" = 1
++-o Port-USB-C@2  <class AppleHPMInterfaceType10, id 0x100000895, registered, matched, active, busy 0 (170 ms), retain 41>
+  |   "ConnectionCount" = 4
+  |   "Description" = "Port-USB-C@2"
+  |   "TransportsProvisioned" = ("CC","USB3","USB2")
+  |   "TransportsSupported" = ("CC","USB2","USB3","CIO","DisplayPort")
+  |   "PortDescription" = "Port-USB-C@2"
+  |   "TransportsUnauthorized" = ()
+  |   "ConnectionActive" = Yes
+  |   "PortNumber" = 2
+  |   "TransportsActive" = ("CC")
+  |   "ConnectionUUID" = "<UUID_REDACTED>"
+  +-o CC  <class IOPortTransportStateCC, id 0x1000008cb, registered, matched, active, busy 0 (126 ms), retain 13>
+  | |   "TRM_TransportSupervised" = No
+  | |   "ParentPortType" = 2
+  | |   "ParentPortBuiltIn" = Yes
+  | |   "ParentPortTypeDescription" = "USB-C"
+  | |   "TransportType" = 1
+  | |   "ParentBuiltInPortNumber" = 2
+  | |   "IOUserClientClass" = "IOPortTransportUserClient"
+  | |   "ParentPortNumber" = 2
+  | |   "TransportTypeDescription" = "CC"
+  | |   "TransportDescription" = "Port-USB-C@2/CC"
+  | +-o SOP  <class IOPortTransportComponentCCUSBPDSOP, id 0x100001701, registered, matched, active, busy 0 (14 ms), retain 11>
+  |   |   "ParentPortTypeDescription" = "USB-C"
+  |   |   "Description" = "Port-USB-C@2/CC/SOP"
+  |   |   "ParentBuiltInPortNumber" = 2
+  |   |   "ParentTransportType" = 1
+  |   |   "ParentPortType" = 2
+  |   |   "ParentTransportTypeDescription" = "Port-USB-C@2/CC"
+  |   |   "ParentPortNumber" = 2
+  |   +-o AppleUVDM  <class IOPortTransportProtocolAppleUVDM, id 0x100001702, registered, matched, active, busy 0 (4 ms), retain 10>
+  |     |   "IOClass" = "IOPortTransportProtocolAppleUVDM"
+  |     |   "ParentPortType" = 2
+  |     |   "ParentTransportTypeDescription" = "Port-USB-C@2/CC"
+  |     |   "IOProviderClass" = "IOPortTransportComponentCC"
+  |     |   "ParentPortTypeDescription" = "USB-C"
+  |     |   "ParentPortNumber" = 2
+  |     |   "ParentBuiltInPortNumber" = 2
+  |     |   "Description" = "Port-USB-C@2/CC/SOP/AppleUVDM"
+  |     |   "ParentComponentDescription" = "Port-USB-C@2/CC/SOP"
+  |     |   "ParentTransportType" = 1
+  | |   "ParentPortType" = 2
+  | |   "ParentPortTypeDescription" = "USB-C"
+  | |   "ParentBuiltInPortNumber" = 2
+  | |   "ParentPortNumber" = 2
+  | |   "Description" = "Port-USB-C@2/LDCM"
+  |     "ParentPortTypeDescription" = "USB-C"
+  |     "Description" = "Port-USB-C@2/Power In"
+  |     "ParentBuiltInPortNumber" = 2
+  |     "ParentPortType" = 2
+  |     "ParentPortNumber" = 2
+  +-o USB3  <class IOPortTransportStateUSB3, id 0x1000016ff, registered, matched, active, busy 0 (12 ms), retain 12>
+  |     "IOUserClientClass" = "IOPortTransportUserClient"
+  |     "ParentBuiltInPortNumber" = 2
+  |     "TransportTypeDescription" = "USB3"
+  |     "TRM_TransportRestricted" = No
+  |     "TransportDescription" = "Port-USB-C@2/USB3"
+  |     "ParentPortType" = 2
+  |     "TRM_TransportSupervised" = Yes
+  |     "ParentPortBuiltIn" = Yes
+  |     "ParentPortNumber" = 2
+  |     "PortDataRole" = 2
+  |     "DataRoleDescription" = "Host"
+  |     "DataRole" = 2
+  |     "PortDataRoleDescription" = "Host"
+  |     "TransportType" = 3
+  |     "ParentPortTypeDescription" = "USB-C"
+  +-o USB2  <class IOPortTransportStateUSB2, id 0x100001700, registered, matched, active, busy 0 (10 ms), retain 12>
+        "IOUserClientClass" = "IOPortTransportUserClient"

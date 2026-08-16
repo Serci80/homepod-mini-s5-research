@@ -1,0 +1,44 @@
+scanned=54
+
+## AMDeviceEnterRecovery (5)
+/System/Library/PrivateFrameworks/MobileDevice.framework/Versions/A/MobileDevice
+/Library/Apple/System/Library/PrivateFrameworks/MobileDevice.framework/Versions/A/MobileDevice
+/System/Library/PrivateFrameworks/AMPDevices.framework/Versions/A/Support/AMPDevicesAgent
+/Applications/Apple Configurator.app/Contents/Frameworks/ConfigurationUtilityKit.framework/Versions/A/Frameworks/MobileDeviceKit.framework/MobileDeviceKit
+/Applications/Apple Configurator.app/Contents/Frameworks/ConfigurationUtilityKit.framework/Versions/A/Frameworks/MobileDeviceKit.framework/Versions/A/MobileDeviceKit
+
+## AMRestorableDeviceRebootToRecovery (2)
+/System/Library/PrivateFrameworks/MobileDevice.framework/Versions/A/MobileDevice
+/Library/Apple/System/Library/PrivateFrameworks/MobileDevice.framework/Versions/A/MobileDevice
+
+## AMRestorableDeviceReboot (2)
+/System/Library/PrivateFrameworks/MobileDevice.framework/Versions/A/MobileDevice
+/Library/Apple/System/Library/PrivateFrameworks/MobileDevice.framework/Versions/A/MobileDevice
+
+## EnterRecovery (10)
+/System/Library/PrivateFrameworks/MobileDevice.framework/Versions/A/MobileDevice
+/Library/Apple/System/Library/PrivateFrameworks/MobileDevice.framework/Versions/A/MobileDevice
+/System/Library/PrivateFrameworks/AMPDevices.framework/Versions/A/Support/AMPDevicesAgent
+/Applications/Apple Configurator.app/Contents/MacOS/Apple Configurator
+/Applications/Apple Configurator.app/Contents/MacOS/cfgutil
+/Applications/Apple Configurator.app/Contents/Frameworks/ConfigurationUtilityKit.framework/ConfigurationUtilityKit
+/Applications/Apple Configurator.app/Contents/Frameworks/ConfigurationUtilityKit.framework/Versions/A/ConfigurationUtilityKit
+/Applications/Apple Configurator.app/Contents/Frameworks/ConfigurationUtilityKit.framework/Versions/A/XPCServices/com.apple.configurator.xpc.DeviceService.xpc/Contents/MacOS/com.apple.configurator.xpc.DeviceService
+/Applications/Apple Configurator.app/Contents/Frameworks/ConfigurationUtilityKit.framework/Versions/A/Frameworks/MobileDeviceKit.framework/MobileDeviceKit
+/Applications/Apple Configurator.app/Contents/Frameworks/ConfigurationUtilityKit.framework/Versions/A/Frameworks/MobileDeviceKit.framework/Versions/A/MobileDeviceKit
+
+## RebootToRecovery (2)
+/System/Library/PrivateFrameworks/MobileDevice.framework/Versions/A/MobileDevice
+/Library/Apple/System/Library/PrivateFrameworks/MobileDevice.framework/Versions/A/MobileDevice
+
+## AppleUVDMLib (0)
+
+## <UUID_REDACTED> (0)
+
+## USBXDCI (0)
+
+## AppleEmbeddedUSBDevice (0)
+
+## setUVDMMode (0)
+
+## resetAccess (0)

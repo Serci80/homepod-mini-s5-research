@@ -1,0 +1,21 @@
+Executable=/System/Library/PrivateFrameworks/TrialServer.framework/Versions/A/XPCServices/TrialArchivingService.xpc/Contents/MacOS/TrialArchivingService
+Identifier=com.apple.trial.TrialArchivingService
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=1246 flags=0x0(none) hashes=28+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=061e54a7583f58ff292a5cde983700f71cf09c78
+CandidateCDHashFull sha256=061e54a7583f58ff292a5cde983700f71cf09c78d09de6f380b8dab127f271ce
+Hash choices=sha256
+CMSDigest=061e54a7583f58ff292a5cde983700f71cf09c78d09de6f380b8dab127f271ce
+CMSDigestType=2
+CDHash=061e54a7583f58ff292a5cde983700f71cf09c78
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:45:16 AM
+Info.plist entries=21
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=88

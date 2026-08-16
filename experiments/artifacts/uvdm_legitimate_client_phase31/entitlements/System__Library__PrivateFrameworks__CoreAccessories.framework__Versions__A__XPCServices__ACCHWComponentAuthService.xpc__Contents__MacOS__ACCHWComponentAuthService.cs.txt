@@ -1,0 +1,21 @@
+Executable=/System/Library/PrivateFrameworks/CoreAccessories.framework/Versions/A/XPCServices/ACCHWComponentAuthService.xpc/Contents/MacOS/ACCHWComponentAuthService
+Identifier=com.apple.ACCHWComponentAuthService
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=2588 flags=0x0(none) hashes=70+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=ac2a5def789d3474a430b45e0b279479e0079b15
+CandidateCDHashFull sha256=ac2a5def789d3474a430b45e0b279479e0079b15091bc36838e58df226d21b34
+Hash choices=sha256
+CMSDigest=ac2a5def789d3474a430b45e0b279479e0079b15091bc36838e58df226d21b34
+CMSDigestType=2
+CDHash=ac2a5def789d3474a430b45e0b279479e0079b15
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=19 Nov 2025 at 6:09:46 AM
+Info.plist entries=21
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=84

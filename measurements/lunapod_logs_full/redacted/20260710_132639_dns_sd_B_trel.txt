@@ -1,0 +1,7 @@
+Browsing for _trel._udp.local.
+DATE: ---Fri 10 Jul 2026---
+13:29:42.908  ...STARTING...
+Timestamp     A/R    Flags  if Domain               Service Type         Instance Name
+13:29:42.913  Add        3  22 local.               _trel._udp.          d6bf49526df9f15d
+13:29:42.913  Add        3  21 local.               _trel._udp.          d6bf49526df9f15d
+13:29:42.913  Add        2  11 local.               _trel._udp.          d6bf49526df9f15d

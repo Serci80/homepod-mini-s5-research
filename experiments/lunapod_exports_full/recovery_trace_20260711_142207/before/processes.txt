@@ -1,0 +1,8 @@
+# Prozesse — MobileDevice / AMP / CoreDevice
+Sat Jul 11 14:22:09 UTC 2026
+<USER>            48095  26.8  0.1 435385568  32064   ??  S     3:54PM   0:01.15 /Library/Developer/PrivateFrameworks/CoreDevice.framework/Versions/A/XPCServices/CoreDeviceService.xpc/Contents/MacOS/CoreDeviceService
+<USER>            48096   2.2  0.0 435322752   5248   ??  Ss    3:54PM   0:00.09 /Library/Apple/System/Library/PrivateFrameworks/MobileDevice.framework/Versions/A/XPCServices/MDRemoteServiceSupport.xpc/Contents/MacOS/MDRemoteServiceSupport
+<USER>            48090   0.0  0.0 435317008   4048   ??  Ss    3:54PM   0:00.03 /Library/Apple/System/Library/PrivateFrameworks/MobileDevice.framework/Versions/A/XPCServices/MDRemoteServiceSupport.xpc/Contents/MacOS/MDRemoteServiceSupport
+<USER>            48088   0.0  0.2 435552960  52656   ??  S     3:54PM   0:00.18 /System/Library/PrivateFrameworks/MobileDevice.framework/Resources/MobileDeviceUpdater.app/Contents/MacOS/MobileDeviceUpdater
+<USER>            56875   0.0  0.0 435368160  10656   ??  S     2:51PM   0:00.13 /System/Library/PrivateFrameworks/AMPDevices.framework/Versions/A/Support/AMPDeviceDiscoveryAgent --launchd
+_usbmuxd         56782   0.0  0.0 435366096  10848   ??  Ss    2:51PM   0:00.33 /System/Library/PrivateFrameworks/MobileDevice.framework/Versions/A/Resources/usbmuxd -launchd

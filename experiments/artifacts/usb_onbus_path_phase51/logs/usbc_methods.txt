@@ -1,0 +1,446 @@
+52674:AppleUSBCController<%p>::start - can't get provider
+52675:AppleUSBCController<%p>::start - provider from wrong platform (do we care?)
+52676:AppleUSBCController<%p>::start - can't get provider's provider
+52677:AppleUSBCController<%p>::start - Ace detect failure - no response
+52679:AppleUSBCController<%p : %p>::start - _isAce1:%s _isAce2: %s, buffer: %02X %02X %02X %02X
+52680:AppleUSBCController<%p : %p>::start - _isAce1:%s _isAce2: %s, buffer: %02X %02X %02X %02X
+52684:AppleUSBCController<%p>::start - can't get dock provider
+52685:AppleUSBCController<%p>::start - failed to start provider
+52686:AppleUSBCController<%p>::start - can't create workloop
+52687:AppleUSBCController<%p>::start - can't create command gate
+52689:**** AppleUSBCController<%p>::start - parsed hpmusbcdisable boot arg: 0x%X
+52690:AppleUSBCController<%p>::start - hpmusbcdisable has been set.  Bypassing operation
+52691:**** AppleUSBCController<%p>::start - failed to get _powerMgmtEvent
+52692:**** AppleUSBCController<%p>::start - failed to get _powerStateEvent
+52693:%lldus AppleUSBCController<%p>::start - registered for notifications with %p.  Notifier obj = %p.  On thread: %s
+52694:AppleUSBCController<%p>::start - registered for notifications with %p.  Notifier obj = %p.  On thread: %s
+52695:%lldus AppleUSBCController<%p>::start - got lock!
+52696:AppleUSBCController<%p>::start - got lock!
+52698:**** AppleUSBCController<%p>::start - failed to get dpHandle from _iicProvider
+52700:**** AppleUSBCController<%p>::start - failed to get port redriver params from _iicProvider
+52701:%lldus **** AppleUSBCController<%p>::start - redriver_params: 0x%04X
+52702:**** AppleUSBCController<%p>::start - redriver_params: 0x%04X
+52704:**** AppleUSBCController<%p>::start - failed to get _interruptSource from _iicProvider
+52705:AppleUSBCController<%p>::start - could not allocate accessory detection timers
+52706:AppleUSBCController<%p>::start - could not create command gate
+52707:AppleUSBCController<%p>::start - could not allocate _powerDelayTimer
+52708:AppleUSBCController<%p>::start - could not add _powerDelayTimer
+52709:AppleUSBCController<%p>::start - could not allocate _remoteWakeSafetyTimer
+52710:AppleUSBCController<%p>::start - could not add _remoteWakeSafetyTimer
+52711:AppleUSBCController<%p>::start - bypassHardwareStart!
+52712:%lldus AppleUSBCController<%p>::start - registerPowerDriver gave: 0x%X
+52713:AppleUSBCController<%p>::start - registerPowerDriver gave: 0x%X
+52714:%lldus AppleUSBCController<%p>::start - exiting start() - returning %s
+52717:AppleUSBCController<%p>::start - exiting start() - returning %s
+52718:%lldus AppleUSBCController::start: SAFETY!! Was still holding gate at end of method?
+52719:AppleUSBCController::start: SAFETY!! Was still holding gate at end of method?
+52722:%lldus AppleUSBCController<%p> - stop: cancelling timeout (if it was armed)
+52723:AppleUSBCController<%p> - stop: cancelling timeout (if it was armed)
+52726:%lldus AppleUSBCController<%p>::modeCheck - unable to find reason for being stuck in BOOT
+52727:AppleUSBCController<%p>::modeCheck - unable to find reason for being stuck in BOOT
+52728:%lldus AppleUSBCController<%p>::modeCheck - BOOT mode.  Got 0x %02X %02X %02X %02X %02X %02X %02X %02X
+52729:AppleUSBCController<%p>::modeCheck - BOOT mode.  Got 0x %02X %02X %02X %02X %02X %02X %02X %02X
+52734:%lldus AppleUSBCController<%p : %p>::setPowerState - entering.  %p = %u:%u(%u) -> %lu
+52735:AppleUSBCController<%p : %p>::setPowerState - entering.  %p = %u:%u(%u) -> %lu
+52736:%lldus AppleUSBCController<%p>::setPowerState - grabbing lock.  On thread: %s
+52737:AppleUSBCController<%p>::setPowerState - grabbing lock.  On thread: %s
+52738:%lldus AppleUSBCController<%p>::setPowerState - got lock!
+52739:AppleUSBCController<%p>::setPowerState - got lock!
+52750:%lldus AppleUSBCController<%p>::setPowerState - going to %u: %s
+52751:AppleUSBCController<%p>::setPowerState - going to %u: %s
+52752:%lldus AppleUSBCController<%p>::setPowerState -  signaling SleepWake Thread (AppleAceSystemIsSleeping) - WillAckLater
+52753:AppleUSBCController<%p>::setPowerState -  signaling SleepWake Thread (AppleAceSystemIsSleeping) - WillAckLater
+52754:%lldus AppleUSBCController<%p>::setPowerState - Waking
+52755:AppleUSBCController<%p>::setPowerState - Waking
+52756:%lldus AppleUSBCController<%p>::setPowerState - signaling SleepWake Thread (AppleAceSystemIsWaking) - WillAckLater
+52757:AppleUSBCController<%p>::setPowerState - signaling SleepWake Thread (AppleAceSystemIsWaking) - WillAckLater
+52758:%lldus AppleUSBCController<%p : %p>::hpmEnterExitFirmwareUpdateMode - entering. Flags = 0x%X.  onThread: %s
+52759:AppleUSBCController<%p : %p>::hpmEnterExitFirmwareUpdateMode - entering. Flags = 0x%X.  onThread: %s
+52760:%lldus AppleUSBCController<%p>::hpmEnterExitFirmwareUpdateMode - got lock!
+52761:AppleUSBCController<%p>::hpmEnterExitFirmwareUpdateMode - got lock!
+52762:%lldus AppleUSBCController<%p : %p>::hpmEnterExitFirmwareUpdateMode - entry (_hpmCommandGate = %p) On thread: %s
+52763:AppleUSBCController<%p : %p>::hpmEnterExitFirmwareUpdateMode - entry (_hpmCommandGate = %p) On thread: %s
+52772:AppleUSBCController<%p : %p>::hpmEnterExitFirmwareUpdateMode - _isAce1:%s _isAce2: %s, buffer: %02X %02X %02X %02X
+52773:AppleUSBCController<%p : %p>::hpmEnterExitFirmwareUpdateMode - _isAce1:%s _isAce2: %s, buffer: %02X %02X %02X %02X
+52779:%lldus ** AppleUSBCController<%p> - mode = '%c%c%c%c' (looking for 'DFUf' to enable overrides)
+52780:** AppleUSBCController<%p> - mode = '%c%c%c%c' (looking for 'DFUf' to enable overrides)
+52781:%lldus AppleUSBCController<%p>::hpmEnterExitFirmwareUpdateMode - unable to find reason for being stuck in BOOT
+52782:AppleUSBCController<%p>::hpmEnterExitFirmwareUpdateMode - unable to find reason for being stuck in BOOT
+52783:%lldus AppleUSBCController<%p>::hpmEnterExitFirmwareUpdateMode - BOOT mode.  Got 0x %02X %02X %02X %02X %02X %02X %02X %02X
+52784:AppleUSBCController<%p>::hpmEnterExitFirmwareUpdateMode - BOOT mode.  Got 0x %02X %02X %02X %02X %02X %02X %02X %02X
+52789:%lldus ** AppleUSBCController<%p> - _isRestoreOS: %s
+52790:** AppleUSBCController<%p> - _isRestoreOS: %s
+52793:%lldus AppleUSBCController<%p : %p>::hpmEnterExitFirmwareUpdateMode - disabling interrupts for firmware update
+52794:AppleUSBCController<%p : %p>::hpmEnterExitFirmwareUpdateMode - disabling interrupts for firmware update
+52795:%lldus AppleUSBCController<%p : %p>::hpmEnterExitFirmwareUpdateMode - delaying to clear any other logging
+52796:AppleUSBCController<%p : %p>::hpmEnterExitFirmwareUpdateMode - delaying to clear any other logging
+52797:%lldus **** AppleUSBCController<%p : %p>::hpmEnterExitFirmwareUpdateMode -     statusReg.bits.plugPresent = %u, dataStatusReg.bits.DataConnection = %u, dataStatusReg.bits.DPConnection = %u, _currentPowerState = %u, _usbcEnabled = %u, _remoteWakeEnabled = %u
+52798:**** AppleUSBCController<%p : %p>::hpmEnterExitFirmwareUpdateMode -     statusReg.bits.plugPresent = %u, dataStatusReg.bits.DataConnection = %u, dataStatusReg.bits.DPConnection = %u, _currentPowerState = %u, _usbcEnabled = %u, _remoteWakeEnabled = %u
+52799:%lldus AppleUSBCController<%p : %p>::hpmEnterExitFirmwareUpdateMode - Requesting accessory reprobe
+52800:AppleUSBCController<%p : %p>::hpmEnterExitFirmwareUpdateMode - Requesting accessory reprobe
+52801:%lldus AppleUSBCController<%p : %p>::hpmEnterExitFirmwareUpdateMode - Accessory reprobe delayed until power state has been raised to max power
+52802:AppleUSBCController<%p : %p>::hpmEnterExitFirmwareUpdateMode - Accessory reprobe delayed until power state has been raised to max power
+52803:%lldus AppleUSBCController<%p : %p>::hpmEnterExitFirmwareUpdateMode - exiting.  status = 0x%X
+52804:AppleUSBCController<%p : %p>::hpmEnterExitFirmwareUpdateMode - exiting.  status = 0x%X
+52806:%lldus AppleUSBCController<%p> - Ace Application was reloaded (watchdog?)
+52807:AppleUSBCController<%p> - Ace Application was reloaded (watchdog?)
+52808:%lldus AppleUSBCController<%p> - Ace reports Overcurrent or PowerFault
+52809:AppleUSBCController<%p> - Ace reports Overcurrent or PowerFault
+52810:%lldus **** AppleUSBCController<%p : %p>::interruptAction(%p, %d) - Alternate modes have been negotiated and are %s
+52813:**** AppleUSBCController<%p : %p>::interruptAction(%p, %d) - Alternate modes have been negotiated and are %s
+52814:%lldus **** AppleUSBCController<%p : %p>::interruptAction(%p, %d) - Ace has %s the USB billboard endpoint
+52817:**** AppleUSBCController<%p : %p>::interruptAction(%p, %d) - Ace has %s the USB billboard endpoint
+52818:%lldus **** AppleUSBCController<%p : %p>::interruptAction(%p, %d) - Ace has detected an overcurrent situation
+52819:**** AppleUSBCController<%p : %p>::interruptAction(%p, %d) - Ace has detected an overcurrent situation
+52824:%lldus **** AppleUSBCController<%p : %p>::interruptAction(%p, %d) -     PP_5V0switch is %s
+52825:**** AppleUSBCController<%p : %p>::interruptAction(%p, %d) -     PP_5V0switch is %s
+52828:%lldus **** AppleUSBCController<%p : %p>::interruptAction(%p, %d) -     PP_HVswitch is %s
+52829:**** AppleUSBCController<%p : %p>::interruptAction(%p, %d) -     PP_HVswitch is %s
+52830:%lldus **** AppleUSBCController<%p : %p>::interruptAction(%p, %d) -     PP_EXTswitch is %s
+52831:**** AppleUSBCController<%p : %p>::interruptAction(%p, %d) -     PP_EXTswitch is %s
+52833:%lldus **** AppleUSBCController<%p : %p>::interruptAction(%p, %d) -     PP_CABLEswitch is %s
+52834:**** AppleUSBCController<%p : %p>::interruptAction(%p, %d) -     PP_CABLEswitch is %s
+52835:%lldus **** AppleUSBCController<%p : %p>::interruptAction(%p, %d) -     status = 0x%X, updatedUSB = %s, updatedDP = %s
+52836:**** AppleUSBCController<%p : %p>::interruptAction(%p, %d) -     status = 0x%X, updatedUSB = %s, updatedDP = %s
+52837:%lldus **** AppleUSBCController<%p : %p>::interruptAction(%p, %d) -     statusReg.bits.plugPresent = %u, dataStatusReg.bits.DataConnection = %u, dataStatusReg.bits.DPConnection = %u, _currentPowerState = %u, _usbcEnabled = %u, _remoteWakeEnabled = %u
+52838:**** AppleUSBCController<%p : %p>::interruptAction(%p, %d) -     statusReg.bits.plugPresent = %u, dataStatusReg.bits.DataConnection = %u, dataStatusReg.bits.DPConnection = %u, _currentPowerState = %u, _usbcEnabled = %u, _remoteWakeEnabled = %u
+52839:%lldus **** AppleUSBCController<%p : %p>::interruptAction(%p, %d) -     ** requesting reprobe ** (REPROBE!)
+52840:**** AppleUSBCController<%p : %p>::interruptAction(%p, %d) -     ** requesting reprobe ** (REPROBE!)
+52841:%lldus **** AppleUSBCController<%p : %p>::interruptAction(%p, %d) -     ** reprobe delayed until power state is correct ** (REPROBE!)
+52842:**** AppleUSBCController<%p : %p>::interruptAction(%p, %d) -     ** reprobe delayed until power state is correct ** (REPROBE!)
+52847:%lldus AppleUSBCController<%p : %p>::setDPConfiguration - Starting setDPConfiguration.  enabled = %s.  laneMappingIndex = %u.  laneCount = %u
+52848:AppleUSBCController<%p : %p>::setDPConfiguration - Starting setDPConfiguration.  enabled = %s.  laneMappingIndex = %u.  laneCount = %u
+52849:%lldus AppleUSBCController<%p : %p>::setDPConfiguration - setMaxLaneCount got error abort: 0x%X
+52850:AppleUSBCController<%p : %p>::setDPConfiguration - setMaxLaneCount got error abort: 0x%X
+52851:%lldus AppleUSBCController<%p : %p>::setDPConfiguration - setPower got error abort: 0x%X
+52852:AppleUSBCController<%p : %p>::setDPConfiguration - setPower got error abort: 0x%X
+52857:%lldus AppleUSBCController<%p : %p>::setSystemPowerState - entry (_hpmCommandGate = %p) (newState = %u)
+52858:AppleUSBCController<%p : %p>::setSystemPowerState - entry (_hpmCommandGate = %p) (newState = %u)
+52859:%lldus AppleUSBCController<%p : %p>::setSystemPowerState - invalid power state requested: %u
+52860:AppleUSBCController<%p : %p>::setSystemPowerState - invalid power state requested: %u
+52861:%lldus AppleUSBCController<%p : %p>::setSystemPowerState - AppleAceHWMaxPowerState delay (before transition)
+52862:AppleUSBCController<%p : %p>::setSystemPowerState - AppleAceHWMaxPowerState delay (before transition)
+52863:%lldus AppleUSBCController<%p>::setSystemPowerState - error writing kAceRegisterData1 - retrying (status = 0x%X)
+52864:AppleUSBCController<%p>::setSystemPowerState - error writing kAceRegisterData1 - retrying (status = 0x%X)
+52865:%lldus AppleUSBCController<%p>::setSystemPowerState - error executing 'SSPS': 0x%X
+52866:AppleUSBCController<%p>::setSystemPowerState - error executing 'SSPS': 0x%X
+52867:%lldus AppleUSBCController<%p : %p>::setSystemPowerState - AppleAceHWShutdownPowerState delay (after transition)
+52868:AppleUSBCController<%p : %p>::setSystemPowerState - AppleAceHWShutdownPowerState delay (after transition)
+52870:%lldus AppleUSBCController<%p : %p>::setSystemPowerState - Being asked to do power management for unknown/recognized port micro.  Returning error
+52871:AppleUSBCController<%p : %p>::setSystemPowerState - Being asked to do power management for unknown/recognized port micro.  Returning error
+52872:%lldus AppleUSBCController<%p : %p>::handleAccessoryDetect - entry (_hpmCommandGate = %p) (accessoryID = %p, *accessoryID = %u)
+52873:AppleUSBCController<%p : %p>::handleAccessoryDetect - entry (_hpmCommandGate = %p) (accessoryID = %p, *accessoryID = %u)
+52874:%lldus AppleUSBCController<%p : %p>::handleAccessoryDetect - returning error as _provider isn't valid (_provider = %p)
+52875:AppleUSBCController<%p : %p>::handleAccessoryDetect - returning error as _provider isn't valid (_provider = %p)
+52876:%lldus AppleUSBCController<%p : %p>::handleAccessoryDetect - returning error as accessoryDetect isn't valid (accessoryDetect = %p)
+52877:AppleUSBCController<%p : %p>::handleAccessoryDetect - returning error as accessoryDetect isn't valid (accessoryDetect = %p)
+52878:%lldus AppleUSBCController<%p : %p>::handleAccessoryDetect - returning error as accessoryID isn't valid (accessoryID = %p)
+52879:AppleUSBCController<%p : %p>::handleAccessoryDetect - returning error as accessoryID isn't valid (accessoryID = %p)
+52880:%lldus AppleUSBCController<%p : %p>::handleAccessoryDetect - forcing disconnected as hardware not enabled (yet)
+52881:AppleUSBCController<%p : %p>::handleAccessoryDetect - forcing disconnected as hardware not enabled (yet)
+52882:%lldus AppleUSBCController<%p : %p>::handleAccessoryDetect - overrideDetect: %s, overrideID: %s
+52883:AppleUSBCController<%p : %p>::handleAccessoryDetect - overrideDetect: %s, overrideID: %s
+52884:%lldus AppleUSBCController<%p>::handleAccessoryDetect - Status Register Cache Updated: 0x%02X%02X%02X%02X
+52885:AppleUSBCController<%p>::handleAccessoryDetect - Status Register Cache Updated: 0x%02X%02X%02X%02X
+52886:%lldus AppleUSBCController<%p>::handleAccessoryDetect - DataStatus Register Cache Updated: 0x%02X%02X%02X%02X%02X
+52887:AppleUSBCController<%p>::handleAccessoryDetect - DataStatus Register Cache Updated: 0x%02X%02X%02X%02X%02X
+52924:%lldus AppleUSBCController<%p : %p>::handleAccessoryDetect - _currentPowerState = %u, plugPresent: %s, _remoteWakeEnabled = %u
+52927:AppleUSBCController<%p : %p>::handleAccessoryDetect - _currentPowerState = %u, plugPresent: %s, _remoteWakeEnabled = %u
+52928:%lldus AppleUSBCController<%p : %p>::handleAccessoryDetect - Power not yet on... enabling powerDelayTimer
+52929:AppleUSBCController<%p : %p>::handleAccessoryDetect - Power not yet on... enabling powerDelayTimer
+52930:%lldus AppleUSBCController<%p : %p>::handleAccessoryDetect - Setting DP config
+52931:AppleUSBCController<%p : %p>::handleAccessoryDetect - Setting DP config
+52932:%lldus AppleUSBCController<%p : %p>::handleAccessoryDetect - Override requested.  Reporting values as normal for now with nothing changed
+52933:AppleUSBCController<%p : %p>::handleAccessoryDetect - Override requested.  Reporting values as normal for now with nothing changed
+52934:%lldus AppleUSBCController<%p : %p>::handleAccessoryDetect - reporting return value: 0x%X, accessoryDetect: %s, accessoryID: %u
+52937:AppleUSBCController<%p : %p>::handleAccessoryDetect - reporting return value: 0x%X, accessoryDetect: %s, accessoryID: %u
+52939:%lldus AppleUSBCController<%p> - handleAccessoryUSBMode: arming timer (still starting)
+52940:AppleUSBCController<%p> - handleAccessoryUSBMode: arming timer (still starting)
+52941:%lldus AppleUSBCController<%p> - USB Mode: Forced Disconnected (Not yet operating)
+52942:AppleUSBCController<%p> - USB Mode: Forced Disconnected (Not yet operating)
+52943:%lldus AppleUSBCController<%p> - USB Mode: Forced Disconnected (SPS != AppleAceHWMaxPowerState)
+52944:AppleUSBCController<%p> - USB Mode: Forced Disconnected (SPS != AppleAceHWMaxPowerState)
+52945:%lldus AppleUSBCController<%p> - USB Mode: UFP (connected to host)
+52946:AppleUSBCController<%p> - USB Mode: UFP (connected to host)
+52947:%lldus AppleUSBCController<%p> - USB Mode: DFP (connected to device)
+52948:AppleUSBCController<%p> - USB Mode: DFP (connected to device)
+52949:%lldus AppleUSBCController<%p> - USB Mode: Disabled
+52950:AppleUSBCController<%p> - USB Mode: Disabled
+52951:%lldus AppleUSBCController<%p : %p>::handleAccessoryUSBMode - _currentPowerState = %u, plugPresent: %s
+52952:AppleUSBCController<%p : %p>::handleAccessoryUSBMode - _currentPowerState = %u, plugPresent: %s
+52953:%lldus AppleUSBCController<%p : %p>::handleAccessoryUSBMode - Power not yet on... enabling powerDelayTimer
+52954:AppleUSBCController<%p : %p>::handleAccessoryUSBMode - Power not yet on... enabling powerDelayTimer
+52955:%lldus **** AppleUSBCController<%p : %p>::handleAccessoryUSBMode - Reporting usbMode = %u
+52956:**** AppleUSBCController<%p : %p>::handleAccessoryUSBMode - Reporting usbMode = %u
+52957:%lldus **** AppleUSBCController<%p : %p>::handleAccessoryUSBMode: !powerSource
+52958:**** AppleUSBCController<%p : %p>::handleAccessoryUSBMode: !powerSource
+52959:%lldus **** AppleUSBCController<%p : %p>::handleAccessoryUSBMode: !psItem
+52960:**** AppleUSBCController<%p : %p>::handleAccessoryUSBMode: !psItem
+52962:%lldus **** AppleUSBCController<%p : %p>::updateCachedRegisters - statusRegUpdated: %s, dataStatusRegUpdated: %s, _dfuWorkAroundsPending: %s, _dfuWorkAroundsActive: %s
+52963:**** AppleUSBCController<%p : %p>::updateCachedRegisters - statusRegUpdated: %s, dataStatusRegUpdated: %s, _dfuWorkAroundsPending: %s, _dfuWorkAroundsActive: %s
+52970:%lldus AppleUSBCController<%p>::updateCachedRegisters - kAceRegisterMode read failure - no response
+52971:AppleUSBCController<%p>::updateCachedRegisters - kAceRegisterMode read failure - no response
+52984:%lldus AppleUSBCController<%p> - Ace detect failure - no response
+52985:AppleUSBCController<%p> - Ace detect failure - no response
+52986:%lldus AppleUSBCController<%p>::updateCachedRegisters - no longer in a modal task.  Latching as connected
+52987:AppleUSBCController<%p>::updateCachedRegisters - no longer in a modal task.  Latching as connected
+52988:%lldus AppleUSBCController<%p>::updateCachedRegisters
+52989:AppleUSBCController<%p>::updateCachedRegisters
+52990:%lldus AppleUSBCController<%p>::updateCachedRegisters (DEBUG DATA DUMP)
+52991:AppleUSBCController<%p>::updateCachedRegisters (DEBUG DATA DUMP)
+52992:%lldus ** AppleUSBCController<%p>::updateCachedRegisters - mode = '%c%c%c%c'
+52993:** AppleUSBCController<%p>::updateCachedRegisters - mode = '%c%c%c%c'
+52994:%lldus ** AppleUSBCController<%p>::updateCachedRegisters - _isRestoreOS: %s
+52995:** AppleUSBCController<%p>::updateCachedRegisters - _isRestoreOS: %s
+52996:%lldus ** AppleUSBCController<%p>::updateCachedRegisters - cached_statusReg.bits.plugPresent: %s
+52997:** AppleUSBCController<%p>::updateCachedRegisters - cached_statusReg.bits.plugPresent: %s
+52998:%lldus ** AppleUSBCController<%p>::updateCachedRegisters - cached_statusReg.bits.connState: %d
+52999:** AppleUSBCController<%p>::updateCachedRegisters - cached_statusReg.bits.connState: %d
+53000:%lldus ** AppleUSBCController<%p>::updateCachedRegisters - cached_statusReg.bits.ModalTaskActive: %s
+53001:** AppleUSBCController<%p>::updateCachedRegisters - cached_statusReg.bits.ModalTaskActive: %s
+53004:%lldus AppleUSBCController<%p>::updateCachedRegisters - unable to find reason for being stuck in BOOT
+53005:AppleUSBCController<%p>::updateCachedRegisters - unable to find reason for being stuck in BOOT
+53006:%lldus AppleUSBCController<%p>::updateCachedRegisters - BOOT mode.  Got 0x %02X %02X %02X %02X %02X %02X %02X %02X
+53007:AppleUSBCController<%p>::updateCachedRegisters - BOOT mode.  Got 0x %02X %02X %02X %02X %02X %02X %02X %02X
+53008:%lldus AppleUSBCController<%p> - DFUf does not claim DataConnection
+53009:AppleUSBCController<%p> - DFUf does not claim DataConnection
+53010:%lldus AppleUSBCController<%p> - DFUf does not claim DPConnection
+53011:AppleUSBCController<%p> - DFUf does not claim DPConnection
+53012:%lldus AppleUSBCController<%p> - DFUf does not claim USB2Connection
+53013:AppleUSBCController<%p> - DFUf does not claim USB2Connection
+53014:%lldus AppleUSBCController<%p> - DFUf does not claim USB3Connection
+53015:AppleUSBCController<%p> - DFUf does not claim USB3Connection
+53016:%lldus AppleUSBCController<%p> - DFUf does not claim UFP dataRole in status
+53017:AppleUSBCController<%p> - DFUf does not claim UFP dataRole in status
+53018:%lldus AppleUSBCController<%p> - DFUf does not claim UFP dataRole in dataStatus
+53019:AppleUSBCController<%p> - DFUf does not claim UFP dataRole in dataStatus
+53020:%lldus AppleUSBCController<%p>::updateCachedRegisters - DFU work-around mode
+53021:AppleUSBCController<%p>::updateCachedRegisters - DFU work-around mode
+53022:%lldus ** AppleUSBCController<%p>::updateCachedRegisters - Ace detect failure - no response
+53023:** AppleUSBCController<%p>::updateCachedRegisters - Ace detect failure - no response
+53029:%lldus AppleUSBCController<%p> - No connection type specified.  Assuming USB as UFP until told otherwise
+53030:AppleUSBCController<%p> - No connection type specified.  Assuming USB as UFP until told otherwise
+53031:%lldus AppleUSBCController<%p> - No connection type specified.  Assuming USB as DFP until told otherwise
+53032:AppleUSBCController<%p> - No connection type specified.  Assuming USB as DFP until told otherwise
+53033:%lldus AppleUSBCController<%p> - DataConnection but no AlternateModeActive
+53034:AppleUSBCController<%p> - DataConnection but no AlternateModeActive
+53050:%lldus AppleUSBCController<%p> - USB Mode: Ace is a USB Host
+53051:AppleUSBCController<%p> - USB Mode: Ace is a USB Host
+53053:%lldus AppleUSBCController<%p> - USB Mode: Ace is a USB Device
+53054:AppleUSBCController<%p> - USB Mode: Ace is a USB Device
+53069:%lldus **** AppleUSBCController<%p : %p>::updateUSB = %s
+53070:**** AppleUSBCController<%p : %p>::updateUSB = %s
+53072:%lldus **** AppleUSBCController<%p : %p>::statusReg.bits.plugOrientation    %s  ** This has no bearing on detection for USB **
+53075:**** AppleUSBCController<%p : %p>::statusReg.bits.plugOrientation    %s  ** This has no bearing on detection for USB **
+53076:%lldus **** AppleUSBCController<%p : %p>::dataStatusReg.bits.DataConnection %s
+53077:**** AppleUSBCController<%p : %p>::dataStatusReg.bits.DataConnection %s
+53078:%lldus **** AppleUSBCController<%p : %p>::dataStatusReg.bits.USB2Connection %s
+53079:**** AppleUSBCController<%p : %p>::dataStatusReg.bits.USB2Connection %s
+53080:%lldus **** AppleUSBCController<%p : %p>::dataStatusReg.bits.USB3Connection %s
+53081:**** AppleUSBCController<%p : %p>::dataStatusReg.bits.USB3Connection %s
+53082:%lldus **** AppleUSBCController<%p : %p>::statusReg.bits.dataRole           %s
+53083:**** AppleUSBCController<%p : %p>::statusReg.bits.dataRole           %s
+53084:%lldus **** AppleUSBCController<%p : %p>::updateDP = %s
+53085:**** AppleUSBCController<%p : %p>::updateDP = %s
+53086:%lldus **** AppleUSBCController<%p : %p>::statusReg.bits.plugOrientation     %s
+53087:**** AppleUSBCController<%p : %p>::statusReg.bits.plugOrientation     %s
+53088:%lldus **** AppleUSBCController<%p : %p>::dataStatusReg.bits.DPConnection    %s
+53089:**** AppleUSBCController<%p : %p>::dataStatusReg.bits.DPConnection    %s
+53090:%lldus **** AppleUSBCController<%p : %p>::dataStatusReg.bits.DPPinAssignment %s
+53091:**** AppleUSBCController<%p : %p>::dataStatusReg.bits.DPPinAssignment %s
+53092:%lldus **** AppleUSBCController<%p : %p>::dataStatusReg.bits.DPSourceSink    %s
+53093:**** AppleUSBCController<%p : %p>::dataStatusReg.bits.DPSourceSink    %s
+53094:%lldus AppleUSBCController::configureUSBRemoteWakeup: starting... remoteWakeupMode = %u
+53095:AppleUSBCController::configureUSBRemoteWakeup: starting... remoteWakeupMode = %u
+53100:%lldus AppleUSBCController<%p>::configureUSBRemoteWakeup - start.  Function locate done
+53101:AppleUSBCController<%p>::configureUSBRemoteWakeup - start.  Function locate done
+53102:%lldus AppleUSBCController::configureUSBRemoteWakeup: no _usbWakeControlFunction.  Skipping actions
+53103:AppleUSBCController::configureUSBRemoteWakeup: no _usbWakeControlFunction.  Skipping actions
+53104:%lldus AppleUSBCController<%p>::configureUSBRemoteWakeup - grabbing lock.  On thread: %s
+53105:AppleUSBCController<%p>::configureUSBRemoteWakeup - grabbing lock.  On thread: %s
+53106:%lldus AppleUSBCController<%p>::configureUSBRemoteWakeup - got lock!
+53107:AppleUSBCController<%p>::configureUSBRemoteWakeup - got lock!
+53108:%lldus AppleUSBCController::configureUSBRemoteWakeup: _powerStateACKRequested = 0x%X
+53109:AppleUSBCController::configureUSBRemoteWakeup: _powerStateACKRequested = 0x%X
+53110:%lldus AppleUSBCController::configureUSBRemoteWakeup: ACK'ing power state change
+53111:AppleUSBCController::configureUSBRemoteWakeup: ACK'ing power state change
+53112:%lldus AppleUSBCController::configureUSBRemoteWakeup: kIOAccessoryUSBRemoteWakeupOff
+53113:AppleUSBCController::configureUSBRemoteWakeup: kIOAccessoryUSBRemoteWakeupOff
+53114:%lldus AppleUSBCController<%p>::configureUSBRemoteWakeup - (2) grabbing lock.  On thread: %s
+53115:AppleUSBCController<%p>::configureUSBRemoteWakeup - (2) grabbing lock.  On thread: %s
+53116:%lldus AppleUSBCController<%p>::configureUSBRemoteWakeup - (2) got lock!
+53117:AppleUSBCController<%p>::configureUSBRemoteWakeup - (2) got lock!
+53118:%lldus AppleUSBCController::configureUSBRemoteWakeup: wrote kAceRegisterData1.  status = 0x%X
+53119:AppleUSBCController::configureUSBRemoteWakeup: wrote kAceRegisterData1.  status = 0x%X
+53120:%lldus AppleUSBCController::configureUSBRemoteWakeup: sent 'USBw'.  status = 0x%X
+53121:AppleUSBCController::configureUSBRemoteWakeup: sent 'USBw'.  status = 0x%X
+53122:%lldus AppleUSBCController::configureUSBRemoteWakeup: called _usbWakeControlFunction.  status = 0x%X
+53123:AppleUSBCController::configureUSBRemoteWakeup: called _usbWakeControlFunction.  status = 0x%X
+53124:%lldus AppleUSBCController::configureUSBRemoteWakeup: requesting reprobe
+53125:AppleUSBCController::configureUSBRemoteWakeup: requesting reprobe
+53126:%lldus AppleUSBCController::configureUSBRemoteWakeup: enabling
+53127:AppleUSBCController::configureUSBRemoteWakeup: enabling
+53128:%lldus AppleUSBCController::configureUSBRemoteWakeup: Configuring for low speed device
+53129:AppleUSBCController::configureUSBRemoteWakeup: Configuring for low speed device
+53130:%lldus AppleUSBCController::configureUSBRemoteWakeup: Configuring for full speed device
+53131:AppleUSBCController::configureUSBRemoteWakeup: Configuring for full speed device
+53132:%lldus AppleUSBCController::configureUSBRemoteWakeup: Configuring for no device
+53133:AppleUSBCController::configureUSBRemoteWakeup: Configuring for no device
+53134:%lldus AppleUSBCController::configureUSBRemoteWakeup: wrote kAceRegisterData1 (USBwParams = 0x%X).  status = 0x%X
+53135:AppleUSBCController::configureUSBRemoteWakeup: wrote kAceRegisterData1 (USBwParams = 0x%X).  status = 0x%X
+53136:%lldus AppleUSBCController<%p>::configureUSBRemoteWakeup - (3) grabbing lock.  On thread: %s
+53137:AppleUSBCController<%p>::configureUSBRemoteWakeup - (3) grabbing lock.  On thread: %s
+53138:%lldus AppleUSBCController<%p>::configureUSBRemoteWakeup - (3) got lock!
+53139:AppleUSBCController<%p>::configureUSBRemoteWakeup - (3) got lock!
+53140:%lldus AppleUSBCController<%p : %p>::configureUSBRemoteWakeup - error setting Ace SPS
+53141:AppleUSBCController<%p : %p>::configureUSBRemoteWakeup - error setting Ace SPS
+53142:%lldus AppleUSBCController<%p>::configureUSBRemoteWakeup -  USB wake should now be enabled.  ACK'ing power state change.  _interruptSource->disable()'d
+53143:AppleUSBCController<%p>::configureUSBRemoteWakeup -  USB wake should now be enabled.  ACK'ing power state change.  _interruptSource->disable()'d
+53144:%lldus AppleUSBCController::configureUSBRemoteWakeup: unknown case %u
+53145:AppleUSBCController::configureUSBRemoteWakeup: unknown case %u
+53146:%lldus AppleUSBCController<%p>::configureUSBRemoteWakeup - (4) grabbing lock.  On thread: %s
+53147:AppleUSBCController<%p>::configureUSBRemoteWakeup - (4) grabbing lock.  On thread: %s
+53148:%lldus AppleUSBCController<%p>::configureUSBRemoteWakeup - (4) got lock!
+53149:AppleUSBCController<%p>::configureUSBRemoteWakeup - (4) got lock!
+53150:%lldus AppleUSBCController::configureUSBRemoteWakeup: returning status = 0x%X
+53151:AppleUSBCController::configureUSBRemoteWakeup: returning status = 0x%X
+53152:%lldus AppleUSBCController::configureUSBRemoteWakeup: SAFETY!! Was still holding gate at end of method?
+53153:AppleUSBCController::configureUSBRemoteWakeup: SAFETY!! Was still holding gate at end of method?
+53154:%lldus AppleUSBCController<%p>::challengeCrypto - Incoming parameters:
+53155:AppleUSBCController<%p>::challengeCrypto - Incoming parameters:
+53156:%lldus AppleUSBCController<%p>::challengeCrypto - keyIndex: %llu
+53157:AppleUSBCController<%p>::challengeCrypto - keyIndex: %llu
+53158:%lldus AppleUSBCController<%p>::challengeCrypto - inCmd: %s
+53159:AppleUSBCController<%p>::challengeCrypto - inCmd: %s
+53160:%lldus AppleUSBCController<%p>::challengeCrypto - (%02X %02X %02X %02X %02X %02X %02X %02X)
+53161:AppleUSBCController<%p>::challengeCrypto - (%02X %02X %02X %02X %02X %02X %02X %02X)
+53162:%lldus AppleUSBCController<%p>::challengeCrypto - (initial) outRsp: %s
+53163:AppleUSBCController<%p>::challengeCrypto - (initial) outRsp: %s
+53164:%lldus AppleUSBCController<%p>::challengeCrypto - (initial) outToken: %s
+53165:AppleUSBCController<%p>::challengeCrypto - (initial) outToken: %s
+53166:%lldus AppleUSBCController<%p>::challengeCrypto - got lock!
+53167:AppleUSBCController<%p>::challengeCrypto - got lock!
+53168:%lldus AppleUSBCController<%p>::challengeCrypto - bufferDWords[0]: 0x%08X
+53169:AppleUSBCController<%p>::challengeCrypto - bufferDWords[0]: 0x%08X
+53170:%lldus AppleUSBCController<%p>::challengeCrypto - wrote kIECSRegisterData1: %s
+53171:AppleUSBCController<%p>::challengeCrypto - wrote kIECSRegisterData1: %s
+53172:%lldus AppleUSBCController<%p>::challengeCrypto - wrote kAceRegisterData1: %s
+53173:AppleUSBCController<%p>::challengeCrypto - wrote kAceRegisterData1: %s
+53174:%lldus AppleUSBCController::challengeCrypto: failed to write kAceRegisterData1.  status = 0x%X
+53175:AppleUSBCController::challengeCrypto: failed to write kAceRegisterData1.  status = 0x%X
+53176:%lldus AppleUSBCController<%p>::challengeCrypto - wrote kIECSRegisterCommand: %s
+53177:AppleUSBCController<%p>::challengeCrypto - wrote kIECSRegisterCommand: %s
+53178:%lldus AppleUSBCController<%p>::challengeCrypto - read kIECSRegisterCommand: %s
+53179:AppleUSBCController<%p>::challengeCrypto - read kIECSRegisterCommand: %s
+53180:%lldus AppleUSBCController::challengeCrypto: CRYm failed to complete - unsupported?
+53181:AppleUSBCController::challengeCrypto: CRYm failed to complete - unsupported?
+53182:%lldus AppleUSBCController::challengeCrypto: CRYm took approx %u msecs to complete
+53183:AppleUSBCController::challengeCrypto: CRYm took approx %u msecs to complete
+53184:%lldus AppleUSBCController::challengeCrypto: CRYm failed to complete - timed out? (time taken: approx %u msecs)
+53185:AppleUSBCController::challengeCrypto: CRYm failed to complete - timed out? (time taken: approx %u msecs)
+53186:%lldus AppleUSBCController<%p>::challengeCrypto - error executing 'CRYm': 0x%X
+53187:AppleUSBCController<%p>::challengeCrypto - error executing 'CRYm': 0x%X
+53188:%lldus AppleUSBCController<%p>::challengeCrypto - read kAceRegisterData1: %s
+53189:AppleUSBCController<%p>::challengeCrypto - read kAceRegisterData1: %s
+53190:%lldus AppleUSBCController<%p>::challengeCrypto
+53191:AppleUSBCController<%p>::challengeCrypto
+53192:%lldus AppleUSBCController<%p>::challengeCrypto - buffer (length byte trimmed): %s
+53193:AppleUSBCController<%p>::challengeCrypto - buffer (length byte trimmed): %s
+53194:%lldus AppleUSBCController<%p>::challengeCrypto - returned bufferDWords[0]: 0x%08X
+53195:AppleUSBCController<%p>::challengeCrypto - returned bufferDWords[0]: 0x%08X
+53196:%lldus AppleUSBCController<%p>::challengeCrypto - returned returnedKeyID: 0x%X
+53197:AppleUSBCController<%p>::challengeCrypto - returned returnedKeyID: 0x%X
+53198:%lldus AppleUSBCController<%p>::challengeCrypto - returned returnedCommand: 0x%X
+53199:AppleUSBCController<%p>::challengeCrypto - returned returnedCommand: 0x%X
+53200:%lldus AppleUSBCController<%p>::challengeCrypto - returned returnedMValue: 0x%hhX
+53201:AppleUSBCController<%p>::challengeCrypto - returned returnedMValue: 0x%hhX
+53202:%lldus AppleUSBCController<%p>::challengeCrypto - outRspLen: %llu bytes
+53203:AppleUSBCController<%p>::challengeCrypto - outRspLen: %llu bytes
+53204:%lldus AppleUSBCController<%p>::challengeCrypto - outRsp: %s
+53205:AppleUSBCController<%p>::challengeCrypto - outRsp: %s
+53206:%lldus AppleUSBCController<%p>::challengeCrypto - outToken: %s
+53207:AppleUSBCController<%p>::challengeCrypto - outToken: %s
+53208:%lldus AppleUSBCController<%p>::challengeCrypto - Data Register failed to read: 0x%04X
+53209:AppleUSBCController<%p>::challengeCrypto - Data Register failed to read: 0x%04X
+53210:%lldus AppleUSBCController<%p>::challengeCrypto - Got back unexpected command state: 0x%02X
+53211:AppleUSBCController<%p>::challengeCrypto - Got back unexpected command state: 0x%02X
+53216:%lldus AppleUSBCController<%p>::challengeCrypto - start.  Function locate done
+53217:AppleUSBCController<%p>::challengeCrypto - start.  Function locate done
+53218:%lldus AppleUSBCController::challengeCrypto: function found
+53219:AppleUSBCController::challengeCrypto: function found
+53220:%lldus AppleUSBCController::challengeCrypto: function not found
+53221:AppleUSBCController::challengeCrypto: function not found
+53222:%lldus AppleUSBCController<%p>::challengeCrypto - Outgoing parameters:
+53223:AppleUSBCController<%p>::challengeCrypto - Outgoing parameters:
+53228:%lldus AppleUSBCController<%p>::usbDataMonitor - error writing kAceRegisterData1 (status: 0x%X)
+53229:AppleUSBCController<%p>::usbDataMonitor - error writing kAceRegisterData1 (status: 0x%X)
+53230:%lldus AppleUSBCController<%p>::usbDataMonitor - error executing 'USBd'
+53231:AppleUSBCController<%p>::usbDataMonitor - error executing 'USBd'
+53232:%lldus AppleUSBCController<%p>::usbDataMonitor - error setting orientation: 0x%X
+53233:AppleUSBCController<%p>::usbDataMonitor - error setting orientation: 0x%X
+53234:%lldus AppleUSBCController<%p>::usbDataMonitor - _usbDataMonitorFunction->monitorData returned: 0x%X
+53235:AppleUSBCController<%p>::usbDataMonitor - _usbDataMonitorFunction->monitorData returned: 0x%X
+53236:%lldus AppleUSBCController<%p>::usbDataMonitor - not (yet) supported on this hardware (non-Ace1)
+53237:AppleUSBCController<%p>::usbDataMonitor - not (yet) supported on this hardware (non-Ace1)
+53238:%lldus AppleUSBCController<%p>::usbDataMonitor - error writing kAceRegisterData1 (aceStatus: 0x%X)
+53239:AppleUSBCController<%p>::usbDataMonitor - error writing kAceRegisterData1 (aceStatus: 0x%X)
+53240:%lldus AppleUSBCController<%p>::usbDataDetect - error writing kAceRegisterData1 (status: 0x%X)
+53241:AppleUSBCController<%p>::usbDataDetect - error writing kAceRegisterData1 (status: 0x%X)
+53242:%lldus AppleUSBCController<%p>::usbDataDetect - error setting orientation: 0x%X
+53243:AppleUSBCController<%p>::usbDataDetect - error setting orientation: 0x%X
+53244:%lldus AppleUSBCController<%p>::usbDataDetect - error writing kAceRegisterData1 (aceStatus: 0x%X)
+53245:AppleUSBCController<%p>::usbDataDetect - error writing kAceRegisterData1 (aceStatus: 0x%X)
+53246:%lldus AppleUSBCController<%p>::usbDataDetect - error executing 'USBd'
+53247:AppleUSBCController<%p>::usbDataDetect - error executing 'USBd'
+53248:%lldus AppleUSBCController<%p>::usbDataConnect - start.  type = %s, connected = %s
+53249:AppleUSBCController<%p>::usbDataConnect - start.  type = %s, connected = %s
+53252:%lldus AppleUSBCController<%p>::usbDataDetect - attempting to set orientation: 0x%X
+53253:AppleUSBCController<%p>::usbDataDetect - attempting to set orientation: 0x%X
+53254:%lldus AppleUSBCController<%p>::usbDataConnect - end.  status = 0x%X
+53255:AppleUSBCController<%p>::usbDataConnect - end.  status = 0x%X
+53256:%lldus !!!!! AppleUSBCController<%p>::readRegs - had to retry as status = 0x%X (remaing retries: %u)
+53257:!!!!! AppleUSBCController<%p>::readRegs - had to retry as status = 0x%X (remaing retries: %u)
+53258:%lldus !!!!! AppleUSBCController<%p>::readRegsGated - had to retry as status = 0x%X (remaing retries: %u)
+53259:!!!!! AppleUSBCController<%p>::readRegsGated - had to retry as status = 0x%X (remaing retries: %u)
+53260:%lldus !!!!! AppleUSBCController<%p>::writeRegs - had to retry as status = 0x%X (remaing retries: %u)
+53261:!!!!! AppleUSBCController<%p>::writeRegs - had to retry as status = 0x%X (remaing retries: %u)
+53262:%lldus !!!!! AppleUSBCController<%p>::writeRegsGated - had to retry as status = 0x%X (remaing retries: %u)
+53263:!!!!! AppleUSBCController<%p>::writeRegsGated - had to retry as status = 0x%X (remaing retries: %u)
+53264:%lldus !!!!! AppleUSBCController<%p>::hpmIECSCommand - had to retry as status = 0x%X (remaing retries: %u)
+53265:!!!!! AppleUSBCController<%p>::hpmIECSCommand - had to retry as status = 0x%X (remaing retries: %u)
+53266:%lldus AppleUSBCController<%p>::SleepWakeThreadEntry(%s)
+53269:AppleUSBCController<%p>::SleepWakeThreadEntry(%s)
+53270:%lldus AppleUSBCController<%p>::SleepWakeThreadEntry - grabbing lock.  On thread: %s
+53271:AppleUSBCController<%p>::SleepWakeThreadEntry - grabbing lock.  On thread: %s
+53272:%lldus AppleUSBCController<%p>::SleepWakeThreadEntry - got lock!
+53273:AppleUSBCController<%p>::SleepWakeThreadEntry - got lock!
+53274:%lldus AppleUSBCController<%p>::SleepWakeThreadEntry - enabling normal operation on Ace.  _interruptSource->enable()'d
+53275:AppleUSBCController<%p>::SleepWakeThreadEntry - enabling normal operation on Ace.  _interruptSource->enable()'d
+53276:%lldus AppleUSBCController<%p>::SleepThreadEntry - operationMode: %s, usbMode: %u, _remoteWakeEnabled: %s
+53278:AppleUSBCController<%p>::SleepThreadEntry - operationMode: %s, usbMode: %u, _remoteWakeEnabled: %s
+53279:%lldus AppleUSBCController<%p>::SleepThreadEntry - delaying power state change to allow USB wake to enable (or firmware update to complete)
+53280:AppleUSBCController<%p>::SleepThreadEntry - delaying power state change to allow USB wake to enable (or firmware update to complete)
+53281:%lldus AppleUSBCController<%p>::SleepThreadEntry -  ACK'ing power state change.
+53282:AppleUSBCController<%p>::SleepThreadEntry -  ACK'ing power state change.
+53283:%lldus AppleUSBCController<%p>::SleepThreadEntry -  *NOT* ACK'ing power state change.  _powerStateACKRequested not set
+53284:AppleUSBCController<%p>::SleepThreadEntry -  *NOT* ACK'ing power state change.  _powerStateACKRequested not set
+53285:%lldus AppleUSBCController<%p>::PowerStateThreadEntry(%u)
+53286:AppleUSBCController<%p>::PowerStateThreadEntry(%u)
+53287:%lldus AppleUSBCController<%p>::PowerStateThreadEntry - setSystemPowerState(%u) returned 0x%X
+53288:AppleUSBCController<%p>::PowerStateThreadEntry - setSystemPowerState(%u) returned 0x%X
+53289:%lldus AppleUSBCController::PowerStateThreadEntry: requesting reprobe
+53290:AppleUSBCController::PowerStateThreadEntry: requesting reprobe
+53291:%lldus **** AppleUSBCController<%p : %p>::PowerStateThreadEntry -     statusReg.bits.plugPresent = %u, dataStatusReg.bits.DataConnection = %u, dataStatusReg.bits.DPConnection = %u, _currentPowerState = %u, _usbcEnabled = %u, _remoteWakeEnabled = %u
+53292:**** AppleUSBCController<%p : %p>::PowerStateThreadEntry -     statusReg.bits.plugPresent = %u, dataStatusReg.bits.DataConnection = %u, dataStatusReg.bits.DPConnection = %u, _currentPowerState = %u, _usbcEnabled = %u, _remoteWakeEnabled = %u
+53293:%lldus **** AppleUSBCController<%p : %p>::PowerStateThreadEntry - Waiting for USBw to disable before setting Ace power state - statusReg.bits.plugPresent = %u, dataStatusReg.bits.DataConnection = %u, dataStatusReg.bits.DPConnection = %u, _currentPowerState = %u, _usbcEnabled = %u, _remoteWakeEnabled = %u
+53294:**** AppleUSBCController<%p : %p>::PowerStateThreadEntry - Waiting for USBw to disable before setting Ace power state - statusReg.bits.plugPresent = %u, dataStatusReg.bits.DataConnection = %u, dataStatusReg.bits.DPConnection = %u, _currentPowerState = %u, _usbcEnabled = %u, _remoteWakeEnabled = %u
+53295:%lldus AppleUSBCController<%p>::PowerStateThreadEntry - done
+53296:AppleUSBCController<%p>::PowerStateThreadEntry - done
+53297:%lldus AppleUSBCController::remoteWakeSafetyTimeoutGated: _powerStateACKRequested = 0x%X
+53298:AppleUSBCController::remoteWakeSafetyTimeoutGated: _powerStateACKRequested = 0x%X
+53299:%lldus AppleUSBCController::remoteWakeSafetyTimeoutGated: lock grabbed
+53300:AppleUSBCController::remoteWakeSafetyTimeoutGated: lock grabbed
+53301:%lldus AppleUSBCController::remoteWakeSafetyTimeoutGated: setSystemPowerState returned an error: 0x%X
+53302:AppleUSBCController::remoteWakeSafetyTimeoutGated: setSystemPowerState returned an error: 0x%X
+53303:%lldus AppleUSBCController::remoteWakeSafetyTimeoutGated: ACK'ing power state change
+53304:AppleUSBCController::remoteWakeSafetyTimeoutGated: ACK'ing power state change

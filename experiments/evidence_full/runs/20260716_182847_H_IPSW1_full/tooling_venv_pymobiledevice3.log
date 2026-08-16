@@ -1,0 +1,370 @@
+Collecting pymobiledevice3
+  Downloading pymobiledevice3-9.36.0-py3-none-any.whl.metadata (6.2 kB)
+Collecting construct>=2.9.29 (from pymobiledevice3)
+  Downloading construct-2.10.70-py3-none-any.whl.metadata (4.2 kB)
+Collecting construct-typing>=0.7.0 (from pymobiledevice3)
+  Downloading construct_typing-0.7.0-py3-none-any.whl.metadata (8.4 kB)
+Collecting asn1 (from pymobiledevice3)
+  Downloading asn1-3.3.0-py2.py3-none-any.whl.metadata (8.5 kB)
+Collecting coloredlogs (from pymobiledevice3)
+  Downloading coloredlogs-15.0.1-py2.py3-none-any.whl.metadata (12 kB)
+Collecting IPython (from pymobiledevice3)
+  Downloading ipython-8.18.1-py3-none-any.whl.metadata (6.0 kB)
+Collecting bpylist2>=4.0.1 (from pymobiledevice3)
+  Downloading bpylist2-4.1.1-py3-none-any.whl.metadata (5.5 kB)
+Collecting pygments (from pymobiledevice3)
+  Downloading pygments-2.20.0-py3-none-any.whl.metadata (2.5 kB)
+Collecting hexdump (from pymobiledevice3)
+  Using cached hexdump-3.3-py3-none-any.whl
+Collecting daemonize (from pymobiledevice3)
+  Downloading daemonize-2.5.0-py2.py3-none-any.whl.metadata (1.1 kB)
+Collecting gpxpy!=1.6.0,<1.7.0 (from pymobiledevice3)
+  Downloading gpxpy-1.6.2-py3-none-any.whl.metadata (5.9 kB)
+Collecting pykdebugparser>=1.2.7 (from pymobiledevice3)
+  Downloading pykdebugparser-1.2.8-py2.py3-none-any.whl.metadata (18 kB)
+Collecting pyusb>=1.2.1 (from pymobiledevice3)
+  Downloading pyusb-1.3.1-py3-none-any.whl.metadata (2.5 kB)
+Collecting tqdm (from pymobiledevice3)
+  Downloading tqdm-4.68.4-py3-none-any.whl.metadata (57 kB)
+Collecting requests (from pymobiledevice3)
+  Downloading requests-2.32.5-py3-none-any.whl.metadata (4.9 kB)
+Collecting xonsh (from pymobiledevice3)
+  Downloading xonsh-0.19.9-py39-none-any.whl.metadata (9.6 kB)
+Collecting parameter_decorators (from pymobiledevice3)
+  Downloading parameter_decorators-0.0.2-py2.py3-none-any.whl.metadata (42 kB)
+Collecting packaging (from pymobiledevice3)
+  Downloading packaging-26.2-py3-none-any.whl.metadata (3.5 kB)
+Collecting pygnuutils>=0.0.7 (from pymobiledevice3)
+  Downloading pygnuutils-0.1.1-py3-none-any.whl.metadata (43 kB)
+Collecting cryptography>=41.0.1 (from pymobiledevice3)
+  Downloading cryptography-49.0.0-cp39-abi3-macosx_11_0_arm64.whl.metadata (4.3 kB)
+Collecting pycrashreport>=2.0.0 (from pymobiledevice3)
+  Downloading pycrashreport-2.0.0-py3-none-any.whl.metadata (45 kB)
+Collecting fastapi>=0.93.0 (from pymobiledevice3)
+  Downloading fastapi-0.128.8-py3-none-any.whl.metadata (30 kB)
+Collecting uvicorn>=0.15.0 (from pymobiledevice3)
+  Downloading uvicorn-0.39.0-py3-none-any.whl.metadata (6.8 kB)
+Collecting wsproto (from pymobiledevice3)
+  Downloading wsproto-1.2.0-py3-none-any.whl.metadata (5.6 kB)
+Collecting Pillow (from pymobiledevice3)
+  Downloading pillow-11.3.0-cp39-cp39-macosx_11_0_arm64.whl.metadata (9.0 kB)
+Collecting inquirer3>=0.6.0 (from pymobiledevice3)
+  Downloading inquirer3-0.6.1-py3-none-any.whl.metadata (6.6 kB)
+Collecting ipsw_parser>=1.6.0 (from pymobiledevice3)
+  Downloading ipsw_parser-1.7.3-py3-none-any.whl.metadata (43 kB)
+Collecting ifaddr (from pymobiledevice3)
+  Downloading ifaddr-0.2.0-py3-none-any.whl.metadata (4.9 kB)
+Collecting hyperframe (from pymobiledevice3)
+  Downloading hyperframe-6.1.0-py3-none-any.whl.metadata (4.3 kB)
+Collecting srptools (from pymobiledevice3)
+  Downloading srptools-1.0.1-py2.py3-none-any.whl.metadata (6.4 kB)
+Collecting qh3<2,>=1.0.0 (from pymobiledevice3)
+  Downloading qh3-1.9.4-cp37-abi3-macosx_10_12_x86_64.macosx_11_0_arm64.macosx_10_12_universal2.whl.metadata (5.1 kB)
+Collecting developer_disk_image>=0.0.2 (from pymobiledevice3)
+  Downloading developer_disk_image-0.2.0-py3-none-any.whl.metadata (2.2 kB)
+Collecting opack2 (from pymobiledevice3)
+  Downloading opack2-0.0.1-py3-none-any.whl.metadata (41 kB)
+Collecting psutil (from pymobiledevice3)
+  Downloading psutil-7.2.2-cp36-abi3-macosx_11_0_arm64.whl.metadata (22 kB)
+Collecting pytun-pmd3>=3.0.3 (from pymobiledevice3)
+  Downloading pytun_pmd3-3.0.3-py3-none-any.whl.metadata (2.4 kB)
+Collecting prompt_toolkit (from pymobiledevice3)
+  Downloading prompt_toolkit-3.0.52-py3-none-any.whl.metadata (6.4 kB)
+Collecting sslpsk-pmd3>=1.0.3 (from pymobiledevice3)
+  Downloading sslpsk_pmd3-1.0.3-cp39-cp39-macosx_11_0_arm64.whl.metadata (14 kB)
+Collecting python-pcapng>=2.1.1 (from pymobiledevice3)
+  Downloading python_pcapng-2.1.1-py3-none-any.whl.metadata (7.6 kB)
+Collecting plumbum (from pymobiledevice3)
+  Downloading plumbum-2.0.1-py3-none-any.whl.metadata (8.5 kB)
+Collecting pyimg4>=0.8.8 (from pymobiledevice3)
+  Downloading pyimg4-0.8.8-py3-none-any.whl.metadata (4.3 kB)
+Collecting pyiosbackup>=0.2.4 (from pymobiledevice3)
+  Downloading pyiosbackup-0.2.4-py3-none-any.whl.metadata (44 kB)
+Collecting typer<0.24.0,>=0.23.2 (from pymobiledevice3)
+  Downloading typer-0.23.2-py3-none-any.whl.metadata (16 kB)
+Collecting typer-injector>=0.2.0 (from pymobiledevice3)
+  Downloading typer_injector-0.3.0-py3-none-any.whl.metadata (3.1 kB)
+Collecting defusedxml (from pymobiledevice3)
+  Downloading defusedxml-0.7.1-py2.py3-none-any.whl.metadata (32 kB)
+Collecting pmd-pytcp>=0.1.0 (from pymobiledevice3)
+  Downloading pmd_pytcp-0.1.0-py3-none-any.whl.metadata (10 kB)
+Collecting click>=8.0.0 (from typer<0.24.0,>=0.23.2->pymobiledevice3)
+  Downloading click-8.1.8-py3-none-any.whl.metadata (2.3 kB)
+Collecting shellingham>=1.3.0 (from typer<0.24.0,>=0.23.2->pymobiledevice3)
+  Downloading shellingham-1.5.4-py2.py3-none-any.whl.metadata (3.5 kB)
+Collecting rich>=12.3.0 (from typer<0.24.0,>=0.23.2->pymobiledevice3)
+  Downloading rich-15.0.0-py3-none-any.whl.metadata (18 kB)
+Collecting annotated-doc>=0.0.2 (from typer<0.24.0,>=0.23.2->pymobiledevice3)
+  Downloading annotated_doc-0.0.4-py3-none-any.whl.metadata (6.6 kB)
+Collecting typing_extensions>=4.6.0 (from construct-typing>=0.7.0->pymobiledevice3)
+  Downloading typing_extensions-4.16.0-py3-none-any.whl.metadata (3.3 kB)
+Collecting cffi>=2.0.0 (from cryptography>=41.0.1->pymobiledevice3)
+  Downloading cffi-2.0.0-cp39-cp39-macosx_11_0_arm64.whl.metadata (2.6 kB)
+Collecting pycparser (from cffi>=2.0.0->cryptography>=41.0.1->pymobiledevice3)
+  Downloading pycparser-2.23-py3-none-any.whl.metadata (993 bytes)
+Collecting starlette<1.0.0,>=0.40.0 (from fastapi>=0.93.0->pymobiledevice3)
+  Downloading starlette-0.49.3-py3-none-any.whl.metadata (6.4 kB)
+Collecting pydantic>=2.7.0 (from fastapi>=0.93.0->pymobiledevice3)
+  Downloading pydantic-2.13.4-py3-none-any.whl.metadata (109 kB)
+Collecting typing-inspection>=0.4.2 (from fastapi>=0.93.0->pymobiledevice3)
+  Downloading typing_inspection-0.4.2-py3-none-any.whl.metadata (2.6 kB)
+Collecting anyio<5,>=3.6.2 (from starlette<1.0.0,>=0.40.0->fastapi>=0.93.0->pymobiledevice3)
+  Downloading anyio-4.12.1-py3-none-any.whl.metadata (4.3 kB)
+Collecting exceptiongroup>=1.0.2 (from anyio<5,>=3.6.2->starlette<1.0.0,>=0.40.0->fastapi>=0.93.0->pymobiledevice3)
+  Downloading exceptiongroup-1.3.1-py3-none-any.whl.metadata (6.7 kB)
+Collecting idna>=2.8 (from anyio<5,>=3.6.2->starlette<1.0.0,>=0.40.0->fastapi>=0.93.0->pymobiledevice3)
+  Downloading idna-3.18-py3-none-any.whl.metadata (6.1 kB)
+Collecting blessed<2.0.0,>=1.20.0 (from inquirer3>=0.6.0->pymobiledevice3)
+  Downloading blessed-1.47.0-py3-none-any.whl.metadata (13 kB)
+Collecting editor<2.0.0,>=1.6.6 (from inquirer3>=0.6.0->pymobiledevice3)
+  Downloading editor-1.6.6-py3-none-any.whl.metadata (2.3 kB)
+Collecting readchar<5.0.0,>=4.0.6 (from inquirer3>=0.6.0->pymobiledevice3)
+  Downloading readchar-4.2.2-py3-none-any.whl.metadata (7.5 kB)
+Collecting wcwidth>=0.8.1 (from blessed<2.0.0,>=1.20.0->inquirer3>=0.6.0->pymobiledevice3)
+  Downloading wcwidth-0.8.2-py3-none-any.whl.metadata (43 kB)
+Collecting jinxed<3,>=2.1 (from blessed<2.0.0,>=1.20.0->inquirer3>=0.6.0->pymobiledevice3)
+  Downloading jinxed-2.1.0-py2.py3-none-any.whl.metadata (7.2 kB)
+Collecting runs (from editor<2.0.0,>=1.6.6->inquirer3>=0.6.0->pymobiledevice3)
+  Downloading runs-1.2.2-py3-none-any.whl.metadata (10 kB)
+Collecting xmod (from editor<2.0.0,>=1.6.6->inquirer3>=0.6.0->pymobiledevice3)
+  Downloading xmod-1.8.1-py3-none-any.whl.metadata (1.8 kB)
+Collecting remotezip2 (from ipsw_parser>=1.6.0->pymobiledevice3)
+  Downloading remotezip2-0.0.2-py3-none-any.whl.metadata (1.2 kB)
+Collecting pmd-net-addr==0.0.2 (from pmd-pytcp>=0.1.0->pymobiledevice3)
+  Downloading pmd_net_addr-0.0.2-py3-none-any.whl.metadata (7.4 kB)
+Collecting pmd-net-proto==0.0.2 (from pmd-pytcp>=0.1.0->pymobiledevice3)
+  Downloading pmd_net_proto-0.0.2-py3-none-any.whl.metadata (6.2 kB)
+Collecting annotated-types>=0.6.0 (from pydantic>=2.7.0->fastapi>=0.93.0->pymobiledevice3)
+  Downloading annotated_types-0.7.0-py3-none-any.whl.metadata (15 kB)
+Collecting pydantic-core==2.46.4 (from pydantic>=2.7.0->fastapi>=0.93.0->pymobiledevice3)
+  Downloading pydantic_core-2.46.4-cp39-cp39-macosx_11_0_arm64.whl.metadata (6.6 kB)
+Collecting apple-compress>=0.2.3 (from pyimg4>=0.8.8->pymobiledevice3)
+  Downloading apple_compress-0.2.3-py3-none-any.whl.metadata (2.1 kB)
+Collecting asn1 (from pymobiledevice3)
+  Downloading asn1-2.8.0-py2.py3-none-any.whl.metadata (6.0 kB)
+Collecting pycryptodome>=3.18.0 (from pyimg4>=0.8.8->pymobiledevice3)
+  Downloading pycryptodome-3.23.0-cp37-abi3-macosx_10_9_universal2.whl.metadata (3.4 kB)
+Collecting pylzss==0.3.4 (from pyimg4>=0.8.8->pymobiledevice3)
+  Downloading pylzss-0.3.4-cp39-cp39-macosx_11_0_arm64.whl.metadata (766 bytes)
+Collecting enum-compat (from asn1->pymobiledevice3)
+  Downloading enum_compat-0.0.3-py3-none-any.whl.metadata (954 bytes)
+Collecting loguru<0.8.0,>=0.7.2 (from apple-compress>=0.2.3->pyimg4>=0.8.8->pymobiledevice3)
+  Downloading loguru-0.7.3-py3-none-any.whl.metadata (22 kB)
+Collecting termcolor (from pykdebugparser>=1.2.7->pymobiledevice3)
+  Downloading termcolor-3.1.0-py3-none-any.whl.metadata (6.4 kB)
+Collecting markdown-it-py>=2.2.0 (from rich>=12.3.0->typer<0.24.0,>=0.23.2->pymobiledevice3)
+  Downloading markdown_it_py-3.0.0-py3-none-any.whl.metadata (6.9 kB)
+Collecting mdurl~=0.1 (from markdown-it-py>=2.2.0->rich>=12.3.0->typer<0.24.0,>=0.23.2->pymobiledevice3)
+  Downloading mdurl-0.1.2-py3-none-any.whl.metadata (1.6 kB)
+Collecting h11>=0.8 (from uvicorn>=0.15.0->pymobiledevice3)
+  Downloading h11-0.16.0-py3-none-any.whl.metadata (8.3 kB)
+Collecting humanfriendly>=9.1 (from coloredlogs->pymobiledevice3)
+  Downloading humanfriendly-10.0-py2.py3-none-any.whl.metadata (9.2 kB)
+Collecting decorator (from IPython->pymobiledevice3)
+  Downloading decorator-5.3.1-py3-none-any.whl.metadata (3.9 kB)
+Collecting jedi>=0.16 (from IPython->pymobiledevice3)
+  Downloading jedi-0.19.2-py2.py3-none-any.whl.metadata (22 kB)
+Collecting matplotlib-inline (from IPython->pymobiledevice3)
+  Downloading matplotlib_inline-0.2.2-py3-none-any.whl.metadata (2.4 kB)
+Collecting stack-data (from IPython->pymobiledevice3)
+  Downloading stack_data-0.6.3-py3-none-any.whl.metadata (18 kB)
+Collecting traitlets>=5 (from IPython->pymobiledevice3)
+  Downloading traitlets-5.15.1-py3-none-any.whl.metadata (10 kB)
+Collecting pexpect>4.3 (from IPython->pymobiledevice3)
+  Downloading pexpect-4.9.0-py2.py3-none-any.whl.metadata (2.5 kB)
+Collecting parso<0.9.0,>=0.8.4 (from jedi>=0.16->IPython->pymobiledevice3)
+  Downloading parso-0.8.7-py2.py3-none-any.whl.metadata (8.2 kB)
+Collecting ptyprocess>=0.5 (from pexpect>4.3->IPython->pymobiledevice3)
+  Downloading ptyprocess-0.7.0-py2.py3-none-any.whl.metadata (1.3 kB)
+Collecting arrow (from opack2->pymobiledevice3)
+  Downloading arrow-1.4.0-py3-none-any.whl.metadata (7.7 kB)
+Collecting python-dateutil>=2.7.0 (from arrow->opack2->pymobiledevice3)
+  Downloading python_dateutil-2.9.0.post0-py2.py3-none-any.whl.metadata (8.4 kB)
+Collecting tzdata (from arrow->opack2->pymobiledevice3)
+  Downloading tzdata-2026.3-py2.py3-none-any.whl.metadata (1.4 kB)
+Collecting six>=1.5 (from python-dateutil>=2.7.0->arrow->opack2->pymobiledevice3)
+  Downloading six-1.17.0-py2.py3-none-any.whl.metadata (1.7 kB)
+Collecting charset_normalizer<4,>=2 (from requests->pymobiledevice3)
+  Downloading charset_normalizer-3.4.9-cp39-cp39-macosx_10_9_universal2.whl.metadata (41 kB)
+Collecting urllib3<3,>=1.21.1 (from requests->pymobiledevice3)
+  Downloading urllib3-2.6.3-py3-none-any.whl.metadata (6.9 kB)
+Collecting certifi>=2017.4.17 (from requests->pymobiledevice3)
+  Downloading certifi-2026.6.17-py3-none-any.whl.metadata (2.5 kB)
+Collecting executing>=1.2.0 (from stack-data->IPython->pymobiledevice3)
+  Downloading executing-2.2.1-py2.py3-none-any.whl.metadata (8.9 kB)
+Collecting asttokens>=2.1.0 (from stack-data->IPython->pymobiledevice3)
+  Downloading asttokens-3.0.2-py3-none-any.whl.metadata (5.7 kB)
+Collecting pure-eval (from stack-data->IPython->pymobiledevice3)
+  Downloading pure_eval-0.2.3-py3-none-any.whl.metadata (6.3 kB)
+Downloading pymobiledevice3-9.36.0-py3-none-any.whl (1.0 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.0/1.0 MB 3.0 MB/s  0:00:00
+
+Downloading gpxpy-1.6.2-py3-none-any.whl (42 kB)
+Downloading qh3-1.9.4-cp37-abi3-macosx_10_12_x86_64.macosx_11_0_arm64.macosx_10_12_universal2.whl (4.4 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 4.4/4.4 MB 3.3 MB/s  0:00:01
+
+Downloading typer-0.23.2-py3-none-any.whl (56 kB)
+Downloading annotated_doc-0.0.4-py3-none-any.whl (5.3 kB)
+Downloading bpylist2-4.1.1-py3-none-any.whl (16 kB)
+Downloading click-8.1.8-py3-none-any.whl (98 kB)
+Downloading construct-2.10.70-py3-none-any.whl (63 kB)
+Downloading construct_typing-0.7.0-py3-none-any.whl (24 kB)
+Downloading cryptography-49.0.0-cp39-abi3-macosx_11_0_arm64.whl (4.0 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 4.0/4.0 MB 4.5 MB/s  0:00:00
+
+Downloading cffi-2.0.0-cp39-cp39-macosx_11_0_arm64.whl (180 kB)
+Downloading developer_disk_image-0.2.0-py3-none-any.whl (4.6 kB)
+Downloading fastapi-0.128.8-py3-none-any.whl (103 kB)
+Downloading starlette-0.49.3-py3-none-any.whl (74 kB)
+Downloading anyio-4.12.1-py3-none-any.whl (113 kB)
+Downloading exceptiongroup-1.3.1-py3-none-any.whl (16 kB)
+Downloading idna-3.18-py3-none-any.whl (65 kB)
+Downloading inquirer3-0.6.1-py3-none-any.whl (18 kB)
+Downloading blessed-1.47.0-py3-none-any.whl (131 kB)
+Downloading editor-1.6.6-py3-none-any.whl (4.0 kB)
+Downloading jinxed-2.1.0-py2.py3-none-any.whl (104 kB)
+Downloading readchar-4.2.2-py3-none-any.whl (9.4 kB)
+Downloading ipsw_parser-1.7.3-py3-none-any.whl (39 kB)
+Downloading pmd_pytcp-0.1.0-py3-none-any.whl (755 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 756.0/756.0 kB 3.5 MB/s  0:00:00
+
+Downloading pmd_net_addr-0.0.2-py3-none-any.whl (69 kB)
+Downloading pmd_net_proto-0.0.2-py3-none-any.whl (500 kB)
+Downloading pycrashreport-2.0.0-py3-none-any.whl (34 kB)
+Downloading pydantic-2.13.4-py3-none-any.whl (472 kB)
+Downloading pydantic_core-2.46.4-cp39-cp39-macosx_11_0_arm64.whl (2.0 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.0/2.0 MB 6.0 MB/s  0:00:00
+
+Downloading annotated_types-0.7.0-py3-none-any.whl (13 kB)
+Downloading pygnuutils-0.1.1-py3-none-any.whl (46 kB)
+Downloading pyimg4-0.8.8-py3-none-any.whl (16 kB)
+Downloading pylzss-0.3.4-cp39-cp39-macosx_11_0_arm64.whl (21 kB)
+Downloading asn1-2.8.0-py2.py3-none-any.whl (10 kB)
+Downloading apple_compress-0.2.3-py3-none-any.whl (6.2 kB)
+Downloading loguru-0.7.3-py3-none-any.whl (61 kB)
+Downloading pycryptodome-3.23.0-cp37-abi3-macosx_10_9_universal2.whl (2.5 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.5/2.5 MB 6.4 MB/s  0:00:00
+
+Downloading pyiosbackup-0.2.4-py3-none-any.whl (38 kB)
+Downloading pykdebugparser-1.2.8-py2.py3-none-any.whl (77 kB)
+Downloading python_pcapng-2.1.1-py3-none-any.whl (33 kB)
+Downloading pytun_pmd3-3.0.3-py3-none-any.whl (766 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 766.5/766.5 kB 7.9 MB/s  0:00:00
+
+Downloading pyusb-1.3.1-py3-none-any.whl (58 kB)
+Downloading rich-15.0.0-py3-none-any.whl (310 kB)
+Downloading pygments-2.20.0-py3-none-any.whl (1.2 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.2/1.2 MB 6.8 MB/s  0:00:00
+
+Downloading markdown_it_py-3.0.0-py3-none-any.whl (87 kB)
+Downloading mdurl-0.1.2-py3-none-any.whl (10.0 kB)
+Downloading shellingham-1.5.4-py2.py3-none-any.whl (9.8 kB)
+Downloading sslpsk_pmd3-1.0.3-cp39-cp39-macosx_11_0_arm64.whl (25 kB)
+Downloading typer_injector-0.3.0-py3-none-any.whl (7.6 kB)
+Downloading typing_extensions-4.16.0-py3-none-any.whl (45 kB)
+Downloading typing_inspection-0.4.2-py3-none-any.whl (14 kB)
+Downloading uvicorn-0.39.0-py3-none-any.whl (68 kB)
+Downloading h11-0.16.0-py3-none-any.whl (37 kB)
+Downloading wcwidth-0.8.2-py3-none-any.whl (323 kB)
+Downloading coloredlogs-15.0.1-py2.py3-none-any.whl (46 kB)
+Downloading humanfriendly-10.0-py2.py3-none-any.whl (86 kB)
+Downloading daemonize-2.5.0-py2.py3-none-any.whl (5.2 kB)
+Downloading defusedxml-0.7.1-py2.py3-none-any.whl (25 kB)
+Downloading enum_compat-0.0.3-py3-none-any.whl (1.3 kB)
+Downloading hyperframe-6.1.0-py3-none-any.whl (13 kB)
+Downloading ifaddr-0.2.0-py3-none-any.whl (12 kB)
+Downloading ipython-8.18.1-py3-none-any.whl (808 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 808.2/808.2 kB 8.3 MB/s  0:00:00
+
+Downloading prompt_toolkit-3.0.52-py3-none-any.whl (391 kB)
+Downloading jedi-0.19.2-py2.py3-none-any.whl (1.6 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.6/1.6 MB 5.1 MB/s  0:00:00
+
+Downloading parso-0.8.7-py2.py3-none-any.whl (107 kB)
+Downloading pexpect-4.9.0-py2.py3-none-any.whl (63 kB)
+Downloading ptyprocess-0.7.0-py2.py3-none-any.whl (13 kB)
+Downloading traitlets-5.15.1-py3-none-any.whl (85 kB)
+Downloading decorator-5.3.1-py3-none-any.whl (10 kB)
+Downloading matplotlib_inline-0.2.2-py3-none-any.whl (9.5 kB)
+Downloading opack2-0.0.1-py3-none-any.whl (29 kB)
+Downloading arrow-1.4.0-py3-none-any.whl (68 kB)
+Downloading python_dateutil-2.9.0.post0-py2.py3-none-any.whl (229 kB)
+Downloading six-1.17.0-py2.py3-none-any.whl (11 kB)
+Downloading packaging-26.2-py3-none-any.whl (100 kB)
+Downloading parameter_decorators-0.0.2-py2.py3-none-any.whl (30 kB)
+Downloading pillow-11.3.0-cp39-cp39-macosx_11_0_arm64.whl (4.7 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 4.7/4.7 MB 7.4 MB/s  0:00:00
+
+Downloading plumbum-2.0.1-py3-none-any.whl (164 kB)
+Downloading psutil-7.2.2-cp36-abi3-macosx_11_0_arm64.whl (129 kB)
+Downloading pycparser-2.23-py3-none-any.whl (118 kB)
+Downloading remotezip2-0.0.2-py3-none-any.whl (6.1 kB)
+Downloading requests-2.32.5-py3-none-any.whl (64 kB)
+Downloading charset_normalizer-3.4.9-cp39-cp39-macosx_10_9_universal2.whl (306 kB)
+Downloading urllib3-2.6.3-py3-none-any.whl (131 kB)
+Downloading certifi-2026.6.17-py3-none-any.whl (133 kB)
+Downloading runs-1.2.2-py3-none-any.whl (7.0 kB)
+Downloading srptools-1.0.1-py2.py3-none-any.whl (13 kB)
+Downloading stack_data-0.6.3-py3-none-any.whl (24 kB)
+Downloading asttokens-3.0.2-py3-none-any.whl (28 kB)
+Downloading executing-2.2.1-py2.py3-none-any.whl (28 kB)
+Downloading pure_eval-0.2.3-py3-none-any.whl (11 kB)
+Downloading termcolor-3.1.0-py3-none-any.whl (7.7 kB)
+Downloading tqdm-4.68.4-py3-none-any.whl (676 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 676.6/676.6 kB 9.1 MB/s  0:00:00
+
+Downloading tzdata-2026.3-py2.py3-none-any.whl (348 kB)
+Downloading wsproto-1.2.0-py3-none-any.whl (24 kB)
+Downloading xmod-1.8.1-py3-none-any.whl (4.6 kB)
+Downloading xonsh-0.19.9-py39-none-any.whl (637 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 637.4/637.4 kB 9.6 MB/s  0:00:00
+
+Installing collected packages: pylzss, pure-eval, ptyprocess, jinxed, ifaddr, hexdump, enum-compat, daemonize, xonsh, xmod, wcwidth, urllib3, tzdata, typing_extensions, traitlets, tqdm, termcolor, sslpsk-pmd3, six, shellingham, remotezip2, readchar, qh3, pyusb, pytun-pmd3, python-pcapng, pygments, pycryptodome, pycparser, psutil, Pillow, pexpect, parso, parameter_decorators, packaging, mdurl, loguru, idna, hyperframe, humanfriendly, h11, gpxpy, executing, defusedxml, decorator, construct, click, charset_normalizer, certifi, bpylist2, asttokens, asn1, annotated-types, annotated-doc, wsproto, uvicorn, typing-inspection, stack-data, srptools, runs, requests, python-dateutil, pykdebugparser, pygnuutils, pydantic-core, prompt_toolkit, pmd-net-addr, plumbum, matplotlib-inline, markdown-it-py, jedi, exceptiongroup, construct-typing, coloredlogs, cffi, blessed, apple-compress, rich, pyimg4, pydantic, pmd-net-proto, IPython, editor, developer_disk_image, cryptography, arrow, anyio, typer, starlette, pyiosbackup, pmd-pytcp, opack2, inquirer3, typer-injector, pycrashreport, ipsw_parser, fastapi, pymobiledevice3
+ERROR: Exception:
+Traceback (most recent call last):
+  File "/Applications/Xcode.app/Contents/Developer/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/py_compile.py", line 144, in compile
+    code = loader.source_to_code(source_bytes, dfile or file,
+  File "<frozen importlib._bootstrap_external>", line 913, in source_to_code
+  File "<frozen importlib._bootstrap>", line 228, in _call_with_frames_removed
+  File "/Users/<USER>/Desktop/HomePod_Recovery_Research/.venv_mobile/lib/python3.9/site-packages/xonsh/parsers/v310.py", line 79
+    match list(p):
+          ^
+SyntaxError: invalid syntax
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Applications/Xcode.app/Contents/Developer/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/compileall.py", line 238, in compile_file
+    ok = py_compile.compile(fullname, cfile, dfile, True,
+  File "/Applications/Xcode.app/Contents/Developer/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/py_compile.py", line 150, in compile
+    raise py_exc
+py_compile.PyCompileError:   File "/Users/<USER>/Desktop/HomePod_Recovery_Research/.venv_mobile/lib/python3.9/site-packages/xonsh/parsers/v310.py", line 79
+    match list(p):
+          ^
+SyntaxError: invalid syntax
+
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/<USER>/Desktop/HomePod_Recovery_Research/.venv_mobile/lib/python3.9/site-packages/pip/_internal/cli/base_command.py", line 107, in _run_wrapper
+    status = _inner_run()
+  File "/Users/<USER>/Desktop/HomePod_Recovery_Research/.venv_mobile/lib/python3.9/site-packages/pip/_internal/cli/base_command.py", line 98, in _inner_run
+    return self.run(options, args)
+  File "/Users/<USER>/Desktop/HomePod_Recovery_Research/.venv_mobile/lib/python3.9/site-packages/pip/_internal/cli/req_command.py", line 96, in wrapper
+    return func(self, options, args)
+  File "/Users/<USER>/Desktop/HomePod_Recovery_Research/.venv_mobile/lib/python3.9/site-packages/pip/_internal/commands/install.py", line 462, in run
+    installed = install_given_reqs(
+  File "/Users/<USER>/Desktop/HomePod_Recovery_Research/.venv_mobile/lib/python3.9/site-packages/pip/_internal/req/__init__.py", line 84, in install_given_reqs
+    requirement.install(
+  File "/Users/<USER>/Desktop/HomePod_Recovery_Research/.venv_mobile/lib/python3.9/site-packages/pip/_internal/req/req_install.py", line 781, in install
+    install_wheel(
+  File "/Users/<USER>/Desktop/HomePod_Recovery_Research/.venv_mobile/lib/python3.9/site-packages/pip/_internal/operations/install/wheel.py", line 736, in install_wheel
+    _install_wheel(
+  File "/Users/<USER>/Desktop/HomePod_Recovery_Research/.venv_mobile/lib/python3.9/site-packages/pip/_internal/operations/install/wheel.py", line 622, in _install_wheel
+    success = compileall.compile_file(path, force=True, quiet=True)
+  File "/Applications/Xcode.app/Contents/Developer/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/compileall.py", line 255, in compile_file
+    msg = err.msg.encode(sys.stdout.encoding,
+TypeError: encode() argument 'encoding' must be str, not None
+
+

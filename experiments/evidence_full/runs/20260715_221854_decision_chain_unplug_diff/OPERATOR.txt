@@ -1,0 +1,6 @@
+ENTSCHEIDUNGSKETTE — Unplug-Diff:
+1. Mac-USB abziehen, nur Apple-Netzteil, warten bis AirPlay wieder geht.
+2. Schreibe: dc unplug
+3. Warte auf Messung (~1 min).
+4. Mac-USB wieder stecken.
+5. Schreibe: dc replug

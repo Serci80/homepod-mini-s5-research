@@ -1,0 +1,21 @@
+Executable=/System/Library/PrivateFrameworks/CloudSettings.framework/Versions/A/XPCServices/MouseCloudSettingsXPCService.xpc/Contents/MacOS/MouseCloudSettingsXPCService
+Identifier=com.apple.cloudsettings.mouse
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=758 flags=0x0(none) hashes=13+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=f5e8e1773001f02e3f9ec9a2fe6b96a8869fad59
+CandidateCDHashFull sha256=f5e8e1773001f02e3f9ec9a2fe6b96a8869fad59cea914de62fc3723b5e34b92
+Hash choices=sha256
+CMSDigest=f5e8e1773001f02e3f9ec9a2fe6b96a8869fad59cea914de62fc3723b5e34b92
+CMSDigestType=2
+CDHash=f5e8e1773001f02e3f9ec9a2fe6b96a8869fad59
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:37:20 AM
+Info.plist entries=21
+TeamIdentifier=not set
+Sealed Resources version=2 rules=3 files=0
+Internal requirements count=1 size=80

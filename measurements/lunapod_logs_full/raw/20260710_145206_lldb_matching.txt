@@ -1,0 +1,115 @@
+(lldb) target create "/usr/libexec/remotectl"
+Current executable set to '/usr/libexec/remotectl' (arm64e).
+(lldb) disassemble -n remote_device_copy_device_matching -c 60
+RemoteServiceDiscovery`remote_device_copy_device_matching:
+RemoteServiceDiscovery[0x19c403e28] <+0>:   pacibsp 
+RemoteServiceDiscovery[0x19c403e2c] <+4>:   sub    sp, sp, #0xe0
+RemoteServiceDiscovery[0x19c403e30] <+8>:   stp    x28, x27, [sp, #0x80]
+RemoteServiceDiscovery[0x19c403e34] <+12>:  stp    x26, x25, [sp, #0x90]
+RemoteServiceDiscovery[0x19c403e38] <+16>:  stp    x24, x23, [sp, #0xa0]
+RemoteServiceDiscovery[0x19c403e3c] <+20>:  stp    x22, x21, [sp, #0xb0]
+RemoteServiceDiscovery[0x19c403e40] <+24>:  stp    x20, x19, [sp, #0xc0]
+RemoteServiceDiscovery[0x19c403e44] <+28>:  stp    x29, x30, [sp, #0xd0]
+RemoteServiceDiscovery[0x19c403e48] <+32>:  add    x29, sp, #0xd0
+RemoteServiceDiscovery[0x19c403e4c] <+36>:  adrp   x8, 304068
+RemoteServiceDiscovery[0x19c403e50] <+40>:  ldr    x8, [x8, #0xa58]
+RemoteServiceDiscovery[0x19c403e54] <+44>:  ldr    x8, [x8]
+RemoteServiceDiscovery[0x19c403e58] <+48>:  stur   x8, [x29, #-0x58]
+RemoteServiceDiscovery[0x19c403e5c] <+52>:  bl     0x19c40c440               ; symbol stub for: objc_retain
+RemoteServiceDiscovery[0x19c403e60] <+56>:  mov    x19, x0
+RemoteServiceDiscovery[0x19c403e64] <+60>:  mov    x0, #0x0                  ; =0 
+RemoteServiceDiscovery[0x19c403e68] <+64>:  mov    x1, #0x0                  ; =0 
+RemoteServiceDiscovery[0x19c403e6c] <+68>:  mov    x2, #0x0                  ; =0 
+RemoteServiceDiscovery[0x19c403e70] <+72>:  bl     0x19c40c750               ; symbol stub for: xpc_dictionary_create
+RemoteServiceDiscovery[0x19c403e74] <+76>:  mov    x21, x0
+RemoteServiceDiscovery[0x19c403e78] <+80>:  adrp   x1, 10
+RemoteServiceDiscovery[0x19c403e7c] <+84>:  add    x1, x1, #0x1e1            ; "cmd"
+RemoteServiceDiscovery[0x19c403e80] <+88>:  adrp   x2, 10
+RemoteServiceDiscovery[0x19c403e84] <+92>:  add    x2, x2, #0xa64            ; "get_device"
+RemoteServiceDiscovery[0x19c403e88] <+96>:  bl     0x19c40c830               ; symbol stub for: xpc_dictionary_set_string
+RemoteServiceDiscovery[0x19c403e8c] <+100>: adrp   x26, 346338
+RemoteServiceDiscovery[0x19c403e90] <+104>: add    x26, x26, #0x990          ; __block_descriptor_40_e8_32bs_e33_v16?0"NSObject<OS_xpc_object>"8l + 72
+RemoteServiceDiscovery[0x19c403e94] <+108>: mov    w27, #0x4                 ; =4 
+RemoteServiceDiscovery[0x19c403e98] <+112>: adrp   x28, 304069
+RemoteServiceDiscovery[0x19c403e9c] <+116>: ldr    x28, [x28, #0x4e0]
+RemoteServiceDiscovery[0x19c403ea0] <+120>: adrp   x8, 9
+RemoteServiceDiscovery[0x19c403ea4] <+124>: ldr    d0, [x8, #0xe68]
+RemoteServiceDiscovery[0x19c403ea8] <+128>: str    q0, [sp]
+RemoteServiceDiscovery[0x19c403eac] <+132>: adrp   x22, 11
+RemoteServiceDiscovery[0x19c403eb0] <+136>: add    x22, x22, #0xfff          ; "Key '%{public}s' has invalid type"
+RemoteServiceDiscovery[0x19c403eb4] <+140>: ldur   x24, [x26, #-0x18]
+RemoteServiceDiscovery[0x19c403eb8] <+144>: ldp    x25, x20, [x26, #-0x8]
+RemoteServiceDiscovery[0x19c403ebc] <+148>: mov    x0, x19
+RemoteServiceDiscovery[0x19c403ec0] <+152>: mov    x1, x24
+RemoteServiceDiscovery[0x19c403ec4] <+156>: bl     0x19c40c800               ; symbol stub for: xpc_dictionary_get_value
+RemoteServiceDiscovery[0x19c403ec8] <+160>: mov    x29, x29
+RemoteServiceDiscovery[0x19c403ecc] <+164>: bl     0x19c40c460               ; symbol stub for: objc_retainAutoreleasedReturnValue
+RemoteServiceDiscovery[0x19c403ed0] <+168>: mov    x23, x0
+RemoteServiceDiscovery[0x19c403ed4] <+172>: cbz    x0, 0x19c403f18           ; <+240>
+RemoteServiceDiscovery[0x19c403ed8] <+176>: mov    x0, x23
+RemoteServiceDiscovery[0x19c403edc] <+180>: bl     0x19c40c890               ; symbol stub for: xpc_get_type
+RemoteServiceDiscovery[0x19c403ee0] <+184>: cmp    x0, x28
+RemoteServiceDiscovery[0x19c403ee4] <+188>: b.eq   0x19c403f08               ; <+224>
+RemoteServiceDiscovery[0x19c403ee8] <+192>: bl     0x19c3fc534               ; rsd_log
+RemoteServiceDiscovery[0x19c403eec] <+196>: mov    x25, x0
+RemoteServiceDiscovery[0x19c403ef0] <+200>: mov    w1, #0x10                 ; =16 
+RemoteServiceDiscovery[0x19c403ef4] <+204>: bl     0x19c40c4e0               ; symbol stub for: os_log_type_enabled
+RemoteServiceDiscovery[0x19c403ef8] <+208>: cbnz   w0, 0x19c403f30           ; <+264>
+RemoteServiceDiscovery[0x19c403efc] <+212>: mov    x0, x25
+RemoteServiceDiscovery[0x19c403f00] <+216>: bl     0x19c40c430               ; symbol stub for: objc_release
+RemoteServiceDiscovery[0x19c403f04] <+220>: b      0x19c403f18               ; <+240>
+RemoteServiceDiscovery[0x19c403f08] <+224>: mov    x0, x21
+RemoteServiceDiscovery[0x19c403f0c] <+228>: mov    x1, x25
+RemoteServiceDiscovery[0x19c403f10] <+232>: mov    x2, x23
+RemoteServiceDiscovery[0x19c403f14] <+236>: blraaz x20
+(lldb) disassemble -n remote_device_copy_unique_of_type -c 40
+RemoteServiceDiscovery`remote_device_copy_unique_of_type:
+RemoteServiceDiscovery[0x19c3fbf18] <+0>:   pacibsp 
+RemoteServiceDiscovery[0x19c3fbf1c] <+4>:   sub    sp, sp, #0xa0
+RemoteServiceDiscovery[0x19c3fbf20] <+8>:   stp    x22, x21, [sp, #0x70]
+RemoteServiceDiscovery[0x19c3fbf24] <+12>:  stp    x20, x19, [sp, #0x80]
+RemoteServiceDiscovery[0x19c3fbf28] <+16>:  stp    x29, x30, [sp, #0x90]
+RemoteServiceDiscovery[0x19c3fbf2c] <+20>:  add    x29, sp, #0x90
+RemoteServiceDiscovery[0x19c3fbf30] <+24>:  adrp   x8, 304076
+RemoteServiceDiscovery[0x19c3fbf34] <+28>:  ldr    x8, [x8, #0xa58]
+RemoteServiceDiscovery[0x19c3fbf38] <+32>:  ldr    x8, [x8]
+RemoteServiceDiscovery[0x19c3fbf3c] <+36>:  stur   x8, [x29, #-0x28]
+RemoteServiceDiscovery[0x19c3fbf40] <+40>:  sub    w8, w0, #0x13
+RemoteServiceDiscovery[0x19c3fbf44] <+44>:  cmn    w8, #0x13
+RemoteServiceDiscovery[0x19c3fbf48] <+48>:  b.ls   0x19c3fc100               ; <+488>
+RemoteServiceDiscovery[0x19c3fbf4c] <+52>:  mov    x19, x0
+RemoteServiceDiscovery[0x19c3fbf50] <+56>:  mov    x0, #0x0                  ; =0 
+RemoteServiceDiscovery[0x19c3fbf54] <+60>:  mov    x1, #0x0                  ; =0 
+RemoteServiceDiscovery[0x19c3fbf58] <+64>:  mov    x2, #0x0                  ; =0 
+RemoteServiceDiscovery[0x19c3fbf5c] <+68>:  bl     0x19c40c750               ; symbol stub for: xpc_dictionary_create
+RemoteServiceDiscovery[0x19c3fbf60] <+72>:  mov    x20, x0
+RemoteServiceDiscovery[0x19c3fbf64] <+76>:  adrp   x1, 18
+RemoteServiceDiscovery[0x19c3fbf68] <+80>:  add    x1, x1, #0x1e1            ; "cmd"
+RemoteServiceDiscovery[0x19c3fbf6c] <+84>:  adrp   x2, 18
+RemoteServiceDiscovery[0x19c3fbf70] <+88>:  add    x2, x2, #0xa03            ; "get_unique_device"
+RemoteServiceDiscovery[0x19c3fbf74] <+92>:  bl     0x19c40c830               ; symbol stub for: xpc_dictionary_set_string
+RemoteServiceDiscovery[0x19c3fbf78] <+96>:  mov    w2, w19
+RemoteServiceDiscovery[0x19c3fbf7c] <+100>: adrp   x1, 18
+RemoteServiceDiscovery[0x19c3fbf80] <+104>: add    x1, x1, #0xa15            ; "device_type"
+RemoteServiceDiscovery[0x19c3fbf84] <+108>: mov    x0, x20
+RemoteServiceDiscovery[0x19c3fbf88] <+112>: bl     0x19c40c840               ; symbol stub for: xpc_dictionary_set_uint64
+RemoteServiceDiscovery[0x19c3fbf8c] <+116>: bl     0x19c3fc108               ; remoted_conn
+RemoteServiceDiscovery[0x19c3fbf90] <+120>: mov    x21, x0
+RemoteServiceDiscovery[0x19c3fbf94] <+124>: mov    x1, x20
+RemoteServiceDiscovery[0x19c3fbf98] <+128>: bl     0x19c40c6c0               ; symbol stub for: xpc_connection_send_message_with_reply_sync
+RemoteServiceDiscovery[0x19c3fbf9c] <+132>: mov    x19, x0
+RemoteServiceDiscovery[0x19c3fbfa0] <+136>: mov    x0, x21
+RemoteServiceDiscovery[0x19c3fbfa4] <+140>: bl     0x19c40c430               ; symbol stub for: objc_release
+RemoteServiceDiscovery[0x19c3fbfa8] <+144>: mov    x0, x20
+RemoteServiceDiscovery[0x19c3fbfac] <+148>: bl     0x19c40c430               ; symbol stub for: objc_release
+RemoteServiceDiscovery[0x19c3fbfb0] <+152>: mov    x0, x19
+RemoteServiceDiscovery[0x19c3fbfb4] <+156>: bl     0x19c40c890               ; symbol stub for: xpc_get_type
+(lldb) image lookup -rn "device_get_service|handle.*cmd|process.*request"
+3 matches found in /System/Library/Frameworks/Network.framework/Versions/A/Network:
+        Address: Network[0x000000018943744c] (Network.__TEXT.__text + 12602468)
+        Summary: Network`nwsc_process_incoming_request(NWConcrete_nw_service_connector*, NWConcrete_nw_unique_connection_request*)
+        Address: Network[0x000000018943dc0c] (Network.__TEXT.__text + 12629028)
+        Summary: Network`invocation function for block in nwsc_process_incoming_request(NWConcrete_nw_service_connector*, NWConcrete_nw_unique_connection_request*)
+        Address: Network[0x000000018943e97c] (Network.__TEXT.__text + 12632468)
+        Summary: Network`invocation function for block in nwsc_process_incoming_request(NWConcrete_nw_service_connector*, NWConcrete_nw_unique_connection_request*)
+1 match found in /System/Library/PrivateFrameworks/Heimdal.framework/Versions/A/Heimdal:

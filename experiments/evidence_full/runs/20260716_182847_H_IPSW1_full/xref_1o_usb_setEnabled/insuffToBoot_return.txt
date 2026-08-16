@@ -1,0 +1,137 @@
+   • Loading symbol cache file...
+0x19f0bf3a0:  a0 00 00 35   cbnz	w0, loc_19f0bf3b4 ; ⤵ 0x14
+0x19f0bf3a4:  e8 e3 40 39   ldrb	w8, [sp, #0x38]
+0x19f0bf3a8:  c8 03 00 34   cbz	w8, loc_19f0bf420 ; ⤵ 0x78
+0x19f0bf3ac:  96 57 80 52   mov	w22, #0x2bc
+0x19f0bf3b0:  16 00 bc 72   movk	w22, #0xe000, lsl #0x10
+0x19f0bf3b4:  ; loc_19f0bf3b4
+0x19f0bf3b4:  eb f6 04 94   bl	_SBLogHandleUtils.6531
+0x19f0bf3b8:  fd 03 1d aa   mov	fp, fp
+0x19f0bf3bc:  35 42 b7 94   bl	_objc_retainAutoreleasedReturnValue_stub
+0x19f0bf3c0:  f5 03 00 aa   mov	x21, x0
+0x19f0bf3c4:  01 02 80 52   mov	w1, #0x10
+0x19f0bf3c8:  a6 42 b7 94   bl	_os_log_type_enabled_stub
+0x19f0bf3cc:  60 02 00 34   cbz	w0, loc_19f0bf418 ; ⤵ 0x4c
+0x19f0bf3d0:  08 0c 00 f0   adrp	x8, 0x19f242000
+0x19f0bf3d4:  00 c1 40 fd   ldr	d0, [x8, #0x180]
+0x19f0bf3d8:  e0 c3 00 bd   str	s0, [sp, #0xc0]
+0x19f0bf3dc:  c8 6c 2a d0   adrp	x8, 0x1f3e59000
+0x19f0bf3e0:  08 21 31 91   add	x8, x8, #0xc48 ; _ptr.__NSCFConstantString
+0x19f0bf3e4:  e8 42 00 f8   stur	x8, [x23, #0x4]
+0x19f0bf3e8:  08 80 80 52   mov	w8, #0x400
+0x19f0bf3ec:  e8 9b 01 79   strh	w8, [sp, #0xcc]
+0x19f0bf3f0:  f6 e2 00 b8   stur	w22, [x23, #0xe]
+0x19f0bf3f4:  e0 ff ff 90   adrp	x0, 0x19f0bb000
+0x19f0bf3f8:  00 00 00 91   add	x0, x0, #0 ; "\xcf\xfa\xed\xfe\f"
+0x19f0bf3fc:  c3 0c 00 d0   adrp	x3, 0x19f259000
+0x19f0bf400:  63 30 2c 91   add	x3, x3, #0xb0c ; "%@SMC Read failed - Error: %d\n"
+0x19f0bf404:  e4 03 03 91   add	x4, sp, #0xc0
+0x19f0bf408:  e1 03 15 aa   mov	x1, x21
+0x19f0bf40c:  02 02 80 52   mov	w2, #0x10
+0x19f0bf410:  45 02 80 52   mov	w5, #0x12
+0x19f0bf414:  6b 40 b7 94   bl	__os_log_impl_stub
+0x19f0bf418:  ; loc_19f0bf418
+0x19f0bf418:  ea 41 b7 94   bl	_objc_release_x21_stub
+0x19f0bf41c:  a5 ff ff 17   b	loc_19f0bf2b0 ; ⤴ -0x16c
+0x19f0bf420:  ; loc_19f0bf420
+0x19f0bf420:  f8 43 40 b9   ldr	w24, [sp, #0x40]
+0x19f0bf424:  cf f6 04 94   bl	_SBLogHandleUtils.6531
+0x19f0bf428:  fd 03 1d aa   mov	fp, fp
+0x19f0bf42c:  19 42 b7 94   bl	_objc_retainAutoreleasedReturnValue_stub
+0x19f0bf430:  f5 03 00 aa   mov	x21, x0
+0x19f0bf434:  21 00 80 52   mov	w1, #0x1
+0x19f0bf438:  8a 42 b7 94   bl	_os_log_type_enabled_stub
+0x19f0bf43c:  40 03 00 36   tbz	w0, #0, loc_19f0bf4a4 ; ⤵ 0x68
+0x19f0bf440:  08 0c 00 f0   adrp	x8, 0x19f242000
+0x19f0bf444:  00 c5 40 fd   ldr	d0, [x8, #0x188]
+0x19f0bf448:  16 03 1e 72   ands	w22, w24, #0x4
+0x19f0bf44c:  28 0b 80 52   mov	w8, #0x59
+0x19f0bf450:  e0 c3 00 bd   str	s0, [sp, #0xc0]
+0x19f0bf454:  c9 6c 2a d0   adrp	x9, 0x1f3e59000
+0x19f0bf458:  29 21 31 91   add	x9, x9, #0xc48 ; _ptr.__NSCFConstantString
+0x19f0bf45c:  e9 42 00 f8   stur	x9, [x23, #0x4]
+0x19f0bf460:  c9 09 80 52   mov	w9, #0x4e
+0x19f0bf464:  0a 80 80 52   mov	w10, #0x400
+0x19f0bf468:  ea 9b 01 79   strh	w10, [sp, #0xcc]
+0x19f0bf46c:  28 01 88 1a   csel	w8, w9, w8, eq
+0x19f0bf470:  f8 e2 00 b8   stur	w24, [x23, #0xe]
+0x19f0bf474:  ea a7 01 79   strh	w10, [sp, #0xd2]
+0x19f0bf478:  e8 d7 00 b9   str	w8, [sp, #0xd4]
+0x19f0bf47c:  e0 ff ff 90   adrp	x0, 0x19f0bb000
+0x19f0bf480:  00 00 00 91   add	x0, x0, #0 ; "\xcf\xfa\xed\xfe\f"
+0x19f0bf484:  c3 0c 00 d0   adrp	x3, 0x19f259000
+0x19f0bf488:  63 ac 2c 91   add	x3, x3, #0xb2b ; "%@SMC Read passed: SMC Output: %x - ok to boot: %c\n"
+0x19f0bf48c:  e4 03 03 91   add	x4, sp, #0xc0
+0x19f0bf490:  e1 03 15 aa   mov	x1, x21
+0x19f0bf494:  22 00 80 52   mov	w2, #0x1
+0x19f0bf498:  05 03 80 52   mov	w5, #0x18
+0x19f0bf49c:  49 40 b7 94   bl	__os_log_impl_stub
+0x19f0bf4a0:  02 00 00 14   b	loc_19f0bf4a8 ; ⤵ 0x8
+0x19f0bf4a4:  ; loc_19f0bf4a4
+0x19f0bf4a4:  16 03 1e 12   and	w22, w24, #0x4
+0x19f0bf4a8:  ; loc_19f0bf4a8
+0x19f0bf4a8:  c6 41 b7 94   bl	_objc_release_x21_stub
+0x19f0bf4ac:  df 02 00 71   cmp	w22, #0
+0x19f0bf4b0:  f5 17 9f 1a   cset	w21, eq
+0x19f0bf4b4:  80 ff ff 17   b	loc_19f0bf2b4 ; ⤴ -0x200
+0x19f0bf4b8:  2a 40 b7 94   bl	___stack_chk_fail_stub
+
++[SBUtils(Model) hasInternalPowerAdapter]
+0x19f0bf4bc:  7f 23 03 d5   pacibsp
+0x19f0bf4c0:  fd 7b bf a9   stp	fp, lr, [sp, #-0x10]!
+0x19f0bf4c4:  fd 03 00 91   mov	fp, sp
+0x19f0bf4c8:  06 a0 07 94   bl	_objc_msgSend$isHomePodMini
+0x19f0bf4cc:  00 00 00 52   eor	w0, w0, #0x1
+0x19f0bf4d0:  fd 7b c1 a8   ldp	fp, lr, [sp], #0x10
+0x19f0bf4d4:  ff 0f 5f d6   retab
+
++[SBUtils(Model) isB520]
+0x19f0bf4d8:  7f 23 03 d5   pacibsp
+0x19f0bf4dc:  fd 7b bf a9   stp	fp, lr, [sp, #-0x10]!
+0x19f0bf4e0:  fd 03 00 91   mov	fp, sp
+0x19f0bf4e4:  ff 99 07 94   bl	_objc_msgSend$homePodProductType
+0x19f0bf4e8:  1f 08 00 f1   cmp	x0, #0x2
+0x19f0bf4ec:  e0 17 9f 1a   cset	w0, eq
+0x19f0bf4f0:  fd 7b c1 a8   ldp	fp, lr, [sp], #0x10
+0x19f0bf4f4:  ff 0f 5f d6   retab
+
++[SBUtils(Model) homePodProductType]
+0x19f0bf4f8:  7f 23 03 d5   pacibsp
+0x19f0bf4fc:  f4 4f be a9   stp	x20, x19, [sp, #-0x20]!
+0x19f0bf500:  fd 7b 01 a9   stp	fp, lr, [sp, #0x10]
+0x19f0bf504:  fd 43 00 91   add	fp, sp, #0x10
+0x19f0bf508:  33 00 80 52   mov	w19, #0x1
+0x19f0bf50c:  e1 3e b7 94   bl	_MGGetProductType_stub
+0x19f0bf510:  68 35 87 52   mov	w8, #0x39ab
+0x19f0bf514:  88 f2 b8 72   movk	w8, #0xc794, lsl #0x10
+0x19f0bf518:  1f 00 08 eb   cmp	x0, x8
+0x19f0bf51c:  4c 01 00 54   b.gt	loc_19f0bf544 ; ⤵ 0x28
+0x19f0bf520:  28 64 84 52   mov	w8, #0x2321
+0x19f0bf524:  c8 7a ab 72   movk	w8, #0x5bd6, lsl #0x10
+0x19f0bf528:  1f 00 08 eb   cmp	x0, x8
+0x19f0bf52c:  40 02 00 54   b.eq	loc_19f0bf574 ; ⤵ 0x48
+0x19f0bf530:  68 24 85 52   mov	w8, #0x2923
+0x19f0bf534:  e8 21 b4 72   movk	w8, #0xa10f, lsl #0x10
+0x19f0bf538:  1f 00 08 eb   cmp	x0, x8
+0x19f0bf53c:  81 01 00 54   b.ne	loc_19f0bf56c ; ⤵ 0x30
+0x19f0bf540:  0e 00 00 14   b	loc_19f0bf578 ; ⤵ 0x38
+0x19f0bf544:  ; loc_19f0bf544
+0x19f0bf544:  48 12 9d 52   mov	w8, #0xe892
+0x19f0bf548:  68 97 bf 72   movk	w8, #0xfcbb, lsl #0x10
+0x19f0bf54c:  1f 00 08 eb   cmp	x0, x8
+0x19f0bf550:  40 01 00 54   b.eq	loc_19f0bf578 ; ⤵ 0x28
+0x19f0bf554:  88 35 87 52   mov	w8, #0x39ac
+0x19f0bf558:  88 f2 b8 72   movk	w8, #0xc794, lsl #0x10
+0x19f0bf55c:  1f 00 08 eb   cmp	x0, x8
+0x19f0bf560:  61 00 00 54   b.ne	loc_19f0bf56c ; ⤵ 0xc
+0x19f0bf564:  53 00 80 52   mov	w19, #0x2
+0x19f0bf568:  04 00 00 14   b	loc_19f0bf578 ; ⤵ 0x10
+0x19f0bf56c:  ; loc_19f0bf56c
+0x19f0bf56c:  13 00 80 d2   mov	x19, #0
+0x19f0bf570:  02 00 00 14   b	loc_19f0bf578 ; ⤵ 0x8
+0x19f0bf574:  ; loc_19f0bf574
+0x19f0bf574:  73 00 80 52   mov	w19, #0x3
+0x19f0bf578:  ; loc_19f0bf578
+0x19f0bf578:  e0 03 13 aa   mov	x0, x19
+0x19f0bf57c:  fd 7b 41 a9   ldp	fp, lr, [sp, #0x10]
+

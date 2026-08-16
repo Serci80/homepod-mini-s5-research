@@ -1,0 +1,21 @@
+Executable=/System/Library/PrivateFrameworks/HomeKitEvents.framework/PlugIns/HomeKitEventsDiagnosticExtension.appex/Contents/MacOS/HomeKitEventsDiagnosticExtension
+Identifier=com.apple.HomeKitEvents.HomeKitEventsDiagnosticExtension
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=945 flags=0x0(none) hashes=18+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=086d6f10a772f7bb0899a7261a9a7efd418ff4a5
+CandidateCDHashFull sha256=086d6f10a772f7bb0899a7261a9a7efd418ff4a5e61ac9f2d34c89d9cc170192
+Hash choices=sha256
+CMSDigest=086d6f10a772f7bb0899a7261a9a7efd418ff4a5e61ac9f2d34c89d9cc170192
+CMSDigestType=2
+CDHash=086d6f10a772f7bb0899a7261a9a7efd418ff4a5
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 8:21:12 AM
+Info.plist entries=23
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=104

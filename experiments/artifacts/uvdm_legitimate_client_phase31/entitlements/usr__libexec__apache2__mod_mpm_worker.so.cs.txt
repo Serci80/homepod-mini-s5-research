@@ -1,0 +1,21 @@
+Executable=/usr/libexec/apache2/mod_mpm_worker.so
+Identifier=com.apple.mod_mpm_worker
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=913 flags=0x0(none) hashes=23+2 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=757948c4c88c64332a26ac5cbc55ee32f0809af4
+CandidateCDHashFull sha256=757948c4c88c64332a26ac5cbc55ee32f0809af4c6d2ae2b1318dbc906744d81
+Hash choices=sha256
+CMSDigest=757948c4c88c64332a26ac5cbc55ee32f0809af4c6d2ae2b1318dbc906744d81
+CMSDigestType=2
+CDHash=757948c4c88c64332a26ac5cbc55ee32f0809af4
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:13:25 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=72

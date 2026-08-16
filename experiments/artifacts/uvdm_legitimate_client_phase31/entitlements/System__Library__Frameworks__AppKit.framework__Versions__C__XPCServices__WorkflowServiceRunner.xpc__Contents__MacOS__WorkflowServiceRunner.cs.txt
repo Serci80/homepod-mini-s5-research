@@ -1,0 +1,21 @@
+Executable=/System/Library/Frameworks/AppKit.framework/Versions/C/XPCServices/WorkflowServiceRunner.xpc/Contents/MacOS/WorkflowServiceRunner
+Identifier=com.apple.automator.xpc.workflowServiceRunner
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=518 flags=0x0(none) hashes=9+3 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=6ae76bb0119c28bcb8cfed0acfcbc903ee210e21
+CandidateCDHashFull sha256=6ae76bb0119c28bcb8cfed0acfcbc903ee210e21afee0c89c1b8f5ef25d548e4
+Hash choices=sha256
+CMSDigest=6ae76bb0119c28bcb8cfed0acfcbc903ee210e21afee0c89c1b8f5ef25d548e4
+CMSDigestType=2
+CDHash=6ae76bb0119c28bcb8cfed0acfcbc903ee210e21
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=18 Nov 2025 at 6:11:18 AM
+Info.plist entries=25
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=96

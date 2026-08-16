@@ -1,0 +1,68 @@
+-[APAdvertiserBTLEManager startAdvertising]
+-[APAdvertiserBTLEManager startAdvertising]_block_invoke
+-[APAdvertiserBTLEManager startAdvertising]_block_invoke_2
+-[APAdvertiserBTLEManager stopAdvertisingWithSeed:]
+@40@0:8^{__CFString=}16^{OpaqueAPReceiverSystemInfo=}24^{AirPlayReceiverServerPrivate=}32
+AirPlayReceiverServer
+AirPlayReceiverServerControl
+AirPlayReceiverServerCopyProperty
+AirPlayReceiverServerCreate
+AirPlayReceiverServerHTTP
+AirPlayReceiverServerHTTPQueue
+AirPlayReceiverServerPerformReverseConnection
+AirPlayReceiverServerPlatformControl
+AirPlayReceiverServerPlatformInitialize
+AirPlayReceiverServerPlatformSetProperty
+AirPlayReceiverServerPostMediaControlEvent
+AirPlayReceiverServerQueue
+AirPlayReceiverServerSendDACPCommands
+AirPlayReceiverServerSendMediaRemoteCommand
+AirPlayReceiverServerSetProperty
+AirPlayReceiverServerStoreReverseConnectionContext
+AirPlayReceiverServerWiFiDELoadQueue
+CFTypeRef AirPlayReceiverServerCopyProperty(CFTypeRef, uint32_t, CFStringRef, CFTypeRef, OSStatus *)
+HTTPServerRef _CreateHTTPServerForPort(AirPlayReceiverServerRef, int)
+OSStatus APReceiverRequestProcessorAirPlayCreate(CFAllocatorRef, HTTPConnectionRef, AirPlayReceiverServerRef, APReceiverUIControllerRef, dispatch_queue_t, NetTransportType, uint64_t, sockaddr_ip, APReceiverSessionManagerRef, APReceiverRequestProcessorRef *)
+OSStatus APReceiverRequestProcessorRemoveAndDestroyMCContextForSession(AirPlayReceiverServerRef, APReceiverRequestProcessorRef, uint64_t)
+OSStatus APReceiverSessionManagerCreate(AirPlayReceiverServerRef, int, Boolean, APReceiverSessionManagerRef *)
+OSStatus AirPlayReceiverServerControl(CFTypeRef, uint32_t, CFStringRef, CFTypeRef, CFDictionaryRef, CFDictionaryRef *)
+OSStatus AirPlayReceiverServerCreate(CFDictionaryRef, AirPlayReceiverServerRef *)
+OSStatus AirPlayReceiverServerPlatformControl(CFTypeRef, uint32_t, CFStringRef, CFTypeRef, CFDictionaryRef, CFDictionaryRef *)
+OSStatus AirPlayReceiverServerPlatformInitialize(AirPlayReceiverServerRef)
+OSStatus AirPlayReceiverServerPlatformInitialize(AirPlayReceiverServerRef)_block_invoke_2
+OSStatus AirPlayReceiverServerPlatformInitialize(AirPlayReceiverServerRef)_block_invoke_3
+OSStatus AirPlayReceiverServerPostMediaControlEvent(AirPlayReceiverServerRef, CFDictionaryRef)
+OSStatus AirPlayReceiverServerSendDACPCommands(uint32_t, Boolean, CFDictionaryRef)
+OSStatus AirPlayReceiverServerSetProperty(CFTypeRef, uint32_t, CFStringRef, CFTypeRef, CFTypeRef)
+OSStatus AirPlayReceiverServerUpdateStatus(AirPlayReceiverServerRef, CFStringRef)_block_invoke
+OSStatus _CreateAndStartAdvertiser(AirPlayReceiverServerRef)
+OSStatus _RemoveReverseConnectionContext(AirPlayReceiverServerRef, const uint8_t *, void *)
+OSStatus _RestartAdvertising(AirPlayReceiverServerRef)
+OSStatus _UpdateAdvertiserInfo(AirPlayReceiverServerRef)
+OSStatus _createDeviceInfoDictionary(AirPlayReceiverServerRef, CFDictionaryRef *)
+[%{ptr}] Finalizing AirPlayReceiverServer
+^{AirPlayReceiverServerPrivate={__CFRuntimeBase=QAQ}^v@i^{OpaqueAPAdvertiser}CCCCCC@^{HTTPServerPrivate}@^{HTTPServerPrivate}^{HTTPServerPrivate}[16C]fCiCC@IQ^{OpaqueAPReceiverSystemInfo}C^{__CFDictionary}^{__CFDictionary}^{__CFDictionary}IiI^{APReceiverSessionManagerOpaque}^{OpaqueFigValeria}^?^{__CFString}CCCCCCCCCCC^{__CFString}S^{__CFString}^{opaqueAPSRTCReportingAgent}}
+^{AirPlayReceiverServerPrivate=}
+^{AirPlayReceiverSessionPrivate={__CFRuntimeBase=QAQ}@^{AirPlayReceiverServerPrivate}^{OpaqueAPReceiverRequestProcessor}^{APReceiverSessionManagerOpaque}^v{?=^v^v^?^?^?^?^?^?}[32c][17c]^{OpaqueAPReceiverStatsCollector}@I(?={sockaddr=CC[14c]}{sockaddr_in=CCS{in_addr=I}[8c]}{sockaddr_in6=CCSI{in6_addr=(?=[16C][8S][4I])}I})(?={sockaddr=CC[14c]}{sockaddr_in=CCS{in_addr=I}[8c]}{sockaddr_in6=CCSI{in6_addr=(?=[16C][8S][4I])}I})[16C]iQ[6C]^{__CFString}^{__CFString}^{__CFString}^{__CFString}^{__CFString}QIQQ{?=^{_CCCryptor}[16C]}^{?}[16C][16C]C^vCC^{OpaqueAPSNetworkClock}CCC^{HTTPClientPrivate}Iiii^{APPairingServicesPrivate}iIIQQQIQiiC^{__CFDictionary}^{APReceiverAudioSessionPrivate}I^{OpaqueFigValeria}^{OpaqueAPReceiverUIController}I^{OpaqueAPReceiverScreenSession}dCCII^{OpaqueFigPWDKeyExchangeReceiver}C@C^{__CFString}CCCCCQ^{__CFDictionary}^{__CFArray}fCICd^{__CFDictionary}^{__CFSet}CCC^{__CFData}^{APMulticastProbeReceiverPrivate}}
+_AirPlayReceiverServerPostMediaControlEvent
+_CreateAndStartAdvertiser
+_RestartAdvertising
+disableAdvertiser
+listeningPort
+restartAdvertisingIfNecessary
+startAdvertising
+stopAdvertising
+stopAdvertisingWithSeed:
+v32@0:8^{AirPlayReceiverSessionPrivate={__CFRuntimeBase=QAQ}@^{AirPlayReceiverServerPrivate}^{OpaqueAPReceiverRequestProcessor}^{APReceiverSessionManagerOpaque}^v{?=^v^v^?^?^?^?^?^?}[32c][17c]^{OpaqueAPReceiverStatsCollector}@I(?={sockaddr=CC[14c]}{sockaddr_in=CCS{in_addr=I}[8c]}{sockaddr_in6=CCSI{in6_addr=(?=[16C][8S][4I])}I})(?={sockaddr=CC[14c]}{sockaddr_in=CCS{in_addr=I}[8c]}{sockaddr_in6=CCSI{in6_addr=(?=[16C][8S][4I])}I})[16C]iQ[6C]^{__CFString}^{__CFString}^{__CFString}^{__CFString}^{__CFString}QIQQ{?=^{_CCCryptor}[16C]}^{?}[16C][16C]C^vCC^{OpaqueAPSNetworkClock}CCC^{HTTPClientPrivate}Iiii^{APPairingServicesPrivate}iIIQQQIQiiC^{__CFDictionary}^{APReceiverAudioSessionPrivate}I^{OpaqueFigValeria}^{OpaqueAPReceiverUIController}I^{OpaqueAPReceiverScreenSession}dCCII^{OpaqueFigPWDKeyExchangeReceiver}C@C^{__CFString}CCCCCQ^{__CFDictionary}^{__CFArray}fCICd^{__CFDictionary}^{__CFSet}CCC^{__CFData}^{APMulticastProbeReceiverPrivate}}16i24i28
+void AirPlayReceiverServerCloseConnection(AirPlayReceiverServerRef, CFTypeRef)
+void AirPlayReceiverServerHijackConnection(AirPlayReceiverServerRef, CFTypeRef, CFTypeRef)
+void AirPlayReceiverServerHoldPowerAssertion(AirPlayReceiverServerRef)
+void AirPlayReceiverServerReleasePowerAssertion(AirPlayReceiverServerRef)
+void _AirPlayReceiverServerPostMediaControlEvent(void *)
+void _AirPlayReceiverServerPostMediaControlEvent(void *)_block_invoke
+void _NotifySessionsAboutEvent(AirPlayReceiverServerRef, CFStringRef, CFTypeRef, CFTypeRef)
+void _RemoveConnectionForSession(AirPlayReceiverServerRef, APReceiverRequestProcessorRef)_block_invoke
+void _StartServers(AirPlayReceiverServerRef)
+void _StopServers(AirPlayReceiverServerRef)
+void _TriggerWiFiDECaptureIfNeeded(AirPlayReceiverServerRef, CFDictionaryRef)
+void _TriggerWiFiDECaptureIfNeeded(AirPlayReceiverServerRef, CFDictionaryRef)_block_invoke

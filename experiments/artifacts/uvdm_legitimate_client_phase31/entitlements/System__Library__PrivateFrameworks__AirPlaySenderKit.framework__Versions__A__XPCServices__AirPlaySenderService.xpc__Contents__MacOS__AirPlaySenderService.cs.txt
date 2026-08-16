@@ -1,0 +1,21 @@
+Executable=/System/Library/PrivateFrameworks/AirPlaySenderKit.framework/Versions/A/XPCServices/AirPlaySenderService.xpc/Contents/MacOS/AirPlaySenderService
+Identifier=com.apple.AirPlaySenderService
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=1271 flags=0x0(none) hashes=29+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=f7bf7252eb898397713bfcdd95e7b42a2a466a6b
+CandidateCDHashFull sha256=f7bf7252eb898397713bfcdd95e7b42a2a466a6b91363f50518a9ca4596666c9
+Hash choices=sha256
+CMSDigest=f7bf7252eb898397713bfcdd95e7b42a2a466a6b91363f50518a9ca4596666c9
+CMSDigestType=2
+CDHash=f7bf7252eb898397713bfcdd95e7b42a2a466a6b
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=15 Nov 2025 at 3:57:44 AM
+Info.plist entries=21
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=80

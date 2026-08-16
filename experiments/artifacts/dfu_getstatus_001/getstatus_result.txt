@@ -1,0 +1,16 @@
+ok=1
+claimed=1
+raw_len=6
+raw_hex=00 32 00 00 02 00
+bStatus=0x00
+bStatus_dec=0
+bStatus_name=OK
+bwPollTimeout_ms=50
+bwPollTimeout_b1=0x32
+bwPollTimeout_b2=0x00
+bwPollTimeout_b3=0x00
+bState=0x02
+bState_dec=2
+bState_name=dfuIDLE
+iString=0
+note=single GETSTATUS only; no DNLOAD/ABORT/CLRSTATUS/reset

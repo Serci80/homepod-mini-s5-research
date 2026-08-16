@@ -1,0 +1,25 @@
+Browsing for _services._dns-sd._udp.local.
+DATE: ---Sun 12 Jul 2026---
+15:57:57.123  ...STARTING...
+Timestamp     A/R    Flags  if Domain               Service Type         Instance Name
+15:57:57.124  Add        3   1 .                    _tcp.local.          _airplay
+15:57:57.124  Add        3   1 .                    _tcp.local.          _raop
+15:57:57.124  Add        3   1 .                    _tcp.local.          _companion-link
+15:57:57.124  Add        3  11 .                    _tcp.local.          _nrd
+15:57:57.124  Add        3  11 .                    _tcp.local.          _ssh
+15:57:57.124  Add        3  11 .                    _tcp.local.          _sftp-ssh
+15:57:57.124  Add        3  11 .                    _tcp.local.          _hap
+15:57:57.124  Add        3  11 .                    _udp.local.          _trel
+15:57:57.124  Add        3  11 .                    _udp.local.          _meshcop
+15:57:57.124  Add        3  11 .                    _tcp.local.          _srpl-tls
+15:57:57.124  Add        3  11 .                    _tcp.local.          _philipstv_s_rpc
+15:57:57.124  Add        3  11 .                    _tcp.local.          _apple-mobdev2
+15:57:57.124  Add        3  11 .                    _tcp.local.          _companion-link
+15:57:57.124  Add        3  11 .                    _tcp.local.          _airplay
+15:57:57.124  Add        3  11 .                    _tcp.local.          _raop
+15:57:57.124  Add        3  11 .                    _tcp.local.          _homekit
+15:57:57.124  Add        2  11 .                    _udp.local.          _sleep-proxy
+15:57:57.269  Add        3   1 .                    _udp.local.          _asquic
+15:57:57.269  Add        3  11 .                    _udp.local.          _asquic
+15:57:57.269  Add        3  11 .                    _tcp.local.          _spotify-connect
+15:57:57.269  Add        2  11 .                    _tcp.local.          _secure-mqtt

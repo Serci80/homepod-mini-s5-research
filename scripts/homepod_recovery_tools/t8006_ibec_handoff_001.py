@@ -30,7 +30,7 @@ IPSW_PATH = Path(
     "/Users/<USER>/Library/iTunes/HomePod Software Updates/"
     "AudioAccessory5,1_26.6_23L773_Restore.ipsw"
 )
-ECID = <REDACTED_DEVICE_ID>
+ECID = int(__import__("os").environ.get("HOMEPOD_ECID", "0"), 0)  # set HOMEPOD_ECID=<YOUR_ECID>
 APPLE_VID = 0x05AC
 
 logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(message)s")

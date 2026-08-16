@@ -1,0 +1,15 @@
+113623:USBDeviceCommand
+113624:USBDeviceCommandParameter
+113632:%s@%s: %s::%s: received kIOUSBDeviceCommandGoOffAndOnBus from "%s"
+113633:ForceOffBusEnable
+113634:%s@%s: %s::%s: forcing device off USB due to "%s"
+113635:ForceOffBusDisable
+113636:%s@%s: %s::%s: no longer forcing device off USB due to "%s"
+113637:%s@%s: %s::%s: ignoring kIOUSBDeviceCommandForceOffBusDisable from "%s" as we are already off bus
+113793:%s@%s: %s::%s: received kIOUSBDeviceCommandGoOffAndOnBus from "%s"
+113794:%s@%s: %s::%s: forcing device off USB due to "%s"
+113795:%s@%s: %s::%s: no longer forcing device off USB due to "%s"
+113796:%s@%s: %s::%s: ignoring kIOUSBDeviceCommandForceOffBusDisable from "%s" as we are already off bus
+142262:OUSBDeviceCommand
+154719:OUSBDeviceCommand
+74857:USBDeviceCommand

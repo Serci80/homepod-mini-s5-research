@@ -1,0 +1,4 @@
+   • Searching for strings: SimulateUserStop
+0x1aa5cdd34: "SimulateUserStop"	image=AirPlayReceiver
+0x1aa5d28ab: "_HandleSimulateUserStop"	image=AirPlayReceiver
+0x0: "__HandleSimulateUserStop"	offset=0x1117e140	mapping=sub_cache (.symbols)

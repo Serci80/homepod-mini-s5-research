@@ -1,0 +1,20 @@
+total 0
+drwxr-xr-x  6 root  wheel  192 Feb  7 19:32 .
+drwxr-xr-x  8 root  wheel  256 Feb  7 19:32 ..
+drwxr-xr-x  4 root  wheel  128 Nov  7  2025 iOS_DDI
+drwxr-xr-x  4 root  wheel  128 Nov  7  2025 tvOS_DDI
+drwxr-xr-x  4 root  wheel  128 Nov  7  2025 watchOS_DDI
+drwxr-xr-x  4 root  wheel  128 Nov  7  2025 xrOS_DDI
+/Library/Developer/DeveloperDiskImages
+/Library/Developer/DeveloperDiskImages/watchOS_DDI
+/Library/Developer/DeveloperDiskImages/watchOS_DDI/Restore
+/Library/Developer/DeveloperDiskImages/watchOS_DDI/Restore/Firmware
+/Library/Developer/DeveloperDiskImages/tvOS_DDI
+/Library/Developer/DeveloperDiskImages/tvOS_DDI/Restore
+/Library/Developer/DeveloperDiskImages/tvOS_DDI/Restore/Firmware
+/Library/Developer/DeveloperDiskImages/xrOS_DDI
+/Library/Developer/DeveloperDiskImages/xrOS_DDI/Restore
+/Library/Developer/DeveloperDiskImages/xrOS_DDI/Restore/Firmware
+/Library/Developer/DeveloperDiskImages/iOS_DDI
+/Library/Developer/DeveloperDiskImages/iOS_DDI/Restore
+/Library/Developer/DeveloperDiskImages/iOS_DDI/Restore/Firmware

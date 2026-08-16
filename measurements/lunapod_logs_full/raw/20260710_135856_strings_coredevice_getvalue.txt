@@ -1,0 +1,20 @@
+%{public}s, DisplayInfo changed. Updating deviceInfo.
+CoreDevice.DefaultsBackedPropertyByDevice
+DefaultsBackedPropertyByDevice
+DeviceInfo
+DeviceInfoAnalytics
+DeviceSupportsLockdown
+ExtendedDeviceInfo
+LoadExtendedDeviceInfoAction
+ProvisionDeviceReturningDeviceInfoResult
+RSDDeviceInfo
+The DetailedOperation was marked as having completed successfully, but the _result property is nil. This is a bug in CoreDevice.
+com.apple.amfi.lockdown
+com.apple.coredevice.action.loadextendeddeviceinfo
+com.apple.coredevice.feature.getdeviceinfo
+deviceInfo
+deviceInfo.screenViewingURL
+forDeviceInfo(_:)
+forDeviceInfo(osBuildUpdate:platform:deviceType:isVirtualDevice:mode:)
+preferredScreenViewingURL(deviceInfo:)
+rsdDeviceInfo

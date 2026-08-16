@@ -1,4 +1,7 @@
-# REPORT – HOMEPOD-DFUUSB-002 (vor Ausführung)
+# REPORT – HOMEPOD-DFUUSB-002 (PRE-RUN / vor Ausführung)
+
+**Dokumentklasse:** PRE-RUN — Planung und erwartete Payloads **vor** dem ausgeführten Lauf.  
+**Kanonischer Nachfolger (ausgeführt):** [`../current/REPORT_HOMEPOD_DFUUSB_002.md`](../current/REPORT_HOMEPOD_DFUUSB_002.md)
 
 **Status:** Implementiert + Monitor bereit — **Perform noch nicht ausgeführt** in dieser Session.  
 **Datum:** 2026-08-05

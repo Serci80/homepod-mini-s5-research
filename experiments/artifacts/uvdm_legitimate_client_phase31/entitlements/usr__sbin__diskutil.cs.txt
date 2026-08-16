@@ -1,0 +1,21 @@
+Executable=/usr/sbin/diskutil
+Identifier=com.apple.diskutil
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=7755 flags=0x0(none) hashes=232+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=93fc84b624f6861318e583a488a3fa88923854c8
+CandidateCDHashFull sha256=93fc84b624f6861318e583a488a3fa88923854c8572544d1db543794a6f2f905
+Hash choices=sha256
+CMSDigest=93fc84b624f6861318e583a488a3fa88923854c8572544d1db543794a6f2f905
+CMSDigestType=2
+CDHash=93fc84b624f6861318e583a488a3fa88923854c8
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=19 Nov 2025 at 6:33:23 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=68

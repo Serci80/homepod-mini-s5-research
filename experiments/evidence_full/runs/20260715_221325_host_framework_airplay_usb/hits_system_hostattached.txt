@@ -1,0 +1,1 @@
+=== SYSTEM-WIDE HostAttached / disableAirPlay (Mach-O under PrivateFrameworks + libexec, cap) ===

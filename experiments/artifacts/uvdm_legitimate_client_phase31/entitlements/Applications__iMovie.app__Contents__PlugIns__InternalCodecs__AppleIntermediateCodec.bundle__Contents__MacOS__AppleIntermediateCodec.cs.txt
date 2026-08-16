@@ -1,0 +1,21 @@
+Executable=/Applications/iMovie.app/Contents/PlugIns/InternalCodecs/AppleIntermediateCodec.bundle/Contents/MacOS/AppleIntermediateCodec
+Identifier=com.apple.proapps.AppleIntermediateCodec
+Format=bundle with Mach-O universal (x86_64 arm64)
+CodeDirectory v=20400 size=1516 flags=0x0(none) hashes=40+3 location=embedded
+Hash type=sha256 size=32
+CandidateCDHash sha1=b670b636d495b653452b96bbf6d82461fe0a0434
+CandidateCDHashFull sha1=b670b636d495b653452b96bbf6d82461fe0a0434
+CandidateCDHash sha256=a4355d91e8b580aef85dbc48c81e00d95924d1ed
+CandidateCDHashFull sha256=a4355d91e8b580aef85dbc48c81e00d95924d1edeed586a06dbb5e3c47466424
+Hash choices=sha1,sha256
+CMSDigest=bf48049253e3d382307512c34b0f9c230b0dc5efa69850a24f782b7bcacee9ef
+CMSDigestType=2
+CDHash=a4355d91e8b580aef85dbc48c81e00d95924d1ed
+Signature size=4797
+Authority=Apple Mac OS Application Signing
+Authority=Apple Worldwide Developer Relations Certification Authority
+Authority=Apple Root CA
+Info.plist entries=22
+TeamIdentifier=PTN9T2S29T
+Sealed Resources version=2 rules=13 files=1
+Internal requirements count=1 size=240

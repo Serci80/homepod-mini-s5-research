@@ -1,0 +1,9 @@
+exact_command=/usr/libexec/remotectl netcat ncm-1 com.apple.mobile.insecure_notification_proxy.remote
+stdin=/dev/null
+stdout_file=/Users/<USER>/Desktop/LunaPod_Export/logs/raw/20260710_144535_netcat_stdout.bin
+stderr_file=/Users/<USER>/Desktop/LunaPod_Export/logs/raw/20260710_144535_netcat_stderr.txt
+external_timeout=perl alarm 3
+exit_code=69
+elapsed_sec=0.022
+received_bytes=0
+first_party_data=nein

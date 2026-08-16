@@ -1,0 +1,4 @@
+51abd %{public}@> Trying to listen for new service "%s"
+56105 %{public}@> Accepting device connection (client="%{public}s")
+58bd7 %{public}@> CONNECT_TO_LISTENER for port %{public}u failed: %@
+58c16 %{public}@> CONNECT_TO_LISTENER dup for port %{public}u failed: %s

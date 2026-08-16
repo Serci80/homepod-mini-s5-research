@@ -1,0 +1,21 @@
+Executable=/System/Applications/Phone.app/Contents/PlugIns/PhoneDockTile.docktileplugin/Contents/MacOS/PhoneDockTile
+Identifier=com.apple.Phone-docktileplugin
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=631 flags=0x0(none) hashes=13+3 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=d6cb5eb66309bd9c93aa4f0e4f6cd2c454fff304
+CandidateCDHashFull sha256=d6cb5eb66309bd9c93aa4f0e4f6cd2c454fff304a3c5c62ede0563f5c0ea939d
+Hash choices=sha256
+CMSDigest=d6cb5eb66309bd9c93aa4f0e4f6cd2c454fff304a3c5c62ede0563f5c0ea939d
+CMSDigestType=2
+CDHash=d6cb5eb66309bd9c93aa4f0e4f6cd2c454fff304
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=14 Nov 2025 at 8:33:37 AM
+Info.plist entries=21
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=80

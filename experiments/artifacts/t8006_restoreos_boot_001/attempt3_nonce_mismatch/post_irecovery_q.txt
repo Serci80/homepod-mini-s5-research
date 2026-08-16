@@ -1,0 +1,6 @@
+exit=255
+stdout:
+
+stderr:
+ERROR: Unable to connect to device
+

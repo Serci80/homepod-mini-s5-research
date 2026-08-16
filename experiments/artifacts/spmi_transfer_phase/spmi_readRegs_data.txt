@@ -1,0 +1,106 @@
+   • Loaded 2747 symbols from cache file: /Users/<USER>/Desktop/HomePod_Recovery_Research/artifacts/kernel_extract/com.apple.driver.AppleHPM.a2s
+0xfffffe0009e2b050:  70 02 40 f9   ldr	x16, [x19]
+0xfffffe0009e2b054:  f1 03 13 aa   mov	x17, x19
+0xfffffe0009e2b058:  31 b4 f9 f2   movk	x17, #0xcda1, lsl #0x30
+0xfffffe0009e2b05c:  30 1a c1 da   autda	x16, x17
+0xfffffe0009e2b060:  11 49 81 d2   mov	x17, #0xa48
+0xfffffe0009e2b064:  10 02 11 8b   add	x16, x16, x17
+0xfffffe0009e2b068:  08 02 40 f9   ldr	x8, [x16]
+0xfffffe0009e2b06c:  e9 03 10 aa   mov	x9, x16
+0xfffffe0009e2b070:  e0 03 13 aa   mov	x0, x19
+0xfffffe0009e2b074:  f1 03 09 aa   mov	x17, x9
+0xfffffe0009e2b078:  51 0e e4 f2   movk	x17, #0x2072, lsl #0x30
+0xfffffe0009e2b07c:  11 09 3f d7   blraa	x8, x17
+0xfffffe0009e2b080:  60 4e 40 f9   ldr	x0, [x19, #0x98]
+0xfffffe0009e2b084:  61 c2 c9 97   bl	IOEventSource::openGate()
+0xfffffe0009e2b088:  a8 83 5b f8   ldur	x8, [fp, #-0x48]
+0xfffffe0009e2b08c:  49 0f ff d0   adrp	x9, 0xfffffe0008015000
+0xfffffe0009e2b090:  29 21 46 f9   ldr	x9, [x9, #0xc40] ; __got_55f7000
+0xfffffe0009e2b094:  29 01 40 f9   ldr	x9, [x9]
+0xfffffe0009e2b098:  3f 01 08 eb   cmp	x9, x8
+0xfffffe0009e2b09c:  a1 04 00 54   b.ne	loc_fffffe0009e2b130 ; ⤵ 0x94
+0xfffffe0009e2b0a0:  e0 03 18 aa   mov	x0, x24
+0xfffffe0009e2b0a4:  bf 03 01 d1   sub	sp, fp, #0x40
+0xfffffe0009e2b0a8:  fd 7b 44 a9   ldp	fp, lr, [sp, #0x40]
+0xfffffe0009e2b0ac:  f4 4f 43 a9   ldp	x20, x19, [sp, #0x30]
+0xfffffe0009e2b0b0:  f6 57 42 a9   ldp	x22, x21, [sp, #0x20]
+0xfffffe0009e2b0b4:  f8 5f 41 a9   ldp	x24, x23, [sp, #0x10]
+0xfffffe0009e2b0b8:  fa 67 c5 a8   ldp	x26, x25, [sp], #0x50
+0xfffffe0009e2b0bc:  ff 0f 5f d6   retab
+0xfffffe0009e2b0c0:  43 00 80 52   mov	w3, #0x2
+0xfffffe0009e2b0c4:  f1 03 09 aa   mov	x17, x9
+0xfffffe0009e2b0c8:  d1 2e ef f2   movk	x17, #0x7976, lsl #0x30
+0xfffffe0009e2b0cc:  11 09 3f d7   blraa	x8, x17
+0xfffffe0009e2b0d0:  6a 4a 44 39   ldrb	w10, [x19, #0x112]
+0xfffffe0009e2b0d4:  60 8e 40 f9   ldr	x0, [x19, #0x118]
+0xfffffe0009e2b0d8:  10 00 40 f9   ldr	x16, [x0]
+0xfffffe0009e2b0dc:  f1 03 00 aa   mov	x17, x0
+0xfffffe0009e2b0e0:  31 b4 f9 f2   movk	x17, #0xcda1, lsl #0x30
+0xfffffe0009e2b0e4:  30 1a c1 da   autda	x16, x17
+0xfffffe0009e2b0e8:  11 19 81 d2   mov	x17, #0x8c8
+0xfffffe0009e2b0ec:  10 02 11 8b   add	x16, x16, x17
+0xfffffe0009e2b0f0:  08 02 40 f9   ldr	x8, [x16]
+0xfffffe0009e2b0f4:  e9 03 10 aa   mov	x9, x16
+0xfffffe0009e2b0f8:  01 04 80 52   mov	w1, #0x20
+0xfffffe0009e2b0fc:  e2 03 17 aa   mov	x2, x23
+0xfffffe0009e2b100:  e3 03 14 aa   mov	x3, x20
+0xfffffe0009e2b104:  ca 00 00 36   tbz	w10, #0, loc_fffffe0009e2b11c ; ⤵ 0x18
+0xfffffe0009e2b108:  44 02 80 52   mov	w4, #0x12
+0xfffffe0009e2b10c:  f1 03 09 aa   mov	x17, x9
+0xfffffe0009e2b110:  31 fb f4 f2   movk	x17, #0xa7d9, lsl #0x30
+0xfffffe0009e2b114:  11 09 3f d7   blraa	x8, x17
+0xfffffe0009e2b118:  59 ff ff 17   b	loc_fffffe0009e2ae7c ; ⤴ -0x29c
+0xfffffe0009e2b11c:  ; loc_fffffe0009e2b11c
+0xfffffe0009e2b11c:  44 00 80 52   mov	w4, #0x2
+0xfffffe0009e2b120:  f1 03 09 aa   mov	x17, x9
+0xfffffe0009e2b124:  31 fb f4 f2   movk	x17, #0xa7d9, lsl #0x30
+0xfffffe0009e2b128:  11 09 3f d7   blraa	x8, x17
+0xfffffe0009e2b12c:  9e ff ff 17   b	loc_fffffe0009e2afa4 ; ⤴ -0x188
+0xfffffe0009e2b130:  ; loc_fffffe0009e2b130
+0xfffffe0009e2b130:  e0 c3 a8 97   bl	___stack_chk_fail
+
+AppleHPMARMSPMI::readRegs(unsigned char, unsigned char*, unsigned long long*):
+0xfffffe0009e2b134:  7f 23 03 d5   pacibsp
+0xfffffe0009e2b138:  fa 67 bb a9   stp	x26, x25, [sp, #-0x50]!
+0xfffffe0009e2b13c:  f8 5f 01 a9   stp	x24, x23, [sp, #0x10]
+0xfffffe0009e2b140:  f6 57 02 a9   stp	x22, x21, [sp, #0x20]
+0xfffffe0009e2b144:  f4 4f 03 a9   stp	x20, x19, [sp, #0x30]
+0xfffffe0009e2b148:  fd 7b 04 a9   stp	fp, lr, [sp, #0x40]
+0xfffffe0009e2b14c:  fd 03 01 91   add	fp, sp, #0x40
+0xfffffe0009e2b150:  ff 43 00 d1   sub	sp, sp, #0x10
+0xfffffe0009e2b154:  f4 03 03 aa   mov	x20, x3
+0xfffffe0009e2b158:  f5 03 02 aa   mov	x21, x2
+0xfffffe0009e2b15c:  f7 03 01 aa   mov	x23, x1
+0xfffffe0009e2b160:  f3 03 00 aa   mov	x19, x0
+0xfffffe0009e2b164:  48 0f ff d0   adrp	x8, 0xfffffe0008015000
+0xfffffe0009e2b168:  08 21 46 f9   ldr	x8, [x8, #0xc40] ; __got_55f7000
+0xfffffe0009e2b16c:  08 01 40 f9   ldr	x8, [x8]
+0xfffffe0009e2b170:  a8 83 1b f8   stur	x8, [fp, #-0x48]
+0xfffffe0009e2b174:  61 00 40 f9   ldr	x1, [x3]
+0xfffffe0009e2b178:  e9 03 01 aa   mov	x9, x1
+0xfffffe0009e2b17c:  51 0f ff d0   adrp	x17, 0xfffffe0008015000
+0xfffffe0009e2b180:  31 a2 32 91   add	x17, x17, #0xca8 ; __got_fffffe000a30b5d4
+0xfffffe0009e2b184:  30 02 40 f9   ldr	x16, [x17]
+0xfffffe0009e2b188:  11 0a 3f d7   blraa	x16, x17
+0xfffffe0009e2b18c:  e8 03 00 91   mov	x8, sp
+0xfffffe0009e2b190:  29 3c 00 91   add	x9, x1, #0xf
+0xfffffe0009e2b194:  29 ed 7c 92   and	x9, x9, #0xfffffffffffffff0
+0xfffffe0009e2b198:  16 01 09 cb   sub	x22, x8, x9
+0xfffffe0009e2b19c:  df 02 00 91   mov	sp, x22
+0xfffffe0009e2b1a0:  e0 03 16 aa   mov	x0, x22
+0xfffffe0009e2b1a4:  37 42 ce 97   bl	_bzero
+0xfffffe0009e2b1a8:  bf 63 1b 78   sturh	wzr, [fp, #-0x4a]
+0xfffffe0009e2b1ac:  60 4e 40 f9   ldr	x0, [x19, #0x98]
+0xfffffe0009e2b1b0:  38 c2 c9 97   bl	IOEventSource::closeGate()
+0xfffffe0009e2b1b4:  e0 03 13 aa   mov	x0, x19
+0xfffffe0009e2b1b8:  be fe ff 97   bl	AppleHPMARMSPMI::disableHPMRTPCTimer()
+0xfffffe0009e2b1bc:  6a 4a 44 39   ldrb	w10, [x19, #0x112]
+0xfffffe0009e2b1c0:  60 8e 40 f9   ldr	x0, [x19, #0x118]
+0xfffffe0009e2b1c4:  10 00 40 f9   ldr	x16, [x0]
+0xfffffe0009e2b1c8:  f1 03 00 aa   mov	x17, x0
+0xfffffe0009e2b1cc:  31 b4 f9 f2   movk	x17, #0xcda1, lsl #0x30
+0xfffffe0009e2b1d0:  30 1a c1 da   autda	x16, x17
+0xfffffe0009e2b1d4:  f1 03 10 aa   mov	x17, x16
+0xfffffe0009e2b1d8:  f1 47 c1 da   xpacd	x17
+0xfffffe0009e2b1dc:  1f 02 11 eb   cmp	x16, x17
+

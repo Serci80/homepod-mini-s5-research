@@ -1,0 +1,21 @@
+Executable=/System/Library/CoreServices/AddPrinter.app/Contents/PlugIns/Uber.plugin/Contents/PlugIns/Uber-CUPS.plugin/Contents/MacOS/Uber-CUPS
+Identifier=com.apple.printer.uber.cups
+Format=app bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=628 flags=0x0(none) hashes=13+3 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=53a6c902fb7fe0aedb40b8daab993e76700ecad9
+CandidateCDHashFull sha256=53a6c902fb7fe0aedb40b8daab993e76700ecad9e7f848886584526edf52615c
+Hash choices=sha256
+CMSDigest=53a6c902fb7fe0aedb40b8daab993e76700ecad9e7f848886584526edf52615c
+CMSDigestType=2
+CDHash=53a6c902fb7fe0aedb40b8daab993e76700ecad9
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 8:03:47 AM
+Info.plist entries=24
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=76

@@ -9,7 +9,7 @@
 
 | dns-sd IF | Interface | Beleg |
 |-----------|-----------|-------|
-| 21 | en11 | `dns-sd -G`: IPv4 `169.254.117.139`, IPv6 `%en11` |
+| 21 | en11 | `dns-sd -G`: IPv4 `<PRIVATE_IP>`, IPv6 `%en11` |
 | 22 | en12 | `dns-sd -G`: IPv6 `%en12` |
 
 IF 11 / en0 ist in dieser Zuordnung **kein** USB-NCM-Beleg und wird nicht dem HomePod zugerechnet.

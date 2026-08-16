@@ -1,0 +1,21 @@
+Executable=/System/Library/Extensions/IOUSBHostFamily.kext/Contents/PlugIns/IOUSBLib.bundle/Contents/MacOS/IOUSBLib
+Identifier=com.apple.iokit.IOUSBLib
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=1169 flags=0x0(none) hashes=30+3 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=5cca46355b69e79d9dbb3e79b8221e6dde0661bd
+CandidateCDHashFull sha256=5cca46355b69e79d9dbb3e79b8221e6dde0661bd5a756b62c9919aa949a282da
+Hash choices=sha256
+CMSDigest=5cca46355b69e79d9dbb3e79b8221e6dde0661bd5a756b62c9919aa949a282da
+CMSDigestType=2
+CDHash=5cca46355b69e79d9dbb3e79b8221e6dde0661bd
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=19 Nov 2025 at 6:04:41 AM
+Info.plist entries=26
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=72

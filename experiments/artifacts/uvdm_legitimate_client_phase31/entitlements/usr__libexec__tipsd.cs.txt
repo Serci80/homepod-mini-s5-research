@@ -1,0 +1,21 @@
+Executable=/usr/libexec/tipsd
+Identifier=com.apple.tipsd
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=1992 flags=0x0(none) hashes=52+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=4d64a94ddab9e909073d80535c64294cf99ec8a8
+CandidateCDHashFull sha256=4d64a94ddab9e909073d80535c64294cf99ec8a886d7e965ebc48d376d099df2
+Hash choices=sha256
+CMSDigest=4d64a94ddab9e909073d80535c64294cf99ec8a886d7e965ebc48d376d099df2
+CMSDigestType=2
+CDHash=4d64a94ddab9e909073d80535c64294cf99ec8a8
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 8:00:54 AM
+Info.plist entries=23
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=64

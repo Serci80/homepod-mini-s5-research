@@ -1,0 +1,21 @@
+Executable=/System/Library/PrivateFrameworks/ShareKit.framework/Versions/A/PlugIns/ShareMail.appex/Contents/MacOS/ShareMail
+Identifier=com.apple.share.Mail.compose
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=981 flags=0x0(none) hashes=20+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=4e3ac822ee6e326e105c5e9115e291ffc16b3f72
+CandidateCDHashFull sha256=4e3ac822ee6e326e105c5e9115e291ffc16b3f72d957bc8b36f98505720e7d97
+Hash choices=sha256
+CMSDigest=4e3ac822ee6e326e105c5e9115e291ffc16b3f72d957bc8b36f98505720e7d97
+CMSDigestType=2
+CDHash=4e3ac822ee6e326e105c5e9115e291ffc16b3f72
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=11 Nov 2025 at 8:59:29 AM
+Info.plist entries=24
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=76

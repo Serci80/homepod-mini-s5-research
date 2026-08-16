@@ -1,0 +1,21 @@
+Executable=/usr/libexec/authopen
+Identifier=com.apple.authopen
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=619 flags=0x0(none) hashes=9+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=6702a32086478095b3c8b5e32edd00dc26279e63
+CandidateCDHashFull sha256=6702a32086478095b3c8b5e32edd00dc26279e6381835b855c187ba08405dab6
+Hash choices=sha256
+CMSDigest=6702a32086478095b3c8b5e32edd00dc26279e6381835b855c187ba08405dab6
+CMSDigestType=2
+CDHash=6702a32086478095b3c8b5e32edd00dc26279e63
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:25:27 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=68

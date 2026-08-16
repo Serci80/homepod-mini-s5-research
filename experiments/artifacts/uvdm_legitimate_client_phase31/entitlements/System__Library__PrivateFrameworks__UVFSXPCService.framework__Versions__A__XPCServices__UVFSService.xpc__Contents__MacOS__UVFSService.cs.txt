@@ -1,0 +1,21 @@
+Executable=/System/Library/PrivateFrameworks/UVFSXPCService.framework/Versions/A/XPCServices/UVFSService.xpc/Contents/MacOS/UVFSService
+Identifier=com.apple.filesystems.lifs.userfsd.UVFSService
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=2567 flags=0x0(none) hashes=69+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=cb40333f37d52a9d5b5b3b18230b41517d0f3d43
+CandidateCDHashFull sha256=cb40333f37d52a9d5b5b3b18230b41517d0f3d43ea251660a7ebe24cd99cbe4a
+Hash choices=sha256
+CMSDigest=cb40333f37d52a9d5b5b3b18230b41517d0f3d43ea251660a7ebe24cd99cbe4a
+CMSDigestType=2
+CDHash=cb40333f37d52a9d5b5b3b18230b41517d0f3d43
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:28:24 AM
+Info.plist entries=23
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=96

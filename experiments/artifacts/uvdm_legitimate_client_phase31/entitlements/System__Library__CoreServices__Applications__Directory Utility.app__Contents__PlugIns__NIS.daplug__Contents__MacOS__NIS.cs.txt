@@ -1,0 +1,22 @@
+Executable=/System/Library/CoreServices/Applications/Directory Utility.app/Contents/PlugIns/NIS.daplug/Contents/MacOS/NIS
+Identifier=com.apple.DirectoryService.Config.NIS
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20500 size=774 flags=0x10000(runtime) hashes=17+3 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=a475188209f3f3f39494eafbb3b6ad2d8a259017
+CandidateCDHashFull sha256=a475188209f3f3f39494eafbb3b6ad2d8a259017d86bd6a5bd28d53f3f5e5c3d
+Hash choices=sha256
+CMSDigest=a475188209f3f3f39494eafbb3b6ad2d8a259017d86bd6a5bd28d53f3f5e5c3d
+CMSDigestType=2
+CDHash=a475188209f3f3f39494eafbb3b6ad2d8a259017
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:23:54 AM
+Info.plist entries=22
+TeamIdentifier=not set
+Runtime Version=26.2.0
+Sealed Resources version=2 rules=3 files=0
+Internal requirements count=1 size=88

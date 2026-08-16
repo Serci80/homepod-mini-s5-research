@@ -1,0 +1,21 @@
+Executable=/System/Library/CoreServices/UAUPlugins/iCloudAccountsMigratorPlugin.bundle/Contents/MacOS/iCloudAccountsMigratorPlugin
+Identifier=com.apple.iCloudAccountsMigratorPlugin
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=639 flags=0x0(none) hashes=13+3 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=48928b8f4e58b49ffdb2e1699036551e04536917
+CandidateCDHashFull sha256=48928b8f4e58b49ffdb2e1699036551e04536917dd979539e139a091c25f64c5
+Hash choices=sha256
+CMSDigest=48928b8f4e58b49ffdb2e1699036551e04536917dd979539e139a091c25f64c5
+CMSDigestType=2
+CDHash=48928b8f4e58b49ffdb2e1699036551e04536917
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:22:11 AM
+Info.plist entries=21
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=88

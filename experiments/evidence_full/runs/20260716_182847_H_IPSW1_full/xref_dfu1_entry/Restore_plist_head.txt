@@ -1,0 +1,29 @@
+{
+  "DeviceMap" => [
+    0 => {
+      "BDID" => 34
+      "BoardConfig" => "b520ap"
+      "CPID" => 32774
+      "Platform" => "t8006"
+      "SCEP" => 0
+      "SDOM" => 1
+    }
+  ]
+  "ProductBuildVersion" => "23L471"
+  "ProductVersion" => "26.5"
+  "SupportedProductTypeIDs" => {
+    "DFU" => [
+      0 => 570458118
+    ]
+    "Recovery" => [
+      0 => 570458118
+    ]
+  }
+  "SupportedProductTypes" => [
+    0 => "AudioAccessory5,1"
+  ]
+  "SystemRestoreImageFileSystems" => {
+    "094-55306-084.dmg.aea" => "APFS"
+    "094-55588-081.dmg.aea" => "APFS"
+  }
+}

@@ -1,0 +1,21 @@
+Executable=/System/Library/PrivateFrameworks/CoreRepairCore.framework/Versions/A/XPCServices/CoreRepairCoreXPCService.xpc/Contents/MacOS/CoreRepairCoreXPCService
+Identifier=com.apple.CoreRepairCoreXPCService
+Format=bundle with Mach-O thin (arm64e)
+CodeDirectory v=20400 size=763 flags=0x2000(library-validation) hashes=13+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=32c62b19a5fca387bc9aad3f241664d4e76c949b
+CandidateCDHashFull sha256=32c62b19a5fca387bc9aad3f241664d4e76c949b40b599e2a766c55436bbf6c1
+Hash choices=sha256
+CMSDigest=32c62b19a5fca387bc9aad3f241664d4e76c949b40b599e2a766c55436bbf6c1
+CMSDigestType=2
+CDHash=32c62b19a5fca387bc9aad3f241664d4e76c949b
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=19 Nov 2025 at 6:33:52 AM
+Info.plist entries=22
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=84

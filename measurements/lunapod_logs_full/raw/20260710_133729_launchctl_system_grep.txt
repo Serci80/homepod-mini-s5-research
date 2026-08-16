@@ -1,0 +1,17 @@
+		     101      - 	com.apple.mediaremoted
+		       0      - 	com.apple.RemoteDesktop.PrivilegeProxy
+		     115      - 	com.apple.remoted
+		     141      - 	com.apple.usbmuxd
+		       0      - 	com.apple.dt.RemotePairingDataVaultHelper
+		       0      - 	com.apple.xartstorageremoted
+		       0      - 	com.apple.RemotePairTool
+		       0    M   D   com.apple.dt.RemotePairingDataVaultHelper
+		  0x5f03    M   A   com.apple.remoted
+		       0    M   D   com.apple.RemoteDesktop.PrivilegeProxy
+		  0x5d03    M   A   com.apple.remoted.virtualization
+		  0x5c03    M   A   com.apple.remoted.coredevice
+		       0    M   D   com.apple.RemotePairTool
+		  0x3103    M   A   com.apple.mediaremoted.xpc
+		  0x7603    M   D   com.apple.remoted.watchdog
+		  0x7503    M   A   com.apple.remoted.control
+		  0x5e03    M   A   com.apple.remoted.compute-platform

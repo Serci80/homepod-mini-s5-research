@@ -1,0 +1,21 @@
+Executable=/usr/sbin/httxt2dbm
+Identifier=com.apple.httxt2dbm
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=460 flags=0x0(none) hashes=9+2 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=70db3b24d299653f9e6726ddbcd3632db3a38888
+CandidateCDHashFull sha256=70db3b24d299653f9e6726ddbcd3632db3a3888857e1d525ac46f5da37b6b3e5
+Hash choices=sha256
+CMSDigest=70db3b24d299653f9e6726ddbcd3632db3a3888857e1d525ac46f5da37b6b3e5
+CMSDigestType=2
+CDHash=70db3b24d299653f9e6726ddbcd3632db3a38888
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:13:23 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=68

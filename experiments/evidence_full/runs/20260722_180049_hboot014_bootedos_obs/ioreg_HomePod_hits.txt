@@ -1,0 +1,102 @@
+12:  |   "USBSpeed" = 3
+14:  |   "bNumConfigurations" = 1
+21:  |   "kUSBCurrentConfiguration" = 1
+22:  |   "idProduct" = 4784
+30:  |   "UsbPowerSinkAllocation" = 500
+34:  |   "bcdUSB" = 528
+38:  +-o AppleUSBHostiOSDevice  <class AppleUSBHostiOSDevice, id 0x100000f09, !registered, !matched, active, busy 0, retain 5>
+40:  |     "IOClass" = "AppleUSBHostiOSDevice"
+41:  |     "CFBundleIdentifier" = "com.apple.driver.usb.AppleUSBHostiOSDevice"
+43:  |     "idProductArray" = (4752,4768,4784)
+44:  |     "idProductMask" = 65520
+48:  |     "IOPersonalityPublisher" = "com.apple.driver.usb.AppleUSBHostiOSDevice"
+50:  |     "CFBundleIdentifierKernel" = "com.apple.driver.usb.AppleUSBHostiOSDevice"
+56:  | |   "USBSpeed" = 3
+58:  | |   "bInterfaceProtocol" = 2
+60:  | |   "idProduct" = 4784
+64:  | |   "bInterfaceClass" = 255
+65:  | |   "bInterfaceSubClass" = 254
+70:  | |   "bInterfaceNumber" = 0
+71:  | |   "bConfigurationValue" = 1
+75:  | |   "bNumEndpoints" = 2
+80:  | +-o usbmuxd  <class AppleUSBHostInterfaceUserClient, id 0x100000f1e, !registered, !matched, active, busy 0, retain 6>
+83:  |       "IOUserClientCreator" = "pid 141, usbmuxd"
+85:  |       "IOUserClientDefaultLocking" = Yes
+88:  +-o NCM Control@1  <class IOUSBHostInterface, id 0x100000f0f, registered, matched, active, busy 0 (86 ms), retain 10>
+90:  | |   "USBSpeed" = 3
+92:  | |   "bInterfaceProtocol" = 0
+94:  | |   "idProduct" = 4784
+98:  | |   "bInterfaceClass" = 2
+99:  | |   "bInterfaceSubClass" = 13
+101:  | |   "UsbExclusiveOwner" = "AppleUSBNCMControl"
+103:  | |   "kUSBString" = "NCM Control"
+104:  | |   "bInterfaceNumber" = 1
+105:  | |   "bConfigurationValue" = 1
+109:  | |   "bNumEndpoints" = 1
+113:  | +-o AppleUSBNCMControl  <class AppleUSBNCMControl, id 0x100000f19, registered, matched, active, busy 0 (0 ms), retain 7>
+118:  |       "IOClass" = "AppleUSBNCMControl"
+120:  |       "bInterfaceClass" = 2
+123:  |       "bInterfaceSubClass" = 13
+125:  |       "bInterfaceProtocol" = "*"
+128:  +-o NCM Data@2  <class IOUSBHostInterface, id 0x100000f11, registered, matched, active, busy 0 (240 ms), retain 11>
+130:  | |   "USBSpeed" = 3
+132:  | |   "bInterfaceProtocol" = 1
+134:  | |   "idProduct" = 4784
+139:  | |   "bInterfaceClass" = 10
+140:  | |   "bInterfaceSubClass" = 0
+142:  | |   "UsbExclusiveOwner" = "AppleUSBNCMData"
+144:  | |   "kUSBString" = "NCM Data"
+145:  | |   "bInterfaceNumber" = 2
+146:  | |   "bConfigurationValue" = 1
+150:  | |   "bNumEndpoints" = 2
+154:  | +-o AppleUSBNCMData  <class AppleUSBNCMData, id 0x100000f18, registered, matched, active, busy 0 (20 ms), retain 11>
+158:  |   |   "AppleNCMEnvironment" = 0
+162:  |   |   "AppleNCMVersion" = 6480
+175:  |   |   "bInterfaceProtocol" = 1
+176:  |   |   "idProduct" = 4784
+186:  |   |   "IOVendor" = "USB NCM"
+188:  |   |   "IOClass" = "AppleUSBNCMData"
+194:  |   |   "bInterfaceSubClass" = 0
+198:  |   |   "bInterfaceClass" = 10
+235:  |       |   "IOUserClientClass" = "IONetworkStackUserClient"
+241:  |             "IOUserClientCreator" = "pid 108, configd"
+242:  |             "IOUserClientDefaultLocking" = Yes
+245:  +-o NCM Control@3  <class IOUSBHostInterface, id 0x100000f12, registered, matched, active, busy 0 (25 ms), retain 9>
+247:  | |   "USBSpeed" = 3
+249:  | |   "bInterfaceProtocol" = 0
+251:  | |   "idProduct" = 4784
+255:  | |   "bInterfaceClass" = 2
+256:  | |   "bInterfaceSubClass" = 13
+258:  | |   "UsbExclusiveOwner" = "AppleUSBNCMControl"
+260:  | |   "kUSBString" = "NCM Control"
+261:  | |   "bInterfaceNumber" = 3
+262:  | |   "bConfigurationValue" = 1
+266:  | |   "bNumEndpoints" = 0
+270:  | +-o AppleUSBNCMControl  <class AppleUSBNCMControl, id 0x100000f15, registered, matched, active, busy 0 (0 ms), retain 6>
+275:  |       "IOClass" = "AppleUSBNCMControl"
+277:  |       "bInterfaceClass" = 2
+280:  |       "bInterfaceSubClass" = 13
+282:  |       "bInterfaceProtocol" = "*"
+285:  +-o NCM Data@4  <class IOUSBHostInterface, id 0x100000f13, registered, matched, active, busy 0 (255 ms), retain 11>
+287:    |   "USBSpeed" = 3
+289:    |   "bInterfaceProtocol" = 1
+291:    |   "idProduct" = 4784
+296:    |   "bInterfaceClass" = 10
+297:    |   "bInterfaceSubClass" = 0
+299:    |   "UsbExclusiveOwner" = "AppleUSBNCMData"
+301:    |   "kUSBString" = "NCM Data"
+302:    |   "bInterfaceNumber" = 4
+303:    |   "bConfigurationValue" = 1
+307:    |   "bNumEndpoints" = 2
+311:    +-o AppleUSBNCMData  <class AppleUSBNCMData, id 0x100000f14, registered, matched, active, busy 0 (34 ms), retain 11>
+316:      |   "AppleNCMEnvironment" = 0
+320:      |   "AppleNCMVersion" = 6480
+334:      |   "bInterfaceProtocol" = 1
+335:      |   "idProduct" = 4784
+341:      |   "IOVendor" = "USB NCM"
+347:      |   "IOClass" = "AppleUSBNCMData"
+353:      |   "bInterfaceSubClass" = 0
+357:      |   "bInterfaceClass" = 10
+394:          |   "IOUserClientClass" = "IONetworkStackUserClient"
+400:                "IOUserClientCreator" = "pid 108, configd"
+401:                "IOUserClientDefaultLocking" = Yes

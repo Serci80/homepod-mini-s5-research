@@ -1,0 +1,106 @@
+
+AppleUVDMUserClient::start(IOService*):
+0xfffffe000a84a2e8:  7f 23 03 d5   pacibsp
+0xfffffe000a84a2ec:  ff c3 00 d1   sub	sp, sp, #0x30
+0xfffffe000a84a2f0:  f4 4f 01 a9   stp	x20, x19, [sp, #0x10]
+0xfffffe000a84a2f4:  fd 7b 02 a9   stp	fp, lr, [sp, #0x20]
+0xfffffe000a84a2f8:  fd 83 00 91   add	fp, sp, #0x20
+0xfffffe000a84a2fc:  f4 03 01 aa   mov	x20, x1
+0xfffffe000a84a300:  f3 03 00 aa   mov	x19, x0
+0xfffffe000a84a304:  e8 ce fe 90   adrp	x8, 0xfffffe0008226000
+0xfffffe000a84a308:  08 81 3a 91   add	x8, x8, #0xea0 ; AppleUVDMEndpointInterface::metaClass
+0xfffffe000a84a30c:  01 01 40 f9   ldr	x1, [x8]
+0xfffffe000a84a310:  e0 03 14 aa   mov	x0, x20
+0xfffffe000a84a314:  40 a5 9d 97   bl	OSMetaClassBase::safeMetaCast(OSMetaClassBase const*, OSMetaClass const*)
+0xfffffe000a84a318:  60 6e 00 f9   str	x0, [x19, #0xd8]
+0xfffffe000a84a31c:  60 0c 00 b4   cbz	x0, loc_fffffe000a84a4a8 ; ⤵ 0x18c
+0xfffffe000a84a320:  e8 ce fe 90   adrp	x8, 0xfffffe0008226000
+0xfffffe000a84a324:  08 35 41 f9   ldr	x8, [x8, #0x268] ; __got_d87ca8
+0xfffffe000a84a328:  09 01 18 91   add	x9, x8, #0x600
+0xfffffe000a84a32c:  08 01 43 f9   ldr	x8, [x8, #0x600]
+0xfffffe000a84a330:  e0 03 13 aa   mov	x0, x19
+0xfffffe000a84a334:  e1 03 14 aa   mov	x1, x20
+0xfffffe000a84a338:  f1 03 09 aa   mov	x17, x9
+0xfffffe000a84a33c:  11 8d e7 f2   movk	x17, #0x3c68, lsl #0x30
+0xfffffe000a84a340:  11 09 3f d7   blraa	x8, x17
+0xfffffe000a84a344:  40 0c 00 34   cbz	w0, loc_fffffe000a84a4cc ; ⤵ 0x188
+0xfffffe000a84a348:  60 6e 40 f9   ldr	x0, [x19, #0xd8]
+0xfffffe000a84a34c:  10 00 40 f9   ldr	x16, [x0]
+0xfffffe000a84a350:  f1 03 00 aa   mov	x17, x0
+0xfffffe000a84a354:  31 b4 f9 f2   movk	x17, #0xcda1, lsl #0x30
+0xfffffe000a84a358:  30 1a c1 da   autda	x16, x17
+0xfffffe000a84a35c:  08 0e 42 f8   ldr	x8, [x16, #0x20]!
+0xfffffe000a84a360:  e9 03 10 aa   mov	x9, x16
+0xfffffe000a84a364:  f1 03 09 aa   mov	x17, x9
+0xfffffe000a84a368:  51 c9 e5 f2   movk	x17, #0x2e4a, lsl #0x30
+0xfffffe000a84a36c:  11 09 3f d7   blraa	x8, x17
+0xfffffe000a84a370:  f1 03 13 aa   mov	x17, x19
+0xfffffe000a84a374:  e8 ce fe 90   adrp	x8, 0xfffffe0008226000
+0xfffffe000a84a378:  08 3d 41 f9   ldr	x8, [x8, #0x278] ; __got_dbda40
+0xfffffe000a84a37c:  14 01 40 f9   ldr	x20, [x8]
+0xfffffe000a84a380:  82 02 40 f9   ldr	x2, [x20]
+0xfffffe000a84a384:  70 02 40 f9   ldr	x16, [x19]
+0xfffffe000a84a388:  31 b4 f9 f2   movk	x17, #0xcda1, lsl #0x30
+0xfffffe000a84a38c:  30 1a c1 da   autda	x16, x17
+0xfffffe000a84a390:  f1 03 10 aa   mov	x17, x16
+0xfffffe000a84a394:  f1 47 c1 da   xpacd	x17
+0xfffffe000a84a398:  1f 02 11 eb   cmp	x16, x17
+0xfffffe000a84a39c:  40 00 00 54   b.eq	loc_fffffe000a84a3a4 ; ⤵ 0x8
+0xfffffe000a84a3a0:  40 8e 38 d4   brk	#0xc472
+0xfffffe000a84a3a4:  ; loc_fffffe000a84a3a4
+0xfffffe000a84a3a4:  08 22 0a 91   add	x8, x16, #0x288
+0xfffffe000a84a3a8:  09 46 41 f9   ldr	x9, [x16, #0x288]
+0xfffffe000a84a3ac:  81 79 fe f0   adrp	x1, 0xfffffe000777d000
+0xfffffe000a84a3b0:  21 18 06 91   add	x1, x1, #0x186 ; "IOUserClientDefaultLocking"
+0xfffffe000a84a3b4:  e0 03 13 aa   mov	x0, x19
+0xfffffe000a84a3b8:  f1 03 08 aa   mov	x17, x8
+0xfffffe000a84a3bc:  71 ea ff f2   movk	x17, #0xff53, lsl #0x30
+0xfffffe000a84a3c0:  31 09 3f d7   blraa	x9, x17
+0xfffffe000a84a3c4:  f1 03 13 aa   mov	x17, x19
+0xfffffe000a84a3c8:  82 02 40 f9   ldr	x2, [x20]
+0xfffffe000a84a3cc:  70 02 40 f9   ldr	x16, [x19]
+0xfffffe000a84a3d0:  31 b4 f9 f2   movk	x17, #0xcda1, lsl #0x30
+0xfffffe000a84a3d4:  30 1a c1 da   autda	x16, x17
+0xfffffe000a84a3d8:  f1 03 10 aa   mov	x17, x16
+0xfffffe000a84a3dc:  f1 47 c1 da   xpacd	x17
+0xfffffe000a84a3e0:  1f 02 11 eb   cmp	x16, x17
+0xfffffe000a84a3e4:  40 00 00 54   b.eq	loc_fffffe000a84a3ec ; ⤵ 0x8
+0xfffffe000a84a3e8:  40 8e 38 d4   brk	#0xc472
+0xfffffe000a84a3ec:  ; loc_fffffe000a84a3ec
+0xfffffe000a84a3ec:  08 22 0a 91   add	x8, x16, #0x288
+0xfffffe000a84a3f0:  09 46 41 f9   ldr	x9, [x16, #0x288]
+0xfffffe000a84a3f4:  81 79 fe f0   adrp	x1, 0xfffffe000777d000
+0xfffffe000a84a3f8:  21 84 06 91   add	x1, x1, #0x1a1 ; "IOUserClientDefaultLockingSetProperties"
+0xfffffe000a84a3fc:  e0 03 13 aa   mov	x0, x19
+0xfffffe000a84a400:  f1 03 08 aa   mov	x17, x8
+0xfffffe000a84a404:  71 ea ff f2   movk	x17, #0xff53, lsl #0x30
+0xfffffe000a84a408:  31 09 3f d7   blraa	x9, x17
+0xfffffe000a84a40c:  f1 03 13 aa   mov	x17, x19
+0xfffffe000a84a410:  82 02 40 f9   ldr	x2, [x20]
+0xfffffe000a84a414:  70 02 40 f9   ldr	x16, [x19]
+0xfffffe000a84a418:  31 b4 f9 f2   movk	x17, #0xcda1, lsl #0x30
+0xfffffe000a84a41c:  30 1a c1 da   autda	x16, x17
+0xfffffe000a84a420:  f1 03 10 aa   mov	x17, x16
+0xfffffe000a84a424:  f1 47 c1 da   xpacd	x17
+0xfffffe000a84a428:  1f 02 11 eb   cmp	x16, x17
+0xfffffe000a84a42c:  40 00 00 54   b.eq	loc_fffffe000a84a434 ; ⤵ 0x8
+0xfffffe000a84a430:  40 8e 38 d4   brk	#0xc472
+0xfffffe000a84a434:  ; loc_fffffe000a84a434
+0xfffffe000a84a434:  08 22 0a 91   add	x8, x16, #0x288
+0xfffffe000a84a438:  09 46 41 f9   ldr	x9, [x16, #0x288]
+0xfffffe000a84a43c:  81 79 fe f0   adrp	x1, 0xfffffe000777d000
+0xfffffe000a84a440:  21 24 07 91   add	x1, x1, #0x1c9 ; "IOUserClientDefaultLockingSingleThreadExternalMethod"
+0xfffffe000a84a444:  e0 03 13 aa   mov	x0, x19
+0xfffffe000a84a448:  f1 03 08 aa   mov	x17, x8
+0xfffffe000a84a44c:  71 ea ff f2   movk	x17, #0xff53, lsl #0x30
+0xfffffe000a84a450:  31 09 3f d7   blraa	x9, x17
+0xfffffe000a84a454:  f1 03 13 aa   mov	x17, x19
+0xfffffe000a84a458:  70 02 40 f9   ldr	x16, [x19]
+0xfffffe000a84a45c:  31 b4 f9 f2   movk	x17, #0xcda1, lsl #0x30
+0xfffffe000a84a460:  30 1a c1 da   autda	x16, x17
+0xfffffe000a84a464:  f1 03 10 aa   mov	x17, x16
+0xfffffe000a84a468:  f1 47 c1 da   xpacd	x17
+0xfffffe000a84a46c:  1f 02 11 eb   cmp	x16, x17
+0xfffffe000a84a470:  40 00 00 54   b.eq	loc_fffffe000a84a478 ; ⤵ 0x8
+0xfffffe000a84a474:  40 8e 38 d4   brk	#0xc472
+

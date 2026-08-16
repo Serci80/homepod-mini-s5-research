@@ -1,0 +1,21 @@
+Executable=/System/Library/PrivateFrameworks/CalendarWidget.framework/PlugIns/IntentsExtension.appex/Contents/MacOS/IntentsExtension
+Identifier=com.apple.CalendarWidget.IntentsExtension
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=1282 flags=0x0(none) hashes=29+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=c0b64c22eb7c7c389d9d2583980fc1ec3992d7b5
+CandidateCDHashFull sha256=c0b64c22eb7c7c389d9d2583980fc1ec3992d7b5d141ab5f98f3c11bdb5705e7
+Hash choices=sha256
+CMSDigest=c0b64c22eb7c7c389d9d2583980fc1ec3992d7b5d141ab5f98f3c11bdb5705e7
+CMSDigestType=2
+CDHash=c0b64c22eb7c7c389d9d2583980fc1ec3992d7b5
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 8:17:03 AM
+Info.plist entries=22
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=92

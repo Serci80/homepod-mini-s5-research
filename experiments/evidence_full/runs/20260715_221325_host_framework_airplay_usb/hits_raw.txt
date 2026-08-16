@@ -1,0 +1,390 @@
+=== SEARCH 2026-07-15T20:13:36Z ===
+PATTERN: HostAttached|listen|7000|AirTunes|USB|wired|isUsingWiredEthernet|AudioAccessory|suppress|disableAirPlay|RAOP
+
+----- FILE: /usr/libexec/sharingd -----
+ remoteDeviceListenerUUID: 
+### Unknown XPC listener
+*NoUSB
+-[SDAirDropReceiveManager listener:didReceiveNewRequest:]
+-[SDProxHandoffAgent proximityClient:stopSuppressingDevice:]
+-[SDProxHandoffAgent proximityClient:suppressDevice:]
+-[SDXPCServer listener:shouldAcceptNewConnection:]
+@"<SDAirDropListenerDelegate>"
+@"NSXPCListener"
+@"SDAirDropListener"
+<UUID_REDACTED>
+AIRDROP_USING_DIRECT_WIRED
+AIRDROP_USING_WIRED
+AirDrop Near Field Server failed to create listener
+AirDrop Server failed to create listener
+AudioAccessory
+AudioAccessory5,1
+AudioAccessory6,1
+B32@0:8@"NSXPCListener"16@"NSXPCConnection"24
+Connection closed (cancel suppressed)
+Current path is using a direct wired interface type
+Current path is using a wired interface type
+ForceUSB
+Invalidating PIN pairing XPC listener
+NSXPCListenerDelegate
+No listener available to add advertised endpoints
+OS_nw_listener
+Pairing listener new connection: %s
+Pairing listener state changed: %s
+ProximityClientStopSuppressingDevice
+ProximityClientSuppressDevice
+SDAirDropConnection: didReceiveError suppressed
+SDAirDropListener
+SDAirDropListener UNHANDLED EVENT %@ [%d] %@
+SDAirDropListener didReceiveError %@
+SDAirDropListenerDelegate
+SDAirDropNearFieldService: Starting to poll with public key: %@ listener ID: %s
+SDAirDropNearFieldService: Updating public key: %@ listener ID: %s
+SDAirDropNearFieldService: begin listening for incoming AirDrop connection for transaction:%s
+Sending Unlock Confirmation, Suppress Notification
+So13NSXPCListenerC
+So13NSXPCListenerCSg
+So14OS_nw_listener_p
+Stop suppressing %@ per client request
+SuppressAlwaysOnBoopToAction
+Suppressed device maps to %@, resetting its state
+Suppressed device matches current UI Device. Resetting UI Device.
+Suppressing %@ per client request
+Suppressing prox cards currently
+T@"<SDAirDropListenerDelegate>",W,V_delegate
+T@"NSXPCListener",&,V_listener
+T@"NSXPCListener",&,V_xpcManagerListener
+TB,N,V_suppressAlert
+TB,N,V_suppressNotification
+TB,N,V_suppressWatchNotification
+_bleDiagnosticAdvSuppressLogged
+_cancelListener
+_combinedDeviceIsSuppressed:
+_doubleClickListener
+_listener
+_suppressAdvertisement
+_suppressAlert
+_suppressNotification
+_suppressWatchNotification
+_suppressedDeviceIDs
+_xpcListener
+_xpcManagerListener
+audioaccessory
+bonjourListenerUUID
+hasSuppressNotification
+initWithApplicationLabel:pkData:bonjourListenerUUID:
+initWithApplicationLabel:supportedApplicationLabels:pkData:bonjourListenerUUID:
+invalidateTransaction:updatedPkData:bonjourListenerUUID:
+listener
+listener:didReceiveError:
+listener:didReceiveNewRequest:
+listener:informationDidChange:
+listener:shouldAcceptNewConnection:
+listenerUUID
+networkListener
+proximityClient:stopSuppressingDevice:
+proximityClient:suppressDevice:
+proximityClientStopSuppressingDevice:completion:
+proximityClientSuppressDevice:completion:
+remoteDeviceListenerUUID
+sendUnlockConfirmation:withError:suppressNotification:
+setBleListenPSM:
+setHasSuppressNotification:
+setListener:
+setShouldSuppressDefaultAction:
+setSuppressAlert:
+setSuppressNotification:
+setSuppressWatchNotification:
+setXpcManagerListener:
+startPolling:applicationLabel:pkData:bonjourListenerUUID:
+suppress-uiagent
+suppressAlert
+suppressNotification
+suppressWatchNotification
+v32@0:8@"SDAirDropListener"16@"NSDictionary"24
+v32@0:8@"SDAirDropListener"16@"NSError"24
+v32@0:8@"SDAirDropListener"16@"SDNetworkOperation"24
+v40@0:8@"NSXPCListenerEndpoint"16@"NSDictionary"24@?<v@?@"NSError">32
+xpcListener
+xpcManagerListener
+{?="sessionID"b1"version"b1"success"b1"supportsACK"b1"suppressNotification"b1}
+
+=== FRAMEWORK: /System/Library/PrivateFrameworks/AirPlayReceiver.framework ===
+=== FRAMEWORK: /System/Library/PrivateFrameworks/AirPlayReceiverKit.framework ===
+=== FRAMEWORK: /System/Library/PrivateFrameworks/AirPlayRoutePrediction.framework ===
+=== FRAMEWORK: /System/Library/PrivateFrameworks/AirPlaySender.framework ===
+=== FRAMEWORK: /System/Library/PrivateFrameworks/AirPlaySenderKit.framework ===
+=== FRAMEWORK: /System/Library/PrivateFrameworks/AirPlaySupport.framework ===
+=== FRAMEWORK: /System/Library/PrivateFrameworks/MediaRemote.framework ===
+----- FILE: /System/Library/PrivateFrameworks/MediaRemote.framework/Support/mediaremoted -----
+$s12mediaremoted29RouteRecommendationSuppressorP
+$s12mediaremoted46GroupSessionProxyAuthorizationListenerDelegateP
+@"<MRDGroupSessionListener>"
+@"MRDGroupSessionProxyAuthorizationListener"
+@"MRDRouteRecommendationSuppressionController"
+@"MRDRouteRecommendationSuppressionPolicy"24@0:8@"MRDRouteRecommendationSuppressionContext"16
+@"NSXPCListener"
+@"NSXPCListenerEndpoint"
+AirTunes
+AudioAccessory
+AudioAccessory Boot
+AudioAccessory1
+AudioAccessory5
+AudioAccessory6
+B32@0:8@"NSXPCListener"16@"NSXPCConnection"24
+Error setting listening mode %@
+GroupSessionProxyAuthorizationListener
+MRDGroupSessionListenerDelegate
+MRDGroupSessionProxyAuthorizationListener
+MRDGroupSessionProxyAuthorizationListenerDelegate
+MRDRouteRecommendationSuppressionContext
+MRDRouteRecommendationSuppressionController
+MRDRouteRecommendationSuppressionPolicy
+MRDRouteRecommendationSuppressor
+MRXPC_EXTERNAL_DEVICE_LISTENER_KEY
+NSXPCListenerDelegate
+No listener available to join session
+RouteRecommendationDisplayMonitorSuppressor
+RouteRecommendationLocalOutputContextSuppressor
+RouteRecommendationPlayingStateSuppressor
+RouteRecommendationSuppressionContext
+RouteRecommendationSuppressionController
+RouteRecommendationSuppressionPolicy
+RouteRecommendationSuppressionReason
+So32MRDRouteRecommendationSuppressor_p
+So49MRDGroupSessionProxyAuthorizationListenerDelegate_p
+T@"<MRDGroupSessionListener>",R,N,V_homePodListener
+T@"<MRDGroupSessionListener>",R,N,V_listener
+T@"<MRDGroupSessionProxyAuthorizationListenerDelegate>",N,W,Vdelegate
+T@"MRDGroupSessionProxyAuthorizationListener",R,N,V_proxyAuthorizationListener
+T@"MRDRouteRecommendationSuppressionController",&,N,V_suppressionController
+T@"MRDRouteRecommendationSuppressionController",N,R
+T@"NSMutableDictionary",&,N,V_suppressedBundleIdentifiers
+T@"NSMutableSet",R,N,V_notificationSuppressIDs
+T@"NSXPCListener",&,N,V_xpcListener
+T@"NSXPCListener",R,N,V_listener
+T@"NSXPCListenerEndpoint",&,N,V_serviceEndpoint
+T@"NSXPCListenerEndpoint",R,N
+TB,N,R,VshouldSuppress
+[%s] Begin banner suppression.
+[%s] Created XPCListener: %s
+[%s] End banner suppression.
+[%s] Failed to activate rapport listener: %@
+[%s] XPCListener incoming request: %s
+[%s] failed to initialize listener: %@
+[AVRoutingServer] Suppressing cluster connection error. %.2f since last alert
+[MRDGroupSessionManager] Displaying UI for discovered session: %{public}@, listener=%p
+[MRDGroupSessionManager] Ignore session listener callback for user.
+[MRDGroupSessionManager] Ignoring HomePod session discovered by default listener
+[MRDGroupSessionManager] No listener available to join
+[MRDGroupSessionManager] Suppressing join request because session management UI is visible
+[MRDGroupSessionServer] Suppressing proximity card because local device is playing non-Music content
+[MRDPPFSQS] First MRD launch after boot, device is not an AudioAccessory
+[MRDUIActivityServer] Client %{public}@ requesting to suppress: %{public}@
+_TtC12mediaremoted41RouteRecommendationPlayingStateSuppressor
+_TtC12mediaremoted43RouteRecommendationDisplayMonitorSuppressor
+_TtC12mediaremoted47RouteRecommendationLocalOutputContextSuppressor
+_TtC12mediaremotedP33_5F812221C055B7907E48F2E367000FFE16JoinTimingEvents
+_TtC12mediaremotedP33_5F812221C055B7907E48F2E367000FFE18PresenceDataSource
+_TtC12mediaremotedP33_5F812221C055B7907E48F2E367000FFE19SessionTimingEvents
+_addPropertyListenersForRoutes:
+_anonymousListener
+_homePodListener
+_listener
+_listenerConnection
+_notificationSuppressIDs
+_onSerialQueue_calculateActiveEndpoint:event:reason:suppressPairedDeviceSync:
+_onSerialQueue_calculateUserSelectedEndpointForEvent:reason:suppressPairedDeviceSync:
+_proxyAuthorizationListener
+_suppressedBundleIdentifiers
+_suppressionController
+_xpcListener
+airtunesd
+anonymousListener
+combinedSuppressedBundleIdentifiers
+externalDeviceListenerEndpoint
+groupSessionListenForProxyJoinRequests
+groupSessionProxyAuthorizationListener:didCancelJoinRequest:withSessionToken:
+groupSessionProxyAuthorizationListener:didReceiveJoinRequest:withSessionToken:handler:
+homePodListener
+initWithDescriptor:xpcEndpointListener:
+initWithListenerEndpoint:
+initWithListeningMode:outputDeviceUID:
+isUsingWiredEthernet
+listener
+listener:didDiscoverSession:
+listener:didLoseSession:
+listener:shouldAcceptNewConnection:
+listenerForSessionWithIdentifier:
+mediaremoted.GroupSessionProxyAuthorizationListener
+mediaremoted.RouteRecommendationSuppressionContext
+mediaremoted.RouteRecommendationSuppressionController
+mediaremoted.RouteRecommendationSuppressionPolicy
+notificationSuppressIDs
+proxyAuthorizationListener
+setExternalDeviceListenerEndpoint:
+setListeningMode:outputDeviceUID:completion:
+setListeningMode:outputDeviceUID:queue:completion:
+setSuppressErrorDialog:
+setSuppressPairedDeviceSync:
+setSuppressedBundleIdentifiers:
+setSuppressionController:
+setXpcListener:
+shouldSuppress
+startNowPlayingActivityWithPreferredState:suppressedBundleIdentifiers:
+suppressBanners
+suppressErrorDialog
+suppressPairedDeviceSync
+suppressPresentationOverBundleIdentifiers:reply:
+suppressedBundleIdentifiers
+suppressionController
+suppressionPolicyWithContext:
+suppressors
+updateNowPlayingActivityState:suppressedBundleIdentifiers:
+v16@?0@"NSXPCListenerEndpoint"8
+v32@0:8@"<MRDGroupSessionListener>"16@"MRDiscoveredGroupSession"24
+v40@0:8@"MRDGroupSessionProxyAuthorizationListener"16@"MRDGroupSessionJoinRequest"24@"MRGroupSessionToken"32
+v48@0:8@"MRDGroupSessionProxyAuthorizationListener"16@"MRDGroupSessionJoinRequest"24@"MRGroupSessionToken"32@?<v@?B>40
+wired
+xpcListener
+
+=== FRAMEWORK: /System/Library/PrivateFrameworks/MediaRemoteDaemonServices.framework ===
+=== FRAMEWORK: /System/Library/PrivateFrameworks/CoreUtils.framework ===
+=== FRAMEWORK: /System/Library/PrivateFrameworks/CoreUtilsExtras.framework ===
+=== FRAMEWORK: /System/Library/PrivateFrameworks/CoreUtilsSwift.framework ===
+=== FRAMEWORK: /System/Library/PrivateFrameworks/CoreUtilsUI.framework ===
+----- FILE: /System/Library/PrivateFrameworks/MediaRemote.framework/Support/mediaremoted -----
+$s12mediaremoted29RouteRecommendationSuppressorP
+$s12mediaremoted46GroupSessionProxyAuthorizationListenerDelegateP
+@"<MRDGroupSessionListener>"
+@"MRDGroupSessionProxyAuthorizationListener"
+@"MRDRouteRecommendationSuppressionController"
+@"MRDRouteRecommendationSuppressionPolicy"24@0:8@"MRDRouteRecommendationSuppressionContext"16
+@"NSXPCListener"
+@"NSXPCListenerEndpoint"
+AirTunes
+AudioAccessory
+AudioAccessory Boot
+AudioAccessory1
+AudioAccessory5
+AudioAccessory6
+B32@0:8@"NSXPCListener"16@"NSXPCConnection"24
+Error setting listening mode %@
+GroupSessionProxyAuthorizationListener
+MRDGroupSessionListenerDelegate
+MRDGroupSessionProxyAuthorizationListener
+MRDGroupSessionProxyAuthorizationListenerDelegate
+MRDRouteRecommendationSuppressionContext
+MRDRouteRecommendationSuppressionController
+MRDRouteRecommendationSuppressionPolicy
+MRDRouteRecommendationSuppressor
+MRXPC_EXTERNAL_DEVICE_LISTENER_KEY
+NSXPCListenerDelegate
+No listener available to join session
+RouteRecommendationDisplayMonitorSuppressor
+RouteRecommendationLocalOutputContextSuppressor
+RouteRecommendationPlayingStateSuppressor
+RouteRecommendationSuppressionContext
+RouteRecommendationSuppressionController
+RouteRecommendationSuppressionPolicy
+RouteRecommendationSuppressionReason
+So32MRDRouteRecommendationSuppressor_p
+So49MRDGroupSessionProxyAuthorizationListenerDelegate_p
+T@"<MRDGroupSessionListener>",R,N,V_homePodListener
+T@"<MRDGroupSessionListener>",R,N,V_listener
+T@"<MRDGroupSessionProxyAuthorizationListenerDelegate>",N,W,Vdelegate
+T@"MRDGroupSessionProxyAuthorizationListener",R,N,V_proxyAuthorizationListener
+T@"MRDRouteRecommendationSuppressionController",&,N,V_suppressionController
+T@"MRDRouteRecommendationSuppressionController",N,R
+T@"NSMutableDictionary",&,N,V_suppressedBundleIdentifiers
+T@"NSMutableSet",R,N,V_notificationSuppressIDs
+T@"NSXPCListener",&,N,V_xpcListener
+T@"NSXPCListener",R,N,V_listener
+T@"NSXPCListenerEndpoint",&,N,V_serviceEndpoint
+T@"NSXPCListenerEndpoint",R,N
+TB,N,R,VshouldSuppress
+[%s] Begin banner suppression.
+[%s] Created XPCListener: %s
+[%s] End banner suppression.
+[%s] Failed to activate rapport listener: %@
+[%s] XPCListener incoming request: %s
+[%s] failed to initialize listener: %@
+[AVRoutingServer] Suppressing cluster connection error. %.2f since last alert
+[MRDGroupSessionManager] Displaying UI for discovered session: %{public}@, listener=%p
+[MRDGroupSessionManager] Ignore session listener callback for user.
+[MRDGroupSessionManager] Ignoring HomePod session discovered by default listener
+[MRDGroupSessionManager] No listener available to join
+[MRDGroupSessionManager] Suppressing join request because session management UI is visible
+[MRDGroupSessionServer] Suppressing proximity card because local device is playing non-Music content
+[MRDPPFSQS] First MRD launch after boot, device is not an AudioAccessory
+[MRDUIActivityServer] Client %{public}@ requesting to suppress: %{public}@
+_TtC12mediaremoted41RouteRecommendationPlayingStateSuppressor
+_TtC12mediaremoted43RouteRecommendationDisplayMonitorSuppressor
+_TtC12mediaremoted47RouteRecommendationLocalOutputContextSuppressor
+_TtC12mediaremotedP33_5F812221C055B7907E48F2E367000FFE16JoinTimingEvents
+_TtC12mediaremotedP33_5F812221C055B7907E48F2E367000FFE18PresenceDataSource
+_TtC12mediaremotedP33_5F812221C055B7907E48F2E367000FFE19SessionTimingEvents
+_addPropertyListenersForRoutes:
+_anonymousListener
+_homePodListener
+_listener
+_listenerConnection
+_notificationSuppressIDs
+_onSerialQueue_calculateActiveEndpoint:event:reason:suppressPairedDeviceSync:
+_onSerialQueue_calculateUserSelectedEndpointForEvent:reason:suppressPairedDeviceSync:
+_proxyAuthorizationListener
+_suppressedBundleIdentifiers
+_suppressionController
+_xpcListener
+airtunesd
+anonymousListener
+combinedSuppressedBundleIdentifiers
+externalDeviceListenerEndpoint
+groupSessionListenForProxyJoinRequests
+groupSessionProxyAuthorizationListener:didCancelJoinRequest:withSessionToken:
+groupSessionProxyAuthorizationListener:didReceiveJoinRequest:withSessionToken:handler:
+homePodListener
+initWithDescriptor:xpcEndpointListener:
+initWithListenerEndpoint:
+initWithListeningMode:outputDeviceUID:
+isUsingWiredEthernet
+listener
+listener:didDiscoverSession:
+listener:didLoseSession:
+listener:shouldAcceptNewConnection:
+listenerForSessionWithIdentifier:
+mediaremoted.GroupSessionProxyAuthorizationListener
+mediaremoted.RouteRecommendationSuppressionContext
+mediaremoted.RouteRecommendationSuppressionController
+mediaremoted.RouteRecommendationSuppressionPolicy
+notificationSuppressIDs
+proxyAuthorizationListener
+setExternalDeviceListenerEndpoint:
+setListeningMode:outputDeviceUID:completion:
+setListeningMode:outputDeviceUID:queue:completion:
+setSuppressErrorDialog:
+setSuppressPairedDeviceSync:
+setSuppressedBundleIdentifiers:
+setSuppressionController:
+setXpcListener:
+shouldSuppress
+startNowPlayingActivityWithPreferredState:suppressedBundleIdentifiers:
+suppressBanners
+suppressErrorDialog
+suppressPairedDeviceSync
+suppressPresentationOverBundleIdentifiers:reply:
+suppressedBundleIdentifiers
+suppressionController
+suppressionPolicyWithContext:
+suppressors
+updateNowPlayingActivityState:suppressedBundleIdentifiers:
+v16@?0@"NSXPCListenerEndpoint"8
+v32@0:8@"<MRDGroupSessionListener>"16@"MRDiscoveredGroupSession"24
+v40@0:8@"MRDGroupSessionProxyAuthorizationListener"16@"MRDGroupSessionJoinRequest"24@"MRGroupSessionToken"32
+v48@0:8@"MRDGroupSessionProxyAuthorizationListener"16@"MRDGroupSessionJoinRequest"24@"MRGroupSessionToken"32@?<v@?B>40
+wired
+xpcListener
+
+=== IPSW: /Users/<USER>/Desktop/LunaPod_Export/exports/ipsw_AudioAccessory5,1_23L471/AudioAccessory5,1_26.5_23L471_Restore.ipsw ===
+-rw-r--r--@ 1 <USER>  staff   1.4G Jul 11 15:09 /Users/<USER>/Desktop/LunaPod_Export/exports/ipsw_AudioAccessory5,1_23L471/AudioAccessory5,1_26.5_23L471_Restore.ipsw
+Archive:  /Users/<USER>/Desktop/LunaPod_Export/exports/ipsw_AudioAccessory5,1_23L471/AudioAccessory5,1_26.5_23L471_Restore.ipsw

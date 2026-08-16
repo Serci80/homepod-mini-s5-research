@@ -1,0 +1,224 @@
+   • Loaded 2747 symbols from cache file: /Users/<USER>/Desktop/HomePod_Recovery_Research/artifacts/kernel_extract/com.apple.driver.AppleHPM.a2s
+
+AppleHPMARMSPMI::readRegs(unsigned char, unsigned char*, unsigned long long):
+0xfffffe0009e2ada4:  7f 23 03 d5   pacibsp
+0xfffffe0009e2ada8:  fa 67 bb a9   stp	x26, x25, [sp, #-0x50]!
+0xfffffe0009e2adac:  f8 5f 01 a9   stp	x24, x23, [sp, #0x10]
+0xfffffe0009e2adb0:  f6 57 02 a9   stp	x22, x21, [sp, #0x20]
+0xfffffe0009e2adb4:  f4 4f 03 a9   stp	x20, x19, [sp, #0x30]
+0xfffffe0009e2adb8:  fd 7b 04 a9   stp	fp, lr, [sp, #0x40]
+0xfffffe0009e2adbc:  fd 03 01 91   add	fp, sp, #0x40
+0xfffffe0009e2adc0:  ff 43 00 d1   sub	sp, sp, #0x10
+0xfffffe0009e2adc4:  f4 03 03 aa   mov	x20, x3
+0xfffffe0009e2adc8:  f6 03 02 aa   mov	x22, x2
+0xfffffe0009e2adcc:  f5 03 01 aa   mov	x21, x1
+0xfffffe0009e2add0:  f3 03 00 aa   mov	x19, x0
+0xfffffe0009e2add4:  48 0f ff f0   adrp	x8, 0xfffffe0008015000
+0xfffffe0009e2add8:  08 21 46 f9   ldr	x8, [x8, #0xc40] ; __got_55f7000
+0xfffffe0009e2addc:  08 01 40 f9   ldr	x8, [x8]
+0xfffffe0009e2ade0:  a8 83 1b f8   stur	x8, [fp, #-0x48]
+0xfffffe0009e2ade4:  e9 03 03 aa   mov	x9, x3
+0xfffffe0009e2ade8:  51 0f ff f0   adrp	x17, 0xfffffe0008015000
+0xfffffe0009e2adec:  31 a2 32 91   add	x17, x17, #0xca8 ; __got_fffffe000a30b5d4
+0xfffffe0009e2adf0:  30 02 40 f9   ldr	x16, [x17]
+0xfffffe0009e2adf4:  11 0a 3f d7   blraa	x16, x17
+0xfffffe0009e2adf8:  e8 03 00 91   mov	x8, sp
+0xfffffe0009e2adfc:  69 3c 00 91   add	x9, x3, #0xf
+0xfffffe0009e2ae00:  29 ed 7c 92   and	x9, x9, #0xfffffffffffffff0
+0xfffffe0009e2ae04:  17 01 09 cb   sub	x23, x8, x9
+0xfffffe0009e2ae08:  ff 02 00 91   mov	sp, x23
+0xfffffe0009e2ae0c:  e0 03 17 aa   mov	x0, x23
+0xfffffe0009e2ae10:  e1 03 03 aa   mov	x1, x3
+0xfffffe0009e2ae14:  1b 43 ce 97   bl	_bzero
+0xfffffe0009e2ae18:  bf 63 1b 78   sturh	wzr, [fp, #-0x4a]
+0xfffffe0009e2ae1c:  60 4e 40 f9   ldr	x0, [x19, #0x98]
+0xfffffe0009e2ae20:  1c c3 c9 97   bl	IOEventSource::closeGate()
+0xfffffe0009e2ae24:  e0 03 13 aa   mov	x0, x19
+0xfffffe0009e2ae28:  a2 ff ff 97   bl	AppleHPMARMSPMI::disableHPMRTPCTimer()
+0xfffffe0009e2ae2c:  6a 4a 44 39   ldrb	w10, [x19, #0x112]
+0xfffffe0009e2ae30:  60 8e 40 f9   ldr	x0, [x19, #0x118]
+0xfffffe0009e2ae34:  10 00 40 f9   ldr	x16, [x0]
+0xfffffe0009e2ae38:  f1 03 00 aa   mov	x17, x0
+0xfffffe0009e2ae3c:  31 b4 f9 f2   movk	x17, #0xcda1, lsl #0x30
+0xfffffe0009e2ae40:  30 1a c1 da   autda	x16, x17
+0xfffffe0009e2ae44:  f1 03 10 aa   mov	x17, x16
+0xfffffe0009e2ae48:  f1 47 c1 da   xpacd	x17
+0xfffffe0009e2ae4c:  1f 02 11 eb   cmp	x16, x17
+0xfffffe0009e2ae50:  40 00 00 54   b.eq	loc_fffffe0009e2ae58 ; ⤵ 0x8
+0xfffffe0009e2ae54:  40 8e 38 d4   brk	#0xc472
+0xfffffe0009e2ae58:  ; loc_fffffe0009e2ae58
+0xfffffe0009e2ae58:  08 82 23 91   add	x8, x16, #0x8e0
+0xfffffe0009e2ae5c:  09 72 44 f9   ldr	x9, [x16, #0x8e0]
+0xfffffe0009e2ae60:  e1 03 15 aa   mov	x1, x21
+0xfffffe0009e2ae64:  0a 01 00 36   tbz	w10, #0, loc_fffffe0009e2ae84 ; ⤵ 0x20
+0xfffffe0009e2ae68:  42 02 80 52   mov	w2, #0x12
+0xfffffe0009e2ae6c:  f1 03 08 aa   mov	x17, x8
+0xfffffe0009e2ae70:  d1 91 ec f2   movk	x17, #0x648e, lsl #0x30
+0xfffffe0009e2ae74:  31 09 3f d7   blraa	x9, x17
+0xfffffe0009e2ae78:  e0 00 00 34   cbz	w0, loc_fffffe0009e2ae94 ; ⤵ 0x1c
+0xfffffe0009e2ae7c:  ; loc_fffffe0009e2ae7c
+0xfffffe0009e2ae7c:  f8 03 00 aa   mov	x24, x0
+0xfffffe0009e2ae80:  44 00 00 14   b	loc_fffffe0009e2af90 ; ⤵ 0x110
+0xfffffe0009e2ae84:  ; loc_fffffe0009e2ae84
+0xfffffe0009e2ae84:  42 00 80 52   mov	w2, #0x2
+0xfffffe0009e2ae88:  f1 03 08 aa   mov	x17, x8
+0xfffffe0009e2ae8c:  d1 91 ec f2   movk	x17, #0x648e, lsl #0x30
+0xfffffe0009e2ae90:  31 09 3f d7   blraa	x9, x17
+0xfffffe0009e2ae94:  ; loc_fffffe0009e2ae94
+0xfffffe0009e2ae94:  18 00 80 52   mov	w24, #0
+0xfffffe0009e2ae98:  19 7d 80 52   mov	w25, #0x3e8
+0xfffffe0009e2ae9c:  ; loc_fffffe0009e2ae9c
+0xfffffe0009e2ae9c:  6a 4a 44 39   ldrb	w10, [x19, #0x112]
+0xfffffe0009e2aea0:  60 8e 40 f9   ldr	x0, [x19, #0x118]
+0xfffffe0009e2aea4:  10 00 40 f9   ldr	x16, [x0]
+0xfffffe0009e2aea8:  f1 03 00 aa   mov	x17, x0
+0xfffffe0009e2aeac:  31 b4 f9 f2   movk	x17, #0xcda1, lsl #0x30
+0xfffffe0009e2aeb0:  30 1a c1 da   autda	x16, x17
+0xfffffe0009e2aeb4:  11 15 81 d2   mov	x17, #0x8a8
+0xfffffe0009e2aeb8:  10 02 11 8b   add	x16, x16, x17
+0xfffffe0009e2aebc:  08 02 40 f9   ldr	x8, [x16]
+0xfffffe0009e2aec0:  e9 03 10 aa   mov	x9, x16
+0xfffffe0009e2aec4:  a2 2b 01 d1   sub	x2, fp, #0x4a
+0xfffffe0009e2aec8:  01 00 80 52   mov	w1, #0
+0xfffffe0009e2aecc:  ea 00 00 36   tbz	w10, #0, loc_fffffe0009e2aee8 ; ⤵ 0x1c
+0xfffffe0009e2aed0:  43 02 80 52   mov	w3, #0x12
+0xfffffe0009e2aed4:  f1 03 09 aa   mov	x17, x9
+0xfffffe0009e2aed8:  d1 2e ef f2   movk	x17, #0x7976, lsl #0x30
+0xfffffe0009e2aedc:  11 09 3f d7   blraa	x8, x17
+0xfffffe0009e2aee0:  f8 03 00 aa   mov	x24, x0
+0xfffffe0009e2aee4:  05 00 00 14   b	loc_fffffe0009e2aef8 ; ⤵ 0x14
+0xfffffe0009e2aee8:  ; loc_fffffe0009e2aee8
+0xfffffe0009e2aee8:  43 00 80 52   mov	w3, #0x2
+0xfffffe0009e2aeec:  f1 03 09 aa   mov	x17, x9
+0xfffffe0009e2aef0:  d1 2e ef f2   movk	x17, #0x7976, lsl #0x30
+0xfffffe0009e2aef4:  11 09 3f d7   blraa	x8, x17
+0xfffffe0009e2aef8:  ; loc_fffffe0009e2aef8
+0xfffffe0009e2aef8:  a8 63 db 38   ldursb	w8, [fp, #-0x4a]
+0xfffffe0009e2aefc:  a8 00 f8 37   tbnz	w8, #0x1f, loc_fffffe0009e2af10 ; ⤵ 0x14
+0xfffffe0009e2af00:  bf 02 28 6b   cmp	w21, w8, uxtb
+0xfffffe0009e2af04:  00 1b 40 7a   ccmp	w24, #0, #0, ne
+0xfffffe0009e2af08:  60 00 00 54   b.eq	loc_fffffe0009e2af14 ; ⤵ 0xc
+0xfffffe0009e2af0c:  20 00 00 14   b	loc_fffffe0009e2af8c ; ⤵ 0x80
+0xfffffe0009e2af10:  ; loc_fffffe0009e2af10
+0xfffffe0009e2af10:  18 04 00 35   cbnz	w24, loc_fffffe0009e2af90 ; ⤵ 0x80
+0xfffffe0009e2af14:  ; loc_fffffe0009e2af14
+0xfffffe0009e2af14:  08 19 00 12   and	w8, w8, #0x7f
+0xfffffe0009e2af18:  1f 01 15 6b   cmp	w8, w21
+0xfffffe0009e2af1c:  e0 02 00 54   b.eq	loc_fffffe0009e2af78 ; ⤵ 0x5c
+0xfffffe0009e2af20:  6a 4a 44 39   ldrb	w10, [x19, #0x112]
+0xfffffe0009e2af24:  60 8e 40 f9   ldr	x0, [x19, #0x118]
+0xfffffe0009e2af28:  10 00 40 f9   ldr	x16, [x0]
+0xfffffe0009e2af2c:  f1 03 00 aa   mov	x17, x0
+0xfffffe0009e2af30:  31 b4 f9 f2   movk	x17, #0xcda1, lsl #0x30
+0xfffffe0009e2af34:  30 1a c1 da   autda	x16, x17
+0xfffffe0009e2af38:  11 1c 81 d2   mov	x17, #0x8e0
+0xfffffe0009e2af3c:  10 02 11 8b   add	x16, x16, x17
+0xfffffe0009e2af40:  08 02 40 f9   ldr	x8, [x16]
+0xfffffe0009e2af44:  e9 03 10 aa   mov	x9, x16
+0xfffffe0009e2af48:  e1 03 15 aa   mov	x1, x21
+0xfffffe0009e2af4c:  ea 00 00 36   tbz	w10, #0, loc_fffffe0009e2af68 ; ⤵ 0x1c
+0xfffffe0009e2af50:  42 02 80 52   mov	w2, #0x12
+0xfffffe0009e2af54:  f1 03 09 aa   mov	x17, x9
+0xfffffe0009e2af58:  d1 91 ec f2   movk	x17, #0x648e, lsl #0x30
+0xfffffe0009e2af5c:  11 09 3f d7   blraa	x8, x17
+0xfffffe0009e2af60:  f8 03 00 aa   mov	x24, x0
+0xfffffe0009e2af64:  06 00 00 14   b	loc_fffffe0009e2af7c ; ⤵ 0x18
+0xfffffe0009e2af68:  ; loc_fffffe0009e2af68
+0xfffffe0009e2af68:  42 00 80 52   mov	w2, #0x2
+0xfffffe0009e2af6c:  f1 03 09 aa   mov	x17, x9
+0xfffffe0009e2af70:  d1 91 ec f2   movk	x17, #0x648e, lsl #0x30
+0xfffffe0009e2af74:  11 09 3f d7   blraa	x8, x17
+0xfffffe0009e2af78:  ; loc_fffffe0009e2af78
+0xfffffe0009e2af78:  18 00 80 52   mov	w24, #0
+0xfffffe0009e2af7c:  ; loc_fffffe0009e2af7c
+0xfffffe0009e2af7c:  20 00 80 52   mov	w0, #0x1
+0xfffffe0009e2af80:  60 1c c8 97   bl	_IOSleep
+0xfffffe0009e2af84:  39 07 00 71   subs	w25, w25, #0x1
+0xfffffe0009e2af88:  a1 f8 ff 54   b.ne	loc_fffffe0009e2ae9c ; ⤴ -0xec
+0xfffffe0009e2af8c:  ; loc_fffffe0009e2af8c
+0xfffffe0009e2af8c:  78 03 00 34   cbz	w24, loc_fffffe0009e2aff8 ; ⤵ 0x6c
+0xfffffe0009e2af90:  ; loc_fffffe0009e2af90
+0xfffffe0009e2af90:  68 5d 80 52   mov	w8, #0x2eb
+0xfffffe0009e2af94:  08 00 bc 72   movk	w8, #0xe000, lsl #0x10
+0xfffffe0009e2af98:  1f 03 08 6b   cmp	w24, w8
+0xfffffe0009e2af9c:  20 02 00 54   b.eq	loc_fffffe0009e2afe0 ; ⤵ 0x44
+0xfffffe0009e2afa0:  98 05 00 35   cbnz	w24, loc_fffffe0009e2b050 ; ⤵ 0xb0
+0xfffffe0009e2afa4:  b8 73 5b 38   ldurb	w24, [fp, #-0x49]
+0xfffffe0009e2afa8:  e0 03 16 aa   mov	x0, x22
+0xfffffe0009e2afac:  e1 03 17 aa   mov	x1, x23
+0xfffffe0009e2afb0:  1f 03 14 eb   cmp	x24, x20
+0xfffffe0009e2afb4:  82 04 00 54   b.hs	loc_fffffe0009e2b044 ; ⤵ 0x90
+0xfffffe0009e2afb8:  e2 03 18 aa   mov	x2, x24
+0xfffffe0009e2afbc:  45 42 ce 97   bl	_memmove
+0xfffffe0009e2afc0:  ff 83 00 d1   sub	sp, sp, #0x20
+0xfffffe0009e2afc4:  f4 e3 00 a9   stp	x20, x24, [sp, #0x8]
+0xfffffe0009e2afc8:  f5 03 00 f9   str	x21, [sp]
+0xfffffe0009e2afcc:  c0 b4 fe b0   adrp	x0, 0xfffffe00074c3000
+0xfffffe0009e2afd0:  00 ac 19 91   add	x0, x0, #0x66b ; "AppleHPMARMSPMI::readRegs - WARNING: Actual register length for addr 0x%x is shorter than expected, expected 0x%x, IECS returned 0x%x\n"
+0xfffffe0009e2afd4:  59 1c c8 97   bl	_IOLog
+0xfffffe0009e2afd8:  ff 83 00 91   add	sp, sp, #0x20
+0xfffffe0009e2afdc:  1c 00 00 14   b	loc_fffffe0009e2b04c ; ⤵ 0x70
+0xfffffe0009e2afe0:  ; loc_fffffe0009e2afe0
+0xfffffe0009e2afe0:  c0 b4 fe b0   adrp	x0, 0xfffffe00074c3000
+0xfffffe0009e2afe4:  00 c8 1b 91   add	x0, x0, #0x6f2 ; "AppleHPMARMSPMI::readRegs - Transaction aborted due to SPMI Driver sleeping\n"
+0xfffffe0009e2afe8:  54 1c c8 97   bl	_IOLog
+0xfffffe0009e2afec:  78 5d 80 52   mov	w24, #0x2eb
+0xfffffe0009e2aff0:  18 00 bc 72   movk	w24, #0xe000, lsl #0x10
+0xfffffe0009e2aff4:  17 00 00 14   b	loc_fffffe0009e2b050 ; ⤵ 0x5c
+0xfffffe0009e2aff8:  ; loc_fffffe0009e2aff8
+0xfffffe0009e2aff8:  6a 4a 44 39   ldrb	w10, [x19, #0x112]
+0xfffffe0009e2affc:  60 8e 40 f9   ldr	x0, [x19, #0x118]
+0xfffffe0009e2b000:  10 00 40 f9   ldr	x16, [x0]
+0xfffffe0009e2b004:  f1 03 00 aa   mov	x17, x0
+0xfffffe0009e2b008:  31 b4 f9 f2   movk	x17, #0xcda1, lsl #0x30
+0xfffffe0009e2b00c:  30 1a c1 da   autda	x16, x17
+0xfffffe0009e2b010:  11 15 81 d2   mov	x17, #0x8a8
+0xfffffe0009e2b014:  10 02 11 8b   add	x16, x16, x17
+0xfffffe0009e2b018:  08 02 40 f9   ldr	x8, [x16]
+0xfffffe0009e2b01c:  e9 03 10 aa   mov	x9, x16
+0xfffffe0009e2b020:  a2 27 01 d1   sub	x2, fp, #0x49
+0xfffffe0009e2b024:  e1 03 80 52   mov	w1, #0x1f
+0xfffffe0009e2b028:  ca 04 00 36   tbz	w10, #0, loc_fffffe0009e2b0c0 ; ⤵ 0x98
+0xfffffe0009e2b02c:  43 02 80 52   mov	w3, #0x12
+0xfffffe0009e2b030:  f1 03 09 aa   mov	x17, x9
+0xfffffe0009e2b034:  d1 2e ef f2   movk	x17, #0x7976, lsl #0x30
+0xfffffe0009e2b038:  11 09 3f d7   blraa	x8, x17
+0xfffffe0009e2b03c:  00 f2 ff 35   cbnz	w0, loc_fffffe0009e2ae7c ; ⤴ -0x1c0
+0xfffffe0009e2b040:  24 00 00 14   b	loc_fffffe0009e2b0d0 ; ⤵ 0x90
+0xfffffe0009e2b044:  ; loc_fffffe0009e2b044
+0xfffffe0009e2b044:  e2 03 14 aa   mov	x2, x20
+0xfffffe0009e2b048:  22 42 ce 97   bl	_memmove
+0xfffffe0009e2b04c:  ; loc_fffffe0009e2b04c
+0xfffffe0009e2b04c:  18 00 80 52   mov	w24, #0
+0xfffffe0009e2b050:  ; loc_fffffe0009e2b050
+0xfffffe0009e2b050:  70 02 40 f9   ldr	x16, [x19]
+0xfffffe0009e2b054:  f1 03 13 aa   mov	x17, x19
+0xfffffe0009e2b058:  31 b4 f9 f2   movk	x17, #0xcda1, lsl #0x30
+0xfffffe0009e2b05c:  30 1a c1 da   autda	x16, x17
+0xfffffe0009e2b060:  11 49 81 d2   mov	x17, #0xa48
+0xfffffe0009e2b064:  10 02 11 8b   add	x16, x16, x17
+0xfffffe0009e2b068:  08 02 40 f9   ldr	x8, [x16]
+0xfffffe0009e2b06c:  e9 03 10 aa   mov	x9, x16
+0xfffffe0009e2b070:  e0 03 13 aa   mov	x0, x19
+0xfffffe0009e2b074:  f1 03 09 aa   mov	x17, x9
+0xfffffe0009e2b078:  51 0e e4 f2   movk	x17, #0x2072, lsl #0x30
+0xfffffe0009e2b07c:  11 09 3f d7   blraa	x8, x17
+0xfffffe0009e2b080:  60 4e 40 f9   ldr	x0, [x19, #0x98]
+0xfffffe0009e2b084:  61 c2 c9 97   bl	IOEventSource::openGate()
+0xfffffe0009e2b088:  a8 83 5b f8   ldur	x8, [fp, #-0x48]
+0xfffffe0009e2b08c:  49 0f ff d0   adrp	x9, 0xfffffe0008015000
+0xfffffe0009e2b090:  29 21 46 f9   ldr	x9, [x9, #0xc40] ; __got_55f7000
+0xfffffe0009e2b094:  29 01 40 f9   ldr	x9, [x9]
+0xfffffe0009e2b098:  3f 01 08 eb   cmp	x9, x8
+0xfffffe0009e2b09c:  a1 04 00 54   b.ne	loc_fffffe0009e2b130 ; ⤵ 0x94
+0xfffffe0009e2b0a0:  e0 03 18 aa   mov	x0, x24
+0xfffffe0009e2b0a4:  bf 03 01 d1   sub	sp, fp, #0x40
+0xfffffe0009e2b0a8:  fd 7b 44 a9   ldp	fp, lr, [sp, #0x40]
+0xfffffe0009e2b0ac:  f4 4f 43 a9   ldp	x20, x19, [sp, #0x30]
+0xfffffe0009e2b0b0:  f6 57 42 a9   ldp	x22, x21, [sp, #0x20]
+0xfffffe0009e2b0b4:  f8 5f 41 a9   ldp	x24, x23, [sp, #0x10]
+0xfffffe0009e2b0b8:  fa 67 c5 a8   ldp	x26, x25, [sp], #0x50
+0xfffffe0009e2b0bc:  ff 0f 5f d6   retab
+0xfffffe0009e2b0c0:  ; loc_fffffe0009e2b0c0
+0xfffffe0009e2b0c0:  43 00 80 52   mov	w3, #0x2
+

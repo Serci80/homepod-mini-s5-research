@@ -1,0 +1,3 @@
+/System/Library/Extensions/AppleUSBLightningAdapter.kext/Contents/Info.plist
+/System/Library/Extensions/AppleUVDM.kext/Contents/PlugIns/AppleUVDMLib.plugin/Contents/Info.plist
+/System/Library/Extensions/AppleUVDM.kext/Contents/PlugIns/AppleUVDMLib.plugin/Contents/MacOS/AppleUVDMLib

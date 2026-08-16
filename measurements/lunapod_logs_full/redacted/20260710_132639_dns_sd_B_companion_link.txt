@@ -1,0 +1,9 @@
+Browsing for _companion-link._tcp.local.
+DATE: ---Fri 10 Jul 2026---
+13:29:12.486  ...STARTING...
+Timestamp     A/R    Flags  if Domain               Service Type         Instance Name
+13:29:12.491  Add        3  22 local.               _companion-link._tcp. <DEVICE_NAME>
+13:29:12.491  Add        3  21 local.               _companion-link._tcp. <DEVICE_NAME>
+13:29:12.491  Add        3  11 local.               _companion-link._tcp. <DEVICE_NAME>
+13:29:12.491  Add        3  11 local.               _companion-link._tcp. <DEVICE_NAME>
+13:29:12.491  Add        2  11 local.               _companion-link._tcp. Samuel

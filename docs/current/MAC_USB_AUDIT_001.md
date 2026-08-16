@@ -13,7 +13,7 @@ Label-Legende: **FAKT** = direkt gemessen/gelesen · **INFERENZ** = logisch aus 
 
 Am Mac ist **kein dauerhafter, durch die Forschung verursachter Bruch** des USB-/Finder-Stacks nachweisbar. SIP an, keine `boot-args`, Apple-USB-Kexts geladen, `usbmuxd` läuft aus Stock-Pfad. Live (nach Reboot 21:06) enumeriert ein **anderer** HomePod mini als `0x12B0` mit aktivem USB2-Transport und erfolgreichem `idevice_id`/`ideviceinfo`.
 
-Das Forschungsgerät (`…0018C328…`) und das Live-Gerät (`…<REDACTED_DEVICE_ID>…`, Name „Unterhaltungszimmer“, audioOS **26.6**) sind **verschiedene Units**.
+Das Forschungsgerät (`<REDACTED_DEVICE_ID>`) und das Live-Gerät (`<REDACTED_DEVICE_ID>`, Name „<DEVICE_NAME>“, audioOS **26.6**) sind **verschiedene Units**.
 
 ---
 
@@ -112,7 +112,7 @@ Gefährliche Ops (`sudo cp` Systempfade, `install_name_tool`, `codesign` auf Sys
 | `usbmuxd` Prozess | läuft als `_usbmuxd` | **FAKT** |
 | Socket | `/var/run/usbmuxd` vorhanden | **FAKT** |
 | `idevice_id -l` | `<REDACTED_DEVICE_ID>` | **FAKT** |
-| `ideviceinfo` | `Unterhaltungszimmer`, `AudioAccessory5,1`, audioOS **26.6**, B520AP | **FAKT** |
+| `ideviceinfo` | `<DEVICE_NAME>`, `AudioAccessory5,1`, audioOS **26.6**, B520AP | **FAKT** |
 | Finder Sidebar-Exclude | `iOSDevicesExcludedFromSidebar = ()` (leer) | **FAKT** |
 | AMPDevicesAgent Prefs | unkritische Update-Queue-Keys | **FAKT** |
 | Crashlogs 14d | kein usbmux/MobileDevice-Crash; ein **AMPDevicesAgent disk-writes**-Diag 2026-07-31 (kein Crash) | **FAKT** |
@@ -141,7 +141,7 @@ Gefährliche Ops (`sudo cp` Systempfade, `install_name_tool`, `codesign` auf Sys
 | Unit | UDID / Serial | <REDACTED_DEVICE_ID> belegter Zustand |
 |------|---------------|---------------------------|
 | Forschung (H-BOOT-014) | `<REDACTED_DEVICE_ID>` | 2026-07-22/24: `0x12B0`; ab 2026-08-02: CC-only `0x7700` |
-| Live jetzt | `<REDACTED_DEVICE_ID>` („Unterhaltungszimmer“) | `0x12B0` + Mux OK |
+| Live jetzt | `<REDACTED_DEVICE_ID>` („<DEVICE_NAME>“) | `0x12B0` + Mux OK |
 
 ### Zu den Audit-Fragen
 
@@ -189,7 +189,7 @@ Gefährliche Ops (`sudo cp` Systempfade, `install_name_tool`, `codesign` auf Sys
 
 ### E) Empfohlene nächste Messung (read-only)
 
-1. **A/B am selben Kabel+Port:** Forschungsgerät vs. „Unterhaltungszimmer“ — je 60 s `ioreg` auf `TransportsActive` + `idevice_id`.  
+1. **A/B am selben Kabel+Port:** Forschungsgerät vs. „<DEVICE_NAME>“ — je 60 s `ioreg` auf `TransportsActive` + `idevice_id`.  
 2. Finder-Sidebar parallel fotografieren/notizenen (UI-Fakt).  
 3. Optional zweites Datenkabel nur beobachten.  
 4. Keine UVDM-Perform, kein `nvram`, kein SIP-Eingriff.

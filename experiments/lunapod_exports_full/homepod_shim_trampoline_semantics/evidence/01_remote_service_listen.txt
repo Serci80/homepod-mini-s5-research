@@ -1,0 +1,36 @@
+# remote_service_listen — belegte Disassembly
+# Quelle: lldb an /usr/libexec/remotectl (gelinktes RemoteServiceDiscovery)
+# Logs: logs/raw/20260710_151600_lldb_remote_service_listen.txt
+
+## remote_service_listen @ 0x19c405ab4
+RemoteServiceDiscovery[0x19c405ab4]: pacibsp
+RemoteServiceDiscovery[0x19c405acc]: mov x19, x1          ; queue
+RemoteServiceDiscovery[0x19c405ad0]: mov x20, x0          ; service
+RemoteServiceDiscovery[0x19c405ad8]: bl objc_retain       ; callback
+RemoteServiceDiscovery[0x19c405b18]: add x8, #0xaf8       ; block_descriptor v20@?0@"OS_remote_device"8i16l
+RemoteServiceDiscovery[0x19c405b38]: bl remote_service_listen_with_device
+RemoteServiceDiscovery[0x19c405b5c]: ret
+
+## remote_service_listen_with_device @ 0x19c3fe63c
+RemoteServiceDiscovery[0x19c3fe684]: mov x0, x21
+RemoteServiceDiscovery[0x19c3fe688]: bl strdup
+RemoteServiceDiscovery[0x19c3fe6c4]: add x16, #0x73c      ; block_invoke_3
+RemoteServiceDiscovery[0x19c3fe700]: bl dispatch_async
+
+## block_invoke_3 @ 0x19c40573c
+RemoteServiceDiscovery[0x19c405780]: add x0, #0xb5d       ; "com.apple.remoted.service"
+RemoteServiceDiscovery[0x19c405784]: bl xpc_copy_event
+RemoteServiceDiscovery[0x19c4057b0]: bl _listening_service_find
+RemoteServiceDiscovery[0x19c405840]: add x1, #0xb7a       ; "ServiceProperties"
+
+## block_invoke.280 @ 0x19c405a04 (Callback-Auslösung)
+RemoteServiceDiscovery[0x19c405a38]: add x1, #0x92c       ; "device"
+RemoteServiceDiscovery[0x19c405a40]: bl xpc_dictionary_get_value
+RemoteServiceDiscovery[0x19c405a50]: bl remote_device_create_from_client_description
+RemoteServiceDiscovery[0x19c405a68]: add x1, #0xb77       ; "fd"
+RemoteServiceDiscovery[0x19c405a70]: bl xpc_dictionary_dup_fd
+RemoteServiceDiscovery[0x19c405a80]: bl _remote_service_accept
+
+## _listening_service_find @ 0x19c3fe7e4
+RemoteServiceDiscovery[0x19c3fe7e0]: mov x1, x19
+RemoteServiceDiscovery[0x19c3fe7e4]: bl strcmp            ; service name @ [entry+0x8]

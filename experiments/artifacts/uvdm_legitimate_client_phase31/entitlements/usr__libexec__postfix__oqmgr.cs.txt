@@ -1,0 +1,21 @@
+Executable=/usr/libexec/postfix/oqmgr
+Identifier=com.apple.oqmgr
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=2888 flags=0x0(none) hashes=85+2 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=201b0801621995dc1a973ad267ae12c571f294fb
+CandidateCDHashFull sha256=201b0801621995dc1a973ad267ae12c571f294fb12df23d3c108c46027e7ad83
+Hash choices=sha256
+CMSDigest=201b0801621995dc1a973ad267ae12c571f294fb12df23d3c108c46027e7ad83
+CMSDigestType=2
+CDHash=201b0801621995dc1a973ad267ae12c571f294fb
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:10:38 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=64

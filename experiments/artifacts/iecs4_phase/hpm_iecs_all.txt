@@ -1,0 +1,5 @@
+AppleHPMARMSPMI::readIECSReg - 0x%X exceeding max length of 64
+AppleHPMARMSPMI::readRegs - WARNING: Actual register length for addr 0x%x is shorter than expected, expected 0x%x, IECS returned 0x%x
+AppleHPMARMSPMI::writeIECSReg - 0x%X exceeding max length of 64
+AppleHPMIECS
+site.AppleHPMIECS

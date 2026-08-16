@@ -1,0 +1,21 @@
+Executable=/usr/sbin/repquota
+Identifier=com.apple.repquota
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=587 flags=0x0(none) hashes=13+2 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=758d6bcc5e8363580504d222a912c962cd08f07c
+CandidateCDHashFull sha256=758d6bcc5e8363580504d222a912c962cd08f07ccd0db93602638704a7f52136
+Hash choices=sha256
+CMSDigest=758d6bcc5e8363580504d222a912c962cd08f07ccd0db93602638704a7f52136
+CMSDigestType=2
+CDHash=758d6bcc5e8363580504d222a912c962cd08f07c
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:29:07 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=68

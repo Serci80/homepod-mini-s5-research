@@ -1,0 +1,47 @@
+.RSDSetupDone
+.rsd
+@(#)PROGRAM:remotectl  PROJECT:RemoteServiceDiscovery-202.60.3
+Failed disabling RSD network backend: %@
+Failed to connect to RSD device at 
+Failed to disable RSD network-peer
+Failed to enable RSD network on 
+Host *.rsd
+RSD failed to connect to DUT: %@
+RSD ssh has been setup before. Pass -f to force redo the setup
+SSH tunnel privileged helper created %s from %s -> %s and is listening for a tunnel connection on ::1:%hu.
+SSH tunnel privileged helper received SIGINT, shutting down server...
+SSH tunnel privileged helper returned foreground to %d
+SSH tunnel privileged helper started. Will listen on %hu and attempt to create a utun from %s -> %s
+SSH tunnel privileged helper still listening after wait loop.
+SSH tunnel privileged helper waited longer than TCPPacketTunnelServer's timeout (%ld) for a connection.
+Successfully wrote RSD ssh config.
+You can now ssh to any RSD devices using `ssh <name|uuid|trait>.rsd`. See `man remotectl` for more info.
+bonjour
+com.apple.RemoteServiceDiscovery
+failed to write RSD ssh config to %s/config file
+initForRemoteService:
+rsdtrampoline
+usage: remotectl alias (type|name|uuid|trait) alias
+usage: remotectl bonjour ((enable|enable-loopback interface_name)|(disable))
+usage: remotectl browse [-d (type|name|uuid)] [-t timeout]
+usage: remotectl compute ((listen interface_name)|(browse interface_name)|(disconnect name|uuid|trait)|(tls [required|optional])
+usage: remotectl convert-bridge-version plist-in-path bin-out-path
+usage: remotectl dump-local-ports
+usage: remotectl dumpstate
+usage: remotectl echo [-v service_version] [-d (type|name|uuid|trait)]
+usage: remotectl echo-file (type|name|uuid|trait) path
+usage: remotectl eos-echo
+usage: remotectl get-property [-t type] (name|uuid|trait) [service] property
+usage: remotectl heartbeat (type|name|uuid|trait)
+usage: remotectl identity (show|create|delete)
+usage: remotectl list
+usage: remotectl loopback (attach [--tls]|connect|detach|suspend|resume)
+usage: remotectl netcat (type|name|uuid|trait) service
+usage: remotectl network ((enable interface_name)|disable|(connect address)|(disconnect name|uuid|trait))
+usage: remotectl relay [-b address] [-p port] [-s] (type|name|uuid|trait) service
+usage: remotectl reset (type|name|uuid|trait)
+usage: remotectl setup-ssh [-f]
+usage: remotectl show [-t type] (name|uuid|trait)
+usage: remotectl ssh-tunnel [ssh_host]
+usage: remotectl synctime (type|name|uuid|trait)
+usage: remotectl trampoline [-2 fd] service_name command args ... [ -- [-2 fd] service_name command args ... ]

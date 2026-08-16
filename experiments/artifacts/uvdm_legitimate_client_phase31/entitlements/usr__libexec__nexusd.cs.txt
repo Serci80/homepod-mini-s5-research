@@ -1,0 +1,21 @@
+Executable=/usr/libexec/nexusd
+Identifier=com.apple.nexusd
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=777 flags=0x0(none) hashes=14+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=eb683ec870d7238a5a8a95f8ec473fe3848816a6
+CandidateCDHashFull sha256=eb683ec870d7238a5a8a95f8ec473fe3848816a69e343852961a1843fe2b32e4
+Hash choices=sha256
+CMSDigest=eb683ec870d7238a5a8a95f8ec473fe3848816a69e343852961a1843fe2b32e4
+CMSDigestType=2
+CDHash=eb683ec870d7238a5a8a95f8ec473fe3848816a6
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:03:53 AM
+Info.plist entries=18
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=64

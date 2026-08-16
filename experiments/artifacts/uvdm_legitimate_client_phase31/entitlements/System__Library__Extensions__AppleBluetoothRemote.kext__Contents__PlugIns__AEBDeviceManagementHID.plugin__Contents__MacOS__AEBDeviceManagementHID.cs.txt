@@ -1,0 +1,21 @@
+Executable=/System/Library/Extensions/AppleBluetoothRemote.kext/Contents/PlugIns/AEBDeviceManagementHID.plugin/Contents/MacOS/AEBDeviceManagementHID
+Identifier=com.apple.AEBDeviceManagementHID
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=697 flags=0x0(none) hashes=15+3 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=1cc09771c3d0b9d9fce9a6972aa494b95a892b05
+CandidateCDHashFull sha256=1cc09771c3d0b9d9fce9a6972aa494b95a892b05f2c7321d43d3726af9d2d6ff
+Hash choices=sha256
+CMSDigest=1cc09771c3d0b9d9fce9a6972aa494b95a892b05f2c7321d43d3726af9d2d6ff
+CMSDigestType=2
+CDHash=1cc09771c3d0b9d9fce9a6972aa494b95a892b05
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=21 Nov 2025 at 7:00:49 AM
+Info.plist entries=24
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=80

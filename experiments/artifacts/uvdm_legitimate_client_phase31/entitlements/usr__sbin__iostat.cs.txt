@@ -1,0 +1,21 @@
+Executable=/usr/sbin/iostat
+Identifier=com.apple.iostat
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=457 flags=0x0(none) hashes=9+2 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=124b905c7230faa1b6993a5cd19560dcac5aa55e
+CandidateCDHashFull sha256=124b905c7230faa1b6993a5cd19560dcac5aa55e65129a8e6e2031bd48e1821a
+Hash choices=sha256
+CMSDigest=124b905c7230faa1b6993a5cd19560dcac5aa55e65129a8e6e2031bd48e1821a
+CMSDigestType=2
+CDHash=124b905c7230faa1b6993a5cd19560dcac5aa55e
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 4:16:31 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=64

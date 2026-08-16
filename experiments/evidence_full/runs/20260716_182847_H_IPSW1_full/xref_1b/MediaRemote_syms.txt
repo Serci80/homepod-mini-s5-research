@@ -1,0 +1,50 @@
+0x189c4f8a0:  (__TEXT,__text) private	+[MRGroupComposition homePodHomeTheaterCompositionWithHomePodModelIdentifier:]	
+0x189c4f904:  (__TEXT,__text) private	+[MRGroupComposition homePodHomeTheaterComposition]	
+0x189c4f958:  (__TEXT,__text) private	+[MRGroupComposition homePodMiniHomeTheaterComposition]	
+0x189c4f858:  (__TEXT,__text) private	+[MRGroupComposition homePodMiniStereoPairComposition]	
+0x189c4f7ac:  (__TEXT,__text) private	+[MRGroupComposition homePodStereoPairCompositionWithModelIdentifier:]	
+0x189c4f810:  (__TEXT,__text) private	+[MRGroupComposition homePodStereoPairComposition]	
+0x189c21608:  (__TEXT,__text) private	-[MRAVOutputDevice isHomePodMiniDevice]	
+0x189c4fb28:  (__TEXT,__text) private	-[MRGroupComposition addHomePodWithModelIdentifier:]	
+0x189c5050c:  (__TEXT,__text) private	-[MRGroupComposition homePodCount]	
+0x189c5051c:  (__TEXT,__text) private	-[MRGroupComposition homePodMiniCount]	
+0x189c50514:  (__TEXT,__text) private	-[MRGroupComposition setHomePodCount:]	
+0x189c50524:  (__TEXT,__text) private	-[MRGroupComposition setHomePodMiniCount:]	
+0x189ca22d0:  (__TEXT,__text) private	-[MRPlayerPath isHomepodDemoApplication]	
+0x189d3e0bc:  (__TEXT,__text) private	-[MRSharedSettings supportGroupSessionHomePodBoop]	
+0x189d8b2b8:  (__TEXT,__text) private	-[MRUpdateActiveSystemEndpointRequest demoteWhenSyncingToCompanion]	
+0x189d8b2c0:  (__TEXT,__text) private	-[MRUpdateActiveSystemEndpointRequest setDemoteWhenSyncingToCompanion:]	
+0x189d1e4d4:  (__TEXT,__text) private	-[MRUserSettings homepodDemoMode]	
+0x189d1e4dc:  (__TEXT,__text) private	-[MRUserSettings setHomepodDemoMode:]	
+0x189c73ca4:  (__TEXT,__text) private	-[_MRUpdateActiveSystemEndpointRequestProtobuf demoteWhenSyncingToCompanion]	
+0x189c72890:  (__TEXT,__text) private	-[_MRUpdateActiveSystemEndpointRequestProtobuf hasDemoteWhenSyncingToCompanion]	
+0x189c72844:  (__TEXT,__text) private	-[_MRUpdateActiveSystemEndpointRequestProtobuf setDemoteWhenSyncingToCompanion:]	
+0x189c72868:  (__TEXT,__text) private	-[_MRUpdateActiveSystemEndpointRequestProtobuf setHasDemoteWhenSyncingToCompanion:]	
+0x189e8ab70:  (__TEXT,__text) private	MRProcessIsHomePodCannedDemo.cold.1	
+0x1ed181418:  (__DATA,__bss) private	MRProcessIsHomePodCannedDemo.isChannelDemo	
+0x1f072bef8:  (__DATA_DIRTY,__bss) private	MRProcessIsHomePodCannedDemo.onceToken	
+0x1ed17c88c:  (__DATA,__objc_ivar) non-external (was a private external)	OBJC_IVAR_$_MRGroupComposition._homePodCount	
+0x1ed17c890:  (__DATA,__objc_ivar) non-external (was a private external)	OBJC_IVAR_$_MRGroupComposition._homePodMiniCount	
+0x1ed17e1f0:  (__DATA,__objc_ivar) non-external (was a private external)	OBJC_IVAR_$_MRUpdateActiveSystemEndpointRequest._demoteWhenSyncingToCompanion	
+0x1ed17d9a4:  (__DATA,__objc_ivar) non-external (was a private external)	OBJC_IVAR_$_MRUserSettings._homepodDemoMode	
+0x189d55a30:  (__TEXT,__text) private	___MRProcessIsHomePodCannedDemo_block_invoke	
+0x189f72000:  (__TEXT,__objc_stubs) non-external (was a private external)	_objc_msgSend$addHomePodWithModelIdentifier:	
+0x189f776e0:  (__TEXT,__objc_stubs) non-external (was a private external)	_objc_msgSend$demoteWhenSyncingToCompanion	
+0x189f7c8c0:  (__TEXT,__objc_stubs) non-external (was a private external)	_objc_msgSend$homePodCount	
+0x189f7c8e0:  (__TEXT,__objc_stubs) non-external (was a private external)	_objc_msgSend$homePodHomeTheaterCompositionWithHomePodModelIdentifier:	
+0x189f7c900:  (__TEXT,__objc_stubs) non-external (was a private external)	_objc_msgSend$homePodMiniCount	
+0x189f7c920:  (__TEXT,__objc_stubs) non-external (was a private external)	_objc_msgSend$homePodStereoPairCompositionWithModelIdentifier:	
+0x189f89a80:  (__TEXT,__objc_stubs) non-external (was a private external)	_objc_msgSend$setDemoteWhenSyncingToCompanion:	
+0x189f8c3c0:  (__TEXT,__objc_stubs) non-external (was a private external)	_objc_msgSend$setHomePodCount:	
+0x189f8c3e0:  (__TEXT,__objc_stubs) non-external (was a private external)	_objc_msgSend$setHomePodMiniCount:	
+0x189f939e0:  (__TEXT,__objc_stubs) non-external (was a private external)	_objc_msgSend$supportGroupSessionHomePodBoop	
+0x1e868ccf0:  (__DATA_CONST,__const) external	_MRAVOutputDeviceB515CWiredModelID	
+0x1e868ccf8:  (__DATA_CONST,__const) external	_MRAVOutputDeviceB515DWiredModelID	
+0x189d559f8:  (__TEXT,__text) external	_MRProcessIsHomePodCannedDemo	
+0x1ed17cc68:  (__DATA,__objc_ivar) external	OBJC_IVAR_$__MRUpdateActiveSystemEndpointRequestProtobuf._demoteWhenSyncingToCompanion	
+              (undefined) external	_MSVDeviceIsHomePodMini	 (from MediaServices)
+              (undefined) external	__UTTypeHomePod	 (from UniformTypeIdentifiers)
+0x1e868ccf0:  regular	_MRAVOutputDeviceB515CWiredModelID
+0x1e868ccf8:  regular	_MRAVOutputDeviceB515DWiredModelID
+0x189d559f8:  regular	_MRProcessIsHomePodCannedDemo
+0x1ed17cc68:  regular	_OBJC_IVAR_$__MRUpdateActiveSystemEndpointRequestProtobuf._demoteWhenSyncingToCompanion

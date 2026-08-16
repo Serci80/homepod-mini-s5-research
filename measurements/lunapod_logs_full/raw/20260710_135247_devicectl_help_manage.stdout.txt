@@ -1,0 +1,35 @@
+OVERVIEW: Commands to change state between the system and devices, or between
+devices themselves.
+
+Allows users to prepare devices for use, disconnect existing device
+connections, and set up relationships between devices themselves or between
+accessories and devices.
+
+USAGE: devicectl manage [--verbose] [--quiet] [--timeout <seconds>] [--json-output <path>] [--log-output <path>] <subcommand>
+
+OUTPUT OPTIONS:
+  -v, --verbose           If given, provide more logging output than normal.
+  -q, --quiet             If given, output will include only errors.
+  -t, --timeout <seconds> The overall command timeout in seconds. If this limit
+                          is exceeded the command is abandoned as a failure.
+  -j, --json-output <path>
+                          An optional path to write a JSON file with command
+                          results.
+        Note: JSON output to a user-provided file on disk is the ONLY supported
+        interface for scripts/programs to consume command output.
+  -l, --log-output <path> An optional path to write all logging otherwise
+                          passed to stdout/stderr.
+
+OPTIONS:
+  --version               Show the version.
+  -h, --help              Show help information.
+
+SUBCOMMANDS:
+  ddis                    Commands used to manage the set of developer disk
+                          images present on the host.
+  loggingProfile          Commands used to manage the Core Device logging
+                          profile.
+  pair                    Pair with a given device.
+  unpair                  Unpair a manually paired device.
+
+  See 'devicectl help manage <subcommand>' for detailed help.

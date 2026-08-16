@@ -69,8 +69,8 @@ extern void *AMRestorableDeviceGetDFUModeDevice(AMRestorableDeviceRef device)
 
 static const char *kMRE =
     "/Library/Apple/usr/appleinternal/lib/libMobileRestoreInternalExtensions.dylib";
-static const char *kTargetUDID = "<REDACTED_DEVICE_ID>";
-static const unsigned long long kECID = <REDACTED_DEVICE_ID>;
+static const char *kTargetUDID = ""; /* set to <YOUR_UDID> or leave empty to match any */
+static const unsigned long long kECID = 0ULL; /* set to <YOUR_ECID>; 0 matches AudioAccessory5,1 by product fallback */
 
 static AMDeviceRef g_amd = NULL;
 static AMRestorableDeviceRef g_rest = NULL;
@@ -100,7 +100,7 @@ static void on_dev(AMDeviceNotificationInfo *info, void *ctx) {
         cf_to(id, udid, sizeof(udid));
         CFRelease(id);
     }
-    if (strcmp(udid, kTargetUDID) != 0) return;
+    if (kTargetUDID[0] && strcmp(udid, kTargetUDID) != 0) return;
     if (AMDeviceRetain) AMDeviceRetain(info->device);
     g_amd = info->device;
     g_amd_done = true;

@@ -1,0 +1,100 @@
+2026-07-18 13:08:43.753 Df AMPDevicesAgent[22011:19888] [com.apple.xpc:connection] [0x9db074500] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()
+2026-07-18 13:08:43.753 Df AMPDevicesAgent[22011:19888] [com.apple.RemoteServiceDiscovery:RemoteServiceDiscovery] ncm-2> Error on device connection: <private>
+2026-07-18 13:08:43.759 E  AMPDevicesAgent[22011:19d95] [com.apple.mobiledevice:All] <private>
+2026-07-18 13:08:43.759 E  AMPDevicesAgent[22011:19d95] [com.apple.mobiledevice:All] Failed to initialize device: Error Domain=com.apple.mobiledevice Code=-402652943 UserInfo={LineNumber=985, NSLocalizedDescription=<private>, FunctionName=<private>}
+2026-07-18 13:08:43.759 Df AMPDevicesAgent[22011:19d95] (MobileDevice) Invalid remote service device ref.
+2026-07-18 13:08:43.759 Df AMPDevicesAgent[22011:19d95] (MobileDevice) Invalid ECID passed to make key with
+2026-07-18 13:08:43.759 Df AMPDevicesAgent[22011:19d95] (MobileDevice) Failed to create ecid key for RSD device
+2026-07-18 13:09:00.862 Df AMPDevicesAgent[22011:1a12f] (MobileDevice) Entered:_AMRecoveryDeviceConnected, libusbrestore-device:0x0x9dad78600
+2026-07-18 13:09:00.862 Df AMPDevicesAgent[22011:1a12f] (MobileDevice) Entered:__thr_AMRecoveryDeviceConnected, libusbrestore-device:0x0x9dad78600
+2026-07-18 13:09:00.862 Df AMPDevicesAgent[22011:1a12f] (MobileDevice) Recovery mode device connected
+2026-07-18 13:09:00.862 Df AMPDevicesAgent[22011:1a12f] (MobileDevice) State is now set to error: RestoreOS device removed before restored completed
+2026-07-18 13:09:00.863 Df AMPDevicesAgent[22011:1a12f] (MobileDevice) Device isn't booted but USB is up.
+2026-07-18 13:09:00.863 Df AMPDevicesAgent[22011:1a12f] (MobileDevice) RestoreOS device removed before restored completed
+2026-07-18 13:09:00.942 Df AMPDevicesAgent[22011:17a53] (MobileDevice) AMPDevicesAgent: Restore error 9
+2026-07-18 13:09:05.576 Df AMPDevicesAgent[22011:17a53] [com.apple.amp.core:powermanagement] pm) sys-allow        0 0 'common'
+2026-07-18 13:09:05.781 Df AMPDevicesAgent[22011:19f83] [com.apple.xpc:connection] [0x10541b630] invalidated because the client process (pid 1387) either cancelled the connection or exited
+2026-07-18 13:09:26.216 Df AMPDevicesAgent[22011:19f83] (MobileDevice) [PurpleReverseProxy]: Jul 18 13:09:26 AMPDevicesAgent[22011] <Error>: RPSocket.cpp:609(RPSocketReadBuffer): read error on <RPSocket 0x9dab94000 0x9dbb665c0: (null) fd fd=22>: Operation timed out
+2026-07-18 13:09:26.216 Df AMPDevicesAgent[22011:19f83] (MobileDevice) ReverseProxyHost.c:125(ControlMessage): unexpected event 8
+2026-07-18 13:09:26.216 Df AMPDevicesAgent[22011:19f83] (MobileDevice) RPSocket.cpp:228(invoke): RPSocket 0x9dab94000 (ref: 0x9dbb665c0): got signal with event 8 and current _cb: 0x0
+2026-07-18 13:09:26.217 Df AMPDevicesAgent[22011:19f83] (MobileDevice) RPSocket.cpp:232(invoke): No client callback, missing event 8 for socket 0x9dab94000
+2026-07-18 13:09:26.217 Df AMPDevicesAgent[22011:19f83] (MobileDevice) RPSocket.cpp:455(FinalizeRPSocket): Closed <RPSocket 0x9dab94000 0x9dbb665c0: (null) fd fd=-1> after reading 109 bytes and writing 103 bytes
+2026-07-18 13:09:26.217 Df AMPDevicesAgent[22011:19f83] (MobileDevice) RPSocket.cpp:1070(~RPSocket_fd): Releasing RPSocket_fd: 0x9dab94000
+2026-07-18 13:09:26.217 Df AMPDevicesAgent[22011:19f83] (MobileDevice) RPSocket.cpp:128(~RPSocket): Releasing RPSocket: 0x9dab94000 (_sockRef: 0x9dbb665c0)
+2026-07-18 13:09:42.207 Df AMPDevicesAgent[22011:17e90] (MobileDevice) Failed to receive message from device, might be connection problem with USB host.
+2026-07-18 13:09:42.207 Df AMPDevicesAgent[22011:1804e] (MobileDevice) <Restore Device 0x9dacf5b80>: Restore failed (result = 9)
+2026-07-18 13:09:42.210 Df AMPDevicesAgent[22011:1804e] (MobileDevice) <private>
+2026-07-18 13:09:42.210 Df AMPDevicesAgent[22011:1804e] (MobileDevice) Data was : <private>
+2026-07-18 13:09:42.210 Df AMPDevicesAgent[22011:1804e] (MobileDevice) _AMRUSBDeviceSendDeviceRequestTO_block_invoke: AMRUSBDevice error (-536854449): {
+    "Error message" = "DeviceRequest failed: 0xe000404f (IOKit return code). DeviceRequest was index: 0, direction: 0, requestType: 2, recipient: 0, request: 0, value: 0, length: 13, noDataTO: 60000, completionTO: 60000";
+}
+2026-07-18 13:09:42.210 Df AMPDevicesAgent[22011:1804e] (MobileDevice) command device request for 'dump_console' failed: 2008
+2026-07-18 13:09:42.210 Df AMPDevicesAgent[22011:1804e] (MobileDevice) Failed to send dump_console command to device, error:21
+2026-07-18 13:09:42.210 Df AMPDevicesAgent[22011:1804e] (MobileDevice) AMRestorePerformRestoreModeRestoreWithError failed with error: 9
+2026-07-18 13:09:42.210 Df AMPDevicesAgent[22011:1804e] (MobileDevice) State Machine Dump, status:ERROR - [state:BootedOS remaining-cycles:0] -> [state:Recovery remaining-cycles:0] -> [state:RestoreOS remaining-cycles:0 (current state)]
+2026-07-18 13:09:42.210 Df AMPDevicesAgent[22011:1804e] (MobileDevice) Unexpected state change from 'Restoring' to 'Error' while restoring
+2026-07-18 13:09:42.210 Df AMPDevicesAgent[22011:1804e] (MobileDevice) State is now set to error: RestoreOS device removed before restored completed
+2026-07-18 13:09:42.210 Df AMPDevicesAgent[22011:1804e] (MobileDevice) Device isn't booted but USB is up.
+2026-07-18 13:09:42.212 Df AMPDevicesAgent[22011:1804e] [com.apple.CFNetwork:Default] TCP Conn [10:0x9dac54640] using empty proxy configuration
+2026-07-18 13:09:42.212 Df AMPDevicesAgent[22011:1804e] [com.apple.CFNetwork:Default] Stream client bypassing proxies on TCP Conn [10:0x9dac54640]
+2026-07-18 13:09:42.212 Df AMPDevicesAgent[22011:1804e] [com.apple.CFNetwork:Default] TCP Conn 0x9dac54640 started
+2026-07-18 13:09:42.213 Df AMPDevicesAgent[22011:1a57f] [com.apple.network:connection] [C10 <UUID_REDACTED> Hostname#69fa7df0:443 tcp, definite, attribution: developer, context: Default Network Context (private), proc: <UUID_REDACTED>, delegated upid: 0, no proxy, allow socket access] start
+2026-07-18 13:09:42.213 Df AMPDevicesAgent[22011:1a57f] [com.apple.network:connection] [C10 Hostname#69fa7df0:443 initial parent-flow ((null))] event: path:start @0.000s
+2026-07-18 13:09:42.213 Df AMPDevicesAgent[22011:1a57f] [com.apple.network:connection] [C10 Hostname#69fa7df0:443 waiting parent-flow (satisfied (Path is satisfied), interface: utun4, ipv4, dns)] event: path:satisfied @0.000s, uuid: <UUID_REDACTED>
+2026-07-18 13:09:42.213 Df AMPDevicesAgent[22011:1a57f] [com.apple.network:connection] [C10 Hostname#69fa7df0:443 in_progress parent-flow (satisfied (Path is satisfied), interface: utun4, ipv4, dns)] event: flow:start_connect @0.000s
+2026-07-18 13:09:42.213 Df AMPDevicesAgent[22011:1a57f] [com.apple.network:connection] nw_connection_report_state_with_handler_on_nw_queue [C10] reporting state preparing
+2026-07-18 13:09:42.213 Df AMPDevicesAgent[22011:1a57f] [com.apple.network:connection] [C10 Hostname#69fa7df0:443 in_progress parent-flow (satisfied (Path is satisfied), interface: utun4, ipv4, dns)] event: flow:start_child @0.000s
+2026-07-18 13:09:42.213 Df AMPDevicesAgent[22011:1a57f] [com.apple.network:connection] [C10.1 Hostname#69fa7df0:443 initial path ((null))] event: path:start @0.000s
+2026-07-18 13:09:42.213 Df AMPDevicesAgent[22011:1a57f] [com.apple.network:connection] [C10.1 Hostname#69fa7df0:443 waiting path (satisfied (Path is satisfied), interface: utun4, ipv4, dns)] event: path:satisfied @0.000s, uuid: <UUID_REDACTED>
+2026-07-18 13:09:42.214 Df AMPDevicesAgent[22011:1a57f] [com.apple.network:connection] [C10.1 Hostname#69fa7df0:443 in_progress resolver (satisfied (Path is satisfied), interface: utun4, ipv4, dns)] event: resolver:start_dns @0.000s
+2026-07-18 13:09:42.215 Df AMPDevicesAgent[22011:1a57f] [com.apple.network:connection] [C10.1 Hostname#69fa7df0:443 in_progress resolver (satisfied (Path is satisfied), interface: utun4, ipv4, dns)] event: path:trigger @0.001s, uuid: <UUID_REDACTED>
+2026-07-18 13:09:42.215 Df AMPDevicesAgent[22011:1a57f] [com.apple.network:connection] [C10.1 Hostname#69fa7df0:443 failed resolver (satisfied (Path is satisfied), interface: utun4, ipv4, dns)] event: resolver:receive_dns @0.001s, error DNS Error: NoSuchRecord
+2026-07-18 13:09:42.215 Df AMPDevicesAgent[22011:1a57f] [com.apple.network:connection] [C10 Hostname#69fa7df0:443 failed parent-flow (satisfied (Path is satisfied), interface: utun4, ipv4, dns)] event: flow:child_failed @0.001s
+2026-07-18 13:09:42.215 Df AMPDevicesAgent[22011:1a57f] [com.apple.network:connection] nw_connection_report_state_with_handler_on_nw_queue [C10] reporting state failed error DNS Error: NoSuchRecord
+2026-07-18 13:09:42.215 Df AMPDevicesAgent[22011:1a57f] [com.apple.CFNetwork:Default] TCP Conn 0x9dac54640 event 3. err: -65554
+2026-07-18 13:09:42.215 E  AMPDevicesAgent[22011:1a57f] [com.apple.network:connection] nw_connection_get_connected_socket_block_invoke [C10] Client called nw_connection_get_connected_socket on unconnected nw_connection
+2026-07-18 13:09:42.215 Df AMPDevicesAgent[22011:1a57f] [com.apple.CFNetwork:Default] TCP Conn 0x9dac54640 complete. fd: -1, err: -65554
+2026-07-18 13:09:42.215 E  AMPDevicesAgent[22011:1a57f] [com.apple.CFNetwork:Default] TCP Conn 0x9dac54640 Failed : error 0:-65554 [-65554]
+2026-07-18 13:09:42.216 Df AMPDevicesAgent[22011:17e90] [com.apple.CFNetwork:Default] TCP Conn 0x9dac54640 canceled
+2026-07-18 13:09:42.216 Df AMPDevicesAgent[22011:1a809] [com.apple.network:connection] [C10 <UUID_REDACTED> Hostname#69fa7df0:443 tcp, legacy-socket, definite, attribution: developer] cancel
+2026-07-18 13:09:42.216 Df AMPDevicesAgent[22011:1a809] [com.apple.network:connection] [C10 Hostname#69fa7df0:443 tcp, legacy-socket, definite, attribution: developer] cancelled
+2026-07-18 13:09:42.216 Df AMPDevicesAgent[22011:1a809] [com.apple.network:connection] nw_connection_report_state_with_handler_on_nw_queue [C10] reporting state cancelled error DNS Error: NoSuchRecord
+2026-07-18 13:09:42.239 Df AMPDevicesAgent[22011:1804e] (MobileDevice) Device doesn't have a power assertion to remove
+2026-07-18 13:09:42.239 Df AMPDevicesAgent[22011:1804e] [com.apple.CFNetwork:Default] TCP Conn [11:0x9dac54640] using empty proxy configuration
+2026-07-18 13:09:42.239 Df AMPDevicesAgent[22011:1804e] [com.apple.CFNetwork:Default] Stream client bypassing proxies on TCP Conn [11:0x9dac54640]
+2026-07-18 13:09:42.239 Df AMPDevicesAgent[22011:1804e] [com.apple.CFNetwork:Default] TCP Conn 0x9dac54640 started
+2026-07-18 13:09:42.239 Df AMPDevicesAgent[22011:1a809] [com.apple.network:connection] [C11 <UUID_REDACTED> Hostname#69fa7df0:443 tcp, definite, attribution: developer, context: Default Network Context (private), proc: <UUID_REDACTED>, delegated upid: 0, no proxy, allow socket access] start
+2026-07-18 13:09:42.239 Df AMPDevicesAgent[22011:1a809] [com.apple.network:connection] [C11 Hostname#69fa7df0:443 initial parent-flow ((null))] event: path:start @0.000s
+2026-07-18 13:09:42.239 Df AMPDevicesAgent[22011:1804e] (MobileDevice) Can't stop using resource that nobody was using previously
+2026-07-18 13:09:42.239 Df AMPDevicesAgent[22011:1a809] [com.apple.network:connection] [C11 Hostname#69fa7df0:443 waiting parent-flow (satisfied (Path is satisfied), interface: utun4, ipv4, dns)] event: path:satisfied @0.000s, uuid: <UUID_REDACTED>
+2026-07-18 13:09:42.239 Df AMPDevicesAgent[22011:1a809] [com.apple.network:connection] [C11 Hostname#69fa7df0:443 in_progress parent-flow (satisfied (Path is satisfied), interface: utun4, ipv4, dns)] event: flow:start_connect @0.000s
+2026-07-18 13:09:42.239 Df AMPDevicesAgent[22011:1a809] [com.apple.network:connection] nw_connection_report_state_with_handler_on_nw_queue [C11] reporting state preparing
+2026-07-18 13:09:42.239 Df AMPDevicesAgent[22011:1a809] [com.apple.network:connection] [C11 Hostname#69fa7df0:443 in_progress parent-flow (satisfied (Path is satisfied), interface: utun4, ipv4, dns)] event: flow:start_child @0.000s
+2026-07-18 13:09:42.239 Df AMPDevicesAgent[22011:1a809] [com.apple.network:connection] [C11.1 Hostname#69fa7df0:443 initial path ((null))] event: path:start @0.000s
+2026-07-18 13:09:42.239 Df AMPDevicesAgent[22011:1a809] [com.apple.network:connection] [C11.1 Hostname#69fa7df0:443 waiting path (satisfied (Path is satisfied), interface: utun4, ipv4, dns)] event: path:satisfied @0.000s, uuid: <UUID_REDACTED>
+2026-07-18 13:09:42.239 Df AMPDevicesAgent[22011:1a809] [com.apple.network:connection] [C11.1 Hostname#69fa7df0:443 in_progress resolver (satisfied (Path is satisfied), interface: utun4, ipv4, dns)] event: resolver:start_dns @0.000s
+2026-07-18 13:09:42.240 Df AMPDevicesAgent[22011:1a809] [com.apple.network:connection] [C11.1 Hostname#69fa7df0:443 in_progress resolver (satisfied (Path is satisfied), interface: utun4, ipv4, dns)] event: path:trigger @0.000s, uuid: <UUID_REDACTED>
+2026-07-18 13:09:42.240 Df AMPDevicesAgent[22011:1a809] [com.apple.network:connection] [C11.1 Hostname#69fa7df0:443 failed resolver (satisfied (Path is satisfied), interface: utun4, ipv4, dns)] event: resolver:receive_dns @0.000s, error DNS Error: NoSuchRecord
+2026-07-18 13:09:42.240 Df AMPDevicesAgent[22011:1a809] [com.apple.network:connection] [C11 Hostname#69fa7df0:443 failed parent-flow (satisfied (Path is satisfied), interface: utun4, ipv4, dns)] event: flow:child_failed @0.000s
+2026-07-18 13:09:42.240 Df AMPDevicesAgent[22011:1a809] [com.apple.network:connection] nw_connection_report_state_with_handler_on_nw_queue [C11] reporting state failed error DNS Error: NoSuchRecord
+2026-07-18 13:09:42.240 Df AMPDevicesAgent[22011:1804e] [com.apple.CFNetwork:Default] TCP Conn 0x9dac54640 event 3. err: -65554
+2026-07-18 13:09:42.240 E  AMPDevicesAgent[22011:1804e] [com.apple.network:connection] nw_connection_get_connected_socket_block_invoke [C11] Client called nw_connection_get_connected_socket on unconnected nw_connection
+2026-07-18 13:09:42.240 Df AMPDevicesAgent[22011:1804e] [com.apple.CFNetwork:Default] TCP Conn 0x9dac54640 complete. fd: -1, err: -65554
+2026-07-18 13:09:42.240 E  AMPDevicesAgent[22011:1804e] [com.apple.CFNetwork:Default] TCP Conn 0x9dac54640 Failed : error 0:-65554 [-65554]
+2026-07-18 13:09:42.240 Df AMPDevicesAgent[22011:1a57f] [com.apple.CFNetwork:Default] TCP Conn 0x9dac54640 canceled
+2026-07-18 13:09:42.240 Df AMPDevicesAgent[22011:1804e] [com.apple.network:connection] [C11 <UUID_REDACTED> Hostname#69fa7df0:443 tcp, legacy-socket, definite, attribution: developer] cancel
+2026-07-18 13:09:42.240 Df AMPDevicesAgent[22011:1804e] [com.apple.network:connection] [C11 Hostname#69fa7df0:443 tcp, legacy-socket, definite, attribution: developer] cancelled
+2026-07-18 13:09:42.240 Df AMPDevicesAgent[22011:1804e] [com.apple.network:connection] nw_connection_report_state_with_handler_on_nw_queue [C11] reporting state cancelled error DNS Error: NoSuchRecord
+2026-07-18 13:09:43.636 Df AMPDevicesAgent[22011:182c6] (MobileDevice) ASRServerHandleConnection failed: 32 (Broken pipe)
+2026-07-18 13:09:43.636 Df AMPDevicesAgent[22011:182c6] (MobileDevice) ASRServerHandleConnection failure is possibly-recoverable network error
+2026-07-18 13:09:57.668 Df AMPDevicesAgent[22011:1a821] (MobileDevice) Entered:_AMRecoveryDeviceDisconnected, libusbrestore-device:0x0x9dad78600
+2026-07-18 13:09:57.668 Df AMPDevicesAgent[22011:1a821] (MobileDevice) Entered:__thr_AMRecoveryDeviceDisconnected, libusbrestore-device:0x0x9dad78600
+2026-07-18 13:09:57.668 Df AMPDevicesAgent[22011:1a821] (MobileDevice) Recovery mode device disconnected
+2026-07-18 13:10:04.638 Df AMPDevicesAgent[22011:1aabf] (MobileDevice) Entered:_AMRecoveryDeviceConnected, libusbrestore-device:0x0x9dad78400
+2026-07-18 13:10:04.638 Df AMPDevicesAgent[22011:1aabf] (MobileDevice) Entered:__thr_AMRecoveryDeviceConnected, libusbrestore-device:0x0x9dad78400
+2026-07-18 13:10:31.636 Df AMPDevicesAgent[22011:1b03e] (MobileDevice) Entered:_AMRecoveryDeviceDisconnected, libusbrestore-device:0x0x9dad78400
+2026-07-18 13:10:31.636 Df AMPDevicesAgent[22011:1b03e] (MobileDevice) Entered:__thr_AMRecoveryDeviceDisconnected, libusbrestore-device:0x0x9dad78400
+2026-07-18 13:10:31.637 Df AMPDevicesAgent[22011:1b03e] (MobileDevice) Recovery mode device disconnected
+2026-07-18 13:10:37.868 Df AMPDevicesAgent[22011:1b05a] (MobileDevice) Entered:_AMRecoveryDeviceConnected, libusbrestore-device:0x0x9dad78400
+2026-07-18 13:10:37.868 Df AMPDevicesAgent[22011:1b05a] (MobileDevice) Entered:__thr_AMRecoveryDeviceConnected, libusbrestore-device:0x0x9dad78400
+2026-07-18 13:10:40.275 Df AMPDevicesAgent[22011:1b05a] [com.apple.xpc:connection] [0x9db148a80] activating connection: mach=false listener=false peer=true name=com.apple.amp.devicesd.peer[1387].0x9db148a80

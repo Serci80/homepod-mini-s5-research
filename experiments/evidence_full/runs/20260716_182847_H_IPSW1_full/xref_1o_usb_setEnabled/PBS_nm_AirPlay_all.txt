@@ -1,0 +1,60 @@
+00000001d33d0970 t +[PBSAirPlaySettings _airPlayPreferences]
+00000001d33d0a8c t +[PBSAirPlaySettings migrateWithContext:error:]
+00000001d33d05e4 t +[PBSAirPlaySettings sharedInstance]
+00000001d33d1b98 t -[PBSAirPlaySettings .cxx_destruct]
+00000001d33d1468 t -[PBSAirPlaySettings _accessType]
+00000001d33d14b4 t -[PBSAirPlaySettings _availableSecurityTypes]
+00000001d33d1268 t -[PBSAirPlaySettings _enabled]
+00000001d33d1254 t -[PBSAirPlaySettings _hkAccessControlEnabled]
+00000001d33d12b8 t -[PBSAirPlaySettings _isAirPlayAllowed]
+00000001d33d1538 t -[PBSAirPlaySettings _isNearbyAirPlayEnabled]
+00000001d33d12fc t -[PBSAirPlaySettings _isSettingsModificationAllowed]
+00000001d33d1528 t -[PBSAirPlaySettings _overscanAdjustment]
+00000001d33d1358 t -[PBSAirPlaySettings _password]
+00000001d33d1348 t -[PBSAirPlaySettings _preferCloudPlayback]
+00000001d33d15c8 t -[PBSAirPlaySettings _restrictToInfraAdvertising]
+00000001d33d13f8 t -[PBSAirPlaySettings _securityType]
+00000001d33d1204 t -[PBSAirPlaySettings _setHkAccessControlEnabled:]
+00000001d33d1a68 t -[PBSAirPlaySettings _setPassword:]
+00000001d33d0dac t -[PBSAirPlaySettings _setSecurityType:]
+00000001d33d15d8 t -[PBSAirPlaySettings _updateSettings]
+00000001d33d0ffc t -[PBSAirPlaySettings _validSecurityTypeForAccessType:]
+00000001d33d19c4 t -[PBSAirPlaySettings _writeAirPlayAccessSettings]
+00000001d33d1b80 t -[PBSAirPlaySettings accessType]
+00000001d33d0e9c t -[PBSAirPlaySettings availableAccessTypes]
+00000001d33d1b78 t -[PBSAirPlaySettings availableSecurityTypes]
+00000001d33d0908 t -[PBSAirPlaySettings dealloc]
+00000001d33d1b40 t -[PBSAirPlaySettings enabled]
+00000001d33d06d0 t -[PBSAirPlaySettings init]
+00000001d33d1b48 t -[PBSAirPlaySettings isAirPlayAllowed]
+00000001d33d1b88 t -[PBSAirPlaySettings isNearbyAirPlayEnabled]
+00000001d33d1b50 t -[PBSAirPlaySettings isSettingsModificationAllowed]
+00000001d33d1b68 t -[PBSAirPlaySettings overscanAdjustment]
+00000001d33d1b60 t -[PBSAirPlaySettings password]
+00000001d33d1b58 t -[PBSAirPlaySettings preferCloudPlayback]
+00000001d33d1264 t -[PBSAirPlaySettings profileConnectionDidReceiveEffectiveSettingsChangedNotification:userInfo:]
+00000001d33d1b90 t -[PBSAirPlaySettings restrictToInfraAdvertising]
+00000001d33d1b70 t -[PBSAirPlaySettings securityType]
+00000001d33d0ea8 t -[PBSAirPlaySettings setAccessType:]
+00000001d33d0c6c t -[PBSAirPlaySettings setEnabled:]
+00000001d33d1124 t -[PBSAirPlaySettings setNearbyAirPlayEnabled:]
+00000001d33d10cc t -[PBSAirPlaySettings setOverscanAdjustment:]
+00000001d33d0d24 t -[PBSAirPlaySettings setPassword:]
+00000001d33d0cc8 t -[PBSAirPlaySettings setPreferCloudPlayback:]
+00000001d33d11ac t -[PBSAirPlaySettings setRestrictToInfraAdvertising:]
+00000001d33d0d68 t -[PBSAirPlaySettings setSecurityType:]
+00000001d33d7298 t -[PBSMutableAppInfo setEnabled:]
+00000001f19033c8 S _OBJC_CLASS_$_PBSAirPlaySettings
+00000001ef998b34 s _OBJC_IVAR_$_PBSAirPlaySettings._accessType
+00000001ef998b10 s _OBJC_IVAR_$_PBSAirPlaySettings._airPlayAllowed
+00000001ef998afc s _OBJC_IVAR_$_PBSAirPlaySettings._airPlayObserverToken
+00000001ef998b04 s _OBJC_IVAR_$_PBSAirPlaySettings._airPlayPreferences
+00000001ef998b08 s _OBJC_IVAR_$_PBSAirPlaySettings._availableSecurityModesByAccessType
+00000001ef998b30 s _OBJC_IVAR_$_PBSAirPlaySettings._availableSecurityTypes
+00000001ef998b0c s _OBJC_IVAR_$_PBSAirPlaySettings._enabled
+00000001ef998b00 s _OBJC_IVAR_$_PBSAirPlaySettings._mcObserverToken
+00000001ef998b1c s _OBJC_IVAR_$_PBSAirPlaySettings._nearbyAirPlayEnabled
+00000001ef998b28 s _OBJC_IVAR_$_PBSAirPlaySettings._overscanAdjustment
+00000001ef998b24 s _OBJC_IVAR_$_PBSAirPlaySettings._password
+00000001ef998b18 s _OBJC_IVAR_$_PBSAirPlaySettings._preferCloudPlayback
+00000001ef998b20 s _OBJC_IVAR_$_PBSAirPlaySettings._restrictToInfraAdvertising

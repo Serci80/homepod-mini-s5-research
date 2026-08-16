@@ -1,0 +1,5 @@
+Lookup Samuel._companion-link._tcp.local.
+DATE: ---Sun 12 Jul 2026---
+16:34:02.239  ...STARTING...
+16:34:02.253  Samuel._companion-link._tcp.local. can be reached at Samuel.local.:49153 (interface 11)
+ rpMac=2 rpHN=48f1c1680986 rpFl=0x36782 rpMd=AppleTV14,1 rpVr=715.2 rpMRtID=<UUID_REDACTED> rpAD=6abbb7e7ddc6 rpBA=<MAC_REDACTED>

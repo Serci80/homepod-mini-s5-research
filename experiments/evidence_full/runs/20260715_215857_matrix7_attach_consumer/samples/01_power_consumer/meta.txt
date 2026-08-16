@@ -1,0 +1,3 @@
+utc=2026-07-15T20:03:20Z
+label=01_power_consumer
+udid=<YOUR_UDID>

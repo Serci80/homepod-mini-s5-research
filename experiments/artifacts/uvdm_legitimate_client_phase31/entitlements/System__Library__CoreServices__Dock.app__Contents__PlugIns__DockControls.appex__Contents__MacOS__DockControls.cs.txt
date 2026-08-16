@@ -1,0 +1,21 @@
+Executable=/System/Library/CoreServices/Dock.app/Contents/PlugIns/DockControls.appex/Contents/MacOS/DockControls
+Identifier=com.apple.dock.controls
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=816 flags=0x0(none) hashes=15+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=42c5b7937d08080f2001c16db65d94ab2dafa7ab
+CandidateCDHashFull sha256=42c5b7937d08080f2001c16db65d94ab2dafa7ab8a9f2698cfde462d349f3979
+Hash choices=sha256
+CMSDigest=42c5b7937d08080f2001c16db65d94ab2dafa7ab8a9f2698cfde462d349f3979
+CMSDigestType=2
+CDHash=42c5b7937d08080f2001c16db65d94ab2dafa7ab
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 8:00:46 AM
+Info.plist entries=14
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=72

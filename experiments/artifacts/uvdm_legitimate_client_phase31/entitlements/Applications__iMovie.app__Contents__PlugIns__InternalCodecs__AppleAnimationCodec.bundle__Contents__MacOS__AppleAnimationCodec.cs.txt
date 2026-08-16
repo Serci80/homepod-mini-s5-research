@@ -1,0 +1,21 @@
+Executable=/Applications/iMovie.app/Contents/PlugIns/InternalCodecs/AppleAnimationCodec.bundle/Contents/MacOS/AppleAnimationCodec
+Identifier=com.apple.proapps.AppleAnimationCodec
+Format=bundle with Mach-O universal (x86_64 arm64)
+CodeDirectory v=20400 size=713 flags=0x0(none) hashes=15+3 location=embedded
+Hash type=sha256 size=32
+CandidateCDHash sha1=b5b1c91c3c307c0f8f30c7bec0cbf24f3feb181b
+CandidateCDHashFull sha1=b5b1c91c3c307c0f8f30c7bec0cbf24f3feb181b
+CandidateCDHash sha256=fabfe46d2dd0fdbd0a920a3041730300ffa439f7
+CandidateCDHashFull sha256=fabfe46d2dd0fdbd0a920a3041730300ffa439f71fc127926e6d9aaa8ce9c696
+Hash choices=sha1,sha256
+CMSDigest=bcb8ef8561ba1a867820738b3b386f91b94aa85c6728e2d80c6711fb31b82552
+CMSDigestType=2
+CDHash=fabfe46d2dd0fdbd0a920a3041730300ffa439f7
+Signature size=4797
+Authority=Apple Mac OS Application Signing
+Authority=Apple Worldwide Developer Relations Certification Authority
+Authority=Apple Root CA
+Info.plist entries=22
+TeamIdentifier=PTN9T2S29T
+Sealed Resources version=2 rules=13 files=1
+Internal requirements count=1 size=240

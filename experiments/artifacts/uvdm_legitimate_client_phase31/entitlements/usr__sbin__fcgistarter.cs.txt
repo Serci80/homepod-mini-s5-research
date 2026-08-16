@@ -1,0 +1,21 @@
+Executable=/usr/sbin/fcgistarter
+Identifier=com.apple.fcgistarter
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=590 flags=0x0(none) hashes=13+2 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=49c41649681c836f15e8ebe989325e9a800705e0
+CandidateCDHashFull sha256=49c41649681c836f15e8ebe989325e9a800705e0df3e6c40370df76904be3404
+Hash choices=sha256
+CMSDigest=49c41649681c836f15e8ebe989325e9a800705e0df3e6c40370df76904be3404
+CMSDigestType=2
+CDHash=49c41649681c836f15e8ebe989325e9a800705e0
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:13:40 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=72

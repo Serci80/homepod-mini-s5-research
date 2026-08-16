@@ -1,0 +1,21 @@
+Executable=/usr/libexec/displaypolicyd
+Identifier=com.apple.displaypolicyd
+Format=Mach-O thin (x86_64)
+CodeDirectory v=20400 size=2833 flags=0x0(none) hashes=78+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=e5dcb04b6439ea7afb69d40d41f8baf193d74a0b
+CandidateCDHashFull sha256=e5dcb04b6439ea7afb69d40d41f8baf193d74a0b89903f7a0dcc74b564b706e9
+Hash choices=sha256
+CMSDigest=e5dcb04b6439ea7afb69d40d41f8baf193d74a0b89903f7a0dcc74b564b706e9
+CMSDigestType=2
+CDHash=e5dcb04b6439ea7afb69d40d41f8baf193d74a0b
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=19 Nov 2025 at 6:39:36 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=72

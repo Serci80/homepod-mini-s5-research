@@ -1,0 +1,21 @@
+Executable=/System/Library/PrivateFrameworks/TextToSpeechMauiSupport.framework/Versions/A/PlugIns/MauiAUSP.appex/Contents/MacOS/MauiAUSP
+Identifier=com.apple.ax.MauiTTSSupport.MauiAUSP
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=765 flags=0x0(none) hashes=13+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=1179f08850c24dc7750a78d247381b9c1f6743a7
+CandidateCDHashFull sha256=1179f08850c24dc7750a78d247381b9c1f6743a7898054d49acab8f0d1d5abbf
+Hash choices=sha256
+CMSDigest=1179f08850c24dc7750a78d247381b9c1f6743a7898054d49acab8f0d1d5abbf
+CMSDigestType=2
+CDHash=1179f08850c24dc7750a78d247381b9c1f6743a7
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 7:57:41 AM
+Info.plist entries=21
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=84

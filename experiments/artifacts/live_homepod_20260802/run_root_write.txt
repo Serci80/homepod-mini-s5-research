@@ -1,0 +1,6 @@
+=== UVDM HomePod live exercise ===
+uid=0 euid=0 write=YES
+
+Found HomePod DataEP endpoint
+IOServiceOpen: 0xe00002c1 ((iokit/common) privilege violation)
+Cannot proceed without UserClient connection.

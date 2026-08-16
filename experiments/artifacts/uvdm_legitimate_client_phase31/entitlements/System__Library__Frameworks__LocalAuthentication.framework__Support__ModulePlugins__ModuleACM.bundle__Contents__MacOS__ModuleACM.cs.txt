@@ -1,0 +1,21 @@
+Executable=/System/Library/Frameworks/LocalAuthentication.framework/Support/ModulePlugins/ModuleACM.bundle/Contents/MacOS/ModuleACM
+Identifier=com.apple.LocalAuthentication.ModuleACM
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=2400 flags=0x0(none) hashes=68+3 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=406877a22f063e314338fa98ad66a5adec8ac82e
+CandidateCDHashFull sha256=406877a22f063e314338fa98ad66a5adec8ac82ede0af41799ab0d2b6894711b
+Hash choices=sha256
+CMSDigest=406877a22f063e314338fa98ad66a5adec8ac82ede0af41799ab0d2b6894711b
+CMSDigestType=2
+CDHash=406877a22f063e314338fa98ad66a5adec8ac82e
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:36:50 AM
+Info.plist entries=21
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=88

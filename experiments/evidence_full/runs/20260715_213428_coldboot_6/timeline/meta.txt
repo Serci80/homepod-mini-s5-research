@@ -1,0 +1,2 @@
+start_utc=2026-07-15T19:38:22Z label=COLD6 total=150s interval=25s
+end_utc=2026-07-15T19:41:07Z

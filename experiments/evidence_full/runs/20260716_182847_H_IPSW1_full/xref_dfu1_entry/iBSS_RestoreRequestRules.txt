@@ -1,0 +1,33 @@
+
+==== iBSS ====
+Path Firmware/dfu/iBSS.b520.RELEASE.im4p
+ rule[0] {'Actions': {'DPRO': True}, 'Conditions': {'ApDemotionPolicyOverride': 'Demote', 'ApRawProductionMode': True}}
+ rule[1] {'Actions': {'EPRO': False}, 'Conditions': {'ApCurrentProductionMode': False, 'ApRequiresImage4': True}}
+ rule[2] {'Actions': {'EPRO': True}, 'Conditions': {'ApCurrentProductionMode': True, 'ApRequiresImage4': True}}
+ rule[3] {'Actions': {'EPRO': False}, 'Conditions': {'ApCurrentProductionMode': True, 'ApDemotionPolicyOverride': 'Demote', 'ApInRomDFU': True, 'ApRequiresImage4': True}}
+ rule[4] {'Actions': {'ESEC': False}, 'Conditions': {'ApRawSecurityMode': False, 'ApRequiresImage4': True}}
+ rule[5] {'Actions': {'ESEC': True}, 'Conditions': {'ApRawSecurityMode': True, 'ApRequiresImage4': True}}
+
+==== iBEC ====
+Path Firmware/dfu/iBEC.b520.RELEASE.im4p
+ rule[0] {'Actions': {'EPRO': False}, 'Conditions': {'ApCurrentProductionMode': False, 'ApRequiresImage4': True}}
+ rule[1] {'Actions': {'EPRO': True}, 'Conditions': {'ApCurrentProductionMode': True, 'ApRequiresImage4': True}}
+ rule[2] {'Actions': {'EPRO': False}, 'Conditions': {'ApCurrentProductionMode': True, 'ApDemotionPolicyOverride': 'Demote', 'ApInRomDFU': True, 'ApRequiresImage4': True}}
+ rule[3] {'Actions': {'ESEC': False}, 'Conditions': {'ApRawSecurityMode': False, 'ApRequiresImage4': True}}
+ rule[4] {'Actions': {'ESEC': True}, 'Conditions': {'ApRawSecurityMode': True, 'ApRequiresImage4': True}}
+
+==== iBoot ====
+Path Firmware/all_flash/iBoot.b520.RELEASE.im4p
+ rule[0] {'Actions': {'EPRO': False}, 'Conditions': {'ApRawProductionMode': False, 'ApRequiresImage4': True}}
+ rule[1] {'Actions': {'EPRO': True}, 'Conditions': {'ApRawProductionMode': True, 'ApRequiresImage4': True}}
+ rule[2] {'Actions': {'EPRO': False}, 'Conditions': {'ApDemotionPolicyOverride': 'Demote', 'ApRawProductionMode': True, 'ApRequiresImage4': True}}
+ rule[3] {'Actions': {'ESEC': False}, 'Conditions': {'ApRawSecurityMode': False, 'ApRequiresImage4': True}}
+ rule[4] {'Actions': {'ESEC': True}, 'Conditions': {'ApRawSecurityMode': True, 'ApRequiresImage4': True}}
+
+==== RestoreRamDisk ====
+Path 094-56310-084.dmg
+ rule[0] {'Actions': {'EPRO': False}, 'Conditions': {'ApCurrentProductionMode': False, 'ApRequiresImage4': True}}
+ rule[1] {'Actions': {'EPRO': True}, 'Conditions': {'ApCurrentProductionMode': True, 'ApRequiresImage4': True}}
+ rule[2] {'Actions': {'EPRO': False}, 'Conditions': {'ApCurrentProductionMode': True, 'ApDemotionPolicyOverride': 'Demote', 'ApInRomDFU': True, 'ApRequiresImage4': True}}
+ rule[3] {'Actions': {'ESEC': False}, 'Conditions': {'ApRawSecurityMode': False, 'ApRequiresImage4': True}}
+ rule[4] {'Actions': {'ESEC': True}, 'Conditions': {'ApRawSecurityMode': True, 'ApRequiresImage4': True}}

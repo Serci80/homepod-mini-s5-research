@@ -1,0 +1,29 @@
+==== remoted full lockdown/property related ====
+%{public}@> Applying TLS to RemoteXPC connection.
+%{public}@> Treating ncm host as trusted on research VM
+DCRT not trusted with the SCRT root CA.
+DeviceSupportsLockdown
+EncryptedRemoteXPCPopulatedOIDs
+ExposedToUntrustedDevices
+ExposedToUntrustedDevicesPreSetup
+ExtendedSecurityDomain
+RemoteXPCVersionFlags
+SecurityDomain
+SensitivePropertiesVisible
+TB,N,V_is_exposed_to_untrusted_devices
+TB,N,V_is_exposed_to_untrusted_devices_internal
+TB,N,V_is_exposed_to_untrusted_devices_presetup
+_is_exposed_to_untrusted_devices
+_is_exposed_to_untrusted_devices_internal
+_is_exposed_to_untrusted_devices_presetup
+copyClientDescriptionWithSensitiveProperties:
+isTrusted
+is_exposed_to_untrusted_devices
+is_exposed_to_untrusted_devices_internal
+is_exposed_to_untrusted_devices_presetup
+remotexpc-bonjour-enabled
+setIs_exposed_to_untrusted_devices:
+setIs_exposed_to_untrusted_devices_internal:
+setIs_exposed_to_untrusted_devices_presetup:
+trusted
+untrusted

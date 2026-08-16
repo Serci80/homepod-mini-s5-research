@@ -1,0 +1,21 @@
+Executable=/Applications/Raspberry Pi Imager.app/Contents/PlugIns/multimedia/libdarwinmediaplugin.dylib
+Identifier=libdarwinmediaplugin
+Format=Mach-O universal (x86_64 arm64)
+CodeDirectory v=20500 size=2784 flags=0x10000(runtime) hashes=81+2 location=embedded
+Hash type=sha256 size=32
+CandidateCDHash sha256=e81f69a27e9bbfcf75658b09189afa1b82ca8a22
+CandidateCDHashFull sha256=e81f69a27e9bbfcf75658b09189afa1b82ca8a223fffe0f1e511a2e08fb9fad6
+Hash choices=sha256
+CMSDigest=e81f69a27e9bbfcf75658b09189afa1b82ca8a223fffe0f1e511a2e08fb9fad6
+CMSDigestType=2
+CDHash=e81f69a27e9bbfcf75658b09189afa1b82ca8a22
+Signature size=8999
+Authority=Developer ID Application: Raspberry Pi Trading Ltd (8RDZTRXE62)
+Authority=Developer ID Certification Authority
+Authority=Apple Root CA
+Timestamp=21 Jul 2025 at 12:03:09 PM
+Info.plist=not bound
+TeamIdentifier=8RDZTRXE62
+Runtime Version=15.0.0
+Sealed Resources=none
+Internal requirements count=1 size=180

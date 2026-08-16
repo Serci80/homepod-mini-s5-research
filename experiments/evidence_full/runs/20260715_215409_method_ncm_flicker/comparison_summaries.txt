@@ -1,0 +1,64 @@
+# Comparison summaries
+
+## 01_baseline
+# Service probe: 01_baseline @ 2026-07-15T19:54:16Z
+USB pid=0x12B0 sink=500
+NCM ifaces=2 ioreg=1
+CoreDevice=connected
+AirPlay Browse=0 Resolve=1 flags=0x180404
+RAOP Browse=0 Resolve=1 sf=0x180404
+Companion Resolve=1 port=49153
+HAP Resolve=1 port=63452
+RTSP :7000 ok=0
+iface/status:
+	status: active
+	status: active
+CoreDevice line: <DEVICE_NAME>   <DEVICE_NAME>-2.coredevice.local   <UUID_REDACTED>   connected (no DDI)   HomePod mini (AudioAccessory5,1)
+
+## 02_ncm_down
+# Service probe: 02_ncm_down @ 2026-07-15T19:55:49Z
+USB pid=0x12B0 sink=500
+NCM ifaces=2 ioreg=1
+CoreDevice=connected
+AirPlay Browse=0 Resolve=1 flags=0x180404
+RAOP Browse=0 Resolve=1 sf=0x180404
+Companion Resolve=1 port=49153
+HAP Resolve=1 port=63452
+RTSP :7000 ok=0
+iface/status:
+7:	status: inactive
+14:	status: inactive
+16:Name             Hostname                        Identifier                             State                Model                           
+17:<DEVICE_NAME>   <DEVICE_NAME>-2.coredevice.local   <UUID_REDACTED>   connected (no DDI)   HomePod mini (AudioAccessory5,1)
+
+## 03_ncm_down_hold
+# Service probe: 03_ncm_down_hold @ 2026-07-15T19:56:37Z
+USB pid=0x12B0 sink=500
+NCM ifaces=2 ioreg=1
+CoreDevice=connected
+AirPlay Browse=0 Resolve=1 flags=0x180404
+RAOP Browse=0 Resolve=1 sf=0x180404
+Companion Resolve=1 port=49153
+HAP Resolve=1 port=63452
+RTSP :7000 ok=0
+iface/status:
+7:	status: inactive
+14:	status: inactive
+16:Name             Hostname                        Identifier                             State                Model                           
+17:<DEVICE_NAME>   <DEVICE_NAME>-2.coredevice.local   <UUID_REDACTED>   connected (no DDI)   HomePod mini (AudioAccessory5,1)
+
+## 04_ncm_up
+# Service probe: 04_ncm_up @ 2026-07-15T19:57:15Z
+USB pid=0x12B0 sink=500
+NCM ifaces=2 ioreg=1
+CoreDevice=connected
+AirPlay Browse=0 Resolve=1 flags=0x180404
+RAOP Browse=0 Resolve=1 sf=0x180404
+Companion Resolve=1 port=49153
+HAP Resolve=1 port=63452
+RTSP :7000 ok=0
+iface/status:
+8:	status: active
+17:	status: active
+19:Name             Hostname                        Identifier                             State                Model                           
+20:<DEVICE_NAME>   <DEVICE_NAME>-2.coredevice.local   <UUID_REDACTED>   connected (no DDI)   HomePod mini (AudioAccessory5,1)

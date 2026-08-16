@@ -1,0 +1,27 @@
+   • Searching for strings: stopServer
+0x1fc906010: "stopServerWithError:"	image=libobjc.A.dylib
+0x1fce840e0: "stopServer"	image=libobjc.A.dylib
+0x1fe0868c1: "_stopServer"	image=libobjc.A.dylib
+0x19dc7d127: "stopServerWithError:"	image=AccessibilityUtilities
+0x19f878742: "stopServer"	image=AirPlaySender
+0x1a1480794: "%25s:%-5d ServerSideAudioSwitchboard::stopServerIOThread IO not stopped for client %s"	image=IsolatedCoreAudioClient
+0x1c8a24a04: "_stopServer"	image=HomeKitDaemonLegacy
+0x0: "+[CAWindowServer stopServer]"	offset=0x96081bb	mapping=sub_cache (.symbols)
+0x0: "_objc_msgSend$stopServer"	offset=0x984bf62	mapping=sub_cache (.symbols)
+0x0: "-[CPDistributedMessagingCenter stopServer]"	offset=0x9bc108c	mapping=sub_cache (.symbols)
+0x0: "-[_MPCMusicPlayerControllerServer stopServer]"	offset=0xacc7107	mapping=sub_cache (.symbols)
+0x0: "-[AXIPCServer stopServerWithError:]"	offset=0xe5ec74e	mapping=sub_cache (.symbols)
+0x0: "_objc_msgSend$stopServerWithError:"	offset=0xe62fd57	mapping=sub_cache (.symbols)
+0x0: "__ZN26ServerSideAudioSwitchboard18stopServerIOThreadEj"	offset=0xefd48f5	mapping=sub_cache (.symbols)
+0x0: "-[HMDHTTPMessageTransport _stopServer]"	offset=0x179000e4	mapping=sub_cache (.symbols)
+0x0: "_objc_msgSend$_stopServer"	offset=0x17951b01	mapping=sub_cache (.symbols)
+0x0: "-[MGRemoteQueryServerManager _stopServer]"	offset=0x18627a0b	mapping=sub_cache (.symbols)
+0x1bb334fdc: "stopServer"	image=AirPlayReceiverKit
+0x18b8c9f7b: "stopServer"	image=QuartzCore
+0x18c052fcc: "stopServer"	image=AssistantServices
+0x18d19f422: "stopServer"	image=AppSupport
+0x18444cb30: "stopServer"	image=CoreUtils
+0x1ce3e1680: "_stopServer"	image=MediaGroupsDaemon
+0x190ea1156: "MPMusicPlayerControllerServer: stopServer"	image=MediaPlaybackCore
+0x190f06b0f: "stopServer"	image=MediaPlaybackCore
+0x1aa5d1740: "stopServer"	image=AirPlayReceiver

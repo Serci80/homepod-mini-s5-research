@@ -1,0 +1,20 @@
+Device '%@' is no longer valid; cannot connect.
+Device '%@' is no longer valid; cannot copy escrow bag.
+Device '%@' is no longer valid; cannot copy value.
+Device '%@' is no longer valid; cannot pair.
+Device '%@' is no longer valid; cannot start remote service '%@'.
+Device '%@' is no longer valid; cannot start session.
+Device '%@' is no longer valid; cannot stop session.
+InvalidSessionID
+Network RemotePairing-based device went to sleep, so it is no longer valid.
+RSD-backed device has no RSD device, so it is no longer valid.
+RSD-backed device is not connected over RSD, so it is no longer valid.
+RemotePairing-based USB device is not physically attached, so it is no longer valid.
+RemotePairing-based device is unavailable, so it is no longer valid.
+RemotePairing-based network device is not available wirelessly, so it is no longer valid.
+SessionInactive
+The identity used to sign the executable is no longer valid.
+kAMDInvalidSessionIDError
+kAMDMissingSessionIDError
+kAMDSessionActiveError
+kAMDSessionInactiveError

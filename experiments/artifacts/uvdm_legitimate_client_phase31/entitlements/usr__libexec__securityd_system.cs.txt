@@ -1,0 +1,21 @@
+Executable=/usr/libexec/securityd_system
+Identifier=com.apple.securityd_system
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=4179 flags=0x2000(library-validation) hashes=120+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=12792cd8dae19c51c62f1719c294c8db7b33be06
+CandidateCDHashFull sha256=12792cd8dae19c51c62f1719c294c8db7b33be06d2067bfac88ab135e4c0e865
+Hash choices=sha256
+CMSDigest=12792cd8dae19c51c62f1719c294c8db7b33be06d2067bfac88ab135e4c0e865
+CMSDigestType=2
+CDHash=12792cd8dae19c51c62f1719c294c8db7b33be06
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 6:01:58 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=76

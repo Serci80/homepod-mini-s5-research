@@ -1,0 +1,58 @@
+# MAC2 Recheck Summary (post Mac-USB reconnect)
+UTC window: ~2026-07-15T18:54–18:59Z
+Device: <DEVICE_NAME> UDID <YOUR_UDID> (AudioAccessory5,1)
+
+## Host / USB / CoreDevice
+- USB Product Name=HomePod, idProduct=4784 (0x12B0), UsbPowerSinkAllocation=500
+- CoreDevice: <DEVICE_NAME> connected (no DDI) — HomePod mini (AudioAccessory5,1)
+- ideviceinfo: NOT available on host (libimobiledevice binary missing; install skipped)
+
+## mDNS (NO sandbox / full host) — CRITICAL
+Earlier MAC2 run (sandbox/agent): DNSServiceBrowse/Resolve **failed -65563** → timeline all zeros (INVALID for matrix).
+MAC2 recheck (this run, full access): mDNS **works**.
+
+| Service | Browse WZ2 | Resolve | Key fields |
+|---|---|---|---|
+| AirPlay `_airplay._tcp` | **NO** (WZ / Samuel present; WZ2 absent) | **YES** <DEVICE_NAME>-2.local.:7000 | flags=**0x180404** srcvers=950.7.1 osvers=26.5 |
+| RAOP `E66BF76214D9@<DEVICE_NAME>` | **NO** (other @<DEVICE_NAME> present) | **YES** :7000 | sf=**0x180404** vs=950.7.1 |
+| companion-link | **YES** <DEVICE_NAME> | **YES** :49153 | rpMd=AudioAccessory5,1 |
+| HAP `HomePodSensor 138543` | **YES** | **YES** :65266 | sf=0 |
+
+Evidence: evidence/runs/20260715_202450_G5b_matrix_timing/mac2_recheck/mdns_bundle.txt
+
+## TCP / RTSP (recheck)
+Targets: <PRIVATE_IP> and <PRIVATE_IP> (<DEVICE_NAME>-2.local AF_INET)
+- :7000 **Connection refused** (both IPs) — RTSP OPTIONS fails Errno 61
+- :7001 Connection refused
+- :49152 OPEN (nc succeeded)
+- :49153 OPEN (nc succeeded)
+- :65266 OPEN (nc succeeded; HAP port from resolve)
+
+Evidence: evidence/runs/20260715_202450_G5b_matrix_timing/audio_mac2/tcp_scan_recheck.txt
+
+## MAC2B timing sampler (~90s, interval 20 → n=3)
+outdir: evidence/runs/20260715_202450_G5b_matrix_timing/mac2b
+usb=0x12B0 sink=500 cd=connected every sample
+
+| i | AP_B | AP_R | flags | RAOP_B | RAOP_R | HAP | companion |
+|---|---|---|---|---|---|---|---|
+| 1–3 | 0/3 | 3/3 | 0x180404 | 0/3 | 3/3 | 3/3 | 3/3 |
+
+## Comparison: MAC1 vs POWER vs MAC2/MAC2B
+
+| Metric | MAC1 (USB) n=5 | POWER (no USB) n=7 | MAC2 early (invalid) n=4 | MAC2B recheck n=3 |
+|---|---|---|---|---|
+| USB PID / sink | 0x12B0 / 500 | none / na | 0x12B0 / 500 | 0x12B0 / 500 |
+| CoreDevice | connected | available | unknown (mDNS/cd broken) | connected |
+| AirPlay Browse WZ2 | **0/5** | **7/7** | 0/4 (-65563) | **0/3** |
+| AirPlay Resolve | **5/5** | **7/7** | 0/4 (-65563) | **3/3** |
+| flags | 0x180404 | 0x180404 | empty | 0x180404 |
+| RAOP Browse WZ2 | **0/5** | **7/7** | 0/4 | **0/3** |
+| RAOP Resolve | **5/5** | **7/7** | 0/4 | **3/3** |
+| RTSP :7000 | **refused** | **200 OK AirTunes/950.7.1** | refused (prior tcp_scan) | **refused** |
+
+## Schlussfolgerung
+- BEWIESEN: Früheres MAC2 **-65563** war **Host/Sandbox-mDNS-Fehler**, kein Gerätezustand. Nach Reconnect + full host access: mDNS wieder nutzbar.
+- BEWIESEN: MAC2B == MAC1 Muster: unter Mac-USB Browse WZ2=0, Resolve+flags=0x180404, RTSP :7000 refused; companion/HAP weiterhin sichtbar und TCP offen.
+- BEWIESEN: POWER-only bleibt der einzige Zustand mit Browse=1 und RTSP 200 OK.
+- UNGÜLTIG für Matrix: MAC2 timeline (18:45–18:49) — nicht mit MAC1/POWER vergleichen.

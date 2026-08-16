@@ -1,0 +1,404 @@
++-o HomePod@01100000  <class IOUSBHostDevice, id 0x10000158c, registered, matched, active, busy 0 (269 ms), retain 54>
+  | {
+  |   "kUSBSerialNumberString" = "<YOUR_SERIAL>"
+  |   "bDeviceClass" = 0
+  |   "UsbAppleDeviceECID" = <YOUR_ECID>
+  |   "bDeviceSubClass" = 0
+  |   "iSerialNumber" = 3
+  |   "IOServiceDEXTEntitlements" = (("com.apple.developer.driverkit.transport.usb"))
+  |   "iProduct" = 2
+  |   "USB Serial Number" = "<YOUR_SERIAL>"
+  |   "USB Vendor Name" = "Apple Inc."
+  |   "USBSpeed" = 3
+  |   "IOPowerManagement" = {"PowerOverrideOn"=Yes,"DevicePowerState"=2,"CurrentPowerState"=2,"CapabilityFlags"=32768,"MaxPowerState"=2,"DriverPowerState"=0}
+  |   "bNumConfigurations" = 1
+  |   "kUSBProductString" = "HomePod"
+  |   "kUSBVendorString" = "Apple Inc."
+  |   "USB Product Name" = "HomePod"
+  |   "iManufacturer" = 1
+  |   "idVendor" = 1452
+  |   "Device Speed" = 2
+  |   "kUSBCurrentConfiguration" = 1
+  |   "idProduct" = 4784
+  |   "bcdDevice" = 1281
+  |   "UsbDeviceSignature" = <ac05b0120105303030303830303630303138433332383031413334303245000000fffe02020d000a0001>
+  |   "sessionID" = 409741856320
+  |   "USB Address" = 1
+  |   "SupportsIPhoneOS" = Yes
+  |   "IOCFPlugInTypes" = {"<UUID_REDACTED>"="IOUSBHostFamily.kext/Contents/PlugIns/IOUSBLib.bundle"}
+  |   "USBPortType" = 5
+  |   "UsbPowerSinkAllocation" = 500
+  |   "bDeviceProtocol" = 0
+  |   "locationID" = 17825792
+  |   "kUSBAddress" = 1
+  |   "bcdUSB" = 528
+  |   "bMaxPacketSize0" = 64
+  | }
+  | 
+  +-o AppleUSBHostiOSDevice  <class AppleUSBHostiOSDevice, id 0x10000158e, !registered, !matched, active, busy 0, retain 6>
+  |   {
+  |     "IOClass" = "AppleUSBHostiOSDevice"
+  |     "CFBundleIdentifier" = "com.apple.driver.usb.AppleUSBHostiOSDevice"
+  |     "IOProviderClass" = "IOUSBHostDevice"
+  |     "idProductArray" = (4752,4768,4784)
+  |     "idProductMask" = 65520
+  |     "IOProbeScore" = 99000
+  |     "IOMatchedAtBoot" = Yes
+  |     "IOMatchCategory" = "IODefaultMatchCategory"
+  |     "IOPersonalityPublisher" = "com.apple.driver.usb.AppleUSBHostiOSDevice"
+  |     "idVendor" = 1452
+  |     "CFBundleIdentifierKernel" = "com.apple.driver.usb.AppleUSBHostiOSDevice"
+  |     "IOPrimaryDriverTerminateOptions" = Yes
+  |   }
+  |   
+  +-o Apple USB Multiplexor@0  <class IOUSBHostInterface, id 0x100001595, registered, matched, active, busy 0 (10 ms), retain 12>
+  | | {
+  | |   "USBSpeed" = 3
+  | |   "iInterface" = 6
+  | |   "bInterfaceProtocol" = 2
+  | |   "bAlternateSetting" = 0
+  | |   "idProduct" = 4784
+  | |   "bcdDevice" = 1281
+  | |   "USB Product Name" = "HomePod"
+  | |   "locationID" = 17825792
+  | |   "bInterfaceClass" = 255
+  | |   "bInterfaceSubClass" = 254
+  | |   "IOCFPlugInTypes" = {"<UUID_REDACTED>"="IOUSBHostFamily.kext/Contents/PlugIns/IOUSBLib.bundle"}
+  | |   "UsbExclusiveOwner" = "pid 141, usbmuxd"
+  | |   "USBPortType" = 5
+  | |   "kUSBString" = "Apple USB Multiplexor"
+  | |   "bInterfaceNumber" = 0
+  | |   "bConfigurationValue" = 1
+  | |   "USB Vendor Name" = "Apple Inc."
+  | |   "idVendor" = 1452
+  | |   "IOServiceDEXTEntitlements" = (("com.apple.developer.driverkit.transport.usb"))
+  | |   "bNumEndpoints" = 2
+  | |   "USB Serial Number" = "<YOUR_SERIAL>"
+  | |   "IOGeneralInterest" = "IOCommand is not serializable"
+  | | }
+  | | 
+  | +-o usbmuxd  <class AppleUSBHostInterfaceUserClient, id 0x1000015a2, !registered, !matched, active, busy 0, retain 7>
+  |     {
+  |       "UsbUserClientBufferStatistics" = {"IOMemoryDescriptor"=998,"IOBufferMemoryDescriptor"=0,"IOSubMemoryDescriptor"=0}
+  |       "IOUserClientCreator" = "pid 141, usbmuxd"
+  |       "UsbUserClientBufferAllocations" = {"Bytes"=0,"Descriptors"=0}
+  |       "IOUserClientDefaultLocking" = Yes
+  |     }
+  |     
+  +-o NCM Control@1  <class IOUSBHostInterface, id 0x100001596, registered, matched, active, busy 0 (68 ms), retain 11>
+  | | {
+  | |   "USBSpeed" = 3
+  | |   "iInterface" = 10
+  | |   "bInterfaceProtocol" = 0
+  | |   "bAlternateSetting" = 0
+  | |   "idProduct" = 4784
+  | |   "bcdDevice" = 1281
+  | |   "USB Product Name" = "HomePod"
+  | |   "locationID" = 17825792
+  | |   "bInterfaceClass" = 2
+  | |   "bInterfaceSubClass" = 13
+  | |   "IOCFPlugInTypes" = {"<UUID_REDACTED>"="IOUSBHostFamily.kext/Contents/PlugIns/IOUSBLib.bundle"}
+  | |   "UsbExclusiveOwner" = "AppleUSBNCMControl"
+  | |   "USBPortType" = 5
+  | |   "kUSBString" = "NCM Control"
+  | |   "bInterfaceNumber" = 1
+  | |   "bConfigurationValue" = 1
+  | |   "USB Vendor Name" = "Apple Inc."
+  | |   "idVendor" = 1452
+  | |   "IOServiceDEXTEntitlements" = (("com.apple.developer.driverkit.transport.usb"))
+  | |   "bNumEndpoints" = 1
+  | |   "USB Serial Number" = "<YOUR_SERIAL>"
+  | | }
+  | | 
+  | +-o AppleUSBNCMControl  <class AppleUSBNCMControl, id 0x10000159d, registered, matched, active, busy 0 (2 ms), retain 8>
+  |     {
+  |       "IOProbeScore" = 59000
+  |       "CFBundleIdentifier" = "com.apple.driver.usb.cdc.ncm"
+  |       "IOProviderClass" = "IOUSBHostInterface"
+  |       "IOClass" = "AppleUSBNCMControl"
+  |       "IOPersonalityPublisher" = "com.apple.driver.usb.cdc.ncm"
+  |       "bInterfaceClass" = 2
+  |       "CFBundleIdentifierKernel" = "com.apple.driver.usb.cdc.ncm"
+  |       "IOMatchedAtBoot" = Yes
+  |       "bInterfaceSubClass" = 13
+  |       "IOMatchCategory" = "IODefaultMatchCategory"
+  |       "bInterfaceProtocol" = "*"
+  |     }
+  |     
+  +-o NCM Data@2  <class IOUSBHostInterface, id 0x100001597, registered, matched, active, busy 0 (222 ms), retain 12>
+  | | {
+  | |   "USBSpeed" = 3
+  | |   "iInterface" = 12
+  | |   "bInterfaceProtocol" = 1
+  | |   "bAlternateSetting" = 1
+  | |   "idProduct" = 4784
+  | |   "bcdDevice" = 1281
+  | |   "USB Product Name" = "HomePod"
+  | |   "locationID" = 17825792
+  | |   "Product Name" = "HomePod"
+  | |   "bInterfaceClass" = 10
+  | |   "bInterfaceSubClass" = 0
+  | |   "IOCFPlugInTypes" = {"<UUID_REDACTED>"="IOUSBHostFamily.kext/Contents/PlugIns/IOUSBLib.bundle"}
+  | |   "UsbExclusiveOwner" = "AppleUSBNCMData"
+  | |   "USBPortType" = 5
+  | |   "kUSBString" = "NCM Data"
+  | |   "bInterfaceNumber" = 2
+  | |   "bConfigurationValue" = 1
+  | |   "USB Vendor Name" = "Apple Inc."
+  | |   "idVendor" = 1452
+  | |   "IOServiceDEXTEntitlements" = (("com.apple.developer.driverkit.transport.usb"))
+  | |   "bNumEndpoints" = 2
+  | |   "USB Serial Number" = "<YOUR_SERIAL>"
+  | | }
+  | | 
+  | +-o AppleUSBNCMData  <class AppleUSBNCMData, id 0x10000159b, registered, matched, active, busy 0 (6 ms), retain 12>
+  |   | {
+  |   |   "DatagramOutputCountCalculatedMax" = 512
+  |   |   "IOMatchedAtBoot" = Yes
+  |   |   "AppleNCMEnvironment" = 0
+  |   |   "InputRecordCount" = 4
+  |   |   "IOMaxPacketSize" = 16018
+  |   |   "IOPacketFilters" = {"IONetworkFilterGroup"=307,"IOEthernetWakeOnLANFilterGroup"=0}
+  |   |   "AppleNCMVersion" = 6480
+  |   |   "DatagramSizePreferred" = 0
+  |   |   "IORevision" = ""
+  |   |   "IOMinPacketSize" = 64
+  |   |   "NTBFormatsSupported" = 3
+  |   |   "OutputSizeMax" = 32764
+  |   |   "IOModel" = "USB"
+  |   |   "OutputSize" = 32764
+  |   |   "IOPersonalityPublisher" = "com.apple.driver.usb.cdc.ncm"
+  |   |   "NTBFormat" = 0
+  |   |   "IOMediumDictionary" = {"00000020"={"Index"=0,"Type"=32,"Flags"=0,"Speed"=0},"00100023"={"Index"=0,"Type"=1048611,"Flags"=0,"Speed"=10000000},"00100036"={"Index"=0,"Type"=1048630,"Flags"=0,"Speed"=2500000000},"00100026"={"Index"=0,"Type"=1048614,"Flags"=0,"Speed"=100000000},"00000022"={"Index"=0,"Type"=34,"Flags"=0,"Speed"=0},"00100030"={"Index"=0,"Type"=1048624,"Flags"=0,"Speed"=1000000000},"00100037"={"Index"=0,"Type"=1048631,"Flags"=0,"Speed"=5000000000}}
+  |   |   "idVendor" = 1452
+  |   |   "InputSize" = 32764
+  |   |   "bInterfaceProtocol" = 1
+  |   |   "idProduct" = 4784
+  |   |   "AVBControllerState" = 1
+  |   |   "IOLinkSpeed" = 100000000
+  |   |   "InputSizeMax" = 32764
+  |   |   "CFBundleIdentifier" = "com.apple.driver.usb.cdc.ncm"
+  |   |   "DatagramSizeMax" = 16014
+  |   |   "HiddenConfiguration" = Yes
+  |   |   "IOProviderClass" = "IOUSBHostInterface"
+  |   |   "IOSelectedMedium" = "00000020"
+  |   |   "DatagramOutputCountMax" = 512
+  |   |   "IOVendor" = "USB NCM"
+  |   |   "IOFeatures" = 4
+  |   |   "IOClass" = "AppleUSBNCMData"
+  |   |   "CFBundleIdentifierKernel" = "com.apple.driver.usb.cdc.ncm"
+  |   |   "IOLinkStatus" = 3
+  |   |   "IOActiveMedium" = "00100026"
+  |   |   "NetworkInterfaceFlags" = 0
+  |   |   "IOMACAddress" = <528a3a9ce65b>
+  |   |   "bInterfaceSubClass" = 0
+  |   |   "IOMatchCategory" = "IODefaultMatchCategory"
+  |   |   "IOProbeScore" = 60000
+  |   |   "OutputRecordCount" = 4
+  |   |   "bInterfaceClass" = 10
+  |   |   "DatagramOutputCount" = 512
+  |   | }
+  |   | 
+  |   +-o en13  <class IOEthernetInterface, id 0x1000015a6, registered, matched, active, busy 0 (6 ms), retain 12>
+  |     | {
+  |     |   "IOLocation" = ""
+  |     |   "IORequiredPacketFilters" = {"IONetworkFilterGroup"=19,"IOEthernetWakeOnLANFilterGroup"=0}
+  |     |   "IOLinkActiveCount" = 1
+  |     |   "BSD Name" = "en13"
+  |     |   "IOMaxTransferUnit" = 1500
+  |     |   "IOInterfaceType" = 6
+  |     |   "IOInterfaceFlags" = 34915
+  |     |   "IOMediaAddressLength" = 6
+  |     |   "IOInterfaceState" = 3
+  |     |   "IOGeneralInterest" = "IOCommand is not serializable"
+  |     |   "IOMediaHeaderLength" = 14
+  |     |   "IOActivePacketFilters" = {"IONetworkFilterGroup"=19,"IOEthernetWakeOnLANFilterGroup"=0}
+  |     |   "IOInterfaceExtraFlags" = 1073744065
+  |     |   "IOPrimaryInterface" = No
+  |     |   "IOControllerEnabled" = Yes
+  |     |   "IOInterfaceUnit" = 13
+  |     |   "IOInterfaceNamePrefix" = "en"
+  |     |   "IOBuiltin" = No
+  |     |   "IONetworkData" = {"IONetworkStatsKey"={"Size"=20,"Data"=<b101000000000000980000000000000000000000>,"Access Types"=9},"IOEthernetStatsKey"={"Size"=216,"Data"=<000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000>,"Access Types"=9}}
+  |     | }
+  |     | 
+  |     +-o IONetworkStack  <class IONetworkStack, id 0x10000075b, registered, matched, active, busy 0 (0 ms), retain 25>
+  |       | {
+  |       |   "IOProbeScore" = 0
+  |       |   "CFBundleIdentifier" = "com.apple.iokit.IONetworkingFamily"
+  |       |   "IOMatchCategory" = "IONetworkStack"
+  |       |   "IOClass" = "IONetworkStack"
+  |       |   "IOPersonalityPublisher" = "com.apple.iokit.IONetworkingFamily"
+  |       |   "IOProviderClass" = "IOResources"
+  |       |   "CFBundleIdentifierKernel" = "com.apple.iokit.IONetworkingFamily"
+  |       |   "IOMatchedAtBoot" = Yes
+  |       |   "IOUserClientClass" = "IONetworkStackUserClient"
+  |       |   "IOResourceMatch" = "IOBSD"
+  |       | }
+  |       | 
+  |       +-o IONetworkStackUserClient  <class IONetworkStackUserClient, id 0x100000abb, !registered, !matched, active, busy 0, retain 6>
+  |           {
+  |             "IOUserClientCreator" = "pid 108, configd"
+  |             "IOUserClientDefaultLocking" = Yes
+  |           }
+  |           
+  +-o NCM Control@3  <class IOUSBHostInterface, id 0x100001598, registered, matched, active, busy 0 (28 ms), retain 10>
+  | | {
+  | |   "USBSpeed" = 3
+  | |   "iInterface" = 8
+  | |   "bInterfaceProtocol" = 0
+  | |   "bAlternateSetting" = 0
+  | |   "idProduct" = 4784
+  | |   "bcdDevice" = 1281
+  | |   "USB Product Name" = "HomePod"
+  | |   "locationID" = 17825792
+  | |   "bInterfaceClass" = 2
+  | |   "bInterfaceSubClass" = 13
+  | |   "IOCFPlugInTypes" = {"<UUID_REDACTED>"="IOUSBHostFamily.kext/Contents/PlugIns/IOUSBLib.bundle"}
+  | |   "UsbExclusiveOwner" = "AppleUSBNCMControl"
+  | |   "USBPortType" = 5
+  | |   "kUSBString" = "NCM Control"
+  | |   "bInterfaceNumber" = 3
+  | |   "bConfigurationValue" = 1
+  | |   "USB Vendor Name" = "Apple Inc."
+  | |   "idVendor" = 1452
+  | |   "IOServiceDEXTEntitlements" = (("com.apple.developer.driverkit.transport.usb"))
+  | |   "bNumEndpoints" = 0
+  | |   "USB Serial Number" = "<YOUR_SERIAL>"
+  | | }
+  | | 
+  | +-o AppleUSBNCMControl  <class AppleUSBNCMControl, id 0x10000159a, registered, matched, active, busy 0 (7 ms), retain 7>
+  |     {
+  |       "IOProbeScore" = 59000
+  |       "CFBundleIdentifier" = "com.apple.driver.usb.cdc.ncm"
+  |       "IOProviderClass" = "IOUSBHostInterface"
+  |       "IOClass" = "AppleUSBNCMControl"
+  |       "IOPersonalityPublisher" = "com.apple.driver.usb.cdc.ncm"
+  |       "bInterfaceClass" = 2
+  |       "CFBundleIdentifierKernel" = "com.apple.driver.usb.cdc.ncm"
+  |       "IOMatchedAtBoot" = Yes
+  |       "bInterfaceSubClass" = 13
+  |       "IOMatchCategory" = "IODefaultMatchCategory"
+  |       "bInterfaceProtocol" = "*"
+  |     }
+  |     
+  +-o NCM Data@4  <class IOUSBHostInterface, id 0x100001599, registered, matched, active, busy 0 (254 ms), retain 12>
+    | {
+    |   "USBSpeed" = 3
+    |   "iInterface" = 11
+    |   "bInterfaceProtocol" = 1
+    |   "bAlternateSetting" = 1
+    |   "idProduct" = 4784
+    |   "bcdDevice" = 1281
+    |   "USB Product Name" = "HomePod"
+    |   "locationID" = 17825792
+    |   "Product Name" = "HomePod"
+    |   "bInterfaceClass" = 10
+    |   "bInterfaceSubClass" = 0
+    |   "IOCFPlugInTypes" = {"<UUID_REDACTED>"="IOUSBHostFamily.kext/Contents/PlugIns/IOUSBLib.bundle"}
+    |   "UsbExclusiveOwner" = "AppleUSBNCMData"
+    |   "USBPortType" = 5
+    |   "kUSBString" = "NCM Data"
+    |   "bInterfaceNumber" = 4
+    |   "bConfigurationValue" = 1
+    |   "USB Vendor Name" = "Apple Inc."
+    |   "idVendor" = 1452
+    |   "IOServiceDEXTEntitlements" = (("com.apple.developer.driverkit.transport.usb"))
+    |   "bNumEndpoints" = 2
+    |   "USB Serial Number" = "<YOUR_SERIAL>"
+    | }
+    | 
+    +-o AppleUSBNCMData  <class AppleUSBNCMData, id 0x10000159c, registered, matched, active, busy 0 (35 ms), retain 11>
+      | {
+      |   "DatagramOutputCountCalculatedMax" = 512
+      |   "waitBsdSuccess" = 17072895
+      |   "IOMatchedAtBoot" = Yes
+      |   "AppleNCMEnvironment" = 0
+      |   "InputRecordCount" = 4
+      |   "IOMaxPacketSize" = 16018
+      |   "IOPacketFilters" = {"IONetworkFilterGroup"=307,"IOEthernetWakeOnLANFilterGroup"=0}
+      |   "AppleNCMVersion" = 6480
+      |   "DatagramSizePreferred" = 0
+      |   "IORevision" = ""
+      |   "IOMinPacketSize" = 64
+      |   "NTBFormatsSupported" = 3
+      |   "OutputSizeMax" = 32764
+      |   "IOModel" = "USB"
+      |   "OutputSize" = 32764
+      |   "HiddenInterface" = Yes
+      |   "IOPersonalityPublisher" = "com.apple.driver.usb.cdc.ncm"
+      |   "NTBFormat" = 0
+      |   "IOMediumDictionary" = {"00000020"={"Index"=0,"Type"=32,"Flags"=0,"Speed"=0},"00100023"={"Index"=0,"Type"=1048611,"Flags"=0,"Speed"=10000000},"00100036"={"Index"=0,"Type"=1048630,"Flags"=0,"Speed"=2500000000},"00100026"={"Index"=0,"Type"=1048614,"Flags"=0,"Speed"=100000000},"00000022"={"Index"=0,"Type"=34,"Flags"=0,"Speed"=0},"00100030"={"Index"=0,"Type"=1048624,"Flags"=0,"Speed"=1000000000},"00100037"={"Index"=0,"Type"=1048631,"Flags"=0,"Speed"=5000000000}}
+      |   "idVendor" = 1452
+      |   "InputSize" = 32764
+      |   "bInterfaceProtocol" = 1
+      |   "idProduct" = 4784
+      |   "AVBControllerState" = 1
+      |   "IOLinkSpeed" = 0
+      |   "InputSizeMax" = 32764
+      |   "CFBundleIdentifier" = "com.apple.driver.usb.cdc.ncm"
+      |   "DatagramSizeMax" = 16014
+      |   "IOVendor" = "USB NCM"
+      |   "IOProviderClass" = "IOUSBHostInterface"
+      |   "IOSelectedMedium" = "00000020"
+      |   "DatagramOutputCountMax" = 512
+      |   "IOFeatures" = 4
+      |   "IOMACAddress" = <528a3a9ce63b>
+      |   "IOClass" = "AppleUSBNCMData"
+      |   "CFBundleIdentifierKernel" = "com.apple.driver.usb.cdc.ncm"
+      |   "IOLinkStatus" = 3
+      |   "IOActiveMedium" = "00000020"
+      |   "NetworkInterfaceFlags" = 536870912
+      |   "waitBsdStart" = 17072809
+      |   "bInterfaceSubClass" = 0
+      |   "IOMatchCategory" = "IODefaultMatchCategory"
+      |   "IOProbeScore" = 60000
+      |   "OutputRecordCount" = 4
+      |   "bInterfaceClass" = 10
+      |   "DatagramOutputCount" = 512
+      | }
+      | 
+      +-o en12  <class IOEthernetInterface, id 0x1000015a7, registered, matched, active, busy 0 (38 ms), retain 12>
+        | {
+        |   "IOLocation" = ""
+        |   "IORequiredPacketFilters" = {"IONetworkFilterGroup"=19,"IOEthernetWakeOnLANFilterGroup"=0}
+        |   "IOLinkActiveCount" = 1
+        |   "BSD Name" = "en12"
+        |   "IOMaxTransferUnit" = 1500
+        |   "IOInterfaceType" = 6
+        |   "IOInterfaceFlags" = 34915
+        |   "IOMediaAddressLength" = 6
+        |   "IOInterfaceState" = 3
+        |   "IOGeneralInterest" = "IOCommand is not serializable"
+        |   "IOMediaHeaderLength" = 14
+        |   "IOActivePacketFilters" = {"IONetworkFilterGroup"=19,"IOEthernetWakeOnLANFilterGroup"=0}
+        |   "IOInterfaceExtraFlags" = 1610612864
+        |   "IOPrimaryInterface" = No
+        |   "IOControllerEnabled" = Yes
+        |   "IOInterfaceUnit" = 12
+        |   "IOInterfaceNamePrefix" = "en"
+        |   "IOBuiltin" = No
+        |   "IONetworkData" = {"IONetworkStatsKey"={"Size"=20,"Data"=<250f0000000000007f0e00000000000000000000>,"Access Types"=9},"IOEthernetStatsKey"={"Size"=216,"Data"=<000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000>,"Access Types"=9}}
+        | }
+        | 
+        +-o IONetworkStack  <class IONetworkStack, id 0x10000075b, registered, matched, active, busy 0 (0 ms), retain 25>
+          | {
+          |   "IOProbeScore" = 0
+          |   "CFBundleIdentifier" = "com.apple.iokit.IONetworkingFamily"
+          |   "IOMatchCategory" = "IONetworkStack"
+          |   "IOClass" = "IONetworkStack"
+          |   "IOPersonalityPublisher" = "com.apple.iokit.IONetworkingFamily"
+          |   "IOProviderClass" = "IOResources"
+          |   "CFBundleIdentifierKernel" = "com.apple.iokit.IONetworkingFamily"
+          |   "IOMatchedAtBoot" = Yes
+          |   "IOUserClientClass" = "IONetworkStackUserClient"
+          |   "IOResourceMatch" = "IOBSD"
+          | }
+          | 
+          +-o IONetworkStackUserClient  <class IONetworkStackUserClient, id 0x100000abb, !registered, !matched, active, busy 0, retain 5>
+              {
+                "IOUserClientCreator" = "pid 108, configd"
+                "IOUserClientDefaultLocking" = Yes
+              }
+              
+

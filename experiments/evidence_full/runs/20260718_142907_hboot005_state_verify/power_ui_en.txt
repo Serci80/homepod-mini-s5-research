@@ -1,0 +1,10 @@
+Your iPod has been updated. Please unplug your iPod and connect it to the external power supply to complete the update process._
+rRemoving files and emptying the Trash will free up additional space, or you can contact your system administrator._
+DRemoving files and emptying the Trash will free up additional space.UApplyo
+AThis HomePod is connected, but requires additional power to play.UMusico
+Your iPod has been restored to factory settings. Please unplug your iPod and connect it to the external power supply to complete the restore process._
+pRemoving files and emptying the Bin will free up additional space, or you can contact your system administrator._
+BRemoving files and emptying the Bin will free up additional space._
+@This HomePod is connected but requires additional power to play.o
+Your iPod has been updated. Please unplug your iPod and connect it to the external power supply to complete the updating process._
+Your iPod has been restored to its factory settings. Please unplug your iPod and connect it to the external power supply to complete the restore process.o

@@ -1,0 +1,21 @@
+Executable=/usr/libexec/taskgated
+Identifier=com.apple.taskgated
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=1100 flags=0x0(none) hashes=24+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=2d63829053d57a1ba31eac1af9870d7e83d29606
+CandidateCDHashFull sha256=2d63829053d57a1ba31eac1af9870d7e83d296063ee4d497a46e50306b4cd170
+Hash choices=sha256
+CMSDigest=2d63829053d57a1ba31eac1af9870d7e83d296063ee4d497a46e50306b4cd170
+CMSDigestType=2
+CDHash=2d63829053d57a1ba31eac1af9870d7e83d29606
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 4:21:16 AM
+Info.plist entries=5
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=68

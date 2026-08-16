@@ -1,0 +1,21 @@
+Executable=/System/Library/PrivateFrameworks/MediaMLServices.framework/Versions/A/XPCServices/mediamlxpc.xpc/Contents/MacOS/mediamlxpc
+Identifier=com.apple.mediamlxpc
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=1773 flags=0x0(none) hashes=45+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=af8084a8c923c5e707057ba308b7dae5ee27b429
+CandidateCDHashFull sha256=af8084a8c923c5e707057ba308b7dae5ee27b42962dd6b55bfce9ce1b05d7220
+Hash choices=sha256
+CMSDigest=af8084a8c923c5e707057ba308b7dae5ee27b42962dd6b55bfce9ce1b05d7220
+CMSDigestType=2
+CDHash=af8084a8c923c5e707057ba308b7dae5ee27b429
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 7:09:27 AM
+Info.plist entries=22
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=68

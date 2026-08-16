@@ -1,0 +1,21 @@
+Executable=/Applications/OneDrive.app/Contents/PlugIns/OneDrive File Provider.appex/Contents/MacOS/OneDrive File Provider
+Identifier=com.microsoft.OneDrive.FileProvider
+Format=bundle with Mach-O universal (x86_64 arm64)
+CodeDirectory v=20500 size=14127 flags=0x10000(runtime) hashes=430+7 location=embedded
+Hash type=sha256 size=32
+CandidateCDHash sha256=73ff9382cab0fab0f1f0d1561c2e5429f84d8b5c
+CandidateCDHashFull sha256=73ff9382cab0fab0f1f0d1561c2e5429f84d8b5c85768fb0c8d0453d41b20232
+Hash choices=sha256
+CMSDigest=73ff9382cab0fab0f1f0d1561c2e5429f84d8b5c85768fb0c8d0453d41b20232
+CMSDigestType=2
+CDHash=73ff9382cab0fab0f1f0d1561c2e5429f84d8b5c
+Signature size=9011
+Authority=Developer ID Application: Microsoft Corporation (UBF8T346G9)
+Authority=Developer ID Certification Authority
+Authority=Apple Root CA
+Timestamp=14 Dec 2024 at 6:09:47 AM
+Info.plist entries=27
+TeamIdentifier=UBF8T346G9
+Runtime Version=14.4.0
+Sealed Resources version=2 rules=13 files=55
+Internal requirements count=1 size=196

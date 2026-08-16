@@ -1,0 +1,21 @@
+Executable=/usr/sbin/sysadminctl
+Identifier=com.apple.sysadminctl
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=1038 flags=0x0(none) hashes=22+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=9cbc3a007268c285f2f02c6e469a3c85f916009d
+CandidateCDHashFull sha256=9cbc3a007268c285f2f02c6e469a3c85f916009dd5126c4e8fd3c549fe568202
+Hash choices=sha256
+CMSDigest=9cbc3a007268c285f2f02c6e469a3c85f916009dd5126c4e8fd3c549fe568202
+CMSDigestType=2
+CDHash=9cbc3a007268c285f2f02c6e469a3c85f916009d
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:04:37 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=72

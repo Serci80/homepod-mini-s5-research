@@ -1,0 +1,11 @@
+%@Setting AirPlaySettings restricted to people on the same network
+%@Error retrieving value of Airplaysettings %@
+-[SBAccessControlManager getHomeAirplaySettings:]
+com.apple.airplay
+com.apple.airplay.isPlayingAmbientAudioChanged
+com.apple.airplay.AmbientAudioGlitched
+com.apple.airplay.prefsChanged
+getAirPlaySettings:
+getHomeAirplaySettings:
+resetHomeAirplaySettings
+setAirPlaySettingsForHome:andMediaP2PEnabled:

@@ -1,0 +1,21 @@
+Executable=/usr/libexec/apache2/mod_slotmem_plain.so
+Identifier=com.apple.mod_slotmem_plain
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=596 flags=0x0(none) hashes=13+2 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=a73a188c2bb754418c470d0b1a4d36aa00062f53
+CandidateCDHashFull sha256=a73a188c2bb754418c470d0b1a4d36aa00062f5336b2210753359fd746eb7201
+Hash choices=sha256
+CMSDigest=a73a188c2bb754418c470d0b1a4d36aa00062f5336b2210753359fd746eb7201
+CMSDigestType=2
+CDHash=a73a188c2bb754418c470d0b1a4d36aa00062f53
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:13:31 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=76

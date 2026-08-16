@@ -1,0 +1,21 @@
+Executable=/System/Library/PrivateFrameworks/ReplayKitMacHelper.framework/PlugIns/RPBroadcastActivityViewControllerExtension_macOS.appex/Contents/MacOS/RPBroadcastActivityViewControllerExtension_macOS
+Identifier=com.apple.replayKit.RPBroadcastActivityExtension-macOS
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=1615 flags=0x0(none) hashes=39+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=2fc63081f4842de338693ef6c894b6b3ba64d8e0
+CandidateCDHashFull sha256=2fc63081f4842de338693ef6c894b6b3ba64d8e0bc845413085da1cea354addf
+Hash choices=sha256
+CMSDigest=2fc63081f4842de338693ef6c894b6b3ba64d8e0bc845413085da1cea354addf
+CMSDigestType=2
+CDHash=2fc63081f4842de338693ef6c894b6b3ba64d8e0
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=15 Nov 2025 at 3:54:23 AM
+Info.plist entries=24
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=104

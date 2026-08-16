@@ -1,0 +1,8 @@
+6006:    @"MRDNetworkMonitor" _networkMonitor;
+6018:@property (T@"MRDNetworkMonitor",R,N,V_networkMonitor) networkMonitor;
+8204:@interface MRDNetworkMonitor : NSObject {
+8213:-[MRDNetworkMonitor startWithQueue:];
+8214:-[MRDNetworkMonitor cancel];
+8215:-[MRDNetworkMonitor isUsingWifi];
+8216:-[MRDNetworkMonitor isUsingWiredEthernet];
+8217:-[MRDNetworkMonitor init];

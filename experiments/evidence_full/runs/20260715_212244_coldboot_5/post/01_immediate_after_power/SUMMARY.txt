@@ -1,0 +1,9 @@
+# Service probe: 01_immediate_after_power @ 2026-07-15T19:25:14Z
+USB pid=none sink=na
+NCM ifaces=0 ioreg=0
+CoreDevice=available
+AirPlay Browse=1 Resolve=1 flags=0x180404
+RAOP Browse=1 Resolve=1 sf=0x180404
+Companion Resolve=1 port=49153
+HAP Resolve=1 port=51445
+RTSP :7000 ok=1

@@ -1,0 +1,21 @@
+Executable=/System/Library/Frameworks/CoreAudio.framework/Versions/A/XPCServices/com.apple.audio.Core-Audio-Driver-Service.xpc/Contents/MacOS/com.apple.audio.Core-Audio-Driver-Service
+Identifier=com.apple.audio.Core-Audio-Driver-Service
+Format=bundle with Mach-O thin (x86_64)
+CodeDirectory v=20400 size=2722 flags=0x0(none) hashes=74+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=1db95418b2967adb4460d1e897a90f6bb4bded13
+CandidateCDHashFull sha256=1db95418b2967adb4460d1e897a90f6bb4bded138216dd9713f45709f6c86556
+Hash choices=sha256
+CMSDigest=1db95418b2967adb4460d1e897a90f6bb4bded138216dd9713f45709f6c86556
+CMSDigestType=2
+CDHash=1db95418b2967adb4460d1e897a90f6bb4bded13
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=18 Nov 2025 at 6:15:11 AM
+Info.plist entries=21
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=92

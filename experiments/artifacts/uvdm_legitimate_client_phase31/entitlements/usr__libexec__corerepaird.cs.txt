@@ -1,0 +1,21 @@
+Executable=/usr/libexec/corerepaird
+Identifier=com.apple.corerepaird
+Format=Mach-O thin (arm64e)
+CodeDirectory v=20400 size=750 flags=0x2000(library-validation) hashes=13+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=ca90ac9a55afeb7b516205d804a3d0c73e2033be
+CandidateCDHashFull sha256=ca90ac9a55afeb7b516205d804a3d0c73e2033be8954c6fcb07a92887981c811
+Hash choices=sha256
+CMSDigest=ca90ac9a55afeb7b516205d804a3d0c73e2033be8954c6fcb07a92887981c811
+CMSDigestType=2
+CDHash=ca90ac9a55afeb7b516205d804a3d0c73e2033be
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=19 Nov 2025 at 6:33:51 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=72

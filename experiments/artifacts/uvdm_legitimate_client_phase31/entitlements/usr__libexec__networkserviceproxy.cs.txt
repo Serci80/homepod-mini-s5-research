@@ -1,0 +1,21 @@
+Executable=/usr/libexec/networkserviceproxy
+Identifier=com.apple.networkserviceproxy
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=11030 flags=0x0(none) hashes=334+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=704387da6828ee8fca8f86debd9014b1d183e206
+CandidateCDHashFull sha256=704387da6828ee8fca8f86debd9014b1d183e206e1fe94deae5c8a9fb2c59b40
+Hash choices=sha256
+CMSDigest=704387da6828ee8fca8f86debd9014b1d183e206e1fe94deae5c8a9fb2c59b40
+CMSDigestType=2
+CDHash=704387da6828ee8fca8f86debd9014b1d183e206
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 7:14:36 AM
+Info.plist entries=15
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=80

@@ -1,0 +1,17 @@
+ADDRS ['<PRIVATE_IP>']
+OPEN <PRIVATE_IP>:7000
+RTSP/1.0 200 OK
+Date: Wed, 15 Jul 2026 18:36:56 GMT
+Content-Length: 0
+Public: ANNOUNCE, SETUP, RECORD, PAUSE, FLUSH, TEARDOWN, OPTIONS, GET_PARAMETER, SET_PARAMETER, POST, GET, PUT
+Server: AirTunes/950.7.1
+CSeq: 1
+X-Apple-ProcessingTime: 6
+X-Apple-RequestReceivedTimestamp: 381043
+
+
+closed <PRIVATE_IP>:7001 ConnectionRefusedError
+OPEN <PRIVATE_IP>:49152
+OPEN <PRIVATE_IP>:49153
+closed <PRIVATE_IP>:60826 ConnectionRefusedError
+closed <PRIVATE_IP>:54164 ConnectionRefusedError

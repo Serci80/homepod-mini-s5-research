@@ -1,0 +1,14 @@
+{
+  "EnablePressuredExit" => false
+  "EnableTransactions" => true
+  "Label" => "com.apple.AMPDeviceDiscoveryAgent"
+  "MachServices" => {
+    "com.apple.amp.devicediscoveryd" => true
+    "com.apple.amp.devicediscoveryd.devicesagentevents" => true
+  }
+  "ProcessType" => "Adaptive"
+  "ProgramArguments" => [
+    0 => "/System/Library/PrivateFrameworks/AMPDevices.framework/Versions/A/Support/AMPDeviceDiscoveryAgent"
+    1 => "--launchd"
+  ]
+}

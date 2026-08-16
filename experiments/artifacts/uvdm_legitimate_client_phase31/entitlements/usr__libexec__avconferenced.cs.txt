@@ -1,0 +1,21 @@
+Executable=/usr/libexec/avconferenced
+Identifier=com.apple.avconferenced
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=752 flags=0x0(none) hashes=13+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=72205f8615d2039253a312edb35afb1449850f06
+CandidateCDHashFull sha256=72205f8615d2039253a312edb35afb1449850f06f935efd620067889478cc716
+Hash choices=sha256
+CMSDigest=72205f8615d2039253a312edb35afb1449850f06f935efd620067889478cc716
+CMSDigestType=2
+CDHash=72205f8615d2039253a312edb35afb1449850f06
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=16 Nov 2025 at 3:17:59 AM
+Info.plist entries=20
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=72

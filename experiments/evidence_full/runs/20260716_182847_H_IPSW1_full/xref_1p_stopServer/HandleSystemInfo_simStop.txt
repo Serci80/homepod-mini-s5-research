@@ -1,0 +1,57 @@
+   • Loading symbol cache file...
+0x1aa523964:  c1 1d 25 d0   adrp	x1, 0x1f48dd000
+0x1aa523968:  21 80 01 91   add	x1, x1, #0x60 ; _ptr.__NSCFConstantString
+0x1aa52396c:  e0 03 14 aa   mov	x0, x20
+0x1aa523970:  88 5b 15 95   bl	_CFEqual_stub
+0x1aa523974:  00 01 00 34   cbz	w0, loc_1aa523994 ; ⤵ 0x20
+0x1aa523978:  e0 03 13 aa   mov	x0, x19
+0x1aa52397c:  35 5c 15 95   bl	_CFRetain_stub
+0x1aa523980:  60 0e 40 f9   ldr	x0, [x19, #0x18]
+0x1aa523984:  10 00 00 b0   adrp	x16, 0x1aa524000
+0x1aa523988:  10 52 15 91   add	x16, x16, #0x554 ; __HandleSimulateUserStop
+0x1aa52398c:  f0 23 c1 da   paciza	x16
+0x1aa523990:  a8 ff ff 17   b	loc_1aa523830 ; ⤴ -0x160
+0x1aa523994:  ; loc_1aa523994
+0x1aa523994:  c1 1d 25 d0   adrp	x1, 0x1f48dd000
+0x1aa523998:  21 00 02 91   add	x1, x1, #0x80 ; _ptr.__NSCFConstantString
+0x1aa52399c:  e0 03 14 aa   mov	x0, x20
+0x1aa5239a0:  7c 5b 15 95   bl	_CFEqual_stub
+0x1aa5239a4:  00 01 00 34   cbz	w0, loc_1aa5239c4 ; ⤵ 0x20
+0x1aa5239a8:  e0 03 13 aa   mov	x0, x19
+0x1aa5239ac:  29 5c 15 95   bl	_CFRetain_stub
+0x1aa5239b0:  60 0e 40 f9   ldr	x0, [x19, #0x18]
+0x1aa5239b4:  10 00 00 90   adrp	x16, 0x1aa523000
+0x1aa5239b8:  10 a2 3c 91   add	x16, x16, #0xf28 ; __HandleP2PSettingChanged
+0x1aa5239bc:  f0 23 c1 da   paciza	x16
+0x1aa5239c0:  9c ff ff 17   b	loc_1aa523830 ; ⤴ -0x190
+0x1aa5239c4:  ; loc_1aa5239c4
+0x1aa5239c4:  c1 1d 25 d0   adrp	x1, 0x1f48dd000
+0x1aa5239c8:  21 00 03 91   add	x1, x1, #0xc0 ; _ptr.__NSCFConstantString
+0x1aa5239cc:  e0 03 14 aa   mov	x0, x20
+0x1aa5239d0:  70 5b 15 95   bl	_CFEqual_stub
+0x1aa5239d4:  00 01 00 34   cbz	w0, loc_1aa5239f4 ; ⤵ 0x20
+0x1aa5239d8:  e0 03 13 aa   mov	x0, x19
+0x1aa5239dc:  1d 5c 15 95   bl	_CFRetain_stub
+0x1aa5239e0:  60 26 40 f9   ldr	x0, [x19, #0x48]
+0x1aa5239e4:  10 00 00 90   adrp	x16, 0x1aa523000
+0x1aa5239e8:  10 a2 36 91   add	x16, x16, #0xda8 ; __HandleTightSyncBuddyBecameReachable
+0x1aa5239ec:  f0 23 c1 da   paciza	x16
+0x1aa5239f0:  90 ff ff 17   b	loc_1aa523830 ; ⤴ -0x1c0
+0x1aa5239f4:  ; loc_1aa5239f4
+0x1aa5239f4:  c1 1d 25 d0   adrp	x1, 0x1f48dd000
+0x1aa5239f8:  21 80 02 91   add	x1, x1, #0xa0 ; _ptr.__NSCFConstantString
+0x1aa5239fc:  e0 03 14 aa   mov	x0, x20
+0x1aa523a00:  64 5b 15 95   bl	_CFEqual_stub
+0x1aa523a04:  40 f7 ff 34   cbz	w0, loc_1aa5238ec ; ⤴ -0x118
+0x1aa523a08:  e0 03 13 aa   mov	x0, x19
+0x1aa523a0c:  11 5c 15 95   bl	_CFRetain_stub
+0x1aa523a10:  60 26 40 f9   ldr	x0, [x19, #0x48]
+0x1aa523a14:  10 00 00 90   adrp	x16, 0x1aa523000
+0x1aa523a18:  10 32 2b 91   add	x16, x16, #0xacc ; __HandlePersistentConnectionConfigChanged
+0x1aa523a1c:  f0 23 c1 da   paciza	x16
+0x1aa523a20:  84 ff ff 17   b	loc_1aa523830 ; ⤴ -0x1f0
+
+____HandleSystemInfoNotification_block_invoke
+0x1aa523a24:  7f 23 03 d5   pacibsp
+0x1aa523a28:  ff 83 01 d1   sub	sp, sp, #0x60
+

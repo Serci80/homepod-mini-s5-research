@@ -1,0 +1,32 @@
+   • Address location          dylib=/System/Library/PrivateFrameworks/SoundBoardFramework.framework/SoundBoardFramework section=__TEXT.__text
+0x19f13cacc: func_19f13c898 + 564
+   • Address location          dylib=/System/Library/PrivateFrameworks/SoundBoardFramework.framework/SoundBoardFramework section=__TEXT.__text
+0x19f13ce98: func_19f13cb10 + 904
+   • Address location          dylib=/System/Library/PrivateFrameworks/SoundBoardFramework.framework/SoundBoardFramework section=__TEXT.__text
+0x19f1ae6c0: -[HPASiriSparkleMagic didEnterForeground] + 56
+   • Address location          dylib=/System/Library/PrivateFrameworks/SoundBoardFramework.framework/SoundBoardFramework section=__TEXT.__text
+0x19f1ae6f8: -[HPASiriSparkleMagic didEnterForeground] + 112
+   • Address location          dylib=/System/Library/PrivateFrameworks/SoundBoardFramework.framework/SoundBoardFramework section=__TEXT.__text
+0x19f1ae720: -[HPASiriSparkleMagic didEnterForeground] + 152
+   • Address location          dylib=/System/Library/PrivateFrameworks/SoundBoardFramework.framework/SoundBoardFramework section=__TEXT.__text
+0x19f1ae748: -[HPASiriSparkleMagic didEnterForeground] + 192
+   • Address location          dylib=/System/Library/PrivateFrameworks/SoundBoardFramework.framework/SoundBoardFramework section=__TEXT.__text
+0x19f1c94c0: -[HPATelephony endRemoteSessionHandling:] + 216
+   • Address location          dylib=/System/Library/PrivateFrameworks/SoundBoardFramework.framework/SoundBoardFramework section=__TEXT.__text
+0x19f1c95cc: -[HPATelephony beginRemoteSessionHandling:] + 216
+   • Address location          dylib=/System/Library/PrivateFrameworks/SoundBoardFramework.framework/SoundBoardFramework section=__TEXT.__text
+0x19f1d1db4: -[HPAThermalTrap applyThermalTrapState:] + 236
+   • Address location          dylib=/System/Library/PrivateFrameworks/SoundBoardFramework.framework/SoundBoardFramework section=__TEXT.__text
+0x19f1d1e80: -[HPAThermalTrap applyThermalTrapState:] + 440
+   • Address location          dylib=/System/Library/PrivateFrameworks/SoundBoardFramework.framework/SoundBoardFramework section=__TEXT.__text
+0x19f1d1ea8: -[HPAThermalTrap applyThermalTrapState:] + 480
+   • Address location          dylib=/System/Library/PrivateFrameworks/SoundBoardFramework.framework/SoundBoardFramework section=__TEXT.__text
+0x19f21a3b4: -[HPAInsufficientPower applyInsufficientPowerState:] + 64
+   • Address location          dylib=/System/Library/PrivateFrameworks/SoundBoardFramework.framework/SoundBoardFramework section=__TEXT.__text
+0x19f21a490: -[HPAInsufficientPower applyInsufficientPowerState:] + 284
+   • Address location          dylib=/System/Library/PrivateFrameworks/SoundBoardFramework.framework/SoundBoardFramework section=__TEXT.__text
+0x19f21a4b8: -[HPAInsufficientPower applyInsufficientPowerState:] + 324
+   • Address location          dylib=/System/Library/PrivateFrameworks/SoundBoardFramework.framework/SoundBoardFramework section=__TEXT.__text
+0x19f21a4e0: -[HPAInsufficientPower applyInsufficientPowerState:] + 364
+   • Address location          dylib=/System/Library/PrivateFrameworks/SoundBoardFramework.framework/SoundBoardFramework section=__TEXT.__text
+0x19f21a508: -[HPAInsufficientPower applyInsufficientPowerState:] + 404

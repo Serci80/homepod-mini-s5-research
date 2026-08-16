@@ -1,0 +1,8 @@
+PROBE_START
+TARGET_PRODUCT_TYPE	AudioAccessory5,1
+TARGET_UDID	<YOUR_UDID>
+SOURCE	Lockdown GetValue via MobileDevice
+SUBSCRIBE_WITH_OPTIONS	err=0
+SESSION_BUILT	no
+PAIRING_ACCEPTED	nicht geprüft
+FATAL	no_matching_device

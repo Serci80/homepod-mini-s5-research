@@ -1,0 +1,21 @@
+Executable=/System/Library/CoreServices/ManagedClient.app/Contents/PlugIns/mcx.profileDomainPlugin/Contents/MacOS/mcx
+Identifier=com.apple.managedclient.profileplugin.mcx
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=1602 flags=0x0(none) hashes=43+3 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=34eaa2181163ed2b35c35275573e2509bdb0b383
+CandidateCDHashFull sha256=34eaa2181163ed2b35c35275573e2509bdb0b38388c5fd1c32132110df0ef9f7
+Hash choices=sha256
+CMSDigest=34eaa2181163ed2b35c35275573e2509bdb0b38388c5fd1c32132110df0ef9f7
+CMSDigestType=2
+CDHash=34eaa2181163ed2b35c35275573e2509bdb0b383
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 7:53:26 AM
+Info.plist entries=20
+TeamIdentifier=not set
+Sealed Resources version=2 rules=3 files=0
+Internal requirements count=1 size=92

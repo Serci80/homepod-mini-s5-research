@@ -6,5 +6,5 @@ Timestamp     A/R    Flags  if Domain               Service Type         Instanc
 17:48:55.376  Add        3   1 local.               _airplay._tcp.       MacBook Air von <USER>
 17:48:55.376  Add        3  21 local.               _airplay._tcp.       MacBook Air von <USER>
 17:48:55.376  Add        3  11 local.               _airplay._tcp.       MacBook Air von <USER>
-17:48:55.376  Add        3  11 local.               _airplay._tcp.       Wohnzimmer
+17:48:55.376  Add        3  11 local.               _airplay._tcp.       <DEVICE_NAME>
 17:48:55.376  Add        2  11 local.               _airplay._tcp.       Samuel

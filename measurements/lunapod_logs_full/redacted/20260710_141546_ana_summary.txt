@@ -1,0 +1,7 @@
+size_bytes	35216
+sha256	bfe7afc180ec190f705093abbf3a7c43125524dfbae9aafa16bcfe899a442590
+entropy_bits_per_byte	0.959840
+entropy_max	8.0
+magic	magic: first8=0100000001000000 ascii=b'\x01\x00\x00\x00\x01\x00\x00\x00'
+compressed_heuristic	low/medium_entropy_not_proof
+format_candidate	see_magic

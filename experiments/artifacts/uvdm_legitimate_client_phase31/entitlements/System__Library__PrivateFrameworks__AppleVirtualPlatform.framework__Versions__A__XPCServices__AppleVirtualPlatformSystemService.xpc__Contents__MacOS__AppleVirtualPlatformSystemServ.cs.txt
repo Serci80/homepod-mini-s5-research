@@ -1,0 +1,21 @@
+Executable=/System/Library/PrivateFrameworks/AppleVirtualPlatform.framework/Versions/A/XPCServices/AppleVirtualPlatformSystemService.xpc/Contents/MacOS/AppleVirtualPlatformSystemService
+Identifier=com.apple.AppleVirtualPlatform.SystemService
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=805 flags=0x0(none) hashes=18+3 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=b3d89158ee5f9ced00586b4fed3f9ddc68225988
+CandidateCDHashFull sha256=b3d89158ee5f9ced00586b4fed3f9ddc68225988ba53e3931223d285fe921325
+Hash choices=sha256
+CMSDigest=b3d89158ee5f9ced00586b4fed3f9ddc68225988ba53e3931223d285fe921325
+CMSDigestType=2
+CDHash=b3d89158ee5f9ced00586b4fed3f9ddc68225988
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:11:49 AM
+Info.plist entries=22
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=92

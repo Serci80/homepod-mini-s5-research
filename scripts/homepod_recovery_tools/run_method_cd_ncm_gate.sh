@@ -7,7 +7,7 @@ set -euo pipefail
 PATH="/usr/bin:/bin:/usr/sbin:/sbin:/opt/homebrew/bin:${PATH:-}"
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
 PROBE="$ROOT/tools/service_state_probe.sh"
-UDID="${UDID:<REDACTED_DEVICE_ID>}"
+UDID="${UDID:-}"  # required: export UDID=<YOUR_UDID>
 TS="$(date +%Y%m%d_%H%M%S)"
 RUN="$ROOT/evidence/runs/${TS}_method_cd_ncm_gate"
 mkdir -p "$RUN"/{A_ncm_rtsp,B_cd_watch,logs,disrupt}
@@ -238,7 +238,7 @@ echo "sample,utc,cd_state,usb_pid,rtsp_ok,browse" >"$CD_CSV"
 
 cd_token() {
   local line tok=unknown
-  line="$(xcrun devicectl list devices 2>/dev/null | rg 'Wohnzimmer \(2\)' || echo none)"
+  line="$(xcrun devicectl list devices 2>/dev/null | rg '<DEVICE_NAME> \(2\)' || echo none)"
   echo "$line" >"$1"
   echo "$line" | rg -q 'connected' && tok=connected
   echo "$line" | rg -q 'unavailable' && tok=unavailable
@@ -265,7 +265,7 @@ pgrep -lf 'remotepairing|CoreDevice|devicectl|remoted' >"$RUN/disrupt/procs_befo
 xcrun devicectl device info details --device "$UDID" >"$RUN/disrupt/details.txt" 2>&1
 # Try closing RSD/tunnel via unpair is destructive — DO NOT
 # Mild: burst connect then idle; ask remoted to re-resolve hostname
-dscacheutil -q host -a name Wohnzimmer-2.coredevice.local >"$RUN/disrupt/dns_coredevice.txt" 2>&1
+dscacheutil -q host -a name <DEVICE_NAME>-2.coredevice.local >"$RUN/disrupt/dns_coredevice.txt" 2>&1
 # If Network framework link on NCM — flicker media? too invasive, skip
 # Attempt: kill only user-spawned tunnel helpers if any (not remoted/Lockdown)
 pgrep -lf 'devicectl.*tunnel|RemoteServiceDiscoveryService' >"$RUN/disrupt/tunnel_procs.txt" 2>&1

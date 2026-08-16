@@ -1,0 +1,21 @@
+Executable=/usr/libexec/proactived
+Identifier=com.apple.proactived
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=749 flags=0x0(none) hashes=13+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=de4cfde3ce133a733e75093b6ac75f7de8e8d58c
+CandidateCDHashFull sha256=de4cfde3ce133a733e75093b6ac75f7de8e8d58c330096669e815d0d717ecfa2
+Hash choices=sha256
+CMSDigest=de4cfde3ce133a733e75093b6ac75f7de8e8d58c330096669e815d0d717ecfa2
+CMSDigestType=2
+CDHash=de4cfde3ce133a733e75093b6ac75f7de8e8d58c
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 8:53:11 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=68

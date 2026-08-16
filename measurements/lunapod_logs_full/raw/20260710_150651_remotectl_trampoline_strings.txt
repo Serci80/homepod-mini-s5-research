@@ -1,0 +1,8 @@
+@(#)PROGRAM:remotectl  PROJECT:RemoteServiceDiscovery-202.60.3
+ProxyCommand /usr/local/bin/remotectl netcat -F %h com.apple.internal.ssh
+Trampoline started for "%{public}s" -> %{public}s
+netcat
+rsdtrampoline
+trampoline
+usage: remotectl netcat (type|name|uuid|trait) service
+usage: remotectl trampoline [-2 fd] service_name command args ... [ -- [-2 fd] service_name command args ... ]

@@ -1,0 +1,5 @@
+1:6006:    @"MRDNetworkMonitor" _networkMonitor;
+2:6018:@property (T@"MRDNetworkMonitor",R,N,V_networkMonitor) networkMonitor;
+3:6098:-[MRDGroupSessionServer networkMonitor];
+6:8210:@property (TB,N,R) isUsingWiredEthernet;
+10:8216:-[MRDNetworkMonitor isUsingWiredEthernet];

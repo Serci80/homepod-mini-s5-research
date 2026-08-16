@@ -1,0 +1,21 @@
+Executable=/System/Library/PrivateFrameworks/PerfPowerServicesReader.framework/Versions/A/XPCServices/PerfPowerTelemetryReaderService.xpc/Contents/MacOS/PerfPowerTelemetryReaderService
+Identifier=com.apple.PerfPowerTelemetryReaderService
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=802 flags=0x0(none) hashes=14+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=c4ee041e2e5279a7cb91700e904b1fa9c076bd69
+CandidateCDHashFull sha256=c4ee041e2e5279a7cb91700e904b1fa9c076bd698b3547c069b7d53206e01847
+Hash choices=sha256
+CMSDigest=c4ee041e2e5279a7cb91700e904b1fa9c076bd698b3547c069b7d53206e01847
+CMSDigestType=2
+CDHash=c4ee041e2e5279a7cb91700e904b1fa9c076bd69
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:14:18 AM
+Info.plist entries=21
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=92

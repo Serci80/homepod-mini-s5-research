@@ -1,0 +1,11 @@
+PROBE_START	file_relay_crashreporter_test
+service	com.apple.mobile.file_relay
+source	CrashReporter
+AMDeviceSecureStartService	0
+send_rc	0
+receive_message_rc_hex	0xe8000084
+response_plist	no
+socket_recv_immediate	errno_54
+recv_total_bytes	0
+recv_outcome	connreset_errno_54
+PROBE_END	rc=0

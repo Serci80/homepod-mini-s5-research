@@ -1,0 +1,4 @@
+name: <DEVICE_NAME>-2.coredevice.local
+ipv6_address: <PRIVATE_IPV6>
+ipv6_address: <PRIVATE_IPV6>
+

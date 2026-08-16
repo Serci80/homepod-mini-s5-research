@@ -1,0 +1,8 @@
+total 24
+drwxr-xr-x@  7 <USER>  staff   224 Jul 12 16:12 .
+drwxr-xr-x@ 61 <USER>  staff  1952 Jul 12 16:03 ..
+-rw-r--r--@  1 <USER>  staff    65 Jul 12 16:02 00_arp.txt
+-rw-r--r--@  1 <USER>  staff     0 Jul 12 16:12 listing.txt
+-rw-r--r--@  1 <USER>  staff   157 Jul 12 16:12 meta.txt
+-rw-r--r--@  1 <USER>  staff     0 Jul 12 16:02 packets_live.txt
+-rw-r--r--@  1 <USER>  staff   328 Jul 12 16:02 tcpdump_stderr.txt

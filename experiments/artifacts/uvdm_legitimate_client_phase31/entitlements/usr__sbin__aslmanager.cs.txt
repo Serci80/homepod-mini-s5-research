@@ -1,0 +1,21 @@
+Executable=/usr/sbin/aslmanager
+Identifier=com.apple.aslmanager
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=909 flags=0x0(none) hashes=23+2 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=dc2ccf02b8614742b086f509f53c3929efcec688
+CandidateCDHashFull sha256=dc2ccf02b8614742b086f509f53c3929efcec6881ed594e15cf06c4273491e02
+Hash choices=sha256
+CMSDigest=dc2ccf02b8614742b086f509f53c3929efcec6881ed594e15cf06c4273491e02
+CMSDigestType=2
+CDHash=dc2ccf02b8614742b086f509f53c3929efcec688
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 2:41:03 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=68

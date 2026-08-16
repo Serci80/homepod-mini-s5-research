@@ -1,0 +1,21 @@
+Executable=/System/Applications/System Settings.app/Contents/PlugIns/GeneralSettings.appex/Contents/MacOS/GeneralSettings
+Identifier=com.apple.systempreferences.GeneralSettings
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=1604 flags=0x0(none) hashes=39+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=618c809ae2db1bb30230388ce2a0751b3abdb28d
+CandidateCDHashFull sha256=618c809ae2db1bb30230388ce2a0751b3abdb28d4e3d573d85a4f3c094f8227f
+Hash choices=sha256
+CMSDigest=618c809ae2db1bb30230388ce2a0751b3abdb28d4e3d573d85a4f3c094f8227f
+CMSDigestType=2
+CDHash=618c809ae2db1bb30230388ce2a0751b3abdb28d
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 7:18:43 AM
+Info.plist entries=22
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=92

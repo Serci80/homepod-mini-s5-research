@@ -1,0 +1,21 @@
+Executable=/Applications/Raspberry Pi Imager.app/Contents/PlugIns/sqldrivers/libqsqlite.dylib
+Identifier=libqsqlite
+Format=Mach-O universal (x86_64 arm64)
+CodeDirectory v=20500 size=12342 flags=0x10000(runtime) hashes=380+2 location=embedded
+Hash type=sha256 size=32
+CandidateCDHash sha256=82dd2303763e292e5d25131e5d84bd8da3b4526c
+CandidateCDHashFull sha256=82dd2303763e292e5d25131e5d84bd8da3b4526c9e6a4ec804ea677c4a16990f
+Hash choices=sha256
+CMSDigest=82dd2303763e292e5d25131e5d84bd8da3b4526c9e6a4ec804ea677c4a16990f
+CMSDigestType=2
+CDHash=82dd2303763e292e5d25131e5d84bd8da3b4526c
+Signature size=8999
+Authority=Developer ID Application: Raspberry Pi Trading Ltd (8RDZTRXE62)
+Authority=Developer ID Certification Authority
+Authority=Apple Root CA
+Timestamp=21 Jul 2025 at 12:03:07 PM
+Info.plist=not bound
+TeamIdentifier=8RDZTRXE62
+Runtime Version=15.0.0
+Sealed Resources=none
+Internal requirements count=1 size=172

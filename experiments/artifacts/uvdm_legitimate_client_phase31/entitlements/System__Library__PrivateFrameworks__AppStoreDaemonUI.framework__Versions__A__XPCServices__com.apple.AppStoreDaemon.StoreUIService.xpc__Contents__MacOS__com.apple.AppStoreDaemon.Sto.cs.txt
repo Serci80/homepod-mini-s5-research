@@ -1,0 +1,21 @@
+Executable=/System/Library/PrivateFrameworks/AppStoreDaemonUI.framework/Versions/A/XPCServices/com.apple.AppStoreDaemon.StoreUIService.xpc/Contents/MacOS/com.apple.AppStoreDaemon.StoreUIService
+Identifier=com.apple.AppStoreDaemon.StoreUIService
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=1280 flags=0x0(none) hashes=29+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=6dd63a417f88e124bdcc2ee1c9d3cee4c88ca0a8
+CandidateCDHashFull sha256=6dd63a417f88e124bdcc2ee1c9d3cee4c88ca0a85e4eb1b89f13ab09b264a478
+Hash choices=sha256
+CMSDigest=6dd63a417f88e124bdcc2ee1c9d3cee4c88ca0a85e4eb1b89f13ab09b264a478
+CMSDigestType=2
+CDHash=6dd63a417f88e124bdcc2ee1c9d3cee4c88ca0a8
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 8:12:10 AM
+Info.plist entries=24
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=88

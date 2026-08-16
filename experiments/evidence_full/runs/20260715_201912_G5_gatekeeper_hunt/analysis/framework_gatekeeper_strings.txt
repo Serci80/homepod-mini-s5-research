@@ -1,0 +1,106 @@
+=== sharingd ===
+=== airplayxpc / AirPlayXPCHelper ===
+=== mediaremoted ===
+%{public}@ will ignore this notification (and future PlaybackStateDidChangeNotifications) since HomePod is in demo mode.
+AudioAccessory
+AudioAccessory Boot
+AudioAccessory1
+AudioAccessory5
+AudioAccessory6
+HomePod
+HomePodUIManager
+T@"<MRDGroupSessionListener>",R,N,V_homePodListener
+[%s] reportContext - item of type .homePod has no model, skipping
+[%s] reportContext - item of type .homePod has unknown model: %s, skipping
+[%s] reportGroupCreation - item of type .homePod has no model, reporting as normal HomePod
+[%s] reportGroupCreation - item of type .homePod has unknown model: %s, reporting as normal HomePod
+[MRDGroupSessionManager] Ignoring HomePod session discovered by default listener
+[MRDPPFSQS] First MRD launch after boot, device is not an AudioAccessory
+_TtC12mediaremoted16HomePodUIManager
+_homePodListener
+addHomePodWithModelIdentifier:
+com.apple.HomePodCannedDemo
+homePod
+homePodHomeTheaterCompositionWithHomePodModelIdentifier:
+homePodListener
+homePodMiniCount
+homePodStereoPairCompositionWithModelIdentifier:
+homepodDemoMode
+homepodsAffected
+homepodsEffected
+isHomepodDemoApplication
+isUsingWiredEthernet
+preferHomePod
+setHomepodDemoMode:
+supportGroupSessionHomePodBoop
+wired
+=== audioaccessoryd ===
+###Invalid USB Address sent over xpc!
+-[AADevicePowerSources _createPowerSource]
+-[AADevicePowerSources _publishPowerSourceForBatteryWithType:details:]
+-[AADevicePowerSources _releasePowerSource:]
+-[AADevicePowerSources _setPowerSource:details:]
+-[AADevicePowerSources _setPowerSourceDetails:forType:]
+-[AADevicePowerSources _setPowerSourceID:forType:]
+-[AADevicePowerSources _unpublishPowerSourceForBatteryWithType:]
+-[AADevicePowerSources _updateCaseLedInfoInDetails:]
+-[AADevicePowerSources _updateCombinedPartsInDetails:]
+-[AADevicePowerSources publishWithUpdatedBatteryInfo:]
+-[AALowBatteryAlertDaemon _powerMonitorEnsureStarted]
+-[AALowBatteryAlertDaemon _powerMonitorEnsureStopped]
+-[AALowBatteryAlertDaemon _powerMonitorStateChanged]
+-[AAUSBSupportedDeviceManagerDaemon _accessoryDiscoveryEnsureStarted]
+-[AAUSBSupportedDeviceManagerDaemon _accessoryDiscoveryEnsureStarted]_block_invoke
+-[AAUSBSupportedDeviceManagerDaemon _accessoryDiscoveryEnsureStarted]_block_invoke_2
+-[AAUSBSupportedDeviceManagerDaemon _bluetoothDeviceFound:]
+-[AAUSBSupportedDeviceManagerDaemon _bluetoothDeviceLost:]
+-[AAUSBSupportedDeviceManagerDaemon _bluetoothStateChanged:]
+-[AAUSBSupportedDeviceManagerDaemon _connectToUSBDevice:isUserInitiate:]
+-[AAUSBSupportedDeviceManagerDaemon _connectToUSBDevice:isUserInitiate:]_block_invoke
+-[AAUSBSupportedDeviceManagerDaemon _invokeAnyProxCardUserActionCompletion:result:]
+-[AAUSBSupportedDeviceManagerDaemon _logCurrentListOfUSBDevice]_block_invoke
+-[AAUSBSupportedDeviceManagerDaemon _pairedDeviceMonitorEnsureStarted]
+-[AAUSBSupportedDeviceManagerDaemon _pairedDeviceMonitorEnsureStarted]_block_invoke
+-[AAUSBSupportedDeviceManagerDaemon _pairedDeviceMonitorEnsureStarted]_block_invoke_2
+-[AAUSBSupportedDeviceManagerDaemon _pairedDeviceMonitorEnsureStopped]
+-[AAUSBSupportedDeviceManagerDaemon _powerMonitorEnsureStarted]
+-[AAUSBSupportedDeviceManagerDaemon _powerMonitorEnsureStopped]
+-[AAUSBSupportedDeviceManagerDaemon _prefsChanged]
+-[AAUSBSupportedDeviceManagerDaemon _startEffectiveUnlockedAfterBootTimer:]
+-[AAUSBSupportedDeviceManagerDaemon _startEffectiveUnlockedAfterBootTimer:]_block_invoke
+-[AAUSBSupportedDeviceManagerDaemon _startPairingCompletionTimer:]
+-[AAUSBSupportedDeviceManagerDaemon _startPairingCompletionTimer:]_block_invoke
+-[AAUSBSupportedDeviceManagerDaemon _startPairingModeTimer:]
+-[AAUSBSupportedDeviceManagerDaemon _startPairingModeTimer:]_block_invoke
+-[AAUSBSupportedDeviceManagerDaemon activate]_block_invoke
+-[AAUSBSupportedDeviceManagerDaemon proxCardUserActionOnHeadphone:btAddress:withAction:completion:]_block_invoke
+-[AAUSBSupportedDeviceManagerDaemon proxCardUserActionOnHeadphone:btAddress:withAction:completion:]_block_invoke_2
+-[AAUSBSupportedDeviceManagerDaemon usbDeviceAirplaneModeChanged:address:]_block_invoke
+-[AAUSBSupportedDeviceManagerDaemon usbDeviceAirplaneModeChanged:address:]_block_invoke_2
+-[AAUSBSupportedDeviceManagerDaemon usbDeviceFound:]_block_invoke
+-[AAUSBSupportedDeviceManagerDaemon usbDeviceLost:]_block_invoke
+-[AAUSBSupportedDeviceManagerDaemon usbDeviceLost:]_block_invoke_2
+-[AAUSBSupportedDeviceManagerDaemon usbDevicePairingModeChanged:address:]_block_invoke
+-[AAUSBSupportedDeviceManagerDaemon usbDevicePairingModeChanged:address:]_block_invoke_2
+-[AudioDeviceManager _connectedUSBDeviceMonitorStart]
+-[AudioDeviceManager _connectedUSBDeviceMonitorStart]_block_invoke_2
+-[AudioDeviceManager _newUSBDeviceFound:]
+-[AudioDeviceManager _usbDeviceLost:]
+-[AudioDeviceManager _usbDevicePropertyChanged:]
+-[AudioDeviceManager usbDeviceDisableAirPlaneMode:]
+-[AudioDeviceManager usbDeviceEnableAirPlaneMode:]
+-[AudioDeviceManager usbDeviceHideDevice:]
+-[AudioDeviceManager usbDeviceUnHideDevice:]
+-[BTSmartRoutingDaemon _connectToUSBDevice:isUserInitiate:]
+-[BTSmartRoutingDaemon _connectToUSBDevice:isUserInitiate:]_block_invoke
+-[BTSmartRoutingDaemon _evaluatorRunForUSBDevice:trigger:]
+-[BTSmartRoutingDaemon _evaluatorRunForUSBDevice:trigger:]_block_invoke
+=== rapportd ===
+AudioAccessory
+AudioAccessory1,
+AudioAccessory1,1
+AudioAccessory5,
+AudioAccessory5,1
+AudioAccessory6,
+AudioAccessory6,1
+=== MobileDevice ===

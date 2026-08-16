@@ -1,0 +1,21 @@
+Executable=/usr/libexec/apache2/mod_authn_dbd.so
+Identifier=com.apple.mod_authn_dbd
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=592 flags=0x0(none) hashes=13+2 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=2f90fb7a05f97f3e7085520a926b45dad55eb89d
+CandidateCDHashFull sha256=2f90fb7a05f97f3e7085520a926b45dad55eb89dab4802d6203526a02d3a71ed
+Hash choices=sha256
+CMSDigest=2f90fb7a05f97f3e7085520a926b45dad55eb89dab4802d6203526a02d3a71ed
+CMSDigestType=2
+CDHash=2f90fb7a05f97f3e7085520a926b45dad55eb89d
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:13:37 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=72

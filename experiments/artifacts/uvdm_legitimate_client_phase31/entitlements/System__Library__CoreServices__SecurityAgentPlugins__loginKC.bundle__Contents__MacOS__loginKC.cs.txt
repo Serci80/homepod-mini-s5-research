@@ -1,0 +1,21 @@
+Executable=/System/Library/CoreServices/SecurityAgentPlugins/loginKC.bundle/Contents/MacOS/loginKC
+Identifier=com.apple.loginKC
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=618 flags=0x0(none) hashes=13+3 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=91b981d4dc21fa06b85045280a1db3bcf9870e46
+CandidateCDHashFull sha256=91b981d4dc21fa06b85045280a1db3bcf9870e464886774381bb09b8852d298f
+Hash choices=sha256
+CMSDigest=91b981d4dc21fa06b85045280a1db3bcf9870e464886774381bb09b8852d298f
+CMSDigestType=2
+CDHash=91b981d4dc21fa06b85045280a1db3bcf9870e46
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 8:24:29 AM
+Info.plist entries=19
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=68

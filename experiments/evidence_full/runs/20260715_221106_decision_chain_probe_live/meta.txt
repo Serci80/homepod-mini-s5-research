@@ -1,0 +1,3 @@
+run=/Users/<USER>/Desktop/HomePod_Recovery_Research/evidence/runs/20260715_221106_decision_chain_probe_live duration_s=50 interval_s=2 udid=<YOUR_UDID>
+usb_fast_poll pid=48212
+ncm_peers=<PRIVATE_IPV6>n13 <PRIVATE_IPV6>n13 <PRIVATE_IPV6>n12 <PRIVATE_IPV6>n12 

@@ -1,0 +1,60 @@
+# Host framework / libexec string hunt — RTSP :7000 gate under Mac-USB
+# Run: 20260715_221325 | Pattern: HostAttached|listen|7000|AirTunes|USB|wired|isUsingWiredEthernet|AudioAccessory|suppress|disableAirPlay|RAOP
+
+## Inventory
+- /usr/libexec/sharingd — present (Mach-O)
+- /usr/libexec/airplayd — MISSING on this Mac
+- /usr/libexec/mediaremoted — MISSING; daemon at MediaRemote.framework/Support/mediaremoted
+- AirPlayReceiver/Sender/Support/RoutePrediction* — framework shells; AirPlayReceiver binary symlink broken (no Mach-O)
+- CoreUtils* — Resources-only stubs on Mac (no CoreUtils Mach-O in framework)
+- MediaRemoteDaemonServices — no Mach-O hits for pattern
+- HostAttached / disableAirPlay — no matches in scanned host Mach-O (libexec + PrivateFrameworks sample); not in arm64e dyld_shared_cache grep
+- IPSW: /Users/<USER>/Desktop/LunaPod_Export/exports/ipsw_AudioAccessory5,1_23L471/AudioAccessory5,1_26.5_23L471_Restore.ipsw (1.4G, ZIP header present but central directory missing — not extractable)
+- Recovery repo IPSW: firmware/mock_{a,b}.ipsw (ASCII placeholders)
+- No extracted rootfs / airplayd / mediaserverd binaries under Desktop research trees
+
+## /usr/libexec/sharingd (selected)
+AudioAccessory
+AudioAccessory5,1
+AudioAccessory6,1
+*NoUSB
+ForceUSB
+Current path is using a wired interface type
+Current path is using a direct wired interface type
+AIRDROP_USING_WIRED
+AIRDROP_USING_DIRECT_WIRED
+com.apple.airplay
+AirPlaySource
+AirPlayTarget
+installAirPlayPreferencesMonitor
+-[SDProxHandoffAgent proximityClient:suppressDevice:]
+suppress-uiagent
+HomePod / HomePod mini handoff strings (many)
+
+## MediaRemote.framework/Support/mediaremoted (selected)
+AirTunes
+airtunesd
+AudioAccessory
+AudioAccessory Boot
+AudioAccessory1
+AudioAccessory5
+AudioAccessory6
+isUsingWiredEthernet
+wired
+Error setting listening mode %@
+setListeningMode:outputDeviceUID:completion:
+initWithListeningMode:outputDeviceUID:
+_homePodListener
+MRXPC_EXTERNAL_DEVICE_LISTENER_KEY
+[MRDPPFSQS] First MRD launch after boot, device is not an AudioAccessory
+[MRDGroupSessionManager] Ignoring HomePod session discovered by default listener
+RouteRecommendationSuppressionController / suppress* (UI route banners, not RTSP)
+
+## dyld_shared_cache (arm64e.01) — pattern disableAirPlay only mirrored playback
+-[PLMoviePlayerController _updateDisableAirPlayMirroringDuringPlayback]
+(NOT HostAttached; NOT :7000 listener)
+
+## NEGATIVE (requested paths)
+HostAttached — not found in host binaries searched
+disableAirPlay — only Mac mirroring helper in shared cache, not HomePod gate
+literal port 7000 / RAOP service strings — not in sharingd or mediaremoted

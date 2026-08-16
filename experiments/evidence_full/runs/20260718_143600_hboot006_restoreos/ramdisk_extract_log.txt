@@ -1,0 +1,5 @@
+Archive:  /Users/<USER>/Downloads/AudioAccessory5,1_26.5_23L471_Restore.ipsw
+  inflating: 094-55401-084.dmg       
+  inflating: 094-56310-084.dmg       
+  inflating: 094-55401-084.dmg.trustcache  
+  inflating: 094-56310-084.dmg.trustcache  

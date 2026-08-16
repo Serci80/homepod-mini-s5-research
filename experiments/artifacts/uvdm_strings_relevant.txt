@@ -1,0 +1,126 @@
+AppleUVDMEndpoint
+_AppleUVDMLibFactory
+sIOCFPlugInVTable / sAppleUVDMLibVTable (nm)
+16AppleUVDMLibPriv
+AppleUVDMEndpoint
+--- kernelcache (evidence H_IPSW1) relevant ---
+7466:Enable Path MTU Discovery
+7660:Path MTU Discovery Black Hole Detection
+7662:Path MTU Discovery Black Hole Detection lowered MSS
+8902:IPv6 Multicast Listener Discovery
+9213:IPv6 Secure Neighbor Discovery
+14680:IOUC %s missing IOUserClientEntitlements property
+14681:IOUC %s had IOUserClientEntitlementswith value not boolean false or string
+15087:IOUserClientEntitlements
+22627:wctStartHs20Discovery
+22628:wctStopHs20Discovery
+22644:AciP2PStartDiscovery
+22645:AciP2PStopDiscovery
+22722:AciNanFastDiscovery
+22876:AciNanDiscoveryResult
+30890:IOUserClientEntitlements
+33887:IOUserClientEntitlements
+44913:IOUserClientEntitlements
+48961:IOUserClientEntitlements
+51898:hpmDisableAppleUVDMSOP
+51900:hpmDisableAppleUVDMSOPp
+52226:IOPortTransportProtocolAppleUVDM
+52228:handleAppleUVDMEnumUpdated
+55361:IOUserClientEntitlements
+63461:IOUserClientEntitlements
+65790:AppleSEPDiscovery
+65791:site.AppleSEPDiscovery
+65793:/Library/Caches/com.apple.xbs/<UUID_REDACTED>/TemporaryDirectory.w2enaV/Sources/AppleSEPManager/AppleSEPDiscovery.cpp
+65794:AppleSEPDiscovery.cpp
+65796:void AppleSEPDiscovery::_init(AppleSEPManager *)
+65798:void AppleSEPDiscovery::_msgReceived(void *, void *)
+65814:IOReturn AppleSEPDiscovery::_getEndpointInfoGated(void *, uint32_t *)
+65817:bool AppleSEPDiscovery::endpointIsAdvertised(uint32_t)
+65818:IOReturn AppleSEPDiscovery::_endpointIsAdvertisedGated(uint32_t *, bool *)
+65822:void AppleSEPDiscovery::_exposeNub(const discovery_endpoint_info_t *)
+66257:static IOReturn AppleSEPUserClient::DispatchDiscoveryGetEndpointInfo(AppleSEPUserClient *, void *, IOExternalMethodArguments *)
+68470:IOUserClientEntitlements
+69450:IOUserClientEntitlements
+71473:readAccessoryInfo
+71519:IOUserClientEntitlements
+72251:IOUserClientEntitlements
+75508:AppleUVDMUserClient
+75509:site.AppleUVDMUserClient
+75511:%s::%s - Provider not an AppleUVDMEndpoint
+75516:IOUserClientEntitlements
+75517:com.apple.private.AppleUVDMUserClient.access
+75519:%s::%s - User client does NOT have admin priviledge!
+75529:readAccess
+75535:writeAccess
+75537:writeStream
+75539:readStream
+75541:lockBus
+75543:unlockBus
+75544:getTransportParameters
+75545:AppleUVDMEndpointInterface
+75546:site.AppleUVDMEndpointInterface
+75577:AppleUVDMEndpoint
+75578:site.AppleUVDMEndpoint
+75583:%s::%s - [%s] Provider not IOPortTransportProtocolAppleUVDM
+75589:AppleUVDMUserClient
+75594:AppleUVDM.kext/PlugIns/AppleUVDMLib.plugin
+75595:<UUID_REDACTED>
+75607:EP Unused
+75608:Discovery
+75609:Charger FW Update Protocol
+75610:Charger Telemetry Update
+75611:IECS Protocol
+75612:Diagnostic Tester
+75613:Charger Authentication
+75616:writeStream
+75619:readStream
+75621:readAccess
+75623:writeAccess
+75624:AppleUVDMAceInterface
+75625:site.AppleUVDMAceInterface
+75629:%s::%s - No AppleUVDM version
+75643:%s::%s - Message length exceeds maximum supported by this PD controller (%u > %u). See getTransportParameters.
+75661:IOPortTransportProtocolAppleUVDM
+75662:site.IOPortTransportProtocolAppleUVDM
+75676:AppleUVDM
+75706:readAccessForStart
+75725:AppleUVDMPDControllerInterface
+75726:site.AppleUVDMPDControllerInterface
+75731:lockBus
+82836: FILS Discovery frames will be included in scan results
+83443:Discovery
+83444:Assisted Discovery
+83445:Discovery + Infra Stream
+83475:Assisted Discovery Multi Channel
+83485:AWDL Fast Discovery
+83486:AWDL Fast Discovery and infra priority
+83493:Long Discovery
+83532:ExitFastDiscovery
+83533:DiscoveryTimeout
+83870:%s[%d] : Received UMI with kUnicastMIOptionsFastDiscoveryStart from peer %02X:%02X:%02X:%02X:%02X:%02X
+83891:%s[%d]: Received AF with peer RTGDiscoveryActive updated to %s
+83966:%s:%d %02X:%02X:%02X:%02X:%02X:%02X Peeroffloadfull(%u), Peer-version(0x%X), ServiceParamflag(0x%X), miTLVSize(%lu), MI Payload Overflowed Peers count(%u), block_mdnsTx(%u), serviceDiscovery3 %u
+84097:awdl_disable_serviceDiscovery3
+84098:%s::%s bootarg set _disable_serviceDiscovery3 -> %u
+84133:%s::%s: boot-args, setting Assisted Discovery timer to %s
+84360:assistedDiscoveryInRetroModeEnabled
+84398:%s: User configured _assistedDiscoveryInRetroModeEnabled %u -> %u 
+84598:%s: Peer [%02X:%02X:%02X:%02X:%02X:%02X] acked FastDiscovery start UMI request
+84713:%s allowed:%d option:%llu threshold:%u noRegistrations:%d cachedPeerCount:%u fastDiscoveryInactive:%d fastDiscoveryOnSince:%u
+84794:%s[%d]: Moving to Low Power on dwell channel from Long Discovery 
+84795:%s[%d]: Moving to Long Discovery on dwell channel from low power 
+84796:%s[%d]: Moving to LP from Long Discovery 
+84838:%s::%s  Setting Real Time Idle / Discovery mode: InfraAssist On 
+84842:%s  Force FastDiscovery mode: fastDiscovery: %u, infra allowed 
+84843:%s  Force FastDiscovery mode: fastDiscovery: %u
+84844:%s  Already in FastDiscovery mode 
+84845:%s  Force FastDiscovery mode: fastDiscovery: %u 
+84850:%s::%s: not rangeable: suspending kAwdlScheduleStateAssistedDiscoveryMultiCh for initiator
+84851:%s::%s: rangeable: allowing  kAwdlScheduleStateAssistedDiscoveryMultiCh
+84852:%s::%s  new_requested_state:%s change to kAwdlScheduleStateInfraRealTimeNoCachedPeersDiscovery 
+85214:handleAssistedDiscoveryTrafficReg
+85397:%s::%s() Exiting AssistedDiscovery mode %d[msec] after it started, exit reason: %s
+85398:clearAssistedDiscoveryState
+85448:%s[%d] : New Peer %02X:%02X:%02X:%02X:%02X:%02X discovered and fastDiscovery is active and peer fastDiscovery:%u
+85479:%s::%s() exiting critical AssistedDiscovery period
+85480:handleAssistedDiscoveryTimedOut

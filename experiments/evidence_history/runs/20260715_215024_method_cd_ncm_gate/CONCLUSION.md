@@ -15,7 +15,7 @@ ncm_companion_open_fe80_and_169254=True
 ## Labels
 - BEWIESEN: Unter Mac-USB BootedOS bleibt WiFi-Browse=0 und RTSP_ok=0 über Baseline+NCM-Probe+CD-Watch (Gate unverändert).
 - BEWIESEN: :7000 auf fe80%en12 und fe80%en13 (Peer) ist CLOSED/REFUSED — nicht OPEN (tcp_rtsp_ncm_fe80.txt).
-- BEWIESEN: Companion :49152/:49153 auf denselben NCM-fe80-Peers und 169.254.131.183 sind OPEN (NCM-IP-Pfad lebt; nur :7000 zu).
+- BEWIESEN: Companion :49152/:49153 auf denselben NCM-fe80-Peers und <PRIVATE_IP> sind OPEN (NCM-IP-Pfad lebt; nur :7000 zu).
 - BEWIESEN: WiFi <PRIVATE_IP>:7000 ebenfalls CLOSED/REFUSED — Gate ist nicht NCM-spezifisch „anders offen“.
 - BEWIESEN: Kein RTSP_OK über NCM-Pfad.
 - BEWIESEN: CoreDevice blieb in allen 12 Watch-Samples + Probes `connected`; soft disrupt ohne Effekt.

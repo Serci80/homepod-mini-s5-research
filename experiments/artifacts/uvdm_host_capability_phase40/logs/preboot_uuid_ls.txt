@@ -1,0 +1,12 @@
+total 0
+drwxrwxrwx  11 root            wheel   352 Dec 21  2025 .
+drwxr-xr-x   7 root            wheel   224 Nov 14  2025 ..
+drwxrwxrwx   3 root            wheel    96 Aug  5  2025 Library
+drwxr-xr-x   4 root            wheel   128 Dec 21  2025 PreLoginData
+drwxrwxrwx   3 root            wheel    96 Aug  5  2025 System
+drwxrwxrwx   5 root            wheel   160 Dec 21  2025 boot
+drwxrwxrwx   3 root            wheel    96 Dec 21  2025 cryptex1
+drwxr-xr-x   3 root            wheel    96 Dec 21  2025 etc
+drwxr-xr-x  70 _nsurlsessiond  wheel  2240 Dec 21  2025 restore
+drwxr-xr-x   4 root            wheel   128 Oct 17  2025 usr
+drwxr-xr-x   3 root            wheel    96 Aug  5  2025 var

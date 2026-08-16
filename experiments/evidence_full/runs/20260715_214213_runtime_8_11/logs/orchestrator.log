@@ -1,0 +1,6 @@
+[2026-07-15T19:42:13Z] === Baseline (Mac-USB expected) ===
+[2026-07-15T19:42:34Z] === #8 Mac communication idle vs active ===
+[2026-07-15T19:43:23Z] === #9 CoreDevice connected vs disrupt ===
+[2026-07-15T19:44:36Z] === #10 Finder closed vs open ===
+[2026-07-15T19:45:39Z] === #11 NCM unused vs active traffic ===
+[2026-07-15T19:46:31Z] DONE /Users/<USER>/Desktop/HomePod_Recovery_Research/evidence/runs/20260715_214213_runtime_8_11

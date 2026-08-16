@@ -1,0 +1,68 @@
+   • Loading symbol cache file...
+
+-[HPAInsufficientPower _checkInsufficientPower]
+0x19f0bf03c:  88 de 24 b0   adrp	x8, 0x1e8c90000
+0x19f0bf040:  00 ed 43 f9   ldr	x0, [x8, #0x7d8] ; "0\x9f\xb5p"
+0x19f0bf044:  77 9f 07 14   b	_objc_msgSend$insufficientPowerToBoot
+
++[SBUtils(InsufficientPower) insufficientPowerToBoot]
+0x19f0bf048:  7f 23 03 d5   pacibsp
+0x19f0bf04c:  ff 03 07 d1   sub	sp, sp, #0x1c0
+0x19f0bf050:  fc 6f 17 a9   stp	x28, x27, [sp, #0x170]
+0x19f0bf054:  f8 5f 18 a9   stp	x24, x23, [sp, #0x180]
+0x19f0bf058:  f6 57 19 a9   stp	x22, x21, [sp, #0x190]
+0x19f0bf05c:  f4 4f 1a a9   stp	x20, x19, [sp, #0x1a0]
+0x19f0bf060:  fd 7b 1b a9   stp	fp, lr, [sp, #0x1b0]
+0x19f0bf064:  fd c3 06 91   add	fp, sp, #0x1b0
+0x19f0bf068:  68 7e 24 90   adrp	x8, 0x1e808b000
+0x19f0bf06c:  08 e9 44 f9   ldr	x8, [x8, #0x9d0] ; _ptr.___stack_chk_guard
+0x19f0bf070:  08 01 40 f9   ldr	x8, [x8]
+0x19f0bf074:  a8 83 1b f8   stur	x8, [fp, #-0x48]
+0x19f0bf078:  93 de 24 b0   adrp	x19, 0x1e8c90000
+0x19f0bf07c:  60 ee 43 f9   ldr	x0, [x19, #0x7d8] ; "0\x9f\xb5p"
+0x19f0bf080:  70 9a 07 94   bl	_objc_msgSend$hasInternalPowerAdapter
+0x19f0bf084:  80 0a 00 37   tbnz	w0, #0, loc_19f0bf1d4 ; ⤵ 0x150
+0x19f0bf088:  60 ee 43 f9   ldr	x0, [x19, #0x7d8]
+0x19f0bf08c:  25 a1 07 94   bl	_objc_msgSend$isInternalBuild
+0x19f0bf090:  f3 03 00 aa   mov	x19, x0
+0x19f0bf094:  95 de 24 b0   adrp	x21, 0x1e8c90000
+0x19f0bf098:  a0 46 43 f9   ldr	x0, [x21, #0x688] ; "Xr\xb5p"
+0x19f0bf09c:  02 09 80 52   mov	w2, #0x48
+0x19f0bf0a0:  38 8d 07 94   bl	_objc_msgSend$boolForDefault:
+0x19f0bf0a4:  60 00 00 36   tbz	w0, #0, loc_19f0bf0b0 ; ⤵ 0xc
+0x19f0bf0a8:  34 00 80 52   mov	w20, #0x1
+0x19f0bf0ac:  05 00 00 14   b	loc_19f0bf0c0 ; ⤵ 0x14
+0x19f0bf0b0:  ; loc_19f0bf0b0
+0x19f0bf0b0:  a0 46 43 f9   ldr	x0, [x21, #0x688]
+0x19f0bf0b4:  22 09 80 52   mov	w2, #0x49
+0x19f0bf0b8:  32 8d 07 94   bl	_objc_msgSend$boolForDefault:
+0x19f0bf0bc:  f4 03 00 aa   mov	x20, x0
+0x19f0bf0c0:  ; loc_19f0bf0c0
+0x19f0bf0c0:  f8 43 00 91   add	x24, sp, #0x10
+0x19f0bf0c4:  a0 46 43 f9   ldr	x0, [x21, #0x688]
+0x19f0bf0c8:  62 0f 80 52   mov	w2, #0x7b
+0x19f0bf0cc:  2d 8d 07 94   bl	_objc_msgSend$boolForDefault:
+0x19f0bf0d0:  f5 03 00 aa   mov	x21, x0
+0x19f0bf0d4:  a3 f7 04 94   bl	_SBLogHandleUtils.6531
+0x19f0bf0d8:  fd 03 1d aa   mov	fp, fp
+0x19f0bf0dc:  ed 42 b7 94   bl	_objc_retainAutoreleasedReturnValue_stub
+0x19f0bf0e0:  f6 03 00 aa   mov	x22, x0
+0x19f0bf0e4:  21 00 80 52   mov	w1, #0x1
+0x19f0bf0e8:  5e 43 b7 94   bl	_os_log_type_enabled_stub
+0x19f0bf0ec:  e0 02 00 34   cbz	w0, loc_19f0bf148 ; ⤵ 0x5c
+0x19f0bf0f0:  08 0c 00 f0   adrp	x8, 0x19f242000
+0x19f0bf0f4:  00 ad 40 fd   ldr	d0, [x8, #0x158]
+0x19f0bf0f8:  e0 c3 00 bd   str	s0, [sp, #0xc0]
+0x19f0bf0fc:  c8 6c 2a d0   adrp	x8, 0x1f3e59000
+0x19f0bf100:  08 21 31 91   add	x8, x8, #0xc48 ; _ptr.__NSCFConstantString
+0x19f0bf104:  08 43 0b f8   stur	x8, [x24, #0xb4]
+0x19f0bf108:  08 80 80 52   mov	w8, #0x400
+0x19f0bf10c:  e8 9b 01 79   strh	w8, [sp, #0xcc]
+0x19f0bf110:  13 e3 0b b8   stur	w19, [x24, #0xbe]
+0x19f0bf114:  e8 a7 01 79   strh	w8, [sp, #0xd2]
+0x19f0bf118:  f4 d7 00 b9   str	w20, [sp, #0xd4]
+0x19f0bf11c:  e8 b3 01 79   strh	w8, [sp, #0xd8]
+0x19f0bf120:  15 a3 0c b8   stur	w21, [x24, #0xca]
+0x19f0bf124:  e0 ff ff 90   adrp	x0, 0x19f0bb000
+0x19f0bf128:  00 00 00 91   add	x0, x0, #0 ; "\xcf\xfa\xed\xfe\f"
+

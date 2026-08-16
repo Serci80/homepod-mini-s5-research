@@ -1,0 +1,121 @@
+00000001000024d4	cmp	w19, #0x0
+00000001000024d8	mov	w8, #0x2
+00000001000024dc	ldr	w9, [x0]
+00000001000024e0	adrp	x10, 28 ; 0x10001e000
+00000001000024e4	ldr	d0, [x10, #0xf8]
+00000001000024e8	cinc	w0, w8, ne
+00000001000024ec	str	s0, [sp, #0xd0]
+00000001000024f0	str	w9, [sp, #0xd4]
+00000001000024f4	mov	w8, #0x8
+00000001000024f8	str	w8, [sp, #0x8]
+00000001000024fc	add	x8, sp, #0xd0
+0000000100002500	str	x8, [sp]
+0000000100002504	adrp	x4, -2 ; 0x100000000
+0000000100002508	add	x4, x4, #0x0
+000000010000250c	adrp	x20, 34 ; 0x100024000
+0000000100002510	ldr	x20, [x20, #0xd50] ; literal pool symbol address: __os_log_default
+0000000100002514	adrp	x7, 30 ; 0x100020000
+0000000100002518	add	x7, x7, #0xe40 ; literal pool for: "assertion failure: \"signal(2, (void (*)(int))1)\" -> %{errno}d"
+000000010000251c	add	x1, sp, #0x30
+0000000100002520	sub	x2, x29, #0xd0
+0000000100002524	mov	w3, #0x50
+0000000100002528	mov	x5, x20
+000000010000252c	mov	w6, #0x10
+0000000100002530	bl	0x10001cd2c ; symbol stub for: __os_log_send_and_compose_impl
+0000000100002534	mov	x19, x0
+0000000100002538	mov	x0, x20
+000000010000253c	bl	0x10001d17c ; symbol stub for: _objc_release
+0000000100002540	ldr	x0, [sp, #0x30]
+0000000100002544	mov	x1, x19
+0000000100002548	bl	0x10001ccfc ; symbol stub for: __os_crash_msg
+000000010000254c	bl	0x10001b580
+0000000100002550	brk	#0x1
+0000000100002554	adrp	x1, 34 ; 0x100024000
+0000000100002558	ldr	x1, [x1, #0xd38] ; literal pool symbol address: __dispatch_main_q
+000000010000255c	adrp	x2, 35 ; 0x100025000
+0000000100002560	add	x2, x2, #0x170
+0000000100002564	bl	0x10001d41c ; symbol stub for: _remote_device_browse_present
+0000000100002568	bl	0x10001ce0c ; symbol stub for: _dispatch_main
+000000010000256c	bl	0x10001ccbc ; symbol stub for: ___stack_chk_fail
+0000000100002570	bl	0x10001d03c ; symbol stub for: _local_device_copy_description
+0000000100002574	mov	x20, x0
+0000000100002578	bl	0x10001d05c ; symbol stub for: _local_device_copy_service_names
+000000010000257c	mov	x21, x0
+0000000100002580	bl	0x10001d04c ; symbol stub for: _local_device_copy_identity
+0000000100002584	mov	x19, x0
+0000000100002588	cbz	x20, 0x10000273c
+000000010000258c	cbz	x21, 0x10000273c
+0000000100002590	mov	x0, x20
+0000000100002594	bl	0x10001d18c ; symbol stub for: _objc_retain
+0000000100002598	mov	x20, x0
+000000010000259c	mov	x0, x21
+00000001000025a0	bl	0x10001d18c ; symbol stub for: _objc_retain
+00000001000025a4	mov	x22, x0
+00000001000025a8	adrp	x0, 30 ; 0x100020000
+00000001000025ac	add	x0, x0, #0x2c4 ; literal pool for: "Local device"
+00000001000025b0	bl	0x10001d30c ; symbol stub for: _puts
+00000001000025b4	adrp	x1, 29 ; 0x10001f000
+00000001000025b8	add	x1, x1, #0x765 ; literal pool for: "properties"
+00000001000025bc	mov	x0, x20
+00000001000025c0	bl	0x10001db2c ; symbol stub for: _xpc_dictionary_get_dictionary
+00000001000025c4	mov	x29, x29
+00000001000025c8	bl	0x10001d1ac ; symbol stub for: _objc_retainAutoreleasedReturnValue
+00000001000025cc	mov	x21, x0
+00000001000025d0	adrp	x1, 29 ; 0x10001f000
+00000001000025d4	add	x1, x1, #0x770 ; literal pool for: "UUID"
+00000001000025d8	mov	x0, x20
+00000001000025dc	bl	0x10001db5c ; symbol stub for: _xpc_dictionary_get_uuid
+00000001000025e0	cbz	x0, 0x100002610
+00000001000025e4	mov	x8, #-0x5555555555555556
+00000001000025e8	stur	x8, [x24, #0x7d]
+00000001000025ec	movi.16b	v0, #0xaa
+00000001000025f0	stp	q0, q0, [x29, #-0xd0]
+00000001000025f4	sub	x23, x29, #0xd0
+00000001000025f8	sub	x1, x29, #0xd0
+00000001000025fc	bl	0x10001da7c ; symbol stub for: _uuid_unparse
+0000000100002600	str	x23, [sp]
+0000000100002604	adrp	x0, 29 ; 0x10001f000
+0000000100002608	add	x0, x0, #0x547 ; literal pool for: "\tUUID: %s\n"
+000000010000260c	bl	0x10001d2dc ; symbol stub for: _printf
+0000000100002610	adrp	x1, 29 ; 0x10001f000
+0000000100002614	add	x1, x1, #0x775 ; literal pool for: "device_messaging_protocol_version"
+0000000100002618	mov	x0, x20
+000000010000261c	bl	0x10001db4c ; symbol stub for: _xpc_dictionary_get_uint64
+0000000100002620	str	x0, [sp]
+0000000100002624	adrp	x0, 29 ; 0x10001f000
+0000000100002628	add	x0, x0, #0x58a ; literal pool for: "\tMessaging Protocol Version: %llu\n"
+000000010000262c	bl	0x10001d2dc ; symbol stub for: _printf
+0000000100002630	adrp	x1, 29 ; 0x10001f000
+0000000100002634	add	x1, x1, #0x797 ; literal pool for: "ProductType"
+0000000100002638	mov	x0, x21
+000000010000263c	bl	0x10001db3c ; symbol stub for: _xpc_dictionary_get_string
+0000000100002640	cbz	x0, 0x100002654
+0000000100002644	str	x0, [sp]
+0000000100002648	adrp	x0, 29 ; 0x10001f000
+000000010000264c	add	x0, x0, #0x552 ; literal pool for: "\tProduct Type: %s\n"
+0000000100002650	bl	0x10001d2dc ; symbol stub for: _printf
+0000000100002654	adrp	x1, 29 ; 0x10001f000
+0000000100002658	add	x1, x1, #0x7a3 ; literal pool for: "BuildVersion"
+000000010000265c	mov	x0, x21
+0000000100002660	bl	0x10001db3c ; symbol stub for: _xpc_dictionary_get_string
+0000000100002664	mov	x23, x0
+0000000100002668	adrp	x1, 29 ; 0x10001f000
+000000010000266c	add	x1, x1, #0x7b0 ; literal pool for: "OSVersion"
+0000000100002670	mov	x0, x21
+0000000100002674	bl	0x10001db3c ; symbol stub for: _xpc_dictionary_get_string
+0000000100002678	mov	x24, x0
+000000010000267c	adrp	x1, 29 ; 0x10001f000
+0000000100002680	add	x1, x1, #0x30e ; literal pool for: "AppleInternal"
+0000000100002684	mov	x0, x21
+0000000100002688	bl	0x10001db0c ; symbol stub for: _xpc_dictionary_get_bool
+000000010000268c	cbz	x23, 0x1000026c0
+0000000100002690	cbz	x24, 0x1000026c0
+0000000100002694	adrp	x8, 30 ; 0x100020000
+0000000100002698	add	x8, x8, #0x2f8 ; literal pool for: ""
+000000010000269c	adrp	x9, 29 ; 0x10001f000
+00000001000026a0	add	x9, x9, #0x57b ; literal pool for: " AppleInternal"
+00000001000026a4	cmp	w0, #0x0
+00000001000026a8	csel	x8, x9, x8, ne
+00000001000026ac	stp	x24, x23, [sp]
+00000001000026b0	str	x8, [sp, #0x10]
+00000001000026b4	adrp	x0, 29 ; 0x10001f000

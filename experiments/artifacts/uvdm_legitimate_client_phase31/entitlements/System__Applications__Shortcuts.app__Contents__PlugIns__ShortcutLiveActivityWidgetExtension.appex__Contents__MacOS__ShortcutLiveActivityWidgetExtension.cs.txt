@@ -1,0 +1,21 @@
+Executable=/System/Applications/Shortcuts.app/Contents/PlugIns/ShortcutLiveActivityWidgetExtension.appex/Contents/MacOS/ShortcutLiveActivityWidgetExtension
+Identifier=com.apple.shortcuts.ShortcutLiveActivityWidget
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=1319 flags=0x0(none) hashes=30+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=ee56776693d26b6063e3a574cafcde627034c28d
+CandidateCDHashFull sha256=ee56776693d26b6063e3a574cafcde627034c28de829f0cd9e1b8f016f947056
+Hash choices=sha256
+CMSDigest=ee56776693d26b6063e3a574cafcde627034c28de829f0cd9e1b8f016f947056
+CMSDigestType=2
+CDHash=ee56776693d26b6063e3a574cafcde627034c28d
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 9:31:50 AM
+Info.plist entries=23
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=96

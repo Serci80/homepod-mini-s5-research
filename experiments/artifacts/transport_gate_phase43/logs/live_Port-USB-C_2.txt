@@ -1,0 +1,723 @@
++-o Port-USB-C@2  <class AppleHPMInterfaceType10, id 0x1000007db, registered, matched, active, busy 0 (84 ms), retain 28>
+    | |   |   |   |   | {
+    | |   |   |   |   |   "IOFunctionParent00000169" = <>
+    | |   |   |   |   |   "IOAccessoryActivePowerMode" = 1
+    | |   |   |   |   |   "PortTypeDescription" = "USB-C"
+    | |   |   |   |   |   "IOPersonalityPublisher" = "com.apple.driver.AppleHPM"
+    | |   |   |   |   |   "FeaturesEnabled" = ("TRM","LDCM","Power In")
+    | |   |   |   |   |   "FW Version" = <00633000>
+    | |   |   |   |   |   "ActiveCable" = No
+    | |   |   |   |   |   "IOAccessoryPowerMode" = 1
+    | |   |   |   |   |   "IOMatchCategory" = "IODefaultMatchCategory"
+    | |   |   |   |   |   "ConnectionCount" = 1
+    | |   |   |   |   |   "LDCM_StateDescription" = "Idle"
+    | |   |   |   |   |   "IOAccessoryUSBConnectType" = 0
+    | |   |   |   |   |   "Pin Configuration" = {"sbu1"=0,"tx1"=1,"rx2"=0,"tx2"=0,"sbu2"=0,"rx1"=2}
+    | |   |   |   |   |   "SOPPID" = <"w">
+    | |   |   |   |   |   "IOMatchedAtBoot" = Yes
+    | |   |   |   |   |   "IOProbeScore" = 110
+    | |   |   |   |   |   "IOClass" = "AppleHPMInterfaceType10"
+    | |   |   |   |   |   "IOAccessoryPowerCurrentLimits" = (0,0,0,0,0)
+    | |   |   |   |   |   "LDCM_State" = 1
+    | |   |   |   |   |   "IOGeneralInterest" = "IOCommand is not serializable"
+    | |   |   |   |   |   "IOAccessoryPrimaryDevicePort" = 258
+    | |   |   |   |   |   "Boot Flags" = <810400000100101e00000000>
+    | |   |   |   |   |   "OpticalCable" = No
+    | |   |   |   |   |   "Description" = "Port-USB-C@2"
+    | |   |   |   |   |   "HPM Mode Block Active" = No
+    | |   |   |   |   |   "CFBundleIdentifier" = "com.apple.driver.AppleHPM"
+    | |   |   |   |   |   "BuiltIn" = Yes
+    | |   |   |   |   |   "LDCM_UserOverrideActive" = No
+    | |   |   |   |   |   "AppLoaded Count" = 1
+    | |   |   |   |   |   "IOAccessoryManagerType" = 3
+    | |   |   |   |   |   "SOPMfgString" = "HomePod"
+    | |   |   |   |   |   "TransportsProvisioned" = ("CC")
+    | |   |   |   |   |   "Overcurrent Count" = 0
+    | |   |   |   |   |   "LDCMPin" = 1
+    | |   |   |   |   |   "IOAccessoryUSBSuperSpeedActive" = No
+    | |   |   |   |   |   "IOAccessorySleepPowerCurrentLimit" = 0
+    | |   |   |   |   |   "AuthorizationRequired" = No
+    | |   |   |   |   |   "Metadata" = {}
+    | |   |   |   |   |   "IOAccessoryUSBConnectString" = "None"
+    | |   |   |   |   |   "TransportsSupported" = ("CC","USB2","USB3","CIO","DisplayPort")
+    | |   |   |   |   |   "IOAccessoryUSBConnectTypePublished" = 0
+    | |   |   |   |   |   "CFBundleIdentifierKernel" = "com.apple.driver.AppleHPM"
+    | |   |   |   |   |   "IOAccessoryUSBActive" = Yes
+    | |   |   |   |   |   "IOAccessorySupportedPowerModes" = (1,3)
+    | |   |   |   |   |   "UserAuthorizationStatusDescription" = "Not Required"
+    | |   |   |   |   |   "HPDAsserted" = No
+    | |   |   |   |   |   "PortDescription" = "Port-USB-C@2"
+    | |   |   |   |   |   "TransportsUnauthorized" = ()
+    | |   |   |   |   |   "ConnectionActive" = No
+    | |   |   |   |   |   "DisplayPortPinAssignment" = 0
+    | |   |   |   |   |   "PortType" = 2
+    | |   |   |   |   |   "AutoMatched" = No
+    | |   |   |   |   |   "PlugOrientation" = 0
+    | |   |   |   |   |   "IOProviderClass" = "AppleHPMDeviceHAL"
+    | |   |   |   |   |   "IOAccessoryID" = 100
+    | |   |   |   |   |   "LDCMPinDescription" = "Reference"
+    | |   |   |   |   |   "IOAccessoryUSBModeType" = 4
+    | |   |   |   |   |   "FeaturesSupported" = ("TRM","LDCM","Power In")
+    | |   |   |   |   |   "LDCM_LiquidDetected" = No
+    | |   |   |   |   |   "SOPVID" = <05ac>
+    | |   |   |   |   |   "IOAccessoryManagerSleepPower" = No
+    | |   |   |   |   |   "HChk" = <000000000000>
+    | |   |   |   |   |   "IOPowerManagement" = {"DevicePowerState"=1,"CurrentPowerState"=1,"CapabilityFlags"=32768,"MaxPowerState"=1}
+    | |   |   |   |   |   "LDCM_MeasurementStatusDescription" = "No Error"
+    | |   |   |   |   |   "PortNumber" = 2
+    | |   |   |   |   |   "TransportsActive" = ()
+    | |   |   |   |   |   "LDCM_MitigationsEnabled" = No
+    | |   |   |   |   |   "Plug Event Count" = 3
+    | |   |   |   |   |   "UserAuthorizationStatus" = 0
+    | |   |   |   |   |   "AccessoryMode" = 0
+    | |   |   |   |   |   "SOP UVDM Update Count" = 0
+    | |   |   |   |   |   "LDCM_MeasurementStatus" = 0
+    | |   |   |   |   |   "IOAccessoryDetect" = No
+    | |   |   |   |   | }
+    | |   |   |   |   | 
+    | |   |   |   |   +-o CC  <class IOPortTransportStateCC, id 0x1000007f1, registered, matched, active, busy 0 (37 ms), retain 9>
+    | |   |   |   |   |   {
+    | |   |   |   |   |     "TRM_TransportSupervised" = No
+    | |   |   |   |   |     "ParentPortType" = 2
+    | |   |   |   |   |     "ParentPortBuiltIn" = Yes
+    | |   |   |   |   |     "ParentBuiltInPortType" = 2
+    | |   |   |   |   |     "AuthenticationStatus" = 0
+    | |   |   |   |   |     "HashStatus" = 0
+    | |   |   |   |   |     "HashStatusDescription" = "Not Set"
+    | |   |   |   |   |     "Index" = 0
+    | |   |   |   |   |     "Tunneled" = No
+    | |   |   |   |   |     "ParentPortTypeDescription" = "USB-C"
+    | |   |   |   |   |     "TransportType" = 1
+    | |   |   |   |   |     "AuthenticationStatusDescription" = "Idle"
+    | |   |   |   |   |     "ParentBuiltInPortNumber" = 2
+    | |   |   |   |   |     "IOUserClientClass" = "IOPortTransportUserClient"
+    | |   |   |   |   |     "ParentPortNumber" = 2
+    | |   |   |   |   |     "DriverStatusDescription" = "Not Monitored"
+    | |   |   |   |   |     "AuthorizationRequired" = No
+    | |   |   |   |   |     "Metadata" = {}
+    | |   |   |   |   |     "AuthenticationRequired" = No
+    | |   |   |   |   |     "TransportTypeDescription" = "CC"
+    | |   |   |   |   |     "AuthorizationStatus" = 0
+    | |   |   |   |   |     "ParentBuiltInPortTypeDescription" = "USB-C"
+    | |   |   |   |   |     "TransportDescription" = "Port-USB-C@2/CC"
+    | |   |   |   |   |     "DriverStatus" = 0
+    | |   |   |   |   |     "IOGeneralInterest" = "IOCommand is not serializable"
+    | |   |   |   |   |     "Active" = No
+    | |   |   |   |   |     "AuthorizationStatusDescription" = "Not Required"
+    | |   |   |   |   |   }
+    | |   |   |   |   |   
+    | |   |   |   |   +-o LDCM  <class AppleHPMLDCMType2, id 0x1000007f2, registered, matched, active, busy 0 (21 ms), retain 10>
+    | |   |   |   |   | | {
+    | |   |   |   |   | |   "ParentPortType" = 2
+    | |   |   |   |   | |   "StateDescription" = "Hardware Controlled"
+    | |   |   |   |   | |   "ParentBuiltInPortType" = 2
+    | |   |   |   |   | |   "ArchitectureVersion" = 4
+    | |   |   |   |   | |   "FeatureTypeDescription" = "LDCM"
+    | |   |   |   |   | |   "MitigationsEnabled" = No
+    | |   |   |   |   | |   "FeatureType" = 2
+    | |   |   |   |   | |   "LiquidDetected" = No
+    | |   |   |   |   | |   "ParentPortTypeDescription" = "USB-C"
+    | |   |   |   |   | |   "MitigationsStatus" = 0
+    | |   |   |   |   | |   "ParentBuiltInPortNumber" = 2
+    | |   |   |   |   | |   "IOUserClientClass" = "IOPortFeatureLDCMUserClient"
+    | |   |   |   |   | |   "ParentPortNumber" = 2
+    | |   |   |   |   | |   "UserOverrideActive" = No
+    | |   |   |   |   | |   "State" = 0
+    | |   |   |   |   | |   "Metadata" = {}
+    | |   |   |   |   | |   "FirmwareVersion" = "003.0063"
+    | |   |   |   |   | |   "MeasurementStatus" = 0
+    | |   |   |   |   | |   "Description" = "Port-USB-C@2/LDCM"
+    | |   |   |   |   | |   "ParentBuiltInPortTypeDescription" = "USB-C"
+    | |   |   |   |   | |   "HardwareVersion" = 1
+    | |   |   |   |   | |   "Data" = <000010ad1c01401e23f756d1b2fe280000000000602761270d00681c7a1ca54ea94e0e200c2060229a19c0109919affa42ff0000008c00>
+    | |   |   |   |   | |   "MitigationsSupported" = No
+    | |   |   |   |   | |   "MeasurementStatusDescription" = "No Error"
+    | |   |   |   |   | | }
+    | |   |   |   |   | | 
+    | |   |   |   |   | +-o IOPortFeatureLDCMUserClient  <class IOPortFeatureLDCMUserClient, id 0x100000ca7, !registered, !matched, active, busy 0, retain 5>
+    | |   |   |   |   |     {
+    | |   |   |   |   |       "IOUserClientDefaultLocking" = Yes
+    | |   |   |   |   |       "IOUserClientCreator" = "pid 185, liquiddetectiond"
+    | |   |   |   |   |       "IOUserClientDefaultLockingSingleThreadExternalMethod" = Yes
+    | |   |   |   |   |       "IOUserClientEntitlements" = "com.apple.iokit.IOPortFamily"
+    | |   |   |   |   |       "IOUserClientDefaultLockingSetProperties" = Yes
+    | |   |   |   |   |     }
+    | |   |   |   |   |     
+    | |   |   |   |   +-o Power In  <class IOPortFeaturePowerIn, id 0x10000083e, registered, matched, active, busy 0 (10 ms), retain 9>
+    | |   |   |   |       {
+    | |   |   |   |         "Active" = No
+    | |   |   |   |         "ParentPortTypeDescription" = "USB-C"
+    | |   |   |   |         "Metadata" = {}
+    | |   |   |   |         "Description" = "Port-USB-C@2/Power In"
+    | |   |   |   |         "ParentBuiltInPortNumber" = 2
+    | |   |   |   |         "IOUserClientClass" = "IOPortFeatureUserClient"
+    | |   |   |   |         "FeatureTypeDescription" = "Power In"
+    | |   |   |   |         "ParentPortType" = 2
+    | |   |   |   |         "ParentBuiltInPortType" = 2
+    | |   |   |   |         "ParentPortNumber" = 2
+    | |   |   |   |         "FeatureType" = 3
+    | |   |   |   |         "ParentBuiltInPortTypeDescription" = "USB-C"
+    | |   |   |   |       }
+    | |   |   |   |       
+    | |   |   |   +-o AppleHPMUserClient  <class AppleHPMUserClient, id 0x100000cc4, !registered, !matched, active, busy 0, retain 5>
+    | |   |   |       {
+    | |   |   |         "IOUserClientCreator" = "pid 367, UARPUpdaterServi"
+    | |   |   |         "IOUserClientDefaultLocking" = Yes
+    | |   |   |       }
+    | |   |   |       
+    | |   |   +-o hpm5@8  <class AppleARMSPMIDevice, id 0x1000004d3, registered, matched, active, busy 0 (33 ms), retain 9>
+    | |   |     | {
+    | |   |     |   "rid" = <05000000>
+    | |   |     |   "IOInterruptSpecifiers" = (<3f000000>,<45000000>,<47000000>)
+    | |   |     |   "AAPL,phandle" = <08010000>
+    | |   |     |   "IOReportLegendPublic" = Yes
+    | |   |     |   "IOInterruptControllers" = ("IOInterruptController00000105","IOInterruptController00000105","IOInterruptController00000105")
+    | |   |     |   "IOUserClientClass" = "AppleARMSPMIDeviceUserClient"
+    | |   |     |   "transports-supported" = <>
+    | |   |     |   "features-supported" = <03000000>
+    | |   |     |   "interrupt-parent" = <05010000>
+    | |   |     |   "port-type" = <11000000>
+    | |   |     |   "name" = <"hpm5">
+    | |   |     |   "compatible" = <"usbc,sn201202x,spmi">
+    | |   |     |   "interrupts" = <3f0000004500000047000000>
+    | |   |     |   "interrupt-type" = <000000000200000003000000>
+    | |   |     |   "hpm-class-type" = <0b000000>
+    | |   |     |   "tag-number" = <02000000>
+    | |   |     |   "port-number" = <01000000>
+    | |   |     |   "IOReportLegend" = ({"IOReportGroupName"="Interrupt Statistics (by index)","IOReportChannels"=((5291294645182070784,4295098369,"               First Level Interrupt Handler Count"),(5291294645182070785,4295098369,"              Second Level Interrupt Handler Count"),(5291294645182070786,4295098369,"        First Level Interrupt Handler Time (MATUs)"),(5291294645182070787,4295098369,"   Second Level Interrupt Handler CPU Time (MATUs)"),(5291294645182070788,4295098369,"Second Level Interrupt Handler System Time (MATUs)")),"IOReportChannelInfo"={"IOReportChannelUnit"=0},"IOReportSubGroupName"="hpm5 1"},{"IOReportGroupName"="Interrupt Statistics (by index)","IOReportChannels"=((5291294645182136320,4295098369,"               First Level Interrupt Handler Count"),(5291294645182136321,4295098369,"              Second Level Interrupt Handler Count"),(5291294645182136322,4295098369,"        First Level Interrupt Handler Time (MATUs)"),(5291294645182136323,4295098369,"   Second Level Interrupt Handler CPU Time (MATUs)"),(5291294645182136324,4295098369,"Second Level Interrupt Handler System Time (MATUs)")),"IOReportChannelInfo"={"IOReportChannelUnit"=0},"IOReportSubGroupName"="hpm5 2"},{"IOReportGroupName"="Interrupt Statistics (by index)","IOReportChannels"=((5291294645182005248,4295098369,"               First Level Interrupt Handler Count"),(5291294645182005249,4295098369,"              Second Level Interrupt Handler Count"),(5291294645182005250,4295098369,"        First Level Interrupt Handler Time (MATUs)"),(5291294645182005251,4295098369,"   Second Level Interrupt Handler CPU Time (MATUs)"),(5291294645182005252,4295098369,"Second Level Interrupt Handler System Time (MATUs)")),"IOReportChannelInfo"={"IOReportChannelUnit"=0},"IOReportSubGroupName"="hpm5 0"})
+    | |   |     |   "aod" = <4f0000002f311334>
+    | |   |     |   "usbc-update-protocol" = <01000000>
+    | |   |     |   "reg" = <080000000300000000000000040000000000000000000000>
+    | |   |     |   "dock" = <6a010000>
+    | |   |     | }
+    | |   |     | 
+    | |   |     +-o AppleHPMARMSPMI  <class AppleHPMARMSPMI, id 0x100000505, registered, matched, active, busy 0 (23 ms), retain 11>
+    | |   |       | {
+    | |   |       |   "IOClass" = "AppleHPMARMSPMI"
+    | |   |       |   "CFBundleIdentifier" = "com.apple.driver.AppleHPM"
+    | |   |       |   "IOProviderClass" = "AppleARMSPMIDevice"
+    | |   |       |   "IOCFPlugInTypes" = {"<UUID_REDACTED>"="AppleHPM.kext/Contents/PlugIns/AppleHPMLib.plugin"}
+    | |   |       |   "IOPowerManagement" = {"ChildrenPowerState"=1,"CurrentPowerState"=1,"CapabilityFlags"=32768,"MaxPowerState"=1,"DriverPowerState"=1}
+    | |   |       |   "IOUserClientClass" = "AppleHPMUserClient"
+    | |   |       |   "IOProbeScore" = 0
+    | |   |       |   "IONameMatch" = "usbc,sn201202x,spmi"
+    | |   |       |   "IOMatchedAtBoot" = Yes
+    | |   |       |   "IOMatchCategory" = "IODefaultMatchCategory"
+    | |   |       |   "HPM RTPC Enabled" = Yes
+    | |   |       |   "RID" = 5
+    | |   |       |   "HPM In RTPC" = Yes
+    | |   |       |   "IONameMatched" = "usbc,sn201202x,spmi"
+    | |   |       |   "IOPersonalityPublisher" = "com.apple.driver.AppleHPM"
+    | |   |       |   "CFBundleIdentifierKernel" = "com.apple.driver.AppleHPM"
+    | |   |       | }
+    | |   |       | 
+    | |   |       +-o AppleHPMDeviceHALType3@8  <class AppleHPMDeviceHALType3, id 0x10000050b, registered, matched, active, busy 0 (23 ms), retain 9>
+    | |   |       | | {
+    | |   |       | |   "I2C Read Failed" = No
+    | |   |       | |   "HPM Mode Register on Boot" = <"APP ">
+    | |   |       | |   "Status Reg" = 268435456
+    | |   |       | |   "Version" = 3171072
+    | |   |       | |   "Revision" = 34
+    | |   |       | |   "Data Status Reg" = 0
+    | |   |       | |   "CF VID Status Reg" = <00000000000000000000000000000000000000000000>
+    | |   |       | |   "RID" = 5
+    | |   |       | |   "UUID" = "DCF1C125-F95D-0F18-FAC4-654DCF5DFE69"
+    | |   |       | |   "Address" = 8
+    | |   |       | |   "Device ID" = 33628197
+    | |   |       | |   "Revision ID" = 164
+    | |   |       | |   "Vendor ID" = 40
+    | |   |       | | }
+    | |   |       | | 
+    | |   |       | +-o Port-MagSafe 3@1  <class AppleHPMInterfaceType11, id 0x100000860, registered, matched, active, busy 0 (5 ms), retain 19>
+    | |   |       |   | {
+    | |   |       |   |   "IOAccessoryActivePowerMode" = 1
+    | |   |       |   |   "PortTypeDescription" = "MagSafe 3"
+    | |   |       |   |   "FeaturesEnabled" = ("Power In")
+    | |   |       |   |   "IOPersonalityPublisher" = "com.apple.driver.AppleHPM"
+    | |   |       |   |   "FW Version" = <00633000>
+    | |   |       |   |   "ActiveCable" = No
+    | |   |       |   |   "IOAccessoryPowerMode" = 1
+    | |   |       |   |   "IOMatchCategory" = "IODefaultMatchCategory"
+    | |   |       |   |   "ConnectionCount" = 0
+    | |   |       |   |   "IOAccessoryUSBConnectType" = 0
+    | |   |       |   |   "Pin Configuration" = {"sbu1"=0,"tx1"=0,"rx2"=0,"tx2"=0,"sbu2"=0,"rx1"=0}
+    | |   |       |   |   "IOMatchedAtBoot" = Yes
+    | |   |       |   |   "IOProbeScore" = 110
+    | |   |       |   |   "IOClass" = "AppleHPMInterfaceType11"
+    | |   |       |   |   "IOAccessoryPowerCurrentLimits" = (0,0,0,0,0)
+    | |   |       |   |   "IOAccessoryPrimaryDevicePort" = 261
+    | |   |       |   |   "Boot Flags" = <410210000180031e00000000>
+    | |   |       |   |   "OpticalCable" = No
+    | |   |       |   |   "Description" = "Port-MagSafe 3@1"
+    | |   |       |   |   "HPM Mode Block Active" = No
+    | |   |       |   |   "CFBundleIdentifier" = "com.apple.driver.AppleHPM"
+    | |   |       |   |   "BuiltIn" = Yes
+    | |   |       |   |   "AppLoaded Count" = 1
+    | |   |       |   |   "IOAccessoryManagerType" = 3
+    | |   |       |   |   "TransportsProvisioned" = ("CC")
+    | |   |       |   |   "Overcurrent Count" = 0
+    | |   |       |   |   "IOAccessorySleepPowerCurrentLimit" = 0
+    | |   |       |   |   "AuthorizationRequired" = No
+    | |   |       |   |   "Metadata" = {}
+    | |   |       |   |   "TransportsSupported" = ()
+    | |   |       |   |   "IOAccessoryUSBConnectTypePublished" = 0
+    | |   |       |   |   "CFBundleIdentifierKernel" = "com.apple.driver.AppleHPM"
+    | |   |       |   |   "IOAccessoryUSBActive" = Yes
+    | |   |       |   |   "IOAccessorySupportedPowerModes" = (1,3)
+    | |   |       |   |   "UserAuthorizationStatusDescription" = "Not Required"
+    | |   |       |   |   "HPDAsserted" = No
+    | |   |       |   |   "IOFunctionParent0000016A" = <>
+    | |   |       |   |   "PortDescription" = "Port-MagSafe 3@1"
+    | |   |       |   |   "ConnectionActive" = No
+    | |   |       |   |   "DisplayPortPinAssignment" = 0
+    | |   |       |   |   "PortType" = 17
+    | |   |       |   |   "AutoMatched" = No
+    | |   |       |   |   "PlugOrientation" = 0
+    | |   |       |   |   "IOProviderClass" = "AppleHPMDeviceHAL"
+    | |   |       |   |   "IOAccessoryID" = 100
+    | |   |       |   |   "IOAccessoryUSBModeType" = 4
+    | |   |       |   |   "FeaturesSupported" = ("Power In")
+    | |   |       |   |   "IOAccessoryManagerSleepPower" = No
+    | |   |       |   |   "HChk" = <630000000000>
+    | |   |       |   |   "IOPowerManagement" = {"DevicePowerState"=1,"CurrentPowerState"=1,"CapabilityFlags"=32768,"MaxPowerState"=1}
+    | |   |       |   |   "PortNumber" = 1
+    | |   |       |   |   "TransportsActive" = ()
+    | |   |       |   |   "Plug Event Count" = 1
+    | |   |       |   |   "UserAuthorizationStatus" = 0
+    | |   |       |   |   "AccessoryMode" = 0
+    | |   |       |   |   "SOP UVDM Update Count" = 0
+    | |   |       |   |   "IOAccessoryDetect" = No
+    | |   |       |   | }
+    | |   |       |   | 
+    | |   |       |   +-o CC  <class IOPortTransportStateCC, id 0x100000898, registered, matched, active, busy 0 (5 ms), retain 10>
+    | |   |       |   |   {
+    | |   |       |   |     "TRM_TransportSupervised" = No
+    | |   |       |   |     "ParentPortType" = 17
+    | |   |       |   |     "ParentPortBuiltIn" = Yes
+    | |   |       |   |     "ParentBuiltInPortType" = 17
+    | |   |       |   |     "AuthenticationStatus" = 0
+    | |   |       |   |     "HashStatus" = 0
+    | |   |       |   |     "HashStatusDescription" = "Not Set"
+    | |   |       |   |     "Index" = 0
+    | |   |       |   |     "Tunneled" = No
+    | |   |       |   |     "ParentPortTypeDescription" = "MagSafe 3"
+    | |   |       |   |     "TransportType" = 1
+    | |   |       |   |     "AuthenticationStatusDescription" = "Idle"
+    | |   |       |   |     "ParentBuiltInPortNumber" = 1
+    | |   |       |   |     "IOUserClientClass" = "IOPortTransportUserClient"
+    | |   |       |   |     "ParentPortNumber" = 1
+    | |   |       |   |     "DriverStatusDescription" = "Not Monitored"
+    | |   |       |   |     "AuthorizationRequired" = No
+    | |   |       |   |     "Metadata" = {}
+    | |   |       |   |     "AuthenticationRequired" = No
+    | |   |       |   |     "TransportTypeDescription" = "CC"
+    | |   |       |   |     "AuthorizationStatus" = 0
+    | |   |       |   |     "ParentBuiltInPortTypeDescription" = "MagSafe 3"
+    | |   |       |   |     "TransportDescription" = "Port-MagSafe 3@1/CC"
+    | |   |       |   |     "DriverStatus" = 0
+    | |   |       |   |     "IOGeneralInterest" = "IOCommand is not serializable"
+    | |   |       |   |     "Active" = No
+    | |   |       |   |     "AuthorizationStatusDescription" = "Not Required"
+    | |   |       |   |   }
+    | |   |       |   |   
+    | |   |       |   +-o Power In  <class IOPortFeaturePowerIn, id 0x10000089d, registered, matched, active, busy 0 (4 ms), retain 9>
+    | |   |       |       {
+    | |   |       |         "Active" = No
+    | |   |       |         "ParentPortTypeDescription" = "MagSafe 3"
+    | |   |       |         "Metadata" = {}
+    | |   |       |         "Description" = "Port-MagSafe 3@1/Power In"
+    | |   |       |         "ParentBuiltInPortNumber" = 1
+    | |   |       |         "IOUserClientClass" = "IOPortFeatureUserClient"
+    | |   |       |         "FeatureTypeDescription" = "Power In"
+    | |   |       |         "ParentPortType" = 17
+    | |   |       |         "ParentBuiltInPortType" = 17
+    | |   |       |         "ParentPortNumber" = 1
+    | |   |       |         "FeatureType" = 3
+    | |   |       |         "ParentBuiltInPortTypeDescription" = "MagSafe 3"
+    | |   |       |       }
+    | |   |       |       
+    | |   |       +-o AppleHPMUserClient  <class AppleHPMUserClient, id 0x100000cc5, !registered, !matched, active, busy 0, retain 5>
+    | |   |           {
+    | |   |             "IOUserClientCreator" = "pid 367, UARPUpdaterServi"
+    | |   |             "IOUserClientDefaultLocking" = Yes
+    | |   |           }
+    | |   |           
+    | |   +-o disp0@8000000  <class AppleARMIODevice, id 0x100000359, registered, matched, active, busy 0 (271 ms), retain 9>
+    | |   | | {
+    | |   | |   "IOInterruptSpecifiers" = (<9d020000>,<b0020000>,<a0020000>,<9f020000>,<9e020000>,<a5020000>,<9b020000>,<a9020000>,<a4020000>)
+    | |   | |   "aot-power" = <01000000>
+    | |   | |   "clock-gates" = <3a0100003a0100003901000038010000>
+    | |   | |   "dot-pitch" = <e0000000>
+    | |   | |   "AAPL,phandle" = <09010000>
+    | |   | |   "IODeviceMemory" = (({"address"=13019119616,"length"=12713984}),({"address"=13055033344,"length"=65536}),({"address"=13056507904,"length"=16384}),({"address"=13061062656,"length"=8388608}),({"address"=15074328576,"length"=770048}))
+    | |   | |   "display-default-color" = <00000000>
+    | |   | |   "function-bw_req_interrupt0" = <b60000005152494235000000>
+    | |   | |   "temperature-compensation" = <00000000>
+    | |   | |   "display-timing-info" = <0004000032000000330000003200000058020000da0000000600000032000000>
+    | |   | |   "function-pmu_ram_access" = <d4000000556d61724c41434401004000>
+    | |   | |   "max-scaling-ratio" = <00000400>
+    | |   | |   "iommu-parent" = <1001000011010000>
+    | |   | |   "function-mcc_dataset" = <9b0000005344244d>
+    | |   | |   "IOInterruptControllers" = ("IOInterruptController0000009C","IOInterruptController0000009C","IOInterruptController0000009C","IOInterruptController0000009C","IOInterruptController0000009C","IOInterruptController0000009C","IOInterruptController0000009C","IOInterruptController0000009C","IOInterruptController0000009C")
+    | |   | |   "name" = <"disp0">
+    | |   | |   "interrupt-parent" = <9c000000>
+    | |   | |   "function-pcc_update" = <6b01000055434350>
+    | |   | |   "compatible" = <"disp0,t8132">
+    | |   | |   "clock-ids" = <6c010000af010000>
+    | |   | |   "interrupts" = <9d020000b0020000a00200009f0200009e020000a50200009b020000a9020000a4020000>
+    | |   | |   "bics-param-set" = <b2000000>
+    | |   | |   "color-accuracy-index" = <b2000000>
+    | |   | |   "device_type" = <"display-subsystem">
+    | |   | |   "KSF_version" = <01000000>
+    | |   | |   "power-gates" = <3a0100003a0100003901000038010000>
+    | |   | |   "reg" = <00000008010000000000c200000000000000240a01000000000001000000000000803a0a0100000000400000000000000000800a010000000000800000000000000080820100000000c00b0000000000>
+    | |   | | }
+    | |   | | 
+    | |   | +-o IOMobileFramebufferShim  <class IOMobileFramebufferShim, id 0x100000798, registered, matched, active, busy 0 (4 ms), retain 16>
+    | |   |   | {
+    | |   |   |   "PCC0DBLCTrinityEnable" = Yes
+    | |   |   |   "IOMFBScalingLimits" = {"YUVLayer_MaxScale"=4,"YUVLayer_MinScaleFraction"=2,"RGBLayer_MinScaleFraction"=2,"RGBLayer_MaxScale"=4}
+    | |   |   |   "GCPEnabled" = No
+    | |   |   |   "GPBandwidth" = 0
+    | |   |   |   "TemperatureStructVersion2D" = 1
+    | |   |   |   "IOMFBSecureIndicatorSDRFactor" = 65536
+    | |   |   |   "IOMFBBrightnessCompensationEnable" = Yes
+    | |   |   |   "GCPRangeMapGamma" = 99442
+    | |   |   |   "PanelLayout" = 0
+    | |   |   |   "IOMFBSupportsGPLite" = Yes
+    | |   |   |   "PCCStabilityThresholdAOT" = 50000
+    | |   |   |   "IOMFBNumLayers" = {"FullFrameRequired"=0,"MaxNumLayers"=3}
+    | |   |   |   "IOMFBDigitalDimmingLevel" = 130761
+    | |   |   |   "DispPerfState" = 1
+    | |   |   |   "IOMFB_KTRACE_API_VERSION" = "3.1"
+    | |   |   |   "IOMFBDoPODBoost" = No
+    | |   |   |   "APTDefaultGrayValue" = 255
+    | |   |   |   "IOMFBStatsTapPoint" = 1
+    | |   |   |   "enableAmbientLightSensorStatistics" = No
+    | |   |   |   "APTPDCTemperature" = 2319319
+    | |   |   |   "IONameMatch" = ("disp0,t8132","dispext0,t8132","dispext1,t8132")
+    | |   |   |   "DisplayHeight" = 1664
+    | |   |   |   "enable2DTemperatureCorrection" = No
+    | |   |   |   "IOClass" = "IOMobileFramebufferShim"
+    | |   |   |   "DebugUInt32" = 0
+    | |   |   |   "IOMFBBrightnessLevelMA" = 18446744073709551615
+    | |   |   |   "PixelCaptureBlockMask" = 0
+    | |   |   |   "TimingElements" = ({"StandardType"=0,"DiscreteMediaRefreshRates"=(),"ElementType"=0,"IsSplit"=No,"IsPromoted"=No,"IsInterlaced"=No,"HorizontalAttributes"={"Total"=2640,"Active"=2560,"PixelRepetition"=0,"PreciseSyncRate"=6877358,"BackPorch"=40,"SyncWidth"=32,"FrontPorch"=8,"SyncPolarity"=1,"SyncRate"=6881280},"VerticalAttributes"={"Total"=1749,"Active"=1664,"PixelRepetition"=0,"PreciseSyncRate"=3932166,"BackPorch"=44,"SyncWidth"=8,"FrontPorch"=33,"SyncPolarity"=1,"SyncRate"=3932160},"UnsafeColorElementIDs"=(),"Score"=16356,"MinimumVariableRefreshRate"=0,"ColorModes"=({"ElementData"=<0800000000000000000000001000000000000000000000000000000000000000>,"StandardType"=0,"Score"=240999,"IsVirtual"=No,"ID"=1,"PixelEncoding"=0,"ElementType"=1,"SupportsDSC"=0,"EOTF"=0,"Colorimetry"=16,"DynamicRange"=0,"Depth"=8}),"IsOverscanned"=No,"IsVirtual"=No,"ElementData"=<00000000500a0000000a0000200000002800000008000000aef068000100000000000000d506000080060000080000002c0000002100000006003c000100000000000000505383100d00000000000000>,"IsPreferred"=Yes,"ScanInformation"=0,"TimingType"=3,"DSCRequiredColorElementIDs"=(),"ID"=2,"AspectRatio"=13,"MaximumVariableRefreshRate"=0,"ValidPixelEncodings"=1,"PreciseAspectRatio"=100824})
+    | |   |   |   "IOMFBMaxSrcPixels" = {"MaxSrcRectTotal"=33177600,"MaxSrcBufferHeight"=16384,"MaxVideoSrcDownscalingWidth"=11088,"PixelClock"=300000000,"IOMFBCompressionSupport"=1,"IOMFBAsyncRGBCompressionSupport"=1,"MaxSrcRectWidthForPipe"=(5120,0,0,0),"MaxSrcRectHeightForPipe"=(4320,4320,4320,4320),"MaxSrcBufferWidth"=16384,"IOMFBMaxCompressedSizeInBytes"=0,"MaxSrcRectWidth"=7680,"VideoClock"=138521008}
+    | |   |   |   "APTEnableCA" = No
+    | |   |   |   "CMPixelCaptureLocation" = 11
+    | |   |   |   "RuntimeProperty::frameInfoTraceEnable" = No
+    | |   |   |   "APTEnableEvents" = No
+    | |   |   |   "enableDBMMode" = Yes
+    | |   |   |   "enableBLMSloper" = Yes
+    | |   |   |   "color-accuracy-index" = 178
+    | |   |   |   "PreferredTimingElements" = ({"StandardType"=0,"DiscreteMediaRefreshRates"=(),"ElementType"=0,"IsSplit"=No,"IsPromoted"=No,"IsInterlaced"=No,"HorizontalAttributes"={"Total"=2640,"Active"=2560,"PixelRepetition"=0,"PreciseSyncRate"=6877358,"BackPorch"=40,"SyncWidth"=32,"FrontPorch"=8,"SyncPolarity"=1,"SyncRate"=6881280},"VerticalAttributes"={"Total"=1749,"Active"=1664,"PixelRepetition"=0,"PreciseSyncRate"=3932166,"BackPorch"=44,"SyncWidth"=8,"FrontPorch"=33,"SyncPolarity"=1,"SyncRate"=3932160},"UnsafeColorElementIDs"=(),"Score"=16356,"MinimumVariableRefreshRate"=0,"ColorModes"=({"ElementData"=<0800000000000000000000001000000000000000000000000000000000000000>,"StandardType"=0,"Score"=240999,"IsVirtual"=No,"ID"=1,"PixelEncoding"=0,"ElementType"=1,"SupportsDSC"=0,"EOTF"=0,"Colorimetry"=16,"DynamicRange"=0,"Depth"=8}),"IsOverscanned"=No,"IsVirtual"=No,"ElementData"=<00000000500a0000000a0000200000002800000008000000aef068000100000000000000d506000080060000080000002c0000002100000006003c000100000000000000505383100d00000000000000>,"IsPreferred"=Yes,"ScanInformation"=0,"TimingType"=3,"DSCRequiredColorElementIDs"=(),"ID"=2,"AspectRatio"=13,"MaximumVariableRefreshRate"=0,"ValidPixelEncodings"=1,"PreciseAspectRatio"=100824})
+    | |   |   |   "IOMFBWPASupported" = 1
+    | |   |   |   "enablePixelCapture" = No
+    | |   |   |   "APTEnableCDFD" = No
+    | |   |   |   "PDCSaveRepeatUnstablePCC" = Yes
+    | |   |   |   "IOFunctionParent00000109" = <>
+    | |   |   |   "IOMFBSupportsICC" = Yes
+    | |   |   |   "NormalModeActive" = Yes
+    | |   |   |   "BLMPowergateEnable" = Yes
+    | |   |   |   "GCPDisablesTwilightLumaComp" = Yes
+    | |   |   |   "AmbientBrightness" = 2585302
+    | |   |   |   "DisableBConBoot" = 0
+    | |   |   |   "DisplayPipeStrideRequirements" = {"StrideLinearHorizontal"=64,"StrideLinearVertical"=1}
+    | |   |   |   "requestPixelBacklightModulation" = No
+    | |   |   |   "set0DTempSensorValue" = 18446744073709551615
+    | |   |   |   "RTPLCBLNitsScaler" = 65536
+    | |   |   |   "GP0PixelCaptureLocation" = 10
+    | |   |   |   "CMDegammaMethod" = 0
+    | |   |   |   "CECorrectionFactor" = 65536
+    | |   |   |   "MaxVideoSrcDownscalingWidth" = 11088
+    | |   |   |   "IOMFBTemperatureCompensationEnable" = Yes
+    | |   |   |   "PCCCabalEnable" = Yes
+    | |   |   |   "DisableTempComp" = No
+    | |   |   |   "IOMFBIndicatorNitsCap" = 34385756
+    | |   |   |   "GCPBypassesEDRPixels" = Yes
+    | |   |   |   "enableLinearToPanel" = Yes
+    | |   |   |   "enableDefaultTemperatureCorrection" = No
+    | |   |   |   "PDCSettleCount" = 1
+    | |   |   |   "IOProbeScore" = 0
+    | |   |   |   "BLMStandbyEnable" = No
+    | |   |   |   "IdleCachingMethod" = 2
+    | |   |   |   "APTResetCA" = No
+    | |   |   |   "BLMAHMode" = 2
+    | |   |   |   "IOMFBContrastEnhancerStrength" = 182
+    | |   |   |   "AODFixedRR" = 0
+    | |   |   |   "SupportRelbufInfoCb" = 0
+    | |   |   |   "IOMatchCategory" = "IODefaultMatchCategory"
+    | |   |   |   "QMSVRREnableConfig" = 0
+    | |   |   |   "IOMFBSupportsYFlip" = Yes
+    | |   |   |   "overdriveCompCutoff" = 0
+    | |   |   |   "DisplayPipePlaneBaseAlignment" = {"DefaultStride"=0,"LinearX_Alignment"=64,"LinearY_Alignment"=1,"PlaneBaseAlignmentLinear"=64}
+    | |   |   |   "CFBundleIdentifier" = "com.apple.driver.AppleMobileDispH16G-DCP"
+    | |   |   |   "BacklightMatching" = {"IOPropertyMatch"={"backlight-control"=Yes}}
+    | |   |   |   "maxPeakBpp" = 0
+    | |   |   |   "IOMFBPPASupported" = 1
+    | |   |   |   "GPLiteMaxSrcSz" = 0
+    | |   |   |   "maxAverageBpp" = 0
+    | |   |   |   "IOMFBBrightnessLevelIDAC" = 18446744073709551615
+    | |   |   |   "IOMFBIndicatorBrightnessNits" = 65536
+    | |   |   |   "PCC2DEnable" = Yes
+    | |   |   |   "APTPDCEnableRepeat" = No
+    | |   |   |   "IOPersonalityPublisher" = "com.apple.driver.AppleMobileDispH16G-DCP"
+    | |   |   |   "ean-mode-caching" = 0
+    | |   |   |   "PDCGlobalTemp" = 0
+    | |   |   |   "GCPManuallyControlled" = No
+    | |   |   |   "IOPowerManagement" = {"CapabilityFlags"=32768,"MaxPowerState"=1,"CurrentPowerState"=1}
+    | |   |   |   "usePodBoostAtRTPLCFDLUT" = No
+    | |   |   |   "APTEnableConfigExpired" = Yes
+    | |   |   |   "APTPDCEnable" = Yes
+    | |   |   |   "AODWaitForWalkdown" = 1
+    | |   |   |   "APTPDCEnablePM" = 1
+    | |   |   |   "enableGPAlphaDiv" = Yes
+    | |   |   |   "use0DSensorFor2DTemp" = No
+    | |   |   |   "IOMFB Debug Info" = {}
+    | |   |   |   "IOMFBSupportsXFlip" = Yes
+    | |   |   |   "edrScaleinGP" = Yes
+    | |   |   |   "BICSSaveYielding" = 1
+    | |   |   |   "PCCEnable" = Yes
+    | |   |   |   "darkBoot" = No
+    | |   |   |   "APTPanicOnStuckPolarity" = No
+    | |   |   |   "AOTEnable" = No
+    | |   |   |   "ADP is generic pipe" = Yes
+    | |   |   |   "enableLatLeakComp" = Yes
+    | |   |   |   "BLMPLimitCfg" = 1
+    | |   |   |   "BLMVLEDManual" = 220
+    | |   |   |   "ACSSSupported" = No
+    | |   |   |   "Brightness_Scale" = 69007
+    | |   |   |   "IOMFBPODBoost" = 65536
+    | |   |   |   "PDCDataVersion" = 17801
+    | |   |   |   "DisplayClock" = 180077296
+    | |   |   |   "BLNitsCap" = 20643894
+    | |   |   |   "APTPanicOnChargeParity" = No
+    | |   |   |   "IOMFBBICSType" = 0
+    | |   |   |   "BlendPixelCaptureLocation" = 1
+    | |   |   |   "MaxDisplayBandwidthLimitKey" = {"MaxGPLiteBandwidthLimitKey"=3900,"MaxGPBandwidthLimitKey"=12800,"MaxGPSumBandwidthLimitKey"=23000}
+    | |   |   |   "M3TimingParameters" = {"subframe-interrupt-time-lines"=1642,"subframe-duration-nclks"=399999,"display-lead-time-nclks"=25667,"initial-vbi-advance-lines"=2,"initial-subframe-irq-time-lines"=1642,"vbi-advance-lines"=2}
+    | |   |   |   "DPTimingModeId" = 2
+    | |   |   |   "GP1PixelCaptureLocation" = 10
+    | |   |   |   "APTFixedRR" = 0
+    | |   |   |   "SPLCSupported" = No
+    | |   |   |   "ChargeValuesPublish" = No
+    | |   |   |   "PixelClock" = 300000000
+    | |   |   |   "DisplayWidth" = 2560
+    | |   |   |   "bics_mode" = 0
+    | |   |   |   "ccParamsVersion" = 2
+    | |   |   |   "enableDisplayTMDpc" = Yes
+    | |   |   |   "IONameMatched" = "disp0,t8132"
+    | |   |   |   "PCC0DBLCEnable" = Yes
+    | |   |   |   "PixelCaptureConfig" = 0
+    | |   |   |   "ammoliteStrength" = 0
+    | |   |   |   "FFR_table_index" = 0
+    | |   |   |   "IOMFBAllowAnnouncingPTS" = Yes
+    | |   |   |   "clockRatio" = 141933
+    | |   |   |   "enableDither" = Yes
+    | |   |   |   "NormalModeEnable" = Yes
+    | |   |   |   "SupportsAOT1HzOptimizations" = No
+    | |   |   |   "enableDarkEnhancer" = Yes
+    | |   |   |   "uniformity2D" = Yes
+    | |   |   |   "FrameInfoForRepeats" = No
+    | |   |   |   "IOMFBSecureIndicatorFactor" = 65536
+    | |   |   |   "BLMAHUPCount" = 0
+    | |   |   |   "SupportsAOTPowerSaving" = No
+    | |   |   |   "DisplayAttributes" = {"TiledDisplayInfo"={},"ProductAttributes"={"ManufacturerID"="00-10-fa","ProductID"=61801092953153,"LegacyManufacturerID"=1552},"DisplayAllocation"={"ExtraPipes"=0,"MainUFP"=0,"UseSingleTile"=No,"PeerUFP"=0}}
+    | |   |   |   "IOProviderClass" = "AppleARMIODevice"
+    | |   |   |   "ColorElements" = ({"ElementData"=<0800000000000000000000001000000000000000000000000000000000000000>,"StandardType"=0,"Score"=240999,"IsVirtual"=No,"ID"=1,"PixelEncoding"=0,"ElementType"=1,"SupportsDSC"=0,"EOTF"=0,"Colorimetry"=16,"DynamicRange"=0,"Depth"=8})
+    | |   |   |   "ProxScanPosition" = 0
+    | |   |   |   "PDCSaveLongFrames" = Yes
+    | |   |   |   "ALSSSupported" = Yes
+    | |   |   |   "APTEnableDefaultGray" = Yes
+    | |   |   |   "enableLAC" = Yes
+    | |   |   |   "IOMFBSecureContentFactor" = 65536
+    | |   |   |   "defaultTemperatureCorrectionValue" = 18446744073709551615
+    | |   |   |   "IdleState" = 5
+    | |   |   |   "QoSDebug" = 1
+    | |   |   |   "VideoClock" = 138521008
+    | |   |   |   "ProxScanPlan" = 18446744073709551615
+    | |   |   |   "IOMFBBrightnessLevel" = 7360113
+    | |   |   |   "DCPIndex" = 0
+    | |   |   |   "InitialPanelTemperature" = 2057175
+    | |   |   |   "forcePixelBacklightModulation" = 2
+    | |   |   |   "IOGeneralInterest" = "IOCommand is not serializable"
+    | |   |   |   "enablePulseWidthMaximization" = 0
+    | |   |   |   "BLMAHOutputFreq" = 0
+    | |   |   |   "RTPLCBLNitsCap" = 34406488
+    | |   |   |   "APTEnablePRC" = No
+    | |   |   |   "CFBundleIdentifierKernel" = "com.apple.driver.AppleMobileDispH16G-DCP"
+    | |   |   |   "SystemConsoleMode" = No
+    | |   |   |   "brightnessCorrectionB" = 65536
+    | |   |   |   "enableGPDeringing" = Yes
+    | |   |   |   "ADCLLoadAll" = No
+    | |   |   |   "ForceSecureAnimation" = No
+    | |   |   |   "IOMatchedAtBoot" = Yes
+    | |   |   |   "APTPanicOnChargeOOB" = No
+    | |   |   |   "APTEventsMask" = 0
+    | |   |   |   "W40a_Blending_OK" = 1
+    | |   |   |   "BLMAHOutputLogEnable" = No
+    | |   |   |   "Panel_ID" = "FP1HJU009F40000G29+A+5A2F560451B5AC+PROD+B527652855291+Y02350509Y20750619+520T2450GM36709A55V504H00052K52C06610J5A5722905+625301308530330153033453041153041D530410153041B5"
+    | |   |   |   "APTEnableLogs" = No
+    | |   |   |   "WPCPixelCaptureLocation" = 2
+    | |   |   |   "BLMAHStatsLogEnable" = No
+    | |   |   |   "GCPStrength" = 0
+    | |   |   |   "PCCEnableLogs" = No
+    | |   |   |   "APTDevice" = No
+    | |   |   |   "twilightStrength" = 0
+    | |   |   |   "RuntimeProperty::registerTraceEnable" = No
+    | |   |   |   "PCCStabilityThreshold" = 9
+    | |   |   |   "IOMFBDisplayRefresh" = {"displayRefreshStepMachTime"=0,"displayRefreshStep"=0,"displayMaxRefreshInterval"=71579924,"displayMinRefreshInterval"=71579924,"displayMinRefreshIntervalMachTime"=399999,"displayMaxRefreshIntervalMachTime"=399999}
+    | |   |   |   "BlendOutputCSCMethod" = 0
+    | |   |   |   "IOMFBSupports2DBL" = No
+    | |   |   |   "APTLimitRefreshRate" = No
+    | |   |   |   "disableBLKSFComp" = No
+    | |   |   |   "brightnessCorrection" = 65536
+    | |   |   |   "ChargeValuesReset" = No
+    | |   |   |   "enableGamutMapper" = Yes
+    | |   |   |   "DisableDisplayOptimize" = 0
+    | |   |   | }
+    | |   |   | 
+    | |   |   +-o IOMobileFramebufferUserClient  <class IOMobileFramebufferUserClient, id 0x100000ab2, !registered, !matched, active, busy 0, retain 6>
+    | |   |   |   {
+    | |   |   |     "IOUserClientCreator" = "pid 168, WindowServer"
+    | |   |   |   }
+    | |   |   |   
+    | |   |   +-o IOMobileFramebufferUserClient  <class IOMobileFramebufferUserClient, id 0x100000ab4, !registered, !matched, active, busy 0, retain 5>
+    | |   |   |   {
+    | |   |   |     "IOUserClientCreator" = "pid 168, WindowServer"
+    | |   |   |   }
+    | |   |   |   
+    | |   |   +-o IOMobileFramebufferUserClient  <class IOMobileFramebufferUserClient, id 0x100000afd, !registered, !matched, active, busy 0, retain 5>
+    | |   |   |   {
+    | |   |   |     "IOUserClientCreator" = "pid 98, UserEventAgent"
+    | |   |   |   }
+    | |   |   |   
+    | |   |   +-o IOMobileFramebufferUserClient  <class IOMobileFramebufferUserClient, id 0x100000d69, !registered, !matched, active, busy 0, retain 5>
+    | |   |       {
+    | |   |         "IOUserClientCreator" = "pid 392, PerfPowerService"
+    | |   |       }
+    | |   |       
+    | |   +-o dcp0-expert@882B8044  <class AppleARMIODevice, id 0x10000035b, registered, matched, active, busy 0 (178 ms), retain 8>
+    | |   | | {
+    | |   | |   "reg" = <44802b88010000000c0000000000000000000388010000000400000000000000>
+    | |   | |   "dcp-controls-value-off" = <00000000>
+    | |   | |   "join-power-plane" = <01000000>
+    | |   | |   "compatible" = <"dcp-expert-v1">
+    | |   | |   "role" = <"DCP">
+    | |   | |   "IODeviceMemory" = (({"address"=15169454148,"length"=12}),({"address"=15166799872,"length"=4}))
+    | |   | |   "dcp-controls-reg-index" = <01000000>
+    | |   | |   "dcp-controls-value-on" = <10000000>
+    | |   | |   "device_type" = <"dcp-expert">
+    | |   | |   "AAPL,phandle" = <0a010000>
+    | |   | |   "name" = <"dcp0-expert">
+    | |   | | }
+    | |   | | 
+    | |   | +-o AppleDCPExpert  <class AppleDCPExpert, id 0x1000003bf, registered, matched, active, busy 0 (3 ms), retain 34>
+    | |   |     {
+    | |   |       "IOClass" = "AppleDCPExpert"
+    | |   |       "CFBundleIdentifier" = "com.apple.driver.AppleDCP"
+    | |   |       "IOProviderClass" = "AppleARMIODevice"
+    | |   |       "IOPowerManagement" = {"ChildrenPowerState"=1,"DevicePowerState"=1,"CurrentPowerState"=1,"CapabilityFlags"=2,"MaxPowerState"=1}
+    | |   |       "DCPExpertPowerState" = 1
+    | |   |       "IOProbeScore" = 0
+    | |   |       "IONameMatch" = "dcp-expert-v1"
+    | |   |       "IOMatchedAtBoot" = Yes
+    | |   |       "IOMatchCategory" = "IODefaultMatchCategory"
+    | |   |       "DCPPowerState" = 4
+    | |   |       "DCPPowerAssertionCount" = 1
+    | |   |       "BootComplete" = Yes
+    | |   |       "IONameMatched" = "dcp-expert-v1"
+    | |   |       "IOPersonalityPublisher" = "com.apple.driver.AppleDCP"
+    | |   |       "role" = "DCP"
+    | |   |       "CFBundleIdentifierKernel" = "com.apple.driver.AppleDCP"
+    | |   |       "DebugState" = ()
+    | |   |       "IOFunctionParent0000010A" = <>
+    | |   |     }
+    | |   |     
+    | |   +-o dcp@AE00000  <class AppleARMIODevice, id 0x10000035c, registered, matched, active, busy 0 (670 ms), retain 9>
+    | |   | | {
+    | |   | |   "IOInterruptSpecifiers" = (<8e020000>,<8d020000>,<90020000>,<8f020000>)
+    | |   | |   "hdcp-channels" = <0500000006000000>
+    | |   | |   "iop-version" = <01000000>
+    | |   | |   "clock-gates" = <b5000000>
+    | |   | |   "AAPL,phandle" = <0b010000>
+    | |   | |   "IODeviceMemory" = (({"address"=13067354112,"length"=557056}),({"address"=13061390336,"length"=16384}),({"address"=13067534336,"length"=245768}))
+    | |   | |   "IOReportLegendPublic" = Yes
+    | |   | |   "idle-ctrl-check" = <>
+    | |   | |   "segment-names" = <"__TEXT;__DATA;__OS_LOG">
+    | |   | |   "iommu-parent" = <0e010000>
+    | |   | |   "IOInterruptControllers" = ("IOInterruptController0000009C","IOInterruptController0000009C","IOInterruptController0000009C","IOInterruptController0000009C")
+    | |   | |   "name" = <"dcp">
+    | |   | |   "interrupt-parent" = <9c000000>
+    | |   | |   "compatible" = <"iop,ascwrap-v6">
+    | |   | |   "interrupts" = <8e0200008d020000900200008f020000>
+    | |   | |   "clock-ids" = <>
+    | |   | |   "hdcp-parent" = <bf000000>
+    | |   | |   "audio" = <13010000>
+    | |   | |   "role" = <"DCP">
+    | |   | |   "IOReportLegend" = ({"IOReportGroupName"="Interrupt Statistics (by index)","IOReportChannels"=((5291294645182136320,4295098369,"               First Level Interrupt Handler Count"),(5291294645182136321,4295098369,"              Second Level Interrupt Handler Count"),(5291294645182136322,4295098369,"        First Level Interrupt Handler Time (MATUs)"),(5291294645182136323,4295098369,"   Second Level Interrupt Handler CPU Time (MATUs)"),(5291294645182136324,4295098369,"Second Level Interrupt Handler System Time (MATUs)")),"IOReportChannelInfo"={"IOReportChannelUnit"=0},"IOReportSubGroupName"="dcp 2"},{"IOReportGroupName"="Interrupt Statistics (by index)","IOReportChannels"=((5291294645182070784,4295098369,"               First Level Interrupt Handler Count"),(5291294645182070785,4295098369,"              Second Level Interrupt Handler Count"),(5291294645182070786,4295098369,"        First Level Interrupt Handler Time (MATUs)"),(5291294645182070787,4295098369,"   Second Level Interrupt Handler CPU Time (MATUs)"),(5291294645182070788,4295098369,"Second Level Interrupt Handler System Time (MATUs)")),"IOReportChannelInfo"={"IOReportChannelUnit"=0},"IOReportSubGroupName"="dcp 1"})
+    | |   | |   "device_type" = <"dcp">
+    | |   | |   "power-gates" = <b5000000>
+    | |   | |   "reg" = <0000e00a0100000000800800000000000000850a01000000004000000000000000c0e20a0100000008c0030000000000>
+    | |   | |   "segment-ranges" = <0080290000010000000000000000000000c0b7050001000000c0820001000000008089e10501000000c082000000000000803a060001000000b02e00000000000040240c000100000070b100000000000040240c00010000004002000a000000>
+    | |   | | }
+    | |   | | 
+    | |   | +-o AppleASCWrapV6  <class AppleASCWrapV6, id 0x1000003c0, !registered, !matched, active, busy 0 (520 ms), retain 5>
+    | |   |   | {
+    | |   |   |   "IOProbeScore" = 0
+    | |   |   |   "CFBundleIdentifier" = "com.apple.driver.AppleA7IOP-ASCWrap-v6"
+    | |   |   |   "IOProviderClass" = "AppleARMIODevice"
+    | |   |   |   "IOClass" = "AppleASCWrapV6"
+    | |   |   |   "IOPersonalityPublisher" = "com.apple.driver.AppleA7IOP-ASCWrap-v6"
+    | |   |   |   "CFBundleIdentifierKernel" = "com.apple.driver.AppleA7IOP-ASCWrap-v6"
+    | |   |   |   "IOMatchedAtBoot" = Yes
+    | |   |   |   "IONameMatch" = ("iop,ascwrap-v6","iop,ascwrap-v7")
+    | |   |   |   "IOMatchCategory" = "IODefaultMatchCategory"
+    | |   |   |   "IONameMatched" = "iop,ascwrap-v6"
+    | |   |   |   "role" = "DCP"
+    | |   |   | }
+    | |   |   | 
+    | |   |   +-o iop-dcp-nub  <class AppleA7IOPNub, id 0x1000004f0, registered, matched, active, busy 0 (520 ms), retain 7>
+    | |   |     | {
+    | |   |     |   "uuid" = <"<UUID_REDACTED>">
+    | |   |     |   "segment-names" = <"__TEXT;__DATA;__OS_LOG;unknown;unknown;unknown;unknown">
+    | |   |     |   "quiesced" = <>
+    | |   |     |   "compatible" = <"iop-nub,rtbuddy-v2">
+    | |   |     |   "coredump-enable" = <40000000>
+    | |   |     |   "AAPL,phandle" = <0c010000>
+    | |   |     |   "pre-loaded" = <01000000>
+    | |   |     |   "KDebugCoreID" = 16
+    | |   |     |   "running" = <01000000>
+    | |   |     |   "no-firmware-service" = <>
+    | |   |     |   "cold-boot-after-hibernate" = <>
+    | |   |     |   "watchdog-enable" = <>
+    | |   |     |   "segment-ranges" = <0080290000010000000000000000000000c0b7050001000000c0820001000000008089e10501000000c082000000000000803a060001000000b02e00000000000040240c000100000070b100000000000040240c00010000004002000a0000000000c2e505010000ffffffffffffffff0080b10000010000000000010200000000c0c1e505010000ffffffffffffffff0080b40100010000004000000200000000c0b5e505010000ffffffffffffffff00c0b4010001000000000c000200000000c0bee105010000ffffffffffffffff00c0c001000100000000f70302000000>
+    | |   |     |   "name" = <"iop-dcp-nub">
+    | |   |     |   "user-power-managed" = <01000000>
+    | |   |     | }
+    | |   |     | 
+    | |   |     +-o RTBuddy(DCP)  <class RTBuddy, id 0x1000004fb, registered, matched, active, busy 0 (518 ms), retain 47>
+    | |   |       | {
+    | |   |       |   "IOClass" = "RTBuddy"
+    | |   |       |   "CFBundleIdentifier" = "com.apple.driver.RTBuddy"
+    | |   |       |   "IOProviderClass" = "AppleA7IOPNub"
+    | |   |       |   "IOPlatformPanicAction" = 89000
+    | |   |       |   "IOUserClientClass" = "RTBuddyUserClient"
+    | |   |       |   "IOProbeScore" = 0
+    | |   |       |   "IONameMatch" = "iop-nub,rtbuddy-v2"
+    | |   |       |   "IOMatchedAtBoot" = Yes
+    | |   |       |   "IOMatchCategory" = "IODefaultMatchCategory"
+    | |   |       |   "IOReportLegend" = ({"IOReportGroupName"="DCP","IOReportChannels"=((5932458368805568512,38654836738,"status")),"IOReportChannelInfo"={"IOReportChannelUnit"=72058115876454424},"IOReportSubGroupName"="IOP State"})
+    | |   |       |   "IOReportLegendPublic" = Yes
+    | |   |       |   "IOHibernateState" = <00000000>
+    | |   |       |   "IONameMatched" = "iop-nub,rtbuddy-v2"
+    | |   |       |   "IOPersonalityPublisher" = "com.apple.driver.RTBuddy"
+    | |   |       |   "role" = "DCP"
+    | |   |       |   "CFBundleIdentifierKernel" = "com.apple.driver.RTBuddy"
+    | |   |       |   "RTBuddyRouteProviderKey" = <0c010000>
+    | |   |       | }
+    | |   |       | 
+    | |   |       +-o RTBuddyIOReportingEndpoint  <class RTBuddyIOReportingEndpoint, id 0x100000514, registered, matched, active, busy 0 (12 ms), retain 7>
+    | |   |       |   {
+    | |   |       |     "IOReportLegend" = ({"IOReportGroupName"="DCP","IOReportChannels"=((5932447214774480384,6442450945,"update count"),(5932447214624665600,6442450945,"last update")),"IOReportChannelInfo"={"IOReportChannelUnit"=0},"IOReportSubGroupName"="IO Reporting statistics"},{"IOReportGroupName"="DCP","IOReportChannels"=((5932441880409752428,4295098369,"Duty cycle")),"IOReportChannelInfo"={"IOReportChannelUnit"=0},"IOReportSubGroupName"="Power"},{"IOReportGroupName"="DCP","IOReportChannels"=((5932458334358826612,4295098369,"Sleep count")),"IOReportChannelInfo"={"IOReportChannelUnit"=7205759403792793600},"IOReportSubGroupName"="Power"},{"IOReportGroupName"="DCP","IOReportChannels"=((5932462685076811380,4295098369,"Wake count")),"IOReportChannelInfo"={"IOReportChannelUnit"=7205759403792793600},"IOReportSubGroupName"="Power"},{"IOReportGroupName"="DCP","IOReportChannels"=((5932453944350893684,8590065666,"Power state")),"IOReportChannelInfo"={"IOReportChannelUnit"=72058113728970752},"IOReportSubGroupName"="Power"},{"IOReportGroupName"="DCP","IOReportChannels"=((5932446118768166213,4295491585,"Free heap")),"IOReportChannelInfo"={"IOReportChannelUnit"=648661282852962304},"IOReportSubGroupName"="Power"},{"IOReportGroupName"="DCP","IOReportChannels"=((5932446118683888640,4295491585,"Total heap")),"IOReportChannelInfo"={"IOReportChannelUnit"=648661282852962304},"IOReportSubGroupName"="Power"},{"IOReportGroupName"="DCP","IOReportChannels"=((5932446118935085387,4312268801,"Peak heap alloc")),"IOReportChannelInfo"={"IOReportChannelUnit"=648661282852962304},"IOReportSubGroupName"="Power"},{"IOReportGroupName"="DCP","IOReportChannels"=((5932458230660018224,4295491585,"Used stack(0)"),(5932458230660018225,4295491585,"Used stack(1)"),(5932458230660018226,4295491585,"Used stack(2)"),(5932458230660018227,4295491585,"Used stack(3)"),(5932458230660018228,4295491585,"Used stack(4)"),(5932458230660018229,4295491585,"Used stack(5)"),(5932458230660018230,4295491585,"Used stack(6)"),(5932458230660018231,4295491585,"Used stack(7)"),(5932458230660018232,4295491585,"Used stack(8)"),(5932458230660018233,4295491585,"Used stack(9)"),(59324

@@ -1,0 +1,21 @@
+Executable=/usr/libexec/apache2/mod_authnz_ldap.so
+Identifier=com.apple.mod_authnz_ldap
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=1138 flags=0x0(none) hashes=30+2 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=ee87a2641be41c98c571bc5b6398c4a79daf957d
+CandidateCDHashFull sha256=ee87a2641be41c98c571bc5b6398c4a79daf957d7c6c0b62427eb872981d1556
+Hash choices=sha256
+CMSDigest=ee87a2641be41c98c571bc5b6398c4a79daf957d7c6c0b62427eb872981d1556
+CMSDigestType=2
+CDHash=ee87a2641be41c98c571bc5b6398c4a79daf957d
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:13:24 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=76

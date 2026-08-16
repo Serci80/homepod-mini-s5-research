@@ -1,0 +1,21 @@
+Executable=/System/Library/Frameworks/ExternalAccessory.framework/Versions/A/XPCServices/WACEAService.xpc/Contents/MacOS/WACEAService
+Identifier=com.apple.externalaccessory.WACEAService
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=961 flags=0x0(none) hashes=19+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=ed102354b9c5dbd706b22d3311acc65cbb24d4b1
+CandidateCDHashFull sha256=ed102354b9c5dbd706b22d3311acc65cbb24d4b181b3f31f700c84e1dc2c230c
+Hash choices=sha256
+CMSDigest=ed102354b9c5dbd706b22d3311acc65cbb24d4b181b3f31f700c84e1dc2c230c
+CMSDigestType=2
+CDHash=ed102354b9c5dbd706b22d3311acc65cbb24d4b1
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 4:12:08 AM
+Info.plist entries=21
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=88

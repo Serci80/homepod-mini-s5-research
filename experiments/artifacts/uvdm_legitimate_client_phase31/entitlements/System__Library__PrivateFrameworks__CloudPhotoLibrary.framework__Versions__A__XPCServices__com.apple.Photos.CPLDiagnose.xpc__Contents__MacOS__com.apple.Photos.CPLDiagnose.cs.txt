@@ -1,0 +1,21 @@
+Executable=/System/Library/PrivateFrameworks/CloudPhotoLibrary.framework/Versions/A/XPCServices/com.apple.Photos.CPLDiagnose.xpc/Contents/MacOS/com.apple.Photos.CPLDiagnose
+Identifier=com.apple.Photos.CPLDiagnose
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=2997 flags=0x0(none) hashes=83+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=2c2f0dcc755ecf6276904964216fc4159e8c8f91
+CandidateCDHashFull sha256=2c2f0dcc755ecf6276904964216fc4159e8c8f913e57828c1815bc8bedcaf2ce
+Hash choices=sha256
+CMSDigest=2c2f0dcc755ecf6276904964216fc4159e8c8f913e57828c1815bc8bedcaf2ce
+CMSDigestType=2
+CDHash=2c2f0dcc755ecf6276904964216fc4159e8c8f91
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=11 Nov 2025 at 8:47:20 AM
+Info.plist entries=21
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=76

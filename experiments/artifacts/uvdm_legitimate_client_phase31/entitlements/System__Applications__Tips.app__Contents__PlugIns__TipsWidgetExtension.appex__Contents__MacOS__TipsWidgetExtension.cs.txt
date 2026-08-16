@@ -1,0 +1,21 @@
+Executable=/System/Applications/Tips.app/Contents/PlugIns/TipsWidgetExtension.appex/Contents/MacOS/TipsWidgetExtension
+Identifier=com.apple.tips.Widget
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=942 flags=0x0(none) hashes=19+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=374563c2fb768ea00e53429da151786006493a47
+CandidateCDHashFull sha256=374563c2fb768ea00e53429da151786006493a47bb98dd149903aef7e9e4f00e
+Hash choices=sha256
+CMSDigest=374563c2fb768ea00e53429da151786006493a47bb98dd149903aef7e9e4f00e
+CMSDigestType=2
+CDHash=374563c2fb768ea00e53429da151786006493a47
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 7:12:18 AM
+Info.plist entries=26
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=72

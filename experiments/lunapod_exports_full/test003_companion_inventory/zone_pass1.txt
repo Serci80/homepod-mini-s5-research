@@ -1,0 +1,30 @@
+Browsing for _companion-link._tcp.local.
+DATE: ---Sun 12 Jul 2026---
+16:27:40.062  ...STARTING...
+
+; To direct clients to browse a different domain, substitute that domain in place of '@'
+lb._dns-sd._udp                                 PTR     @
+
+; In the list of services below, the SRV records will typically reference dot-local Multicast DNS names.
+; When transferring this zone file data to your unicast DNS server, you'll need to replace those dot-local
+; names with the correct fully-qualified (unicast) domain name of the target host offering the service.
+
+_companion-link._tcp                            PTR     MacBook\032Air\032von\032Serci._companion-link._tcp
+MacBook\032Air\032von\032Serci._companion-link._tcp SRV     0 0 49585 MacBook-Air-von-<USER>-2.local. ; Replace with unicast FQDN of target host
+MacBook\032Air\032von\032Serci._companion-link._tcp TXT     "rpBA=<MAC_REDACTED>" "rpAD=293430c9d490" "rpFl=0x20040" "rpHN=8648300679a5" "rpMac=0" "rpVr=715.2"
+
+_companion-link._tcp                            PTR     MacBook\032Air\032von\032Serci._companion-link._tcp
+MacBook\032Air\032von\032Serci._companion-link._tcp SRV     0 0 49585 MacBook-Air-von-<USER>-2.local. ; Replace with unicast FQDN of target host
+MacBook\032Air\032von\032Serci._companion-link._tcp TXT     "rpBA=<MAC_REDACTED>" "rpAD=293430c9d490" "rpFl=0x20040" "rpHN=8648300679a5" "rpMac=0" "rpVr=715.2"
+
+_companion-link._tcp                            PTR     <DEVICE_NAME>._companion-link._tcp
+<DEVICE_NAME>._companion-link._tcp                 SRV     0 0 49156 <DEVICE_NAME>.local. ; Replace with unicast FQDN of target host
+<DEVICE_NAME>._companion-link._tcp                 TXT     "rpMac=2" "rpHN=5455473364e8" "rpFl=0x36782" "rpHA=589f9b97a416" "rpMd=AppleTV14,1" "rpVr=715.2" "rpAD=f33c6c37bda7" "rpHI=9fb3dcdde591" "rpBA=<MAC_REDACTED>" "rpMRtID=<UUID_REDACTED>"
+
+_companion-link._tcp                            PTR     <DEVICE_NAME>\032(2)._companion-link._tcp
+<DEVICE_NAME>\032(2)._companion-link._tcp          SRV     0 0 49153 <DEVICE_NAME>-2.local. ; Replace with unicast FQDN of target host
+<DEVICE_NAME>\032(2)._companion-link._tcp          TXT     "rpMac=2" "rpHN=46fd14d221e1" "rpFl=0x62792" "rpHA=5d6d6b7ced41" "rpMd=AudioAccessory5,1" "rpVr=715.2" "rpAD=d5999d40d219" "rpHI=bf9740af4829" "rpBA=<MAC_REDACTED>"
+
+_companion-link._tcp                            PTR     Samuel._companion-link._tcp
+Samuel._companion-link._tcp                     SRV     0 0 49153 Samuel.local. ; Replace with unicast FQDN of target host
+Samuel._companion-link._tcp                     TXT     "rpMac=2" "rpHN=5ed9cdcfa739" "rpFl=0x36782" "rpMd=AppleTV14,1" "rpVr=715.2" "rpMRtID=<UUID_REDACTED>" "rpAD=4db5f81ef8f8" "rpBA=<MAC_REDACTED>"

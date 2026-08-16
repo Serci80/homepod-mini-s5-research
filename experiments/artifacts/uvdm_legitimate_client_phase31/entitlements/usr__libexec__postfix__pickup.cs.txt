@@ -1,0 +1,21 @@
+Executable=/usr/libexec/postfix/pickup
+Identifier=com.apple.pickup
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=2569 flags=0x0(none) hashes=75+2 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=ed8bebf9607519886c53bc9781190911ec0d2d37
+CandidateCDHashFull sha256=ed8bebf9607519886c53bc9781190911ec0d2d372244d1c166544616ed7875c1
+Hash choices=sha256
+CMSDigest=ed8bebf9607519886c53bc9781190911ec0d2d372244d1c166544616ed7875c1
+CMSDigestType=2
+CDHash=ed8bebf9607519886c53bc9781190911ec0d2d37
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:10:30 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=64

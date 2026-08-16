@@ -1,0 +1,43 @@
+# Selected cross-references — AppleUVDM stack
+# Format: caller -> callee | evidence
+
+## Userspace (AppleUVDMLib) — from UVDM-RE-001
+AppleUVDMLibPriv::startStatic @0x928
+  -> IOServiceOpen(endpoint, type=0) | import + disasm UVDM_LIB_RE/08_disassembly.txt
+AppleUVDMLibPriv::openEndpoint @0x9b0
+  -> IOConnectCallScalarMethod(sel=0) | disasm
+AppleUVDMLibPriv::getTransportParameters @0x1134
+  -> IOConnectCallStructMethod(sel=6, outSize=4) | disasm
+
+## Kernel UserClient
+AppleUVDMUserClient::initWithTask @0xfffffe000a84a5e0
+  -> (super)::initWithTask via GOT+0x928 | blraa
+  -> IOUserClient::clientHasPrivilege(token, "root") | bl @0xfffffe000a84a63c
+  -> IOLog(admin priviledge) on fail | bl @0xfffffe000a84a660
+
+AppleUVDMUserClient::start @0xfffffe000a84a2e8
+  -> OSMetaClassBase::safeMetaCast(provider, AppleUVDMEndpointInterface) | bl
+  -> (super)::start | blraa GOT+0x600
+  -> setProperty IOUserClientDefaultLocking / SetProperties / SingleThreadExternalMethod | vtable+0x288
+  -> setProperty(IOUserClientEntitlements, com.apple.private.AppleUVDMUserClient.access) | vtable+0x290 @0xfffffe000a84a478
+
+AppleUVDMUserClient::externalMethod @0xfffffe000a84ab28
+  -> IOUserClient2022::dispatchExternalMethod(..., dispatchArray @0xfffffe0008226d88, count=7) | direct branch
+
+AppleUVDMUserClient::_open @0xfffffe000a84a850
+  -> this->open(this, 0, NULL) via vtable+0x600 | blraa
+AppleUVDMUserClient::getTransportParameters @0xfffffe000a84baf8
+  -> provider(AppleUVDMEndpointInterface*)->getTransportParameters(buf) via vtable+0x8a0 | braa
+AppleUVDMUserClient::lockBus @0xfffffe000a84bbb4
+  -> provider->lockBus(scalar0) via vtable+0x8a8 | blraa
+  NOTE: not reachable via externalMethod dispatch (count=7)
+
+AppleUVDMEndpoint::getTransportParameters @0xfffffe000a84db20
+  -> obj@+0xb0 vtable+0x160 | braa (forwards to Ace/PD interface)
+
+AppleUVDMAceInterface::getTransportParameters @0xfffffe000a84eff4
+  -> writes uint16 0x40, uint8 0x10, uint8 0x14 | leaf
+
+## Registry
+AppleUVDMEndpoint IOUserClientClass = AppleUVDMUserClient | live ioreg
+AppleUVDMEndpoint IOCFPlugInTypes UUID 10903A4F-... | live ioreg

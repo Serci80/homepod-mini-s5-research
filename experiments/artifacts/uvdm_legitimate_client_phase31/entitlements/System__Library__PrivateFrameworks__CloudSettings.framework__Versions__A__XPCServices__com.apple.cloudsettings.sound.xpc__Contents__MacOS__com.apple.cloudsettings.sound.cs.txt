@@ -1,0 +1,21 @@
+Executable=/System/Library/PrivateFrameworks/CloudSettings.framework/Versions/A/XPCServices/com.apple.cloudsettings.sound.xpc/Contents/MacOS/com.apple.cloudsettings.sound
+Identifier=com.apple.cloudsettings.sound
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=1238 flags=0x0(none) hashes=28+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=b401d2afea2f67c3caa47d481ca43b993ffd32f3
+CandidateCDHashFull sha256=b401d2afea2f67c3caa47d481ca43b993ffd32f38620d9d18c26ac8787e0d156
+Hash choices=sha256
+CMSDigest=b401d2afea2f67c3caa47d481ca43b993ffd32f38620d9d18c26ac8787e0d156
+CMSDigestType=2
+CDHash=b401d2afea2f67c3caa47d481ca43b993ffd32f3
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:36:35 AM
+Info.plist entries=21
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=80

@@ -22,8 +22,8 @@ clang -o "$ROOT/tools/image_mounter_query_probe" \
 /usr/libexec/remotectl dump-local-ports ncm-1 >"$LOGDIR/remotectl_dump_local_ports.json" 2>&1 || true
 
 xcrun devicectl list devices >"$LOGDIR/devicectl_list.txt" 2>&1 || true
-xcrun devicectl device info details --device <REDACTED_NAME> >"$LOGDIR/devicectl_info_details.txt" 2>&1 || true
-xcrun devicectl device info ddiServices --device <REDACTED_NAME> --no-auto-mount-ddis \
+if [ -n "$UDID" ]; then xcrun devicectl device info details --device "$UDID" >"$LOGDIR/devicectl_info_details.txt" 2>&1 || true; fi
+xcrun devicectl device info ddiServices --device "${UDID}" --no-auto-mount-ddis \
   >"$LOGDIR/devicectl_ddiServices.txt" 2>&1 || true
 
 if [ -n "$UDID" ]; then

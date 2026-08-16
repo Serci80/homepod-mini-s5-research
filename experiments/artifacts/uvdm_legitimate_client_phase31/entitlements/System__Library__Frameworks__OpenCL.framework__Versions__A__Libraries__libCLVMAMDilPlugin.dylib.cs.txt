@@ -1,0 +1,21 @@
+Executable=/System/Library/Frameworks/OpenCL.framework/Versions/A/Libraries/libCLVMAMDilPlugin.dylib
+Identifier=com.apple.libCLVMAMDilPlugin
+Format=Mach-O thin (x86_64h)
+CodeDirectory v=20400 size=2805 flags=0x0(none) hashes=82+2 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=e41339e8451b03e0f048f6a7d7a664fa942034b7
+CandidateCDHashFull sha256=e41339e8451b03e0f048f6a7d7a664fa942034b786ad0fa2dd79b9b93acd77be
+Hash choices=sha256
+CMSDigest=e41339e8451b03e0f048f6a7d7a664fa942034b786ad0fa2dd79b9b93acd77be
+CMSDigestType=2
+CDHash=e41339e8451b03e0f048f6a7d7a664fa942034b7
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=19 Nov 2025 at 6:35:12 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=76

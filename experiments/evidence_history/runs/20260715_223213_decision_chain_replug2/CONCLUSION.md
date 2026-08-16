@@ -17,7 +17,7 @@ USB = **0x12B0**, NCM ioreg = **1**, NCM ifaces = **2**, CoreDevice = **connecte
 ## mDNS / Host
 
 - Original-Run `samples/01..12`: `DNSServiceBrowse/Resolve failed -65563 (Service Not Running)` → Resolve=0, flags leer. Das war ein **hostseitiger mDNS-Ausfall**, kein Geräte-Befund zu flags.
-- Recheck: `dns-sd -L "Wohnzimmer (2)" _airplay._tcp` liefert Resolve + `flags=0x5a0c04` (Hostname `Wohnzimmer-2.local.:7000`). Host-mDNS wieder OK.
+- Recheck: `dns-sd -L "<DEVICE_NAME>" _airplay._tcp` liefert Resolve + `flags=0x5a0c04` (Hostname `<DEVICE_NAME>-2.local.:7000`). Host-mDNS wieder OK.
 
 ## USB (ioreg, aktuell)
 

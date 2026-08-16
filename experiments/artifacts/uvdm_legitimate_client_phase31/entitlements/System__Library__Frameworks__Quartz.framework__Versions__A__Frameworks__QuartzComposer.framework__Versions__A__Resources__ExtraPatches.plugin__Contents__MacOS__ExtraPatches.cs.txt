@@ -1,0 +1,21 @@
+Executable=/System/Library/Frameworks/Quartz.framework/Versions/A/Frameworks/QuartzComposer.framework/Versions/A/Resources/ExtraPatches.plugin/Contents/MacOS/ExtraPatches
+Identifier=com.apple.QuartzComposer.ExtraPatches
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=1854 flags=0x0(none) hashes=51+3 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=1b03e1be90517e5fe205b2d166487f59b65867ba
+CandidateCDHashFull sha256=1b03e1be90517e5fe205b2d166487f59b65867ba3e3d503a55ae8b91b0374baa
+Hash choices=sha256
+CMSDigest=1b03e1be90517e5fe205b2d166487f59b65867ba3e3d503a55ae8b91b0374baa
+CMSDigestType=2
+CDHash=1b03e1be90517e5fe205b2d166487f59b65867ba
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:11:57 AM
+Info.plist entries=21
+TeamIdentifier=not set
+Sealed Resources version=2 rules=3 files=0
+Internal requirements count=1 size=88

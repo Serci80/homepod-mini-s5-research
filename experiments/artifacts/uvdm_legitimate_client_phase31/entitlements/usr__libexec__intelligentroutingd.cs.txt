@@ -1,0 +1,21 @@
+Executable=/usr/libexec/intelligentroutingd
+Identifier=com.apple.intelligentroutingd
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=758 flags=0x0(none) hashes=13+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=23d7e578b68a01e34459d69abb06ceb9c05fb21a
+CandidateCDHashFull sha256=23d7e578b68a01e34459d69abb06ceb9c05fb21a2bb632a98e97418618199960
+Hash choices=sha256
+CMSDigest=23d7e578b68a01e34459d69abb06ceb9c05fb21a2bb632a98e97418618199960
+CMSDigestType=2
+CDHash=23d7e578b68a01e34459d69abb06ceb9c05fb21a
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:23:27 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=80

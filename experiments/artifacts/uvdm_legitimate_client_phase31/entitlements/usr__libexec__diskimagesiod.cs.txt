@@ -1,0 +1,21 @@
+Executable=/usr/libexec/diskimagesiod
+Identifier=com.apple.diskimagesiod
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=20176 flags=0x0(none) hashes=620+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=e89261c899b5a2f8dd0b113d28182c458e952937
+CandidateCDHashFull sha256=e89261c899b5a2f8dd0b113d28182c458e952937db11d601a203aa3502e2ad6c
+Hash choices=sha256
+CMSDigest=e89261c899b5a2f8dd0b113d28182c458e952937db11d601a203aa3502e2ad6c
+CMSDigestType=2
+CDHash=e89261c899b5a2f8dd0b113d28182c458e952937
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=21 Nov 2025 at 5:45:33 AM
+Info.plist entries=14
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=72

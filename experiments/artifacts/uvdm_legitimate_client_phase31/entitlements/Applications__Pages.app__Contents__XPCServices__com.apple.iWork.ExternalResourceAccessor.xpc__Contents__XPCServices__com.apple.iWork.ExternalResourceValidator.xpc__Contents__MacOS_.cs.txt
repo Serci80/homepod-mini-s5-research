@@ -1,0 +1,21 @@
+Executable=/Applications/Pages.app/Contents/XPCServices/com.apple.iWork.ExternalResourceAccessor.xpc/Contents/XPCServices/com.apple.iWork.ExternalResourceValidator.xpc/Contents/MacOS/com.apple.iWork.ExternalResourceValidator
+Identifier=com.apple.iWork.ExternalResourceValidator
+Format=bundle with Mach-O universal (x86_64 arm64)
+CodeDirectory v=20400 size=813 flags=0x0(none) hashes=14+7 location=embedded
+Hash type=sha256 size=32
+CandidateCDHash sha1=ed196da4eec1e9a894ba797aa909f654481ebfe0
+CandidateCDHashFull sha1=ed196da4eec1e9a894ba797aa909f654481ebfe0
+CandidateCDHash sha256=ccc77d7023c7f6fdc14cfbb57f1ea703422bd497
+CandidateCDHashFull sha256=ccc77d7023c7f6fdc14cfbb57f1ea703422bd497b09c01bac80b11f68cc26265
+Hash choices=sha1,sha256
+CMSDigest=c32666c788075bdd5406e220ef26adb487a2d803274600280ea6139022388255
+CMSDigestType=2
+CDHash=ccc77d7023c7f6fdc14cfbb57f1ea703422bd497
+Signature size=4797
+Authority=Apple Mac OS Application Signing
+Authority=Apple Worldwide Developer Relations Certification Authority
+Authority=Apple Root CA
+Info.plist entries=21
+TeamIdentifier=74J34U3R6X
+Sealed Resources version=2 rules=13 files=2
+Internal requirements count=1 size=244

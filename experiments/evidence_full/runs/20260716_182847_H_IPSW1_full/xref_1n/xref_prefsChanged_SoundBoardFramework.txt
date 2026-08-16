@@ -1,0 +1,4 @@
+0x19f1b3ad8: -[SBAccessControlManager setupAirplayMinimumMediaUserPrivilege:] + 76
+0x19f1b3bd0: -[SBAccessControlManager airplaySetPasswordHandler:] + 192
+0x19f1b3cfc: -[SBAccessControlManager setupAirplayP2P:] + 76
+0x19f1f3044: -[SBSoundBoard enableAirPlay:] + 148

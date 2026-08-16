@@ -1,0 +1,65 @@
+{
+  "BuildMachineOSBuild" => "23A344014"
+  "CFBundleDevelopmentRegion" => "en"
+  "CFBundleExecutable" => "AppleUSBLightningAdapter"
+  "CFBundleIdentifier" => "com.apple.driver.AppleUSBLightningAdapter"
+  "CFBundleInfoDictionaryVersion" => "6.0"
+  "CFBundleName" => "AppleUSBLightningAdapter"
+  "CFBundlePackageType" => "KEXT"
+  "CFBundleShortVersionString" => "1.0"
+  "CFBundleSupportedPlatforms" => [
+    0 => "MacOSX"
+  ]
+  "CFBundleVersion" => "1"
+  "DTCompiler" => "com.apple.compilers.llvm.clang.1_0"
+  "DTPlatformBuild" => "25C52"
+  "DTPlatformName" => "macosx"
+  "DTPlatformVersion" => "26.2"
+  "DTSDKBuild" => "25C52"
+  "DTSDKName" => "macosx26.2.internal"
+  "DTXcode" => "2600"
+  "DTXcodeBuild" => "17A6264l"
+  "IOKitPersonalities" => {
+    "A2868-EmbeddedUSB" => {
+      "idProduct" => 5904
+      "idVendor" => 1452
+      "IOClass" => "AppleUSBLightningAdapterBOS"
+      "IOProviderClass" => "AppleEmbeddedUSBDevice"
+    }
+    "A2868-PD" => {
+      "IOClass" => "AppleUSBLightningAdapter"
+      "IOParentMatch" => {
+        "IOPropertyMatch" => {
+          "Product ID" => 5904
+          "Vendor ID" => 1452
+        }
+        "IOProviderClass" => "IOPortTransportProtocolAppleUVDM"
+      }
+      "IOPropertyMatch" => {
+        "Protocol ID" => 9
+      }
+      "IOProviderClass" => "AppleUVDMEndpoint"
+    }
+    "A2868-USB" => {
+      "idProduct" => 5904
+      "idVendor" => 1452
+      "IOClass" => "AppleUSBLightningAdapterBOS"
+      "IOProviderClass" => "IOUSBHostDevice"
+    }
+    "A2869-USB" => {
+      "idProduct" => 5905
+      "idVendor" => 1452
+      "IOClass" => "AppleUSBLightningAdapterBOS"
+      "IOProviderClass" => "IOUSBHostDevice"
+    }
+  }
+  "LSMinimumSystemVersion" => "26.2"
+  "NSHumanReadableCopyright" => "Copyright © 2022 Apple Inc. All rights reserved."
+  "OSBundleLibraries" => {
+    "com.apple.driver.AppleUVDM" => "1.0.0"
+    "com.apple.iokit.IOAccessoryManager" => "1.0.0"
+    "com.apple.iokit.IOUSBHostFamily" => "1.2"
+    "com.apple.kpi.iokit" => "21.5"
+    "com.apple.kpi.libkern" => "21.5"
+  }
+}

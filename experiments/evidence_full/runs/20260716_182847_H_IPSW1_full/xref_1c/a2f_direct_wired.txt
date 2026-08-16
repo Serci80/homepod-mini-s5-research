@@ -1,0 +1,3 @@
+   • Parsing functions for pointers from stdin
+   • Loading symbol cache file...
+null

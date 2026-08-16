@@ -1,0 +1,21 @@
+Executable=/System/Library/CoreServices/SecurityAgentPlugins/FamilyControls.bundle/Contents/MacOS/FamilyControls
+Identifier=com.apple.securityAgentPlugin.FamilyControls
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=805 flags=0x0(none) hashes=18+3 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=5db18335d50c66b0b698cf32af37b145c58cd69e
+CandidateCDHashFull sha256=5db18335d50c66b0b698cf32af37b145c58cd69e27d28deac50e1f1b19700c3c
+Hash choices=sha256
+CMSDigest=5db18335d50c66b0b698cf32af37b145c58cd69e27d28deac50e1f1b19700c3c
+CMSDigestType=2
+CDHash=5db18335d50c66b0b698cf32af37b145c58cd69e
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:22:21 AM
+Info.plist entries=21
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=92

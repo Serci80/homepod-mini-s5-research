@@ -1,0 +1,10 @@
+[
+  {
+    "pid": "0x12B0",
+    "mode": "BootedOS",
+    "product": "HomePod",
+    "serial": "00008006<YOUR_ECID>",
+    "sink_mA": 500,
+    "iface_strings": []
+  }
+]

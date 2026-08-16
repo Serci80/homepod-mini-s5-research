@@ -1,0 +1,120 @@
+1927-0000000000003378	movq	__registryIDToDevice(%rip), %rdi
+1928-000000000000337f	movq	-0x68(%rbp), %rsi
+1929-0000000000003383	movq	%rax, %rdx
+1930-0000000000003386	callq	*%r14
+1931-0000000000003389	testq	%rax, %rax
+1932-000000000000338c	je	0x33b1
+1933-000000000000338e	movl	$0x5, %edi
+1934-0000000000003393	leaq	0x4787de(%rip), %rsi            ## Objc cfstring ref: @"bad cfstring ref"
+1935-000000000000339a	xorl	%eax, %eax
+1936-000000000000339c	callq	_AMRLog
+1937-00000000000033a1	leaq	0x478790(%rip), %r13            ## Objc cfstring ref: @"bad cfstring ref"
+1938-00000000000033a8	movl	-0x2c(%rbp), %r14d
+1939-00000000000033ac	jmp	0x349c
+1940-00000000000033b1	movl	%ebx, %edi
+1941-00000000000033b3	callq	__AMRUSBDeviceCreateDevice
+1942-00000000000033b8	testq	%rax, %rax
+1943-00000000000033bb	je	0x33e0
+1944-00000000000033bd	cmpb	$0x0, 0x4(%r15)
+1945-00000000000033c2	movl	0x8(%r15), %edx
+1946-00000000000033c6	je	0x3410
+1947-00000000000033c8	cmpl	$0x2, %edx
+1948-00000000000033cb	jne	0x344a
+1949-00000000000033cd	movq	-0x50(%rbp), %rdi
+1950-00000000000033d1	movq	%rax, %rsi
+1951-00000000000033d4	movl	$0x2, %edx
+1952:00000000000033d9	callq	__AMPortDFUModeDeviceCreate
+1953-00000000000033de	jmp	0x3456
+1954-00000000000033e0	movq	-0x40(%rbp), %rax
+1955-00000000000033e4	movq	0x20(%rax), %rax
+1956-00000000000033e8	testq	%rax, %rax
+1957-00000000000033eb	leaq	0x478746(%rip), %r13            ## Objc cfstring ref: @"bad cfstring ref"
+1958-00000000000033f2	movl	-0x2c(%rbp), %r14d
+1959-00000000000033f6	je	0x349c
+1960-00000000000033fc	movq	-0x40(%rbp), %rcx
+1961-0000000000003400	movq	0x30(%rcx), %rsi
+1962-0000000000003404	movl	$0x7d7, %edi                    ## imm = 0x7D7
+1963-0000000000003409	callq	*%rax
+1964-000000000000340b	jmp	0x349c
+1965-0000000000003410	movq	-0x50(%rbp), %rdi
+1966-0000000000003414	movq	%rax, %rsi
+1967-0000000000003417	callq	__AMRecoveryModeDeviceCreate
+1968-000000000000341c	movq	%rax, %r12
+1969-000000000000341f	movq	-0x58(%rbp), %rax
+1970-0000000000003423	testq	%r12, %r12
+1971-0000000000003426	movq	-0x40(%rbp), %rcx
+1972-000000000000342a	movl	-0x2c(%rbp), %r14d
+1973-000000000000342e	jne	0x3469
+1974-0000000000003430	movq	0x20(%rcx), %rax
+1975-0000000000003434	testq	%rax, %rax
+1976-0000000000003437	je	0x34be
+1977-000000000000343d	movq	0x30(%rcx), %rsi
+1978-0000000000003441	movl	$0x12, %edi
+1979-0000000000003446	callq	*%rax
+1980-0000000000003448	jmp	0x3491
+1981-000000000000344a	movq	-0x50(%rbp), %rdi
+1982-000000000000344e	movq	%rax, %rsi
+1983:0000000000003451	callq	__AMDFUModeDeviceCreate
+1984-0000000000003456	movq	%rax, %r12
+1985-0000000000003459	movl	-0x2c(%rbp), %r14d
+1986-000000000000345d	movq	-0x40(%rbp), %rcx
+1987-0000000000003461	movq	%rcx, %rax
+1988-0000000000003464	testq	%r12, %r12
+1989-0000000000003467	je	0x3430
+1990-0000000000003469	movq	0x30(%rcx), %rsi
+1991-000000000000346d	movq	%r12, %rdi
+1992-0000000000003470	callq	*(%rax)
+1993-0000000000003472	movq	__registryIDToDevice(%rip), %rdi
+1994-0000000000003479	movq	-0x60(%rbp), %rsi
+1995-000000000000347d	movq	%r12, %rdx
+1996-0000000000003480	movq	%r13, %rcx
+1997-0000000000003483	callq	*0x451c37(%rip)                 ## Objc message: -[%rdi setObject:forKeyedSubscript:]
+1998-0000000000003489	movq	%r12, %rdi
+1999-000000000000348c	callq	0x2b7ab8                        ## symbol stub for: _CFRelease
+2000-0000000000003491	leaq	-0x38(%rbp), %r12
+2001-0000000000003495	leaq	0x47869c(%rip), %r13            ## Objc cfstring ref: @"bad cfstring ref"
+2002-000000000000349c	movl	%ebx, %edi
+2003-000000000000349e	callq	0x2b7f0e                        ## symbol stub for: _IOObjectRelease
+2004-00000000000034a3	movl	%ebx, %edi
+2005-00000000000034a5	callq	0x2b7f0e                        ## symbol stub for: _IOObjectRelease
+2006-00000000000034aa	movl	%r14d, %edi
+2007-00000000000034ad	callq	0x2b7eea                        ## symbol stub for: _IOIteratorNext
+2008-00000000000034b2	movl	%eax, %ebx
+--
+250343-00000000000ed7a1	movq	(%rax), %rax
+250344-00000000000ed7a4	movq	%rax, -0x8(%rbp)
+250345-00000000000ed7a8	xorps	%xmm0, %xmm0
+250346-00000000000ed7ab	leaq	-0x30(%rbp), %rsi
+250347-00000000000ed7af	movaps	%xmm0, 0x10(%rsi)
+250348-00000000000ed7b3	movaps	%xmm0, (%rsi)
+250349-00000000000ed7b6	movl	$0x20, %edx
+250350-00000000000ed7bb	movl	$0x8000100, %ecx                ## imm = 0x8000100
+250351-00000000000ed7c0	callq	0x2b7c26                        ## symbol stub for: _CFStringGetCString
+250352-00000000000ed7c5	testb	%al, %al
+250353-00000000000ed7c7	je	0xed7d8
+250354-00000000000ed7c9	leaq	-0x30(%rbp), %rdi
+250355-00000000000ed7cd	xorl	%esi, %esi
+250356-00000000000ed7cf	xorl	%edx, %edx
+250357-00000000000ed7d1	callq	0x2b8cd6                        ## symbol stub for: _strtoull
+250358-00000000000ed7d6	jmp	0xed7da
+250359-00000000000ed7d8	xorl	%eax, %eax
+250360-00000000000ed7da	movq	0x367aff(%rip), %rcx            ## literal pool symbol address: ___stack_chk_guard
+250361-00000000000ed7e1	movq	(%rcx), %rcx
+250362-00000000000ed7e4	cmpq	-0x8(%rbp), %rcx
+250363-00000000000ed7e8	jne	0xed7f0
+250364-00000000000ed7ea	addq	$0x30, %rsp
+250365-00000000000ed7ee	popq	%rbp
+250366-00000000000ed7ef	retq
+250367-00000000000ed7f0	callq	0x2b83dc                        ## symbol stub for: ___stack_chk_fail
+250368:__AMPortDFUModeDeviceCreate:
+250369-00000000000ed7f5	pushq	%rbp
+250370-00000000000ed7f6	movq	%rsp, %rbp
+250371-00000000000ed7f9	pushq	%r15
+250372-00000000000ed7fb	pushq	%r14
+250373-00000000000ed7fd	pushq	%r12
+250374-00000000000ed7ff	pushq	%rbx
+250375-00000000000ed800	movl	%edx, %ebx
+250376-00000000000ed802	movq	%rsi, %r14
+250377-00000000000ed805	movq	%rdi, %r12
+250378-00000000000ed808	leaq	__AMPortDFUModeDeviceClassInitializeOnce(%rip), %rdi
+250379-00000000000ed80f	leaq	__AMPortDFUModeDeviceClassInitialize(%rip), %rsi

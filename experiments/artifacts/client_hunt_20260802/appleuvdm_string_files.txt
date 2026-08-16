@@ -1,0 +1,11 @@
+/System/Library/Extensions/AppleUVDM.kext/Contents/version.plist
+/System/Library/Extensions/AppleUVDM.kext/Contents/Info.plist
+/System/Library/Extensions/AppleUVDM.kext/Contents/PlugIns/AppleUVDMLib.plugin/Contents/version.plist
+/System/Library/Extensions/AppleUVDM.kext/Contents/PlugIns/AppleUVDMLib.plugin/Contents/Info.plist
+/System/Library/Extensions/AppleUVDM.kext/Contents/PlugIns/AppleUVDMLib.plugin/Contents/MacOS/AppleUVDMLib
+/System/Library/Extensions/AppleUVDM.kext/Contents/_CodeSignature/CodeResources
+/System/Library/Extensions/AppleUSBLightningAdapter.kext/Contents/Info.plist
+/System/Library/Extensions/AppleUVDMDriver.kext/Contents/version.plist
+/System/Library/Extensions/AppleUVDMDriver.kext/Contents/Info.plist
+/System/Library/Extensions/AppleUVDMDriver.kext/Contents/_CodeSignature/CodeResources
+/System/Library/PrivateFrameworks/CoreAnalytics.framework/Versions/A/Resources/defaultConfig.json

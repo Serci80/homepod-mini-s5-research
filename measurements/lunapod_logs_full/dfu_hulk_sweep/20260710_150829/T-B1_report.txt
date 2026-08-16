@@ -1,0 +1,16 @@
+======== TEST_REPORT T-B1 ========
+title=Restore path observe
+time_end=2026-07-10T15:18:49Z
+
+--- Änderungen (CHANGE) ---
+(keine)
+
+--- Alerts ---
+(keine)
+
+--- Endzustand ---
+STATE ts=2026-07-10T15:18:11Z hp=present vid=0x05ac pid=0x12b0 prod=HomePod speed=na ncm=yes ifc=na apple_all=apple_dev vid=0x05ac pid=0x12b0 name=HomePod; remotectl_ncm=1 irecovery_ok=no irecovery_m=ERROR: Unable to connect to device  irecovery_q=ERROR: Unable to connect to device 
+
+--- Bewertung ---
+Kein messbarer Zustandswechsel in Beobachtungsfenstern
+======== END_REPORT T-B1 ========

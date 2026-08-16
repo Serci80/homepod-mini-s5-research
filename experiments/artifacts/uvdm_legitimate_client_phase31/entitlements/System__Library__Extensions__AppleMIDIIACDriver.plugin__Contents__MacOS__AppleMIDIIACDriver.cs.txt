@@ -1,0 +1,21 @@
+Executable=/System/Library/Extensions/AppleMIDIIACDriver.plugin/Contents/MacOS/AppleMIDIIACDriver
+Identifier=com.apple.AppleMIDIIACDriver
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=661 flags=0x0(none) hashes=14+3 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=9b421875a2d3f73756ec6bf78a8c43a46ece422b
+CandidateCDHashFull sha256=9b421875a2d3f73756ec6bf78a8c43a46ece422b7c9104c160ee6b22c096d181
+Hash choices=sha256
+CMSDigest=9b421875a2d3f73756ec6bf78a8c43a46ece422b7c9104c160ee6b22c096d181
+CMSDigestType=2
+CDHash=9b421875a2d3f73756ec6bf78a8c43a46ece422b
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 4:08:58 AM
+Info.plist entries=26
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=76

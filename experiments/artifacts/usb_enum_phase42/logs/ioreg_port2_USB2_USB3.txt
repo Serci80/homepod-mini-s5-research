@@ -1,0 +1,53 @@
+  +-o USB3  <class IOPortTransportStateUSB3, id 0x1000016ff, registered, matched, active, busy 0 (12 ms), retain 12>
+  |   {
+  |     "GenerationDescription" = "USB 3.x"
+  |     "DataRate" = 0
+  |     "IOUserClientClass" = "IOPortTransportUserClient"
+  |     "ParentBuiltInPortNumber" = 2
+  |     "TransportTypeDescription" = "USB3"
+  |     "DriverStatus" = 2
+  |     "AuthorizationRequired" = Yes
+  |     "AuthorizationStatus" = 2
+  |     "Index" = 0
+  |     "TRM_RelaxedPeriod" = Yes
+  |     "TRM_DeviceLocked" = No
+  |     "Generation" = 2
+  |     "AuthenticationStatus" = 0
+  |     "TRM_TransportRestricted" = No
+  |     "TRM_State" = 1
+  |     "TRM_IdentificationRestricted" = No
+  |     "TransportDescription" = "Port-USB-C@2/USB3"
+  |     "SuperSpeedSignalingDescription" = "Gen 2"
+  |     "ParentPortType" = 2
+  |     "TRM_TransportSupervised" = Yes
+  |     "AuthorizationStatusDescription" = "Policy Authorized"
+  |     "ParentPortBuiltIn" = Yes
+  |     "SuperSpeedSignaling" = 2
+  |     "ParentPortNumber" = 2
+--
+  +-o USB2  <class IOPortTransportStateUSB2, id 0x100001700, registered, matched, active, busy 0 (10 ms), retain 12>
+      {
+        "GenerationDescription" = "USB 2.0"
+        "DataRate" = 0
+        "IOUserClientClass" = "IOPortTransportUserClient"
+        "ParentBuiltInPortNumber" = 2
+        "TransportTypeDescription" = "USB2"
+        "DriverStatus" = 2
+        "AuthorizationRequired" = Yes
+        "AuthorizationStatus" = 2
+        "Index" = 0
+        "TRM_RelaxedPeriod" = Yes
+        "TRM_DeviceLocked" = No
+        "Generation" = 1
+        "AuthenticationStatus" = 0
+        "TRM_TransportRestricted" = No
+        "TRM_State" = 1
+        "TRM_IdentificationRestricted" = No
+        "TransportDescription" = "Port-USB-C@2/USB2"
+        "ParentPortType" = 2
+        "TRM_TransportSupervised" = Yes
+        "AuthorizationStatusDescription" = "Policy Authorized"
+        "ParentPortBuiltIn" = Yes
+        "ParentPortNumber" = 2
+        "ParentBuiltInPortTypeDescription" = "USB-C"
+        "Metadata" = {}

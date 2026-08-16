@@ -1,0 +1,21 @@
+Executable=/usr/sbin/xscertadmin
+Identifier=com.apple.xscertadmin
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=1102 flags=0x0(none) hashes=29+2 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=58549071ac45d51bcff963faada5a8b9d8bbe6c5
+CandidateCDHashFull sha256=58549071ac45d51bcff963faada5a8b9d8bbe6c5837976a80ef09b45ba02acd2
+Hash choices=sha256
+CMSDigest=58549071ac45d51bcff963faada5a8b9d8bbe6c5837976a80ef09b45ba02acd2
+CMSDigestType=2
+CDHash=58549071ac45d51bcff963faada5a8b9d8bbe6c5
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:06:07 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=72

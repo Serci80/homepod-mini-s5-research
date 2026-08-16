@@ -1,0 +1,90 @@
+   • Loaded 2747 symbols from cache file: /Users/<USER>/Desktop/HomePod_Recovery_Research/artifacts/kernel_extract/com.apple.driver.AppleHPM.a2s
+
+AppleHPMARMSPMI::writeIECSReg(unsigned char, unsigned char const*, unsigned long long):
+0xfffffe0009e2a6e4:  7f 23 03 d5   pacibsp
+0xfffffe0009e2a6e8:  f8 5f bc a9   stp	x24, x23, [sp, #-0x40]!
+0xfffffe0009e2a6ec:  f6 57 01 a9   stp	x22, x21, [sp, #0x10]
+0xfffffe0009e2a6f0:  f4 4f 02 a9   stp	x20, x19, [sp, #0x20]
+0xfffffe0009e2a6f4:  fd 7b 03 a9   stp	fp, lr, [sp, #0x30]
+0xfffffe0009e2a6f8:  fd c3 00 91   add	fp, sp, #0x30
+0xfffffe0009e2a6fc:  ff 43 00 d1   sub	sp, sp, #0x10
+0xfffffe0009e2a700:  f3 03 03 aa   mov	x19, x3
+0xfffffe0009e2a704:  f7 03 02 aa   mov	x23, x2
+0xfffffe0009e2a708:  f4 03 01 aa   mov	x20, x1
+0xfffffe0009e2a70c:  f5 03 00 aa   mov	x21, x0
+0xfffffe0009e2a710:  48 0f ff f0   adrp	x8, 0xfffffe0008015000
+0xfffffe0009e2a714:  08 21 46 f9   ldr	x8, [x8, #0xc40] ; __got_55f7000
+0xfffffe0009e2a718:  08 01 40 f9   ldr	x8, [x8]
+0xfffffe0009e2a71c:  a8 83 1c f8   stur	x8, [fp, #-0x38]
+0xfffffe0009e2a720:  69 04 00 91   add	x9, x3, #0x1
+0xfffffe0009e2a724:  51 0f ff f0   adrp	x17, 0xfffffe0008015000
+0xfffffe0009e2a728:  31 a2 32 91   add	x17, x17, #0xca8 ; __got_fffffe000a30b5d4
+0xfffffe0009e2a72c:  30 02 40 f9   ldr	x16, [x17]
+0xfffffe0009e2a730:  11 0a 3f d7   blraa	x16, x17
+0xfffffe0009e2a734:  e8 03 00 91   mov	x8, sp
+0xfffffe0009e2a738:  69 40 00 91   add	x9, x3, #0x10
+0xfffffe0009e2a73c:  29 ed 7c 92   and	x9, x9, #0xfffffffffffffff0
+0xfffffe0009e2a740:  16 01 09 cb   sub	x22, x8, x9
+0xfffffe0009e2a744:  df 02 00 91   mov	sp, x22
+0xfffffe0009e2a748:  68 04 00 d1   sub	x8, x3, #0x1
+0xfffffe0009e2a74c:  1f fd 00 f1   cmp	x8, #0x3f
+0xfffffe0009e2a750:  88 03 00 54   b.hi	loc_fffffe0009e2a7c0 ; ⤵ 0x70
+0xfffffe0009e2a754:  61 06 00 91   add	x1, x19, #0x1
+0xfffffe0009e2a758:  e0 03 16 aa   mov	x0, x22
+0xfffffe0009e2a75c:  c9 44 ce 97   bl	_bzero
+0xfffffe0009e2a760:  c0 06 00 91   add	x0, x22, #0x1
+0xfffffe0009e2a764:  e1 03 17 aa   mov	x1, x23
+0xfffffe0009e2a768:  e2 03 13 aa   mov	x2, x19
+0xfffffe0009e2a76c:  59 44 ce 97   bl	_memmove
+0xfffffe0009e2a770:  f1 03 15 aa   mov	x17, x21
+0xfffffe0009e2a774:  d3 02 00 39   strb	w19, [x22]
+0xfffffe0009e2a778:  b0 02 40 f9   ldr	x16, [x21]
+0xfffffe0009e2a77c:  31 b4 f9 f2   movk	x17, #0xcda1, lsl #0x30
+0xfffffe0009e2a780:  30 1a c1 da   autda	x16, x17
+0xfffffe0009e2a784:  f1 03 10 aa   mov	x17, x16
+0xfffffe0009e2a788:  f1 47 c1 da   xpacd	x17
+0xfffffe0009e2a78c:  1f 02 11 eb   cmp	x16, x17
+0xfffffe0009e2a790:  40 00 00 54   b.eq	loc_fffffe0009e2a798 ; ⤵ 0x8
+0xfffffe0009e2a794:  40 8e 38 d4   brk	#0xc472
+0xfffffe0009e2a798:  ; loc_fffffe0009e2a798
+0xfffffe0009e2a798:  08 e2 27 91   add	x8, x16, #0x9f8
+0xfffffe0009e2a79c:  09 fe 44 f9   ldr	x9, [x16, #0x9f8]
+0xfffffe0009e2a7a0:  63 06 00 91   add	x3, x19, #0x1
+0xfffffe0009e2a7a4:  e0 03 15 aa   mov	x0, x21
+0xfffffe0009e2a7a8:  e1 03 14 aa   mov	x1, x20
+0xfffffe0009e2a7ac:  e2 03 16 aa   mov	x2, x22
+0xfffffe0009e2a7b0:  f1 03 08 aa   mov	x17, x8
+0xfffffe0009e2a7b4:  d1 c9 e4 f2   movk	x17, #0x264e, lsl #0x30
+0xfffffe0009e2a7b8:  31 09 3f d7   blraa	x9, x17
+0xfffffe0009e2a7bc:  08 00 00 14   b	loc_fffffe0009e2a7dc ; ⤵ 0x20
+0xfffffe0009e2a7c0:  ; loc_fffffe0009e2a7c0
+0xfffffe0009e2a7c0:  f3 0f 1f f8   str	x19, [sp, #-0x10]!
+0xfffffe0009e2a7c4:  c0 b4 fe b0   adrp	x0, 0xfffffe00074c3000
+0xfffffe0009e2a7c8:  00 70 16 91   add	x0, x0, #0x59c ; "AppleHPMARMSPMI::writeIECSReg - 0x%X exceeding max length of 64\n"
+0xfffffe0009e2a7cc:  5b 1e c8 97   bl	_IOLog
+0xfffffe0009e2a7d0:  ff 43 00 91   add	sp, sp, #0x10
+0xfffffe0009e2a7d4:  40 58 80 52   mov	w0, #0x2c2
+0xfffffe0009e2a7d8:  00 00 bc 72   movk	w0, #0xe000, lsl #0x10
+0xfffffe0009e2a7dc:  ; loc_fffffe0009e2a7dc
+0xfffffe0009e2a7dc:  a8 83 5c f8   ldur	x8, [fp, #-0x38]
+0xfffffe0009e2a7e0:  49 0f ff f0   adrp	x9, 0xfffffe0008015000
+0xfffffe0009e2a7e4:  29 21 46 f9   ldr	x9, [x9, #0xc40] ; __got_55f7000
+0xfffffe0009e2a7e8:  29 01 40 f9   ldr	x9, [x9]
+0xfffffe0009e2a7ec:  3f 01 08 eb   cmp	x9, x8
+0xfffffe0009e2a7f0:  e1 00 00 54   b.ne	loc_fffffe0009e2a80c ; ⤵ 0x1c
+0xfffffe0009e2a7f4:  bf c3 00 d1   sub	sp, fp, #0x30
+0xfffffe0009e2a7f8:  fd 7b 43 a9   ldp	fp, lr, [sp, #0x30]
+0xfffffe0009e2a7fc:  f4 4f 42 a9   ldp	x20, x19, [sp, #0x20]
+0xfffffe0009e2a800:  f6 57 41 a9   ldp	x22, x21, [sp, #0x10]
+0xfffffe0009e2a804:  f8 5f c4 a8   ldp	x24, x23, [sp], #0x40
+0xfffffe0009e2a808:  ff 0f 5f d6   retab
+0xfffffe0009e2a80c:  ; loc_fffffe0009e2a80c
+0xfffffe0009e2a80c:  29 c6 a8 97   bl	___stack_chk_fail
+
+AppleHPMARMSPMI::readIECSReg(unsigned char, unsigned char*, unsigned long long):
+0xfffffe0009e2a810:  7f 23 03 d5   pacibsp
+0xfffffe0009e2a814:  f8 5f bc a9   stp	x24, x23, [sp, #-0x40]!
+0xfffffe0009e2a818:  f6 57 01 a9   stp	x22, x21, [sp, #0x10]
+0xfffffe0009e2a81c:  f4 4f 02 a9   stp	x20, x19, [sp, #0x20]
+0xfffffe0009e2a820:  fd 7b 03 a9   stp	fp, lr, [sp, #0x30]
+

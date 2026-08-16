@@ -1,0 +1,4 @@
+   • Searching for strings: TrustedHostAttached
+0x21e9ab613: "_kLockdownNotificationTrustedHostAttached"	image=libLLVM.dylib
+0x2103cb9ed: "TrustedHostAttached"	image=liblockdown.dylib
+0x1819e9f7e: "NULL/TrustedHostAttached"	image=CoreFoundation

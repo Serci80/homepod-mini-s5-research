@@ -1,0 +1,21 @@
+Executable=/usr/libexec/postfix/anvil
+Identifier=com.apple.anvil
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=2440 flags=0x0(none) hashes=71+2 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=613e0ff2a2000bcfd061d0ed2a52e34b6f993ede
+CandidateCDHashFull sha256=613e0ff2a2000bcfd061d0ed2a52e34b6f993ede3650e297db4d4f3fcf61fb05
+Hash choices=sha256
+CMSDigest=613e0ff2a2000bcfd061d0ed2a52e34b6f993ede3650e297db4d4f3fcf61fb05
+CMSDigestType=2
+CDHash=613e0ff2a2000bcfd061d0ed2a52e34b6f993ede
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:10:36 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=64

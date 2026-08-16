@@ -1,0 +1,21 @@
+Executable=/usr/libexec/lightsoutmanagementd
+Identifier=com.apple.lightsoutmanagementd
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=759 flags=0x0(none) hashes=13+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=6e2f8224b7f0034a07fc0066e6ea391395d3a988
+CandidateCDHashFull sha256=6e2f8224b7f0034a07fc0066e6ea391395d3a988fe16d13891d8a5b5620e7957
+Hash choices=sha256
+CMSDigest=6e2f8224b7f0034a07fc0066e6ea391395d3a988fe16d13891d8a5b5620e7957
+CMSDigestType=2
+CDHash=6e2f8224b7f0034a07fc0066e6ea391395d3a988
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 7:58:53 AM
+Info.plist entries=14
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=80

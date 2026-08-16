@@ -340,7 +340,7 @@ artifacts/t8006_securerom_dfu_surface_001/
 7. Ob CRC-Trailer am t8006-ROM zwingend ist.  
 8. Bit-Semantik `IBFL=0x3c` / `CPFM=0x03` spezifisch AudioAccessory5,1.  
 9. Ob Soft-DFU-Hold PD aktiv hält (Asahi Mac: ja) — HomePod nicht gemessen.  
-10. Forschungs-Pod (`…0018C328…`): warum früher ACK ohne `0x1227` — Transport-Gate vs. ROM.
+10. Forschungs-Pod (`…<DEVICE_ID_FRAGMENT_REDACTED>…`): warum früher ACK ohne `0x1227` — Transport-Gate vs. ROM.
 
 ---
 

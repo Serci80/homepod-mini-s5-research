@@ -1,0 +1,3 @@
+clang -o tools/secure_start_notification_probe tools/secure_start_notification_probe.c \
+  /System/Library/PrivateFrameworks/MobileDevice.framework/Versions/A/MobileDevice \
+  -framework CoreFoundation

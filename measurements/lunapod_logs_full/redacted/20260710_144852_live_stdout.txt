@@ -1,0 +1,16 @@
+=== rsd_remotexpc_hello ===
+Pfad: lookup -> copy_service -> create_with_remote_service
+Kein create_connected_socket, kein netcat, kein send_message
+Zielservice: com.apple.mobile.insecure_notification_proxy.remote
+device_type_parse(ncm-device)=8 (ncm-device)
+lookup: copy_device_matching(DeviceType=ncm-device, DeviceName=ncm-1, AvailableService=com.apple.mobile.insecure_notification_proxy.remote)
+copy_device_matching: null
+copy_device_with_name(ncm-1): Objekt erhalten
+product_type=AudioAccessory5,1 match=ja
+Gerät gefunden: ja
+device_name=ncm-1
+Interface: (nicht gesetzt)
+device_state=2 (connected)
+Dienst gefunden: nein
+copy_service=null errno=3 (No such process)
+LIVE_EXIT:3

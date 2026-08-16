@@ -1,0 +1,7 @@
+{
+  "tss1_nonce": "<YOUR_APNONCE>",
+  "tss2_nonce_ap": "<YOUR_APNONCE>",
+  "tss2_nonce_sep": "<YOUR_APNONCE>",
+  "ApImg4Ticket_len": 6511,
+  "nonce_rotated": false
+}

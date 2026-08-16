@@ -1,0 +1,22 @@
+remotectl:
+  - linkt RemoteServiceDiscovery + RemoteXPC (otool -L)
+  - importiert remote_device_* / remote_service_* / xpc_remote_connection_* (nm -u)
+  - importiert NICHT xpc_connection_create_mach_service (nm -u)
+
+RemoteServiceDiscovery remoted_conn:
+  - xpc_connection_create_mach_service("com.apple.remoted", queue, 2)
+  - 2 == XPC_CONNECTION_MACH_SERVICE_PRIVILEGED (SDK xpc/connection.h)
+  - xpc_connection_set_event_handler + xpc_connection_activate
+
+remoted launchd:
+  Label: com.apple.remoted
+  MachServices: com.apple.remoted, .compute-platform, .control, .coredevice, .virtualization, .watchdog
+  PublishesEvents: com.apple.remoted.service, com.apple.remoteservicediscovery.events, ...
+
+remoted Auth (Strings + otool):
+  xpc_copy_entitlement_for_token
+  sandbox_check_by_audit_token
+  xpc_connection_get_audit_token
+  Entitlement: com.apple.private.RemoteServiceDiscovery.device-admin
+  Log: "device_get_service: Client lacks privilege to find service..."
+  Log: "Bogus request: client missing entitlement"

@@ -1,0 +1,78 @@
+=== AMPDevices framework binaries ===
+AMPDeviceDiscoveryAgent
+AMPDevicesAgent
+=== discovery WiFi strings ===
+JRCFReadStreamSetProperty(readStream, kCFStreamNetworkServiceType, kCFStreamNetworkServiceTypeVoIP)
+JRCFReadStreamSetProperty(readStream, kCFStreamNetworkServiceType, kCFStreamNetworkServiceTypeVideo)
+JRCFReadStreamSetProperty(readStream, kCFStreamNetworkServiceType, kCFStreamNetworkServiceTypeBackground)
+JRCFReadStreamSetProperty(readStream, kCFStreamNetworkServiceType, kCFStreamNetworkServiceTypeVoice)
+((stream->magic == 'strm') ? true : HandleAssert(AssertCategory::None, "Assertion failure (expected to be true)", "stream->magic == 'strm'", "/AppleInternal/Library/BuildRoots/4~CB8fugAV789BpdCinTSmux8ZhujjWmzxSfQpt-0/Library/Caches/com.apple.xbs/Sources/Devices/Utilities/StreamUtilities.cpp", 21, true))
+info != nullptr && ((info->magic == 'srai') ? true : HandleAssert(AssertCategory::None, "Assertion failure (expected to be true)", "info->magic == 'srai'", "/AppleInternal/Library/BuildRoots/4~CB8fugAV789BpdCinTSmux8ZhujjWmzxSfQpt-0/Library/Caches/com.apple.xbs/Sources/Devices/Utilities/StreamUtilities.cpp", 2453, true))
+info != nullptr && ((info->magic == 'srai') ? true : HandleAssert(AssertCategory::None, "Assertion failure (expected to be true)", "info->magic == 'srai'", "/AppleInternal/Library/BuildRoots/4~CB8fugAV789BpdCinTSmux8ZhujjWmzxSfQpt-0/Library/Caches/com.apple.xbs/Sources/Devices/Utilities/StreamUtilities.cpp", 752, true))
+WiFi device ref added
+WiFi device ref removed
+AudioAccessory
+HomePod
+AMDPowerAssertionTypeWirelessSync
+WiFiSyncingUserIDs
+MatchConnectionTypeNetwork
+WiFiSyncingLibraries
+ignoring kAMDeviceAttached action; WiFi syncing not enabled
+enabling WiFi interface for device %{public}@
+disabling WiFi interface for device %{public}@
+TB,N,V_hasSeenWiFiDevice
+setSidebarIcon:
+T^{_AMDevice=},N,V_wifiDeviceRef
+_hasSeenWiFiDevice
+_wifiDeviceRef
+hasSeenWiFiDevice
+isWiFiDevice
+isWiFiDeviceRef:
+isWiFiSyncingEnabled:
+setHasSeenWiFiDevice:
+setWiFiDeviceInterfaceEnabled:
+setWifiConnected:
+setWifiDeviceRef:
+sidebarIcon
+syncOverWifi
+wifiDeviceRef
+JRCFReadStreamSetProperty(readStream, kCFStreamNetworkServiceType, kCFStreamNetworkServiceTypeVoIP)
+JRCFReadStreamSetProperty(readStream, kCFStreamNetworkServiceType, kCFStreamNetworkServiceTypeVideo)
+JRCFReadStreamSetProperty(readStream, kCFStreamNetworkServiceType, kCFStreamNetworkServiceTypeBackground)
+JRCFReadStreamSetProperty(readStream, kCFStreamNetworkServiceType, kCFStreamNetworkServiceTypeVoice)
+networkstatus
+SCNetworkReachabilitySetCallback( mObserverRef, &CallbackReflector, &context )
+SCNetworkReachabilityScheduleWithRunLoop( mObserverRef, JRCFRunLoopGetMain(), kCFRunLoopCommonModes )
+network
+NetworkClientActive
+mInitialECID != kInvalidECID
+AMPDevicesAgent: Ignoring device with ECID %llu; waiting for ECID %llu
+mInitialECID == kInvalidECID
+ecidNumber != nullptr
+ecid != 0
+ECID
+app.NetworkUpDelayed
+sys.SidebarIconSizeChanged
+IsIOSDeviceEligibleForUniqueBuildID(ecid, uniqueBuildID) == false
+ecidString != nullptr
+iPod->supportsWiFi || iPod->wifiDeviceRef == nullptr
+ViewingDuplicates
+(options & (kTrackDataAddFileNeverSyncFileLocationOption | kTrackDataAddFileAllowDuplicatesOption)) == (kTrackDataAddFileNeverSyncFileLocationOption | kTrackDataAddFileAllowDuplicatesOption)
+showStoreInSidebar
+sidebarItemInfo
+wifiSync
+AMDeviceHasWiFiInterface(device) == false
+AMDeviceHasWiFiInterface(device)
+MatchConnectionTypeNetwork
+afcVolumeInfo->wifi.device != nullptr
+AudioAccessory
+JRCFEqual(afcVolumeInfo->wifi.device, device)
+HomePod Updater Logs
+HomePodUpdater
+network_name
+handlerData->deviceInfo.supportsWiFiSyncing
+AMDPowerAssertionTypeWirelessSync
+WiFi
+podRef->wifiDeviceRef == nullptr
+JRCFEqual(podRef->wifiDeviceRef, deviceRef)
+SupportsWiFiSyncing

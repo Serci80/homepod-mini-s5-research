@@ -1,0 +1,21 @@
+Executable=/usr/libexec/postfix/showq
+Identifier=com.apple.showq
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=2568 flags=0x0(none) hashes=75+2 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=e3d0eb9df0c0aa55e4940621ae16a1e58d4aab51
+CandidateCDHashFull sha256=e3d0eb9df0c0aa55e4940621ae16a1e58d4aab5121bc1fccb52e35d5961973c6
+Hash choices=sha256
+CMSDigest=e3d0eb9df0c0aa55e4940621ae16a1e58d4aab5121bc1fccb52e35d5961973c6
+CMSDigestType=2
+CDHash=e3d0eb9df0c0aa55e4940621ae16a1e58d4aab51
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:10:37 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=64

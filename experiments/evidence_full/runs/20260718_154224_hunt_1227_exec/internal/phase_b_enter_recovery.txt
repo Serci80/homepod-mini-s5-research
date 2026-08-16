@@ -1,0 +1,1 @@
+Usage: /Users/<USER>/Desktop/LunaPod_Export/tools/enter_recovery_once preflight|send-once [UDID]

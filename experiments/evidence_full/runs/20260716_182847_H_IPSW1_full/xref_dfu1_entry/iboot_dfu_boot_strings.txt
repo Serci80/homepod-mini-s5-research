@@ -1,0 +1,6 @@
+=== iBSS.b520.RELEASE.im4p.strings.txt ===
+^[Dfup
+YmRE
+=== iBEC.b520.RELEASE.im4p.strings.txt ===
+^[Dfup
+YmRE

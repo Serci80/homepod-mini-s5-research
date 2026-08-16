@@ -1,0 +1,21 @@
+Executable=/Applications/iMovie.app/Contents/PlugIns/FxPlug/PAECIAdaptor.fxplug/Contents/MacOS/PAECIAdaptor
+Identifier=com.apple.filter.PAECIAdaptor
+Format=bundle with Mach-O universal (x86_64 arm64)
+CodeDirectory v=20400 size=929 flags=0x0(none) hashes=22+3 location=embedded
+Hash type=sha256 size=32
+CandidateCDHash sha1=8541dfc339660c5bfd33dda56400c969542b2772
+CandidateCDHashFull sha1=8541dfc339660c5bfd33dda56400c969542b2772
+CandidateCDHash sha256=32ec648e213e86b7dc1971a668321f5aa8a1d4d7
+CandidateCDHashFull sha256=32ec648e213e86b7dc1971a668321f5aa8a1d4d761ced551ba5bfcaad7961b54
+Hash choices=sha1,sha256
+CMSDigest=aa69a908e113ac34ee414579abf2eb492852dd7fdc0269447b74cb43a66c9912
+CMSDigestType=2
+CDHash=32ec648e213e86b7dc1971a668321f5aa8a1d4d7
+Signature size=4797
+Authority=Apple Mac OS Application Signing
+Authority=Apple Worldwide Developer Relations Certification Authority
+Authority=Apple Root CA
+Info.plist entries=25
+TeamIdentifier=PTN9T2S29T
+Sealed Resources version=2 rules=13 files=1
+Internal requirements count=1 size=232

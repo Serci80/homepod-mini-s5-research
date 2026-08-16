@@ -12,7 +12,7 @@
 | `device_rename` | **fired** (≥1) | **3 Keys Δ** | unverändert | unverändert | unverändert |
 | `reboot` | **5 Events** | **Nonce Δ** | unverändert | **PersonalizationNonce Δ** | (nicht gemeldet) |
 | `usb_reconnect` | **0 Relay** (Transport ✔) | **BootSessionID Δ** | unverändert | unverändert | unverändert |
-| `home_app` | **0 Events** (Raum→Wohnzimmer) | unverändert | unverändert | unverändert | unverändert |
+| `home_app` | **0 Events** (Raum→<DEVICE_NAME>) | unverändert | unverändert | unverändert | unverändert |
 
 ---
 
@@ -172,13 +172,13 @@ Siehe `docs/home_app_report.md` — Log: `/Users/<USER>/Desktop/LunaPod_Export/l
 
 ---
 
-## home_app (2026-07-10, Wohnzimmer)
+## home_app (2026-07-10, <DEVICE_NAME>)
 
 Siehe `docs/home_app_report.md` — Log: `/Users/<USER>/Desktop/LunaPod_Export/logs/phase4/home_app_20260710_195149`
 
 | Prüfpunkt | Ergebnis |
 |-----------|----------|
-| User-Aktion | Raum → Wohnzimmer |
+| User-Aktion | Raum → <DEVICE_NAME> |
 | Notification Events | **0
 0** |
 | Lockdown | stabil |

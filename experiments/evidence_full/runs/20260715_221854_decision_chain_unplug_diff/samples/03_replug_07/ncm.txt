@@ -1,0 +1,7 @@
+=== ifconfig en12/en13 (historical NCM) ===
+ifconfig: interface en12 does not exist
+ifconfig: interface en13 does not exist
+=== ifconfig | rg AppleUSB/NCM-ish ===
+(no match)
+=== ioreg NCM interfaces ===
+(no NCM in HomePod ioreg)

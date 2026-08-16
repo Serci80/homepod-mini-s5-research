@@ -1,0 +1,2 @@
+DNSServiceResolve failed -65563 (Service Not Running)
+Lookup HomePodSensor 138543._hap._tcp.local.

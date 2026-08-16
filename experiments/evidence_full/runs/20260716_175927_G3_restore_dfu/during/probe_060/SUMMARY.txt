@@ -1,0 +1,9 @@
+# Service probe: during_60 @ 2026-07-16T16:06:53Z
+USB pid=dec:4780 sink=500
+NCM ifaces=1 ioreg=1
+CoreDevice=none
+AirPlay Browse=0 Resolve=0 flags=
+RAOP Browse=0 Resolve=0 sf=
+Companion Resolve=0 port=na
+HAP Resolve=0 port=na
+RTSP :7000 ok=0

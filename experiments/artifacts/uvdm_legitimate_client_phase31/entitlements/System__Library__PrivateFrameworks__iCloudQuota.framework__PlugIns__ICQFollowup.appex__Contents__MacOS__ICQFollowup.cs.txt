@@ -1,0 +1,21 @@
+Executable=/System/Library/PrivateFrameworks/iCloudQuota.framework/PlugIns/ICQFollowup.appex/Contents/MacOS/ICQFollowup
+Identifier=com.apple.iCloudQuota.ICQFollowup
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=922 flags=0x0(none) hashes=18+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=a30449078d728425130449b487d66c0708411dc6
+CandidateCDHashFull sha256=a30449078d728425130449b487d66c0708411dc61a3d135f03a66134a017336d
+Hash choices=sha256
+CMSDigest=a30449078d728425130449b487d66c0708411dc61a3d135f03a66134a017336d
+CMSDigestType=2
+CDHash=a30449078d728425130449b487d66c0708411dc6
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 9:03:50 AM
+Info.plist entries=24
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=84

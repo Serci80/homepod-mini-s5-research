@@ -1,0 +1,7 @@
+Lookup 2225F1E0877F@MacBook Air von <USER>._raop._tcp.local.
+DATE: ---Sun 12 Jul 2026---
+16:34:33.995  ...STARTING...
+16:34:34.002  2225F1E0877F@MacBook\032Air\032von\032Serci._raop._tcp.local. can be reached at MacBook-Air-von-<USER>-2.local.:7000 (interface 11) Flags: 1
+ cn=0,1,2,3 da=true et=0,3,5 ft=0x4A7FCFD5,0x38174FDE sf=0x204 md=0,1,2 am=Mac16,12 pk=0f4a7892caad0365742b88bc1cb6d22ada34cbd60c32c2748667bb64d1ae8d81 tp=UDP vn=65537 vs=925.5.1 vv=0
+16:34:34.002  2225F1E0877F@MacBook\032Air\032von\032Serci._raop._tcp.local. can be reached at MacBook-Air-von-<USER>-2.local.:7000 (interface 11)
+ cn=0,1,2,3 da=true et=0,3,5 ft=0x4A7FCFD5,0x38174FDE sf=0x204 md=0,1,2 am=Mac16,12 pk=0f4a7892caad0365742b88bc1cb6d22ada34cbd60c32c2748667bb64d1ae8d81 tp=UDP vn=65537 vs=925.5.1 vv=0

@@ -1,0 +1,21 @@
+Executable=/System/Applications/Utilities/Print Center.app/Contents/PlugIns/PrintCenterWidgetExtension.macOS.appex/Contents/MacOS/PrintCenterWidgetExtension.macOS
+Identifier=com.apple.printcenter.PrintCenterWidget
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=1632 flags=0x0(none) hashes=40+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=74b273fe66c40719e112335f3b20af9b4548b29d
+CandidateCDHashFull sha256=74b273fe66c40719e112335f3b20af9b4548b29d326c3b266727f1f3407c52d5
+Hash choices=sha256
+CMSDigest=74b273fe66c40719e112335f3b20af9b4548b29d326c3b266727f1f3407c52d5
+CMSDigestType=2
+CDHash=74b273fe66c40719e112335f3b20af9b4548b29d
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:39:12 AM
+Info.plist entries=23
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=88

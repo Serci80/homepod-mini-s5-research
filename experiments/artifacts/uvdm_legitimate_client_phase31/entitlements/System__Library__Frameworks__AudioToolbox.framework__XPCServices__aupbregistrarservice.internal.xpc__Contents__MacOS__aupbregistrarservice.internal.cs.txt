@@ -1,0 +1,21 @@
+Executable=/System/Library/Frameworks/AudioToolbox.framework/XPCServices/aupbregistrarservice.internal.xpc/Contents/MacOS/aupbregistrarservice.internal
+Identifier=com.apple.internal.aupbregistrarservice
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=768 flags=0x0(none) hashes=17+3 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=6d7264140e49d1fbf60c3fd95d9bf640c694e395
+CandidateCDHashFull sha256=6d7264140e49d1fbf60c3fd95d9bf640c694e395af99264a6d412ed6f208a028
+Hash choices=sha256
+CMSDigest=6d7264140e49d1fbf60c3fd95d9bf640c694e395af99264a6d412ed6f208a028
+CMSDigestType=2
+CDHash=6d7264140e49d1fbf60c3fd95d9bf640c694e395
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:07:10 AM
+Info.plist entries=22
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=88

@@ -1,0 +1,21 @@
+Executable=/usr/libexec/apache2/mod_dav_lock.so
+Identifier=com.apple.mod_dav_lock
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=591 flags=0x0(none) hashes=13+2 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=44543a290b8d5e9fdde7ecfdfe586d241a32b59a
+CandidateCDHashFull sha256=44543a290b8d5e9fdde7ecfdfe586d241a32b59a66fd46a4e62f98e9177b96f8
+Hash choices=sha256
+CMSDigest=44543a290b8d5e9fdde7ecfdfe586d241a32b59a66fd46a4e62f98e9177b96f8
+CMSDigestType=2
+CDHash=44543a290b8d5e9fdde7ecfdfe586d241a32b59a
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:13:26 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=72

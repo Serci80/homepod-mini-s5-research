@@ -1,0 +1,27 @@
+PROBE_START	put_into_dfu_phase2
+TARGET_UDID	<YOUR_UDID>
+MODE	phase2
+ACTIVE_ACTION_GATE	explicit_user_approval_required_before_putintodfu
+TARGET_ECID	<YOUR_ECID>
+TARGET_CPID	0x8006
+TARGET_BDID	0x22
+AMRestorableDeviceRegisterForNotifications	1
+AMDeviceNotificationSubscribe	0
+RESTORABLE_CALLBACK_RAW	#1	event=0(Discovered)	device=0x101696430	flags=0
+VALIDATE	ok	product=AudioAccessory5,1	state=4	ecid=<YOUR_ECID>	chip=0x8006	board=0x22
+RESTORABLE_EVENT	event=Discovered	state=4	product=AudioAccessory5,1	udid=<YOUR_UDID>	ecid=<YOUR_ECID>	chip=0x8006	board=0x22
+RESTORABLE_EVENT	skipped_before_enter_recovery
+AMDEVICE_MATCH	udid=<YOUR_UDID>
+SELECTED_UDID	<YOUR_UDID>
+API	AMDeviceEnterRecovery
+AMDeviceConnect	0x00000000	kAMDSuccess
+AMDeviceStartSession	0x00000000	kAMDSuccess
+SENDING	AMDeviceEnterRecovery
+RESTORABLE_CALLBACK_RAW	#2	event=1(Disappeared)	device=0x101696430	flags=0
+RESTORABLE_CALLBACK_RAW	#3	event=0(Discovered)	device=0xb7cd88140	flags=0
+AMDeviceEnterRecovery	0xE8000084	kAMDDeviceDisconnectedError
+ENTER_RECOVERY_SENT	no
+AMDeviceStopSession	0xE8000084	kAMDDeviceDisconnectedError
+AMDeviceDisconnect	0x00000000	kAMDSuccess
+AMRestorableDeviceUnregisterForNotifications	0x00000001
+PROBE_END	rc=0xE8000084	name=kAMDDeviceDisconnectedError

@@ -1,0 +1,21 @@
+Executable=/System/Library/Frameworks/WeatherKit.framework/Versions/A/XPCServices/com.apple.weatherkit.authservice.xpc/Contents/MacOS/com.apple.weatherkit.authservice
+Identifier=com.apple.weatherkit.authservice
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=793 flags=0x0(none) hashes=14+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=aa672aa4f4d65e65d9781f42afcbb99bea318d9e
+CandidateCDHashFull sha256=aa672aa4f4d65e65d9781f42afcbb99bea318d9eee49f6f921a90d0d49e928ec
+Hash choices=sha256
+CMSDigest=aa672aa4f4d65e65d9781f42afcbb99bea318d9eee49f6f921a90d0d49e928ec
+CMSDigestType=2
+CDHash=aa672aa4f4d65e65d9781f42afcbb99bea318d9e
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 8:40:04 AM
+Info.plist entries=23
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=80

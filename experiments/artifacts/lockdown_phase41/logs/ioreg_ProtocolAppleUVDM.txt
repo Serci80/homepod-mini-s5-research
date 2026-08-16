@@ -1,0 +1,46 @@
++-o AppleUVDM  <class IOPortTransportProtocolAppleUVDM, id 0x100001391, registered, matched, active, busy 0 (3 ms), retain 10>
+  | {
+  |   "IOClass" = "IOPortTransportProtocolAppleUVDM"
+  |   "ParentPortType" = 2
+  |   "ProtocolName" = "AppleUVDM"
+  |   "ParentTransportTypeDescription" = "Port-USB-C@1/CC"
+  |   "ParentBuiltInPortType" = 2
+  |   "IOPersonalityPublisher" = "com.apple.driver.AppleUVDMDriver"
+  |   "IOMatchedAtBoot" = Yes
+  |   "Number of Data EPs" = 1
+  |   "IOPowerManagement" = {"DevicePowerState"=1,"CurrentPowerState"=1,"CapabilityFlags"=32768,"MaxPowerState"=1}
+  |   "IOProviderClass" = "IOPortTransportComponentCC"
+  |   "Manufacturer" = "Apple Inc."
+  |   "Product" = "HomePod"
+  |   "ParentPortTypeDescription" = "USB-C"
+  |   "IOProbeScore" = 0
+  |   "ParentComponentName" = "SOP"
+  |   "ParentPortNumber" = 1
+  |   "Serial Number" = "<YOUR_SERIAL>"
+  |   "ParentBuiltInPortNumber" = 1
+  |   "Metadata" = {}
+  |   "CFBundleIdentifierKernel" = "com.apple.driver.AppleUVDMDriver"
+  |   "IOMatchCategory" = "IODefaultMatchCategory"
+  |   "CFBundleIdentifier" = "com.apple.driver.AppleUVDMDriver"
+  |   "Description" = "Port-USB-C@1/CC/SOP/AppleUVDM"
+  |   "ParentBuiltInPortTypeDescription" = "USB-C"
+  |   "Vendor ID" = 1452
+  |   "Number of VDOs" = 3
+  |   "ParentComponentDescription" = "Port-USB-C@1/CC/SOP"
+  |   "EP Length" = 44
+  |   "Product ID" = 30464
+  |   "ParentTransportType" = 1
+  | }
+  | 
+  +-o DataEP1  <class AppleUVDMEndpoint, id 0x100001393, registered, matched, active, busy 0 (1 ms), retain 5>
+      {
+        "Number of VDOs" = 0
+        "IOCFPlugInTypes" = {"<UUID_REDACTED>"="AppleUVDM.kext/Contents/PlugIns/AppleUVDMLib.plugin"}
+        "SOPType" = "SOP"
+        "EP Length" = 76
+        "IOUserClientClass" = "AppleUVDMUserClient"
+        "Protocol Type" = "IECS Protocol"
+        "Protocol ID" = 4
+      }
+      
+

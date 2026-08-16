@@ -1,0 +1,21 @@
+Executable=/System/Library/Frameworks/AudioToolbox.framework/XPCServices/AudioConverterHardenedService.xpc/Contents/MacOS/AudioConverterHardenedService
+Identifier=com.apple.audio.AudioConverterService.Hardened
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=647 flags=0x0(none) hashes=9+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=362e4c3f3ee2936e60ef83bd759506a4ff2c43ca
+CandidateCDHashFull sha256=362e4c3f3ee2936e60ef83bd759506a4ff2c43ca780103a02e548192ae9ed160
+Hash choices=sha256
+CMSDigest=362e4c3f3ee2936e60ef83bd759506a4ff2c43ca780103a02e548192ae9ed160
+CMSDigestType=2
+CDHash=362e4c3f3ee2936e60ef83bd759506a4ff2c43ca
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:07:11 AM
+Info.plist entries=22
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=96

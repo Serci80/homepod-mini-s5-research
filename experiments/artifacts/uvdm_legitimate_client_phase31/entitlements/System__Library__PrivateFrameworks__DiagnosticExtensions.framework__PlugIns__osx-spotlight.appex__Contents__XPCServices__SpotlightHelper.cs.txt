@@ -1,0 +1,21 @@
+Executable=/System/Library/PrivateFrameworks/DiagnosticExtensions.framework/PlugIns/osx-spotlight.appex/Contents/XPCServices/SpotlightHelper
+Identifier=com.apple.SpotlightHelper
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=594 flags=0x0(none) hashes=13+2 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=8639289c39881b820f0130795c9f70bf19054136
+CandidateCDHashFull sha256=8639289c39881b820f0130795c9f70bf19054136ab1203cc83db9a7ffa163758
+Hash choices=sha256
+CMSDigest=8639289c39881b820f0130795c9f70bf19054136ab1203cc83db9a7ffa163758
+CMSDigestType=2
+CDHash=8639289c39881b820f0130795c9f70bf19054136
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=19 Nov 2025 at 6:36:56 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=76

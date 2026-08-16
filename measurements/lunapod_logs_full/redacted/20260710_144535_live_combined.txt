@@ -1,0 +1,28 @@
+=== exact command ===
+/usr/libexec/remotectl netcat ncm-1 com.apple.mobile.insecure_notification_proxy.remote
+
+
+=== meta ===
+exact_command=/usr/libexec/remotectl netcat ncm-1 com.apple.mobile.insecure_notification_proxy.remote
+stdin=/dev/null
+stdout_file=/Users/<USER>/Desktop/LunaPod_Export/logs/raw/20260710_144535_netcat_stdout.bin
+stderr_file=/Users/<USER>/Desktop/LunaPod_Export/logs/raw/20260710_144535_netcat_stderr.txt
+external_timeout=perl alarm 3
+exit_code=69
+elapsed_sec=0.022
+received_bytes=0
+first_party_data=nein
+
+
+=== stderr ===
+remotectl: Unable to connect to ncm-1/com.apple.mobile.insecure_notification_proxy.remote
+
+
+=== UsesRemoteXPC (get-property) ===
+true
+GETPROP_EXIT:0
+
+
+=== list (redacted) ===
+[REDACTED-UUID] ncm-1            AudioAccessory5,1 B520AP   26.5 (23L471/-) -
+LIST_EXIT:0

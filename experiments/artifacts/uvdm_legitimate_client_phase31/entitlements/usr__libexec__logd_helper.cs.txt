@@ -1,0 +1,21 @@
+Executable=/usr/libexec/logd_helper
+Identifier=com.apple.logd_helper
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=1070 flags=0x0(none) hashes=23+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=904f44005a703480e337a32d718e7c5e6cec74d5
+CandidateCDHashFull sha256=904f44005a703480e337a32d718e7c5e6cec74d5c237246b4987f77309a4aa8f
+Hash choices=sha256
+CMSDigest=904f44005a703480e337a32d718e7c5e6cec74d5c237246b4987f77309a4aa8f
+CMSDigestType=2
+CDHash=904f44005a703480e337a32d718e7c5e6cec74d5
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 4:29:20 AM
+Info.plist entries=12
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=72

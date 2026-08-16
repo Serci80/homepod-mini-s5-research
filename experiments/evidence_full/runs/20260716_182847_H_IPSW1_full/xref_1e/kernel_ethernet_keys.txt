@@ -1,0 +1,2 @@
+118370:HasWiredEthernetLinkActive
+118371:HasEthernetHardwareTimestamping

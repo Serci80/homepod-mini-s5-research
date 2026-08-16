@@ -1,0 +1,21 @@
+Executable=/usr/sbin/cupsfilter
+Identifier=com.apple.cupsfilter
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=749 flags=0x0(none) hashes=18+2 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=d20d06004c5680f8779c670dbfdd2a39a7cc3e65
+CandidateCDHashFull sha256=d20d06004c5680f8779c670dbfdd2a39a7cc3e65cbeee94860e0242acd78a2a9
+Hash choices=sha256
+CMSDigest=d20d06004c5680f8779c670dbfdd2a39a7cc3e65cbeee94860e0242acd78a2a9
+CMSDigestType=2
+CDHash=d20d06004c5680f8779c670dbfdd2a39a7cc3e65
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 4:57:23 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=68

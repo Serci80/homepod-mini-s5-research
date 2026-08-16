@@ -1,0 +1,21 @@
+Executable=/usr/libexec/bootpd
+Identifier=com.apple.bootpd
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=1865 flags=0x0(none) hashes=53+2 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=41a2e3cad2068f4fdf16220ccf3a045805bdaa34
+CandidateCDHashFull sha256=41a2e3cad2068f4fdf16220ccf3a045805bdaa34857839eedf3fb57ae4bc1b01
+Hash choices=sha256
+CMSDigest=41a2e3cad2068f4fdf16220ccf3a045805bdaa34857839eedf3fb57ae4bc1b01
+CMSDigestType=2
+CDHash=41a2e3cad2068f4fdf16220ccf3a045805bdaa34
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 4:23:46 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=64

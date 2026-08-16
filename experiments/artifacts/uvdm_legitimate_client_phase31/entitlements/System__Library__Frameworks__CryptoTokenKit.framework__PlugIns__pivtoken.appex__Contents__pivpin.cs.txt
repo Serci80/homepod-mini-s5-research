@@ -1,0 +1,21 @@
+Executable=/System/Library/Frameworks/CryptoTokenKit.framework/PlugIns/pivtoken.appex/Contents/pivpin
+Identifier=com.apple.pivpin
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=745 flags=0x0(none) hashes=13+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=90ada7cd6f726b1429864e4ec31ec6b5482d2649
+CandidateCDHashFull sha256=90ada7cd6f726b1429864e4ec31ec6b5482d26494fb85eb61f72c1f5aa76c6c2
+Hash choices=sha256
+CMSDigest=90ada7cd6f726b1429864e4ec31ec6b5482d26494fb85eb61f72c1f5aa76c6c2
+CMSDigestType=2
+CDHash=90ada7cd6f726b1429864e4ec31ec6b5482d2649
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:18:41 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=64

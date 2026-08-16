@@ -1,0 +1,9 @@
+(lldb) target create "/usr/libexec/remotectl"
+Current executable set to '/usr/libexec/remotectl' (arm64e).
+(lldb) image lookup -r -n xpc_remote_connection_create_with_remote_service
+4 matches found in /System/Library/PrivateFrameworks/RemoteXPC.framework/Versions/A/RemoteXPC:
+        Address: RemoteXPC[0x000000019c41feac] (RemoteXPC.__TEXT.__text + 53292)
+ADDR=RemoteXPC[0x000000019c41feac]
+(lldb) target create "/usr/libexec/remotectl"
+Current executable set to '/usr/libexec/remotectl' (arm64e).
+(lldb) image lookup -a RemoteXPC[0x000000019c41feac]

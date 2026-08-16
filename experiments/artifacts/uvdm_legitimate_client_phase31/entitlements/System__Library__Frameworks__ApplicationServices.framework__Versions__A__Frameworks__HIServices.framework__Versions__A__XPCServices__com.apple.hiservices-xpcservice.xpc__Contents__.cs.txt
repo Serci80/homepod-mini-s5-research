@@ -1,0 +1,21 @@
+Executable=/System/Library/Frameworks/ApplicationServices.framework/Versions/A/Frameworks/HIServices.framework/Versions/A/XPCServices/com.apple.hiservices-xpcservice.xpc/Contents/MacOS/com.apple.hiservices-xpcservice
+Identifier=com.apple.hiservices-xpcservice
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=1112 flags=0x0(none) hashes=24+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=221369f9dd33da62eb26e6d1f89d6a59b0e4a846
+CandidateCDHashFull sha256=221369f9dd33da62eb26e6d1f89d6a59b0e4a846adc32547cab1827c02182f93
+Hash choices=sha256
+CMSDigest=221369f9dd33da62eb26e6d1f89d6a59b0e4a846adc32547cab1827c02182f93
+CMSDigestType=2
+CDHash=221369f9dd33da62eb26e6d1f89d6a59b0e4a846
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 4:54:50 AM
+Info.plist entries=24
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=80

@@ -1,0 +1,21 @@
+Executable=/System/Library/PrivateFrameworks/VisualUnderstanding.framework/Plugins.bundle/Contents/MacOS/Plugins
+Identifier=com.apple.VisualUnderstandingPlugins
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=1245 flags=0x0(none) hashes=32+3 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=edea5be7d249d552b76ee294f6cceba1c341f38e
+CandidateCDHashFull sha256=edea5be7d249d552b76ee294f6cceba1c341f38ee0d66eccbe3194fb25b620a3
+Hash choices=sha256
+CMSDigest=edea5be7d249d552b76ee294f6cceba1c341f38ee0d66eccbe3194fb25b620a3
+CMSDigestType=2
+CDHash=edea5be7d249d552b76ee294f6cceba1c341f38e
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 7:58:26 AM
+Info.plist entries=20
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=84

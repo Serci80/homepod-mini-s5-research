@@ -1,0 +1,21 @@
+Executable=/usr/libexec/pcapd
+Identifier=com.apple.pcapd
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=1224 flags=0x0(none) hashes=33+2 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=1ab5360bc72764e1426efb8ba9f42a6bd2e71526
+CandidateCDHashFull sha256=1ab5360bc72764e1426efb8ba9f42a6bd2e71526d9c28673c7fa4971a3dc520a
+Hash choices=sha256
+CMSDigest=1ab5360bc72764e1426efb8ba9f42a6bd2e71526d9c28673c7fa4971a3dc520a
+CMSDigestType=2
+CDHash=1ab5360bc72764e1426efb8ba9f42a6bd2e71526
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:06:30 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=64

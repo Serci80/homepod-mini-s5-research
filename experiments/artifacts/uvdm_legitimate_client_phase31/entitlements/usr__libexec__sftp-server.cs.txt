@@ -1,0 +1,22 @@
+Executable=/usr/libexec/sftp-server
+Identifier=com.apple.sftp-server
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20500 size=1014 flags=0x10000(runtime) hashes=26+2 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=82284b6b69dd3d3674ed2ad6e8d89565db209fc9
+CandidateCDHashFull sha256=82284b6b69dd3d3674ed2ad6e8d89565db209fc985bb0e7861629038d326ab9d
+Hash choices=sha256
+CMSDigest=82284b6b69dd3d3674ed2ad6e8d89565db209fc985bb0e7861629038d326ab9d
+CMSDigestType=2
+CDHash=82284b6b69dd3d3674ed2ad6e8d89565db209fc9
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:08:43 AM
+Info.plist entries=17
+TeamIdentifier=not set
+Runtime Version=26.2.0
+Sealed Resources=none
+Internal requirements count=1 size=72

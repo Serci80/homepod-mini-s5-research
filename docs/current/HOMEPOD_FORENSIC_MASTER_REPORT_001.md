@@ -27,7 +27,7 @@
 | Punkt | Inhalt | Label |
 |-------|--------|-------|
 | Gerät Forschung | HomePod mini `AudioAccessory5,1` / B520AP / CPID `0x8006` / UDID `<REDACTED_DEVICE_ID>` | BESTÄTIGT |
-| Gerät Referenz | „Unterhaltungszimmer“ UDID `<REDACTED_DEVICE_ID>`, audioOS 26.6 | BESTÄTIGT |
+| Gerät Referenz | „<DEVICE_NAME>“ UDID `<REDACTED_DEVICE_ID>`, audioOS 26.6 | BESTÄTIGT |
 | Host | MacBook Air M4 `Mac16,12`, macOS **26.2** (25C56) | BESTÄTIGT |
 | Kanonische USB-PIDs | `0x12B0` BootedOS, `0x1281` Recovery, `0x12AC` RestoreOS | BESTÄTIGT |
 | SecureROM DFU `0x1227` | In Projekt-Watches **0 Treffer** | NICHT BESTÄTIGT (Negativ) |
@@ -73,7 +73,7 @@
 
 | Wann | Ereignis | Quelle |
 |------|----------|--------|
-| 2026-07-22 ~16:40 | Command-Report: BootedOS `0x12B0`, Serial `…0018C328…` | `logs/hboot013_cmd_20260722_163946/` |
+| 2026-07-22 ~16:40 | Command-Report: BootedOS `0x12B0`, Serial `…<DEVICE_ID_FRAGMENT_REDACTED>…` | `logs/hboot013_cmd_20260722_163946/` |
 | 2026-07-22 ~18:00 | **H-BOOT-014:** Mux + Dual-NCM, Lockdown, CoreDevice, audioOS **26.5** / `23L471` | `docs/H-BOOT-014_BOOTEDOS_OBSERVATION.md` |
 | 2026-07-24 | Finder „fünf Einträge“ = Discovery um **ein** `0x12B0`-Gerät | `FINDER_HOMEPOD_FIVE_ENTRIES.md` |
 | 2026-07-24 | HRT-029: kein neuer Soft-`0x1227`-Pfad | `HRT-RESEARCH-029_STATUS.md` |
@@ -110,7 +110,7 @@ Jeder Eintrag: **BESTÄTIGT** oder **NICHT BESTÄTIGT**. Keine Interpretation.
 |---------|--------|
 | Forschungsgerät ProductType `AudioAccessory5,1`, Board B520AP, CPID `0x8006` | BESTÄTIGT |
 | Forschungs-UDID `<REDACTED_DEVICE_ID>` | BESTÄTIGT |
-| Referenz-UDID `<REDACTED_DEVICE_ID>` („Unterhaltungszimmer“) | BESTÄTIGT |
+| Referenz-UDID `<REDACTED_DEVICE_ID>` („<DEVICE_NAME>“) | BESTÄTIGT |
 | Host macOS 26.2 (25C56), Chip Apple M4 | BESTÄTIGT |
 | SIP enabled; `boot-args` nicht gesetzt | BESTÄTIGT |
 
@@ -308,7 +308,7 @@ Shell-History: **NICHT PRÜFBAR** (Audit-Limit).
 
 ## 7. Gerätevergleich
 
-| Merkmal | A) Forschung `…0018C328…` | B) Referenz `…<REDACTED_DEVICE_ID>…` | Label |
+| Merkmal | A) Forschung `…<DEVICE_ID_FRAGMENT_REDACTED>…` | B) Referenz `…<REDACTED_DEVICE_ID>…` | Label |
 |---------|---------------------------|---------------------------|-------|
 | ProductType | AudioAccessory5,1 | AudioAccessory5,1 | BESTÄTIGT |
 | audioOS (bekannt) | 26.5 / 23L471 (Jul 22) | 26.6 (Aug 5) | BESTÄTIGT |
@@ -513,8 +513,8 @@ Siehe §5.8.
 | Name | UDID / Serial | <REDACTED_DEVICE_ID> |
 |------|---------------|-------|
 | Forschung | `<REDACTED_DEVICE_ID>` | Primärziel; CC-only ab Aug 2 |
-| Referenz Unterhaltungszimmer | `<REDACTED_DEVICE_ID>` | Host-Gegenprobe Aug 5 |
-| Host Mac | Serial `KG393WM7QN` (system_profiler Audit) | Mac16,12 |
+| Referenz <DEVICE_NAME> | `<REDACTED_DEVICE_ID>` | Host-Gegenprobe Aug 5 |
+| Host Mac | Serial `<HOST_SERIAL_REDACTED>` (system_profiler Audit) | Mac16,12 |
 
 ### 14.6 Getestete macvdmtool-Kommandos (Projekt)
 

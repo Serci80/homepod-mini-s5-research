@@ -1,0 +1,301 @@
+{
+  "note": "Foreign usbliter8 (+ vendored Pico-PIO-USB) source tree removed from public archive. Obtain upstream separately and apply patches/usbliter8-homepod-changes.patch. Hashes identify the historically reviewed tree only.",
+  "upstream_commit_reference": "afe8b5c8998fce63e76c0b2a88c606c61e2950c7",
+  "files": [
+    {
+      "path": "CMakeLists.txt",
+      "bytes": 1154,
+      "sha256": "78a1ef4245452c1a9ea7520dc0aacd5ccf07ef9d3a9afe8a755b3f6be8644d3f"
+    },
+    {
+      "path": "README.md",
+      "bytes": 5646,
+      "sha256": "b3b15286f7138fa4e68983c2242e463d9f61259d4563120d3b5b7ad68a60b0fb"
+    },
+    {
+      "path": "boards/adafruit_feather_rp2040.cmake",
+      "bytes": 192,
+      "sha256": "768afb36530d505d9a45b5f30d0a4b4e69652cd714ae99306ea3f6f2ccbf7e9e"
+    },
+    {
+      "path": "boards/pico.cmake",
+      "bytes": 278,
+      "sha256": "e284988643fb315e85715a2e4ac5b46310bfc0e52d8d66a333174fdbcdd73d6e"
+    },
+    {
+      "path": "boards/pico2.cmake",
+      "bytes": 150,
+      "sha256": "cfc5cf5b8101a5d3684b7ea798e71ff6d78bbdb4581e173f01ba0a32153d209a"
+    },
+    {
+      "path": "boards/pimoroni_tiny2350.cmake",
+      "bytes": 254,
+      "sha256": "935aad5b7857a27fa7c68ca5364b1431340e01b940a86473b9dd013940679237"
+    },
+    {
+      "path": "boards/unknown.cmake",
+      "bytes": 82,
+      "sha256": "07c3507f8566c6dc6fb83e82657e5635534b361697334b38fba3d5fb8475c2a2"
+    },
+    {
+      "path": "boards/waveshare_rp2350_base.cmake",
+      "bytes": 104,
+      "sha256": "eece4950a8e10bce63898cfc4333696e65c9c23808142c5609d9aaf697d57943"
+    },
+    {
+      "path": "boards/waveshare_rp2350_usb_a.cmake",
+      "bytes": 112,
+      "sha256": "02bd1b5dc6d010112906ebb272912ecaf18a6577d643b7762b9447ad8bd7ca86"
+    },
+    {
+      "path": "boards/waveshare_rp2350_zero.cmake",
+      "bytes": 111,
+      "sha256": "63b7e5e2047d3bf8edbf536fea5c898c0bcce320755432f0a6d757dd5fe08fd1"
+    },
+    {
+      "path": "build_release.sh",
+      "bytes": 483,
+      "sha256": "5260fc817a6d0aa6c715ffd05eac91ae4138a7c4faed5d4334b642de698f64d0"
+    },
+    {
+      "path": "bus.c",
+      "bytes": 2741,
+      "sha256": "103dfdbc1e189f8923f6b7e2a5ff005bd137c08f4cb5c895e2842d366fa87c64"
+    },
+    {
+      "path": "bus.h",
+      "bytes": 644,
+      "sha256": "5aecec1fa3acfad0fadb24c9762eb80d85ec0b205802b08a58490cf0280941e5"
+    },
+    {
+      "path": "exploit.c",
+      "bytes": 24448,
+      "sha256": "97f0a290242633c676bf4468844ce9f60c3d20a281d5aa0999076878fdf6b44e"
+    },
+    {
+      "path": "exploit.h",
+      "bytes": 37,
+      "sha256": "08f458344818267eb6ffb9b925c77227f87c5375658ae9e11747daf97cc678ef"
+    },
+    {
+      "path": "led.c",
+      "bytes": 7249,
+      "sha256": "188ab5c48a61a2ac10db6ee867a23eb5b8f9fc911a92a48bb67678a143c7523d"
+    },
+    {
+      "path": "led.h",
+      "bytes": 191,
+      "sha256": "998aa2bb3b997802c74f4651d500a0ae344187109447a3cbae1c02351ea2bdee"
+    },
+    {
+      "path": "log.h",
+      "bytes": 279,
+      "sha256": "e0e8cad49af49c1a27b3e87c6b26aae9407ae784e50dd45a871f6cca532475dc"
+    },
+    {
+      "path": "main.c",
+      "bytes": 4437,
+      "sha256": "612133f171a563bc3ff50b0612d050262fd7f4c3207f41362f87e0952e441893"
+    },
+    {
+      "path": "pico_sdk_import.cmake",
+      "bytes": 6022,
+      "sha256": "8487a38ed07af12cd8908fd6766bf0e045896fc60f855e8d06ace3b93abfc514"
+    },
+    {
+      "path": "pio_usb/CMakeLists.txt",
+      "bytes": 603,
+      "sha256": "e6368fb926de926cde62b212e3b06047e29650c5c62ab401ea48ce0a7067969c"
+    },
+    {
+      "path": "pio_usb/src/pio_usb.c",
+      "bytes": 21902,
+      "sha256": "f764cc228c07d851a319ad27ab6fe1071a2b3bacf6c1048da44763acd898aeee"
+    },
+    {
+      "path": "pio_usb/src/pio_usb.h",
+      "bytes": 962,
+      "sha256": "8c1f21d2a81da8acfa4717ca6bb44be9d5e1c5d73285fa2cf6dc7a51a772ade8"
+    },
+    {
+      "path": "pio_usb/src/pio_usb_configuration.h",
+      "bytes": 1394,
+      "sha256": "f395a156f12e36050e6b24452acb2f41a8244ccf37e75b9b1afdd9fd9101ec35"
+    },
+    {
+      "path": "pio_usb/src/pio_usb_device.c",
+      "bytes": 17791,
+      "sha256": "65be47e916326c6230659fafcd6985759efa43aa17ce12116c4e0105531e49d7"
+    },
+    {
+      "path": "pio_usb/src/pio_usb_host.c",
+      "bytes": 25380,
+      "sha256": "48b88ffef169893ec168ed21e6a860153b508a2cb58d3ca902b9062b745baf6f"
+    },
+    {
+      "path": "pio_usb/src/pio_usb_ll.h",
+      "bytes": 8570,
+      "sha256": "fcfc53ace100f54b360badc5bed0cf898561fc458529a87fb35954769a1edba4"
+    },
+    {
+      "path": "pio_usb/src/sdk_compat.h",
+      "bytes": 1188,
+      "sha256": "742ec7efdc301ac60d50ff25ca3fd3caa1bde5a4d507d6bdfaa1951539396dd2"
+    },
+    {
+      "path": "pio_usb/src/usb_crc.c",
+      "bytes": 3068,
+      "sha256": "fa27d5d9e16f8c50308ce5c4c2f094276f0eb029b94ac0d9b4f2cff179035aa2"
+    },
+    {
+      "path": "pio_usb/src/usb_crc.h",
+      "bytes": 685,
+      "sha256": "c60a06e72f5c4d07df07ce1dd64f76f5a43fc66d77bbfde139b8d49b400e967e"
+    },
+    {
+      "path": "pio_usb/src/usb_definitions.h",
+      "bytes": 8631,
+      "sha256": "cefac854174c0cf795282e7d385ce89dae298832e45017332ac264197413d57b"
+    },
+    {
+      "path": "pio_usb/src/usb_rx.pio",
+      "bytes": 6044,
+      "sha256": "1d2452a528da1e439fefe31c1a858090b6f531fe94ab3f8d6d1d9edfc5aea9a6"
+    },
+    {
+      "path": "pio_usb/src/usb_rx.pio.h",
+      "bytes": 8629,
+      "sha256": "c9c24fbab85cc57cebfdaa603a615b4c3dd1725b7e9344ce5f2191fca9f7e0a4"
+    },
+    {
+      "path": "pio_usb/src/usb_tx.pio",
+      "bytes": 4067,
+      "sha256": "1b2440280298f6f58dad0fea5589fa6a375097cdebae60fd5f0bc908004572d3"
+    },
+    {
+      "path": "pio_usb/src/usb_tx.pio.h",
+      "bytes": 6770,
+      "sha256": "af01c427e4df1ff9669486228f4b0fe8de2ac447beb7e5c01120c915b9f55869"
+    },
+    {
+      "path": "resources/descriptors_t8006.h",
+      "bytes": 3207,
+      "sha256": "47cb9356e1e0600efb64a5b76d7d61fb2e365b91299ed523d31a4a6dd709889c"
+    },
+    {
+      "path": "resources/descriptors_t8020.h",
+      "bytes": 3207,
+      "sha256": "9dce44ebb3d1d56eb8d8bb9ad7b2aa35ac62390d7c889f5b25c3eca866bc6162"
+    },
+    {
+      "path": "resources/handler_t8006.h",
+      "bytes": 796,
+      "sha256": "f4fe8902e205840782f26e08995e5d988587360ab1308c0ed317f2bab3909952"
+    },
+    {
+      "path": "resources/handler_t8020.h",
+      "bytes": 796,
+      "sha256": "90aecc323a4dc65f60b3ed77c1668f17e6449f33bdd9bd8e739edad202793014"
+    },
+    {
+      "path": "resources/handler_t8030.h",
+      "bytes": 994,
+      "sha256": "c11ebfe5daa789496399639c1d79e3b3beadca254bad1660858be9154d4bddfa"
+    },
+    {
+      "path": "resources/shellcode_t8006.h",
+      "bytes": 5116,
+      "sha256": "a5e10edd05d5fd0ba1fa4ea8bf4a557bc4ee03b1be4552ce3d82df6f788a72da"
+    },
+    {
+      "path": "resources/shellcode_t8020.h",
+      "bytes": 5116,
+      "sha256": "849101b5b3a9b45c5dbe07b935c60318bd57370682a285b49d8304e369e3b2d2"
+    },
+    {
+      "path": "resources/shellcode_t8030.h",
+      "bytes": 7091,
+      "sha256": "3a41cfac6768ad12073f68dc25e4d7b0338c829341c4ac42c2e80b2a04a55c95"
+    },
+    {
+      "path": "t8020_t8006_shellcode/make.sh",
+      "bytes": 433,
+      "sha256": "becdbabbc03e46010b24d3f5f9e0d52bc9a8c4d3c5d72bb3cd0b4773bd9a8357"
+    },
+    {
+      "path": "t8020_t8006_shellcode/targets/t8006/offsets.h",
+      "bytes": 804,
+      "sha256": "94c9de1a14f2336513c657fd92f2a3acf3297c3e956f6ef6ce418e94c3fe5ced"
+    },
+    {
+      "path": "t8020_t8006_shellcode/targets/t8020/offsets.h",
+      "bytes": 804,
+      "sha256": "ca7c22084793b3892746fcaad3bb05e6da6620ee956f06442cc9983167613037"
+    },
+    {
+      "path": "t8030_shellcode/make.sh",
+      "bytes": 418,
+      "sha256": "f5e20517197eb91f5242696a65481bf96c22fef1d65cff106468b55a84e3f143"
+    },
+    {
+      "path": "t8030_shellcode/offsets.h",
+      "bytes": 610,
+      "sha256": "735fea91506e765ee3a6f72df455ac2cd0028daae3b8fcce5dba1fc7bd7362e2"
+    },
+    {
+      "path": "t8030_shellcode/patch.c",
+      "bytes": 1289,
+      "sha256": "bee777c22ebcbdc33819fa83485dea20650bdcd3ff57242f9306af919fcedae3"
+    },
+    {
+      "path": "t8030_shellcode/symorder.txt",
+      "bytes": 6,
+      "sha256": "46210dddc66714c3d8d226711510cf8421774214016c508c72a833a05370f6b5"
+    },
+    {
+      "path": "t8030_shellcode/tt.c",
+      "bytes": 1104,
+      "sha256": "2945f3dc000ca079f779731b67ecfca97216f35bed20f3df7aafe9aae0722b92"
+    },
+    {
+      "path": "usb.c",
+      "bytes": 2321,
+      "sha256": "9fc7b9c57ad5864b1b370b4336746b2b3c32eb694af56d12d66f7561db914bf1"
+    },
+    {
+      "path": "usb.h",
+      "bytes": 275,
+      "sha256": "22591cf417cbf39191ee514b4a5ff81a0d3cee335b1c3eb500785d61515e648e"
+    },
+    {
+      "path": "usb_req_handler/handler.c",
+      "bytes": 1924,
+      "sha256": "064e275ee78b972e64f721a9ad37dabe080b35efefa2eab3713b2df1f9c603de"
+    },
+    {
+      "path": "usb_req_handler/make.sh",
+      "bytes": 461,
+      "sha256": "5654f5920d117d9b8ab0169b36ba0213897c1d80fb5114b0599b0d198f20a6e8"
+    },
+    {
+      "path": "usb_req_handler/symorder.txt",
+      "bytes": 23,
+      "sha256": "732a7d0f6599f92c0ecda5080947528bc2bbfdd8c78e0d0102c919ae6e23725a"
+    },
+    {
+      "path": "usb_req_handler/targets/t8006/offsets.h",
+      "bytes": 239,
+      "sha256": "ad594108e09a86b7ca278c0925ad211b5fadeef828c989f57552c2f7136ba55d"
+    },
+    {
+      "path": "usb_req_handler/targets/t8020/offsets.h",
+      "bytes": 239,
+      "sha256": "67f03003c0f18156d8ba3dd11cfcee4daa7ec6d4b265ade7765189d735605712"
+    },
+    {
+      "path": "usb_req_handler/targets/t8030/offsets.h",
+      "bytes": 272,
+      "sha256": "282f7bc5369f45f3bef9e5c70a30b4e4f00a75802cebe7586d3ef3c69169c317"
+    }
+  ]
+}

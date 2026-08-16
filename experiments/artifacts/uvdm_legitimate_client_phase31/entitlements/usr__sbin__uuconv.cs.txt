@@ -1,0 +1,21 @@
+Executable=/usr/sbin/uuconv
+Identifier=com.apple.uuconv
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=1001 flags=0x0(none) hashes=26+2 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=6b4e2f248ee582392b3e79c2761b2e3ee7a42d30
+CandidateCDHashFull sha256=6b4e2f248ee582392b3e79c2761b2e3ee7a42d30cec98403fe67346730e057ef
+Hash choices=sha256
+CMSDigest=6b4e2f248ee582392b3e79c2761b2e3ee7a42d30cec98403fe67346730e057ef
+CMSDigestType=2
+CDHash=6b4e2f248ee582392b3e79c2761b2e3ee7a42d30
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 2:43:27 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=64

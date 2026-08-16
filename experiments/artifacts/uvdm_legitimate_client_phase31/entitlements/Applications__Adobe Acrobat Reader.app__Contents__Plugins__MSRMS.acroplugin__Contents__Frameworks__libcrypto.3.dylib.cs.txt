@@ -1,0 +1,21 @@
+Executable=/Applications/Adobe Acrobat Reader.app/Contents/Plugins/MSRMS.acroplugin/Contents/Frameworks/libcrypto.3.dylib
+Identifier=libcrypto.3
+Format=Mach-O universal (x86_64 arm64)
+CodeDirectory v=20500 size=38679 flags=0x10000(runtime) hashes=1203+2 location=embedded
+Hash type=sha256 size=32
+CandidateCDHash sha256=fb87ab52e63ddace74cb5e93d390e0e0dd928360
+CandidateCDHashFull sha256=fb87ab52e63ddace74cb5e93d390e0e0dd928360ba11ca2155f727f93a33d9cb
+Hash choices=sha256
+CMSDigest=fb87ab52e63ddace74cb5e93d390e0e0dd928360ba11ca2155f727f93a33d9cb
+CMSDigestType=2
+CDHash=fb87ab52e63ddace74cb5e93d390e0e0dd928360
+Signature size=8990
+Authority=Developer ID Application: Adobe Inc. (JQ525L2MZD)
+Authority=Developer ID Certification Authority
+Authority=Apple Root CA
+Timestamp=22 Jul 2026 at 1:23:18 AM
+Info.plist=not bound
+TeamIdentifier=JQ525L2MZD
+Runtime Version=26.0.0
+Sealed Resources=none
+Internal requirements count=1 size=180

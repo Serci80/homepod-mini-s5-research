@@ -1,0 +1,21 @@
+Executable=/usr/sbin/pppd
+Identifier=com.apple.pppd
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=3079 flags=0x0(none) hashes=86+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=1ed3274b95826a0dc52fc765f2c05c310aac4c13
+CandidateCDHashFull sha256=1ed3274b95826a0dc52fc765f2c05c310aac4c1302968d49cc453eb5a3dd1029
+Hash choices=sha256
+CMSDigest=1ed3274b95826a0dc52fc765f2c05c310aac4c1302968d49cc453eb5a3dd1029
+CMSDigestType=2
+CDHash=1ed3274b95826a0dc52fc765f2c05c310aac4c13
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=19 Nov 2025 at 6:31:57 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=64

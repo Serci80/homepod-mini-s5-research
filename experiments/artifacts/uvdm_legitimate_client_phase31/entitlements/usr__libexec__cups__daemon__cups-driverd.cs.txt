@@ -1,0 +1,21 @@
+Executable=/usr/libexec/cups/daemon/cups-driverd
+Identifier=com.apple.cups-driverd
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=1455 flags=0x0(none) hashes=40+2 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=76dfc65166c1353f9723c9626f54b1e5099efcf4
+CandidateCDHashFull sha256=76dfc65166c1353f9723c9626f54b1e5099efcf40ea88979ed1f338783644ddb
+Hash choices=sha256
+CMSDigest=76dfc65166c1353f9723c9626f54b1e5099efcf40ea88979ed1f338783644ddb
+CMSDigestType=2
+CDHash=76dfc65166c1353f9723c9626f54b1e5099efcf4
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 4:57:19 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=72

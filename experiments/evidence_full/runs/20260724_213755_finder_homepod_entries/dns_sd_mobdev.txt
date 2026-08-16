@@ -1,0 +1,5 @@
+Browsing for _apple-mobdev2._tcp.local.
+DATE: ---Fri 24 Jul 2026---
+21:38:28.443  ...STARTING...
+Timestamp     A/R    Flags  if Domain               Service Type         Instance Name
+21:38:28.444  Add        2  11 local.               _apple-mobdev2._tcp. <MAC_REDACTED>@<PRIVATE_IPV6>-supportsRP-24

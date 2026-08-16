@@ -1,0 +1,21 @@
+Executable=/usr/libexec/diagnosticd
+Identifier=com.apple.diagnosticd
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=1134 flags=0x0(none) hashes=25+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=ec05f2f8fdfc08cc69d197e17faa573d57722a7e
+CandidateCDHashFull sha256=ec05f2f8fdfc08cc69d197e17faa573d57722a7e0e7e7c625f091416694b4d9b
+Hash choices=sha256
+CMSDigest=ec05f2f8fdfc08cc69d197e17faa573d57722a7e0e7e7c625f091416694b4d9b
+CMSDigestType=2
+CDHash=ec05f2f8fdfc08cc69d197e17faa573d57722a7e
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 4:29:20 AM
+Info.plist entries=12
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=72

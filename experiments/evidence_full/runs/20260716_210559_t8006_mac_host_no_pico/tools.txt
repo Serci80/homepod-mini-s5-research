@@ -1,0 +1,16 @@
+=== tools ===
+/opt/homebrew/bin/irecovery
+libimobiledevice not found
+/opt/homebrew/lib/libusb-1.0.0.dylib
+/opt/homebrew/lib/libusb-1.0.a
+/opt/homebrew/lib/libusb-1.0.dylib
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ModuleNotFoundError: No module named 'usb'
+pyusb=absent
+
+=== gate ===
+usb PID=0x12B0 mode=BootedOS_0x12B0 name='HomePod' exploit_ok=False
+GATE=BLOCKED — no 0x1227. Soft/Coldboot/Restore do not produce DFU on this HomePod.
+Do not flash/run usbliter8 against 0x12B0/0x1281/0x12AC/0xF014.
+gate_exit=1

@@ -1,0 +1,21 @@
+Executable=/usr/libexec/remotesoftwareupdated
+Identifier=com.apple.remotesoftwareupdated
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=600 flags=0x0(none) hashes=13+2 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=a72d55b0f18d743873fbbe4eef4155215a938fd6
+CandidateCDHashFull sha256=a72d55b0f18d743873fbbe4eef4155215a938fd6793bf6685a448ae0ec0b7003
+Hash choices=sha256
+CMSDigest=a72d55b0f18d743873fbbe4eef4155215a938fd6793bf6685a448ae0ec0b7003
+CMSDigestType=2
+CDHash=a72d55b0f18d743873fbbe4eef4155215a938fd6
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 4:09:03 AM
+Info.plist entries=16
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=80

@@ -1,0 +1,21 @@
+Executable=/System/Library/PrivateFrameworks/NetworkQuality.framework/XPCServices/NetworkQualityXPC.xpc/Contents/MacOS/NetworkQualityXPC
+Identifier=com.apple.network-quality.NetworkQualityXPC
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=676 flags=0x0(none) hashes=14+3 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=60fb4a324e1b61cbc065b65ae6f882918d05b608
+CandidateCDHashFull sha256=60fb4a324e1b61cbc065b65ae6f882918d05b60808d0e71646185400054d1cb6
+Hash choices=sha256
+CMSDigest=60fb4a324e1b61cbc065b65ae6f882918d05b60808d0e71646185400054d1cb6
+CMSDigestType=2
+CDHash=60fb4a324e1b61cbc065b65ae6f882918d05b608
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:11:13 AM
+Info.plist entries=21
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=92

@@ -1,0 +1,7 @@
+   • Searching for strings: isAirPlayIncomingRequestsAllowed
+0x1fcba2a60: "isAirPlayIncomingRequestsAllowed"	image=libobjc.A.dylib
+0x0: "-[MCProfileConnection(Misc) isAirPlayIncomingRequestsAllowed]"	offset=0xbdf4cd8	mapping=sub_cache (.symbols)
+0x0: "d"	offset=0x1118700a	mapping=sub_cache (.symbols)
+0x195451486: "isAirPlayIncomingRequestsAllowed"	image=ManagedConfiguration
+0x1d3425de3: "isAirPlayIncomingRequestsAllowed"	image=PineBoardServices
+0x1aa5f111b: "isAirPlayIncomingRequestsAllowed"	image=AirPlayReceiver

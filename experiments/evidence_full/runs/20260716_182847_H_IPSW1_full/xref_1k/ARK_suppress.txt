@@ -1,0 +1,42 @@
++[APRKStreamRenderingManager getAdvertisingAccessMode]
++[APRKStreamRenderingManager listeningForAlternateBonjourBrowsing]
++[APRKStreamRenderingManager setAdvertisingAccessMode:withError:]
++[APRKStreamRenderingManager setListeningForAlternateBonjourBrowsing:]
+-[APRKStreamRenderer setIsWiredLink:]
+-[APRKStreamRenderingManager _startReceiverServerWithSupportedModesMask:]
+-[APRKStreamRenderingManager altAdvertisingEnabled]
+-[APRKStreamRenderingManager setAltAdvertisingEnabled:]
+APRKAlternateBonjourBrowsingDisabled
+APRKAlternateBonjourBrowsingEnabled
+AssistedModeAdvertisingTimeout
+Starting AWDL activation using BonjourBrowser
+Wired link set to %s for renderer %{ptr}.
+^{BonjourBrowser=}
+_altAdvertisingEnabled
+_demoDeviceInfo
+_isWiredLink
+_startReceiverServerWithSupportedModesMask:
+altAdvertisingEnabled
+altAdvertisingEnabled is currently not supported on this platform
+demoDeviceInfo
+demoModeEnabled
+getAdvertisingAccessMode
+getAdvertisingAccessMode is currently not supported on this platform
+isWiredLink
+listeningForAlternateBonjourBrowsing
+listeningForAlternateBonjourBrowsing is currently not supported on this platform
+listeningPort
+screenDemoMode
+setAdvertisingAccessMode is currently not supported on this platform
+setAdvertisingAccessMode:withError:
+setAltAdvertisingEnabled is currently not supported on this platform
+setAltAdvertisingEnabled:
+setDemoDeviceInfo:
+setDemoModeEnabled:
+setIsWiredLink:
+setListeningForAlternateBonjourBrowsing is currently not supported on this platform
+setListeningForAlternateBonjourBrowsing:
+startAssistedModeAdvertising
+startReceiverServer
+startReceiverServerWithSupportedRenderingModes:
+stopAssistedModeAdvertising

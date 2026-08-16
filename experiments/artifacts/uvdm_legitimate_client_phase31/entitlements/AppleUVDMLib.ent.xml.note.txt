@@ -1,0 +1,5 @@
+<!-- AppleUVDMLib: codesign -d --entitlements :- returned empty (no entitlements blob) -->
+<!-- Identifier: com.apple.driver.AppleUVDMLib -->
+<!-- Authority: Software Signing / Apple Code Signing Certification Authority / Apple Root CA -->
+<!-- TeamIdentifier: not set -->
+<!-- has com.apple.private.AppleUVDMUserClient.access: NO -->

@@ -1,0 +1,21 @@
+Executable=/usr/libexec/usermanagerd
+Identifier=com.apple.usermanagerd
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=4815 flags=0x2000(library-validation) hashes=140+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=7ebe8592b60fe98fe6da7e6de2808eb4d39bf8be
+CandidateCDHashFull sha256=7ebe8592b60fe98fe6da7e6de2808eb4d39bf8beaddb3ce7356e45bf59a358e1
+Hash choices=sha256
+CMSDigest=7ebe8592b60fe98fe6da7e6de2808eb4d39bf8beaddb3ce7356e45bf59a358e1
+CMSDigestType=2
+CDHash=7ebe8592b60fe98fe6da7e6de2808eb4d39bf8be
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 4:11:40 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=72

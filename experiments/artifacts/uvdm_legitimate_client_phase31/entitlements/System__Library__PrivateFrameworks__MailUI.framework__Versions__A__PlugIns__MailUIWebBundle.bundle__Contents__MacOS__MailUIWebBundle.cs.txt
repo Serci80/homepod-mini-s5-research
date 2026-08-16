@@ -1,0 +1,21 @@
+Executable=/System/Library/PrivateFrameworks/MailUI.framework/Versions/A/PlugIns/MailUIWebBundle.bundle/Contents/MacOS/MailUIWebBundle
+Identifier=com.apple.MailUIWebBundle
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=1522 flags=0x0(none) hashes=41+3 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=12e1b5ef9d80ddbd766a328e70c8884ae9f86a80
+CandidateCDHashFull sha256=12e1b5ef9d80ddbd766a328e70c8884ae9f86a8030503b3d0c032d749d4278e3
+Hash choices=sha256
+CMSDigest=12e1b5ef9d80ddbd766a328e70c8884ae9f86a8030503b3d0c032d749d4278e3
+CMSDigestType=2
+CDHash=12e1b5ef9d80ddbd766a328e70c8884ae9f86a80
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=20 Nov 2025 at 7:00:01 AM
+Info.plist entries=20
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=76

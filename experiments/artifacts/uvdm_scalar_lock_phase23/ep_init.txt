@@ -1,0 +1,90 @@
+   • Loaded 593 symbols from cache file: /Users/<USER>/Desktop/HomePod_Recovery_Research/artifacts/kernel_extract/com.apple.driver.AppleUVDMDriver.a2s
+
+AppleUVDMEndpoint::initWithEPNumber(IOService*, unsigned char):
+0xfffffe000a84c91c:  7f 23 03 d5   pacibsp
+0xfffffe000a84c920:  ff 03 01 d1   sub	sp, sp, #0x40
+0xfffffe000a84c924:  f6 57 01 a9   stp	x22, x21, [sp, #0x10]
+0xfffffe000a84c928:  f4 4f 02 a9   stp	x20, x19, [sp, #0x20]
+0xfffffe000a84c92c:  fd 7b 03 a9   stp	fp, lr, [sp, #0x30]
+0xfffffe000a84c930:  fd c3 00 91   add	fp, sp, #0x30
+0xfffffe000a84c934:  f4 03 01 aa   mov	x20, x1
+0xfffffe000a84c938:  f5 03 00 aa   mov	x21, x0
+0xfffffe000a84c93c:  20 02 01 90   adrp	x0, 0xfffffe000c890000
+0xfffffe000a84c940:  00 20 03 91   add	x0, x0, #0xc8 ; AppleUVDMEndpoint::gMetaClass
+0xfffffe000a84c944:  10 00 40 f9   ldr	x16, [x0]
+0xfffffe000a84c948:  f1 03 00 aa   mov	x17, x0
+0xfffffe000a84c94c:  31 b4 f9 f2   movk	x17, #0xcda1, lsl #0x30
+0xfffffe000a84c950:  30 1a c1 da   autda	x16, x17
+0xfffffe000a84c954:  08 8e 4a f8   ldr	x8, [x16, #0xa8]!
+0xfffffe000a84c958:  e9 03 10 aa   mov	x9, x16
+0xfffffe000a84c95c:  f1 03 09 aa   mov	x17, x9
+0xfffffe000a84c960:  31 c0 e2 f2   movk	x17, #0x1601, lsl #0x30
+0xfffffe000a84c964:  11 09 3f d7   blraa	x8, x17
+0xfffffe000a84c968:  f3 03 00 aa   mov	x19, x0
+0xfffffe000a84c96c:  e0 00 00 b4   cbz	x0, loc_fffffe000a84c988 ; ⤵ 0x1c
+0xfffffe000a84c970:  e0 03 13 aa   mov	x0, x19
+0xfffffe000a84c974:  e1 03 15 aa   mov	x1, x21
+0xfffffe000a84c978:  a8 fe ff 97   bl	AppleUVDMEndpoint::initWithSelf(IOService*)
+0xfffffe000a84c97c:  00 01 00 36   tbz	w0, #0, loc_fffffe000a84c99c ; ⤵ 0x20
+0xfffffe000a84c980:  74 82 02 39   strb	w20, [x19, #0xa0]
+0xfffffe000a84c984:  1a 00 00 14   b	loc_fffffe000a84c9ec ; ⤵ 0x68
+0xfffffe000a84c988:  ; loc_fffffe000a84c988
+0xfffffe000a84c988:  f4 03 00 f9   str	x20, [sp]
+0xfffffe000a84c98c:  80 79 fe b0   adrp	x0, 0xfffffe000777d000
+0xfffffe000a84c990:  00 6c 31 91   add	x0, x0, #0xc5b ; "Failed to init EP%u\n"
+0xfffffe000a84c994:  e9 95 9f 97   bl	_IOLog
+0xfffffe000a84c998:  15 00 00 14   b	loc_fffffe000a84c9ec ; ⤵ 0x54
+0xfffffe000a84c99c:  ; loc_fffffe000a84c99c
+0xfffffe000a84c99c:  f4 03 00 f9   str	x20, [sp]
+0xfffffe000a84c9a0:  80 79 fe b0   adrp	x0, 0xfffffe000777d000
+0xfffffe000a84c9a4:  00 6c 31 91   add	x0, x0, #0xc5b ; "Failed to init EP%u\n"
+0xfffffe000a84c9a8:  e4 95 9f 97   bl	_IOLog
+0xfffffe000a84c9ac:  f1 03 13 aa   mov	x17, x19
+0xfffffe000a84c9b0:  70 02 40 f9   ldr	x16, [x19]
+0xfffffe000a84c9b4:  31 b4 f9 f2   movk	x17, #0xcda1, lsl #0x30
+0xfffffe000a84c9b8:  30 1a c1 da   autda	x16, x17
+0xfffffe000a84c9bc:  f1 03 10 aa   mov	x17, x16
+0xfffffe000a84c9c0:  f1 47 c1 da   xpacd	x17
+0xfffffe000a84c9c4:  1f 02 11 eb   cmp	x16, x17
+0xfffffe000a84c9c8:  40 00 00 54   b.eq	loc_fffffe000a84c9d0 ; ⤵ 0x8
+0xfffffe000a84c9cc:  40 8e 38 d4   brk	#0xc472
+0xfffffe000a84c9d0:  ; loc_fffffe000a84c9d0
+0xfffffe000a84c9d0:  08 a2 00 91   add	x8, x16, #0x28
+0xfffffe000a84c9d4:  09 16 40 f9   ldr	x9, [x16, #0x28]
+0xfffffe000a84c9d8:  e0 03 13 aa   mov	x0, x19
+0xfffffe000a84c9dc:  f1 03 08 aa   mov	x17, x8
+0xfffffe000a84c9e0:  f1 50 e7 f2   movk	x17, #0x3a87, lsl #0x30
+0xfffffe000a84c9e4:  31 09 3f d7   blraa	x9, x17
+0xfffffe000a84c9e8:  13 00 80 d2   mov	x19, #0
+0xfffffe000a84c9ec:  ; loc_fffffe000a84c9ec
+0xfffffe000a84c9ec:  e0 03 13 aa   mov	x0, x19
+0xfffffe000a84c9f0:  fd 7b 43 a9   ldp	fp, lr, [sp, #0x30]
+0xfffffe000a84c9f4:  f4 4f 42 a9   ldp	x20, x19, [sp, #0x20]
+0xfffffe000a84c9f8:  f6 57 41 a9   ldp	x22, x21, [sp, #0x10]
+0xfffffe000a84c9fc:  ff 03 01 91   add	sp, sp, #0x40
+0xfffffe000a84ca00:  ff 0f 5f d6   retab
+
+AppleUVDMEndpoint::start(IOService*):
+0xfffffe000a84ca04:  7f 23 03 d5   pacibsp
+0xfffffe000a84ca08:  ff 03 01 d1   sub	sp, sp, #0x40
+0xfffffe000a84ca0c:  f4 4f 02 a9   stp	x20, x19, [sp, #0x20]
+0xfffffe000a84ca10:  fd 7b 03 a9   stp	fp, lr, [sp, #0x30]
+0xfffffe000a84ca14:  fd c3 00 91   add	fp, sp, #0x30
+0xfffffe000a84ca18:  f4 03 00 aa   mov	x20, x0
+0xfffffe000a84ca1c:  c8 ce fe f0   adrp	x8, 0xfffffe0008227000
+0xfffffe000a84ca20:  08 81 45 f9   ldr	x8, [x8, #0xb00] ; __got_1222eb0
+0xfffffe000a84ca24:  09 01 18 91   add	x9, x8, #0x600
+0xfffffe000a84ca28:  08 01 43 f9   ldr	x8, [x8, #0x600]
+0xfffffe000a84ca2c:  f1 03 09 aa   mov	x17, x9
+0xfffffe000a84ca30:  11 8d e7 f2   movk	x17, #0x3c68, lsl #0x30
+0xfffffe000a84ca34:  11 09 3f d7   blraa	x8, x17
+0xfffffe000a84ca38:  f3 03 00 aa   mov	x19, x0
+0xfffffe000a84ca3c:  80 03 00 36   tbz	w0, #0, loc_fffffe000a84caac ; ⤵ 0x70
+0xfffffe000a84ca40:  90 02 40 f9   ldr	x16, [x20]
+0xfffffe000a84ca44:  f1 03 14 aa   mov	x17, x20
+0xfffffe000a84ca48:  31 b4 f9 f2   movk	x17, #0xcda1, lsl #0x30
+0xfffffe000a84ca4c:  30 1a c1 da   autda	x16, x17
+0xfffffe000a84ca50:  11 64 80 d2   mov	x17, #0x320
+0xfffffe000a84ca54:  10 02 11 8b   add	x16, x16, x17
+0xfffffe000a84ca58:  08 02 40 f9   ldr	x8, [x16]
+

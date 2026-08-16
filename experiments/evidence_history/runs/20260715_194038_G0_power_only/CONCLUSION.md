@@ -20,12 +20,12 @@ LED: Operator hat Farbe/Blink **nicht** mitgeliefert → LED-Vergleich **FEHLT**
 
 ## Consumer-Signal AirPlay (kritisch)
 
-| Phase | `Wohnzimmer (2)` `_airplay` | model |
+| Phase | `<DEVICE_NAME>` `_airplay` | model |
 |---|---|---|
 | Mac-USB | **nicht** resolvable / nicht in Browse | — |
 | Power-only | **BEWIESEN: resolvable** `:7000` if11 | **`AudioAccessory5,1`** |
 
-Zusätzlich Power-only: RAOP `E66BF76214D9@Wohnzimmer (2)` erscheint; HAP + Companion bleiben.
+Zusätzlich Power-only: RAOP `E66BF76214D9@<DEVICE_NAME>` erscheint; HAP + Companion bleiben.
 
 ---
 

@@ -1,0 +1,21 @@
+Executable=/System/Library/CoreServices/Pro Display Calibrator.app/Contents/XPCServices/com.apple.xpc.displaycalibratorXPCService.xpc/Contents/MacOS/com.apple.xpc.displaycalibratorXPCService
+Identifier=com.apple.xpc.displaycalibratorXPCService
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=834 flags=0x0(none) hashes=15+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=a29ef213b60533ee13bc68d0565dd365d2dd6e79
+CandidateCDHashFull sha256=a29ef213b60533ee13bc68d0565dd365d2dd6e79e60cb73ccdd0c6df165a85f7
+Hash choices=sha256
+CMSDigest=a29ef213b60533ee13bc68d0565dd365d2dd6e79e60cb73ccdd0c6df165a85f7
+CMSDigestType=2
+CDHash=a29ef213b60533ee13bc68d0565dd365d2dd6e79
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:23:31 AM
+Info.plist entries=22
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=92

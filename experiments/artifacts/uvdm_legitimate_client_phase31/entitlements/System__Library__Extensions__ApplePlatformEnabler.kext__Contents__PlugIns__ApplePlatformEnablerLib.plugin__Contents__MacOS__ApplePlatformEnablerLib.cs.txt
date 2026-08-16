@@ -1,0 +1,21 @@
+Executable=/System/Library/Extensions/ApplePlatformEnabler.kext/Contents/PlugIns/ApplePlatformEnablerLib.plugin/Contents/MacOS/ApplePlatformEnablerLib
+Identifier=com.apple.driver.ApplePlatformEnablerLib
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=673 flags=0x0(none) hashes=14+3 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=5b24613949e74b147d07e675c130c6037b8c4250
+CandidateCDHashFull sha256=5b24613949e74b147d07e675c130c6037b8c425086df7f13ec1a24ca9898d6ef
+Hash choices=sha256
+CMSDigest=5b24613949e74b147d07e675c130c6037b8c425086df7f13ec1a24ca9898d6ef
+CMSDigestType=2
+CDHash=5b24613949e74b147d07e675c130c6037b8c4250
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 3:07:15 AM
+Info.plist entries=24
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=88

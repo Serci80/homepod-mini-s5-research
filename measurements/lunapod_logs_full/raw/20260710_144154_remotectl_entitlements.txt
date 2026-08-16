@@ -1,0 +1,11 @@
+Executable=/usr/libexec/remotectl
+[Dict]
+	[Key] com.apple.private.RemoteServiceDiscovery.compute-platform
+	[Value]
+		[Bool] true
+	[Key] com.apple.private.RemoteServiceDiscovery.device-admin
+	[Value]
+		[Bool] true
+	[Key] com.apple.security.network.client
+	[Value]
+		[Bool] true

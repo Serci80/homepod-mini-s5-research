@@ -1,0 +1,3 @@
+hardware_mode=single_usb_c
+hardware_label=Single USB-C (Power + Data)
+skip_tests=T-A3 T-B2 T-D1 T-D2

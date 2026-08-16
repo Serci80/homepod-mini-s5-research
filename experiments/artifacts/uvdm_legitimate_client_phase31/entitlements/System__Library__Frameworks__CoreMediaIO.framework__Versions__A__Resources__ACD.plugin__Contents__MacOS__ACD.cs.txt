@@ -1,0 +1,21 @@
+Executable=/System/Library/Frameworks/CoreMediaIO.framework/Versions/A/Resources/ACD.plugin/Contents/MacOS/ACD
+Identifier=com.apple.cmio.DAL.ACD
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=3119 flags=0x0(none) hashes=91+3 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=e36dfe1220e927eaf57be6d8ba7dd07d0740e1aa
+CandidateCDHashFull sha256=e36dfe1220e927eaf57be6d8ba7dd07d0740e1aa56650ab8022e56fcd881d5ff
+Hash choices=sha256
+CMSDigest=e36dfe1220e927eaf57be6d8ba7dd07d0740e1aa56650ab8022e56fcd881d5ff
+CMSDigestType=2
+CDHash=e36dfe1220e927eaf57be6d8ba7dd07d0740e1aa
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:09:08 AM
+Info.plist entries=22
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=72

@@ -1,0 +1,21 @@
+Executable=/usr/libexec/dprivacyd
+Identifier=com.apple.dprivacyd
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=748 flags=0x0(none) hashes=13+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=f34144e6afa878a052effdb3336737cc2e16a4ad
+CandidateCDHashFull sha256=f34144e6afa878a052effdb3336737cc2e16a4ad51e22757049aa717df78c450
+Hash choices=sha256
+CMSDigest=f34144e6afa878a052effdb3336737cc2e16a4ad51e22757049aa717df78c450
+CMSDigestType=2
+CDHash=f34144e6afa878a052effdb3336737cc2e16a4ad
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:26:41 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=68

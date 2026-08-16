@@ -1,0 +1,21 @@
+Executable=/System/Applications/Notes.app/Contents/PlugIns/com.apple.Notes.SpotlightIndexExtension.appex/Contents/MacOS/com.apple.Notes.SpotlightIndexExtension
+Identifier=com.apple.Notes.SpotlightIndexExtension
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=800 flags=0x0(none) hashes=14+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=a22a5a1d606af4b012d6889e5d2ca189fc5762da
+CandidateCDHashFull sha256=a22a5a1d606af4b012d6889e5d2ca189fc5762da13298c7eee15486465cbedc6
+Hash choices=sha256
+CMSDigest=a22a5a1d606af4b012d6889e5d2ca189fc5762da13298c7eee15486465cbedc6
+CMSDigestType=2
+CDHash=a22a5a1d606af4b012d6889e5d2ca189fc5762da
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=12 Nov 2025 at 7:09:31 AM
+Info.plist entries=22
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=88

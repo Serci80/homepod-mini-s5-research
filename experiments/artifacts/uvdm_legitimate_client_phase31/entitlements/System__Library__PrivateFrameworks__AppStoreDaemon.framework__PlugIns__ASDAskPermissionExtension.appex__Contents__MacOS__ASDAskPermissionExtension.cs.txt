@@ -1,0 +1,21 @@
+Executable=/System/Library/PrivateFrameworks/AppStoreDaemon.framework/PlugIns/ASDAskPermissionExtension.appex/Contents/MacOS/ASDAskPermissionExtension
+Identifier=com.apple.AppStoreDaemon.ASDAskPermissionExtension
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=779 flags=0x0(none) hashes=13+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=d13a2a8d61f4e74ec81d41d7a6fbbdef74322a8e
+CandidateCDHashFull sha256=d13a2a8d61f4e74ec81d41d7a6fbbdef74322a8eb5768f2303ba1ba7c5b91571
+Hash choices=sha256
+CMSDigest=d13a2a8d61f4e74ec81d41d7a6fbbdef74322a8eb5768f2303ba1ba7c5b91571
+CMSDigestType=2
+CDHash=d13a2a8d61f4e74ec81d41d7a6fbbdef74322a8e
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 8:23:07 AM
+Info.plist entries=23
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=100

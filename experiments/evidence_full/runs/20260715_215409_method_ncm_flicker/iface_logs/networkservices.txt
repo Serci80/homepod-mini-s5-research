@@ -1,0 +1,11 @@
+An asterisk (*) denotes that a network service is disabled.
+USB JTAG/serial debug unit 3
+USB JTAG/serial debug unit 4
+USB JTAG/serial debug unit 5
+USB JTAG/serial debug unit 2
+USB JTAG/serial debug unit
+AX88179B
+Lenovo Powered Hub
+Thunderbolt Bridge
+Wi-Fi
+iPhone USB

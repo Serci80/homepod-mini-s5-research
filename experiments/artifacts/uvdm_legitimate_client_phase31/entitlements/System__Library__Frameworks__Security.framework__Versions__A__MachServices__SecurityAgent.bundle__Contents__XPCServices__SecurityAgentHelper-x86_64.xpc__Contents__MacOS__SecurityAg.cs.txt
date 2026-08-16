@@ -1,0 +1,21 @@
+Executable=/System/Library/Frameworks/Security.framework/Versions/A/MachServices/SecurityAgent.bundle/Contents/XPCServices/SecurityAgentHelper-x86_64.xpc/Contents/MacOS/SecurityAgentHelper-x86_64
+Identifier=com.apple.SecurityAgentHelper.x86_64
+Format=bundle with Mach-O thin (x86_64)
+CodeDirectory v=20400 size=2717 flags=0x0(none) hashes=74+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=a7e7c2ab4db8bffa89dbeed8061acc777fd4b1f0
+CandidateCDHashFull sha256=a7e7c2ab4db8bffa89dbeed8061acc777fd4b1f06707dec2602becee42fd4079
+Hash choices=sha256
+CMSDigest=a7e7c2ab4db8bffa89dbeed8061acc777fd4b1f06707dec2602becee42fd4079
+CMSDigestType=2
+CDHash=a7e7c2ab4db8bffa89dbeed8061acc777fd4b1f0
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:22:58 AM
+Info.plist entries=26
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=84

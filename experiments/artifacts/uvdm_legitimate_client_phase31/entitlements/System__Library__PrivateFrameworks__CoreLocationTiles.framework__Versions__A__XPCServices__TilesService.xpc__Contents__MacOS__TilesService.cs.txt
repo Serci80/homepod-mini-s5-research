@@ -1,0 +1,21 @@
+Executable=/System/Library/PrivateFrameworks/CoreLocationTiles.framework/Versions/A/XPCServices/TilesService.xpc/Contents/MacOS/TilesService
+Identifier=com.apple.location.tilesservice
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=984 flags=0x0(none) hashes=24+3 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=b70676cff7e11ee3082fa9cf856d37e5edee904a
+CandidateCDHashFull sha256=b70676cff7e11ee3082fa9cf856d37e5edee904ac65403a7287143646b66d652
+Hash choices=sha256
+CMSDigest=b70676cff7e11ee3082fa9cf856d37e5edee904ac65403a7287143646b66d652
+CMSDigestType=2
+CDHash=b70676cff7e11ee3082fa9cf856d37e5edee904a
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 10:38:49 AM
+Info.plist entries=21
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=80

@@ -1,0 +1,21 @@
+Executable=/Applications/ChatGPT.app/Contents/Resources/plugins/openai-bundled/plugins/chrome/extension-host/macos/arm64/ChatGPT for Chrome
+Identifier=extension-host
+Format=Mach-O thin (arm64)
+CodeDirectory v=20500 size=8570 flags=0x10000(runtime) hashes=257+7 location=embedded
+Hash type=sha256 size=32
+CandidateCDHash sha256=0c7103c8349919fa4e07ce50ec0ea0ce1113ebc0
+CandidateCDHashFull sha256=0c7103c8349919fa4e07ce50ec0ea0ce1113ebc03d6b626171acf2ea30e69f15
+Hash choices=sha256
+CMSDigest=0c7103c8349919fa4e07ce50ec0ea0ce1113ebc03d6b626171acf2ea30e69f15
+CMSDigestType=2
+CDHash=0c7103c8349919fa4e07ce50ec0ea0ce1113ebc0
+Signature size=9047
+Authority=Developer ID Application: OpenAI OpCo, LLC (2DC432GLL2)
+Authority=Developer ID Certification Authority
+Authority=Apple Root CA
+Timestamp=30 Jul 2026 at 6:44:35 PM
+Info.plist entries=3
+TeamIdentifier=2DC432GLL2
+Runtime Version=26.5.0
+Sealed Resources=none
+Internal requirements count=1 size=176

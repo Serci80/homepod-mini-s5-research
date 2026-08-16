@@ -1,0 +1,89 @@
+   • Loading symbol cache file...
+
+___47+[SBUtils(InsufficientPower) currentPowerInput]_block_invoke
+0x19f1fd008:  7f 23 03 d5   pacibsp
+0x19f1fd00c:  ff 03 01 d1   sub	sp, sp, #0x40
+0x19f1fd010:  f4 4f 02 a9   stp	x20, x19, [sp, #0x20]
+0x19f1fd014:  fd 7b 03 a9   stp	fp, lr, [sp, #0x30]
+0x19f1fd018:  fd c3 00 91   add	fp, sp, #0x30
+0x19f1fd01c:  68 74 24 d0   adrp	x8, 0x1e808b000
+0x19f1fd020:  08 e9 44 f9   ldr	x8, [x8, #0x9d0] ; _ptr.___stack_chk_guard
+0x19f1fd024:  08 01 40 f9   ldr	x8, [x8]
+0x19f1fd028:  e8 0f 00 f9   str	x8, [sp, #0x18]
+0x19f1fd02c:  dd 47 b2 94   bl	_IOPSCopyExternalPowerAdapterDetails_stub
+0x19f1fd030:  20 03 00 b4   cbz	x0, loc_19f1fd094 ; ⤵ 0x64
+0x19f1fd034:  f3 03 00 aa   mov	x19, x0
+0x19f1fd038:  01 63 2a b0   adrp	x1, 0x1f3e5e000
+0x19f1fd03c:  21 20 34 91   add	x1, x1, #0xd08 ; _ptr.__NSCFConstantString
+0x19f1fd040:  18 47 b2 94   bl	_CFDictionaryGetValue_stub
+0x19f1fd044:  c0 04 00 b4   cbz	x0, loc_19f1fd0dc ; ⤵ 0x98
+0x19f1fd048:  e2 ca 28 d0   adrp	x2, 0x1f0b5b000
+0x19f1fd04c:  42 a0 1e 91   add	x2, x2, #0x7a8 ; _currentPowerInput.val
+0x19f1fd050:  e1 01 80 52   mov	w1, #0xf
+0x19f1fd054:  33 47 b2 94   bl	_CFNumberGetValue_stub
+0x19f1fd058:  e8 0f 40 f9   ldr	x8, [sp, #0x18]
+0x19f1fd05c:  69 74 24 d0   adrp	x9, 0x1e808b000
+0x19f1fd060:  29 e9 44 f9   ldr	x9, [x9, #0x9d0] ; _ptr.___stack_chk_guard
+0x19f1fd064:  29 01 40 f9   ldr	x9, [x9]
+0x19f1fd068:  3f 01 08 eb   cmp	x9, x8
+0x19f1fd06c:  e1 07 00 54   b.ne	loc_19f1fd168 ; ⤵ 0xfc
+0x19f1fd070:  e0 03 13 aa   mov	x0, x19
+0x19f1fd074:  fd 7b 43 a9   ldp	fp, lr, [sp, #0x30]
+0x19f1fd078:  f4 4f 42 a9   ldp	x20, x19, [sp, #0x20]
+0x19f1fd07c:  ff 03 01 91   add	sp, sp, #0x40
+0x19f1fd080:  ff 23 03 d5   autibsp
+0x19f1fd084:  d0 07 1e ca   eor	x16, lr, lr, lsl #0x1
+0x19f1fd088:  50 00 f0 b6   tbz	x16, #0x3e, loc_19f1fd090 ; ⤵ 0x8
+0x19f1fd08c:  20 8e 38 d4   brk	#0xc471
+0x19f1fd090:  ; loc_19f1fd090
+0x19f1fd090:  38 47 b2 14   b	_CFRelease_stub
+0x19f1fd094:  ; loc_19f1fd094
+0x19f1fd094:  b3 ff ff 97   bl	_SBLogHandleUtils.6531
+0x19f1fd098:  fd 03 1d aa   mov	fp, fp
+0x19f1fd09c:  fd 4a b2 94   bl	_objc_retainAutoreleasedReturnValue_stub
+0x19f1fd0a0:  f3 03 00 aa   mov	x19, x0
+0x19f1fd0a4:  01 02 80 52   mov	w1, #0x10
+0x19f1fd0a8:  6e 4b b2 94   bl	_os_log_type_enabled_stub
+0x19f1fd0ac:  80 04 00 34   cbz	w0, loc_19f1fd13c ; ⤵ 0x90
+0x19f1fd0b0:  28 02 00 b0   adrp	x8, 0x19f242000
+0x19f1fd0b4:  00 bd 40 fd   ldr	d0, [x8, #0x178]
+0x19f1fd0b8:  e0 03 00 bd   str	s0, [sp]
+0x19f1fd0bc:  e8 62 2a 90   adrp	x8, 0x1f3e59000
+0x19f1fd0c0:  08 21 31 91   add	x8, x8, #0xc48 ; _ptr.__NSCFConstantString
+0x19f1fd0c4:  e8 43 00 f8   stur	x8, [sp, #0x4]
+0x19f1fd0c8:  e0 f5 ff d0   adrp	x0, 0x19f0bb000
+0x19f1fd0cc:  00 00 00 91   add	x0, x0, #0 ; "\xcf\xfa\xed\xfe\f"
+0x19f1fd0d0:  e3 02 00 90   adrp	x3, 0x19f259000
+0x19f1fd0d4:  63 7c 28 91   add	x3, x3, #0xa1f ; "%@Missing power adapter details. Could not retrieve current power input."
+0x19f1fd0d8:  14 00 00 14   b	loc_19f1fd128 ; ⤵ 0x50
+0x19f1fd0dc:  ; loc_19f1fd0dc
+0x19f1fd0dc:  e0 03 13 aa   mov	x0, x19
+0x19f1fd0e0:  24 47 b2 94   bl	_CFRelease_stub
+0x19f1fd0e4:  9f ff ff 97   bl	_SBLogHandleUtils.6531
+0x19f1fd0e8:  fd 03 1d aa   mov	fp, fp
+0x19f1fd0ec:  e9 4a b2 94   bl	_objc_retainAutoreleasedReturnValue_stub
+0x19f1fd0f0:  f3 03 00 aa   mov	x19, x0
+0x19f1fd0f4:  01 02 80 52   mov	w1, #0x10
+0x19f1fd0f8:  5a 4b b2 94   bl	_os_log_type_enabled_stub
+0x19f1fd0fc:  00 02 00 34   cbz	w0, loc_19f1fd13c ; ⤵ 0x40
+0x19f1fd100:  28 02 00 b0   adrp	x8, 0x19f242000
+0x19f1fd104:  00 bd 40 fd   ldr	d0, [x8, #0x178]
+0x19f1fd108:  e0 03 00 bd   str	s0, [sp]
+0x19f1fd10c:  e8 62 2a 90   adrp	x8, 0x1f3e59000
+0x19f1fd110:  08 21 31 91   add	x8, x8, #0xc48 ; _ptr.__NSCFConstantString
+0x19f1fd114:  e8 43 00 f8   stur	x8, [sp, #0x4]
+0x19f1fd118:  e0 f5 ff d0   adrp	x0, 0x19f0bb000
+0x19f1fd11c:  00 00 00 91   add	x0, x0, #0 ; "\xcf\xfa\xed\xfe\f"
+0x19f1fd120:  e3 02 00 90   adrp	x3, 0x19f259000
+0x19f1fd124:  63 a0 29 91   add	x3, x3, #0xa68 ; "%@Missing kIOPSPowerAdapterWattsKey. Could not retrieve current power input."
+0x19f1fd128:  ; loc_19f1fd128
+0x19f1fd128:  e4 03 00 91   mov	x4, sp
+0x19f1fd12c:  e1 03 13 aa   mov	x1, x19
+0x19f1fd130:  02 02 80 52   mov	w2, #0x10
+0x19f1fd134:  85 01 80 52   mov	w5, #0xc
+0x19f1fd138:  22 49 b2 94   bl	__os_log_impl_stub
+0x19f1fd13c:  ; loc_19f1fd13c
+0x19f1fd13c:  99 4a b2 94   bl	_objc_release_x19_stub
+0x19f1fd140:  e8 0f 40 f9   ldr	x8, [sp, #0x18]
+0x19f1fd144:  69 74 24 d0   adrp	x9, 0x1e808b000
+

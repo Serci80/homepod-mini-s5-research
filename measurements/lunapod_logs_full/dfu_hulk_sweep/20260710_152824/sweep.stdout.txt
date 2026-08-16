@@ -1,0 +1,525 @@
+
+Hardware-Aufbau erkennen:
+  1) Single USB-C — Mac liefert Strom UND Daten (kein separates Netzteil)
+  2) Getrennt — Netzteil/Stromversorgung + separater USB-Datenpfad
+
+Auswahl [1]: ======== HARDWARE_TEST_MATRIX ========
+hardware_mode=single_usb_c
+hardware_label=Single USB-C (Power + Data)
+detected_at=2026-07-10T15:28:35Z
+
+Profil: Single USB-C (Power + Data)
+Annahme: Mac USB-C liefert Strom und Daten gleichzeitig.
+USB-Trennung = sofortiger Stromverlust.
+
+| Test | Status | Beschreibung |
+|------|--------|--------------|
+| T00 | RUN | Baseline Normal-USB |
+| T-A1 | RUN | USB-C Power Cycle 10 s |
+| T-A2 | RUN | USB-C Power Cycle 15 s |
+| T-A3 | SKIP | Datenpfad trennen — erfordert getrennte Versorgung |
+| T-B1 | RUN | Verbunden beobachten (kein Restore-Klick) |
+| T-B2 | SKIP | USB beim Boot — erfordert Strom ohne USB |
+| T-C1 | RUN | Factory Reset (USB trennen/anstecken + Touch) |
+| T-C2 | RUN | Touch-Hold Reset (USB verbunden) |
+| T-D1 | SKIP | Touch + USB anschließen — erfordert Strom ohne USB |
+| T-D2 | SKIP | USB während Reset trennen — erfordert Datenpfad ohne Stromverlust |
+| T-S1 | RUN | Cold-Boot USB-Enumeration nach Reconnect |
+| T-E1 | RUN | Post-Test Beobachtung |
+
+Nicht aussagekräftig (SKIP): T-A3, T-B2, T-D1, T-D2
+Fokus: USB enumerate/vanish, PID-Wechsel, NCM, irecovery, Touch-Reset unter durchgängiger oder zyklischer USB-Versorgung.
+======== END_MATRIX ========
+SWEEP_START stamp=20260710_152824 mode=interactive hardware=single_usb_c
+HARDWARE_LABEL=Single USB-C (Power + Data)
+LOGDIR=/Users/<USER>/Desktop/LunaPod_Export/logs/dfu_hulk_sweep/20260710_152824
+BASELINE_PID=0x12b0
+Constraints: no Restore click, no firmware, no exploit
+
+INTERACTIVE HULK MODE — Operator am Terminal (/dev/tty) erforderlich.
+Hardware: Single USB-C (Power + Data)
+Übersprungen auf diesem Aufbau: T-A3 T-B2 T-D1 T-D2
+Strg+C zum Abbrechen.
+
+
+====================================
+TEST T00 — Baseline
+Keine Aktion am Gerät.
+USB-C verbunden lassen.
+Normalzustand messen (30 s).
+
+Bereit? ENTER drücken.
+====================================
+
+>>> Beobachtung: 30s @ 0.2s Intervall
+>>> Log: /Users/<USER>/Desktop/LunaPod_Export/logs/dfu_hulk_sweep/20260710_152824/T00_baseline.watch.txt
+    Countdown:  30 s       Countdown:  29 s       Countdown:  28 s       Countdown:  27 s       Countdown:  26 s       Countdown:  25 s       Countdown:  24 s       Countdown:  23 s       Countdown:  22 s       Countdown:  21 s       Countdown:  20 s       Countdown:  19 s       Countdown:  18 s       Countdown:  17 s       Countdown:  16 s       Countdown:  15 s       Countdown:  14 s       Countdown:  13 s       Countdown:  12 s       Countdown:  11 s       Countdown:  10 s       Countdown:   9 s       Countdown:   8 s       Countdown:   7 s       Countdown:   6 s       Countdown:   5 s       Countdown:   4 s       Countdown:   3 s       Countdown:   2 s       Countdown:   1 s       Countdown: fertig.     
+======== TEST_REPORT T00 ========
+title=Baseline Normal USB
+status=RUN
+hardware_mode=single_usb_c
+time_end=2026-07-10T15:29:17Z
+
+--- Änderungen (CHANGE) ---
+(keine)
+
+--- Alerts ---
+(keine)
+
+--- Endzustand ---
+STATE ts=2026-07-10T15:28:52Z hp=present vid=0x05ac pid=0x12b0 prod=HomePod speed=na ncm=yes ifc=na apple_all=apple_dev vid=0x05ac pid=0x12b0 name=HomePod; remotectl_ncm=1 irecovery_ok=no irecovery_m=ERROR: Unable to connect to device  irecovery_q=ERROR: Unable to connect to device 
+
+--- Bewertung ---
+Kein messbarer Zustandswechsel in Beobachtungsfenstern
+======== END_REPORT T00 ========
+
+
+====================================
+TEST T-A1 — USB-C Power Cycle 10 s (Apple 108389)
+USB-C Kabel am Mac trennen (Strom und Daten weg — Gerät schaltet sofort ab).
+Mindestens 10 Sekunden warten.
+
+Bereit? ENTER drücken.
+====================================
+
+>>> Beobachtung: 15s @ 0.2s Intervall
+>>> Log: /Users/<USER>/Desktop/LunaPod_Export/logs/dfu_hulk_sweep/20260710_152824/T-A1_unplugged.watch.txt
+    Countdown:  15 s       Countdown:  14 s       Countdown:  13 s       Countdown:  12 s       Countdown:  11 s       Countdown:  10 s       Countdown:   9 s       Countdown:   8 s       Countdown:   7 s       Countdown:   6 s       Countdown:   5 s       Countdown:   4 s       Countdown:   3 s       Countdown:   2 s       Countdown:   1 s       Countdown: fertig.     
+
+====================================
+TEST T-A1 — Schritt 2
+USB-C wieder am selben Mac-Port anschließen.
+NICHT auf Wiederherstellen in Finder klicken.
+
+Bereit? ENTER drücken.
+====================================
+
+>>> Beobachtung: 30s @ 0.2s Intervall
+>>> Log: /Users/<USER>/Desktop/LunaPod_Export/logs/dfu_hulk_sweep/20260710_152824/T-A1_replugged.watch.txt
+    Countdown:  30 s       Countdown:  29 s       Countdown:  28 s       Countdown:  27 s       Countdown:  26 s       Countdown:  25 s       Countdown:  24 s       Countdown:  23 s       Countdown:  22 s       Countdown:  21 s       Countdown:  20 s       Countdown:  19 s       Countdown:  18 s       Countdown:  17 s       Countdown:  16 s       Countdown:  15 s       Countdown:  14 s       Countdown:  13 s       Countdown:  12 s       Countdown:  11 s       Countdown:  10 s       Countdown:   9 s       Countdown:   8 s       Countdown:   7 s       Countdown:   6 s       Countdown:   5 s       Countdown:   4 s       Countdown:   3 s       Countdown:   2 s       Countdown:   1 s       Countdown: fertig.     
+!!! ALERTS in T-A1_replugged — siehe Log
+======== TEST_REPORT T-A1 ========
+title=Power cycle 10s
+status=RUN
+hardware_mode=single_usb_c
+time_end=2026-07-10T15:31:06Z
+
+--- Änderungen (CHANGE) ---
+CHANGE ts=2026-07-10T15:30:47Z hp=absent absent prod=na speed=na ncm=no ifc=na apple_all=apple_dev vid=0x05ac pid=0x12b0 name=HomePod; remotectl_ncm=0
+
+--- Alerts ---
+ALERT APPLE_USB_CHANGE ts=2026-07-10T15:30:47Z hp=absent absent prod=na speed=na ncm=no ifc=na apple_all=apple_dev vid=0x05ac pid=0x12b0 name=HomePod; remotectl_ncm=0
+
+--- Endzustand ---
+STATE ts=2026-07-10T15:29:49Z hp=absent absent prod=na speed=na ncm=no ifc=na apple_all=none remotectl_ncm=0
+
+--- Bewertung ---
+Kleinere USB/Lockdown-Änderungen ohne PID-Wechsel
+======== END_REPORT T-A1 ========
+
+
+====================================
+TEST T-A2 — USB-C Power Cycle 15 s (Apple 101607)
+USB-C Kabel am Mac trennen (Strom und Daten weg — Gerät schaltet sofort ab).
+15 Sekunden warten.
+
+Bereit? ENTER drücken.
+====================================
+
+>>> Beobachtung: 20s @ 0.2s Intervall
+>>> Log: /Users/<USER>/Desktop/LunaPod_Export/logs/dfu_hulk_sweep/20260710_152824/T-A2_unplugged.watch.txt
+    Countdown:  20 s       Countdown:  19 s       Countdown:  18 s       Countdown:  17 s       Countdown:  16 s       Countdown:  15 s       Countdown:  14 s       Countdown:  13 s       Countdown:  12 s       Countdown:  11 s       Countdown:  10 s       Countdown:   9 s       Countdown:   8 s       Countdown:   7 s       Countdown:   6 s       Countdown:   5 s       Countdown:   4 s       Countdown:   3 s       Countdown:   2 s       Countdown:   1 s       Countdown: fertig.     
+
+====================================
+TEST T-A2 — Schritt 2
+USB-C wieder am selben Mac-Port anschließen.
+
+Bereit? ENTER drücken.
+====================================
+
+>>> Beobachtung: 30s @ 0.2s Intervall
+>>> Log: /Users/<USER>/Desktop/LunaPod_Export/logs/dfu_hulk_sweep/20260710_152824/T-A2_replugged.watch.txt
+    Countdown:  30 s       Countdown:  29 s       Countdown:  28 s       Countdown:  27 s       Countdown:  26 s       Countdown:  25 s       Countdown:  24 s       Countdown:  23 s       Countdown:  22 s       Countdown:  21 s       Countdown:  20 s       Countdown:  19 s       Countdown:  18 s       Countdown:  17 s       Countdown:  16 s       Countdown:  15 s       Countdown:  14 s       Countdown:  13 s       Countdown:  12 s       Countdown:  11 s       Countdown:  10 s       Countdown:   9 s       Countdown:   8 s       Countdown:   7 s       Countdown:   6 s       Countdown:   5 s       Countdown:   4 s       Countdown:   3 s       Countdown:   2 s       Countdown:   1 s       Countdown: fertig.     
+!!! ALERTS in T-A2_replugged — siehe Log
+======== TEST_REPORT T-A2 ========
+title=Power cycle 15s
+status=RUN
+hardware_mode=single_usb_c
+time_end=2026-07-10T15:33:52Z
+
+--- Änderungen (CHANGE) ---
+CHANGE ts=2026-07-10T15:33:33Z hp=absent absent prod=na speed=na ncm=no ifc=na apple_all=apple_dev vid=0x05ac pid=0x12b0 name=HomePod; remotectl_ncm=0
+
+--- Alerts ---
+ALERT APPLE_USB_CHANGE ts=2026-07-10T15:33:33Z hp=absent absent prod=na speed=na ncm=no ifc=na apple_all=apple_dev vid=0x05ac pid=0x12b0 name=HomePod; remotectl_ncm=0
+
+--- Endzustand ---
+STATE ts=2026-07-10T15:31:27Z hp=absent absent prod=na speed=na ncm=no ifc=na apple_all=none remotectl_ncm=0
+
+--- Bewertung ---
+Kleinere USB/Lockdown-Änderungen ohne PID-Wechsel
+======== END_REPORT T-A2 ========
+
+
+====================================
+TEST T-A3 — SKIPPED (Hardware not supported)
+Profil: Single USB-C (Power + Data)
+Grund: Erfordert getrennte Strom-/Datenpfade — auf Single USB-C ist USB-Trennung = Stromverlust.
+====================================
+======== TEST_REPORT T-A3 ========
+title=USB data disconnect
+status=SKIPPED
+skip_reason=Hardware not supported
+hardware_mode=single_usb_c
+hardware_label=Single USB-C (Power + Data)
+detail=Erfordert getrennte Strom-/Datenpfade — auf Single USB-C ist USB-Trennung = Stromverlust.
+time_end=2026-07-10T15:33:52Z
+
+--- Bewertung ---
+Nicht aussagekräftig auf diesem Hardwareaufbau — Test übersprungen.
+======== END_REPORT T-A3 ========
+
+
+====================================
+TEST T-B1 — Verbunden beobachten (ohne Restore-Klick)
+USB-C mit Mac verbunden lassen.
+Finder darf Gerät zeigen — NICHT auf Wiederherstellen klicken.
+Hinweis: LED-Zustände ohne separates Netzteil hier nur eingeschränkt interpretierbar.
+
+Bereit? ENTER drücken.
+====================================
+
+>>> Beobachtung: 45s @ 0.2s Intervall
+>>> Log: /Users/<USER>/Desktop/LunaPod_Export/logs/dfu_hulk_sweep/20260710_152824/T-B1_restore_observe.watch.txt
+    Countdown:  45 s       Countdown:  44 s       Countdown:  43 s       Countdown:  42 s       Countdown:  41 s       Countdown:  40 s       Countdown:  39 s       Countdown:  38 s       Countdown:  37 s       Countdown:  36 s       Countdown:  35 s       Countdown:  34 s       Countdown:  33 s       Countdown:  32 s       Countdown:  31 s       Countdown:  30 s       Countdown:  29 s       Countdown:  28 s       Countdown:  27 s       Countdown:  26 s       Countdown:  25 s       Countdown:  24 s       Countdown:  23 s       Countdown:  22 s       Countdown:  21 s       Countdown:  20 s       Countdown:  19 s       Countdown:  18 s       Countdown:  17 s       Countdown:  16 s       Countdown:  15 s       Countdown:  14 s       Countdown:  13 s       Countdown:  12 s       Countdown:  11 s       Countdown:  10 s       Countdown:   9 s       Countdown:   8 s       Countdown:   7 s       Countdown:   6 s       Countdown:   5 s       Countdown:   4 s       Countdown:   3 s       Countdown:   2 s       Countdown:   1 s       Countdown: fertig.     
+======== TEST_REPORT T-B1 ========
+title=Restore path observe
+status=RUN
+hardware_mode=single_usb_c
+time_end=2026-07-10T15:35:05Z
+
+--- Änderungen (CHANGE) ---
+(keine)
+
+--- Alerts ---
+(keine)
+
+--- Endzustand ---
+STATE ts=2026-07-10T15:34:28Z hp=present vid=0x05ac pid=0x12b0 prod=HomePod speed=na ncm=yes ifc=na apple_all=apple_dev vid=0x05ac pid=0x12b0 name=HomePod; remotectl_ncm=1 irecovery_ok=no irecovery_m=ERROR: Unable to connect to device  irecovery_q=ERROR: Unable to connect to device 
+
+--- Bewertung ---
+Kein messbarer Zustandswechsel in Beobachtungsfenstern
+======== END_REPORT T-B1 ========
+
+
+====================================
+TEST T-B2 — SKIPPED (Hardware not supported)
+Profil: Single USB-C (Power + Data)
+Grund: Erfordert Stromversorgung ohne USB — beim Single-USB-C-Aufbau nicht möglich.
+====================================
+======== TEST_REPORT T-B2 ========
+title=USB at boot
+status=SKIPPED
+skip_reason=Hardware not supported
+hardware_mode=single_usb_c
+hardware_label=Single USB-C (Power + Data)
+detail=Erfordert Stromversorgung ohne USB — beim Single-USB-C-Aufbau nicht möglich.
+time_end=2026-07-10T15:35:05Z
+
+--- Bewertung ---
+Nicht aussagekräftig auf diesem Hardwareaufbau — Test übersprungen.
+======== END_REPORT T-B2 ========
+
+
+====================================
+TEST T-C1 — Manueller Factory Reset (Apple 108389)
+USB-C Kabel am Mac trennen (Strom und Daten weg — Gerät schaltet sofort ab).
+
+Bereit? ENTER drücken.
+====================================
+
+>>> Beobachtung: 12s @ 0.2s Intervall
+>>> Log: /Users/<USER>/Desktop/LunaPod_Export/logs/dfu_hulk_sweep/20260710_152824/T-C1_unplug.watch.txt
+    Countdown:  12 s       Countdown:  11 s       Countdown:  10 s       Countdown:   9 s       Countdown:   8 s       Countdown:   7 s       Countdown:   6 s       Countdown:   5 s       Countdown:   4 s       Countdown:   3 s       Countdown:   2 s       Countdown:   1 s       Countdown: fertig.     
+
+====================================
+TEST T-C1 — Schritt 2
+USB-C wieder am selben Mac-Port anschließen.
+10 Sekunden warten.
+
+Bereit? ENTER drücken.
+====================================
+
+>>> Beobachtung: 15s @ 0.2s Intervall
+>>> Log: /Users/<USER>/Desktop/LunaPod_Export/logs/dfu_hulk_sweep/20260710_152824/T-C1_replug_wait.watch.txt
+    Countdown:  15 s       Countdown:  14 s       Countdown:  13 s       Countdown:  12 s       Countdown:  11 s       Countdown:  10 s       Countdown:   9 s       Countdown:   8 s       Countdown:   7 s       Countdown:   6 s       Countdown:   5 s       Countdown:   4 s       Countdown:   3 s       Countdown:   2 s       Countdown:   1 s       Countdown: fertig.     
+
+====================================
+TEST T-C1 — Schritt 3
+Finger auf Oberseite halten.
+Weißer Spinner wird rot.
+Durch 3 Pieptöne halten, dann loslassen.
+
+Bereit? ENTER drücken.
+====================================
+
+>>> Beobachtung: 60s @ 0.2s Intervall
+>>> Log: /Users/<USER>/Desktop/LunaPod_Export/logs/dfu_hulk_sweep/20260710_152824/T-C1_touch_reset.watch.txt
+    Countdown:  60 s       Countdown:  59 s       Countdown:  58 s       Countdown:  57 s       Countdown:  56 s       Countdown:  55 s       Countdown:  54 s       Countdown:  53 s       Countdown:  52 s       Countdown:  51 s       Countdown:  50 s       Countdown:  49 s       Countdown:  48 s       Countdown:  47 s       Countdown:  46 s       Countdown:  45 s       Countdown:  44 s       Countdown:  43 s       Countdown:  42 s       Countdown:  41 s       Countdown:  40 s       Countdown:  39 s       Countdown:  38 s       Countdown:  37 s       Countdown:  36 s       Countdown:  35 s       Countdown:  34 s       Countdown:  33 s       Countdown:  32 s       Countdown:  31 s       Countdown:  30 s       Countdown:  29 s       Countdown:  28 s       Countdown:  27 s       Countdown:  26 s       Countdown:  25 s       Countdown:  24 s       Countdown:  23 s       Countdown:  22 s       Countdown:  21 s       Countdown:  20 s       Countdown:  19 s       Countdown:  18 s       Countdown:  17 s       Countdown:  16 s       Countdown:  15 s       Countdown:  14 s       Countdown:  13 s       Countdown:  12 s       Countdown:  11 s       Countdown:  10 s       Countdown:   9 s       Countdown:   8 s       Countdown:   7 s       Countdown:   6 s       Countdown:   5 s       Countdown:   4 s       Countdown:   3 s       Countdown:   2 s       Countdown:   1 s       Countdown: fertig.     
+======== TEST_REPORT T-C1 ========
+title=Manual factory reset
+status=RUN
+hardware_mode=single_usb_c
+time_end=2026-07-10T15:38:31Z
+
+--- Änderungen (CHANGE) ---
+(keine)
+
+--- Alerts ---
+(keine)
+
+--- Endzustand ---
+STATE ts=2026-07-10T15:35:25Z hp=absent absent prod=na speed=na ncm=no ifc=na apple_all=none remotectl_ncm=0
+
+--- Bewertung ---
+Kein messbarer Zustandswechsel in Beobachtungsfenstern
+======== END_REPORT T-C1 ========
+
+
+====================================
+TEST T-C2 — Touch-Hold Reset
+USB-C verbunden lassen — Gerät eingeschaltet.
+Finger auf Oberseite halten bis rot + 3 Pieptöne.
+
+Bereit? ENTER drücken.
+====================================
+
+>>> Beobachtung: 60s @ 0.2s Intervall
+>>> Log: /Users/<USER>/Desktop/LunaPod_Export/logs/dfu_hulk_sweep/20260710_152824/T-C2_touch_hold.watch.txt
+    Countdown:  60 s       Countdown:  59 s       Countdown:  58 s       Countdown:  57 s       Countdown:  56 s       Countdown:  55 s       Countdown:  54 s       Countdown:  53 s       Countdown:  52 s       Countdown:  51 s       Countdown:  50 s       Countdown:  49 s       Countdown:  48 s       Countdown:  47 s       Countdown:  46 s       Countdown:  45 s       Countdown:  44 s       Countdown:  43 s       Countdown:  42 s       Countdown:  41 s       Countdown:  40 s       Countdown:  39 s       Countdown:  38 s       Countdown:  37 s       Countdown:  36 s       Countdown:  35 s       Countdown:  34 s       Countdown:  33 s       Countdown:  32 s       Countdown:  31 s       Countdown:  30 s       Countdown:  29 s       Countdown:  28 s       Countdown:  27 s       Countdown:  26 s       Countdown:  25 s       Countdown:  24 s       Countdown:  23 s       Countdown:  22 s       Countdown:  21 s       Countdown:  20 s       Countdown:  19 s       Countdown:  18 s       Countdown:  17 s       Countdown:  16 s       Countdown:  15 s       Countdown:  14 s       Countdown:  13 s       Countdown:  12 s       Countdown:  11 s       Countdown:  10 s       Countdown:   9 s       Countdown:   8 s       Countdown:   7 s       Countdown:   6 s       Countdown:   5 s       Countdown:   4 s       Countdown:   3 s       Countdown:   2 s       Countdown:   1 s       Countdown: fertig.     
+======== TEST_REPORT T-C2 ========
+title=Touch-hold only
+status=RUN
+hardware_mode=single_usb_c
+time_end=2026-07-10T15:39:43Z
+
+--- Änderungen (CHANGE) ---
+(keine)
+
+--- Alerts ---
+(keine)
+
+--- Endzustand ---
+STATE ts=2026-07-10T15:38:53Z hp=present vid=0x05ac pid=0x12b0 prod=HomePod speed=na ncm=yes ifc=na apple_all=apple_dev vid=0x05ac pid=0x12b0 name=HomePod; remotectl_ncm=1 irecovery_ok=no irecovery_m=ERROR: Unable to connect to device  irecovery_q=ERROR: Unable to connect to device 
+
+--- Bewertung ---
+Kein messbarer Zustandswechsel in Beobachtungsfenstern
+======== END_REPORT T-C2 ========
+
+
+====================================
+TEST T-D1 — SKIPPED (Hardware not supported)
+Profil: Single USB-C (Power + Data)
+Grund: Erfordert eingeschaltetes Gerät ohne USB — dann USB anschließen.
+====================================
+======== TEST_REPORT T-D1 ========
+title=Touch + USB connect
+status=SKIPPED
+skip_reason=Hardware not supported
+hardware_mode=single_usb_c
+hardware_label=Single USB-C (Power + Data)
+detail=Erfordert eingeschaltetes Gerät ohne USB — dann USB anschließen.
+time_end=2026-07-10T15:39:43Z
+
+--- Bewertung ---
+Nicht aussagekräftig auf diesem Hardwareaufbau — Test übersprungen.
+======== END_REPORT T-D1 ========
+
+
+====================================
+TEST T-D2 — SKIPPED (Hardware not supported)
+Profil: Single USB-C (Power + Data)
+Grund: Erfordert Datenpfad-Trennung bei laufender Stromversorgung.
+====================================
+======== TEST_REPORT T-D2 ========
+title=USB detach during reset
+status=SKIPPED
+skip_reason=Hardware not supported
+hardware_mode=single_usb_c
+hardware_label=Single USB-C (Power + Data)
+detail=Erfordert Datenpfad-Trennung bei laufender Stromversorgung.
+time_end=2026-07-10T15:39:43Z
+
+--- Bewertung ---
+Nicht aussagekräftig auf diesem Hardwareaufbau — Test übersprungen.
+======== END_REPORT T-D2 ========
+
+
+====================================
+TEST T-S1 — Cold-Boot USB-Enumeration
+USB-C Kabel am Mac trennen (Strom und Daten weg — Gerät schaltet sofort ab).
+5 Sekunden warten.
+
+Bereit? ENTER drücken.
+====================================
+
+>>> Beobachtung: 8s @ 0.2s Intervall
+>>> Log: /Users/<USER>/Desktop/LunaPod_Export/logs/dfu_hulk_sweep/20260710_152824/T-S1_off.watch.txt
+    Countdown:   8 s       Countdown:   7 s       Countdown:   6 s       Countdown:   5 s       Countdown:   4 s       Countdown:   3 s       Countdown:   2 s       Countdown:   1 s       Countdown: fertig.     
+
+====================================
+TEST T-S1 — Schritt 2
+USB-C wieder am selben Mac-Port anschließen.
+USB-Enumeration vom Mac aus beobachten (45 s).
+
+Bereit? ENTER drücken.
+====================================
+
+>>> Beobachtung: 45s @ 0.2s Intervall
+>>> Log: /Users/<USER>/Desktop/LunaPod_Export/logs/dfu_hulk_sweep/20260710_152824/T-S1_cold_boot.watch.txt
+    Countdown:  45 s       Countdown:  44 s       Countdown:  43 s       Countdown:  42 s       Countdown:  41 s       Countdown:  40 s       Countdown:  39 s       Countdown:  38 s       Countdown:  37 s       Countdown:  36 s       Countdown:  35 s       Countdown:  34 s       Countdown:  33 s       Countdown:  32 s       Countdown:  31 s       Countdown:  30 s       Countdown:  29 s       Countdown:  28 s       Countdown:  27 s       Countdown:  26 s       Countdown:  25 s       Countdown:  24 s       Countdown:  23 s       Countdown:  22 s       Countdown:  21 s       Countdown:  20 s       Countdown:  19 s       Countdown:  18 s       Countdown:  17 s       Countdown:  16 s       Countdown:  15 s       Countdown:  14 s       Countdown:  13 s       Countdown:  12 s       Countdown:  11 s       Countdown:  10 s       Countdown:   9 s       Countdown:   8 s       Countdown:   7 s       Countdown:   6 s       Countdown:   5 s       Countdown:   4 s       Countdown:   3 s       Countdown:   2 s       Countdown:   1 s       Countdown: fertig.     
+======== TEST_REPORT T-S1 ========
+title=Cold-boot USB enumeration
+status=RUN
+hardware_mode=single_usb_c
+time_end=2026-07-10T15:41:48Z
+
+--- Änderungen (CHANGE) ---
+(keine)
+
+--- Alerts ---
+(keine)
+
+--- Endzustand ---
+STATE ts=2026-07-10T15:40:17Z hp=absent absent prod=na speed=na ncm=no ifc=na apple_all=none remotectl_ncm=0
+
+--- Bewertung ---
+Kein messbarer Zustandswechsel in Beobachtungsfenstern
+======== END_REPORT T-S1 ========
+
+
+====================================
+TEST T-E1 — Post-Test Beobachtung
+Keine weitere Aktion.
+30 s Normalzustand nach vorherigen Tests.
+
+Bereit? ENTER drücken.
+====================================
+
+>>> Beobachtung: 30s @ 0.2s Intervall
+>>> Log: /Users/<USER>/Desktop/LunaPod_Export/logs/dfu_hulk_sweep/20260710_152824/T-E1_post.watch.txt
+    Countdown:  30 s       Countdown:  29 s       Countdown:  28 s       Countdown:  27 s       Countdown:  26 s       Countdown:  25 s       Countdown:  24 s       Countdown:  23 s       Countdown:  22 s       Countdown:  21 s       Countdown:  20 s       Countdown:  19 s       Countdown:  18 s       Countdown:  17 s       Countdown:  16 s       Countdown:  15 s       Countdown:  14 s       Countdown:  13 s       Countdown:  12 s       Countdown:  11 s       Countdown:  10 s       Countdown:   9 s       Countdown:   8 s       Countdown:   7 s       Countdown:   6 s       Countdown:   5 s       Countdown:   4 s       Countdown:   3 s       Countdown:   2 s       Countdown:   1 s       Countdown: fertig.     
+======== TEST_REPORT T-E1 ========
+title=Post-test observe
+status=RUN
+hardware_mode=single_usb_c
+time_end=2026-07-10T15:42:33Z
+
+--- Änderungen (CHANGE) ---
+(keine)
+
+--- Alerts ---
+(keine)
+
+--- Endzustand ---
+STATE ts=2026-07-10T15:42:08Z hp=present vid=0x05ac pid=0x12b0 prod=HomePod speed=na ncm=yes ifc=na apple_all=apple_dev vid=0x05ac pid=0x12b0 name=HomePod; remotectl_ncm=1 irecovery_ok=no irecovery_m=ERROR: Unable to connect to device  irecovery_q=ERROR: Unable to connect to device 
+
+--- Bewertung ---
+Kein messbarer Zustandswechsel in Beobachtungsfenstern
+======== END_REPORT T-E1 ========
+
+
+SWEEP_END new_state_detected=1 ran=8 skipped=4
+Snapshots: /Users/<USER>/Desktop/LunaPod_Export/logs/dfu_hulk_sweep/20260710_152824/snapshots
+======== SWEEP_SUMMARY ========
+stamp=20260710_152824 mode=interactive
+hardware_mode=single_usb_c
+hardware_label=Single USB-C (Power + Data)
+new_state_detected=1
+tests_ran=8 tests_skipped=4
+logdir=/Users/<USER>/Desktop/LunaPod_Export/logs/dfu_hulk_sweep/20260710_152824
+
+--- Hardware-Profil ---
+======== HARDWARE_TEST_MATRIX ========
+hardware_mode=single_usb_c
+hardware_label=Single USB-C (Power + Data)
+detected_at=2026-07-10T15:28:35Z
+
+Profil: Single USB-C (Power + Data)
+Annahme: Mac USB-C liefert Strom und Daten gleichzeitig.
+USB-Trennung = sofortiger Stromverlust.
+
+| Test | Status | Beschreibung |
+|------|--------|--------------|
+| T00 | RUN | Baseline Normal-USB |
+| T-A1 | RUN | USB-C Power Cycle 10 s |
+| T-A2 | RUN | USB-C Power Cycle 15 s |
+| T-A3 | SKIP | Datenpfad trennen — erfordert getrennte Versorgung |
+| T-B1 | RUN | Verbunden beobachten (kein Restore-Klick) |
+| T-B2 | SKIP | USB beim Boot — erfordert Strom ohne USB |
+| T-C1 | RUN | Factory Reset (USB trennen/anstecken + Touch) |
+| T-C2 | RUN | Touch-Hold Reset (USB verbunden) |
+| T-D1 | SKIP | Touch + USB anschließen — erfordert Strom ohne USB |
+| T-D2 | SKIP | USB während Reset trennen — erfordert Datenpfad ohne Stromverlust |
+| T-S1 | RUN | Cold-Boot USB-Enumeration nach Reconnect |
+| T-E1 | RUN | Post-Test Beobachtung |
+
+Nicht aussagekräftig (SKIP): T-A3, T-B2, T-D1, T-D2
+Fokus: USB enumerate/vanish, PID-Wechsel, NCM, irecovery, Touch-Reset unter durchgängiger oder zyklischer USB-Versorgung.
+======== END_MATRIX ========
+
+--- Übersprungene Tests (nicht aussagekräftig) ---
+T-A3: Erfordert getrennte Strom-/Datenpfade — auf Single USB-C ist USB-Trennung = Stromverlust.
+T-B2: Erfordert Stromversorgung ohne USB — beim Single-USB-C-Aufbau nicht möglich.
+T-D1: Erfordert eingeschaltetes Gerät ohne USB — dann USB anschließen.
+T-D2: Erfordert Datenpfad-Trennung bei laufender Stromversorgung.
+
+--- Testberichte (ausgeführt) ---
+# T-A1_report.txt
+--- Bewertung ---
+Kleinere USB/Lockdown-Änderungen ohne PID-Wechsel
+======== END_REPORT T-A1 ========
+
+# T-A2_report.txt
+--- Bewertung ---
+Kleinere USB/Lockdown-Änderungen ohne PID-Wechsel
+======== END_REPORT T-A2 ========
+
+# T-B1_report.txt
+--- Bewertung ---
+Kein messbarer Zustandswechsel in Beobachtungsfenstern
+======== END_REPORT T-B1 ========
+
+# T-C1_report.txt
+--- Bewertung ---
+Kein messbarer Zustandswechsel in Beobachtungsfenstern
+======== END_REPORT T-C1 ========
+
+# T-C2_report.txt
+--- Bewertung ---
+Kein messbarer Zustandswechsel in Beobachtungsfenstern
+======== END_REPORT T-C2 ========
+
+# T-E1_report.txt
+--- Bewertung ---
+Kein messbarer Zustandswechsel in Beobachtungsfenstern
+======== END_REPORT T-E1 ========
+
+# T-S1_report.txt
+--- Bewertung ---
+Kein messbarer Zustandswechsel in Beobachtungsfenstern
+======== END_REPORT T-S1 ========
+
+# T00_report.txt
+--- Bewertung ---
+Kein messbarer Zustandswechsel in Beobachtungsfenstern
+======== END_REPORT T00 ========
+
+--- Alerts gesamt ---
+ALERT APPLE_USB_CHANGE ts=2026-07-10T15:30:47Z hp=absent absent prod=na speed=na ncm=no ifc=na apple_all=apple_dev vid=0x05ac pid=0x12b0 name=HomePod; remotectl_ncm=0
+ALERT APPLE_USB_CHANGE ts=2026-07-10T15:33:33Z hp=absent absent prod=na speed=na ncm=no ifc=na apple_all=apple_dev vid=0x05ac pid=0x12b0 name=HomePod; remotectl_ncm=0
+
+--- Snapshots ---
+T-A1_replugged_apple_usb_change_20260710T153047Z.txt
+T-A2_replugged_apple_usb_change_20260710T153333Z.txt
+======== END_SUMMARY ========

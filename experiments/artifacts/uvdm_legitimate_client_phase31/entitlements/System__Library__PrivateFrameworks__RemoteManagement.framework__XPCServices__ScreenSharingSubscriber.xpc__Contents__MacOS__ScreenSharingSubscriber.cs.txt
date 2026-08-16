@@ -1,0 +1,21 @@
+Executable=/System/Library/PrivateFrameworks/RemoteManagement.framework/XPCServices/ScreenSharingSubscriber.xpc/Contents/MacOS/ScreenSharingSubscriber
+Identifier=com.apple.remotemanagement.ScreenSharingSubscriber
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=2795 flags=0x0(none) hashes=76+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=b855b22b31ff2be130f2c14a70bc64ae7ce2b1d8
+CandidateCDHashFull sha256=b855b22b31ff2be130f2c14a70bc64ae7ce2b1d8f82bbc92654a2e5ed043c953
+Hash choices=sha256
+CMSDigest=b855b22b31ff2be130f2c14a70bc64ae7ce2b1d8f82bbc92654a2e5ed043c953
+CMSDigestType=2
+CDHash=b855b22b31ff2be130f2c14a70bc64ae7ce2b1d8
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 10:30:21 AM
+Info.plist entries=23
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=100

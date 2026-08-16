@@ -1,0 +1,35 @@
+=== USB poll start 2026-07-15T20:50:45Z ===
+[2026-07-15T20:50:45Z] poll=1 cue='empty' idProduct=4784 sink=500 product='HomePod'
+[2026-07-15T20:50:55Z] poll=2 cue='empty' idProduct=4784 sink=500 product='HomePod'
+[2026-07-15T20:51:05Z] poll=3 cue='empty' idProduct=4784 sink=500 product='HomePod'
+[2026-07-15T20:51:15Z] poll=4 cue='empty' idProduct=4784 sink=500 product='HomePod'
+[2026-07-15T20:51:17Z] wait=1 cue='empty' idProduct=4784 sink=500 names=          "USB Product Name" = "HomePod";
+[2026-07-15T20:51:26Z] poll=5 cue='empty' idProduct=4784 sink=500 product='HomePod'
+[2026-07-15T20:51:27Z] wait=2 cue='empty' idProduct=4784 sink=500 names=          "USB Product Name" = "HomePod";
+[2026-07-15T20:51:36Z] poll=6 cue='empty' idProduct=4784 sink=500 product='HomePod'
+[2026-07-15T20:51:37Z] wait=3 cue='empty' idProduct=4784 sink=500 names=          "USB Product Name" = "HomePod";
+[2026-07-15T20:51:46Z] poll=7 cue='empty' idProduct=4784 sink=500 product='HomePod'
+[2026-07-15T20:51:47Z] wait=4 cue='empty' idProduct=4784 sink=500 names=          "USB Product Name" = "HomePod";
+[2026-07-15T20:51:56Z] poll=8 cue='empty' idProduct=4784 sink=500 product='HomePod'
+[2026-07-15T20:51:57Z] wait=5 cue='empty' idProduct=4784 sink=500 names=          "USB Product Name" = "HomePod";
+[2026-07-15T20:52:06Z] poll=9 cue='empty' idProduct=4784 sink=500 product='HomePod'
+[2026-07-15T20:52:07Z] wait=6 cue='empty' idProduct=4784 sink=500 names=          "USB Product Name" = "HomePod";
+[2026-07-15T20:52:16Z] poll=10 cue='empty' idProduct=4784 sink=500 product='HomePod'
+[2026-07-15T20:52:18Z] wait=7 cue='empty' idProduct=4784 sink=500 names=          "USB Product Name" = "HomePod";
+[2026-07-15T20:52:26Z] poll=11 cue='empty' idProduct=4784 sink=500 product='HomePod'
+[2026-07-15T20:52:28Z] wait=8 cue='empty' idProduct=4784 sink=500 names=          "USB Product Name" = "HomePod";
+[2026-07-15T20:52:36Z] poll=12 cue='empty' idProduct=4784 sink=500 product='HomePod'
+[2026-07-15T20:52:38Z] wait=9 cue='empty' idProduct=4784 sink=500 names=          "USB Product Name" = "HomePod";
+[2026-07-15T20:52:46Z] poll=13 cue='empty' idProduct=4784 sink=500 product='HomePod'
+[2026-07-15T20:52:48Z] wait=10 cue='empty' idProduct=4784 sink=500 names=          "USB Product Name" = "HomePod";
+[2026-07-15T20:52:56Z] poll=14 cue='empty' idProduct=4784 sink=500 product='HomePod'
+[2026-07-15T20:52:58Z] wait=11 cue='empty' idProduct=4784 sink=500 names=          "USB Product Name" = "HomePod";
+[2026-07-15T20:53:07Z] poll=15 cue='empty' idProduct=4784 sink=500 product='HomePod'
+[2026-07-15T20:53:08Z] wait=12 cue='empty' idProduct=4784 sink=500 names=          "USB Product Name" = "HomePod";
+[2026-07-15T20:53:17Z] poll=16 cue='empty' idProduct=4784 sink=500 product='HomePod'
+[2026-07-15T20:53:18Z] wait=13 cue='empty' idProduct=4784 sink=500 names=          "USB Product Name" = "HomePod";
+[2026-07-15T20:53:27Z] poll=17 cue='empty' idProduct=4784 sink=500 product='HomePod'
+[2026-07-15T20:53:28Z] wait=14 cue='empty' idProduct=4784 sink=500 names=          "USB Product Name" = "HomePod";
+[2026-07-15T20:53:37Z] poll=18 cue='empty' idProduct=4784 sink=500 product='HomePod'
+[2026-07-15T20:53:38Z] wait=15 cue='empty' idProduct=4784 sink=500 names=          "USB Product Name" = "HomePod";
+[2026-07-15T20:53:47Z] poll=19 cue='empty' idProduct=4784 sink=500 product='HomePod'

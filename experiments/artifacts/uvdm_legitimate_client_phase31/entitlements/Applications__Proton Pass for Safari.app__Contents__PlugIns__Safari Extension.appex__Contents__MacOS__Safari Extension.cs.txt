@@ -1,0 +1,22 @@
+Executable=/Applications/Proton Pass for Safari.app/Contents/PlugIns/Safari Extension.appex/Contents/MacOS/Safari Extension
+Identifier=me.proton.pass.catalyst.safari-extension
+Format=bundle with Mach-O universal (x86_64 arm64)
+CodeDirectory v=20500 size=114644 flags=0x10000(runtime) hashes=3571+7 location=embedded
+Hash type=sha256 size=32
+CandidateCDHash sha1=0529eb7e8ea551b1bbd03468b882247b8098807a
+CandidateCDHashFull sha1=0529eb7e8ea551b1bbd03468b882247b8098807a
+CandidateCDHash sha256=e24bd26b9595304b3786e6671079755d9789a8b6
+CandidateCDHashFull sha256=e24bd26b9595304b3786e6671079755d9789a8b6d4fb19e488bd0b0d07505e74
+Hash choices=sha1,sha256
+CMSDigest=2f7920ea4c0420608833da333c5557ccd9371c0e17ca850d55aa823d4ffe9056
+CMSDigestType=2
+CDHash=e24bd26b9595304b3786e6671079755d9789a8b6
+Signature size=4797
+Authority=Apple Mac OS Application Signing
+Authority=Apple Worldwide Developer Relations Certification Authority
+Authority=Apple Root CA
+Info.plist entries=22
+TeamIdentifier=2SB5Z68H26
+Runtime Version=26.0.0
+Sealed Resources version=2 rules=13 files=526
+Internal requirements count=1 size=240

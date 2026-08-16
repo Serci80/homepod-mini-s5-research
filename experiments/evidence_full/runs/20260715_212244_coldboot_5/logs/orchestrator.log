@@ -1,0 +1,11 @@
+[2026-07-15T19:22:44Z] PRE probe (current state before operator cold boot)
+[2026-07-15T19:23:05Z] WAITING: SCHRITTE #5 Kaltboot Netzteil:
+1. ALLE Stromquellen trennen (Mac-USB UND Netzteil).
+2. Mindestens 20 Sekunden warten (LED tot / kein USB).
+3. NUR Apple-Netzteil stecken — KEIN Mac-USB.
+4. Warten bis Pod bootet (LED/Ton ok).
+5. Danach Enter / READY.
+[2026-07-15T19:25:14Z] cuefile READY
+[2026-07-15T19:25:14Z] Immediate probe after operator READY
+[2026-07-15T19:25:35Z] Settle 90s with mid probes
+[2026-07-15T19:27:46Z] Timed sampler 150s

@@ -1,0 +1,22 @@
+=== after_putintodfu 2026-07-18T13:44:36Z ===
+## usb
+0x1281	Apple Mobile Device (Recovery Mode)
+## irecovery
+CPID: 0x8006
+CPRV: 0x11
+BDID: 0x22
+ECID: <YOUR_ECID>
+CPFM: 0x03
+SCEP: 0x01
+IBFL: 0x3d
+SRTG: N/A
+SRNM: <YOUR_SERIAL>
+IMEI: N/A
+NONC: <YOUR_APNONCE>
+SNON: <YOUR_SEPNONCE>
+MODE: Recovery
+PRODUCT: AudioAccessory5,1
+MODEL: b520ap
+NAME: HomePod mini
+## mre
+ABSENT /Library/Apple/usr/appleinternal/lib/libMobileRestoreInternalExtensions.dylib

@@ -1,0 +1,21 @@
+Executable=/System/Library/PrivateFrameworks/ManagedBackgroundAssetsHelper.framework/Versions/A/XPCServices/Managed Background Assets Helper Fetching Service.xpc/Contents/MacOS/Managed Background Assets Helper Fetching Service
+Identifier=com.apple.backgroundassets.managed.helper.fetching.service
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=659 flags=0x0(none) hashes=13+3 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=1eb2e3e38641b1577daa89af77720a7e0bb9601d
+CandidateCDHashFull sha256=1eb2e3e38641b1577daa89af77720a7e0bb9601da0938ba402f01c90790f01b7
+Hash choices=sha256
+CMSDigest=1eb2e3e38641b1577daa89af77720a7e0bb9601da0938ba402f01c90790f01b7
+CMSDigestType=2
+CDHash=1eb2e3e38641b1577daa89af77720a7e0bb9601d
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:31:37 AM
+Info.plist entries=22
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=108

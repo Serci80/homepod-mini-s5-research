@@ -14,7 +14,7 @@
 | USB `idProduct` | **`0x1281`** — „Apple Mobile Device (Recovery Mode)“ | **BELEGT** |
 | `irecovery -q` | **`MODE: Recovery`** · PRODUCT `AudioAccessory5,1` · MODEL `b520ap` · CPFM `0x03` | **BELEGT** |
 | usbmux / Lockdown | leer / „Device is not connected“ | **BELEGT** (typisch für Recovery) |
-| CoreDevice | `Wohnzimmer (2)` → **unavailable** | **BELEGT** |
+| CoreDevice | `<DEVICE_NAME>` → **unavailable** | **BELEGT** |
 | PID RestoreOS `0x12AC` | **nicht** aktiv | **BELEGT** |
 | PID BootedOS `0x12B0` / DFU `0x1227` | **nicht** aktiv | **BELEGT** |
 | AMPDevicesAgent-Log | `ASRServerHandleConnection failed` (Broken pipe) · Recovery connect/disconnect | **BELEGT** |

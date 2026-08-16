@@ -1,0 +1,23 @@
+Executable=/usr/libexec/transparency-sysdiagnose
+Identifier=com.apple.transparency-sysdiagnose
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=827 flags=0x0(none) hashes=13+9 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=3d0bc254fd70f184aed0b35cff20db696569ee9a
+CandidateCDHashFull sha256=3d0bc254fd70f184aed0b35cff20db696569ee9ac697e36f3ea4b66d5ecb4113
+Hash choices=sha256
+CMSDigest=3d0bc254fd70f184aed0b35cff20db696569ee9ac697e36f3ea4b66d5ecb4113
+CMSDigestType=2
+Launch Constraints:
+	Has Parent Launch Constraints
+CDHash=3d0bc254fd70f184aed0b35cff20db696569ee9a
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 6:01:21 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=84

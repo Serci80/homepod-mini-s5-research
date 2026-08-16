@@ -1,0 +1,21 @@
+Executable=/System/Library/Extensions/NVMeSMARTLib.plugin/Contents/MacOS/NVMeSMARTLib
+Identifier=com.apple.NVMeSMARTLib
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=719 flags=0x0(none) hashes=16+3 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=7f97e8029a25724012b3533b3ae61ccc81d7f830
+CandidateCDHashFull sha256=7f97e8029a25724012b3533b3ae61ccc81d7f8308b8a7c44d2a6e72bca678951
+Hash choices=sha256
+CMSDigest=7f97e8029a25724012b3533b3ae61ccc81d7f8308b8a7c44d2a6e72bca678951
+CMSDigestType=2
+CDHash=7f97e8029a25724012b3533b3ae61ccc81d7f830
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 4:15:12 AM
+Info.plist entries=26
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=72

@@ -1,0 +1,22 @@
+Executable=/System/Library/PrivateFrameworks/CSExattrCrypto.framework/Versions/A/XPCServices/CSExattrCryptoService.xpc/Contents/MacOS/CSExattrCryptoService
+Identifier=com.apple.spotlight.CSExattrCryptoService
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20500 size=1546 flags=0x10000(runtime) hashes=37+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=66df8ab8b139c84a3e508cda7af9fd18f5765fd1
+CandidateCDHashFull sha256=66df8ab8b139c84a3e508cda7af9fd18f5765fd1d9c92d2d7287aecf7243f110
+Hash choices=sha256
+CMSDigest=66df8ab8b139c84a3e508cda7af9fd18f5765fd1d9c92d2d7287aecf7243f110
+CMSDigestType=2
+CDHash=66df8ab8b139c84a3e508cda7af9fd18f5765fd1
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=19 Nov 2025 at 6:22:56 AM
+Info.plist entries=21
+TeamIdentifier=not set
+Runtime Version=26.2.0
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=92

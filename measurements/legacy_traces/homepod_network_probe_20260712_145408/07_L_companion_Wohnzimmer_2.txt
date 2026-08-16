@@ -1,5 +1,0 @@
-Lookup Wohnzimmer (2)._companion-link._tcp.local.
-DATE: ---Sun 12 Jul 2026---
-14:58:25.612  ...STARTING...
-14:58:25.612  Wohnzimmer\032(2)._companion-link._tcp.local. can be reached at Wohnzimmer-F434F0779F9A.local.:49153 (interface 11)
- rpMac=2 rpHN=60df2ed8a7b3 rpFl=0x62792 rpHA=4cf2d277a0da rpMd=AudioAccessory5,1 rpVr=715.2 rpAD=97c4c8c9c35c rpHI=e3eb3d896e69 rpBA=<MAC_ADDRESS>

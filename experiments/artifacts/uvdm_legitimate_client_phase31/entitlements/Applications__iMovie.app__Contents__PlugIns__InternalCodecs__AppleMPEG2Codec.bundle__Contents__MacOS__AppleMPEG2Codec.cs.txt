@@ -1,0 +1,21 @@
+Executable=/Applications/iMovie.app/Contents/PlugIns/InternalCodecs/AppleMPEG2Codec.bundle/Contents/MacOS/AppleMPEG2Codec
+Identifier=com.apple.proapps.AppleMPEG2Codec
+Format=bundle with Mach-O universal (x86_64 arm64)
+CodeDirectory v=20400 size=4613 flags=0x0(none) hashes=137+3 location=embedded
+Hash type=sha256 size=32
+CandidateCDHash sha1=505b88a0c2a1e03c1d6a19493fd08e930c9688ba
+CandidateCDHashFull sha1=505b88a0c2a1e03c1d6a19493fd08e930c9688ba
+CandidateCDHash sha256=4cd162b53afbf423ba1d1f486c4a598c9ca7b4a8
+CandidateCDHashFull sha256=4cd162b53afbf423ba1d1f486c4a598c9ca7b4a829475a3dab541d214e8c2faa
+Hash choices=sha1,sha256
+CMSDigest=95a5e7b46a2e5e2b2dfad96f234dda7005f184c951c074a786595b8b45cb3fcf
+CMSDigestType=2
+CDHash=4cd162b53afbf423ba1d1f486c4a598c9ca7b4a8
+Signature size=4797
+Authority=Apple Mac OS Application Signing
+Authority=Apple Worldwide Developer Relations Certification Authority
+Authority=Apple Root CA
+Info.plist entries=22
+TeamIdentifier=PTN9T2S29T
+Sealed Resources version=2 rules=13 files=1
+Internal requirements count=1 size=236

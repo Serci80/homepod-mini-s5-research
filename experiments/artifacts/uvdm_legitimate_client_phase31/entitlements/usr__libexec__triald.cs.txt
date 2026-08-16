@@ -1,0 +1,21 @@
+Executable=/usr/libexec/triald
+Identifier=com.apple.triald
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=745 flags=0x0(none) hashes=13+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=02da0852ee14d79ba24a008cbb15ca9b8f12e48b
+CandidateCDHashFull sha256=02da0852ee14d79ba24a008cbb15ca9b8f12e48bac8c679a85a565a431420247
+Hash choices=sha256
+CMSDigest=02da0852ee14d79ba24a008cbb15ca9b8f12e48bac8c679a85a565a431420247
+CMSDigestType=2
+CDHash=02da0852ee14d79ba24a008cbb15ca9b8f12e48b
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:45:16 AM
+Info.plist entries=19
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=64

@@ -1,0 +1,21 @@
+Executable=/usr/sbin/dev_mkdb
+Identifier=com.apple.dev_mkdb
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=459 flags=0x0(none) hashes=9+2 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=cbdd1512d949ccf8a9932e05566102fa737a9c99
+CandidateCDHashFull sha256=cbdd1512d949ccf8a9932e05566102fa737a9c99c68bb879ffa98604c0814874
+Hash choices=sha256
+CMSDigest=cbdd1512d949ccf8a9932e05566102fa737a9c99c68bb879ffa98604c0814874
+CMSDigestType=2
+CDHash=cbdd1512d949ccf8a9932e05566102fa737a9c99
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:29:09 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=68

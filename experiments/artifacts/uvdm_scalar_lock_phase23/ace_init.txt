@@ -1,0 +1,70 @@
+   • Loaded 593 symbols from cache file: /Users/<USER>/Desktop/HomePod_Recovery_Research/artifacts/kernel_extract/com.apple.driver.AppleUVDMDriver.a2s
+
+AppleUVDMAceInterface::init():
+0xfffffe000a84dfcc:  5f 24 03 d5   bti	c
+0xfffffe000a84dfd0:  e8 ce fe 90   adrp	x8, 0xfffffe0008229000
+0xfffffe000a84dfd4:  08 c1 0d 91   add	x8, x8, #0x370 ; vtable for AppleUVDMPDControllerInterface
+0xfffffe000a84dfd8:  01 e1 02 91   add	x1, x8, #0xb8
+0xfffffe000a84dfdc:  10 5d 40 f9   ldr	x16, [x8, #0xb8]
+0xfffffe000a84dfe0:  f1 03 01 aa   mov	x17, x1
+0xfffffe000a84dfe4:  51 4d e9 f2   movk	x17, #0x4a6a, lsl #0x30
+0xfffffe000a84dfe8:  11 0a 1f d7   braa	x16, x17
+
+AppleUVDMAceInterface::free():
+0xfffffe000a84dfec:  7f 23 03 d5   pacibsp
+0xfffffe000a84dff0:  f4 4f be a9   stp	x20, x19, [sp, #-0x20]!
+0xfffffe000a84dff4:  fd 7b 01 a9   stp	fp, lr, [sp, #0x10]
+0xfffffe000a84dff8:  fd 43 00 91   add	fp, sp, #0x10
+0xfffffe000a84dffc:  f3 03 00 aa   mov	x19, x0
+0xfffffe000a84e000:  00 0c 40 f9   ldr	x0, [x0, #0x18]
+0xfffffe000a84e004:  60 01 00 b4   cbz	x0, loc_fffffe000a84e030 ; ⤵ 0x2c
+0xfffffe000a84e008:  10 00 40 f9   ldr	x16, [x0]
+0xfffffe000a84e00c:  f1 03 00 aa   mov	x17, x0
+0xfffffe000a84e010:  31 b4 f9 f2   movk	x17, #0xcda1, lsl #0x30
+0xfffffe000a84e014:  30 1a c1 da   autda	x16, x17
+0xfffffe000a84e018:  08 8e 42 f8   ldr	x8, [x16, #0x28]!
+0xfffffe000a84e01c:  e9 03 10 aa   mov	x9, x16
+0xfffffe000a84e020:  f1 03 09 aa   mov	x17, x9
+0xfffffe000a84e024:  f1 50 e7 f2   movk	x17, #0x3a87, lsl #0x30
+0xfffffe000a84e028:  11 09 3f d7   blraa	x8, x17
+0xfffffe000a84e02c:  7f 0e 00 f9   str	xzr, [x19, #0x18]
+0xfffffe000a84e030:  ; loc_fffffe000a84e030
+0xfffffe000a84e030:  c8 ce fe f0   adrp	x8, 0xfffffe0008229000
+0xfffffe000a84e034:  08 c1 0d 91   add	x8, x8, #0x370 ; vtable for AppleUVDMPDControllerInterface
+0xfffffe000a84e038:  01 01 03 91   add	x1, x8, #0xc0
+0xfffffe000a84e03c:  10 61 40 f9   ldr	x16, [x8, #0xc0]
+0xfffffe000a84e040:  e0 03 13 aa   mov	x0, x19
+0xfffffe000a84e044:  fd 7b 41 a9   ldp	fp, lr, [sp, #0x10]
+0xfffffe000a84e048:  f4 4f c2 a8   ldp	x20, x19, [sp], #0x20
+0xfffffe000a84e04c:  ff 23 03 d5   autibsp
+0xfffffe000a84e050:  d1 07 1e ca   eor	x17, lr, lr, lsl #0x1
+0xfffffe000a84e054:  51 00 f0 b6   tbz	x17, #0x3e, loc_fffffe000a84e05c ; ⤵ 0x8
+0xfffffe000a84e058:  20 8e 38 d4   brk	#0xc471
+0xfffffe000a84e05c:  ; loc_fffffe000a84e05c
+0xfffffe000a84e05c:  f1 03 01 aa   mov	x17, x1
+0xfffffe000a84e060:  b1 b8 fd f2   movk	x17, #0xedc5, lsl #0x30
+0xfffffe000a84e064:  11 0a 1f d7   braa	x16, x17
+
+AppleUVDMAceInterface::isUVDMModeActive():
+0xfffffe000a84e068:  7f 23 03 d5   pacibsp
+0xfffffe000a84e06c:  ff 83 01 d1   sub	sp, sp, #0x60
+0xfffffe000a84e070:  f8 5f 02 a9   stp	x24, x23, [sp, #0x20]
+0xfffffe000a84e074:  f6 57 03 a9   stp	x22, x21, [sp, #0x30]
+0xfffffe000a84e078:  f4 4f 04 a9   stp	x20, x19, [sp, #0x40]
+0xfffffe000a84e07c:  fd 7b 05 a9   stp	fp, lr, [sp, #0x50]
+0xfffffe000a84e080:  fd 43 01 91   add	fp, sp, #0x50
+0xfffffe000a84e084:  f4 03 00 aa   mov	x20, x0
+0xfffffe000a84e088:  00 08 80 52   mov	w0, #0x40
+0xfffffe000a84e08c:  be 8e 9f 97   bl	_IOMallocData
+0xfffffe000a84e090:  96 79 fe 90   adrp	x22, 0xfffffe000777e000
+0xfffffe000a84e094:  d6 c6 01 91   add	x22, x22, #0x71 ; "isUVDMModeActive"
+0xfffffe000a84e098:  97 79 fe 90   adrp	x23, 0xfffffe000777e000
+0xfffffe000a84e09c:  f7 1e 00 91   add	x23, x23, #0x7 ; "AppleUVDMAceInterface"
+0xfffffe000a84e0a0:  e0 06 00 b4   cbz	x0, loc_fffffe000a84e17c ; ⤵ 0xdc
+0xfffffe000a84e0a4:  f3 03 00 aa   mov	x19, x0
+0xfffffe000a84e0a8:  88 0e 40 b9   ldr	w8, [x20, #0xc]
+0xfffffe000a84e0ac:  1f 05 00 71   cmp	w8, #0x1
+0xfffffe000a84e0b0:  68 09 80 52   mov	w8, #0x4b
+0xfffffe000a84e0b4:  15 15 88 1a   cinc	w21, w8, eq
+0xfffffe000a84e0b8:  80 0e 40 f9   ldr	x0, [x20, #0x18]
+

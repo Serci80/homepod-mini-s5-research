@@ -1,0 +1,21 @@
+Executable=/usr/sbin/racoon
+Identifier=com.apple.racoon
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=5257 flags=0x0(none) hashes=154+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=766044bce46666756fb19506b87ce1814e1c13e0
+CandidateCDHashFull sha256=766044bce46666756fb19506b87ce1814e1c13e007c7337150002661a076ec9a
+Hash choices=sha256
+CMSDigest=766044bce46666756fb19506b87ce1814e1c13e007c7337150002661a076ec9a
+CMSDigestType=2
+CDHash=766044bce46666756fb19506b87ce1814e1c13e0
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 4:50:38 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=64

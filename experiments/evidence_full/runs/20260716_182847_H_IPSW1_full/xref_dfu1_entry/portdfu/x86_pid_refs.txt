@@ -1,0 +1,60 @@
+1952:00000000000033d9	callq	__AMPortDFUModeDeviceCreate
+249520:00000000000ecebf	callq	_AMPortDFUModeDeviceGetTypeID
+249527:00000000000eced0	jmp	_AMPortDFUModeDeviceGetLocationID
+249577:00000000000ecf6a	callq	_AMPortDFUModeDeviceGetTypeID
+249581:00000000000ecf77	callq	_AMPortDFUModeDeviceGetProductID
+249641:00000000000ed01e	callq	_AMPortDFUModeDeviceGetTypeID
+249648:00000000000ed02f	jmp	_AMPortDFUModeDeviceGetChipID
+249706:00000000000ed0d1	callq	_AMPortDFUModeDeviceGetTypeID
+249713:00000000000ed0e2	jmp	_AMPortDFUModeDeviceGetBoardID
+249771:00000000000ed184	callq	_AMPortDFUModeDeviceGetTypeID
+249778:00000000000ed195	jmp	_AMPortDFUModeDeviceGetECID
+249836:00000000000ed237	callq	_AMPortDFUModeDeviceGetTypeID
+249843:00000000000ed248	jmp	_AMPortDFUModeDeviceGetImage4Aware
+250368:__AMPortDFUModeDeviceCreate:
+250378:00000000000ed808	leaq	__AMPortDFUModeDeviceClassInitializeOnce(%rip), %rdi
+250379:00000000000ed80f	leaq	__AMPortDFUModeDeviceClassInitialize(%rip), %rsi
+250381:00000000000ed81b	movq	__AMPortDFUModeDeviceTypeID(%rip), %rsi
+250408:__AMPortDFUModeDeviceClassInitialize:
+250411:00000000000ed872	leaq	__AMPortDFUModeDeviceClassInitialize.AMPortDFUModeDeviceClass(%rip), %rdi
+250413:00000000000ed87e	movq	%rax, __AMPortDFUModeDeviceTypeID(%rip)
+250416:_AMPortDFUModeDeviceGetLocationID:
+250422:_AMPortDFUModeDeviceGetProductID:
+250428:_AMPortDFUModeDeviceGetProductType:
+250434:00000000000ed8ad	callq	__AMPortDFUDeviceInitParameters
+250438:00000000000ed8bd	callq	__AMPortDFUDeviceInitParameters
+250445:_AMPortDFUModeDeviceGetAPBoardID:
+250451:00000000000ed8d7	callq	__AMPortDFUDeviceInitParameters
+250457:_AMPortDFUModeDeviceGetAPChipID:
+250463:00000000000ed8ef	callq	__AMPortDFUDeviceInitParameters
+250469:_AMPortDFUModeDeviceGetWrappedDFUDevice:
+250475:_AMPortDFUModeDeviceGetECID:
+250481:_AMPortDFUModeDeviceGetChipID:
+250485:00000000000ed921	leaq	0x2fa068(%rip), %rdx            ## literal pool for: "AMPortDFUModeDeviceGetChipID"
+250492:__AMPortDFUDeviceInitParameters:
+250610:_AMPortDFUModeDeviceGetSecurityDomain:
+250616:_AMPortDFUModeDeviceGetProductionMode:
+250635:_AMPortDFUModeDeviceGetSecurityMode:
+250654:_AMPortDFUModeDeviceGetEffectiveProductionMode:
+250658:00000000000edb6f	jmp	_AMPortDFUModeDeviceGetProductionMode
+250659:_AMPortDFUModeDeviceGetEffectiveSecurityMode:
+250663:00000000000edb79	jmp	_AMPortDFUModeDeviceGetSecurityMode
+250664:_AMPortDFUModeDeviceGetImage4Aware:
+250668:00000000000edb89	leaq	0x2f9e6b(%rip), %rdx            ## literal pool for: "AMPortDFUModeDeviceGetImage4Aware"
+250675:_AMPortDFUModeDeviceGetBoardID:
+250679:00000000000edbab	leaq	0x2f9eb0(%rip), %rdx            ## literal pool for: "AMPortDFUModeDeviceGetBoardID"
+250686:_AMPortDFUModeDeviceGetOperation:
+250692:_AMPortDFUModeDeviceCopyBoardConfig:
+250698:_AMPortDFUModeDeviceCopyDeviceName:
+250704:_AMPortDFUModeDeviceCopyAPNonce:
+250708:00000000000edbfa	leaq	0x2f9ebc(%rip), %rdx            ## literal pool for: "AMPortDFUModeDeviceCopyAPNonce"
+250715:_AMPortDFUModeDeviceResetAuthInstallSettings:
+250736:_AMRestorePerformPortDFURestore:
+250786:00000000000edd04	callq	_AMPortDFUModeDeviceCopyAuthInstallPreflightOptions
+250839:_AMPortDFUModeDeviceCopyAuthInstallPreflightOptions:
+250867:00000000000ede0d	leaq	0x2f9d7d(%rip), %rdx            ## literal pool for: "AMPortDFUModeDeviceCopyAuthInstallPreflightOptions"
+250898:00000000000ede98	leaq	0x2f9cf2(%rip), %rdx            ## literal pool for: "AMPortDFUModeDeviceCopyAuthInstallPreflightOptions"
+250930:00000000000edf21	callq	__AMPortDFUDeviceInitParameters
+250934:00000000000edf33	callq	__AMPortDFUDeviceInitParameters
+250942:00000000000edf55	callq	__AMPortDFUDeviceInitParameters
+250950:00000000000edf77	callq	_AMPortDFUModeDeviceGetProductionMode

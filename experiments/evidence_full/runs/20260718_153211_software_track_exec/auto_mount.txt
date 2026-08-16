@@ -1,0 +1,143 @@
+╭───────────────────── Traceback (most recent call last) ──────────────────────╮
+│ /Users/<USER>/Desktop/HomePod_Recovery_Research/.venv_mobile/lib/python3.9/si │
+│ te-packages/pymobiledevice3/services/mobile_image_mounter.py:276 in          │
+│ query_personalization_manifest                                               │
+│                                                                              │
+│   273 │   │   })                                                             │
+│   274 │   │   try:                                                           │
+│   275 │   │   │   # The response "ImageSignature" is actually an IM4M        │
+│ ❱ 276 │   │   │   return response["ImageSignature"]                          │
+│   277 │   │   except KeyError as e:                                          │
+│   278 │   │   │   raise MissingManifestError() from e                        │
+│   279                                                                        │
+╰──────────────────────────────────────────────────────────────────────────────╯
+KeyError: 'ImageSignature'
+
+The above exception was the direct cause of the following exception:
+
+╭───────────────────── Traceback (most recent call last) ──────────────────────╮
+│ /Users/<USER>/Desktop/HomePod_Recovery_Research/.venv_mobile/lib/python3.9/si │
+│ te-packages/pymobiledevice3/services/mobile_image_mounter.py:361 in mount    │
+│                                                                              │
+│   358 │   │   # in case of failure, the service will close the socket, so we │
+│   359 │   │   # and query the manifest from Apple's ticket server instead    │
+│   360 │   │   try:                                                           │
+│ ❱ 361 │   │   │   manifest = await self.query_personalization_manifest("Deve │
+│   362 │   │   except MissingManifestError:                                   │
+│   363 │   │   │   self._service = await self.lockdown.start_lockdown_service │
+│   364 │   │   │   manifest = await self.get_manifest_from_tss(plistlib.loads │
+│                                                                              │
+│ /Users/<USER>/Desktop/HomePod_Recovery_Research/.venv_mobile/lib/python3.9/si │
+│ te-packages/pymobiledevice3/services/mobile_image_mounter.py:278 in          │
+│ query_personalization_manifest                                               │
+│                                                                              │
+│   275 │   │   │   # The response "ImageSignature" is actually an IM4M        │
+│   276 │   │   │   return response["ImageSignature"]                          │
+│   277 │   │   except KeyError as e:                                          │
+│ ❱ 278 │   │   │   raise MissingManifestError() from e                        │
+│   279 │                                                                      │
+│   280 │   async def roll_personalization_nonce(self) -> None:                │
+│   281 │   │   """                                                            │
+╰──────────────────────────────────────────────────────────────────────────────╯
+MissingManifestError
+
+During handling of the above exception, another exception occurred:
+
+╭───────────────────── Traceback (most recent call last) ──────────────────────╮
+│ /Users/<USER>/Desktop/HomePod_Recovery_Research/.venv_mobile/lib/python3.9/si │
+│ te-packages/typer_injector/_inject.py:154 in wrapper                         │
+│                                                                              │
+│ /Users/<USER>/Desktop/HomePod_Recovery_Research/.venv_mobile/lib/python3.9/si │
+│ te-packages/typer_injector/_inject.py:125 in invoke_with_dependencies        │
+│                                                                              │
+│ /Users/<USER>/Desktop/HomePod_Recovery_Research/.venv_mobile/lib/python3.9/si │
+│ te-packages/pymobiledevice3/cli/cli_common.py:143 in wrapper                 │
+│                                                                              │
+│   140 │   def wrapper(*args: P.args, **kwargs: P.kwargs) -> R:               │
+│   141 │   │   task = cli_loop.create_task(func(*args, **kwargs))             │
+│   142 │   │   try:                                                           │
+│ ❱ 143 │   │   │   return cli_loop.run_until_complete(task)                   │
+│   144 │   │   except KeyboardInterrupt:                                      │
+│   145 │   │   │   # Ensure graceful coroutine finalization on Ctrl-C; otherw │
+│   146 │   │   │   # may report "coroutine ignored GeneratorExit" during GC s │
+│                                                                              │
+│ /Applications/Xcode.app/Contents/Developer/Library/Frameworks/Python3.framew │
+│ ork/Versions/3.9/lib/python3.9/asyncio/base_events.py:642 in                 │
+│ run_until_complete                                                           │
+│                                                                              │
+│    639 │   │   if not future.done():                                         │
+│    640 │   │   │   raise RuntimeError('Event loop stopped before Future comp │
+│    641 │   │                                                                 │
+│ ❱  642 │   │   return future.result()                                        │
+│    643 │                                                                     │
+│    644 │   def stop(self):                                                   │
+│    645 │   │   """Stop running the event loop.                               │
+│                                                                              │
+│ /Users/<USER>/Desktop/HomePod_Recovery_Research/.venv_mobile/lib/python3.9/si │
+│ te-packages/pymobiledevice3/cli/mounter.py:208 in mounter_auto_mount         │
+│                                                                              │
+│   205 │   ] = None,                                                          │
+│   206 ) -> None:                                                             │
+│   207 │   """auto-detect correct DeveloperDiskImage and mount it"""          │
+│ ❱ 208 │   await mounter_auto_mount_task(service_provider, str(xcode) if xcod │
+│   209                                                                        │
+│   210                                                                        │
+│   211 @cli.command("query-developer-mode-status")                            │
+│                                                                              │
+│ /Users/<USER>/Desktop/HomePod_Recovery_Research/.venv_mobile/lib/python3.9/si │
+│ te-packages/pymobiledevice3/cli/mounter.py:172 in mounter_auto_mount_task    │
+│                                                                              │
+│   169 │   service_provider: LockdownServiceProvider, xcode: Optional[str], v │
+│   170 ) -> None:                                                             │
+│   171 │   try:                                                               │
+│ ❱ 172 │   │   await auto_mount(service_provider, xcode=xcode, version=versio │
+│   173 │   │   logger.info("DeveloperDiskImage mounted successfully")         │
+│   174 │   except URLError:                                                   │
+│   175 │   │   logger.warning("failed to query DeveloperDiskImage versions")  │
+│                                                                              │
+│ /Users/<USER>/Desktop/HomePod_Recovery_Research/.venv_mobile/lib/python3.9/si │
+│ te-packages/pymobiledevice3/services/mobile_image_mounter.py:574 in          │
+│ auto_mount                                                                   │
+│                                                                              │
+│   571 │   if Version(lockdown.product_version) < Version("17.0"):            │
+│   572 │   │   await auto_mount_developer(lockdown, xcode=xcode, version=vers │
+│   573 │   else:                                                              │
+│ ❱ 574 │   │   await auto_mount_personalized(lockdown)                        │
+│   575                                                                        │
+│                                                                              │
+│ /Users/<USER>/Desktop/HomePod_Recovery_Research/.venv_mobile/lib/python3.9/si │
+│ te-packages/pymobiledevice3/services/mobile_image_mounter.py:555 in          │
+│ auto_mount_personalized                                                      │
+│                                                                              │
+│   552 │   │   │   │   f"{downloaded_ddi_build_id}. Please update pymobiledev │
+│   553 │   │   │   )                                                          │
+│   554 │                                                                      │
+│ ❱ 555 │   await PersonalizedImageMounter(lockdown=lockdown).mount(image, bui │
+│   556                                                                        │
+│   557                                                                        │
+│   558 async def auto_mount(                                                  │
+│                                                                              │
+│ /Users/<USER>/Desktop/HomePod_Recovery_Research/.venv_mobile/lib/python3.9/si │
+│ te-packages/pymobiledevice3/services/mobile_image_mounter.py:364 in mount    │
+│                                                                              │
+│   361 │   │   │   manifest = await self.query_personalization_manifest("Deve │
+│   362 │   │   except MissingManifestError:                                   │
+│   363 │   │   │   self._service = await self.lockdown.start_lockdown_service │
+│ ❱ 364 │   │   │   manifest = await self.get_manifest_from_tss(plistlib.loads │
+│   365 │   │                                                                  │
+│   366 │   │   await self.upload_image(self.IMAGE_TYPE, image, manifest)      │
+│   367                                                                        │
+│                                                                              │
+│ /Users/<USER>/Desktop/HomePod_Recovery_Research/.venv_mobile/lib/python3.9/si │
+│ te-packages/pymobiledevice3/services/mobile_image_mounter.py:402 in          │
+│ get_manifest_from_tss                                                        │
+│                                                                              │
+│   399 │   │   build_identity = None                                          │
+│   400 │   │   for tmp_build_identity in build_manifest["BuildIdentities"]:   │
+│   401 │   │   │   if (                                                       │
+│ ❱ 402 │   │   │   │   int(tmp_build_identity["ApBoardID"], 0) == board_id    │
+│   403 │   │   │   │   and int(tmp_build_identity["ApChipID"], 0) == chip_id  │
+│   404 │   │   │   ):                                                         │
+│   405 │   │   │   │   build_identity = tmp_build_identity                    │
+╰──────────────────────────────────────────────────────────────────────────────╯
+KeyError: 'ApBoardID'

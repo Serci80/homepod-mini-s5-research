@@ -1,0 +1,21 @@
+Executable=/Applications/Microsoft Word.app/Contents/PlugIns/WordWidget_mac.appex/Contents/MacOS/WordWidget_mac
+Identifier=com.microsoft.Word.widgetextension
+Format=bundle with Mach-O universal (x86_64 arm64)
+CodeDirectory v=20500 size=2830 flags=0x10000(runtime) hashes=77+7 location=embedded
+Hash type=sha256 size=32
+CandidateCDHash sha256=24afd2b9d27ba6e6d0d7ad1cc0ea16dd9d80bcac
+CandidateCDHashFull sha256=24afd2b9d27ba6e6d0d7ad1cc0ea16dd9d80bcacf26545a265044630781ce4e5
+Hash choices=sha256
+CMSDigest=24afd2b9d27ba6e6d0d7ad1cc0ea16dd9d80bcacf26545a265044630781ce4e5
+CMSDigestType=2
+CDHash=24afd2b9d27ba6e6d0d7ad1cc0ea16dd9d80bcac
+Signature size=9011
+Authority=Developer ID Application: Microsoft Corporation (UBF8T346G9)
+Authority=Developer ID Certification Authority
+Authority=Apple Root CA
+Timestamp=27 Jul 2026 at 9:33:38 AM
+Info.plist entries=25
+TeamIdentifier=UBF8T346G9
+Runtime Version=26.4.0
+Sealed Resources version=2 rules=13 files=69
+Internal requirements count=1 size=196

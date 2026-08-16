@@ -1,0 +1,9 @@
+# Service probe: 03_replug_06 @ 2026-07-15T20:26:26Z
+USB pid=none sink=na
+NCM ifaces=0 ioreg=0
+CoreDevice=available
+AirPlay Browse=1 Resolve=1 flags=0x5a0c04
+RAOP Browse=1 Resolve=1 sf=0x5a0c04
+Companion Resolve=1 port=49153
+HAP Resolve=1 port=62861
+RTSP :7000 ok=1

@@ -1,0 +1,21 @@
+Executable=/System/Library/CoreServices/Finder.app/Contents/PlugIns/FileSearch.appex/Contents/MacOS/FileSearch
+Identifier=com.apple.siriplugin.FileSearch
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=1240 flags=0x0(none) hashes=28+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=09aaba54780f79fd9b6d89d6a2b4fdfd76a94485
+CandidateCDHashFull sha256=09aaba54780f79fd9b6d89d6a2b4fdfd76a94485bef8b99cc527406579526d41
+Hash choices=sha256
+CMSDigest=09aaba54780f79fd9b6d89d6a2b4fdfd76a94485bef8b99cc527406579526d41
+CMSDigestType=2
+CDHash=09aaba54780f79fd9b6d89d6a2b4fdfd76a94485
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 8:49:10 AM
+Info.plist entries=23
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=80

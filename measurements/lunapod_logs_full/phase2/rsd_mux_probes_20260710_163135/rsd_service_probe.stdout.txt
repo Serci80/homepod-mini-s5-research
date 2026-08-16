@@ -1,0 +1,105 @@
+PROBE_START	rsd_service_probe
+device	ncm-1
+timeout_sec	4
+ts_utc	2026-07-10T16:31:35Z
+PHASE	dump_local_ports
+{
+  "ncm-1" : {
+    "interface-name" : "en12",
+    "local-services" : {
+      "com.apple.osanalytics.logRelay" : {
+        "port" : "59987"
+      },
+      "com.apple.osanalytics.logTransfer" : {
+        "port" : "59986"
+      }
+    },
+    "udid" : "<YOUR_UDID>"
+  }
+}
+PHASE	tcp_local_ports
+TCP_BEGIN	com.apple.osanalytics.logRelay	port=59987	device=ncm-1
+tcp_connect	ECONNREFUSED
+TCP_END	com.apple.osanalytics.logRelay
+TCP_BEGIN	com.apple.osanalytics.logTransfer	port=59986	device=ncm-1
+tcp_connect	ECONNREFUSED
+TCP_END	com.apple.osanalytics.logTransfer
+SERVICE_BEGIN	com.apple.osanalytics.logTransfer
+UsesRemoteXPC	true
+METHOD	echo
+echo_exit	65
+echo_stderr	remotectl: Unable to find device with name 'ncm-1' and service 'com.apple.internal.xpc.remote.echo'  
+echo_stdout_bytes	0
+METHOD	netcat_connect_only
+netcat_exit	69
+netcat_stderr	remotectl: Unable to connect to ncm-1/com.apple.osanalytics.logTransfer 
+METHOD	heartbeat
+heartbeat_exit	0
+heartbeat_stderr	Heartbeat success 
+SERVICE_END	com.apple.osanalytics.logTransfer
+SERVICE_BEGIN	com.apple.osanalytics.logRelay
+UsesRemoteXPC	
+METHOD	echo
+echo_exit	65
+echo_stderr	remotectl: Unable to find device with name 'ncm-1' and service 'com.apple.internal.xpc.remote.echo'  
+echo_stdout_bytes	0
+METHOD	netcat_connect_only
+netcat_exit	65
+netcat_stderr	remotectl: Unable to find device with name 'ncm-1' and service 'com.apple.osanalytics.logRelay'  
+METHOD	heartbeat
+heartbeat_exit	0
+heartbeat_stderr	Heartbeat success 
+SERVICE_END	com.apple.osanalytics.logRelay
+SERVICE_BEGIN	com.apple.mobile.lockdown.remote.untrusted
+UsesRemoteXPC	false
+METHOD	echo
+echo_exit	65
+echo_stderr	remotectl: Unable to find device with name 'ncm-1' and service 'com.apple.internal.xpc.remote.echo'  
+echo_stdout_bytes	0
+METHOD	netcat_connect_only
+netcat_exit	69
+netcat_stderr	remotectl: Unable to connect to ncm-1/com.apple.mobile.lockdown.remote.untrusted 
+METHOD	heartbeat
+heartbeat_exit	0
+heartbeat_stderr	Heartbeat success 
+SERVICE_END	com.apple.mobile.lockdown.remote.untrusted
+SERVICE_BEGIN	com.apple.internal.dt.coredevice.untrusted.tunnelservice
+UsesRemoteXPC	true
+METHOD	echo
+echo_exit	65
+echo_stderr	remotectl: Unable to find device with name 'ncm-1' and service 'com.apple.internal.xpc.remote.echo'  
+echo_stdout_bytes	0
+METHOD	netcat_connect_only
+netcat_exit	69
+netcat_stderr	remotectl: Unable to connect to ncm-1/com.apple.internal.dt.coredevice.untrusted.tunnelservice 
+METHOD	heartbeat
+heartbeat_exit	0
+heartbeat_stderr	Heartbeat success 
+SERVICE_END	com.apple.internal.dt.coredevice.untrusted.tunnelservice
+SERVICE_BEGIN	com.apple.mobile.insecure_notification_proxy.remote
+UsesRemoteXPC	true
+METHOD	echo
+echo_exit	65
+echo_stderr	remotectl: Unable to find device with name 'ncm-1' and service 'com.apple.internal.xpc.remote.echo'  
+echo_stdout_bytes	0
+METHOD	netcat_connect_only
+netcat_exit	69
+netcat_stderr	remotectl: Unable to connect to ncm-1/com.apple.mobile.insecure_notification_proxy.remote 
+METHOD	heartbeat
+heartbeat_exit	0
+heartbeat_stderr	Heartbeat success 
+SERVICE_END	com.apple.mobile.insecure_notification_proxy.remote
+SERVICE_BEGIN	com.apple.mobile.insecure_notification_proxy.shim.remote
+UsesRemoteXPC	false
+METHOD	echo
+echo_exit	65
+echo_stderr	remotectl: Unable to find device with name 'ncm-1' and service 'com.apple.internal.xpc.remote.echo'  
+echo_stdout_bytes	0
+METHOD	netcat_connect_only
+netcat_exit	69
+netcat_stderr	remotectl: Unable to connect to ncm-1/com.apple.mobile.insecure_notification_proxy.shim.remote 
+METHOD	heartbeat
+heartbeat_exit	0
+heartbeat_stderr	Heartbeat success 
+SERVICE_END	com.apple.mobile.insecure_notification_proxy.shim.remote
+PROBE_END	rc=0

@@ -1,0 +1,4 @@
+Showing current state of the developer disk image content on device, without updating or mounting it.
+18:27:28  Acquired tunnel connection to device.
+18:27:28  Acquired usage assertion.
+Developer Disk image Services are not enabled on <DEVICE_NAME>.

@@ -1,0 +1,16 @@
+/System/Library/LaunchDaemons/com.apple.mediaremoted.plist
+/System/Library/LaunchDaemons/com.apple.RemoteDesktop.PrivilegeProxy.plist
+/System/Library/LaunchDaemons/com.apple.remotepairtool.plist
+/System/Library/LaunchDaemons/com.apple.remotemanagementd.plist
+/System/Library/LaunchDaemons/com.apple.remoted.plist
+/System/Library/LaunchDaemons/com.apple.xartstorageremoted.plist
+/System/Library/LaunchAgents/com.apple.remotecompositorclientd.plist
+/System/Library/LaunchAgents/com.apple.idsremoteurlconnectionagent.plist
+/System/Library/LaunchAgents/com.apple.RemoteManagementAgent.plist
+/System/Library/LaunchAgents/com.apple.mediaremoteagent.plist
+/System/Library/LaunchAgents/com.apple.RemoteDesktop.plist
+/System/Library/LaunchDaemons/com.apple.mediaremoted.plist
+/System/Library/LaunchDaemons/com.apple.remoted.plist
+/System/Library/LaunchDaemons/com.apple.remotemanagementd.plist
+/System/Library/LaunchDaemons/com.apple.remotepairtool.plist
+/System/Library/LaunchDaemons/com.apple.xartstorageremoted.plist

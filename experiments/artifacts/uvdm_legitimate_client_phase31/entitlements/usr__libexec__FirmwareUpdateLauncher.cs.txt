@@ -1,0 +1,21 @@
+Executable=/usr/libexec/FirmwareUpdateLauncher
+Identifier=com.apple.FirmwareUpdateLauncher
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=761 flags=0x0(none) hashes=18+2 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=b95300c1ddc285757296f5972a7849e7ea21578c
+CandidateCDHashFull sha256=b95300c1ddc285757296f5972a7849e7ea21578c1fa3adfbc1bc44903fc3d032
+Hash choices=sha256
+CMSDigest=b95300c1ddc285757296f5972a7849e7ea21578c1fa3adfbc1bc44903fc3d032
+CMSDigestType=2
+CDHash=b95300c1ddc285757296f5972a7849e7ea21578c
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 4:08:38 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=80

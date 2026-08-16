@@ -1,0 +1,20 @@
+Executable=/Applications/OneDrive.app/Contents/PlugIns/quick/libqtquicktemplates2plugin.dylib
+Identifier=libqtquicktemplates2plugin
+Format=Mach-O universal (x86_64 arm64)
+CodeDirectory v=20400 size=6014 flags=0x0(none) hashes=182+2 location=embedded
+Hash type=sha256 size=32
+CandidateCDHash sha256=5163933d91a72f427a873ea658561e8d725f8bee
+CandidateCDHashFull sha256=5163933d91a72f427a873ea658561e8d725f8bee25de0417d320e3c2835cc224
+Hash choices=sha256
+CMSDigest=5163933d91a72f427a873ea658561e8d725f8bee25de0417d320e3c2835cc224
+CMSDigestType=2
+CDHash=5163933d91a72f427a873ea658561e8d725f8bee
+Signature size=9013
+Authority=Developer ID Application: Microsoft Corporation (UBF8T346G9)
+Authority=Developer ID Certification Authority
+Authority=Apple Root CA
+Timestamp=14 Dec 2024 at 6:09:50 AM
+Info.plist=not bound
+TeamIdentifier=UBF8T346G9
+Sealed Resources=none
+Internal requirements count=1 size=188

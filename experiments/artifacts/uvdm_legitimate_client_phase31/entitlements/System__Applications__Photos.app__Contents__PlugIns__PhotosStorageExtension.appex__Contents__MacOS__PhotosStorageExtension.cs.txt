@@ -1,0 +1,21 @@
+Executable=/System/Applications/Photos.app/Contents/PlugIns/PhotosStorageExtension.appex/Contents/MacOS/PhotosStorageExtension
+Identifier=com.apple.Photos.StorageManagementExtension
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=932 flags=0x0(none) hashes=18+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=01b6cfde08c6aa50f0844edbec97a28b924e1385
+CandidateCDHashFull sha256=01b6cfde08c6aa50f0844edbec97a28b924e138537c28eea893d2daf51b4bbf0
+Hash choices=sha256
+CMSDigest=01b6cfde08c6aa50f0844edbec97a28b924e138537c28eea893d2daf51b4bbf0
+CMSDigestType=2
+CDHash=01b6cfde08c6aa50f0844edbec97a28b924e1385
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=11 Nov 2025 at 9:31:00 AM
+Info.plist entries=25
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=92

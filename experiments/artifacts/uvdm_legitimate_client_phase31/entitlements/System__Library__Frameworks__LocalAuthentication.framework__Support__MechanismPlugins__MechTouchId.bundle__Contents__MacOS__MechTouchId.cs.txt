@@ -1,0 +1,21 @@
+Executable=/System/Library/Frameworks/LocalAuthentication.framework/Support/MechanismPlugins/MechTouchId.bundle/Contents/MacOS/MechTouchId
+Identifier=com.apple.LocalAuthentication.MechTouchId
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=802 flags=0x0(none) hashes=18+3 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=44a6ce71a5d46dd7a6ebcad6cf9ab431fb054b7c
+CandidateCDHashFull sha256=44a6ce71a5d46dd7a6ebcad6cf9ab431fb054b7cc43f3b692e99e1cddd2d5980
+Hash choices=sha256
+CMSDigest=44a6ce71a5d46dd7a6ebcad6cf9ab431fb054b7cc43f3b692e99e1cddd2d5980
+CMSDigestType=2
+CDHash=44a6ce71a5d46dd7a6ebcad6cf9ab431fb054b7c
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:36:51 AM
+Info.plist entries=21
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=92

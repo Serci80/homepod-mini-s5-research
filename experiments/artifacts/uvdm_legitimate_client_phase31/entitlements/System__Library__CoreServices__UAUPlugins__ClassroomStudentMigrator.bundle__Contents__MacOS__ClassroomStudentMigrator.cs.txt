@@ -1,0 +1,21 @@
+Executable=/System/Library/CoreServices/UAUPlugins/ClassroomStudentMigrator.bundle/Contents/MacOS/ClassroomStudentMigrator
+Identifier=com.apple.studentd.migrator
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=628 flags=0x0(none) hashes=13+3 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=8344e2aef289c41aaac9a63b2967ce6cd9e751c4
+CandidateCDHashFull sha256=8344e2aef289c41aaac9a63b2967ce6cd9e751c425d55a7f4661ee9f22c17fd0
+Hash choices=sha256
+CMSDigest=8344e2aef289c41aaac9a63b2967ce6cd9e751c425d55a7f4661ee9f22c17fd0
+CMSDigestType=2
+CDHash=8344e2aef289c41aaac9a63b2967ce6cd9e751c4
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 8:09:18 AM
+Info.plist entries=21
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=76

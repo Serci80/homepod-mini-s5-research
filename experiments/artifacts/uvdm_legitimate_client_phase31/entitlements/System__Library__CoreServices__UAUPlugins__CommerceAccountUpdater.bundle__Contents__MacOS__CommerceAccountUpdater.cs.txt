@@ -1,0 +1,21 @@
+Executable=/System/Library/CoreServices/UAUPlugins/CommerceAccountUpdater.bundle/Contents/MacOS/CommerceAccountUpdater
+Identifier=com.apple.CommerceAccountUpdater
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=633 flags=0x0(none) hashes=13+3 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=c1c14f6a0c4f254828de53a88c1c2f79c31fb3c1
+CandidateCDHashFull sha256=c1c14f6a0c4f254828de53a88c1c2f79c31fb3c13c06c973808170bdfa47a647
+Hash choices=sha256
+CMSDigest=c1c14f6a0c4f254828de53a88c1c2f79c31fb3c13c06c973808170bdfa47a647
+CMSDigestType=2
+CDHash=c1c14f6a0c4f254828de53a88c1c2f79c31fb3c1
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 8:03:41 AM
+Info.plist entries=20
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=80

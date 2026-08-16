@@ -1,0 +1,21 @@
+
+AirPlaySupport Imported By:
+===========================
+
+In DSC (Dylibs)
+---------------
+/System/Library/PrivateFrameworks/AirPlaySender.framework/AirPlaySender
+/System/Library/PrivateFrameworks/AirPlayReceiver.framework/AirPlayReceiver
+/System/Library/PrivateFrameworks/APTransport.framework/APTransport
+/System/Library/PrivateFrameworks/AirPlayReceiverKit.framework/AirPlayReceiverKit
+/System/Library/PrivateFrameworks/AirPlaySenderKit.framework/AirPlaySenderKit
+/System/Library/PrivateFrameworks/MediaControlReceiver.framework/MediaControlReceiver
+/System/Library/PrivateFrameworks/MediaControlSender.framework/MediaControlSender
+/System/Library/PrivateFrameworks/TouchRemote.framework/TouchRemote
+
+In FileSystem DMG (Apps)
+------------------------
+/System/Library/PrivateFrameworks/AirPlaySenderKit.framework/XPCServices/AirPlaySenderService.xpc/AirPlaySenderService
+/cdhash/7fb3711594ce6b3760f83348f94aefc351425f46 (/usr/libexec/airplayd)
+/cdhash/e3f3d2377a59196b5a1525caac9a9fdf2058a91c (/System/Library/PrivateFrameworks/AirPlaySenderKit.framework/XPCServices/AirPlaySenderService.xpc/AirPlaySenderService)
+/usr/libexec/airplayd

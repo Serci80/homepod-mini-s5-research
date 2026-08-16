@@ -1,0 +1,21 @@
+Executable=/Applications/ChatGPT.app/Contents/PlugIns/CodexDockTilePlugin.plugin/Contents/MacOS/CodexDockTilePlugin
+Identifier=com.openai.codex.dock-tile-plugin
+Format=bundle with Mach-O thin (arm64)
+CodeDirectory v=20500 size=781 flags=0x10000(runtime) hashes=15+5 location=embedded
+Hash type=sha256 size=32
+CandidateCDHash sha256=6195ed5adc714fd6b5bd3991a0c5354a357ea42e
+CandidateCDHashFull sha256=6195ed5adc714fd6b5bd3991a0c5354a357ea42ef680922bf8803e53d5aa07d3
+Hash choices=sha256
+CMSDigest=6195ed5adc714fd6b5bd3991a0c5354a357ea42ef680922bf8803e53d5aa07d3
+CMSDigestType=2
+CDHash=6195ed5adc714fd6b5bd3991a0c5354a357ea42e
+Signature size=9046
+Authority=Developer ID Application: OpenAI OpCo, LLC (2DC432GLL2)
+Authority=Developer ID Certification Authority
+Authority=Apple Root CA
+Timestamp=30 Jul 2026 at 6:45:20 PM
+Info.plist entries=12
+TeamIdentifier=2DC432GLL2
+Runtime Version=26.5.0
+Sealed Resources version=2 rules=13 files=0
+Internal requirements count=1 size=196

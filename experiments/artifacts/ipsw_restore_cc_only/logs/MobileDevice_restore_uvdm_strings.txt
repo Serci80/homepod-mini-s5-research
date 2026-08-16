@@ -1,0 +1,415 @@
+%@%cdfu%c%@.%@.%@.dfu
+%@/dfu/%@.%@.%@.dfu
+%@/dfu/FIRMWARE.%@.%@.dfu
+%@/dfu/<EMAIL>
+%@/dfu/WTF.%@.%@.dfu
+%@/dfu/<EMAIL>
+%@/dfu/WTF.s5l8900xall.RELEASE.dfu
+%@: DFU failed (result = %d)
+%@: DFU succeeded
+%@: Port DFU failed (result = %d)
+%@: Port DFU succeeded
+%@: Recovery mode failed (result = %d)
+%@: Recovery mode succeeded
+%s WARNING: port DFU Image4-awareness should never be queried (doesn't exist)
+%s WARNING: port DFU boardID should never be queried (doesn't exist)
+%s WARNING: the Port DFU ChipID should never be queried (doesn't exist)
+%s completeDFUResult %d
+%s created tadfu transport client with tadfu_transport_client_create_with_device_discovery_callbacks. globalDeviceDiscoveryClient %s
+%s dfuDevice %s with interfaceID %llu.
+%s: Failed to set signing server for Port DFU restore
+%s: PortDFURestoreInfoOfferFirmware returned a NULL request. Please check your UARP binary
+%s: failed to determine location of Port DFU file
+%s: failed to load contents of Port DFU file: %@
+%s: overriding Port DFU firmware for USBPortController1,USBFirmware with Ace3Firmware=%@
+%s: usbmux_%u @ 0x%08x has type %d, not %s
+%s:%d %s invalid USBMuxListenerRef %p
+%s:%d Server returned non-dictionary type - probably old usbmuxd
+%s:%d USBMuxIntNewSocket failed.
+%s:%d USBMuxRecvWithTimeout failed
+%s:%d USBMuxSendWithTimeout failed sending body of %d bytes: %d
+%s:%d USBMuxSendWithTimeout failed sending header of %d bytes: %d
+%s:%d confirm that MobileDevice/usbmuxd is installed and running
+%s:%d libusbmux running translated
+%s:%d usbmuxd returned error: %d - %s.
+%sDFU mode device disconnected with ECID: 0x%lX
+/var/run/usbmuxd
+12ACFUFTABFile
+12ACFUFirmware
+15AMDeviceProxyCFIP17__AMDFUModeDeviceE
+15AMDeviceProxyCFIP21__AMPortDFUModeDeviceE
+15AMDeviceProxyCFIP21__AMRestoreModeDeviceE
+16AMDFUDeviceProxy
+20AMPortDFUDeviceProxy
+22AMRestoreOSDeviceProxy
+27AMRestoreMuxedDeviceChannel
+27AMRestoreMuxedDeviceMessage
+29AMRestoreMuxedInternalChannel
+29AMRestoreMuxedInternalMessage
+33AMRestoreMuxedDeviceRamrodChannel
+33AMRestoreMuxedDeviceRamrodMessage
+<AMDFUModeDevice %p>
+<AMPortDFUModeDevice %p>
+<AMRestoreModeDevice %p>
+<DFU Device %p>
+<Port DFU device %p>
+<Recovery Mode Device %p>
+@24@0:8^{_AMDeviceNotificationContext={__CFRuntimeBase=QAQ}i^{__CFArray}^{USBMuxListener}^{__CFRunLoopSource}{_opaque_pthread_mutex_t=q[56c]}^vBBBBBBB^?^v}16
+@32@0:8^{_AMDeviceNotificationContext={__CFRuntimeBase=QAQ}i^{__CFArray}^{USBMuxListener}^{__CFRunLoopSource}{_opaque_pthread_mutex_t=q[56c]}^vBBBBBBB^?^v}16^i24
+AMDFUModeDevice
+AMDFUModeDeviceCopyAuthInstallPreflightOptions
+AMDFUModeDeviceRequestAbbreviatedSendSync
+AMPortDFUModeDevice
+AMPortDFUModeDeviceCopyAPNonce
+AMPortDFUModeDeviceCopyAuthInstallPreflightOptions
+AMPortDFUModeDeviceGetBoardID
+AMPortDFUModeDeviceGetChipID
+AMPortDFUModeDeviceGetImage4Aware
+AMRestorableAPIChangesClient
+AMRestorableBuildRef
+AMRestorableClient
+AMRestorableDevice
+AMRestorableDeviceCopyPSDProbe
+AMRestorableDeviceCopyProperties
+AMRestorableDeviceReboot
+AMRestorableDeviceRebootToRecovery
+AMRestorableDeviceRef
+AMRestore.c
+AMRestoreDeviceIsBootstrapOnly
+AMRestoreErrorDomain
+AMRestoreMDPrivilegedUSBSupportProtocol
+AMRestoreModeDevice
+AMRestoreModeDeviceCreate
+AMRestoreModeDeviceReboot
+AMRestoreMuxed.cpp
+AMRestorePerformRestoreModeRestoreWithError failed with error: %ld
+AMRestoreUpdaterPersonalize
+AMRestoreUpdaterSetInfo failed for %@: return=%d, error=%@
+AP DFU device matching port DFU device at locationID 0x%X%s found
+Ace is in ADFU mode, trying to read mode again after 1000ms
+Ace3UARPExternalDFUApplePropertyUpdate.
+Ace3UARPExternalDFUApplyComplete.
+Ace3UARPExternalDFUFirmwareTssRequest.
+Ace3UARPExternalDFUPersonalizedFirmware.
+Ace3UARPExternalDFUPropertiesComplete.
+Ace3UARPExternalDFUStagingComplete.
+Ace3UARPExternalDFUUARPPropertyUpdate.
+An error occurred performing DFU
+ApInRomDFU
+Apple Mobile Device (DFU Mode)
+Apple Mobile Device (Recovery Mode)
+BasebandFusingProfile
+BasebandFusingProgram
+Can't add DFU devices with NULL dictionary
+Can't copy API availability with NULL restorable device
+Can't copy env variable since device is not in recovery mode
+Can't copy properties with NULL restorableDevice
+Can't generate fake tracking identifier for device that's not of type recovery or DFU
+Can't generate fake tracking identifier for device that's not of type recovery, DFU, or Port DFU
+Can't get AMDeviceRef since device is not in state kAMRestorableDeviceStateBootedOS
+Can't get AMDeviceRef with NULL restorable
+Can't get DFU file for NULL options
+Can't get MDRemoteServiceDeviceRef with NULL restorable
+Can't get restorable with NULL AMDeviceRef
+Can't get restorable with NULL args
+Can't locate restorable device since AMDevice has no mux ID
+Can't lookup restorable with NULL AMDeviceRef
+Can't reboot to recovery with NULL restorableDevice
+Can't reboot with NULL restorableDevice
+Can't restore DFU device with NULL prepared boot options
+Can't restore NULL AMRestorableDeviceRef
+Can't restore Port DFU device with NULL prepared boot options
+Can't restore device in this state - please reboot into Recovery or DFU
+Can't return DFU device since device is not in DFU mode
+Can't return DFU mode device for NULL restorable
+Can't return DFU mode device from NULL restorable
+Can't return ramrod mode device from NULL restorable
+Can't return recovery mode device for device in different state
+Can't return recovery mode device from NULL restorable
+Can't return restore mode device from NULL restorable
+Can't return underlying device with NULL restorable
+Can't send blind command since device is not in recovery mode
+Can't send command since device is not in recovery mode
+Can't send dump_console command since device is not in recovery mode
+Can't send file since device is not in recovery mode
+Can't send notification with NULL restorable device
+Can't start a restore from restoreOS.
+Can't unregister for device notifications with NULL restorable device
+Can't unzip NULL IPSW URL
+Cannot restore older epoch without using DFU
+Client tried to subscribe for device notifications, but disabled both RemoteXPC and usbmuxd.
+Could not enter recovery mode for device %u: %s
+DFU device attached - checking for possible port DFU matches
+DFU device expected but Port DFU device detected. Continuing
+DFU download
+DFU mode device
+DFU mode device connected with ECID: 0x%llX
+DFU type failed to transform
+DFU type not found in BuildManifest.plist
+DFUFile
+DFUFileType
+Declined to authorize this DFU file on this device for this user.
+Device attached in non-DFU/non-port DFU state; should be new device
+Didn't match DFU device after traversing (locationID: 0x%lX)
+DisableRestoreModeUSBMux
+Due to leaking abstraction, AMGenericDeviceGetEffectiveProductionMode does not work for AMRestoreModeDeviceGetTypeID.
+Due to leaking abstraction, AMGenericDeviceIsBootstrapOnly does not work for AMRestoreModeDeviceGetTypeID.
+EnterRecovery
+Entering AMRestorePerformTADRestore
+Entering recovery mode
+EscapedFullServiceName
+ExternalDFUFirmware
+Failed in AMRestoreInsertRootsToDmgAndCreatePath to create modified BaseSystem file, this might be due to basesystem dmg type that isn't supported in MacOS version before JazzG, consider updating your OS to get basesystem roots support..
+Failed to allocate AMRestorableDeviceRef
+Failed to allocate AMRestorablePersonalizedRef
+Failed to allocate _AMRestorableStateMachine
+Failed to allocate new AMRestorableBuild instance
+Failed to copy AMDevice from AMRestorableDevice
+Failed to copy auth install options in DFU mode.
+Failed to copy auth install options in Port DFU mode.
+Failed to copy preflight options during recovery mode restore.
+Failed to create CFURLRef for unzipped IPSW
+Failed to create DFU proxy
+Failed to create ExternalDFURestoreInfo object, can't determine AP Board and Chip ID
+Failed to create USB device with service %d - retrying with MDPrivilegedUSBSupport. Expected for Port DFU devices on MacOS < 13.
+Failed to create array for restorable listeners!
+Failed to create dictionary for Port DFU ECID
+Failed to create dictionary for Port DFU devices
+Failed to create event about restorable device
+Failed to create new mux restorable device 
+Failed to create new restorable device
+Failed to create temp directory for unzipped IPSW
+Failed to find restorable device with matching ECID '0x%llx'.
+Failed to get file system path to IPSW
+Failed to get firmware info from device for DFU file selection
+Failed to get restorable device for booted OS device
+Failed to initialize MobileRestore, can't create AMRestorableBuildRef now
+Failed to initialize class _AMRestorableStateMachine
+Failed to initilize restorable global data!
+Failed to locate DFU file for type %@
+Failed to register AMRestorableDevice with CF Runtime
+Failed to register _AMRestorableAPIChangesClient with CF Runtime
+Failed to register _AMRestorableClient with CF Runtime
+Failed to register _AMRestorableEventData with CF Runtime
+Failed to register _AMRestorablePersonalized with CF Runtime
+Failed to register _AMRestorableStateMachine with CF runtime
+Failed to register class AMRestorableBuildRef with CFRuntime
+Failed to register with usbmux: %s (%d)
+Failed to remove restorable device after it disappeared
+Failed to restore device in DFU mode.
+Failed to restore device in Port DFU mode.
+Failed to restore device in recovery mode, libusbrestore error:%d
+Failed to retrieve AP Board and Chip ID from ExternalDFURestoreInfo
+Firmware/dfu
+Forcing retimer at RID%u into DFU due to failure to get exclusive access, status=0x%X
+Found IPSW restore bundle path, attempting to unpack it
+Found no immediate match by locationID. Looking for PortDFU device in the children of the hub.
+HPM in ADFU in OTA Stage 1
+HPM in ADFU in OTA stage2
+HPM in ADFU, yet boot-nonce found to be all 0s, blocking SFWi attempt
+IPSW
+IPSWExtractPath
+IPSWLazyUnzip
+Ignoring RSD disconnect event for non-RSD restorable device
+Ignoring USBMux device at 0x%08x: supports RemoteServiceDiscovery.
+Ignoring USBMux device at 0x%08x: supports newer protocols.
+Ignoring USBMux device at 0x%08x: unsupported device type (%d).
+Info.VariantContents.DFU
+InitialStateIsDFU
+Invalid restore option value kAMRestorableRestoreOptionOverrideFinishStage, can't be unknown state
+Loaded APBoardID %@ and APChipID %@ from RestoreInfoExternalDFU
+MOBILEDEVICE_USBMUX_DISABLED
+Matching ***sibling*** Port DFU device found for DFU device @%X
+Matching Port DFU device found for DFU device @%llX
+NSt3__110__function6__funcIZL14_sendLargeFileP27AMRestoreMuxedDeviceMessageiPK10__CFStringE3$_0NS_9allocatorIS7_EEFvvEEE
+NSt3__110__function6__funcIZL22_handleDiagDataRequestP27AMRestoreMuxedDeviceMessageE3$_0NS_9allocatorIS4_EEFvP15__AMAuthInstallEEE
+NSt3__110__function6__funcIZL24_handleDeviceTreeRequestP27AMRestoreMuxedDeviceMessageE3$_0NS_9allocatorIS4_EEFvP15__AMAuthInstallEEE
+NSt3__110__function6__funcIZL24_loadAndSendNORImageDataP27AMRestoreMuxedDeviceMessagePK10__CFStringPK9__CFArrayE3$_0NS_9allocatorISA_EEFvP15__AMAuthInstallEEE
+NSt3__110__function6__funcIZL25_handleAttestationMessageP27AMRestoreMuxedDeviceMessageE3$_0NS_9allocatorIS4_EEFvP15__AMAuthInstallEEE
+NSt3__110__function6__funcIZL25_handleAttestationMessageP27AMRestoreMuxedDeviceMessageE3$_1NS_9allocatorIS4_EEFvP15__AMAuthInstallEEE
+NSt3__110__function6__funcIZL25_handleKernelCacheRequestP27AMRestoreMuxedDeviceMessageE3$_0NS_9allocatorIS4_EEFvP15__AMAuthInstallEEE
+NSt3__110__function6__funcIZL28_handleRecoveryOSFileRequestP27AMRestoreMuxedDeviceMessagePK14__CFDictionaryPP9__CFErrorE3$_0NS_9allocatorISA_EEFvP15__AMAuthInstallEEE
+NSt3__110__function6__funcIZL29_handleFirmwareUpdaterRequestP27AMRestoreMuxedDeviceMessagePK14__CFDictionaryPPK10__CFStringE3$_0NS_9allocatorISB_EEFvvEEE
+NSt3__110__function6__funcIZL29_handleRecoveryOSImageRequestP27AMRestoreMuxedDeviceMessagePP9__CFErrorE3$_0NS_9allocatorIS7_EEFvP15__AMAuthInstallEEE
+NSt3__110__function6__funcIZL31_handleFirmwareUpdaterPreflightP27AMRestoreMuxedDeviceMessagePK14__CFDictionaryPPK10__CFStringE3$_0NS_9allocatorISB_EEFvP15__AMAuthInstallEEE
+NSt3__110__function6__funcIZL33_handleSystemImageRootHashRequestP27AMRestoreMuxedDeviceMessageE3$_0NS_9allocatorIS4_EEFvP15__AMAuthInstallEEE
+NSt3__110__function6__funcIZL35_handleBootabilityBundleDataRequestP27AMRestoreMuxedDeviceMessagePP9__CFErrorE3$_0NS_9allocatorIS7_EEFvP15__AMAuthInstallEEE
+NSt3__110__function6__funcIZL35_handleRecoveryOSLocalPolicyRequestP27AMRestoreMuxedDeviceMessagePK14__CFDictionaryPP9__CFErrorE3$_0NS_9allocatorISA_EEFvP15__AMAuthInstallEEE
+NSt3__110__function6__funcIZL35_handleRecoveryOSVersionDataRequestP27AMRestoreMuxedDeviceMessagePK14__CFDictionaryPP9__CFErrorE3$_0NS_9allocatorISA_EEFvP15__AMAuthInstallEEE
+NSt3__110__function6__funcIZL35_handleRecoveryOSiBootFWFileRequestP27AMRestoreMuxedDeviceMessagePK14__CFDictionaryPP9__CFErrorE3$_0NS_9allocatorISA_EEFvP15__AMAuthInstallEEE
+NSt3__110__function6__funcIZL42_handleSystemImageCanonicalMetadataRequestP27AMRestoreMuxedDeviceMessageE3$_0NS_9allocatorIS4_EEFvP15__AMAuthInstallEEE
+NULL device found in restorable dictionary, this is bad
+NULL registered clients dict found in restorable device, this is bad
+No device found despite matching a previous Port DFU locationID. File a radar!
+No readable value found in kAMRestoreOptionsRestoreNVRAMVariables
+No restorable exists for mux ID: %d
+Not requesting attestation for restore not started from DFU
+NotificationOptionEnableUSBMux
+OnlyPersonalizeDFUFile
+Performing ramdisk, ADFU detected
+Port DFU
+Port DFU WARNING: authinstall has already been configured for this device
+Port DFU device attached - checking for possible DFU matches
+Port DFU device didn't match previously seen DFU device (locationID: 0x%lX)
+Port DFU device matching AP DFU device near locationID 0x%X%s found
+Port DFU mode device connected at locationID: 0x%llX
+PortDFU mode device
+Probably forced into DFU mode externally
+Querying attached usbmuxd devices.
+Recovery mode device connected with ECID: 0x%lX
+Recovery mode device disconnected with ECID: 0x%lX
+RemoteXPC unsupported on host and usbmuxd is disabled. Can't subscribe for device notifications.
+Restore certificate authenticated DFU attestation
+Restore certificate does not attest to DFU restore
+RestoreOS
+RestoreOS device removed before restored completed
+Setting kAMRestoreOptionsiBootEANNuke.
+Starting DFU Download for device in location 0x%x
+Starting Device Discovery for DFU devices with VID 0x%x PID 0x%x
+Subscribed for device notifications from usbmuxd.
+TADFUDevice
+T^{_AMDeviceNotificationContext={__CFRuntimeBase=QAQ}i^{__CFArray}^{USBMuxListener}^{__CFRunLoopSource}{_opaque_pthread_mutex_t=q[56c]}^vBBBBBBB^?^v},N,V_note
+T^{_AMDeviceNotificationContext={__CFRuntimeBase=QAQ}i^{__CFArray}^{USBMuxListener}^{__CFRunLoopSource}{_opaque_pthread_mutex_t=q[56c]}^vBBBBBBB^?^v},V_note
+USBMuxConnectByPort
+USBMuxConnectByPort failed to connect to the device %@ on port %u: %s
+USBMuxDisabled
+USBMuxExamineEnvironment
+USBMuxHandleAttachDictionary
+USBMuxHandleDetachDictionary
+USBMuxHandleDictionary
+USBMuxHandlePairedDictionary
+USBMuxIntCFSocketCallback
+USBMuxIntDisableListener
+USBMuxIntNewSocket
+USBMuxListenerClose
+USBMuxListenerCreate: %s
+USBMuxListenerCreateFiltered
+USBMuxListenerGetRunLoopSource
+USBMuxListenerSetDispatchQueue
+USBMuxReceiveDictionaryWithTimeout
+USBMuxSavePairingRecord failed for device %d, %@: %s.
+USBMuxSavePairingRecordWithDeviceID
+USBMuxSendDictionaryWithTimeout
+USBMuxWaitForTimeoutOrEvent
+Unknown arg type in kAMRestoreOptionsRestoreNVRAMVariables %lu
+Unzipping IPSW
+WARNING: HPM in ADFU in Unknown Mode and force_dfu not set
+You can't register for device notifications with NULL restorable device
+ZL14_sendLargeFileP27AMRestoreMuxedDeviceMessageiPK10__CFStringE3$_0
+ZL22_handleDiagDataRequestP27AMRestoreMuxedDeviceMessageE3$_0
+ZL24_handleDeviceTreeRequestP27AMRestoreMuxedDeviceMessageE3$_0
+ZL24_loadAndSendNORImageDataP27AMRestoreMuxedDeviceMessagePK10__CFStringPK9__CFArrayE3$_0
+ZL25_handleAttestationMessageP27AMRestoreMuxedDeviceMessageE3$_0
+ZL25_handleAttestationMessageP27AMRestoreMuxedDeviceMessageE3$_1
+ZL25_handleKernelCacheRequestP27AMRestoreMuxedDeviceMessageE3$_0
+ZL28_handleRecoveryOSFileRequestP27AMRestoreMuxedDeviceMessagePK14__CFDictionaryPP9__CFErrorE3$_0
+ZL29_handleFirmwareUpdaterRequestP27AMRestoreMuxedDeviceMessagePK14__CFDictionaryPPK10__CFStringE3$_0
+ZL29_handleRecoveryOSImageRequestP27AMRestoreMuxedDeviceMessagePP9__CFErrorE3$_0
+ZL31_handleFirmwareUpdaterPreflightP27AMRestoreMuxedDeviceMessagePK14__CFDictionaryPPK10__CFStringE3$_0
+ZL33_handleSystemImageRootHashRequestP27AMRestoreMuxedDeviceMessageE3$_0
+ZL35_handleBootabilityBundleDataRequestP27AMRestoreMuxedDeviceMessagePP9__CFErrorE3$_0
+ZL35_handleRecoveryOSLocalPolicyRequestP27AMRestoreMuxedDeviceMessagePK14__CFDictionaryPP9__CFErrorE3$_0
+ZL35_handleRecoveryOSVersionDataRequestP27AMRestoreMuxedDeviceMessagePK14__CFDictionaryPP9__CFErrorE3$_0
+ZL35_handleRecoveryOSiBootFWFileRequestP27AMRestoreMuxedDeviceMessagePK14__CFDictionaryPP9__CFErrorE3$_0
+ZL42_handleSystemImageCanonicalMetadataRequestP27AMRestoreMuxedDeviceMessageE3$_0
+[usbmux_%u]:%d
+^{_AMDeviceNotificationContext={__CFRuntimeBase=QAQ}i^{__CFArray}^{USBMuxListener}^{__CFRunLoopSource}{_opaque_pthread_mutex_t=q[56c]}^vBBBBBBB^?^v}
+^{_AMDeviceNotificationContext={__CFRuntimeBase=QAQ}i^{__CFArray}^{USBMuxListener}^{__CFRunLoopSource}{_opaque_pthread_mutex_t=q[56c]}^vBBBBBBB^?^v}16@0:8
+_AMDFUDeviceConnected
+_AMDFUDeviceDisconnected
+_AMDFUModeDeviceConfigureAuthInstall
+_AMDFUModeDeviceFinalize
+_AMPortDFUModeDeviceFinalize
+_AMRRestoreInitializeTADNotifications is deprecated, just call AMRestoreRegisterForDeviceNotifications.
+_AMRUSBInterfaceGetDFUInformation_block_invoke
+_AMRestorableEnablePersonalization
+_AMRestorableEventData
+_AMRestorablePersonalized
+_AMRestorableStateMachineRef
+_AMRestoreConvertDmgToUDZO
+_AMRestoreCopyDeviceInfo
+_AMRestoreCopyDeviceMapPlistEntryForHardware
+_AMRestoreCopyiBootFirmwareURLs failed %d
+_AMRestoreCopyiBootFirmwareURLs returned %d
+_AMRestoreCopyiBootStage1FirmwareURLs failed %d
+_AMRestoreCopyiBootStage1FirmwareURLs returned %d
+_AMRestoreCreateCFDataWithContentsOfFile
+_AMRestoreCreateCFPropertyListWithContentsOfFile
+_AMRestoreDestroyDeviceInfo
+_AMRestoreDetachImage
+_AMRestoreGetFileSize
+_AMRestoreGetFileSize : Looks like the file we were expecting was deleted out from under us.
+_AMRestoreGetFileSize : The file is actually a symlink but appears to be corrupted. readlink(2) returned %zd.
+_AMRestoreGetFileSize : lstat(2) says the file exists, even though open(2) failed to find it. Mabye a race condition?
+_AMRestoreGetFileSize: The file actually exists but is a symlink to %s, which is not there.
+_AMRestoreModeDeviceConfigureAuthInstall
+_AMRestoreModeDeviceResolveSystemRestoreImage: failed to resolve system restore Image
+_AMRestoreModeDeviceResolveSystemRestoreImage: failed to resolve trust cache
+_AMRestoreMountBaseSystemImage
+_AMRestoreMountOSImage
+_AMRestorePushBootLogo failed with %d
+_AMRestoreUpdaterSetInfoWithOverride
+_RPSocksProxyConnectToUSBMux
+_USBMuxCustomRunLoopSourceScheduleCallback
+__thr_AMDFUDeviceDisconnected
+_copyPathToDFUFile failed
+_copyPersonalizedFileForDFUDevice
+_resolveBundlePathOptions(true) for recovery mode failed
+check_in_adfu failed, rid=0x%X
+com.apple.libDFU.deviceDiscoveryQueue
+com.apple.libDFU.libraryOperationQueue
+com.apple.uarp.restore.usbc.external.dfu
+com.apple.usbmux
+com.apple.usbmuxd
+device connected (isDFU = %d), registryID %#llx
+device disconnected (isDFU = %d), registryID %#llx
+device not responding during DFU ZLP
+dfuDevicesAreEqual
+disabling USBMux due to failure: %s (%d)
+don't know how to find DFU file for device type %d
+error code 0x%x (kIOReturnNoResources) may indicate that the host is running MacOS < 13.0, where root permission is required to communicate with Port DFU devices.
+failed to get dfuFileHandle
+fatal recovery mode radio error
+forceDFU
+getDFUInformationWithReply:
+ipsw
+kAMRestoreOptionsRestoreBundlePath is NULL
+kAMRestoreOptionsRestoreBundlePath not found in options dictionary
+kLibUSBMuxVersion
+libDFU_deviceNonceString returned %d
+mdrsDevice:%p attached to restorableDevice:%p, ECID:0x%lX
+mdrsDevice:%p detached from restorableDevice:%p, ECID:0x%lX
+pid 0x%x is already registered for DFU by the library, ignoring
+pid 0x%x is already registered, but not for DFU!
+postRestoreOSVersion
+recovery mode device
+restoreOS completed status
+sending DFU ZLP returned 0x%x
+status >= kAMRestoreErrorAuthInstallServerInternal_begin && status <= kAMRestoreErrorAuthInstallServerInternal_end
+taDFU_AppleKIS_enabled
+taDFU_Daemon_deviceAddedCallback
+taDFU_Daemon_deviceAddedGeneric
+taDFU_Daemon_deviceAddedLocationIDHandler
+taDFU_Daemon_deviceAddedVidPidHandler
+taDFU_Daemon_deviceRemovedCallback
+taDFU_Daemon_deviceRemovedGeneric
+taDFU_Daemon_deviceRemovedLocationIDHandler
+taDFU_Daemon_deviceRemovedVidPidHandler
+taDFU_KISDaemon_download
+taDFU_KISDaemon_epoch
+taDFU_KISDaemon_nonce
+taDFU_KISDaemon_release
+taDFU_deviceinterfaced_createDFUDevice
+taDFU_deviceinterfaced_startDeviceDiscoveryForVIDPID
+taDFU_deviceinterfaced_startDeviceDiscoveryGeneric
+taDFU_deviceinterfaced_startDeviceDiscoveryGeneric_block_invoke
+unable to create data from DFU file
+unable to find kAMRestoreOptionsRecoveryOSBundlePath in restore options using minimum size of %d
+unable to get DFU information from interface: %d
+unable to open DFU device: %d
+unable to open DFU file: %s
+unable to open Port DFU device: %d
+usbmuxd interface explicitly %s by client.
+usbmuxd-560.60.2
+using DFU file: %@
+v24@0:8^{_AMDeviceNotificationContext={__CFRuntimeBase=QAQ}i^{__CFArray}^{USBMuxListener}^{__CFRunLoopSource}{_opaque_pthread_mutex_t=q[56c]}^vBBBBBBB^?^v}16

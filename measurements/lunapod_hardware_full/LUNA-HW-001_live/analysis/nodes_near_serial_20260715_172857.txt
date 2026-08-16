@@ -1,0 +1,10 @@
+| |   | | +-o usb-drd1-port-hs@01100000  <class AppleUSB20XHCIARMPort, id 0x100000850, registered, matched, active, busy 0 (324 ms), retain 17>
+| |   | | |   +-o Apple USB Multiplexor@0  <class IOUSBHostInterface, id 0x100000f52, registered, matched, active, busy 0 (22 ms), retain 11>
+| |   | | |   +-o AppleUSBHostiOSDevice  <class AppleUSBHostiOSDevice, id 0x100000f4b, !registered, !matched, active, busy 0, retain 5>
+| |   | | |   +-o NCM Control@1  <class IOUSBHostInterface, id 0x100000f53, registered, matched, active, busy 0 (89 ms), retain 10>
+| |   | | |   +-o NCM Data@2  <class IOUSBHostInterface, id 0x100000f54, registered, matched, active, busy 0 (253 ms), retain 11>
+| |   | | |   |   +-o en13  <class IOEthernetInterface, id 0x100000f63, registered, matched, active, busy 0 (24 ms), retain 11>
+| |   | | |   | +-o AppleUSBNCMControl  <class AppleUSBNCMControl, id 0x100000f58, registered, matched, active, busy 0 (1 ms), retain 7>
+| |   | | |   | +-o AppleUSBNCMData  <class AppleUSBNCMData, id 0x100000f5c, registered, matched, active, busy 0 (22 ms), retain 11>
+| |   | | |   | +-o usbmuxd  <class AppleUSBHostInterfaceUserClient, id 0x100000f60, !registered, !matched, active, busy 0, retain 6>
+| |   | | | +-o HomePod@01100000  <class IOUSBHostDevice, id 0x100000f48, registered, matched, active, busy 0 (323 ms), retain 53>

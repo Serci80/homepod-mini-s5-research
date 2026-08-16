@@ -1,0 +1,21 @@
+Executable=/System/Library/PrivateFrameworks/CloudSharingUI.framework/Versions/A/PlugIns/CloudSharingUISKExtension.appex/Contents/MacOS/CloudSharingUISKExtension
+Identifier=com.apple.CloudSharingUI.invite
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=6520 flags=0x0(none) hashes=193+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=ddd252b849f60c68df9cfa2ba839648471dc0130
+CandidateCDHashFull sha256=ddd252b849f60c68df9cfa2ba839648471dc013035d945831e241936466f3cba
+Hash choices=sha256
+CMSDigest=ddd252b849f60c68df9cfa2ba839648471dc013035d945831e241936466f3cba
+CMSDigestType=2
+CDHash=ddd252b849f60c68df9cfa2ba839648471dc0130
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 8:07:32 AM
+Info.plist entries=25
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=80

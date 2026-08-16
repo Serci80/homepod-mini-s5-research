@@ -1,0 +1,21 @@
+Executable=/usr/libexec/postfix/smtp-sink
+Identifier=com.apple.smtp-sink
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=1036 flags=0x0(none) hashes=27+2 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=eec14c718a69667b1eccffc33d94629021fb7304
+CandidateCDHashFull sha256=eec14c718a69667b1eccffc33d94629021fb730451b973b504a486fd429c6a7b
+Hash choices=sha256
+CMSDigest=eec14c718a69667b1eccffc33d94629021fb730451b973b504a486fd429c6a7b
+CMSDigestType=2
+CDHash=eec14c718a69667b1eccffc33d94629021fb7304
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:10:35 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=68

@@ -1,0 +1,21 @@
+Executable=/usr/sbin/pkgutil
+Identifier=com.apple.pkgutil
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=906 flags=0x0(none) hashes=23+2 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=98ec84c8c461c60d91b1a079e0bd15ccc1332b35
+CandidateCDHashFull sha256=98ec84c8c461c60d91b1a079e0bd15ccc1332b35735dad1d5100f110e5868fa2
+Hash choices=sha256
+CMSDigest=98ec84c8c461c60d91b1a079e0bd15ccc1332b35735dad1d5100f110e5868fa2
+CMSDigestType=2
+CDHash=98ec84c8c461c60d91b1a079e0bd15ccc1332b35
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:18:36 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=68

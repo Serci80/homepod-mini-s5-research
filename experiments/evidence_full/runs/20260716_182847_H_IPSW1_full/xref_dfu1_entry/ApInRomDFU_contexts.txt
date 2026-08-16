@@ -1,0 +1,26 @@
+total ApInRomDFU keys 31
+value counts {'True': 31}
+
+=== ApInRomDFU=True samples ===
+BuildIdentities[0]/Manifest/Ap,SystemVolumeCanonicalMetadata/Info/RestoreRequestRules[2]/Conditions {}
+BuildIdentities[0]/Manifest/OS/Info/RestoreRequestRules[2]/Conditions {}
+BuildIdentities[0]/Manifest/RestoreDeviceTree/Info/RestoreRequestRules[2]/Conditions {}
+BuildIdentities[0]/Manifest/RestoreKernelCache/Info/RestoreRequestRules[2]/Conditions {}
+BuildIdentities[0]/Manifest/RestoreRamDisk/Info/RestoreRequestRules[2]/Conditions {}
+BuildIdentities[0]/Manifest/RestoreTrustCache/Info/RestoreRequestRules[2]/Conditions {}
+BuildIdentities[0]/Manifest/StaticTrustCache/Info/RestoreRequestRules[2]/Conditions {}
+BuildIdentities[0]/Manifest/SystemVolume/Info/RestoreRequestRules[2]/Conditions {}
+BuildIdentities[0]/Manifest/iBEC/Info/RestoreRequestRules[2]/Conditions {}
+BuildIdentities[0]/Manifest/iBSS/Info/RestoreRequestRules[3]/Conditions {}
+BuildIdentities[0]/Manifest/rfta/Info/RestoreRequestRules[2]/Conditions {}
+BuildIdentities[1]/Manifest/Ap,SystemVolumeCanonicalMetadata/Info/RestoreRequestRules[2]/Conditions {}
+
+=== ApInRomDFU=False samples ===
+
+BuildIdentities 3
+0 Variant Customer Erase Install (IPSW) RestoreBehavior Erase DeviceClass b520ap
+  Manifest keys sample ['RestoreRamDisk', 'iBEC', 'iBSS', 'iBoot']
+1 Variant Customer Upgrade Install (IPSW) RestoreBehavior Update DeviceClass b520ap
+  Manifest keys sample ['RestoreRamDisk', 'iBEC', 'iBSS', 'iBoot']
+2 Variant Recovery Customer Install RestoreBehavior Erase DeviceClass b520ap
+  Manifest keys sample ['RestoreRamDisk', 'iBEC', 'iBSS']

@@ -1,0 +1,53 @@
+   • Loading symbol cache file...
+0x1aa518dec:  01 1e 25 f0   adrp	x1, 0x1f48db000
+0x1aa518df0:  21 80 3d 91   add	x1, x1, #0xf60 ; _ptr.__NSCFConstantString
+0x1aa518df4:  e0 03 16 aa   mov	x0, x22
+0x1aa518df8:  66 86 15 95   bl	_CFEqual_stub
+0x1aa518dfc:  80 07 00 35   cbnz	w0, loc_1aa518eec ; ⤵ 0xf0
+0x1aa518e00:  01 1e 25 f0   adrp	x1, 0x1f48db000
+0x1aa518e04:  21 00 3e 91   add	x1, x1, #0xf80 ; _ptr.__NSCFConstantString
+0x1aa518e08:  e0 03 16 aa   mov	x0, x22
+0x1aa518e0c:  61 86 15 95   bl	_CFEqual_stub
+0x1aa518e10:  80 03 00 34   cbz	w0, loc_1aa518e80 ; ⤵ 0x70
+0x1aa518e14:  01 1e 25 f0   adrp	x1, 0x1f48db000
+0x1aa518e18:  21 80 3e 91   add	x1, x1, #0xfa0 ; _ptr.__NSCFConstantString
+0x1aa518e1c:  e0 03 15 aa   mov	x0, x21
+0x1aa518e20:  30 86 15 95   bl	_CFDictionaryGetValue_stub
+0x1aa518e24:  60 13 00 b4   cbz	x0, loc_1aa519090 ; ⤵ 0x26c
+0x1aa518e28:  f4 03 00 aa   mov	x20, x0
+0x1aa518e2c:  01 1e 25 f0   adrp	x1, 0x1f48db000
+0x1aa518e30:  21 00 3f 91   add	x1, x1, #0xfc0 ; _ptr.__NSCFConstantString
+0x1aa518e34:  e2 73 00 91   add	x2, sp, #0x1c
+0x1aa518e38:  e0 03 15 aa   mov	x0, x21
+0x1aa518e3c:  15 86 15 95   bl	_CFDictionaryGetInt64_stub
+0x1aa518e40:  f6 03 00 aa   mov	x22, x0
+0x1aa518e44:  e0 1f 40 b9   ldr	w0, [sp, #0x1c]
+0x1aa518e48:  20 13 00 35   cbnz	w0, loc_1aa5190ac ; ⤵ 0x264
+0x1aa518e4c:  01 1e 25 f0   adrp	x1, 0x1f48db000
+0x1aa518e50:  21 80 3f 91   add	x1, x1, #0xfe0 ; _ptr.__NSCFConstantString
+0x1aa518e54:  e2 73 00 91   add	x2, sp, #0x1c
+0x1aa518e58:  e0 03 15 aa   mov	x0, x21
+0x1aa518e5c:  0d 86 15 95   bl	_CFDictionaryGetInt64_stub
+0x1aa518e60:  e4 03 00 aa   mov	x4, x0
+0x1aa518e64:  e0 1f 40 b9   ldr	w0, [sp, #0x1c]
+0x1aa518e68:  a0 12 00 35   cbnz	w0, loc_1aa5190bc ; ⤵ 0x254
+0x1aa518e6c:  e0 03 13 aa   mov	x0, x19
+0x1aa518e70:  e2 03 14 aa   mov	x2, x20
+0x1aa518e74:  e3 03 16 aa   mov	x3, x22
+0x1aa518e78:  0a 7f 03 94   bl	_objc_msgSend$updateActiveSessionRegistration:regType:regOp:
+0x1aa518e7c:  1c 00 00 14   b	loc_1aa518eec ; ⤵ 0x70
+0x1aa518e80:  ; loc_1aa518e80
+0x1aa518e80:  21 1e 25 90   adrp	x1, 0x1f48dc000
+0x1aa518e84:  21 00 00 91   add	x1, x1, #0 ; _ptr.__NSCFConstantString
+0x1aa518e88:  e0 03 16 aa   mov	x0, x22
+0x1aa518e8c:  41 86 15 95   bl	_CFEqual_stub
+0x1aa518e90:  e0 03 00 34   cbz	w0, loc_1aa518f0c ; ⤵ 0x7c
+0x1aa518e94:  21 1e 25 90   adrp	x1, 0x1f48dc000
+0x1aa518e98:  21 80 00 91   add	x1, x1, #0x20 ; _ptr.__NSCFConstantString
+0x1aa518e9c:  e0 03 15 aa   mov	x0, x21
+0x1aa518ea0:  10 86 15 95   bl	_CFDictionaryGetValue_stub
+0x1aa518ea4:  40 02 00 b5   cbnz	x0, loc_1aa518eec ; ⤵ 0x48
+0x1aa518ea8:  81 05 00 d0   adrp	x1, 0x1aa5ca000
+0x1aa518eac:  21 f0 3a 91   add	x1, x1, #0xebc ; "AirPlayReceiverServerPlatformControl"
+0x1aa518eb0:  02 7b 80 52   mov	w2, #0x3d8
+

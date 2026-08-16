@@ -1,0 +1,5 @@
+Lookup E66BF76214D9@<DEVICE_NAME>._raop._tcp.local.
+DATE: ---Wed 15 Jul 2026---
+22:11:14.088  ...STARTING...
+22:11:14.089  E66BF76214D9@<DEVICE_NAME>\032(2)._raop._tcp.local. can be reached at <DEVICE_NAME>-2.local.:7000 (interface 11)
+ cn=0,1,2,3 da=true et=0,3,5 ft=0x4A7FCA00,0x3C356BD0 sf=0x180404 md=0,1,2 am=AudioAccessory5,1 pk=24d15c8c6ae6a7dcb1e47054041b5fb6d9cd2fdee87ab93fb92dd2b3ba98ac13 tp=UDP vn=65537 vs=950.7.1 ov=26.5 vv=1

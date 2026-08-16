@@ -1,0 +1,22 @@
+Executable=/System/Library/Frameworks/Virtualization.framework/Versions/A/XPCServices/com.apple.Virtualization.Installation.xpc/Contents/MacOS/com.apple.Virtualization.Installation
+Identifier=com.apple.Virtualization.Installation
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20500 size=2342 flags=0x10000(runtime) hashes=62+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=5c3c6c3d078446789ca68f4d17d25ede6ecf02d0
+CandidateCDHashFull sha256=5c3c6c3d078446789ca68f4d17d25ede6ecf02d00f2644f4aea5bd037ea860d0
+Hash choices=sha256
+CMSDigest=5c3c6c3d078446789ca68f4d17d25ede6ecf02d00f2644f4aea5bd037ea860d0
+CMSDigestType=2
+CDHash=5c3c6c3d078446789ca68f4d17d25ede6ecf02d0
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:29:29 AM
+Info.plist entries=21
+TeamIdentifier=not set
+Runtime Version=26.2.0
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=88

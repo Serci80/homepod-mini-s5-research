@@ -1,0 +1,21 @@
+Executable=/usr/sbin/audit
+Identifier=com.apple.audit
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=456 flags=0x0(none) hashes=9+2 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=9e804c3807d15d7c93e4197272c2f5662c69aa5b
+CandidateCDHashFull sha256=9e804c3807d15d7c93e4197272c2f5662c69aa5b344611e170f8c9dfd0d0e051
+Hash choices=sha256
+CMSDigest=9e804c3807d15d7c93e4197272c2f5662c69aa5b344611e170f8c9dfd0d0e051
+CMSDigestType=2
+CDHash=9e804c3807d15d7c93e4197272c2f5662c69aa5b
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 4:10:05 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=64

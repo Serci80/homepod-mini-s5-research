@@ -1,0 +1,89 @@
+fffffe000b0128f0 A IOPortFamily::updateMetadata(char const*, OSObject* (OSObject*) block_pointer)
+fffffe000b012578 A IOPortFamily::updateMetadata(OSDictionary* (OSDictionary*) block_pointer)
+fffffe000af6775c A IOPortFamily::serializeProperty(char const*, OSSerialize*)
+fffffe0009040a08 A IORegistryEntry::setProperty(OSString const*, OSObject*)
+fffffe0009040aa8 A IORegistryEntry::setProperty(OSSymbol const*, OSObject*)
+fffffe0009040968 A IORegistryEntry::setProperty(char const*, OSObject*)
+fffffe0009040510 A IORegistryEntry::setProperty(char const*, void*, unsigned int)
+fffffe0009040890 A IORegistryEntry::setProperty(char const*, char const*)
+fffffe00090407b8 A IORegistryEntry::setProperty(char const*, bool)
+fffffe0009040664 A IORegistryEntry::setProperty(char const*, unsigned long long, unsigned int)
+fffffe00090403c8 A IORegistryEntry::removeProperty(OSString const*)
+fffffe0009040450 A IORegistryEntry::removeProperty(OSSymbol const*)
+fffffe0009040340 A IORegistryEntry::removeProperty(char const*)
+fffffe0009040c48 A IORegistryEntry::setPropertyTable(OSDictionary*)
+fffffe0009041490 A IORegistryEntry::runPropertyAction(int (*)(OSObject*, void*, void*, void*, void*), OSObject*, void*, void*, void*, void*)
+fffffe000a84cd18 T AppleUVDMEndpoint::setProperties(OSObject*)
+fffffe000a84d4e4 T AppleUVDMEndpoint::getProtocolType(unsigned int)
+fffffe000a84f018 T AppleUVDMAceInterface::getAppleVDOs(unsigned char, OSDictionary*)
+fffffe000a84fab4 T AppleUVDMAceInterface::isDataEPValid(bool*, unsigned char)
+fffffe000c8b3498 A IOPortTransportProtocol::gMetaClass
+fffffe000afd53e0 A IOPortTransportProtocol::updateAllProperties()
+fffffe000b03ad70 A IOPortTransportProtocol::init(OSDictionary*)
+fffffe000afd49fc A IOPortTransportProtocol::IOPortTransportProtocol(OSMetaClass const*)
+fffffe000afd4a30 A IOPortTransportProtocol::~IOPortTransportProtocol()
+fffffe000a8535b8 T AppleUVDMPDControllerInterface::getAppleVDOs(unsigned char, OSDictionary*)
+fffffe000c890118 S IOPortTransportProtocolAppleUVDM::gMetaClass
+fffffe000a8527b8 T IOPortTransportProtocolAppleUVDM::readAccess(unsigned char, unsigned char, unsigned char*, unsigned char, unsigned char*, unsigned short, unsigned char*)
+fffffe000a8529b8 T IOPortTransportProtocolAppleUVDM::readStream(unsigned char, unsigned char, unsigned char*, unsigned short, unsigned short*, unsigned char*, unsigned char*, unsigned char)
+fffffe00082288c8 S IOPortTransportProtocolAppleUVDM::superClass
+fffffe000a852178 T IOPortTransportProtocolAppleUVDM::finishStart(IOService*)
+fffffe000a85289c T IOPortTransportProtocolAppleUVDM::writeAccess(unsigned char, unsigned char, unsigned char*, unsigned char, unsigned short, unsigned char*)
+fffffe000a852a94 T IOPortTransportProtocolAppleUVDM::writeStream(unsigned char, unsigned char, unsigned char*, unsigned short, unsigned char, unsigned char*)
+fffffe000a85131c T IOPortTransportProtocolAppleUVDM::getAppleVDOs(unsigned char, OSDictionary*)
+fffffe000a852d14 T IOPortTransportProtocolAppleUVDM::poweredStart()
+fffffe000a852be0 T IOPortTransportProtocolAppleUVDM::setPowerState(unsigned long, IOService*)
+fffffe000a8524f0 T IOPortTransportProtocolAppleUVDM::setProperties(OSObject*)
+fffffe000a852150 T IOPortTransportProtocolAppleUVDM::getAppleVDOType(unsigned char)
+fffffe000a8526b8 T IOPortTransportProtocolAppleUVDM::getAvailableEPs(unsigned char*)
+fffffe000a852234 T IOPortTransportProtocolAppleUVDM::setAvailableEPs()
+fffffe000a850eec T IOPortTransportProtocolAppleUVDM::pmStopThreadCall(thread_call*)
+fffffe000a851a7c T IOPortTransportProtocolAppleUVDM::readAccessForStart(unsigned char, unsigned char, unsigned char*, unsigned char, unsigned char*, unsigned short, unsigned char*, int, int, int)
+fffffe000a850d98 T IOPortTransportProtocolAppleUVDM::setupPowerManagement()
+fffffe000a850d5c T IOPortTransportProtocolAppleUVDM::getPDControllerInterface(AppleHPMARM*)
+fffffe000a851194 T IOPortTransportProtocolAppleUVDM::free()
+fffffe000a850fb8 T IOPortTransportProtocolAppleUVDM::stop(IOService*)
+fffffe000a8508b8 T IOPortTransportProtocolAppleUVDM::probe(IOService*, int*)
+fffffe000a85099c T IOPortTransportProtocolAppleUVDM::start(IOService*)
+fffffe000a852b58 T IOPortTransportProtocolAppleUVDM::message(unsigned int, IOService*, void*)
+fffffe000a850818 T IOPortTransportProtocolAppleUVDM::protocol()
+fffffe000a8505d0 T IOPortTransportProtocolAppleUVDM::MetaClass::MetaClass()
+fffffe000a85071c T IOPortTransportProtocolAppleUVDM::MetaClass::MetaClass()
+fffffe00082288c0 S IOPortTransportProtocolAppleUVDM::metaClass
+fffffe000a851270 T IOPortTransportProtocolAppleUVDM::terminate(unsigned int)
+fffffe000a850660 T IOPortTransportProtocolAppleUVDM::IOPortTransportProtocolAppleUVDM(OSMetaClass const*)
+fffffe000a8507ac T IOPortTransportProtocolAppleUVDM::IOPortTransportProtocolAppleUVDM()
+fffffe000a850620 T IOPortTransportProtocolAppleUVDM::IOPortTransportProtocolAppleUVDM(OSMetaClass const*)
+fffffe000a8507b4 T IOPortTransportProtocolAppleUVDM::IOPortTransportProtocolAppleUVDM()
+fffffe000a8506b0 T IOPortTransportProtocolAppleUVDM::~IOPortTransportProtocolAppleUVDM()
+fffffe000a8506a8 T IOPortTransportProtocolAppleUVDM::~IOPortTransportProtocolAppleUVDM()
+fffffe000a8506a0 T IOPortTransportProtocolAppleUVDM::~IOPortTransportProtocolAppleUVDM()
+fffffe000a8506f4 T IOPortTransportProtocolAppleUVDM::operator delete(void*, unsigned long)
+fffffe000a850798 T IOPortTransportProtocolAppleUVDM::operator new(unsigned long)
+fffffe000905a858 A IOService::updateReport(IOReportChannelList*, unsigned int, void*, void*)
+fffffe000904f770 A IOService::compareProperty(OSDictionary*, OSString const*)
+fffffe000904f87c A IOService::compareProperty(OSDictionary*, char const*)
+fffffe000904f598 A IOService::compareProperties(OSDictionary*, OSCollection*)
+fffffe000904fd08 A IOService::matchPropertyTable(OSDictionary*)
+fffffe000904fd14 A IOService::matchPropertyTable(OSDictionary*, int*)
+fffffe00090401ec A IORegistryEntry::getProperty(OSString const*) const
+fffffe000903fd14 A IORegistryEntry::getProperty(OSString const*, IORegistryPlane const*, unsigned int) const
+fffffe000904027c A IORegistryEntry::getProperty(OSSymbol const*) const
+fffffe000903ff38 A IORegistryEntry::getProperty(OSSymbol const*, IORegistryPlane const*, unsigned int) const
+fffffe000904015c A IORegistryEntry::getProperty(char const*) const
+fffffe000903faf0 A IORegistryEntry::getProperty(char const*, IORegistryPlane const*, unsigned int) const
+fffffe000903f908 A IORegistryEntry::copyProperty(OSString const*) const
+fffffe0009041944 A IORegistryEntry::copyProperty(OSString const*, IORegistryPlane const*, unsigned int) const
+fffffe000903f9fc A IORegistryEntry::copyProperty(OSSymbol const*) const
+fffffe0009041720 A IORegistryEntry::copyProperty(OSSymbol const*, IORegistryPlane const*, unsigned int) const
+fffffe000903f814 A IORegistryEntry::copyProperty(char const*) const
+fffffe0009041b68 A IORegistryEntry::copyProperty(char const*, IORegistryPlane const*, unsigned int) const
+fffffe000903f6a8 A IORegistryEntry::dictionaryWithProperties() const
+fffffe000afd5720 A IOPortTransportProtocol::_createDescription() const
+fffffe000a85070c T IOPortTransportProtocolAppleUVDM::getMetaClass() const
+fffffe000a85130c T IOPortTransportProtocolAppleUVDM::getProtocolName() const
+fffffe000a850764 T IOPortTransportProtocolAppleUVDM::MetaClass::alloc() const
+fffffe000905b37c A IOService::serializeProperties(OSSerialize*) const
+fffffe0008359c78 A vtable for IOPortTransportProtocol
+fffffe00082288d0 S vtable for IOPortTransportProtocolAppleUVDM
+fffffe0008229210 S vtable for IOPortTransportProtocolAppleUVDM::MetaClass

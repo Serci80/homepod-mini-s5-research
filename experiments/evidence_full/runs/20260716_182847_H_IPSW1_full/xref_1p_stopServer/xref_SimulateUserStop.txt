@@ -1,0 +1,5 @@
+   • Loading symbol cache file...
+   • Searching for xrefs (use -V for more progess output)
+   ⨯ failed to parse objc data for image libobjc.A.dylib: failed to parse objc protocols for image libobjc.A.dylib: failed to get protocol references for image /usr/lib/libobjc.A.dylib: failed to read protocol_t at ptr: 0x2000006d000060 (converted 0x1ed000060); failed to read instance method vmaddr: failed to read methods at vmaddr 0x180089278: ObjC relative method selectors require the shared cache's selector base, which is unavailable in a standalone dylib (method list 0x180089278)
+   • XREFS                     dylib=/System/Library/PrivateFrameworks/AirPlayReceiver.framework/AirPlayReceiver sym=__HandleSimulateUserStop xrefs=1
+0x1aa523988: __HandleSystemInfoNotification + 424

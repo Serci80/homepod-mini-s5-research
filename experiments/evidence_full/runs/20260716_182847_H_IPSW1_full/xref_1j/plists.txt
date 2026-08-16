@@ -1,0 +1,326 @@
+===== /Users/<USER>/Desktop/HomePod_Recovery_Research/evidence/runs/20260716_182847_H_IPSW1_full/ipsw_tool/fs/23L471__AudioAccessory5,1/System/Library/LaunchDaemons/com.apple.airplayd.plist =====
+{
+  "EnablePressuredExit" => true
+  "EnableTransactions" => true
+  "KeepAlive" => false
+  "Label" => "com.apple.airplayd"
+  "LaunchEvents" => {
+    "com.apple.iokit.matching" => {
+      "com.apple.device-attach.b137" => {
+        "idProduct" => 4781
+        "idVendor" => 1452
+        "IOMatchLaunchStream" => true
+        "IOProviderClass" => "IOUSBHostDevice"
+      }
+      "com.apple.device-attach.b165" => {
+        "idProduct" => 4782
+        "idVendor" => 1452
+        "IOMatchLaunchStream" => true
+        "IOProviderClass" => "IOUSBHostDevice"
+      }
+    }
+  }
+  "MachServices" => {
+    "com.apple.airplay.autoconnect.services" => {
+      "#IfFeatureFlagEnabled" => "AirPlay/airplayd"
+      "#Then" => true
+    }
+    "com.apple.airplay.discoverybroker" => {
+      "#IfFeatureFlagEnabled" => "AirPlay/airplayd"
+      "#Then" => true
+    }
+    "com.apple.airplay.endpoint.xpc" => {
+      "#IfFeatureFlagEnabled" => "AirPlay/airplayd"
+      "#Then" => true
+    }
+    "com.apple.airplay.overlays.service" => {
+      "#IfFeatureFlagEnabled" => "AirPlay/airplayd"
+      "#Then" => true
+    }
+    "com.apple.airplay.receiver.services" => {
+      "#IfFeatureFlagEnabled" => "AirPlay/airplayd"
+      "#Then" => true
+    }
+    "com.apple.carkit.sessionRequestHandler" => {
+      "#IfFeatureFlagEnabled" => "AirPlay/airplayd"
+      "#Then" => true
+    }
+    "com.apple.coremedia.airplayd.audioprocessingtap.xpc" => {
+      "#IfFeatureFlagEnabled" => "AirPlay/airplayd"
+      "#Then" => true
+    }
+    "com.apple.coremedia.bufferedairplayglobalroutingregistry.xpc" => {
+      "#IfFeatureFlagEnabled" => "AirPlay/airplayd"
+      "#Then" => true
+    }
+    "com.apple.coremedia.carplayavvc.xpc" => {
+      "#IfFeatureFlagEnabled" => "AirPlay/airplayd"
+      "#Then" => true
+    }
+    "com.apple.coremedia.endpointmanager.xpc" => {
+      "#IfFeatureFlagEnabled" => "AirPlay/airplayd"
+      "#Then" => true
+    }
+    "com.apple.coremedia.endpointplaybacksession.xpc" => {
+      "#IfFeatureFlagEnabled" => "AirPlay/airplayd"
+      "#Then" => true
+    }
+    "com.apple.coremedia.endpointremotecontrolsession.xpc" => {
+      "#IfFeatureFlagEnabled" => "AirPlay/airplayd"
+      "#Then" => true
+    }
+    "com.apple.coremedia.endpointstream.xpc" => {
+      "#IfFeatureFlagEnabled" => "AirPlay/airplayd"
+      "#Then" => true
+    }
+    "com.apple.coremedia.endpointstreamaudioengine.xpc" => {
+      "#IfFeatureFlagEnabled" => "AirPlay/airplayd"
+      "#Then" => true
+    }
+    "com.apple.coremedia.nerotransportconnectionxpc" => {
+      "#IfFeatureFlagEnabled" => "AirPlay/airplayd"
+
+===== /Users/<USER>/Desktop/HomePod_Recovery_Research/evidence/runs/20260716_182847_H_IPSW1_full/ipsw_tool/fs/23L471__AudioAccessory5,1/System/Library/LaunchDaemons/com.apple.mediaremoted.plist =====
+{
+  "EnablePressuredExit" => true
+  "EnableTransactions" => true
+  "KeepAlive" => {
+    "SuccessfulExit" => false
+  }
+  "Label" => "com.apple.mediaremoted"
+  "LaunchEvents" => {
+    "com.apple.notifyd.matching" => {
+      "com.apple.AirTunes.DACP.device-prevent-playback" => {
+        "Notification" => "com.apple.AirTunes.DACP.device-prevent-playback"
+      }
+      "com.apple.AirTunes.DACP.devicevolume" => {
+        "Notification" => "com.apple.AirTunes.DACP.devicevolume"
+      }
+      "com.apple.AirTunes.DACP.devicevolumechanged" => {
+        "Notification" => "com.apple.AirTunes.DACP.devicevolumechanged"
+      }
+      "com.apple.AirTunes.DACP.mutetoggle" => {
+        "Notification" => "com.apple.AirTunes.DACP.mutetoggle"
+      }
+      "com.apple.AirTunes.DACP.nextitem" => {
+        "Notification" => "com.apple.AirTunes.DACP.nextitem"
+      }
+      "com.apple.AirTunes.DACP.pause" => {
+        "Notification" => "com.apple.AirTunes.DACP.pause"
+      }
+      "com.apple.AirTunes.DACP.play" => {
+        "Notification" => "com.apple.AirTunes.DACP.play"
+      }
+      "com.apple.AirTunes.DACP.previtem" => {
+        "Notification" => "com.apple.AirTunes.DACP.previtem"
+      }
+      "com.apple.AirTunes.DACP.repeatadv" => {
+        "Notification" => "com.apple.AirTunes.DACP.repeatadv"
+      }
+      "com.apple.AirTunes.DACP.shuffletoggle" => {
+        "Notification" => "com.apple.AirTunes.DACP.shuffletoggle"
+      }
+      "com.apple.AirTunes.DACP.volumedown" => {
+        "Notification" => "com.apple.AirTunes.DACP.volumedown"
+      }
+      "com.apple.AirTunes.DACP.volumeup" => {
+        "Notification" => "com.apple.AirTunes.DACP.volumeup"
+      }
+      "com.apple.ProximityControl.LockScreenDiscovery" => {
+        "Notification" => "com.apple.ProximityControl.LockScreenDiscovery"
+      }
+    }
+  }
+  "MachServices" => {
+    "com.apple.airplay.receiver.mediaremote.agent.services" => true
+    "com.apple.mediacontrol.xpc" => true
+    "com.apple.mediaremoted.xpc" => true
+    "com.apple.usernotifications.delegate.com.apple.MediaRemoteUIService" => true
+  }
+  "POSIXSpawnType" => "Adaptive"
+  "ProgramArguments" => [
+    0 => "/System/Library/PrivateFrameworks/MediaRemote.framework/Support/mediaremoted"
+  ]
+  "UserName" => "mobile"
+}
+
+===== /Users/<USER>/Desktop/HomePod_Recovery_Research/evidence/runs/20260716_182847_H_IPSW1_full/ipsw_tool/fs/23L471__AudioAccessory5,1/System/Library/LaunchDaemons/com.apple.tvairplayd.plist =====
+{
+  "KeepAlive" => true
+  "Label" => "com.apple.tvairplayd"
+  "LimitLoadToHardware" => {
+    "machine" => [
+      0 => "AudioAccessory1,1"
+      1 => "AudioAccessory1,2"
+      2 => "AudioAccessory1,3"
+      3 => "AudioAccessory1,4"
+      4 => "AudioAccessory1,5"
+      5 => "AudioAccessory2,1"
+      6 => "AudioAccessory2,2"
+      7 => "AudioAccessory2,3"
+      8 => "AudioAccessory2,4"
+      9 => "AudioAccessory2,5"
+      10 => "AudioAccessory3,1"
+      11 => "AudioAccessory3,2"
+      12 => "AudioAccessory3,3"
+      13 => "AudioAccessory3,4"
+      14 => "AudioAccessory3,5"
+      15 => "AudioAccessory4,1"
+      16 => "AudioAccessory4,2"
+      17 => "AudioAccessory4,3"
+      18 => "AudioAccessory4,4"
+      19 => "AudioAccessory4,5"
+      20 => "AudioAccessory5,1"
+      21 => "AudioAccessory5,2"
+      22 => "AudioAccessory5,3"
+      23 => "AudioAccessory5,4"
+      24 => "AudioAccessory5,5"
+      25 => "AudioAccessory6,1"
+      26 => "AudioAccessory6,2"
+      27 => "AudioAccessory6,3"
+      28 => "AudioAccessory6,4"
+      29 => "AudioAccessory6,5"
+      30 => "AudioAccessory99,1"
+      31 => "AudioAccessory99,2"
+      32 => "AudioAccessory99,3"
+      33 => "AudioAccessory99,4"
+      34 => "AudioAccessory99,5"
+    ]
+  }
+  "MachServices" => {
+    "com.apple.airplay.receiver.agent" => true
+    "com.apple.airplay.receiver.controller" => true
+    "com.apple.airplay.receiver.mediaremote.services" => true
+    "com.apple.airplay.receiver.xpc" => true
+  }
+  "POSIXSpawnType" => "Interactive"
+  "ProgramArguments" => [
+    0 => "/usr/libexec/tvairplayd"
+  ]
+  "RunAtLoad" => true
+  "UserName" => "mobile"
+}
+
+===== /Users/<USER>/Desktop/HomePod_Recovery_Research/evidence/runs/20260716_182847_H_IPSW1_full/ipsw_tool/fs/23L471__AudioAccessory5,1/System/Library/FeatureFlags/Domain/AirPlay.plist =====
+{
+  "airplayd" => {
+    "DevelopmentPhase" => "FeatureComplete"
+  }
+  "AirPlayPerf_BufferedDeliveryTracking" => {
+    "DevelopmentPhase" => "FeatureComplete"
+  }
+  "AirPlayPerf_BufferedTransportBatching" => {
+    "DevelopmentPhase" => "FeatureComplete"
+  }
+  "AirPlayPerf_DisableOdeonStereoClockLink" => {
+    "DevelopmentPhase" => "FeatureComplete"
+  }
+  "AirPlayPerf_EarlyKeyExchangeSessionStart" => {
+    "DevelopmentPhase" => "FeatureComplete"
+  }
+  "AirPlayPerf_LocalStereoPairClusterPersistentConnection" => {
+    "DevelopmentPhase" => "FeatureComplete"
+  }
+  "AirPlayPerf_PrioritizeSlowReceivers" => {
+    "DevelopmentPhase" => "FeatureComplete"
+  }
+  "AirPlayPerf_ReceiverReadIndexManagement" => {
+    "DevelopmentPhase" => "FeatureComplete"
+  }
+  "APAT_Buffered" => {
+    "DevelopmentPhase" => "FeatureComplete"
+  }
+  "AVConferenceBasedScreenMirroring" => {
+    "DevelopmentPhase" => "FeatureComplete"
+  }
+  "BrokeredDiscovery" => {
+    "DevelopmentPhase" => "FeatureComplete"
+  }
+  "BrokeredDiscoveryRouteSuggestionSupport" => {
+    "DevelopmentPhase" => "FeatureComplete"
+  }
+  "BufferedAPAC" => {
+    "DevelopmentPhase" => "FeatureComplete"
+  }
+  "BufferedBadgingAndCapabilities" => {
+    "DevelopmentPhase" => "FeatureComplete"
+  }
+  "BufferedCriticalTransportQoS" => {
+    "DevelopmentPhase" => "FeatureComplete"
+  }
+  "BufferedMixedSampleRates" => {
+    "Enabled" => true
+  }
+  "BufferedNW" => {
+    "DevelopmentPhase" => "FeatureComplete"
+  }
+  "BufferedPassthrough" => {
+    "Enabled" => true
+  }
+  "BufferedPassthroughDDP" => {
+    "Enabled" => true
+  }
+  "BufferedPassthroughEncrypted" => {
+    "Enabled" => true
+  }
+  "CarPlayVideoPlayback_ClimateControls" => {
+    "DevelopmentPhase" => "FeatureComplete"
+  }
+  "CarPlayVideoPlayback_DestinationBanner" => {
+    "DevelopmentPhase" => "FeatureComplete"
+  }
+  "CarPlayVideoPlayback_Notifications" => {
+    "DevelopmentPhase" => "FeatureComplete"
+  }
+  "CarPlayVideoPlayback_OnBoardingFlows" => {
+    "DevelopmentPhase" => "FeatureComplete"
+  }
+  "CarPlayVideoPlayback_TempatedTVApp" => {
+    "DevelopmentPhase" => "FeatureComplete"
+  }
+  "HDRMacOS" => {
+    "DevelopmentPhase" => "FeatureComplete"
+  }
+  "HDRMacOSForTCP" => {
+
+===== /Users/<USER>/Desktop/HomePod_Recovery_Research/evidence/runs/20260716_182847_H_IPSW1_full/ipsw_tool/fs/23L471__AudioAccessory5,1/System/Library/LifecyclePolicy/DomainAttributes/com.apple.TVAirPlay.plist =====
+{
+  "TVAirPlay" => {
+    "AttributeGroups" => [
+      0 => {
+        "Attributes" => [
+          0 => {
+            "Band" => 120
+            "Class" => "RBSJetsamPriorityGrant"
+          }
+          1 => {
+            "Category" => "Active"
+            "Class" => "RBSBaseMemoryGrant"
+            "Strength" => "RBSMemoryLimitStrengthSoft"
+          }
+          2 => {
+            "Class" => "RBSResistTerminationGrant"
+            "Resistance" => "RBSTerminationResistanceInteractive"
+          }
+          3 => {
+            "Class" => "RBSDefineRelativeStartTimeGrant"
+          }
+          4 => {
+            "Class" => "RBSInvalidateUnderConditionAttribute"
+            "Condition" => "therm"
+            "MinValue" => 860
+          }
+          5 => {
+            "Class" => "RBSRunningReasonAttribute"
+            "RunningReason" => 20806
+          }
+        ]
+      }
+    ]
+    "Restriction" => {
+      "Class" => "OriginatorEntitlement"
+      "Entitlement" => "com.apple.runningboard.TVAirPlay"
+    }
+  }
+}
+

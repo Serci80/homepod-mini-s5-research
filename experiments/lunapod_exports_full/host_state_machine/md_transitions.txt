@@ -1,0 +1,66 @@
+Timeout waiting for device to restore
+Error %d waiting for archive conversion process
+Error %d waiting for %s
+Device timed out waiting for unlock
+Device error while waiting for unlock: %@
+Waiting for device to be unlocked
+EnterRecovery
+Waiting for baseband failed (%u): %s
+Waiting for baseband to become ready (%u) [Retry %d of %d]
+AMDeviceEnterRecovery
+%s: Device pair failed, waiting for user to interact with device
+Waiting for battery to charge
+Waiting for NAND
+Timeout waiting for NAND
+Failed to remove timer when transitioning device returned
+Failed to setup timer to watch device transition
+Device disappeared during transition
+Device Transition timeout has been overridden by PRDoc. It's now %d seconds
+TransitionTimeout
+Weird, a transitioning device was removed? This looks like a bug!
+Device removed when in state Restoring, moving device to transition state
+Done waiting for more serial logs
+Recovery mode device disconnected with ECID: 0x%lX
+DFU mode device disconnected with ECID: 0x%lX
+Recovery mode device connected with ECID: 0x%lX
+DFU mode device connected with ECID: 0x%lX
+Gave up waiting for device to transition from %@ state to %@ state. 
+Creating timer to monitor transition
+Timer fired to timeout transitioning device
+Waiting for device to connect back to host to send restore complete event
+Transitioning
+Transitioning device returned, continuing restore.
+Preparing device connected again, waiting for prepare to complete
+Muxed mode device connected with ECID: 0x%lX
+Can't restore device in this state - please reboot into Recovery or DFU
+_AMDeviceEnterRecovery
+Copyright javascriptconditionseverything<p class="technologybackground<a class="management&copy; 201javaScriptcharactersbreadcrumbthemselveshorizontalgovernmentCaliforniaactivitiesdiscoveredNavigationtransitionconnectionnavigationappearance</title><mcheckbox" techniquesprotectionapparentlyas well asunt', 'UA-resolutionoperationstelevisiontranslatedWashingtonnavigator. = window.impression&lt;br&gt;literaturepopulationbgcolor="#especially content="productionnewsletterpropertiesdefinitionleadershipTechnologyParliamentcomparisonul class=".indexOf("conclusiondiscussioncomponentsbiologicalRevolution_containerunderstoodnoscript><permissioneach otheratmosphere onfocus="<form id="processingthis.valuegenerationConferencesubsequentwell-knownvariationsreputationphenomenondisciplinelogo.png" (document,boundariesexpressionsettlementBackgroundout of theenterprise("https:" unescape("password" democratic<a href="/wrapper">
+<!DOCTYPE html PUBLIC "nt-Type" content="text/<meta http-equiv="Conteransitional//EN" "http:<html xmlns="http://www-//W3C//DTD XHTML 1.0 TDTD/xhtml1-transitional//www.w3.org/TR/xhtml1/pe = 'text/javascript';<meta name="descriptionparentNode.insertBefore<input type="hidden" najs" type="text/javascri(document).ready(functiscript type="text/javasimage" content="http://UA-Compatible" content=tml; charset=utf-8" />
+sock %3d: received error waiting for EOF: %s
+Waiting for tunnel usage assertion for device '%@'
+[MDRemoteServiceRebootToRecovery] MDRemoteServiceProxy returned an error: %@
+Timed out waiting for remote device '%s' to become connected for %d seconds.
+Timed out waiting for remote device '%s' heartbeat for %d seconds.
+Device disconnected during transition
+Device disconnected before transition
+Device never disconnected during transition
+Device disappeared while preparing restore (either device gone offline while waiting for restore to commence, or USB connection was lost
+Port DFU mode device connected at locationID: 0x%llX
+DFU mode device connected with ECID: 0x%llX
+%sDFU mode device disconnected with ECID: 0x%lX
+AMRestorableDeviceRebootToRecovery
+Can't reboot to recovery with NULL restorableDevice
+Can't reboot to recovery with NULL mdrsDevice
+Waiting for pairing to cancel.
+Waiting for pairing to complete.
+Timed out waiting for wakeup token from RemotePairing.
+Waiting for browsing to complete.
+Waiting for processing notification before closing
+rebootDeviceToRecoveryForUUID:
+rebootDeviceToRecoveryForUUID:type:
+_AMRestorableDeviceRebootToRecovery
+_MDRemoteServiceRebootToRecovery
+_MDRemoteServiceRebootToRecoveryWithError
+___MDRemoteServiceRebootToRecoveryWithError_block_invoke
+__ZL40__thr_AMRestorableDeviceRebootToRecoveryP33_AMRestorableArgsRebootToRecovery
+_objc_msgSend$rebootDeviceToRecoveryForUUID:type:

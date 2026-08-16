@@ -1,0 +1,21 @@
+Executable=/System/Library/PrivateFrameworks/PhotoLibraryServicesCore.framework/Versions/A/XPCServices/com.apple.Photos.Migration.xpc/Contents/MacOS/com.apple.Photos.Migration
+Identifier=com.apple.Photos.Migration
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=43507 flags=0x0(none) hashes=1349+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=74d3410f5a9a55604199749caf53810654cdf2f6
+CandidateCDHashFull sha256=74d3410f5a9a55604199749caf53810654cdf2f666f0916b3730166e6c582a8c
+Hash choices=sha256
+CMSDigest=74d3410f5a9a55604199749caf53810654cdf2f666f0916b3730166e6c582a8c
+CMSDigestType=2
+CDHash=74d3410f5a9a55604199749caf53810654cdf2f6
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=11 Nov 2025 at 9:31:00 AM
+Info.plist entries=21
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=76

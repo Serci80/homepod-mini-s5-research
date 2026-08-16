@@ -1,0 +1,16 @@
+======== TEST_REPORT T-A3 ========
+title=USB-C disconnect 10s
+time_end=2026-07-10T15:17:29Z
+
+--- Änderungen (CHANGE) ---
+CHANGE ts=2026-07-10T15:17:11Z hp=absent absent prod=na speed=na ncm=no ifc=na apple_all=apple_dev vid=0x05ac pid=0x12b0 name=HomePod; remotectl_ncm=0
+
+--- Alerts ---
+ALERT APPLE_USB_CHANGE ts=2026-07-10T15:17:11Z hp=absent absent prod=na speed=na ncm=no ifc=na apple_all=apple_dev vid=0x05ac pid=0x12b0 name=HomePod; remotectl_ncm=0
+
+--- Endzustand ---
+STATE ts=2026-07-10T15:16:10Z hp=absent absent prod=na speed=na ncm=no ifc=na apple_all=none remotectl_ncm=0
+
+--- Bewertung ---
+Kleinere USB/Lockdown-Änderungen ohne PID-Wechsel
+======== END_REPORT T-A3 ========

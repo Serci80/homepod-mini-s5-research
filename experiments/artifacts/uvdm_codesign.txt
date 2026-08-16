@@ -1,0 +1,27 @@
+=== AppleUVDMLib.plugin ===
+Executable=/System/Library/Extensions/AppleUVDM.kext/Contents/PlugIns/AppleUVDMLib.plugin/Contents/MacOS/AppleUVDMLib
+Identifier=com.apple.driver.AppleUVDMLib
+Format=bundle with Mach-O thin (arm64e)
+CodeDirectory v=20400 size=662 flags=0x0(none) hashes=14+3 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=71ed899d41496bba546e0d2834eea64cb575e5ab
+CandidateCDHashFull sha256=71ed899d41496bba546e0d2834eea64cb575e5aba712e44e44b914be07804696
+Hash choices=sha256
+CMSDigest=71ed899d41496bba546e0d2834eea64cb575e5aba712e44e44b914be07804696
+CMSDigestType=2
+CDHash=71ed899d41496bba546e0d2834eea64cb575e5ab
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=19 Nov 2025 at 6:03:14 AM
+Info.plist entries=25
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=80
+=== entitlements ===
+Executable=/System/Library/Extensions/AppleUVDM.kext/Contents/PlugIns/AppleUVDMLib.plugin/Contents/MacOS/AppleUVDMLib
+warning: Specifying ':' in the path is deprecated and will not work in a future release
+=== parent kext codesign ===
+/System/Library/Extensions/AppleUVDM.kext: code object is not signed at all

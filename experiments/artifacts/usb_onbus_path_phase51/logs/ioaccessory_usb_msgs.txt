@@ -1,0 +1,23 @@
+100493:%s::%s(): Handling Attach/Detach/AccessoryDetected/ConfigChange/USBConnectChange notification... (m_mgrPrimaryPortID: %d)
+184140:<key>IOAccessoryUSBModeType</key>
+184144:<key>IOAccessoryUSBModeType</key>
+52791:%lldus updatedUSB: %s,  updatedDP: %s.  requesting reprobe
+52792:updatedUSB: %s,  updatedDP: %s.  requesting reprobe
+52835:%lldus **** AppleUSBCController<%p : %p>::interruptAction(%p, %d) -     status = 0x%X, updatedUSB = %s, updatedDP = %s
+52836:**** AppleUSBCController<%p : %p>::interruptAction(%p, %d) -     status = 0x%X, updatedUSB = %s, updatedDP = %s
+52939:%lldus AppleUSBCController<%p> - handleAccessoryUSBMode: arming timer (still starting)
+52940:AppleUSBCController<%p> - handleAccessoryUSBMode: arming timer (still starting)
+52951:%lldus AppleUSBCController<%p : %p>::handleAccessoryUSBMode - _currentPowerState = %u, plugPresent: %s
+52952:AppleUSBCController<%p : %p>::handleAccessoryUSBMode - _currentPowerState = %u, plugPresent: %s
+52953:%lldus AppleUSBCController<%p : %p>::handleAccessoryUSBMode - Power not yet on... enabling powerDelayTimer
+52954:AppleUSBCController<%p : %p>::handleAccessoryUSBMode - Power not yet on... enabling powerDelayTimer
+52955:%lldus **** AppleUSBCController<%p : %p>::handleAccessoryUSBMode - Reporting usbMode = %u
+52956:**** AppleUSBCController<%p : %p>::handleAccessoryUSBMode - Reporting usbMode = %u
+52957:%lldus **** AppleUSBCController<%p : %p>::handleAccessoryUSBMode: !powerSource
+52958:**** AppleUSBCController<%p : %p>::handleAccessoryUSBMode: !powerSource
+52959:%lldus **** AppleUSBCController<%p : %p>::handleAccessoryUSBMode: !psItem
+52960:**** AppleUSBCController<%p : %p>::handleAccessoryUSBMode: !psItem
+67619:kIOAccessoryManagerMessageUSBConnectChange %d -> %d
+98190:IOAccessoryUSBModeType
+98198:IOAccessoryUSBActive
+99996:%s::%s(): Configuring USB Mode... (usbMode: %d)

@@ -1,0 +1,21 @@
+Executable=/System/Library/PrivateFrameworks/MediaAnalysisAccess.framework/Versions/A/XPCServices/mediaanalysisd-access.xpc/Contents/MacOS/mediaanalysisd-access
+Identifier=com.apple.mediaanalysisd-access
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=920 flags=0x0(none) hashes=18+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=4b63ef4da6f3f66c1e64fd08e2374e7c3a360ef4
+CandidateCDHashFull sha256=4b63ef4da6f3f66c1e64fd08e2374e7c3a360ef4d756e3063d4607733796f803
+Hash choices=sha256
+CMSDigest=4b63ef4da6f3f66c1e64fd08e2374e7c3a360ef4d756e3063d4607733796f803
+CMSDigestType=2
+CDHash=4b63ef4da6f3f66c1e64fd08e2374e7c3a360ef4
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 7:48:33 AM
+Info.plist entries=22
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=80

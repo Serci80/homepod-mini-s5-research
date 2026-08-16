@@ -1,0 +1,80 @@
+%@ [%p] Ready:%@ Configured:%@ Auto:%@ Enabled: %@ Transport:%@ UpdatePending:%@
+ATVPowerManagerDeviceWillSleepIdleDistributed
+ATVPowerManagerDeviceWillSleepManualDistributed
+com.apple.PineBoardServices.PBSPictureInPictureController.observer
+AssertActiveSourceOnAirPlay
+AssertPowerOnAirPlay
+shouldAssertActiveSourceOnAirPlay
+shouldAssertPowerOnAirPlay
+com.apple.PineBoardServices.PBSSuggestedUserProfileManager.observerQueue
+v40@?0@"<PBSSuggestedUserProfileManagerObserver>"8@"<BSInvalidatable>"16@24^B32
+com.apple.PineBoardServices.PBSAppInfoController.observer
+airPlay
+Enabled
+AirPlay
+HT: Auto (AirPlay)
+ccPolicyPrefs
+com.apple.PineBoard.AirPlayUIActive.State.Notification
+voiceOverEnabled
+zoomEnabled
+boldTextEnabled
+reduceTransparencyEnabled
+highContrastFocusIndicatorsEnabled
+reduceMotionEnabled
+switchControlEnabled
+displayFilterInvertColorsEnabled
+displayFilterColorAdjustmentsEnabled
+displayFilterLightSensitivityEnabled
+displayFilterReduceWhitePointEnabled
+com.apple.PineBoard.distributedAssertion
+observer
+com.apple.PineBoard.xpc
+WatchListButtonEnabled
+SecureHomeKitAccessoryControlEnabled
+siriEnabled
+dictationEnabled
+offeredEnableDictation
+screenActionsEnabled
+voiceTriggerEnabled
+kVTPreferencesVoiceTriggerEnabledDidChangeDarwinNotification
+kVTPreferencesVTPhraseTypeDidChangeDarwinNotification
+ConferenceRoomDisplayEnabled
+v16@?0@"NSNotification"8
+PBSUserNotificationWaitViewDismissalDarwinNotificationKey
+isSessionEnabled
+com.apple.appletv.pbs.airplay-service-access
+PBSXPCServiceClientHandler.m
+v40@?0@"<PBSSystemHomeUIControllerObserver>"8@"<BSInvalidatable>"16@24^B32
+airPlayPreferCloud
+PBSAirPlaySettingsAccessType
+PBSAirPlaySettingsNearbyEnabled
+PBSAirPlaySettingsPassword
+com.apple.airplay.prefsChanged
+com.apple.airplay
+enabled
+airPlayAllowed
+nearbyAirPlayEnabled
+RouteRecoveryEnabled
+com.apple.PineBoardServices.PBSEARCConfigurator.observer
+isEnabled
+badgeEnabled
+IOGeneralInterest
+atmosEnabled
+hdr10PlusMetadataEnabled
+v40@?0@"<PBSDisplayStateObserver>"8@"<BSInvalidatable>"16@24^B32
+XPCListenerEndpoint
+com.apple.PineBoardServices.PBSUserProfileManager.observerQueue
+com.apple.PineBoardServices.PBSUserProfileManager.xpcQueue
+v40@?0@"<PBSUserProfileManagerObserver>"8@"<BSInvalidatable>"16@24^B32
+PineBoardServices.Observer
+Observer
+r/n = ready/not ready, c/u = configured/unconfigured, a/m = auto/manual, e/d = enabled/disabled, i/c/? = IR/CEC/Unk, * = needs update.
+Refreshing CoreControl policy because prefs changed.
+%{public}@ chord is ENABLED.
+Setting screen actions enabled to: %{bool}d
+get routeRecoveryEnabled -> %{bool}d
+set routeRecoveryEnabled: %{bool}d
+addObserverForRouteRecoveryEnabled
+removeObserverForRouteRecoveryEnabled
+Received error in response to user profile picture, user's picture has been added to the observer list regardless. {userIdentifier=%{public}@, error=%{public}@}
+Received error in response to account profile picture, account's picture has been added to the observer list regardless. {altDSID=%{private}@, error=%{public}@}

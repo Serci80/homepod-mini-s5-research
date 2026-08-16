@@ -1,0 +1,21 @@
+Executable=/System/Library/CoreServices/WindowManager.app/Contents/PlugIns/WindowManagerControlsExtension.appex/Contents/MacOS/WindowManagerControlsExtension
+Identifier=com.apple.WindowManager.controls
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=1081 flags=0x0(none) hashes=23+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=9389629185b8615afe46d828cff7da0e2aa41040
+CandidateCDHashFull sha256=9389629185b8615afe46d828cff7da0e2aa41040bee84a8636d3b77113628420
+Hash choices=sha256
+CMSDigest=9389629185b8615afe46d828cff7da0e2aa41040bee84a8636d3b77113628420
+CMSDigestType=2
+CDHash=9389629185b8615afe46d828cff7da0e2aa41040
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:49:49 AM
+Info.plist entries=19
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=80

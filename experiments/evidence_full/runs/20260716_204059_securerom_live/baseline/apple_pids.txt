@@ -1,0 +1,6 @@
+apple_usb_devices 1
+0x12B0	4784	HomePod
+has_1227 False
+has_F014 False
+has_12B0 True
+has_1281 False

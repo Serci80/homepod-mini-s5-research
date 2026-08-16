@@ -1,0 +1,21 @@
+Executable=/usr/libexec/vbiosupdater
+Identifier=com.apple.vbiosupdater
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=911 flags=0x0(none) hashes=18+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=a96b33d3c7c39feb17b3cdfd91bc3b77067b2e37
+CandidateCDHashFull sha256=a96b33d3c7c39feb17b3cdfd91bc3b77067b2e37a2943326507fc650519b3119
+Hash choices=sha256
+CMSDigest=a96b33d3c7c39feb17b3cdfd91bc3b77067b2e37a2943326507fc650519b3119
+CMSDigestType=2
+CDHash=a96b33d3c7c39feb17b3cdfd91bc3b77067b2e37
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 4:13:51 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=72

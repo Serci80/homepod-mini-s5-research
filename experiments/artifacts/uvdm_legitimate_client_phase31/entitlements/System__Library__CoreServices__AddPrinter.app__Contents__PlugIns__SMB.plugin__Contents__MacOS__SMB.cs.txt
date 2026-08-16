@@ -1,0 +1,21 @@
+Executable=/System/Library/CoreServices/AddPrinter.app/Contents/PlugIns/SMB.plugin/Contents/MacOS/SMB
+Identifier=com.apple.print.pbm.smb
+Format=app bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=784 flags=0x0(none) hashes=18+3 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=3f5ed32f376d6ad2d49d8a69e8f2e6316d804cd3
+CandidateCDHashFull sha256=3f5ed32f376d6ad2d49d8a69e8f2e6316d804cd3804477f64cda4f9848e2f8c7
+Hash choices=sha256
+CMSDigest=3f5ed32f376d6ad2d49d8a69e8f2e6316d804cd3804477f64cda4f9848e2f8c7
+CMSDigestType=2
+CDHash=3f5ed32f376d6ad2d49d8a69e8f2e6316d804cd3
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 8:03:47 AM
+Info.plist entries=24
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=72

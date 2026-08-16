@@ -1,0 +1,63 @@
+113474:soft-disconnect-interval
+113928:%s@%s: %s::%s: going on bus
+113943:%s@%s: %s::%s: device not on bus yet, reporting FS
+113976:%s@%s: %s::%s: Not on bus 
+114016:handleUSBConnectionDone
+114115:%s@%s: %s::%s: going on bus
+114128:%s@%s: %s::%s: device not on bus yet, reporting FS
+114156:%s@%s: %s::%s: Not on bus 
+30514:enableDeviceClockGated() Exec Time
+32470:AppleAVD: ERROR: %s(): enableDeviceClock(%u, %u) returned %d
+33753:enableDeviceClockLowLevel
+44238:enablePhyPower
+44258:AppleUSBPhyServiceClient[%p]::%s: enable: calling enableDeviceClock(%p, 0x%08x)
+44259:AppleUSBPhyServiceClient[%p]::%s: enable: calling enablyPhyPower(%p, 0x%08x)
+44262:AppleUSBPhyServiceClient[%p]::%s: disable: calling enablePhyPower(%p, 0)
+44263:AppleUSBPhyServiceClient[%p]::%s: disable: calling enableDeviceClock(%p, 0)
+44265:AppleUSBPhyServiceClient[%p]::%s: calling setOTGConnectionSpeed(%p, %d)
+44266:setOTGConnectionSpeed
+44326:enableDeviceClock
+47014:%s: %s: enableDeviceClock took = %lld uS
+52789:%lldus ** AppleUSBCController<%p> - _isRestoreOS: %s
+52790:** AppleUSBCController<%p> - _isRestoreOS: %s
+52939:%lldus AppleUSBCController<%p> - handleAccessoryUSBMode: arming timer (still starting)
+52940:AppleUSBCController<%p> - handleAccessoryUSBMode: arming timer (still starting)
+52951:%lldus AppleUSBCController<%p : %p>::handleAccessoryUSBMode - _currentPowerState = %u, plugPresent: %s
+52952:AppleUSBCController<%p : %p>::handleAccessoryUSBMode - _currentPowerState = %u, plugPresent: %s
+52953:%lldus AppleUSBCController<%p : %p>::handleAccessoryUSBMode - Power not yet on... enabling powerDelayTimer
+52954:AppleUSBCController<%p : %p>::handleAccessoryUSBMode - Power not yet on... enabling powerDelayTimer
+52955:%lldus **** AppleUSBCController<%p : %p>::handleAccessoryUSBMode - Reporting usbMode = %u
+52956:**** AppleUSBCController<%p : %p>::handleAccessoryUSBMode - Reporting usbMode = %u
+52957:%lldus **** AppleUSBCController<%p : %p>::handleAccessoryUSBMode: !powerSource
+52958:**** AppleUSBCController<%p : %p>::handleAccessoryUSBMode: !powerSource
+52959:%lldus **** AppleUSBCController<%p : %p>::handleAccessoryUSBMode: !psItem
+52960:**** AppleUSBCController<%p : %p>::handleAccessoryUSBMode: !psItem
+52994:%lldus ** AppleUSBCController<%p>::updateCachedRegisters - _isRestoreOS: %s
+52995:** AppleUSBCController<%p>::updateCachedRegisters - _isRestoreOS: %s
+53012:%lldus AppleUSBCController<%p> - DFUf does not claim USB2Connection
+53013:AppleUSBCController<%p> - DFUf does not claim USB2Connection
+53014:%lldus AppleUSBCController<%p> - DFUf does not claim USB3Connection
+53015:AppleUSBCController<%p> - DFUf does not claim USB3Connection
+53033:%lldus AppleUSBCController<%p> - DataConnection but no AlternateModeActive
+53034:AppleUSBCController<%p> - DataConnection but no AlternateModeActive
+53078:%lldus **** AppleUSBCController<%p : %p>::dataStatusReg.bits.USB2Connection %s
+53079:**** AppleUSBCController<%p : %p>::dataStatusReg.bits.USB2Connection %s
+53080:%lldus **** AppleUSBCController<%p : %p>::dataStatusReg.bits.USB3Connection %s
+53081:**** AppleUSBCController<%p : %p>::dataStatusReg.bits.USB3Connection %s
+55378:enableDeviceClockWrapper
+55379:enableDeviceClockLowLevel
+55705:AppleJPEGDriver: %s(): Error! enableDeviceClock(en = %u, idx = %u) returned %d
+56191:enableDeviceClock(%d) failed: 0x%x
+57834:"[%s] " "enableDeviceClock() failed: 0x%x\n" @%s:%d
+57840:enableDeviceClock_gatedContext
+57842:enableDeviceClock() failed: 0x%x
+58457:enableDeviceClockGated(true, ...) failed
+58458:enableDeviceClockGated(false, ...) failed
+58516:"%s::%s: _Switch->enableDeviceClock(%s, %u, %u, %#x), failed" @%s:%d
+58517:enableDeviceClock
+58588:"%s::%s: %s: enableDeviceClock(%s, %u), failed (%#x)" @%s:%d
+58625:"%s::%s: %s: enableDeviceClockGated failed, %u, %#x" @%s:%d
+58737:"%s::%s:%u: enableDeviceClock(%s) failed" @%s:%d
+58957:"%s::%s:%u: enableDeviceClock failed (%#x)" @%s:%d
+63925:setOTGConnectionSpeed
+99996:%s::%s(): Configuring USB Mode... (usbMode: %d)

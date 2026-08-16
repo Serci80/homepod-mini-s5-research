@@ -1,0 +1,6 @@
+[18:40:59Z] A baseline USB
+[18:40:59Z] B MRE/SWD/Astris inventory
+[18:41:00Z] C soft-reboot + 120s watch @ 50ms (0x1227/0xF014/0x12xx)
+[18:41:02Z] issuing diagnostics restart (soft reboot)
+[18:43:00Z] D dwell 30s post-reboot
+[18:43:30Z] DONE OUT=evidence/runs/20260716_204059_securerom_live

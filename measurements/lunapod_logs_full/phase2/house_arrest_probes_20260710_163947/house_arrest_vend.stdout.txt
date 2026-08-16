@@ -1,0 +1,52 @@
+PROBE_START	house_arrest_vend_probe
+service	com.apple.mobile.house_arrest
+mode	read_only_vend_afc_list
+VEND_BEGIN	VendContainer	com.apple.DiagnosticsService
+SecureStart_rc	0
+socket_fd	10
+send_rc	0
+receive_socket_rc	0
+response_Error	InstallationLookupFailed
+vend_mode	no_afc
+VEND_END	com.apple.DiagnosticsService
+VEND_BEGIN	VendDocuments	com.apple.DiagnosticsService
+SecureStart_rc	0
+socket_fd	11
+send_rc	0
+receive_socket_rc	0
+response_Error	InstallationLookupFailed
+vend_mode	no_afc
+VEND_END	com.apple.DiagnosticsService
+VEND_BEGIN	VendContainer	com.apple.HPSetup
+SecureStart_rc	0
+socket_fd	12
+send_rc	0
+receive_socket_rc	0
+response_Error	InstallationLookupFailed
+vend_mode	no_afc
+VEND_END	com.apple.HPSetup
+VEND_BEGIN	VendDocuments	com.apple.HPSetup
+SecureStart_rc	0
+socket_fd	13
+send_rc	0
+receive_socket_rc	0
+response_Error	InstallationLookupFailed
+vend_mode	no_afc
+VEND_END	com.apple.HPSetup
+VEND_BEGIN	VendContainer	com.apple.Music
+SecureStart_rc	0
+socket_fd	14
+send_rc	0
+receive_socket_rc	0
+response_Error	InstallationLookupFailed
+vend_mode	no_afc
+VEND_END	com.apple.Music
+VEND_BEGIN	VendDocuments	com.apple.NowPlayingCap
+SecureStart_rc	0
+socket_fd	15
+send_rc	0
+receive_socket_rc	0
+response_Error	InstallationLookupFailed
+vend_mode	no_afc
+VEND_END	com.apple.NowPlayingCap
+PROBE_END	rc=0

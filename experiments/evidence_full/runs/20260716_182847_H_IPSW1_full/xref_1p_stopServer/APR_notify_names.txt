@@ -1,0 +1,40 @@
+(SmartRouting
+sourceIPv4Addr
+groupIPv4Addr
+GroupIPv4Addr is not found!
+sourceSpecificMulticastPortIPv4 is not set!
+SourceIPv4Addr is not found!
+Source specific multicast group info for both IPv4/IPv6 is unavailable!
+Creating APMulticastProbeReceiver with IPv4SrcAddr=%##a, IPv4GrpAddr=%##a, IPv6SrcAddr=%##a, IPv6GrpAddr=%##a
+[%{ptr}] Failed to create IPv4 socket with err=%#m, %s
+[%{ptr}] Failed to get IP_RECV_LINK_ADDR_TYPE on IPv4 socket with error: %s
+[%{ptr}] Failed to set SO_REUSEADDR on IPv4 socket with error: %s
+[%{ptr}] Failed to set SO_REUSEPORT on IPv4 socket with error: %s
+[%{ptr}] Failed to set IP_RECV_LINK_ADDR_TYPE on IPv4 socket with error: %s
+[%{ptr}] Failed to bind to IPv4 configured port=%u with err=%#m, %s
+[%{ptr}] Failed to join IPv4 source MC group with error: %#m
+[%{ptr}] Failed to create dispatch source from IPv4 recv socket
+com.apple.airplay.mrhelper
+-[AirPlayReceiverMediaRemoteHelper handleLocalDeviceRoutingContextIDDidChange:]
+[%{ptr}] MR: routing context ID changed: %@
+MRNowPlayingSessionManagerLocalDeviceRoutingContextID
+MRNowPlayingSessionManagerLocalDeviceRoutingContextIDDidChange
+com.apple.airplay
+com.apple.airplay.AmbientAudioGlitched
+com.apple.airplay.realTimeAudioUnderrun
+com.apple.airplay.receiver.statscollector
+com.apple.airplay.receiverscreen
+com.apple.airplay.dacp.error
+com.apple.airplay.playbackAllow
+com.apple.airplay.playbackPrevent
+com.apple.airplay.receiver.xpc
+com.apple.airplay.receiver.mediaremote.services
+com.apple.airplay.audio
+com.apple.airplay.connection.stalled
+com.apple.airplay.isPlayingAmbientAudioChanged
+RoutingContextID
+com.apple.airplay.receiver.services
+com.apple.airplay.cloudConnectivity
+com.apple.airplay.conferenceRoomMode
+com.apple.airplay.prefsChanged
+com.apple.airplay.psgInfoChanged

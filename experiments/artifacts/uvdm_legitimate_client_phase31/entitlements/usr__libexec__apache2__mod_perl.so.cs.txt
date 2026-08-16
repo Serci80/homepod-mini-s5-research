@@ -1,0 +1,21 @@
+Executable=/usr/libexec/apache2/mod_perl.so
+Identifier=com.apple.mod_perl
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=1803 flags=0x0(none) hashes=51+2 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=06bba158e296f559b881110c13f7485aa31c39dc
+CandidateCDHashFull sha256=06bba158e296f559b881110c13f7485aa31c39dc96468d0a076daf4e7ba65030
+Hash choices=sha256
+CMSDigest=06bba158e296f559b881110c13f7485aa31c39dc96468d0a076daf4e7ba65030
+CMSDigestType=2
+CDHash=06bba158e296f559b881110c13f7485aa31c39dc
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 3:27:15 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=68

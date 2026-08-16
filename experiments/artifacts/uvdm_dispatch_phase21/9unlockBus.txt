@@ -1,0 +1,271 @@
+   • Loaded 456 symbols from cache file: /Users/<USER>/Desktop/HomePod_Recovery_Research/artifacts/kernel_extract/com.apple.driver.AppleUVDM.a2s
+
+AppleUVDMUserClient::unlockBus(OSObject*, void*, IOExternalMethodArguments*):
+0xfffffe000a84bcbc:  7f 23 03 d5   pacibsp
+0xfffffe000a84bcc0:  ff c3 00 d1   sub	sp, sp, #0x30
+0xfffffe000a84bcc4:  f4 4f 01 a9   stp	x20, x19, [sp, #0x10]
+0xfffffe000a84bcc8:  fd 7b 02 a9   stp	fp, lr, [sp, #0x20]
+0xfffffe000a84bccc:  fd 83 00 91   add	fp, sp, #0x20
+0xfffffe000a84bcd0:  21 02 01 90   adrp	x1, 0xfffffe000c88f000
+0xfffffe000a84bcd4:  21 60 3b 91   add	x1, x1, #0xed8 ; AppleUVDMUserClient::gMetaClass
+0xfffffe000a84bcd8:  cf 9e 9d 97   bl	OSMetaClassBase::safeMetaCast(OSMetaClassBase const*, OSMetaClass const*)
+0xfffffe000a84bcdc:  f3 03 00 aa   mov	x19, x0
+0xfffffe000a84bce0:  bb 5d a0 97   bl	IOService::isInactive() const
+0xfffffe000a84bce4:  a0 01 00 34   cbz	w0, loc_fffffe000a84bd18 ; ⤵ 0x34
+0xfffffe000a84bce8:  88 79 fe d0   adrp	x8, 0xfffffe000777d000
+0xfffffe000a84bcec:  08 ad 13 91   add	x8, x8, #0x4eb ; "unlockBus"
+0xfffffe000a84bcf0:  89 79 fe d0   adrp	x9, 0xfffffe000777d000
+0xfffffe000a84bcf4:  29 21 04 91   add	x9, x9, #0x108 ; "AppleUVDMUserClient"
+0xfffffe000a84bcf8:  e9 23 00 a9   stp	x9, x8, [sp]
+0xfffffe000a84bcfc:  80 79 fe d0   adrp	x0, 0xfffffe000777d000
+0xfffffe000a84bd00:  00 88 0e 91   add	x0, x0, #0x3a2 ; "%s::%s - Not attached\n"
+0xfffffe000a84bd04:  0d 99 9f 97   bl	_IOLog
+0xfffffe000a84bd08:  a8 59 80 52   mov	w8, #0x2cd
+0xfffffe000a84bd0c:  08 00 bc 72   movk	w8, #0xe000, lsl #0x10
+0xfffffe000a84bd10:  13 31 00 11   add	w19, w8, #0xc
+0xfffffe000a84bd14:  27 00 00 14   b	loc_fffffe000a84bdb0 ; ⤵ 0x9c
+0xfffffe000a84bd18:  ; loc_fffffe000a84bd18
+0xfffffe000a84bd18:  70 02 40 f9   ldr	x16, [x19]
+0xfffffe000a84bd1c:  f1 03 13 aa   mov	x17, x19
+0xfffffe000a84bd20:  31 b4 f9 f2   movk	x17, #0xcda1, lsl #0x30
+0xfffffe000a84bd24:  30 1a c1 da   autda	x16, x17
+0xfffffe000a84bd28:  11 c2 80 d2   mov	x17, #0x610
+0xfffffe000a84bd2c:  10 02 11 8b   add	x16, x16, x17
+0xfffffe000a84bd30:  08 02 40 f9   ldr	x8, [x16]
+0xfffffe000a84bd34:  e9 03 10 aa   mov	x9, x16
+0xfffffe000a84bd38:  e0 03 13 aa   mov	x0, x19
+0xfffffe000a84bd3c:  e1 03 13 aa   mov	x1, x19
+0xfffffe000a84bd40:  f1 03 09 aa   mov	x17, x9
+0xfffffe000a84bd44:  71 9f f9 f2   movk	x17, #0xccfb, lsl #0x30
+0xfffffe000a84bd48:  11 09 3f d7   blraa	x8, x17
+0xfffffe000a84bd4c:  e0 01 00 36   tbz	w0, #0, loc_fffffe000a84bd88 ; ⤵ 0x3c
+0xfffffe000a84bd50:  60 6e 40 f9   ldr	x0, [x19, #0xd8]
+0xfffffe000a84bd54:  10 00 40 f9   ldr	x16, [x0]
+0xfffffe000a84bd58:  f1 03 00 aa   mov	x17, x0
+0xfffffe000a84bd5c:  31 b4 f9 f2   movk	x17, #0xcda1, lsl #0x30
+0xfffffe000a84bd60:  30 1a c1 da   autda	x16, x17
+0xfffffe000a84bd64:  11 16 81 d2   mov	x17, #0x8b0
+0xfffffe000a84bd68:  10 02 11 8b   add	x16, x16, x17
+0xfffffe000a84bd6c:  08 02 40 f9   ldr	x8, [x16]
+0xfffffe000a84bd70:  e9 03 10 aa   mov	x9, x16
+0xfffffe000a84bd74:  f1 03 09 aa   mov	x17, x9
+0xfffffe000a84bd78:  b1 96 e3 f2   movk	x17, #0x1cb5, lsl #0x30
+0xfffffe000a84bd7c:  11 09 3f d7   blraa	x8, x17
+0xfffffe000a84bd80:  13 00 80 52   mov	w19, #0
+0xfffffe000a84bd84:  0b 00 00 14   b	loc_fffffe000a84bdb0 ; ⤵ 0x2c
+0xfffffe000a84bd88:  ; loc_fffffe000a84bd88
+0xfffffe000a84bd88:  b3 59 80 52   mov	w19, #0x2cd
+0xfffffe000a84bd8c:  13 00 bc 72   movk	w19, #0xe000, lsl #0x10
+0xfffffe000a84bd90:  88 79 fe d0   adrp	x8, 0xfffffe000777d000
+0xfffffe000a84bd94:  08 ad 13 91   add	x8, x8, #0x4eb ; "unlockBus"
+0xfffffe000a84bd98:  89 79 fe d0   adrp	x9, 0xfffffe000777d000
+0xfffffe000a84bd9c:  29 21 04 91   add	x9, x9, #0x108 ; "AppleUVDMUserClient"
+0xfffffe000a84bda0:  e9 23 00 a9   stp	x9, x8, [sp]
+0xfffffe000a84bda4:  80 79 fe d0   adrp	x0, 0xfffffe000777d000
+0xfffffe000a84bda8:  00 10 0f 91   add	x0, x0, #0x3c4 ; "%s::%s - Not open\n"
+0xfffffe000a84bdac:  e3 98 9f 97   bl	_IOLog
+0xfffffe000a84bdb0:  ; loc_fffffe000a84bdb0
+0xfffffe000a84bdb0:  e0 03 13 aa   mov	x0, x19
+0xfffffe000a84bdb4:  fd 7b 42 a9   ldp	fp, lr, [sp, #0x20]
+0xfffffe000a84bdb8:  f4 4f 41 a9   ldp	x20, x19, [sp, #0x10]
+0xfffffe000a84bdbc:  ff c3 00 91   add	sp, sp, #0x30
+0xfffffe000a84bdc0:  ff 0f 5f d6   retab
+
+AppleUVDMUserClient::MetaClass::~MetaClass():
+0xfffffe000a84bdc4:  5f 24 03 d5   bti	c
+0xfffffe000a84bdc8:  56 a1 9d 17   b	OSMetaClass::~OSMetaClass()
+
+GLOBAL__sub_I_AppleUVDMUserClient.cpp:
+0xfffffe000a84bdcc:  7f 23 03 d5   pacibsp
+0xfffffe000a84bdd0:  fd 7b bf a9   stp	fp, lr, [sp, #-0x10]!
+0xfffffe000a84bdd4:  fd 03 00 91   mov	fp, sp
+0xfffffe000a84bdd8:  20 02 01 90   adrp	x0, 0xfffffe000c88f000
+0xfffffe000a84bddc:  00 60 3b 91   add	x0, x0, #0xed8 ; AppleUVDMUserClient::gMetaClass
+0xfffffe000a84bde0:  81 79 fe d0   adrp	x1, 0xfffffe000777d000
+0xfffffe000a84bde4:  21 20 04 91   add	x1, x1, #0x108 ; "AppleUVDMUserClient"
+0xfffffe000a84bde8:  c2 ce fe f0   adrp	x2, 0xfffffe0008226000
+0xfffffe000a84bdec:  42 2c 41 f9   ldr	x2, [x2, #0x258] ; __got_5675f60
+0xfffffe000a84bdf0:  03 1e 80 52   mov	w3, #0xf0
+0xfffffe000a84bdf4:  16 9e 9d 97   bl	OSMetaClass::OSMetaClass(char const*, OSMetaClass const*, unsigned int)
+0xfffffe000a84bdf8:  d0 ce fe f0   adrp	x16, 0xfffffe0008226000
+0xfffffe000a84bdfc:  10 02 32 91   add	x16, x16, #0xc80 ; vtable for AppleUVDMUserClient::MetaClass
+0xfffffe000a84be00:  10 42 00 91   add	x16, x16, #0x10
+0xfffffe000a84be04:  f1 03 00 aa   mov	x17, x0
+0xfffffe000a84be08:  31 b4 f9 f2   movk	x17, #0xcda1, lsl #0x30
+0xfffffe000a84be0c:  30 0a c1 da   pacda	x16, x17
+0xfffffe000a84be10:  10 00 00 f9   str	x16, [x0]
+0xfffffe000a84be14:  fd 7b c1 a8   ldp	fp, lr, [sp], #0x10
+0xfffffe000a84be18:  ff 0f 5f d6   retab
+
+__GLOBAL__D_a:
+0xfffffe000a84be1c:  5f 24 03 d5   bti	c
+0xfffffe000a84be20:  20 02 01 90   adrp	x0, 0xfffffe000c88f000
+0xfffffe000a84be24:  00 60 3b 91   add	x0, x0, #0xed8 ; AppleUVDMUserClient::gMetaClass
+0xfffffe000a84be28:  3e a1 9d 17   b	OSMetaClass::~OSMetaClass()
+
+AppleUVDMEndpointInterface::MetaClass::MetaClass():
+0xfffffe000a84be2c:  7f 23 03 d5   pacibsp
+0xfffffe000a84be30:  fd 7b bf a9   stp	fp, lr, [sp, #-0x10]!
+0xfffffe000a84be34:  fd 03 00 91   mov	fp, sp
+0xfffffe000a84be38:  81 79 fe d0   adrp	x1, 0xfffffe000777d000
+0xfffffe000a84be3c:  21 30 14 91   add	x1, x1, #0x50c ; "AppleUVDMEndpointInterface"
+0xfffffe000a84be40:  c2 ce fe f0   adrp	x2, 0xfffffe0008226000
+0xfffffe000a84be44:  42 30 41 f9   ldr	x2, [x2, #0x260] ; __got_5676400
+0xfffffe000a84be48:  03 12 80 52   mov	w3, #0x90
+0xfffffe000a84be4c:  00 9e 9d 97   bl	OSMetaClass::OSMetaClass(char const*, OSMetaClass const*, unsigned int)
+0xfffffe000a84be50:  f0 ce fe 90   adrp	x16, 0xfffffe0008227000
+0xfffffe000a84be54:  10 02 1f 91   add	x16, x16, #0x7c0 ; vtable for AppleUVDMEndpointInterface::MetaClass
+0xfffffe000a84be58:  10 42 00 91   add	x16, x16, #0x10
+0xfffffe000a84be5c:  f1 03 00 aa   mov	x17, x0
+0xfffffe000a84be60:  31 b4 f9 f2   movk	x17, #0xcda1, lsl #0x30
+0xfffffe000a84be64:  30 0a c1 da   pacda	x16, x17
+0xfffffe000a84be68:  10 00 00 f9   str	x16, [x0]
+0xfffffe000a84be6c:  fd 7b c1 a8   ldp	fp, lr, [sp], #0x10
+0xfffffe000a84be70:  ff 0f 5f d6   retab
+
+AppleUVDMEndpointInterface::MetaClass::~MetaClass():
+0xfffffe000a84be74:  5f 24 03 d5   bti	c
+0xfffffe000a84be78:  2a a1 9d 17   b	OSMetaClass::~OSMetaClass()
+
+AppleUVDMEndpointInterface::AppleUVDMEndpointInterface(OSMetaClass const*):
+0xfffffe000a84be7c:  7f 23 03 d5   pacibsp
+0xfffffe000a84be80:  fd 7b bf a9   stp	fp, lr, [sp, #-0x10]!
+0xfffffe000a84be84:  fd 03 00 91   mov	fp, sp
+0xfffffe000a84be88:  47 59 a0 97   bl	IOService::IOService(OSMetaClass const*)
+0xfffffe000a84be8c:  d0 ce fe f0   adrp	x16, 0xfffffe0008226000
+0xfffffe000a84be90:  10 c2 3a 91   add	x16, x16, #0xeb0 ; vtable for AppleUVDMEndpointInterface
+0xfffffe000a84be94:  10 42 00 91   add	x16, x16, #0x10
+0xfffffe000a84be98:  f1 03 00 aa   mov	x17, x0
+0xfffffe000a84be9c:  31 b4 f9 f2   movk	x17, #0xcda1, lsl #0x30
+0xfffffe000a84bea0:  30 0a c1 da   pacda	x16, x17
+0xfffffe000a84bea4:  10 00 00 f9   str	x16, [x0]
+0xfffffe000a84bea8:  fd 7b c1 a8   ldp	fp, lr, [sp], #0x10
+0xfffffe000a84beac:  ff 0f 5f d6   retab
+
+AppleUVDMEndpointInterface::~AppleUVDMEndpointInterface():
+0xfffffe000a84beb0:  5f 24 03 d5   bti	c
+0xfffffe000a84beb4:  52 59 a0 17   b	IOService::~IOService()
+
+AppleUVDMEndpointInterface::~AppleUVDMEndpointInterface():
+0xfffffe000a84beb8:  5f 24 03 d5   bti	c
+0xfffffe000a84bebc:  20 00 20 d4   brk	#0x1
+
+AppleUVDMEndpointInterface::~AppleUVDMEndpointInterface():
+0xfffffe000a84bec0:  5f 24 03 d5   bti	c
+0xfffffe000a84bec4:  20 00 20 d4   brk	#0x1
+
+AppleUVDMEndpointInterface::getMetaClass() const:
+0xfffffe000a84bec8:  5f 24 03 d5   bti	c
+0xfffffe000a84becc:  20 02 01 90   adrp	x0, 0xfffffe000c88f000
+0xfffffe000a84bed0:  00 00 3c 91   add	x0, x0, #0xf00 ; AppleUVDMEndpointInterface::gMetaClass
+0xfffffe000a84bed4:  c0 03 5f d6   ret
+
+AppleUVDMEndpointInterface::MetaClass::MetaClass():
+0xfffffe000a84bed8:  7f 23 03 d5   pacibsp
+0xfffffe000a84bedc:  fd 7b bf a9   stp	fp, lr, [sp, #-0x10]!
+0xfffffe000a84bee0:  fd 03 00 91   mov	fp, sp
+0xfffffe000a84bee4:  81 79 fe d0   adrp	x1, 0xfffffe000777d000
+0xfffffe000a84bee8:  21 30 14 91   add	x1, x1, #0x50c ; "AppleUVDMEndpointInterface"
+0xfffffe000a84beec:  c2 ce fe f0   adrp	x2, 0xfffffe0008226000
+0xfffffe000a84bef0:  42 30 41 f9   ldr	x2, [x2, #0x260] ; __got_5676400
+0xfffffe000a84bef4:  03 12 80 52   mov	w3, #0x90
+0xfffffe000a84bef8:  d5 9d 9d 97   bl	OSMetaClass::OSMetaClass(char const*, OSMetaClass const*, unsigned int)
+0xfffffe000a84befc:  f0 ce fe 90   adrp	x16, 0xfffffe0008227000
+0xfffffe000a84bf00:  10 02 1f 91   add	x16, x16, #0x7c0 ; vtable for AppleUVDMEndpointInterface::MetaClass
+0xfffffe000a84bf04:  10 42 00 91   add	x16, x16, #0x10
+0xfffffe000a84bf08:  f1 03 00 aa   mov	x17, x0
+0xfffffe000a84bf0c:  31 b4 f9 f2   movk	x17, #0xcda1, lsl #0x30
+0xfffffe000a84bf10:  30 0a c1 da   pacda	x16, x17
+0xfffffe000a84bf14:  10 00 00 f9   str	x16, [x0]
+0xfffffe000a84bf18:  fd 7b c1 a8   ldp	fp, lr, [sp], #0x10
+0xfffffe000a84bf1c:  ff 0f 5f d6   retab
+
+AppleUVDMEndpointInterface::MetaClass::alloc() const:
+0xfffffe000a84bf20:  5f 24 03 d5   bti	c
+0xfffffe000a84bf24:  00 00 80 d2   mov	x0, #0
+0xfffffe000a84bf28:  c0 03 5f d6   ret
+
+AppleUVDMEndpointInterface::operator new(unsigned long):
+0xfffffe000a84bf2c:  5f 24 03 d5   bti	c
+0xfffffe000a84bf30:  e1 03 00 aa   mov	x1, x0
+0xfffffe000a84bf34:  e0 ce fe 90   adrp	x0, 0xfffffe0008227000
+0xfffffe000a84bf38:  00 20 24 91   add	x0, x0, #0x908 ; AppleUVDMEndpointInterface_ktv
+0xfffffe000a84bf3c:  e6 ad 9d 17   b	_OSObject_typed_operator_new
+
+AppleUVDMEndpointInterface::operator delete(void*, unsigned long):
+0xfffffe000a84bf40:  5f 24 03 d5   bti	c
+0xfffffe000a84bf44:  e2 03 01 aa   mov	x2, x1
+0xfffffe000a84bf48:  e1 03 00 aa   mov	x1, x0
+0xfffffe000a84bf4c:  e0 ce fe 90   adrp	x0, 0xfffffe0008227000
+0xfffffe000a84bf50:  00 20 24 91   add	x0, x0, #0x908 ; AppleUVDMEndpointInterface_ktv
+0xfffffe000a84bf54:  f9 ad 9d 17   b	_OSObject_typed_operator_delete
+
+AppleUVDMEndpointInterface::init():
+0xfffffe000a84bf58:  5f 24 03 d5   bti	c
+0xfffffe000a84bf5c:  c8 ce fe f0   adrp	x8, 0xfffffe0008226000
+0xfffffe000a84bf60:  08 39 41 f9   ldr	x8, [x8, #0x270] ; __got_dbb6d0
+0xfffffe000a84bf64:  02 e1 09 91   add	x2, x8, #0x278
+0xfffffe000a84bf68:  10 3d 41 f9   ldr	x16, [x8, #0x278]
+0xfffffe000a84bf6c:  01 00 80 d2   mov	x1, #0
+0xfffffe000a84bf70:  f1 03 02 aa   mov	x17, x2
+0xfffffe000a84bf74:  51 75 e8 f2   movk	x17, #0x43aa, lsl #0x30
+0xfffffe000a84bf78:  11 0a 1f d7   braa	x16, x17
+
+AppleUVDMEndpointInterface::free():
+0xfffffe000a84bf7c:  5f 24 03 d5   bti	c
+0xfffffe000a84bf80:  c8 ce fe f0   adrp	x8, 0xfffffe0008226000
+0xfffffe000a84bf84:  08 39 41 f9   ldr	x8, [x8, #0x270] ; __got_dbb6d0
+0xfffffe000a84bf88:  01 01 03 91   add	x1, x8, #0xc0
+0xfffffe000a84bf8c:  10 61 40 f9   ldr	x16, [x8, #0xc0]
+0xfffffe000a84bf90:  f1 03 01 aa   mov	x17, x1
+0xfffffe000a84bf94:  b1 b8 fd f2   movk	x17, #0xedc5, lsl #0x30
+0xfffffe000a84bf98:  11 0a 1f d7   braa	x16, x17
+
+AppleUVDMEndpointInterface::open(IOService*, unsigned int, void*):
+0xfffffe000a84bf9c:  5f 24 03 d5   bti	c
+0xfffffe000a84bfa0:  c8 ce fe f0   adrp	x8, 0xfffffe0008226000
+0xfffffe000a84bfa4:  08 39 41 f9   ldr	x8, [x8, #0x270] ; __got_dbb6d0
+0xfffffe000a84bfa8:  04 41 18 91   add	x4, x8, #0x610
+0xfffffe000a84bfac:  10 09 43 f9   ldr	x16, [x8, #0x610]
+0xfffffe000a84bfb0:  f1 03 04 aa   mov	x17, x4
+0xfffffe000a84bfb4:  31 a5 e8 f2   movk	x17, #0x4529, lsl #0x30
+0xfffffe000a84bfb8:  11 0a 1f d7   braa	x16, x17
+
+AppleUVDMEndpointInterface::close(IOService*, unsigned int):
+0xfffffe000a84bfbc:  5f 24 03 d5   bti	c
+0xfffffe000a84bfc0:  c8 ce fe f0   adrp	x8, 0xfffffe0008226000
+0xfffffe000a84bfc4:  08 39 41 f9   ldr	x8, [x8, #0x270] ; __got_dbb6d0
+0xfffffe000a84bfc8:  03 61 18 91   add	x3, x8, #0x618
+0xfffffe000a84bfcc:  10 0d 43 f9   ldr	x16, [x8, #0x618]
+0xfffffe000a84bfd0:  f1 03 03 aa   mov	x17, x3
+0xfffffe000a84bfd4:  f1 73 ec f2   movk	x17, #0x639f, lsl #0x30
+0xfffffe000a84bfd8:  11 0a 1f d7   braa	x16, x17
+
+AppleUVDMEndpointInterface::_RESERVEDAppleUVDMEndpointInterface0():
+0xfffffe000a84bfdc:  5f 24 03 d5   bti	c
+0xfffffe000a84bfe0:  20 02 01 90   adrp	x0, 0xfffffe000c88f000
+0xfffffe000a84bfe4:  00 00 3c 91   add	x0, x0, #0xf00 ; AppleUVDMEndpointInterface::gMetaClass
+0xfffffe000a84bfe8:  01 00 80 52   mov	w1, #0
+0xfffffe000a84bfec:  9b a8 9d 17   b	OSMetaClass::reservedCalled(int) const
+
+AppleUVDMEndpointInterface::_RESERVEDAppleUVDMEndpointInterface1():
+0xfffffe000a84bff0:  5f 24 03 d5   bti	c
+0xfffffe000a84bff4:  20 02 01 90   adrp	x0, 0xfffffe000c88f000
+0xfffffe000a84bff8:  00 00 3c 91   add	x0, x0, #0xf00 ; AppleUVDMEndpointInterface::gMetaClass
+0xfffffe000a84bffc:  21 00 80 52   mov	w1, #0x1
+0xfffffe000a84c000:  96 a8 9d 17   b	OSMetaClass::reservedCalled(int) const
+
+AppleUVDMEndpointInterface::_RESERVEDAppleUVDMEndpointInterface2():
+0xfffffe000a84c004:  5f 24 03 d5   bti	c
+0xfffffe000a84c008:  00 02 01 f0   adrp	x0, 0xfffffe000c88f000
+0xfffffe000a84c00c:  00 00 3c 91   add	x0, x0, #0xf00 ; AppleUVDMEndpointInterface::gMetaClass
+0xfffffe000a84c010:  41 00 80 52   mov	w1, #0x2
+0xfffffe000a84c014:  91 a8 9d 17   b	OSMetaClass::reservedCalled(int) const
+
+AppleUVDMEndpointInterface::_RESERVEDAppleUVDMEndpointInterface3():
+0xfffffe000a84c018:  5f 24 03 d5   bti	c
+0xfffffe000a84c01c:  00 02 01 f0   adrp	x0, 0xfffffe000c88f000
+0xfffffe000a84c020:  00 00 3c 91   add	x0, x0, #0xf00 ; AppleUVDMEndpointInterface::gMetaClass
+0xfffffe000a84c024:  61 00 80 52   mov	w1, #0x3
+0xfffffe000a84c028:  8c a8 9d 17   b	OSMetaClass::reservedCalled(int) const
+

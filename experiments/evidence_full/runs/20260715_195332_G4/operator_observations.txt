@@ -1,0 +1,3 @@
+LED_before=dry-run-mock
+LED_after=dry-run-mock
+G4 does not auto-flash; comparison inventory only unless operator runs restore via G3.

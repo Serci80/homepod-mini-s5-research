@@ -1,0 +1,21 @@
+Executable=/usr/sbin/ioclasscount
+Identifier=com.apple.ioclasscount
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=655 flags=0x0(none) hashes=10+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=724abc38939ba079fac71f9fcab4b21d828e8b43
+CandidateCDHashFull sha256=724abc38939ba079fac71f9fcab4b21d828e8b43de742eb7fb0b559231a65bb1
+Hash choices=sha256
+CMSDigest=724abc38939ba079fac71f9fcab4b21d828e8b43de742eb7fb0b559231a65bb1
+CMSDigestType=2
+CDHash=724abc38939ba079fac71f9fcab4b21d828e8b43
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 3:07:03 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=72

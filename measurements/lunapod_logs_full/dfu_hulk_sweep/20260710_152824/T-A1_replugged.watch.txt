@@ -1,0 +1,9 @@
+WATCH_START label=T-A1_replugged duration_s=30 interval_s=0.2
+STATE ts=2026-07-10T15:30:23Z hp=absent absent prod=na speed=na ncm=no ifc=na apple_all=none remotectl_ncm=0
+0 irecovery_ok=no irecovery_m=ERROR: Unable to connect to device  irecovery_q=ERROR: Unable to connect to device 
+CHANGE ts=2026-07-10T15:30:47Z hp=absent absent prod=na speed=na ncm=no ifc=na apple_all=apple_dev vid=0x05ac pid=0x12b0 name=HomePod; remotectl_ncm=0
+0 irecovery_ok=no irecovery_m=ERROR: Unable to connect to device  irecovery_q=ERROR: Unable to connect to device 
+ALERT APPLE_USB_CHANGE ts=2026-07-10T15:30:47Z hp=absent absent prod=na speed=na ncm=no ifc=na apple_all=apple_dev vid=0x05ac pid=0x12b0 name=HomePod; remotectl_ncm=0
+0 irecovery_ok=no irecovery_m=ERROR: Unable to connect to device  irecovery_q=ERROR: Unable to connect to device 
+SNAPSHOT_SAVED /Users/<USER>/Desktop/LunaPod_Export/logs/dfu_hulk_sweep/20260710_152824/snapshots/T-A1_replugged_apple_usb_change_20260710T153047Z.txt
+WATCH_END

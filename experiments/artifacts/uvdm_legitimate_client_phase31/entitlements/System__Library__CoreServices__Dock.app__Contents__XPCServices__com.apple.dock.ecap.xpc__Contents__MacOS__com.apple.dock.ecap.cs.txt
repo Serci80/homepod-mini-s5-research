@@ -1,0 +1,21 @@
+Executable=/System/Library/CoreServices/Dock.app/Contents/XPCServices/com.apple.dock.ecap.xpc/Contents/MacOS/com.apple.dock.ecap
+Identifier=com.apple.dock.ecap
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=620 flags=0x0(none) hashes=13+3 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=11ddf1380034f07fc649d40f3f8612ee88fe1c1d
+CandidateCDHashFull sha256=11ddf1380034f07fc649d40f3f8612ee88fe1c1d9d7b9e70025cc681c453515f
+Hash choices=sha256
+CMSDigest=11ddf1380034f07fc649d40f3f8612ee88fe1c1d9d7b9e70025cc681c453515f
+CMSDigestType=2
+CDHash=11ddf1380034f07fc649d40f3f8612ee88fe1c1d
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 8:00:46 AM
+Info.plist entries=30
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=68

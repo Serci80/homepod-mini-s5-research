@@ -1,0 +1,21 @@
+Executable=/System/Library/PrivateFrameworks/MobileTimer.framework/PlugIns/MobileTimerIntents.appex/Contents/MacOS/MobileTimerIntents
+Identifier=com.apple.mobiletimer-framework.MobileTimerIntents
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=811 flags=0x0(none) hashes=14+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=fb9b71fae099d6e228922153261ca142debef4cc
+CandidateCDHashFull sha256=fb9b71fae099d6e228922153261ca142debef4cc67b3d3a3b3b98475e5f664ac
+Hash choices=sha256
+CMSDigest=fb9b71fae099d6e228922153261ca142debef4cc67b3d3a3b3b98475e5f664ac
+CMSDigestType=2
+CDHash=fb9b71fae099d6e228922153261ca142debef4cc
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 7:57:45 AM
+Info.plist entries=23
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=100

@@ -1,0 +1,21 @@
+Executable=/usr/libexec/apache2/mod_proxy_http.so
+Identifier=com.apple.mod_proxy_http
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=881 flags=0x0(none) hashes=22+2 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=a4026e31cc60646cad600ad036e9db002bf82bd3
+CandidateCDHashFull sha256=a4026e31cc60646cad600ad036e9db002bf82bd3214f393a6684bb6049f4e3b4
+Hash choices=sha256
+CMSDigest=a4026e31cc60646cad600ad036e9db002bf82bd3214f393a6684bb6049f4e3b4
+CMSDigestType=2
+CDHash=a4026e31cc60646cad600ad036e9db002bf82bd3
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:13:39 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=72

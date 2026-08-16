@@ -131,7 +131,7 @@ xpc_connection_activate(conn)
 req = {
   "cmd": "get_device",          # oder get_unique_device + device_type
   # Matching-Keys wie von RSD gesetzt, z.B.:
-  "DeviceName": "ncm-1",
+  "DeviceName": "<DEVICE_NAME>",
   "DeviceType": "ncm-device",
   # optional: "AvailableService": "<service>"
 }

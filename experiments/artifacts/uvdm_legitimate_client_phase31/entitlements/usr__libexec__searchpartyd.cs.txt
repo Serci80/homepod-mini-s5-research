@@ -1,0 +1,21 @@
+Executable=/usr/libexec/searchpartyd
+Identifier=com.apple.icloud.searchpartyd
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=179766 flags=0x0(none) hashes=5607+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=9cc8e7c654d9a56bba004fe8a7f28fc214b9b508
+CandidateCDHashFull sha256=9cc8e7c654d9a56bba004fe8a7f28fc214b9b508bec331ad3e392f29b197ec97
+Hash choices=sha256
+CMSDigest=9cc8e7c654d9a56bba004fe8a7f28fc214b9b508bec331ad3e392f29b197ec97
+CMSDigestType=2
+CDHash=9cc8e7c654d9a56bba004fe8a7f28fc214b9b508
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 7:36:56 AM
+Info.plist entries=23
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=80

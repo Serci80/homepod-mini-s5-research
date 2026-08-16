@@ -1,0 +1,21 @@
+Executable=/usr/libexec/rosetta/runtime
+Identifier=com.apple.runtime
+Format=Mach-O thin (arm64)
+CodeDirectory v=20400 size=1866 flags=0x0(none) hashes=53+2 location=embedded
+Platform identifier=13
+Hash type=sha256 size=32
+CandidateCDHash sha256=28814d232dfa68699babe2f852fe3b19d5df9f49
+CandidateCDHashFull sha256=28814d232dfa68699babe2f852fe3b19d5df9f49e64f9e09693bd05c7ac7f248
+Hash choices=sha256
+CMSDigest=28814d232dfa68699babe2f852fe3b19d5df9f49e64f9e09693bd05c7ac7f248
+CMSDigestType=2
+CDHash=28814d232dfa68699babe2f852fe3b19d5df9f49
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:32:53 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=68

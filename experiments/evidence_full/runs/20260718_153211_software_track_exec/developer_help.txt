@@ -1,0 +1,44 @@
+                                                                                
+ Usage: pymobiledevice3 developer [OPTIONS] COMMAND [ARGS]...                   
+                                                                                
+ Developer tooling for iOS devices (requires Developer Mode + mounted           
+ DeveloperDiskImage).                                                           
+                                                                                
+ These commands require the DeveloperDiskImage.dmg to be mounted on the device  
+ prior                                                                          
+ to execution. You can achieve this using:                                      
+                                                                                
+ pymobiledevice3 mounter mount                                                  
+                                                                                
+ Also, starting at iOS 17.0, a tunnel must be created to the device for the     
+ services                                                                       
+ to be accessible. Therefore, every CLI command is retried with a `--tunnel`    
+ option                                                                         
+ for implicitly accessing tunneld when necessary                                
+                                                                                
+╭─ Options ────────────────────────────────────────────────────────────────────╮
+│ --install-completion            Install completion for the current shell.    │
+│ --show-completion               Show completion for the current shell, to    │
+│                                 copy it or customize the installation.       │
+│ --help                -h        Show this message and exit.                  │
+╰──────────────────────────────────────────────────────────────────────────────╯
+╭─ Commands ───────────────────────────────────────────────────────────────────╮
+│ shell              Open an IPython shell connected to a developer service    │
+│                    (for exploration/R&D).                                    │
+│ screenshot         Capture a PNG screenshot (Depcrecated API).               │
+│ dvt                Drive DVT instrumentation APIs (process control, metrics, │
+│                    traces).                                                  │
+│ fetch-symbols      Download the DSC (and dyld) from the device               │
+│ simulate-location  Simulate GPS location on iOS versions below 17 (set,      │
+│                    clear, or replay GPX routes).                             │
+│ accessibility      Interact with accessibility-related features              │
+│ debugserver        Start and drive debugserver sessions (RSD for iOS 17+,    │
+│                    usbmux for older).                                        │
+│ arbitration        Mark/unmark a device as "in-use" to avoid conflicts with  │
+│                    other tools.                                              │
+│ core-device        Access DeveloperDiskImage services (files, processes, app │
+│                    launch, diagnostics).                                     │
+│ wda                Interact with WebDriverAgent (launch apps and tap         │
+│                    elements).                                                │
+╰──────────────────────────────────────────────────────────────────────────────╯
+

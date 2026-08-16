@@ -1,0 +1,21 @@
+Executable=/System/Library/CoreServices/ManagedClient.app/Contents/PlugIns/iCal.profileDomainPlugin/Contents/MacOS/iCal
+Identifier=com.apple.managedclient.profileplugin.iCal
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=1091 flags=0x0(none) hashes=27+3 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=decc4bd365296b9e66525fac42a63c1d95e0092c
+CandidateCDHashFull sha256=decc4bd365296b9e66525fac42a63c1d95e0092c41717f4584e62aba216786ca
+Hash choices=sha256
+CMSDigest=decc4bd365296b9e66525fac42a63c1d95e0092c41717f4584e62aba216786ca
+CMSDigestType=2
+CDHash=decc4bd365296b9e66525fac42a63c1d95e0092c
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 7:53:27 AM
+Info.plist entries=21
+TeamIdentifier=not set
+Sealed Resources version=2 rules=3 files=0
+Internal requirements count=1 size=92

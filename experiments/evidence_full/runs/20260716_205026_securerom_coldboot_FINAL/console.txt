@@ -1,0 +1,11 @@
+OUT=evidence/runs/20260716_205026_securerom_coldboot_FINAL
+=== FINAL CONSUMER COLDBOOT DFU WATCH ===
+OPERATOR JETZT:
+  1) USB-C am HomePod ABZIEHEN
+  2) genau ~5 Sekunden warten (Power-Loss)
+  3) wieder am Mac ANSTECKEN
+Polling 50ms — warte auf none…
+TIMEOUT_NO_UNPLUG
+META {'start_utc': '2026-07-16T18:50:26Z', 'interval_ms': 50, 'require_power_loss_s': 5.0, 'seen_1227': 0, 'seen_f014': 0, 'power_loss_s': 0.0, 'operator_valid_5s': False, 'end_utc': '2026-07-16T18:53:26Z'}
+COUNTS {'0x12B0': 2400}
+DONE

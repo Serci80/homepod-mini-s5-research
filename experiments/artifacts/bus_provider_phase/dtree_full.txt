@@ -1,0 +1,4269 @@
+device-tree:
+  platform-name: ""
+  secure-root-prefix: "md"
+  model-number: "syscfg/Mod#/0x20,zeroes/0x20"
+  device_type: "bootrom"
+  regulatory-model-number: "syscfg/RMd#/0x20"
+  country-of-origin: "syscfg/Coor"
+  target-type: "B520"
+  model: "AudioAccessory5,1"
+  device-tree-tag: "EmbeddedDeviceTrees-11156.120.31"
+  xlb-serial-number: "syscfg/XLB#"
+  manufacturer: "Apple Inc."
+  target-sub-type: "B520AP"
+  clock-frequency: 0
+  model-config: "syscfg/MdlC"
+    chosen:
+      dram-vendor: 0
+      unique-device-id: 0
+      max-env-var-data-size: 0
+      AAPL,phandle: 2
+      bootp-response: 0
+      development-cert: 0
+      firmware-version: 0
+      mac-address-ethernet0: "macaddr/ethaddr,syscfg/EMac/6"
+      protected-data-access: 1
+      software-bundle-version: "syscfg/SBVr/0x10,zeroes/0x10"
+        manifest-properties:
+          UnusedIntegerProperty0: 0
+          UnusedBooleanProperty4: 0
+          UnusedIntegerProperty13: 0
+          UnusedIntegerProperty1: 0
+          UnusedIntegerProperty3: 0
+          UnusedStringProperty2: 0
+          UnusedStringProperty5: 0
+          UnusedBooleanProperty11: 0
+          UnusedIntegerProperty15: 0
+          UnusedBooleanProperty5: 0
+          UnusedIntegerProperty16: 0
+          UnusedBooleanProperty1: 0
+          UnusedBooleanProperty8: 0
+          UnusedIntegerProperty10: 0
+          UnusedIntegerProperty18: 0
+          UnusedIntegerProperty8: 0
+          UnusedBooleanProperty19: 0
+          UnusedBooleanProperty15: 0
+          UnusedIntegerProperty19: 0
+          UnusedBooleanProperty7: 0
+          UnusedBooleanProperty2: 0
+          UnusedIntegerProperty6: 0
+          UnusedBooleanProperty18: 0
+          UnusedIntegerProperty2: 0
+          UnusedIntegerProperty9: 0
+          UnusedStringProperty8: 0
+          UnusedStringProperty6: 0
+          UnusedBooleanProperty0: 0
+          UnusedBooleanProperty16: 0
+          UnusedStringProperty0: 0
+          UnusedIntegerProperty4: 0
+          UnusedBooleanProperty17: 0
+          UnusedIntegerProperty12: 0
+          UnusedIntegerProperty17: 0
+          UnusedIntegerProperty5: 0
+          UnusedBooleanProperty9: 0
+          UnusedBooleanProperty10: 0
+          UnusedIntegerProperty14: 0
+          UnusedIntegerProperty7: 0
+          UnusedStringProperty9: 0
+          UnusedBooleanProperty14: 0
+          UnusedIntegerProperty11: 0
+          AAPL,phandle: 3
+          UnusedBooleanProperty12: 0
+          UnusedStringProperty1: 0
+          UnusedStringProperty4: 0
+          UnusedBooleanProperty13: 0
+          UnusedStringProperty7: 0
+          UnusedBooleanProperty3: 0
+          UnusedBooleanProperty6: 0
+          UnusedStringProperty3: 0
+        manifest-object-properties:
+          UnusedStringProperty3: 0
+          UnusedIntegerProperty4: 0
+          UnusedBooleanProperty15: 0
+          UnusedStringProperty4: 0
+          UnusedBooleanProperty11: 0
+          UnusedStringProperty6: 0
+          UnusedBooleanProperty4: 0
+          UnusedBooleanProperty7: 0
+          UnusedBooleanProperty3: 0
+          UnusedBooleanProperty5: 0
+          UnusedStringProperty0: 0
+          UnusedBooleanProperty19: 0
+          UnusedIntegerProperty7: 0
+          UnusedIntegerProperty19: 0
+          UnusedIntegerProperty17: 0
+          UnusedStringProperty7: 0
+          UnusedIntegerProperty2: 0
+          UnusedStringProperty8: 0
+          UnusedIntegerProperty16: 0
+          UnusedBooleanProperty17: 0
+          UnusedBooleanProperty0: 0
+          UnusedIntegerProperty6: 0
+          UnusedBooleanProperty18: 0
+          UnusedBooleanProperty6: 0
+          UnusedIntegerProperty9: 0
+          UnusedBooleanProperty16: 0
+          UnusedIntegerProperty13: 0
+          UnusedIntegerProperty8: 0
+          UnusedBooleanProperty10: 0
+          AAPL,phandle: 4
+          UnusedBooleanProperty1: 0
+          UnusedIntegerProperty0: 0
+          UnusedBooleanProperty13: 0
+          UnusedStringProperty5: 0
+          UnusedBooleanProperty2: 0
+          UnusedIntegerProperty5: 0
+          UnusedBooleanProperty9: 0
+          UnusedIntegerProperty18: 0
+          UnusedBooleanProperty8: 0
+          UnusedIntegerProperty14: 0
+          UnusedIntegerProperty15: 0
+          UnusedBooleanProperty14: 0
+          UnusedIntegerProperty1: 0
+          UnusedStringProperty9: 0
+          UnusedStringProperty1: 0
+          UnusedIntegerProperty12: 0
+          UnusedIntegerProperty3: 0
+          UnusedIntegerProperty10: 0
+          UnusedStringProperty2: 0
+          UnusedIntegerProperty11: 0
+          UnusedBooleanProperty12: 0
+        boot-object-manifests:
+          AAPL,phandle: 5
+        secure-boot-hashes:
+          AAPL,phandle: 6
+        dynamic-object-map:
+          AAPL,phandle: 7
+        memory-map:
+          MemoryMapReserved-11: 0
+          MemoryMapReserved-0: 0
+          MemoryMapReserved-15: 0
+          MemoryMapReserved-6: 0
+          MemoryMapReserved-1: 0
+          MemoryMapReserved-9: 0
+          MemoryMapReserved-7: 0
+          MemoryMapReserved-12: 0
+          MemoryMapReserved-3: 0
+          MemoryMapReserved-10: 0
+          MemoryMapReserved-13: 0
+          MemoryMapReserved-4: 0
+          MemoryMapReserved-14: 0
+          MemoryMapReserved-5: 0
+          AAPL,phandle: 8
+          MemoryMapReserved-2: 0
+          MemoryMapReserved-8: 0
+          kernel-only: "true"
+        carveout-memory-map:
+          AAPL,phandle: 9
+        lock-regs:
+          AAPL,phandle: 10
+            amcc:
+              AAPL,phandle: 11
+                amcc-ctrr-a:
+                  AAPL,phandle: 12
+                amcc-ctrr-b:
+                  AAPL,phandle: 13
+                amcc-ctrr-c:
+                  AAPL,phandle: 14
+                amcc-ctrr-d:
+                  AAPL,phandle: 15
+        iBoot:
+          start-time: 0
+          populate-registry-time: 0
+          load-kernel-start: 0
+          debug-wait-start: 0
+          AAPL,phandle: 16
+        memory-report:
+            zeroization-report:
+              AAPL,phandle: 18
+          AAPL,phandle: 17
+      uid-aes-key: 0
+      display-boot-rotation: 0
+      effective-security-mode-ap: 0
+      repair-status: "syscfg/rpcp"
+      consistent-debug-root: 0
+      disable-transport-rm: 0
+      cs-system-policy: "default"
+      mix-n-match-prevention-status: 0
+      secure-boot: 0
+      image4-supported: <nil>
+      max-env-partition: 0
+      image4-cert-type: 0
+      marketing-hardware-behavior: "syscfg/MkBH"
+      nvram-bank-size: 0
+      board-id: 0
+      root-matching: 0
+      nvram-bank-count: 0
+      nvram-current-bank: 0
+      ephemeral-storage: 0
+      mac-address-wifi0: "macaddr/wifiaddr,syscfg/WMac/6"
+      die-id: 0
+      coverglass-color: "syscfg/CLCG"
+      gid-aes-key: 0
+      allow-ap-nonce-retrieval: <nil>
+      effective-security-mode-sep: 0
+      display-rotation: 0
+      mac-address-bluetooth0: "macaddr/btaddr,syscfg/BMac/6"
+      boot-nonce: 0
+      cl4-entropy: 0
+      use-recovery-securityd: 0
+      unique-chip-id: 0
+      marketing-software-behavior: "syscfg/MkBS"
+      boot-manifest-hash: 0
+      effective-production-status-sep: 0
+      mac-address-ethernet1: "macaddr/ethaddr1,syscfg/EMc2/6"
+      host-os-information: 0
+      max-env-var-name-size: 0
+      display-corner-radius: 0
+      random-seed: 0
+      chip-id: 0
+      repair-environment: 0
+      certificate-production-status: 0
+      #address-cells: 2
+      darwinos-userspace-reboot: 0
+      effective-production-status-ap: 0
+      production-cert: 0
+      amfi-allows-trust-cache-load: 0
+      repair-history: "syscfg/RCHL"
+      isp-horizon: 0
+      cover-glass-material: "syscfg/CGMt"
+      nvram-proxy-data: 0
+      backing-color: "syscfg/CLBG"
+      disable-av-content-protection: 0
+      disable-accessory-firmware: 0
+      sepfw-load-at-boot: 1
+      display-scale: 0
+      amfi-only-platform-code: 1
+      dram-vendor-id: 0
+      certificate-security-mode: 0
+      darwinos-security-environment: 0
+      backing-glass-material: "syscfg/BGMt"
+      software-behavior: "syscfg/SwBh/0x10,zeroes/0x10"
+      unrestricted-subsystem-root: 0
+      osenvironment: 0
+      enclosure-material: "syscfg/EnMt"
+      sidp-rom-manifest-hash: 0
+      system-trusted: 0
+      crypto-hash-method: "sha2-384"
+      boot-type: "local"
+      housing-color: "syscfg/CLHS"
+      debug-enabled: 0
+    options:
+      AAPL,phandle: 19
+    cpus:
+      #size-cells: 0
+      AAPL,phandle: 20
+        cpu0:
+          AAPL,phandle: 21
+          cpu-id: 0
+            function-error_handler: "HrrE"
+            compatible: "apple,tempest"
+            compatible: "ARM,v8"
+          function-ipi_dispatch: "HAAAAERJUEmgAQAA"
+          clock-frequency: 0
+          device_type: "cpu"
+          cpu-version: 0
+          memory-frequency: 0
+            interrupts: "/"
+          peripheral-frequency: 0
+          state: "running"
+          function-enable_core: "HgAAAGVyb0MBAAAA"
+          cpu-impl-reg: "AAAFCAIAAAAAEAAAAAAAAA=="
+          function-ipi_dispatch_other: "HAAAAERJUEmhAQAA"
+          fixed-frequency: 0
+          bus-frequency: 0
+          timebase-frequency: 0
+            function-cpu_idle: "Iupc"
+          l2-cache-size: 0x200000
+          interrupt-parent: 28
+          reg-private: 0x208010000
+          l2-cache-id: 0
+          coresight-reg: "AAABCAIAAAAAAAQAAAAAAA=="
+          reg: 0
+        cpu1:
+          function-enable_core: "HgAAAGVyb0MCAAAA"
+          state: "waiting"
+          AAPL,phandle: 22
+          device_type: "cpu"
+          cpu-id: 1
+          cpu-impl-reg: "AAAVCAIAAAAAEAAAAAAAAA=="
+          function-ipi_dispatch_other: "HAAAAERJUEmjAQAA"
+          function-error_handler: "GwAAAEhyckUBAAAA"
+          reg-private: 0x208110000
+            function-cpu_idle: "Iupc"
+          interrupt-parent: 28
+            interrupts: "2"
+          l2-cache-id: 0
+          function-ipi_dispatch: "HAAAAERJUEmiAQAA"
+            compatible: "apple,tempest"
+            compatible: "ARM,v8"
+          reg: 1
+          coresight-reg: "AAARCAIAAAAAAAQAAAAAAA=="
+          l2-cache-size: 0x200000
+      #address-cells: 1
+    aliases:
+      AAPL,phandle: 23
+    memory:
+      reg: 0
+      AAPL,phandle: 24
+      device_type: "memory"
+    pram:
+      device_type: "pram"
+      reg: addr=0x0 sz=0x0
+      AAPL,phandle: 25
+    vram:
+      reg: addr=0x0 sz=0x0
+      AAPL,phandle: 26
+      device_type: "vram"
+    arm-io:
+      chip-revision: 0
+      #size-cells: 2
+        function-clock_gate: "Gklc"
+      compatible: "arm-io,t8006"
+      soc-generation: "M9"
+      AAPL,phandle: 27
+      iommu-present: <nil>
+      ranges: "AAAAAAAAAAAAAAAAAgAAAAAAAAABAAAAAAAAAAQAAAAAAAAABAAAAAAAAJAAAAAAAAAAAAYAAAAAAAAABgAAAAAAAAACAAAA"
+      usbphy-frequency: 0
+        function-power_gate: "Grwp"
+      clock-frequencies: 0
+        reg: addr=0x208050000 sz=0x1000
+        reg: addr=0x208150000 sz=0x1000
+      device_type: "t8006-io"
+      #address-cells: 2
+        aic:
+          #address-cells: 0
+          ipid-mask: "DwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=="
+          aic-version: 2
+          #shared-timestamps: 16
+          AAPL,phandle: 28
+          device_type: "interrupt-controller"
+            target-destinations: "/"
+            target-destinations: "2"
+          #interrupt-cells: 1
+          #main-cpus: 2
+          compatible: "aic,1"
+          interrupt-controller: "master"
+          reg: addr=0x2d180000 sz=0x8000
+        aic-timebase:
+          reg: addr=0x2d188000 sz=0x1000
+          AAPL,phandle: 29
+          device_type: "timer"
+        pmgr:
+          interrupt-parent: 28
+          device_type: "pmgr"
+          dcs-tvm: 1
+          dvd-threshold-us: 0x3e8
+            ckocks: "LPPLL_FAST"
+          bridge-reg-index: "
+"
+          compatible: "pmgr1,t8006"
+          optional-bridge-mask: 802
+          noise-hack: 1
+          clpc: 1
+          pmgr-dock-fifo-channel: 3
+          total-rails-leakage: 0
+          cpu-apsc: 1
+          ap-wake-interrupts: "AAAAAAMAAABBT1AuUlRQV2FrZXVwQVAAAAAAAAAAAAAAAAAAAAAAAA=="
+          voltage-states7: "AAAAAAAAAAABAAAAAAAAAA=="
+          perf-domains: "AAAAAQAAAAAsAQAAU09DAAAAAAAAAAAAAAAAAAEBAQIAAAAAAAAAAENQVQAAAAAAAAAAAAAAAAAAAAADAAAAACwBAABERFIAAAAAAAAAAAAAAAAABwwABgAAAAAsAQAASE9UAAAAAAAAAAAAAAAAAAcEAAcAAAAALAEAAE1BUkNPTkkAAAAAAAAAAAA="
+          events: "AAABASAAHwBTTFBfRERSAAAAAAAAAAAAAAABAiIAIQBBV0FLRQAAAAAAAAAAAAAAAAABAyQAIwBBV0FLRV9IT1QAAAAAAAAAAAABBCYAJQBTTFBfUzJSAAAAAAAAAAAAAAABBUgCRwJTT0NIT1QwXzEAAAAAAAAAAAABBkoCSQJTT0NIT1QxXzAAAAAAAAAAAAABB2ICYQJTT0NfVk1BWAAAAAAAAAAAAAABCGQCYwJTT0NfVk5PTQAAAAAAAAAAAAABCWYCZQJTT0NfVk1JTgAAAAAAAAAAAAABCnICcQJEQ1NfVk1BWAAAAAAAAAAAAAABC3QCcwJEQ1NfVk5PTV9TUFBMTAAAAAABDHYCdQJEQ1NfVk5PTQAAAAAAAAAAAAABDXgCdwJEQ1NfVk1JTgAAAAAAAAAAAAABDnoCeQJEQ1NfNDhNSHoAAAAAAAAAAAAGD24CbQJEUk9PUF9OAAAAAAAAAAAAAAABECgAJwBERUVQX1dBSVQAAAAAAAAA"
+          #bridges: 14
+          ap-wake-sources: "AOP.GPIO."
+          devices: 
+            name: "CPU0"
+            index: 0
+            flag: 0
+            id1: 1
+            id2: 0
+            alias: 0
+            map: 5
+            unk1: 1
+            unk2: 0
+            unk3: 0
+            unk4: 0
+          devices: 
+            name: "CPU1"
+            index: 1
+            flag: 0
+            id1: 2
+            id2: 0
+            alias: 0
+            map: 5
+            unk1: 2
+            unk2: 0
+            unk3: 0
+            unk4: 0
+          devices: 
+            name: "CPM"
+            index: 8
+            flag: 0
+            id1: 3
+            id2: 0
+            alias: 0
+            map: 5
+            unk1: 0
+            unk2: 0
+            unk3: 0
+            unk4: 0
+          devices: 
+            name: "AIC"
+            index: 0
+            flag: 1
+            id1: 4
+            id2: 0
+            alias: 0
+            map: 6
+            unk1: 0
+            unk2: 0
+            unk3: 0
+            unk4: 0
+          devices: 
+            name: "GPIO"
+            index: 1
+            flag: 1
+            id1: 5
+            id2: 0
+            alias: 0
+            map: 6
+            unk1: 0
+            unk2: 0
+            unk3: 0
+            unk4: 0
+          devices: 
+            name: "ISPSENS0"
+            index: 2
+            flag: 0
+            id1: 6
+            id2: 0
+            alias: 0
+            map: 6
+            unk1: 0
+            unk2: 0
+            unk3: 0
+            unk4: 0
+          devices: 
+            name: "SBR"
+            index: 4
+            flag: 33
+            id1: 244
+            id2: 0
+            alias: 0
+            map: 6
+            unk1: 0
+            unk2: 0
+            unk3: 0
+            unk4: 0
+          devices: 
+            name: "SBR_NUB_BUSIF"
+            index: 5
+            flag: 33
+            id1: 8
+            id2: 0
+            alias: 0
+            map: 6
+            unk1: 0
+            unk2: 0
+            unk3: 0
+            unk4: 0
+          devices: 
+            name: "SBR_SUE_BUSIF"
+            index: 6
+            flag: 32
+            id1: 9
+            id2: 0
+            alias: 0
+            map: 6
+            unk1: 0
+            unk2: 0
+            unk3: 0
+            unk4: 0
+          devices: 
+            name: "SBR_SIO_BUSIF"
+            index: 7
+            flag: 32
+            id1: 10
+            id2: 0
+            alias: 0
+            map: 6
+            unk1: 0
+            unk2: 0
+            unk3: 0
+            unk4: 0
+          devices: 
+            name: "SBR_PMS_BUSIF"
+            index: 8
+            flag: 33
+            id1: 11
+            id2: 0
+            alias: 0
+            map: 6
+            unk1: 0
+            unk2: 0
+            unk3: 0
+            unk4: 0
+          devices: 
+            name: "SIO"
+            index: 9
+            flag: 32
+            id1: 12
+            id2: 0
+            alias: 10
+            map: 6
+            unk1: 0
+            unk2: 0
+            unk3: 0
+            unk4: 0
+          devices: 
+            name: "PWM0"
+            index: 10
+            flag: 0
+            id1: 13
+            id2: 0
+            alias: 12
+            map: 6
+            unk1: 0
+            unk2: 0
+            unk3: 0
+            unk4: 0
+          devices: 
+            name: "I2C0"
+            index: 11
+            flag: 0
+            id1: 14
+            id2: 0
+            alias: 12
+            map: 6
+            unk1: 0
+            unk2: 0
+            unk3: 0
+            unk4: 0
+          devices: 
+            name: "I2C1"
+            index: 12
+            flag: 0
+            id1: 15
+            id2: 0
+            alias: 12
+            map: 6
+            unk1: 0
+            unk2: 0
+            unk3: 0
+            unk4: 0
+          devices: 
+            name: "I2C2"
+            index: 13
+            flag: 0
+            id1: 16
+            id2: 0
+            alias: 12
+            map: 6
+            unk1: 0
+            unk2: 0
+            unk3: 0
+            unk4: 0
+          devices: 
+            name: "I2C3"
+            index: 14
+            flag: 0
+            id1: 17
+            id2: 0
+            alias: 12
+            map: 6
+            unk1: 0
+            unk2: 0
+            unk3: 0
+            unk4: 0
+          devices: 
+            name: "SPI_P"
+            index: 15
+            flag: 1
+            id1: 18
+            id2: 0
+            alias: 12
+            map: 6
+            unk1: 0
+            unk2: 0
+            unk3: 0
+            unk4: 0
+          devices: 
+            name: "SPI0"
+            index: 16
+            flag: 0
+            id1: 19
+            id2: 0
+            alias: 18
+            map: 6
+            unk1: 0
+            unk2: 0
+            unk3: 0
+            unk4: 0
+          devices: 
+            name: "SPI1"
+            index: 17
+            flag: 0
+            id1: 20
+            id2: 0
+            alias: 18
+            map: 6
+            unk1: 0
+            unk2: 0
+            unk3: 0
+            unk4: 0
+          devices: 
+            name: "SPI2"
+            index: 18
+            flag: 0
+            id1: 21
+            id2: 0
+            alias: 18
+            map: 6
+            unk1: 0
+            unk2: 0
+            unk3: 0
+            unk4: 0
+          devices: 
+            name: "UART_P"
+            index: 19
+            flag: 1
+            id1: 22
+            id2: 0
+            alias: 12
+            map: 6
+            unk1: 0
+            unk2: 0
+            unk3: 0
+            unk4: 0
+          devices: 
+            name: "UART0"
+            index: 20
+            flag: 1
+            id1: 23
+            id2: 0
+            alias: 22
+            map: 6
+            unk1: 0
+            unk2: 0
+            unk3: 0
+            unk4: 0
+          devices: 
+            name: "UART1"
+            index: 21
+            flag: 1
+            id1: 24
+            id2: 0
+            alias: 22
+            map: 6
+            unk1: 0
+            unk2: 0
+            unk3: 0
+            unk4: 0
+          devices: 
+            name: "UART2"
+            index: 22
+            flag: 1
+            id1: 25
+            id2: 0
+            alias: 22
+            map: 6
+            unk1: 0
+            unk2: 0
+            unk3: 0
+            unk4: 0
+          devices: 
+            name: "UART3"
+            index: 23
+            flag: 1
+            id1: 26
+            id2: 0
+            alias: 22
+            map: 6
+            unk1: 0
+            unk2: 0
+            unk3: 0
+            unk4: 0
+          devices: 
+            name: "UART4"
+            index: 24
+            flag: 1
+            id1: 27
+            id2: 0
+            alias: 22
+            map: 6
+            unk1: 0
+            unk2: 0
+            unk3: 0
+            unk4: 0
+          devices: 
+            name: "UART5"
+            index: 25
+            flag: 1
+            id1: 28
+            id2: 0
+            alias: 22
+            map: 6
+            unk1: 0
+            unk2: 0
+            unk3: 0
+            unk4: 0
+          devices: 
+            name: "UART6"
+            index: 26
+            flag: 1
+            id1: 29
+            id2: 0
+            alias: 22
+            map: 6
+            unk1: 0
+            unk2: 0
+            unk3: 0
+            unk4: 0
+          devices: 
+            name: "UART7"
+            index: 27
+            flag: 1
+            id1: 30
+            id2: 0
+            alias: 22
+            map: 6
+            unk1: 0
+            unk2: 0
+            unk3: 0
+            unk4: 0
+          devices: 
+            name: "IOMUX"
+            index: 28
+            flag: 33
+            id1: 31
+            id2: 0
+            alias: 0
+            map: 6
+            unk1: 0
+            unk2: 0
+            unk3: 0
+            unk4: 0
+          devices: 
+            name: "SIO_CPU"
+            index: 29
+            flag: 33
+            id1: 32
+            id2: 0
+            alias: 12
+            map: 6
+            unk1: 67108864
+            unk2: 0
+            unk3: 0
+            unk4: 0
+          devices: 
+            name: "AES"
+            index: 30
+            flag: 0
+            id1: 33
+            id2: 0
+            alias: 12
+            map: 6
+            unk1: 0
+            unk2: 0
+            unk3: 0
+            unk4: 0
+          devices: 
+            name: "AUDIO_FAB"
+            index: 31
+            flag: 33
+            id1: 34
+            id2: 0
+            alias: 12
+            map: 6
+            unk1: 0
+            unk2: 0
+            unk3: 0
+            unk4: 0
+          devices: 
+            name: "AUDIO"
+            index: 0
+            flag: 1
+            id1: 35
+            id2: 0
+            alias: 34
+            map: 7
+            unk1: 0
+            unk2: 0
+            unk3: 0
+            unk4: 0
+          devices: 
+            name: "MCA0"
+            index: 1
+            flag: 0
+            id1: 36
+            id2: 0
+            alias: 35
+            map: 7
+            unk1: 0
+            unk2: 0
+            unk3: 0
+            unk4: 0
+          devices: 
+            name: "MCA1"
+            index: 2
+            flag: 0
+            id1: 37
+            id2: 0
+            alias: 35
+            map: 7
+            unk1: 0
+            unk2: 0
+            unk3: 0
+            unk4: 0
+          devices: 
+            name: "MCA2"
+            index: 3
+            flag: 0
+            id1: 38
+            id2: 0
+            alias: 35
+            map: 7
+            unk1: 0
+            unk2: 0
+            unk3: 0
+            unk4: 0
+          devices: 
+            name: "HFD"
+            index: 4
+            flag: 0
+            id1: 39
+            id2: 0
+            alias: 35
+            map: 7
+            unk1: 0
+            unk2: 0
+            unk3: 0
+            unk4: 0
+          devices: 
+            name: "MCC"
+            index: 5
+            flag: 33
+            id1: 40
+            id2: 0
+            alias: 0
+            map: 7
+            unk1: 0
+            unk2: 0
+            unk3: 0
+            unk4: 0
+          devices: 
+            name: "DCS0"
+            index: 6
+            flag: 33
+            id1: 41
+            id2: 0
+            alias: 0
+            map: 7
+            unk1: 0
+            unk2: 0
+            unk3: 0
+            unk4: 0
+          devices: 
+            name: "SUE"
+            index: 7
+            flag: 0
+            id1: 42
+            id2: 0
+            alias: 9
+            map: 7
+            unk1: 0
+            unk2: 0
+            unk3: 0
+            unk4: 0
+          devices: 
+            name: "USB2HOST0"
+            index: 8
+            flag: 1
+            id1: 43
+            id2: 0
+            alias: 42
+            map: 7
+            unk1: 0
+            unk2: 0
+            unk3: 0
+            unk4: 0
+          devices: 
+            name: "USB2DEV"
+            index: 9
+            flag: 1
+            id1: 44
+            id2: 0
+            alias: 42
+            map: 7
+            unk1: 0
+            unk2: 0
+            unk3: 0
+            unk4: 0
+          devices: 
+            name: "ETH"
+            index: 10
+            flag: 0
+            id1: 45
+            id2: 0
+            alias: 42
+            map: 7
+            unk1: 0
+            unk2: 0
+            unk3: 0
+            unk4: 0
+          devices: 
+            name: "SDIO"
+            index: 11
+            flag: 0
+            id1: 46
+            id2: 0
+            alias: 42
+            map: 7
+            unk1: 0
+            unk2: 0
+            unk3: 0
+            unk4: 0
+          devices: 
+            name: "SMX"
+            index: 12
+            flag: 33
+            id1: 47
+            id2: 0
+            alias: 0
+            map: 7
+            unk1: 0
+            unk2: 0
+            unk3: 0
+            unk4: 0
+          devices: 
+            name: "SF"
+            index: 13
+            flag: 33
+            id1: 48
+            id2: 0
+            alias: 0
+            map: 7
+            unk1: 0
+            unk2: 0
+            unk3: 0
+            unk4: 0
+          devices: 
+            name: "RTMUX"
+            index: 14
+            flag: 32
+            id1: 49
+            id2: 0
+            alias: 0
+            map: 7
+            unk1: 0
+            unk2: 0
+            unk3: 0
+            unk4: 12
+          devices: 
+            name: "DISP0_FE"
+            index: 15
+            flag: 0
+            id1: 50
+            id2: 0
+            alias: 49
+            map: 7
+            unk1: 0
+            unk2: 0
+            unk3: 0
+            unk4: 6
+          devices: 
+            name: "DISP0_BE"
+            index: 16
+            flag: 0
+            id1: 51
+            id2: 0
+            alias: 50
+            map: 7
+            unk1: 0
+            unk2: 0
+            unk3: 0
+            unk4: 0
+          devices: 
+            name: "MIPI_DSI"
+            index: 18
+            flag: 0
+            id1: 52
+            id2: 0
+            alias: 51
+            map: 7
+            unk1: 0
+            unk2: 0
+            unk3: 0
+            unk4: 0
+          devices: 
+            name: "MEDIA"
+            index: 30
+            flag: 32
+            id1: 53
+            id2: 0
+            alias: 0
+            map: 7
+            unk1: 0
+            unk2: 0
+            unk3: 0
+            unk4: 13
+          devices: 
+            name: "MEDIA_BUSIF"
+            index: 31
+            flag: 32
+            id1: 54
+            id2: 0
+            alias: 53
+            map: 7
+            unk1: 0
+            unk2: 0
+            unk3: 0
+            unk4: 11
+          devices: 
+            name: "JPG"
+            index: 0
+            flag: 32
+            id1: 55
+            id2: 0
+            alias: 54
+            map: 8
+            unk1: 0
+            unk2: 0
+            unk3: 0
+            unk4: 1
+          devices: 
+            name: "VDEC0"
+            index: 1
+            flag: 32
+            id1: 56
+            id2: 0
+            alias: 54
+            map: 8
+            unk1: 0
+            unk2: 0
+            unk3: 0
+            unk4: 0
+          devices: 
+            name: "MSR"
+            index: 3
+            flag: 32
+            id1: 57
+            id2: 0
+            alias: 53
+            map: 8
+            unk1: 0
+            unk2: 0
+            unk3: 0
+            unk4: 0
+          devices: 
+            name: "ANS2"
+            index: 4
+            flag: 33
+            id1: 58
+            id2: 0
+            alias: 0
+            map: 8
+            unk1: 0
+            unk2: 0
+            unk3: 0
+            unk4: 10
+          devices: 
+            name: "APCIE_GP"
+            index: 5
+            flag: 32
+            id1: 59
+            id2: 0
+            alias: 58
+            map: 8
+            unk1: 0
+            unk2: 0
+            unk3: 0
+            unk4: 0
+          devices: 
+            name: "APCIE_RC_CORE0"
+            index: 7
+            flag: 1
+            id1: 60
+            id2: 0
+            alias: 0
+            map: 8
+            unk1: 0
+            unk2: 0
+            unk3: 0
+            unk4: 0
+          devices: 
+            name: "APCIE_RC_CORE1"
+            index: 8
+            flag: 1
+            id1: 61
+            id2: 0
+            alias: 0
+            map: 8
+            unk1: 0
+            unk2: 0
+            unk3: 0
+            unk4: 0
+          devices: 
+            name: "GFX"
+            index: 9
+            flag: 32
+            id1: 62
+            id2: 0
+            alias: 0
+            map: 8
+            unk1: 0
+            unk2: 0
+            unk3: 0
+            unk4: 7
+          devices: 
+            name: "ISP"
+            index: 11
+            flag: 0
+            id1: 63
+            id2: 0
+            alias: 49
+            map: 8
+            unk1: 0
+            unk2: 0
+            unk3: 0
+            unk4: 5
+          devices: 
+            name: "VENC_CPU"
+            index: 12
+            flag: 32
+            id1: 64
+            id2: 0
+            alias: 53
+            map: 8
+            unk1: 0
+            unk2: 0
+            unk3: 0
+            unk4: 2
+          devices: 
+            name: "VENC_PIPE"
+            index: 13
+            flag: 0
+            id1: 65
+            id2: 0
+            alias: 64
+            map: 8
+            unk1: 0
+            unk2: 0
+            unk3: 0
+            unk4: 0
+          devices: 
+            name: "VENC_ME"
+            index: 14
+            flag: 0
+            id1: 66
+            id2: 0
+            alias: 64
+            map: 8
+            unk1: 0
+            unk2: 0
+            unk3: 0
+            unk4: 0
+          devices: 
+            name: "AVD_SYS"
+            index: 15
+            flag: 32
+            id1: 67
+            id2: 0
+            alias: 53
+            map: 8
+            unk1: 0
+            unk2: 0
+            unk3: 0
+            unk4: 3
+          devices: 
+            name: "ANE_SYS"
+            index: 17
+            flag: 0
+            id1: 68
+            id2: 0
+            alias: 53
+            map: 8
+            unk1: 0
+            unk2: 0
+            unk3: 0
+            unk4: 4
+          devices: 
+            name: "SEP"
+            index: 0
+            flag: 33
+            id1: 69
+            id2: 0
+            alias: 0
+            map: 9
+            unk1: 0
+            unk2: 0
+            unk3: 0
+            unk4: 0
+          devices: 
+            name: "APCIE"
+            index: 0
+            flag: 1
+            id1: 70
+            id2: 0
+            alias: 0
+            map: 10
+            unk1: 0
+            unk2: 0
+            unk3: 0
+            unk4: 8
+          devices: 
+            name: "DISP0_GP0"
+            index: 6
+            flag: 32
+            id1: 71
+            id2: 0
+            alias: 52
+            map: 11
+            unk1: 0
+            unk2: 0
+            unk3: 0
+            unk4: 0
+          devices: 
+            name: "DISP0_GP1"
+            index: 7
+            flag: 32
+            id1: 72
+            id2: 0
+            alias: 71
+            map: 11
+            unk1: 0
+            unk2: 0
+            unk3: 0
+            unk4: 0
+          devices: 
+            name: "DISP0_PPP"
+            index: 8
+            flag: 32
+            id1: 73
+            id2: 0
+            alias: 72
+            map: 11
+            unk1: 0
+            unk2: 0
+            unk3: 0
+            unk4: 0
+          devices: 
+            name: "SMC_FABRIC"
+            index: 0
+            flag: 48
+            id1: 84
+            id2: 0
+            alias: 0
+            map: 0
+            unk1: 0
+            unk2: 0
+            unk3: 0
+            unk4: 0
+          devices: 
+            name: "DEBUG"
+            index: 10
+            flag: 1
+            id1: 85
+            id2: 0
+            alias: 0
+            map: 0
+            unk1: 0
+            unk2: 0
+            unk3: 0
+            unk4: 0
+          devices: 
+            name: "SPMI"
+            index: 11
+            flag: 33
+            id1: 86
+            id2: 0
+            alias: 0
+            map: 0
+            unk1: 0
+            unk2: 0
+            unk3: 0
+            unk4: 0
+          devices: 
+            name: "AOP_SPI0"
+            index: 0
+            flag: 57
+            id1: 99
+            id2: 0
+            alias: 0
+            map: 0
+            unk1: 0
+            unk2: 0
+            unk3: 0
+            unk4: 0
+          devices: 
+            name: "AOP_SPI1"
+            index: 30
+            flag: 41
+            id1: 100
+            id2: 0
+            alias: 0
+            map: 0
+            unk1: 0
+            unk2: 0
+            unk3: 0
+            unk4: 0
+          devices: 
+            name: "AOP_SPI2"
+            index: 31
+            flag: 41
+            id1: 101
+            id2: 0
+            alias: 0
+            map: 0
+            unk1: 0
+            unk2: 0
+            unk3: 0
+            unk4: 0
+          devices: 
+            name: "AOP_I2CM1"
+            index: 12
+            flag: 1
+            id1: 104
+            id2: 0
+            alias: 0
+            map: 1
+            unk1: 0
+            unk2: 0
+            unk3: 0
+            unk4: 0
+          devices: 
+            name: "NUB_FABRIC"
+            index: 21
+            flag: 33
+            id1: 120
+            id2: 0
+            alias: 0
+            map: 1
+            unk1: 0
+            unk2: 0
+            unk3: 0
+            unk4: 0
+          devices: 
+            name: "NUB_SRAM"
+            index: 22
+            flag: 33
+            id1: 121
+            id2: 0
+            alias: 0
+            map: 1
+            unk1: 0
+            unk2: 0
+            unk3: 0
+            unk4: 0
+          devices: 
+            name: "SMC_CPU"
+            index: 23
+            flag: 48
+            id1: 122
+            id2: 0
+            alias: 0
+            map: 1
+            unk1: 0
+            unk2: 0
+            unk3: 0
+            unk4: 0
+          devices: 
+            name: "SMC_AON"
+            index: 0
+            flag: 48
+            id1: 123
+            id2: 0
+            alias: 0
+            map: 0
+            unk1: 0
+            unk2: 0
+            unk3: 0
+            unk4: 0
+          devices: 
+            name: "NUB_AON"
+            index: 12
+            flag: 33
+            id1: 126
+            id2: 0
+            alias: 0
+            map: 0
+            unk1: 0
+            unk2: 0
+            unk3: 0
+            unk4: 0
+          devices: 
+            name: "HENRY_BUSIF"
+            index: 0
+            flag: 41
+            id1: 128
+            id2: 0
+            alias: 0
+            map: 2
+            unk1: 0
+            unk2: 0
+            unk3: 0
+            unk4: 0
+          devices: 
+            name: "HENRY_BASE"
+            index: 1
+            flag: 41
+            id1: 129
+            id2: 0
+            alias: 128
+            map: 2
+            unk1: 0
+            unk2: 0
+            unk3: 0
+            unk4: 0
+          devices: 
+            name: "HENRY_MWS"
+            index: 0
+            flag: 57
+            id1: 130
+            id2: 0
+            alias: 129
+            map: 0
+            unk1: 0
+            unk2: 0
+            unk3: 0
+            unk4: 0
+          devices: 
+            name: "HENRY_ALLI"
+            index: 3
+            flag: 41
+            id1: 131
+            id2: 0
+            alias: 130
+            map: 2
+            unk1: 0
+            unk2: 0
+            unk3: 0
+            unk4: 0
+          devices: 
+            name: "HENRY_BT_BASE"
+            index: 0
+            flag: 57
+            id1: 132
+            id2: 0
+            alias: 131
+            map: 0
+            unk1: 0
+            unk2: 0
+            unk3: 0
+            unk4: 0
+          devices: 
+            name: "HENRY_BT_SOC"
+            index: 0
+            flag: 57
+            id1: 133
+            id2: 0
+            alias: 132
+            map: 0
+            unk1: 0
+            unk2: 0
+            unk3: 0
+            unk4: 0
+          devices: 
+            name: "HENRY_BT_BUSIF"
+            index: 0
+            flag: 57
+            id1: 134
+            id2: 0
+            alias: 133
+            map: 0
+            unk1: 0
+            unk2: 0
+            unk3: 0
+            unk4: 0
+          devices: 
+            name: "HENRY_BT_CPU"
+            index: 0
+            flag: 57
+            id1: 135
+            id2: 0
+            alias: 134
+            map: 0
+            unk1: 0
+            unk2: 0
+            unk3: 0
+            unk4: 0
+          devices: 
+            name: "HENRY_BT_SRAM"
+            index: 0
+            flag: 25
+            id1: 136
+            id2: 0
+            alias: 135
+            map: 0
+            unk1: 0
+            unk2: 0
+            unk3: 0
+            unk4: 0
+          devices: 
+            name: "HENRY_WL_BASE"
+            index: 0
+            flag: 57
+            id1: 137
+            id2: 0
+            alias: 131
+            map: 0
+            unk1: 0
+            unk2: 0
+            unk3: 0
+            unk4: 0
+          devices: 
+            name: "HENRY_WL_SOC"
+            index: 0
+            flag: 57
+            id1: 138
+            id2: 0
+            alias: 137
+            map: 0
+            unk1: 0
+            unk2: 0
+            unk3: 0
+            unk4: 0
+          devices: 
+            name: "HENRY_WL_BUSIF"
+            index: 0
+            flag: 57
+            id1: 139
+            id2: 0
+            alias: 138
+            map: 0
+            unk1: 0
+            unk2: 0
+            unk3: 0
+            unk4: 0
+          devices: 
+            name: "HENRY_WL_CPU"
+            index: 0
+            flag: 57
+            id1: 140
+            id2: 0
+            alias: 139
+            map: 0
+            unk1: 0
+            unk2: 0
+            unk3: 0
+            unk4: 0
+          devices: 
+            name: "AOP_FILTER"
+            index: 0
+            flag: 41
+            id1: 142
+            id2: 0
+            alias: 0
+            map: 0
+            unk1: 0
+            unk2: 0
+            unk3: 0
+            unk4: 0
+          devices: 
+            name: "AOP_BASE"
+            index: 1
+            flag: 41
+            id1: 143
+            id2: 0
+            alias: 0
+            map: 0
+            unk1: 0
+            unk2: 0
+            unk3: 0
+            unk4: 0
+          devices: 
+            name: "AOP_SCM"
+            index: 0
+            flag: 57
+            id1: 144
+            id2: 0
+            alias: 0
+            map: 0
+            unk1: 0
+            unk2: 0
+            unk3: 0
+            unk4: 0
+          devices: 
+            name: "AOP_CPU"
+            index: 4
+            flag: 41
+            id1: 145
+            id2: 0
+            alias: 0
+            map: 0
+            unk1: 0
+            unk2: 0
+            unk3: 0
+            unk4: 0
+          devices: 
+            name: "AOP_RTCPU"
+            index: 5
+            flag: 41
+            id1: 146
+            id2: 0
+            alias: 0
+            map: 0
+            unk1: 0
+            unk2: 0
+            unk3: 0
+            unk4: 0
+          devices: 
+            name: "AOP_SRAM"
+            index: 6
+            flag: 41
+            id1: 147
+            id2: 0
+            alias: 0
+            map: 0
+            unk1: 0
+            unk2: 0
+            unk3: 0
+            unk4: 0
+          devices: 
+            name: "AOP_RTSRAM"
+            index: 7
+            flag: 41
+            id1: 148
+            id2: 0
+            alias: 0
+            map: 0
+            unk1: 0
+            unk2: 0
+            unk3: 0
+            unk4: 0
+          devices: 
+            name: "SIO-DART"
+            index: 0
+            flag: 16
+            id1: 192
+            id2: 0
+            alias: 12
+            map: 0
+            unk1: 0
+            unk2: 0
+            unk3: 0
+            unk4: 0
+          devices: 
+            name: "SUE-DART"
+            index: 0
+            flag: 16
+            id1: 193
+            id2: 0
+            alias: 42
+            map: 0
+            unk1: 0
+            unk2: 0
+            unk3: 0
+            unk4: 0
+          devices: 
+            name: "GFX-SGX"
+            index: 0
+            flag: 16
+            id1: 194
+            id2: 0
+            alias: 62
+            map: 0
+            unk1: 0
+            unk2: 0
+            unk3: 0
+            unk4: 0
+          devices: 
+            name: "GFX-FENDER"
+            index: 0
+            flag: 16
+            id1: 195
+            id2: 0
+            alias: 62
+            map: 0
+            unk1: 0
+            unk2: 0
+            unk3: 0
+            unk4: 0
+          devices: 
+            name: "ANE-DART"
+            index: 0
+            flag: 16
+            id1: 196
+            id2: 0
+            alias: 68
+            map: 0
+            unk1: 0
+            unk2: 0
+            unk3: 0
+            unk4: 0
+          devices: 
+            name: "JPG-DART"
+            index: 0
+            flag: 16
+            id1: 197
+            id2: 0
+            alias: 55
+            map: 0
+            unk1: 0
+            unk2: 0
+            unk3: 0
+            unk4: 0
+          devices: 
+            name: "MSR-DART"
+            index: 0
+            flag: 16
+            id1: 198
+            id2: 0
+            alias: 57
+            map: 0
+            unk1: 0
+            unk2: 0
+            unk3: 0
+            unk4: 0
+          devices: 
+            name: "VENC-DART"
+            index: 0
+            flag: 16
+            id1: 199
+            id2: 0
+            alias: 66
+            map: 0
+            unk1: 0
+            unk2: 0
+            unk3: 0
+            unk4: 0
+          devices: 
+            name: "AVD-DART"
+            index: 0
+            flag: 16
+            id1: 200
+            id2: 0
+            alias: 67
+            map: 0
+            unk1: 0
+            unk2: 0
+            unk3: 0
+            unk4: 0
+          devices: 
+            name: "ISP-DART"
+            index: 0
+            flag: 16
+            id1: 204
+            id2: 0
+            alias: 63
+            map: 0
+            unk1: 0
+            unk2: 0
+            unk3: 0
+            unk4: 0
+          devices: 
+            name: "VENC-FAST"
+            index: 0
+            flag: 16
+            id1: 201
+            id2: 0
+            alias: 0
+            map: 0
+            unk1: 0
+            unk2: 0
+            unk3: 0
+            unk4: 0
+          devices: 
+            name: "AVD-FAST"
+            index: 0
+            flag: 16
+            id1: 202
+            id2: 0
+            alias: 0
+            map: 0
+            unk1: 0
+            unk2: 0
+            unk3: 0
+            unk4: 0
+          devices: 
+            name: "JPG-FAST"
+            index: 0
+            flag: 16
+            id1: 203
+            id2: 0
+            alias: 0
+            map: 0
+            unk1: 0
+            unk2: 0
+            unk3: 0
+            unk4: 0
+          devices: 
+            name: "ISP-FAST"
+            index: 0
+            flag: 16
+            id1: 205
+            id2: 0
+            alias: 0
+            map: 0
+            unk1: 0
+            unk2: 0
+            unk3: 0
+            unk4: 0
+          devices: 
+            name: "ANS2-V"
+            index: 0
+            flag: 16
+            id1: 206
+            id2: 0
+            alias: 58
+            map: 0
+            unk1: 0
+            unk2: 0
+            unk3: 0
+            unk4: 0
+          devices: 
+            name: "VENC_ME-V"
+            index: 0
+            flag: 16
+            id1: 207
+            id2: 0
+            alias: 66
+            map: 0
+            unk1: 0
+            unk2: 0
+            unk3: 0
+            unk4: 0
+          devices: 
+            name: "VENC_CPU-V"
+            index: 0
+            flag: 16
+            id1: 208
+            id2: 0
+            alias: 64
+            map: 0
+            unk1: 0
+            unk2: 0
+            unk3: 0
+            unk4: 0
+          devices: 
+            name: "DISP0-V"
+            index: 0
+            flag: 17
+            id1: 176
+            id2: 0
+            alias: 73
+            map: 0
+            unk1: 0
+            unk2: 0
+            unk3: 0
+            unk4: 0
+          devices: 
+            name: "DISP0-DART"
+            index: 0
+            flag: 17
+            id1: 182
+            id2: 0
+            alias: 73
+            map: 0
+            unk1: 0
+            unk2: 0
+            unk3: 0
+            unk4: 0
+          devices: 
+            name: "MIPI-DSI-V"
+            index: 0
+            flag: 17
+            id1: 184
+            id2: 0
+            alias: 73
+            map: 0
+            unk1: 0
+            unk2: 0
+            unk3: 0
+            unk4: 0
+          devices: 
+            name: "DISP-MIE-DPB"
+            index: 0
+            flag: 16
+            id1: 177
+            id2: 0
+            alias: 0
+            map: 0
+            unk1: 0
+            unk2: 0
+            unk3: 0
+            unk4: 0
+          devices: 
+            name: "DISP-FB-ACTIVE"
+            index: 0
+            flag: 16
+            id1: 178
+            id2: 0
+            alias: 0
+            map: 1
+            unk1: 0
+            unk2: 0
+            unk3: 0
+            unk4: 0
+          devices: 
+            name: "DISP-CARVEOUT"
+            index: 0
+            flag: 16
+            id1: 179
+            id2: 0
+            alias: 0
+            map: 0
+            unk1: 0
+            unk2: 0
+            unk3: 0
+            unk4: 0
+          devices: 
+            name: "CPU-BUSY"
+            index: 0
+            flag: 16
+            id1: 180
+            id2: 0
+            alias: 0
+            map: 0
+            unk1: 0
+            unk2: 0
+            unk3: 0
+            unk4: 0
+          devices: 
+            name: "CPU"
+            index: 0
+            flag: 16
+            id1: 181
+            id2: 0
+            alias: 0
+            map: 0
+            unk1: 3
+            unk2: 0
+            unk3: 0
+            unk4: 0
+          devices: 
+            name: "GFX-BUSY"
+            index: 0
+            flag: 16
+            id1: 183
+            id2: 0
+            alias: 0
+            map: 0
+            unk1: 3
+            unk2: 0
+            unk3: 0
+            unk4: 0
+          devices: 
+            name: "SOC-VNOM"
+            index: 0
+            flag: 16
+            id1: 240
+            id2: 0
+            alias: 0
+            map: 0
+            unk1: 0
+            unk2: 0
+            unk3: 0
+            unk4: 0
+          devices: 
+            name: "SOC-VMAX"
+            index: 0
+            flag: 16
+            id1: 241
+            id2: 0
+            alias: 0
+            map: 0
+            unk1: 0
+            unk2: 0
+            unk3: 0
+            unk4: 0
+          devices: 
+            name: "MEM-VNOM"
+            index: 0
+            flag: 16
+            id1: 242
+            id2: 0
+            alias: 0
+            map: 0
+            unk1: 0
+            unk2: 0
+            unk3: 0
+            unk4: 0
+          devices: 
+            name: "MEM-VMAX"
+            index: 0
+            flag: 16
+            id1: 243
+            id2: 0
+            alias: 0
+            map: 0
+            unk1: 0
+            unk2: 0
+            unk3: 0
+            unk4: 0
+          devices: 
+            name: "PMGR-HOT"
+            index: 0
+            flag: 16
+            id1: 7
+            id2: 0
+            alias: 0
+            map: 0
+            unk1: 0
+            unk2: 0
+            unk3: 0
+            unk4: 0
+          devices: 
+            name: "MARCONI"
+            index: 0
+            flag: 16
+            id1: 245
+            id2: 0
+            alias: 0
+            map: 0
+            unk1: 0
+            unk2: 0
+            unk3: 0
+            unk4: 0
+          devices: 
+            name: "MSP"
+            index: 0
+            flag: 48
+            id1: 246
+            id2: 0
+            alias: 0
+            map: 0
+            unk1: 0
+            unk2: 0
+            unk3: 0
+            unk4: 0
+            clpc:
+              mem-throughput-memory-ki-up: 0x1999
+              sochot0-event-index: 0
+              cpu-power-target: 0xff0000
+              external-droop-util-target: 655
+              sched-synchronous-perf-changes: 0
+              frame-swap-timeout-ms: 230
+              mem-throughput-gpu-threshold: 0x14000
+              ui-cf-boost-time-us: 0x411b
+              qos-weight-tier6: 0
+              ui-cf-ki-down: "33"
+              soc-throughput-cpu-ki-up: 0x10000
+              mem-throughput-cpu-ki-down: 327
+              soc-stall-target: 0x4ccc
+              soc-throughput-fabric-threshold: 0x3e80000
+              external-droop-util-ki-up: 0x8000
+                function-amcperfcounters: "("
+                function-amcperfcounters: "PCMA"
+              filter-time-constant-up: 0x8000
+              peak-power-max: 0xc000
+              mem-throughput-memory-threshold: 0x48000
+              qos-min-performance: 0x35c2
+              cpu-fast-threshold-mhz: 0x3840000
+              mem-stall-target: 0x4ccc
+              soc-throughput-gpu-ki-up: 0x1999
+              cpu-utilization-target: 0xfd70
+              dynamic-mem-control: 1
+              mem-throughput-fabric-ki-up: 0x1999
+              io-rate-read-ki-up: 6
+              io-rate-write-target: 0x190000
+              mem-stall-ki-down: 0xccc
+              num-soc-states: 3
+              io-rate-read-ki-down: " "
+              reg: addr=0x208f44000 sz=0x4000
+              mem-throughput-memory-ki-down: 327
+              devices: "tQAAAAEAAAACAAAAtAAAAPAAAADxAAAA8gAAAPMAAAA="
+              ui-cf-min-allowed-util: 0xc000
+              cpu-utilization-dynamic-ki: 0
+              mem-throughput-gpu-ki-up: 0x1999
+              mem-stall-ki-up: 0x8000
+              dynamic-cores-control: 0
+              real-time-utilization-ki-up: 0x10000
+              external-droop-util-ce-floor: "$f"
+              ui-cf-timeout-us: 0x1046b
+              mem-throughput-gpu-ki-down: 327
+              dynamic-soc-control: 1
+              device_type: "clpc"
+              real-time-utilization-target: 0x8000
+              events: 15
+              external-droop-util-control: 1
+              mem-f0-fast-device-index: 6
+              cpu-power-ki-down: 0xccc
+                energy-counters: "	"
+                energy-counters: "
+"
+              ui-cf-history-us: 0x30d40
+              mem-throughput-fabric-ki-down: 327
+                function-set_droop_util_ce: "/"
+                function-set_droop_util_ce: "CUDV"
+              cpu-utilization-ki-up-nominal: 0xa0000
+              soc-stall-ki-up: 0x8000
+              AAPL,phandle: 31
+              soc-throughput-memory-ki-down: 327
+              mem-throughput-cpu-threshold: 0x20000
+              soc-stall-ki-down: 0xccc
+              real-time-utilization-ki-down: 0x1999
+              soc-fast-device-index: 4
+              external-droop-util-ki-down: 0x640000
+              soc-throughput-gpu-threshold: 0x14000
+              ui-cf-min-deadline-us: 0x411b
+              qos-weight-tier2: 0x13333
+              soc-throughput-cpu-threshold: 0x20000
+              mem-throughput-cpu-ki-up: 0x10000
+              qos-weight-tier3: 0x20000
+              io-rate-write-ki-down: " "
+              cpu-power-ki-up: 0xccc
+              qos-weight-tier0: 0
+              cpu-device-index: 0
+              cpu-fast-utilization-threshold: 0x8000
+              soc-throughput-memory-threshold: 0x48000
+              cpu-write-threshold-gbps: "ff"
+              qos-weight-tier4: 0
+              ui-cf-effort-limit: 0x10000
+              io-rate-write-ki-up: 6
+              num-mem-states: 3
+              compatible: "clpc,t8006"
+              ui-cf-utilization-target: 0xcccc
+              soc-throughput-gpu-ki-down: 327
+              cpu-utilization-ki-down-nominal: 0xccc
+              cpu-read-threshold-gbps: 0x20000
+              filter-time-constant-down: 0x4ccc
+              soc-throughput-cpu-ki-down: 327
+              cpu-power-limiting: 1
+              qos-weight-tier7: 0
+              soc-throughput-fabric-ki-up: 0x1999
+              dynamic-cpu-control: 1
+              mem-throughput-fabric-threshold: 0x3e80000
+              sampling-interval-ms: "
+"
+              qos-weight-tier5: 0
+              soc-throughput-memory-ki-up: 0x1999
+              io-rate-read-target: 0x7d0000
+              io-rate-max-control-effort: 0x10000
+              qos-weight-tier1: 655
+              cpmu-reg-unlock: 0
+              soc-throughput-fabric-ki-down: 327
+          dvd-period-us: 0x1f40
+          pmgr-dock-fifo-agent: 1
+          l2c-wpd: 0
+          ecpu-trig: 1
+          apsc-sleep-dcs: 1
+          clock-ids: 0x10500000101
+            power-gates: "C"
+            power-gates: "?"
+            reg: addr=0x2d000000 sz=0x180000
+            reg: addr=0x3d200000 sz=0x100000
+            reg: addr=0x8f20000 sz=0x2000
+            reg: addr=0x3d004000 sz=0x1000
+            reg: addr=0x8f40000 sz=0x10000
+            reg: addr=0x8f50000 sz=0x1000
+            reg: addr=0x8f70000 sz=0x90000
+            reg: addr=0x8050000 sz=0x10000
+            reg: addr=0x8150000 sz=0x10000
+            reg: addr=0x3d100000 sz=0xa0000
+            reg: addr=0x1f000000 sz=0x10000
+            reg: addr=0x22008000 sz=0x4000
+            reg: addr=0x25000000 sz=0x10000
+            reg: addr=0x27000000 sz=0x10000
+            reg: addr=0x28000000 sz=0x10000
+            reg: addr=0x10000000 sz=0x10000
+            reg: addr=0x19000000 sz=0x10000
+            reg: addr=0x5000000 sz=0x10000
+            reg: addr=0x60c000000 sz=0x10000
+            reg: addr=0x2c000000 sz=0x10000
+            reg: addr=0x79000000 sz=0x10000
+            reg: addr=0x21000000 sz=0x10000
+            reg: addr=0x15000000 sz=0x10000
+            reg: addr=0x1c000000 sz=0x10000
+          gpu-trig: 1
+          bridge-counter-version: 1
+          voltage-states0: "AAAAAAAAAAAAAAAAAAAAAAIAAAAAAAAA"
+          apsc-unit-vec: "/79/IA9wAgAAAAAA/79/IA9wAgAAAAAA/79/IA9wAgAAAAAA"
+          aot-power: 1
+            perf-regs: ":"
+            perf-regs: "{"
+          ps-regs: reg=0x1 off=0x80000 unk=0xc0001cf3
+          ps-regs: reg=0x1 off=0x80100 unk=0x601000
+          ps-regs: reg=0x1 off=0x81000 unk=0xb
+          ps-regs: reg=0x1 off=0x82000 unk=0x0
+          ps-regs: reg=0x1 off=0x83000 unk=0x0
+          ps-regs: reg=0x0 off=0x100000 unk=0x103
+          ps-regs: reg=0x0 off=0x100100 unk=0xfffffff7
+          ps-regs: reg=0x0 off=0x100200 unk=0xc005ffff
+          ps-regs: reg=0x0 off=0x100300 unk=0x2fbbb
+          ps-regs: reg=0x0 off=0x100400 unk=0x1
+          ps-regs: reg=0x0 off=0x100500 unk=0x1
+          ps-regs: reg=0x0 off=0x100800 unk=0x1c0
+          l2c-retention: 0
+          ppt-thrtl: 0x3e8
+          dvmr: 1
+            clocks: "AF_WARM"
+            clocks: "AF_HOT"
+            clocks: "ISP_SENSOR0_REF"
+            clocks: "VENC"
+            clocks: "SIO_C"
+            clocks: "DISP0"
+            clocks: "VXD_JPEG"
+            clocks: "AJPEG_IP"
+            clocks: "MSR"
+            clocks: "ANS2"
+            clocks: "ANS2_AES"
+            clocks: "MSP"
+            clocks: "SEP"
+            clocks: "GFX_FENDER"
+            clocks: "GFX_ASC"
+            clocks: "AVD"
+            clocks: "AOP_CLK_SEL_0"
+            clocks: "AOP_CLK_SEL_1"
+            clocks: "AOP_CLK_SEL_2"
+            clocks: "AOP_CLK_SEL_3"
+            clocks: "AOP_CLK_SEL_4"
+            clocks: "AOP_CLK_SEL_5"
+            clocks: "AOP_CLK_SEL_5"
+          cpu-power-gate-latency-us: 0xc350
+            clock-gates: "C"
+            clock-gates: "?"
+          l2c-acc-sleep: -1
+          AAPL,phandle: 30
+          boost-performance1: 0
+          panic-nub-pg-wa: 0x10015
+          cpu-tvm: 1
+          power-domains: "AC0CAQAAAABJT01VWAAAAAAAAAAAAAAAAC4CAgAAAABTSU8AAAAAAAAAAAAAAAAAAC8CAwAAAABNQ0MAAAAAAAAAAAAAAAAAADACBAAAAABEQ1MwMQAAAAAAAAAAAAAAADECBQAAAABTTVgAAAAAAAAAAAAAAAAAADICBgAAAABTRgAAAAAAAAAAAAAAAAAAADMCBwAAAABESVNQMF9HUDAAAAAAAAAAADQCCAAAAABESVNQMF9HUDEAAAAAAAAAADUCCQAAAABESVNQMF9QUFAAAAAAAAAAADYCCgAAAABBUENJRV9TWVMAAAAAAAAAADcCCwAAAABHRlgAAAAAAAAAAAAAAAAAADgCDAAAAABTRVAAAAAAAAAAAAAAAAAAADkCDQAAAABBTlMyAAAAAAAAAAAAAAAAADoCDgAAAABNU1AAAAAAAAAAAAAAAAAAABgADwAAAABBT1BfQ1BVAAAAAAAAAAAAABkAEAAAAABBT1BfUlRDUFUAAAAAAAAAABoAEQAAAABBT1BfRklMVEVSAAAAAAAAABsAEgAAAABOVUJfRkFCUklDAAAAAAAAABwAEwAAAABOVUJfU1JBTQAAAAAAAAAAAB0AFAAAAABTTUNfQ1BVAAAAAAAAAAAAAB4AFQAAAABTTUNfRkFCUklDAAAAAAAAAAwBFgAAAABIRU5SWV9CQVNFAAAAAAAAAA0BFwAAAABIRU5SWV9CVF9CQVNFAAAAAA4BGAAAAABIRU5SWV9CVF9DUFUAAAAAAA8BGQAAAABIRU5SWV9XTF9CQVNFAAAAACkAGgAAAABBRERSX1BMTAAAAAAAAAAA"
+          energy-counters: "AAADAQAAAANDUFUwIEVuZXJneQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAwIAAAADQ1BVMSBFbmVyZ3kAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAIDAAAAAENQVSBFbmVyZ3kAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+          nominal-performance1: 0
+          apsc-unit-vec-min: 0x207fae7d
+          dvd-factor: 0x10000
+          soc-tvm: 1
+          frc-cpm-on-hack: 0
+          interrupts: "i"
+        dockchannel-uart:
+          interrupt-parent: 28
+          compatible: "aapl,dock-channels"
+            reg: addr=0x3d128000 sz=0x10000
+            reg: addr=0x3d10c000 sz=0x4000
+          interrupts: 167
+          max-aop-clk: 0xa037a00
+          AAPL,phandle: 32
+          enable-sw-drain: 1
+          device_type: "dockchannel"
+        dockchannel-diags:
+          interrupt-parent: 28
+          compatible: "dockchannel,t8002"
+            reg: addr=0x3d100000 sz=0x1000
+            reg: addr=0x3d10c000 sz=0x1000
+            reg: addr=0x3d138000 sz=0x1000
+            reg: addr=0x3d13c000 sz=0x1000
+            reg: addr=0x3d140000 sz=0x1000
+            reg: addr=0x3d144000 sz=0x1000
+          channel-number: 1
+          AAPL,phandle: 33
+          fifo-size: 256
+          interrupts: 167
+          channel-name: "channel1"
+          device_type: "dockchannel-diags"
+        dockchannel-rtp:
+          interrupt-parent: 28
+          interrupts: "L"
+          AAPL,phandle: 34
+          device_type: "dockchannel-rtp"
+          fifo-size: 256
+            rtp-transport:
+              hid-merge-personality: "RTPM9_SP1"
+              compatible: "hid-transport,dc"
+                iommu-parent: "E"
+                iommu-parent: "F"
+              hid-transport-mux: "rtp-aop-mux"
+              device_type: "rtp-transport"
+              role: "RTP"
+              image-tag: "fptr"
+              AAPL,phandle: 35
+                touch:
+                  device_type: "touch"
+                  AAPL,phandle: 36
+                display:
+                  MDRingCoords: "AgAAAAIAAAACAAAAAgAAAAIAAAACAAAAAgAAAAIAAAACAAAAAgAAAAIAAAACAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAAAAAA=="
+                    MDXCoords: "]K"
+                    MDYCoords: "kR"
+                    MDYCoords: "kR"
+                  device_type: "display"
+                  MDHWVersion: 3
+                  MDBitDepth: 12
+                  AAPL,phandle: 37
+          compatible: "dockchannel,t8002"
+            reg: addr=0x4d080000 sz=0x1000
+            reg: addr=0x4d08c000 sz=0x1000
+            reg: addr=0x4d0b0000 sz=0x1000
+            reg: addr=0x4d0b4000 sz=0x1000
+            reg: addr=0x4d0a8000 sz=0x1000
+            reg: addr=0x4d0ac000 sz=0x1000
+          channel-number: 0
+          channel-name: "channel0"
+        wdt:
+          interrupt-parent: 28
+            compatible: "wdt,t8006"
+            compatible: "wdt,s5l8960x"
+          wdt-version: 1
+          clock-ids: 4
+          device_type: "wdt"
+          AAPL,phandle: 38
+            function-panic_notify: "'"
+            function-panic_notify: "OIPG:"
+          interrupts: 173
+          panic-save-flag-bit: 0
+            reg: addr=0x3d2b0000 sz=0x4000
+            reg: addr=0x3d2b8020 sz=0x4
+        gpio:
+          role: "AP"
+          #interrupt-cells: 2
+          compatible: "gpio,t8006"
+            interrupts: " "
+            interrupts: "!"
+            interrupts: """
+            interrupts: "#"
+            interrupts: "$"
+          #gpio-int-groups: 7
+          reg: addr=0x2d300000 sz=0x2000
+          #gpio-pins: 139
+          AAPL,phandle: 39
+          device_type: "interrupt-controller"
+          interrupt-controller: <nil>
+          interrupt-parent: 28
+          #address-cells: 0
+        mcc:
+            config-data: "_	"
+            config-data: "
+"
+            config-data: "
+"
+            config-data: "d"
+            config-data: "_	"
+            config-data: "
+"
+            config-data: "
+"
+            config-data: "d"
+            config-data: "_	"
+            config-data: "
+"
+            config-data: "
+"
+            config-data: "d"
+            config-data: "_	"
+            config-data: "
+"
+            config-data: "
+"
+            config-data: "d"
+            config-data: "_	"
+            config-data: "
+"
+            config-data: "
+"
+            config-data: "d"
+          reg: addr=0x0 sz=0x400000
+          AAPL,phandle: 40
+          device_type: "mcc"
+          compatible: "mcc,t8006"
+          dcs_num_channels: 1
+        error-handler:
+          compatible: "error-handler,t8006"
+          dram-channels: 1
+            interrupts: "'"
+            interrupts: "%"
+            interrupts: "F"
+            interrupts: "G"
+          AAPL,phandle: 41
+            reg: addr=0x0 sz=0x50000
+            reg: addr=0x200000 sz=0x40000
+            reg: addr=0x1100000 sz=0x13000
+            reg: addr=0x1120000 sz=0x100
+            reg: addr=0x1190000 sz=0x100
+            reg: addr=0x41400000 sz=0x14000
+            reg: addr=0x413c0000 sz=0x4000
+          device_type: "error-handler"
+          interrupt-parent: 28
+        spmi:
+          compatible: "aapl,spmi"
+          fatal-interrupts: <nil>
+          error-interrupts: "yAAAAMkAAADMAAAAzQAAAA=="
+          #interrupt-cells: 1
+          interrupt-controller: <nil>
+          AAPL,phandle: 42
+            interrupt-parent: "*"
+            interrupt-parent: "*"
+          interrupts: "wAAAAK8AAADIAAAAyQAAAMwAAADNAAAAxAAAAMUAAADKAAAA0AAAANEAAADSAAAA0wAAANQAAADVAAAA1gAAANgAAADZAAAA2gAAANsAAADcAAAA3QAAAN4AAADfAAAAxgAAAMcAAADLAAAA"
+          queue-reset: 2
+            reg: addr=0x3d1a0400 sz=0x100
+            reg: addr=0x3d1a0d00 sz=0x100
+            reg: addr=0x3d1a0008 sz=0x4
+          device_type: "interrupt-controller"
+          queue-depth: 0x10000000100
+          #address-cells: 0
+          other-interrupts: "xAAAAMUAAADKAAAA0AAAANEAAADSAAAA0wAAANQAAADVAAAA1gAAANgAAADZAAAA2gAAANsAAADcAAAA3QAAAN4AAADfAAAAxgAAAMcAAADLAAAA"
+          gen: 0
+            spmi-pmu:
+              upo-shutdown-delay: 0
+              info-rtc_alarm_ctrl_en_mask: "@"
+              info-ulpm_enable_offset: 0x1403
+              info-fault_log: 0x200001220
+              info-rtc_alarm_event: 0x15c0
+              info-fault_name-6: "sochot,reset_in3"
+              info-rtc_irq_mask_offset: 0x15c2
+              info-fault_name-9: "btn_rst,two_finger_reset"
+              info-fault_name-0: "uv,vdd_under"
+              info-rtc_alarm_mask: 1
+              info-fault_name-2: "por"
+              interrupt-parent: "*"
+              interrupts: 2
+              AAPL,phandle: 43
+                function-external_standby: "N"
+                function-external_standby: "WyekESBM"
+              info-scrpad_lpm_ctrl: 0x80fc
+                function-suspend_helper: "TR2S"
+              info-rtc: 0x1502
+              info-rtc_alarm_offset: 0x1508
+              info-fault_name-1: "ot,over_temp"
+              info-fault_name-5: "dbg_rst,reset_in2"
+              reg: "DwAAAAMAAAAAAAAABAAAAAAAAAAAAAAA"
+              info-id: 0xa00000000
+              info-fault_name-4: "wdog,reset_in1"
+              info-fault_name-7: "spmi,nack_reset"
+              info-fault_name-8: "ntc_shdn,ntc_shutdown"
+              info-scrpad: 0xff00008000
+              info-rtc_alarm_monitor_mask: 1
+              device_type: "spmi-pmu"
+              info-leg_scrpad: 0x5000
+              info-rtc_alarm_ctrl: 0x1500
+              is-primary: 1
+              rtc-offset-use-nvram: <nil>
+              info-fault_name-10: "btn_shdn,btn_shutdown"
+                compatible: "pmu,spmi"
+                compatible: "pmu,d2482"
+              info-ulpm_enable_mask: 4
+              info-fault_name-3: "rst"
+        sochot0:
+          skip-trip-temp-config: 1
+          skip-assert-count-config: 1
+          interrupt-parent: 28
+          interrupts: "	"
+          sochot_ctl: 0
+          device_type: "sochot"
+          temp_sensor_sochot_debug_hack: "
+"
+          location-name: "PMGR sochot"
+          compatible: "sochot,s5l8955x"
+            reg: addr=0x2d144000 sz=0x1000
+            reg: addr=0x2d140000 sz=0x1000
+            reg: addr=0x2d140000 sz=0x1000
+            reg: addr=0x3d2bc000 sz=0x4000
+          AAPL,phandle: 44
+          failsafe_ctrl: 0x50c0f
+        tempsensor0:
+          sensor-offset-CTL2: 12
+          sensor-offset-CTL1: 8
+          sensor-offset-readSum: "("
+          sensor-offset-alarm0: "@"
+          sensor-offset-alarm2: "H"
+          AAPL,phandle: 45
+          sensor-AvgMax: 1
+          sensor-offset-status: 16
+          sensor-accuracy: 2
+          alarm-temp: "d"
+          compatible: "tempsensor,t8006"
+          interrupts: 6
+          device_type: "tempsensor"
+          location-id: "i0hT"
+          reg-64-bit: 0
+          interrupt-parent: 28
+          sensor-offset-alarm1: "D"
+          sensor-offset-readBK1: 0x4004
+          sensor-offset-CTL0-set: 0
+          reg: addr=0x2d13c000 sz=0x8000
+          sensor-offset-CTL0-clr: 4
+          location-name: "PMGR SOC Die Temp Sensor0"
+          sensor-offset-readBK: 0x4000
+          sensor-offset-readCnt: "0"
+          sensor-offset-alarm3: "L"
+        tempsensor1:
+          device_type: "tempsensor"
+          sensor-offset-CTL0-clr: 516
+          sensor-AvgMax: 1
+          sensor-offset-CTL1: 520
+          sensor-offset-status: 528
+          sensor-accuracy: 2
+          interrupt-parent: 28
+          sensor-offset-readBK1: 0x4204
+          reg: addr=0x2d13c000 sz=0x8000
+          sensor-offset-CTL2: 524
+          AAPL,phandle: 46
+          location-name: "PMGR SOC Die Temp Sensor1"
+          sensor-offset-alarm1: 580
+          compatible: "tempsensor,t8006"
+          sensor-offset-alarm3: 588
+          sensor-offset-CTL0-set: 512
+          location-id: "i1hT"
+          reg-64-bit: 0
+          sensor-offset-alarm0: 576
+          sensor-offset-readCnt: 560
+          interrupts: 8
+          sensor-offset-readSum: 552
+          alarm-temp: "d"
+          sensor-offset-readBK: 0x4200
+          sensor-offset-alarm2: 584
+        dietempctl0:
+          compatible: "dietempctl,t8006"
+          loop-kp: 0x103333
+          loop-interval: "d"
+          loop-kits: 0xe147
+          device_type: "dietempctl"
+          AAPL,phandle: 47
+        vtempctl0:
+          AAPL,phandle: 48
+          compatible: "vtempctl,t8006"
+          device_type: "vtempctl"
+        otgphyctrl:
+          errata: 0
+          cfg0-host: "S:7'"
+          AAPL,phandle: 49
+          cfg1-host: 0x20c44
+          device_type: "otgphyctrl"
+            compatible: "otgphyctrl,t8006"
+            compatible: "otgphyctrl,t8002"
+          clock-mask: 1
+            reg: addr=0x30000030 sz=0x20
+            reg: addr=0x30000050 sz=0x10
+          cfg0-device: 0x27373af3
+          cfg1-device: 0x20c44
+        usb-complex:
+          #size-cells: 2
+            compatible: "usb-complex,t8006"
+            compatible: "usb-complex,t8011"
+          no-pmu: <nil>
+          AAPL,phandle: 50
+          #address-cells: 2
+          clock-ids: 298
+            usb-device:
+              ncm-control-ecid-mac: 1
+              iommu-parent: "7"
+              fifo-depth: 0x820
+              eps-dir-bitmap: 612
+              vendor-string: "Apple Inc."
+              publish-criteria: 3
+              AAPL,phandle: 51
+              device-mac-address: "macaddr/ethaddr,syscfg/EMac/6,zeroes/6"
+              enable-idam-input: <nil>
+              reg: addr=0x100000 sz=0x10000
+              product-string: "HomePod"
+              interrupt-parent: 28
+                compatible: "usb-device,t8006"
+                compatible: "usb-device,t7000"
+                compatible: "usb-device,s5l8900x"
+              interrupts: 314
+              product-id: 0x12b0
+              ahb-burst: 14
+              clock-mask: 4
+              device_type: "usb-device"
+              vendor-id: 0x5ac
+              enable-full-idam: <nil>
+              phy-interface: 8
+              configuration-string: "muxNcm"
+              host-mac-address: "macaddr/wifiaddr,syscfg/WMac/6,zeroes/6"
+              num-of-eps: 14
+            usb-ehci0:
+              AAPL,phandle: 52
+              location: 1
+              cfg-incr: 0x1a00f
+              bus-number: 1
+                t8006-ehci0-port1:
+                  usb-port-type: 2
+                  device_type: "t8006-ehci0-port1"
+                  usb-port-current-limit: "d"
+                  AAPL,phandle: 53
+                  usb-port-number: 1
+                  clock-mask: 2
+                compatible: "usb-ehci,t8006"
+                compatible: "usb-ehci,t8002"
+              iommu-parent: "8"
+              interrupts: 309
+              errata: 0
+              clock-mask: 2
+              companion-id: 0
+              publish-criteria: 4
+                reg: addr=0x80000 sz=0x10000
+                reg: addr=0x10 sz=0x8
+              device_type: "usb-ehci"
+              ctrldsseg: 8
+              interrupt-parent: 28
+          ranges: "AAAAAAAAAAAAAAAwAAAAAAAAIAAAAAAA"
+          reg: addr=0x30000000 sz=0x100
+            clock-gates: "*"
+            clock-gates: "+"
+            clock-gates: ","
+          device_type: "usb-complex"
+        dart-sue:
+          compatible: "dart,t8020"
+          dart-options: 5
+          clock-gates: 193
+          reg: addr=0x33004000 sz=0x4000
+          error-reflector: 0x234000000
+          AAPL,phandle: 54
+          instance: "TRADDART"
+          sids: 224
+          vm-alignment: 8
+          page-size: 0x4000
+          interrupt-parent: 28
+          interrupts: 317
+          errata-30817686: <nil>
+          diag-config: 0x80002100
+          power-gates: 193
+            mapper-usbdev:
+              AAPL,phandle: 55
+              reg: 5
+              compatible: "iommu-mapper"
+              device_type: "dart-mapper"
+            mapper-usbehci:
+              device_type: "dart-mapper"
+              reg: 7
+              AAPL,phandle: 56
+              compatible: "iommu-mapper"
+              allow-subpage-mapping: <nil>
+            mapper-usbohci:
+              reg: 6
+              compatible: "iommu-mapper"
+              device_type: "dart-mapper"
+              AAPL,phandle: 57
+          device_type: "dart"
+        aes:
+          interrupt-parent: 28
+          compatible: "aes,s8000"
+            reg: addr=0x2e004000 sz=0x4000
+            reg: addr=0x3d2d0000 sz=0x8000
+          interrupts: 281
+          use-auto-gating: 1
+          AAPL,phandle: 58
+          iommu-parent: "]"
+          clock-gates: "!"
+          device_type: "aes"
+          aes-version: 3
+        aop:
+            interrupts: "a"
+            interrupts: "`"
+            interrupts: "c"
+            interrupts: "b"
+          iop-version: 1
+          device_type: "aop"
+          power-gates: <nil>
+          compatible: "iop,ascwrap-v2"
+          iommu-parent: "D"
+          clock-gates: <nil>
+          clock-ids: <nil>
+          AAPL,phandle: 59
+          aot-power: 1
+          role: "AOP"
+            iop-aop-nub:
+              watchdog-enable: <nil>
+                rose:
+                  device_type: "rose"
+                  AAPL,phandle: 61
+                    function-rose_coredump: "I"
+                    function-rose_coredump: "OIPGA"
+                  iommu-parent: "G"
+                    function-rose_pwr: "I"
+                    function-rose_pwr: "OIPG="
+                    function-rose_reset: "I"
+                    function-rose_reset: "OIPG@"
+                als:
+                  device_type: "als"
+                  alsCalibration: "syscfg/LSCI"
+                  noMultiColorSupport: 1
+                  IOHIDOrientationType: 1
+                  ALSDimPdeltaSlow: 655
+                  ALSBrightenPdeltaFast: 655
+                  interrupt-parent: "I"
+                    interrupts: "O"
+                  is-accessory: 1
+                  ALSBrightenPdeltaSlow: 655
+                  useAABPlugin: 1
+                  IOHIDPlacementType: 1
+                  AAPL,phandle: 62
+                temp-humidity:
+                  AAPL,phandle: 63
+                  humidity-temp-calibration: "syscfg/HTCC"
+                  device_type: "temp-humidity"
+                aop-audio:
+                    audio-hp:
+                      AAPL,phandle: 65
+                      identifier: "iaph"
+                      compatible: "audio-aop-hp"
+                      device_type: "audio-aop-hp"
+                  AAPL,phandle: 64
+                  compatible: "aop-audio"
+                  device_type: "aop-audio"
+                aop-marconi-bt-control:
+                  AAPL,phandle: 66
+                  device_type: "aop-marconi-bt-control"
+              has-dapf: <nil>
+              firmware-name: "b520aop"
+              region-size: 0x160000
+              device_type: "iop-aop-nub"
+              aop-fr-timebase: 1
+              forward-crashlog-to: "RTP"
+              compatible: "iop-nub,rtbuddy-v2"
+              coredump-enable: "@"
+              AAPL,phandle: 60
+              region-base: 0x24d600000
+          interrupt-parent: 28
+            reg: addr=0x4c400000 sz=0x60000
+            reg: addr=0x4c050000 sz=0x4000
+            reg: addr=0x4d600000 sz=0x160000
+            reg: addr=0x3d2b003c sz=0x8
+        dart-aop:
+          compatible: "dart,t8020"
+          interrupts: 142
+          vm-base: 0
+          error-reflector: 0x234000000
+          reg: addr=0x4d300000 sz=0x4000
+          clock-gates: <nil>
+          dart-options: 5
+          page-size: 0x4000
+          diag-config: 0x80002100
+          device_type: "dart"
+          power-gates: <nil>
+          sid-mask-override: 0xffff
+          sids: 0x801f
+          errata-30817686: <nil>
+          vm-alignment: 8
+          bypass: 0x8000
+          interrupt-parent: 28
+            mapper-aop:
+              AAPL,phandle: 68
+              reg: 3
+              compatible: "iommu-mapper"
+              device_type: "dart-mapper"
+            mapper-rtp:
+              reg: 4
+              compatible: "iommu-mapper"
+              device_type: "dart-mapper"
+              AAPL,phandle: 69
+            mapper-dma:
+              compatible: "iommu-mapper"
+              device_type: "dart-mapper"
+              AAPL,phandle: 70
+              reg: 1
+            mapper-scm:
+              AAPL,phandle: 71
+              reg: 2
+              compatible: "iommu-mapper"
+              device_type: "dart-mapper"
+          AAPL,phandle: 67
+          instance: "TRADDART"
+          retention: <nil>
+        dapf-aop:
+          AAPL,phandle: 72
+          role: "AOP"
+          always-on: 1
+          reg: addr=0x4d304000 sz=0x1000
+          device_type: "dapf"
+            filter: "`"
+            filter: "@"
+            filter: "P"
+            filter: " "
+          compatible: "dapf,t8020"
+        aop-gpio:
+          wake-events: 0x4b064a06
+          event_name-mask75: "thread"
+            interrupts: "Q"
+            interrupts: "R"
+            interrupts: "S"
+            interrupts: "T"
+            interrupts: "U"
+            interrupts: "V"
+            interrupts: "W"
+          #interrupt-cells: 2
+          role: "AOP"
+          AAPL,phandle: 73
+          interrupt-controller: <nil>
+          reg: addr=0x4d008000 sz=0x4000
+          #gpio-int-groups: 7
+          compatible: "gpio,t8006"
+          no-resume-restore: 1
+          supported-int-groups: "BAAAAAUAAAAGAAAA"
+          interrupt-parent: 28
+          event_name-mask74: "carlsberg"
+          #gpio-pins: "r"
+          device_type: "interrupt-controller"
+          aot-power: 1
+          wake-no-interrupt-group: 4
+          #address-cells: 0
+        rtp:
+          AAPL,phandle: 74
+          iop-version: 1
+          ignore-mailboxes: <nil>
+            iop-rtp-nub:
+              region-size: 0x100000
+              region-base: 0x24d400000
+              dapf-parent: "H"
+              AAPL,phandle: 75
+              compatible: "iop-nub,rtbuddy-v2"
+              stand-alone: <nil>
+              coredump-active-only: <nil>
+              watchdog-enable: <nil>
+              coredump-enable: "@"
+          clock-ids: <nil>
+          clock-gates: <nil>
+          device_type: "rtp"
+          role: "RTP"
+          power-gates: <nil>
+          compatible: "iop,ascwrap-v2"
+          interrupt-parent: 28
+            interrupts: "k"
+            interrupts: "j"
+            interrupts: "m"
+            interrupts: "l"
+            reg: addr=0x4cc00000 sz=0x60000
+            reg: addr=0x4c850000 sz=0x4000
+            reg: addr=0x4d400000 sz=0x100000
+            reg: addr=0x3d2b003c sz=0x8
+        smc:
+          role: "SMC"
+          compatible: "iop,ascwrap-v2"
+          AAPL,phandle: 76
+          interrupts: "wAAAAL8AAADCAAAAwQAAAA=="
+          clock-gates: <nil>
+            reg: addr=0x3e400000 sz=0x20000
+            reg: addr=0x3e050000 sz=0x4000
+          device_type: "smc"
+          power-gates: <nil>
+            iop-smc-nub:
+              pre-loaded: 0
+              coredump-enable: "@"
+              region-base: 0x23fe00000
+              firmware-name: "t8006smc"
+              no-shutdown: 1
+              region-size: 0x50000
+              user-power-managed: 1
+                smc-pmu:
+                  interrupt-controller: <nil>
+                  compatible: "smc-pmu"
+                  #interrupt-cells: 1
+                  #address-cells: 0
+                  device_type: "interrupt-controller"
+                  AAPL,phandle: 78
+              quiesced: <nil>
+              compatible: "iop-nub,rtbuddy-v2"
+              AAPL,phandle: 77
+              watchdog-enable: <nil>
+          clock-ids: <nil>
+          interrupt-parent: 28
+          iop-version: 1
+        sep:
+          cpu-ctrl-filtered: <nil>
+          AAPL,phandle: 79
+          role: "SEP"
+          aarch64: <nil>
+          iop-version: 1
+          self-power-gate: <nil>
+          compatible: "iop,ascwrap-v2"
+          clock-gates: "E"
+          iommu-parent: "T"
+            reg: addr=0x42400000 sz=0xc000
+            reg: addr=0x42050000 sz=0x4000
+          device_type: "sep"
+          sika-support: 1
+          power-gates: "E"
+            iop-sep-nub:
+              rom-panic-bytes: 392
+                function-wait_for_power_gate: "tiaWE"
+              compatible: "iop-nub,sep"
+              AAPL,phandle: 80
+                Ocelot:
+                  AAPL,phandle: 81
+                xART:
+                  AAPL,phandle: 82
+          interrupt-parent: 28
+            interrupts: "C"
+            interrupts: "B"
+            interrupts: "E"
+            interrupts: "D"
+          clock-ids: 330
+        dart-sep:
+          bypass-address: "AAAAAAAAAAAAAAAAAAAAAg=="
+          compatible: "dart,t8020"
+          interrupt-parent: 28
+          reg: addr=0x41280000 sz=0x4000
+          errata-30817686: <nil>
+          diag-config: 0x80002100
+          vm-alignment: 8
+          page-size: 0x4000
+          retention: <nil>
+          sids: 0x8001
+          bypass: 0x8000
+          interrupts: "H"
+          AAPL,phandle: 83
+          error-reflector: 0x234000000
+          sid-mask-override: 0xffff
+          instance: "TRADDART"
+          device_type: "dart"
+          dart-options: 5
+            mapper-sep:
+              AAPL,phandle: 84
+              reg: 0
+              tail-padding: 1
+              compatible: "iommu-mapper"
+              device_type: "dart-mapper"
+        ans:
+          nvme-coastguard: <nil>
+          power-budget-platform-modes: "AgAAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAAAAAAACAAAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAAAAAAA=="
+          interrupt-parent: 28
+          compatible: "iop,ascwrap-v2"
+          bdr-af-table: "AfgqBgAAAAAAAAAAAAAAAA=="
+            reg: addr=0x77400000 sz=0xc000
+            reg: addr=0x77050000 sz=0x4000
+            reg: addr=0x7ad20044 sz=0x4
+            reg: addr=0x7acc0000 sz=0x60000
+            reg: addr=0x79000000 sz=0x10000
+            reg: addr=0x7ab90000 sz=0x8000
+            reg: addr=0x7ad47c00 sz=0x400
+            reg: addr=0x7ad60000 sz=0x8000
+            reg: addr=0x7ad70000 sz=0x8000
+          aot-power: 1
+          clock-gates: 206
+          iommu-parent: "W"
+          interrupts: "9wAAAPYAAAD5AAAA+AAAAPsAAAA="
+          clock-ids: 0x13800000137
+          device_type: "ans"
+          power-gates: ":"
+          iop-version: 1
+          aot-power-wake-reason: "AOP.OutboxNotEmpty"
+            namespaces: " "
+          nand-debug: 1
+          role: "ANS2"
+            iop-ans-nub:
+              compatible: "iop-nub,rtbuddy-v2"
+              region-size: 0
+              region-base: 0
+              no-shutdown: <nil>
+              power-managed: 1
+              AAPL,phandle: 86
+          nvme-interrupt-idx: 4
+          AAPL,phandle: 85
+          auto-boot: <nil>
+        sart-ans:
+          reg: addr=0x7ac50000 sz=0x8000
+          sart-version: 1
+          AAPL,phandle: 87
+          compatible: "sart,coastguard"
+          device_type: "sart"
+          exclusive-bounds: <nil>
+        sio:
+          dump-ps-regs: "eAEIAIABCACIAQgA"
+          clock-ids: 0x15c00000143
+          interrupt-parent: 28
+          iommu-parent: "\"
+          AAPL,phandle: 88
+          compatible: "iop,ascwrap-v2"
+          interrupts: "IQEAACABAAAjAQAAIgEAAA=="
+            device-type: "ELAd"
+            device-type: ""
+            dmashim: "IPSS"
+            dmashim: ""
+            dmashim: "RAUS"
+            dmashim: "DUAS"
+            dmashim: "DUAA"
+            dmashim: "*"
+            dmashim: "+"
+            dmashim: ","
+            map-range: "CSIM"
+            map-range: "INIM"
+          iop-version: 1
+          device_type: "sio"
+          power-gates: " "
+          role: "SIO"
+            iop-sio-nub:
+              no-firmware-service: <nil>
+              user-power-managed: 1
+              compatible: "iop-nub,rtbuddy-v2"
+              AAPL,phandle: 89
+                sio-dma:
+                  AAPL,phandle: 90
+                  compatible: "sio-dma-controller"
+                  device_type: "sio-dma"
+              coredump-enable: "@"
+          clock-gates: " "
+            reg: addr=0x2f400000 sz=0x10000
+            reg: addr=0x2f050000 sz=0x4000
+        dart-sio:
+          vm-base: 0
+          vm-alignment: 8
+          reg: addr=0x2e008000 sz=0x4000
+            mapper-sio:
+              reg: 0
+              AAPL,phandle: 92
+              compatible: "iommu-mapper"
+              pio-range: "AACATQIAAAAAABAAAAAAAAAAID0CAAAAAAAQAAAAAAA="
+              allow-subpage-mapping: <nil>
+              device_type: "dart-mapper"
+            mapper-aes:
+              AAPL,phandle: 93
+              compatible: "iommu-mapper"
+              allow-subpage-mapping: <nil>
+              device_type: "dart-mapper"
+              reg: 4
+          clock-gates: 192
+          AAPL,phandle: 91
+          diag-config: 0x80002100
+          pio-granularity: 0x1000000
+          error-reflector: 0x234000000
+          sids: 31
+          vm-size: 0xfc000000
+          pio-vm-size: 0x2000000
+          dart-options: ""
+          errata-30817686: <nil>
+          compatible: "dart,t8020"
+          page-size: 0x4000
+          device_type: "dart"
+          power-gates: 192
+          instance: "TRADDART"
+          pio-vm-base: 0xfd000000
+          interrupt-parent: 28
+          interrupts: 287
+        vxd:
+            compatible: "vxd,t8006"
+            compatible: "vxd,s5l8920x"
+          interrupt-parent: 28
+          interrupts: 223
+          hw-type: "a0103"
+          device_type: "vxd"
+          AAPL,phandle: 94
+          power-gates: "8"
+          clock-ids: 0x13f0000013e
+          reg: addr=0x23000000 sz=0x10000
+          vxd-version: ""
+          clock-gates: "8"
+          coprovider-group: "vxd"
+        sgx:
+          gpu-avg-power-kp: 0x43898000
+            meta-sw-interrupt: " "
+          opengl-standard: 768
+          gfx-qos: 0x100000001
+          gpu-pwr-proportional-gain: 0x40a90fdb
+          gpu-pwr-integral-min-clamp: 0
+          interrupts: "6gAAAOsAAADsAAAA7QAAAPUAAAA="
+          procedural-antialiasing: <nil>
+          compatible: "gpu,t8006"
+          gpu-num-perf-states: 2
+          gpu-pwr-perf-scale0: 0
+          gpu-perf-integral-min-clamp: 0
+          gpu-perf-integral-gain2: "!!J>"
+          metal-standard: 256
+          gpu-avg-power-target-filter-tc: "?"
+          gpu-avg-power-filter-tc-ms: 0x3e8
+          perf-state-count: 0
+          has-kf: 1
+          gpu-avg-power-min-duty-cycle: "("
+          gpu-pwr-min-duty-cycle: "("
+          interrupt-parent: 28
+          gpu-perf-filter-drop-threshold: 0
+          gpu-perf-proportional-gain2: 0x40db53d0
+          gpu-perf-filter-time-constant: 5
+          perf-states: 0
+          gpu-perf-tgt-utilization: "_"
+          gpu-pwr-integral-gain: 0x3ca59586
+          clock-gates: 0xb7000000c2
+          gpu-perf-filter-time-constant2: "2"
+          power-gates: 0xb7000000c2
+          gpu-pwr-perf-scale1: 0x3f800000
+          clock-ids: 265
+          gpu-pwr-filter-time-constant: 313
+          AAPL,phandle: 95
+          device_type: "sgx"
+            reg: addr=0x4000000 sz=0x100000
+            reg: addr=0x4d00000 sz=0x20000
+          gpu-avg-power-ki-only: 0x437a0000
+        gfx-asc:
+          compatible: "iop,ascwrap-v2"
+          interrupt-parent: 28
+          interrupts: "8gAAAPEAAAD0AAAA8wAAAA=="
+            reg: addr=0x6400000 sz=0x20000
+            reg: addr=0x6050000 sz=0x8
+          iop-version: 1
+          role: "GFX"
+          power-gates: 195
+            iop-gfx-nub:
+              shutdown-sleep: <nil>
+              compatible: "iop-nub,rtbuddy-v2"
+              firmware-name: "GFX"
+              AAPL,phandle: 97
+              coredump-enable: "@"
+              no-firmware-service: <nil>
+              power-managed: "true"
+          clock-ids: 269
+          AAPL,phandle: 96
+          clock-gates: 195
+          device_type: "gfx-asc"
+        jpeg:
+            compatible: "jpeg,t8006"
+            compatible: "jpeg,s5l8920x"
+          interrupt-parent: 28
+            clock-gates: "7"
+          device_type: "jpeg"
+          AAPL,phandle: 98
+            power-gates: "7"
+          iommu-parent: "d"
+          interrupts: 252
+          hw-type: "a0103"
+          reg: addr=0x22000000 sz=0x4000
+          clock-ids: 0x13f0000013e
+          coprovider-group: "jpeg"
+        dart-jpeg:
+          diag-config: 256
+          power-gates: 197
+          stt-idx-width: "
+"
+          interrupt-parent: 28
+          clock-gates: 197
+          reg: addr=0x22004000 sz=0x4000
+          AAPL,phandle: 99
+          error-reflector: "AAAANAIAAAAAAAA0AgAAAA=="
+          device_type: "dart"
+            mapper-jpeg:
+              AAPL,phandle: 100
+              tail-padding: 2
+              compatible: "iommu-mapper"
+              device_type: "dart-mapper"
+              dead-mappings: "APD/fwAAAAAAEAAAAAAAAA=="
+              reg: 0
+          compatible: "dart,s5l8960x"
+          page-size: 0x1000
+          interrupts: 253
+          fetch-config: 0xe0303
+        avd:
+          iommu-parent: "g"
+            clock-gates: "C"
+          reg: addr=0x26000000 sz=0x2000000
+          AAPL,phandle: 101
+          avd-version: 1
+            compatible: "avd,t8006"
+            compatible: "avd,s5l8920x"
+          interrupt-parent: 28
+          interrupts: 0xd6000000d5
+          clock-ids: 312
+          device_type: "avd"
+          h264-playback-level: "*"
+          decode-samples-per-second: 0x6dc0
+            power-gates: "C"
+        dart-avd:
+          smmu-clock-gating: <nil>
+          AAPL,phandle: 102
+          smmu-options: 1
+          page-size: 0x1000
+            reg: addr=0x26020000 sz=0x4000
+            reg: addr=0x26030000 sz=0x4000
+            reg: addr=0x26010000 sz=0x4000
+          sids: 1
+            instance: "TRADDART"
+            instance: "TRADPFDART"
+            instance: "UMMSSMMU"
+          device_type: "dart"
+            mapper-avd:
+              compatible: "iommu-mapper"
+              AAPL,phandle: 103
+              iomd-cache-ttl: 0x7d0
+              iomd-cache-size: "@"
+              reg: 0
+              device_type: "dart-mapper"
+              tail-padding: 1
+          clock-gates: 200
+          dart-options: 5
+          compatible: "dart,t8015"
+          interrupts: 0xdc000000dd
+          diag-config: 0x80000100
+          power-gates: 200
+          fetch-config: 0xe0303
+          interrupt-parent: 28
+          tlb-config-instance-1: "Hw//DwwCAAAfD/8PDAIAAB8P/w8MAgAAHw//DwwCAAAfD/8PDAMEAB8P/w8MAwQAHw//DwwDBAAfD/8PDAMEAB8P/w8MAQEA"
+          error-reflector: "AAAANAIAAAAAAAA0AgAAAA=="
+          sid-mask-override: 0xffff
+        ave:
+          compatible: "ave,t8006"
+          AAPL,phandle: 104
+          interrupts: "5wAAAOEAAADgAAAA4wAAAOIAAAA="
+          iommu-parent: "j"
+            power-gates: "A"
+            reg: addr=0x24100000 sz=0x300000
+            reg: addr=0x24080000 sz=0x80000
+            reg: addr=0x240c0000 sz=0x1000
+            reg: addr=0x32088000 sz=0x4000
+          interrupt-parent: 28
+            clock-gates: "A"
+          clock-ids: 313
+          device_type: "ave"
+        dart-ave:
+          interrupts: 0xe5000000e4
+          clock-gates: 199
+            reg: addr=0x24030000 sz=0x4000
+            reg: addr=0x24020000 sz=0x4000
+          diag-config: 256
+          stt-idx-width: "
+"
+            mapper-ave:
+              tail-padding: 1
+              compatible: "iommu-mapper"
+              AAPL,phandle: 106
+              iomd-cache-ttl: 0x7d0
+              iomd-cache-size: "@"
+              reg: 0
+              device_type: "dart-mapper"
+          compatible: "dart,s5l8960x"
+          page-size: 0x1000
+          error-reflector: "AAAANAIAAAAAAAA0AgAAAA=="
+          AAPL,phandle: 105
+          iommu-parent: "j"
+          power-gates: 199
+          smmu-present: 1
+          interrupt-parent: 28
+          device_type: "dart"
+          fetch-config: 0xe0303
+        scaler0:
+            compatible: "scaler,t8006"
+            compatible: "scaler,s5l8960x"
+          interrupts: 0x10200000100
+          clock-ids: 320
+          AAPL,phandle: 107
+          device_type: "scaler"
+          coprovider-group: "scaler"
+          hardware-version: "	"
+          iommu-parent: "m"
+          interrupt-parent: 28
+            reg: addr=0x20000000 sz=0x200000
+            reg: addr=0x20210000 sz=0x4000
+          clock-gates: "9"
+          power-gates: "9"
+        dart-scaler:
+          vm-alignment: 8
+          page-size: 0x4000
+          interrupts: 257
+          device_type: "dart"
+          diag-config: 0x80002100
+          power-gates: 198
+          compatible: "dart,t8020"
+          interrupt-parent: 28
+          clock-gates: 198
+          errata-30817686: <nil>
+          AAPL,phandle: 108
+            tlimit: "??"
+            tlimit: "?"
+          sids: 1
+            mapper-scaler:
+              device_type: "dart-mapper"
+              tail-padding: 1
+              compatible: "iommu-mapper"
+              AAPL,phandle: 109
+              iomd-cache-ttl: 0x7d0
+              iomd-cache-size: "@"
+              reg: 0
+          error-reflector: 0x234000000
+          instance: "TRADDART"
+          reg: addr=0x20200000 sz=0x4000
+          dart-options: 5
+        ane:
+          AAPL,phandle: 110
+          iommu-parent: "p"
+          clock-gates: "D"
+          power-gates: "D"
+          reg: addr=0x28000000 sz=0x1f00000
+          interrupt-parent: 28
+          ane-type: 2
+          compatible: "ane,t8020"
+          interrupts: 330
+          device_type: "ane"
+        dart-ane:
+          vm-size: 0x70000000
+            reg: addr=0x29800000 sz=0x4000
+            reg: addr=0x29810000 sz=0x4000
+            reg: addr=0x29820000 sz=0x4000
+          error-reflector: 0x234000000
+          device_type: "dart"
+          diag-config: 0x80002100
+          vm-alignment: 8
+          page-size: 0x4000
+          interrupt-parent: 28
+          errata-30817686: <nil>
+          AAPL,phandle: 111
+            instance: "TRADDARTLLT"
+            instance: "TRADDARTBRD"
+            instance: "TRADDARTBWR"
+          sids: 1
+            mapper-ane:
+              AAPL,phandle: 112
+              iomd-cache-ttl: 0x7d0
+              iomd-cache-size: "@"
+              reg: 0
+              device_type: "dart-mapper"
+              tail-padding: 1
+              compatible: "iommu-mapper"
+          compatible: "dart,t8020"
+          clock-gates: 196
+          dart-options: 5
+          vm-base: 0
+          interrupts: 327
+          power-gates: 196
+        cpu-debug-interface:
+          device_type: "cpu-debug-interface"
+          trace_halt: "AADtCAAAAAAAEAAAAAAAALAAAAAAAAAAAAAAAP8AAAA="
+          AAPL,phandle: 113
+          enable_trace: "AADlCAAAAAAAEAAAAAAAAGAAAAAAAAAAAAAAsAAAAADYAAAAAAAAAAAAAIIAAAAA/////wAAAAAAAAAAAAAAAAAA7QgAAAAAABAAAAAAAABgAAAAAAAAAAAAALAAAAAA2AAAAAAAAAAAAACCAAAAAP////8AAAAAAAAAAAAAAAAAAAUIAAAAAAAQAAAAAAAACAABAAAAAAAFAAAAAAAAAAgAAQAAAAAACwAIAQAAAAD/////AAAAAAAAAAAAAAAAAAAVCAAAAAAAEAAAAAAAAAgAAgAAAAAABQAAAAAAAAAIAAIAAAAAAAsACAEAAAAA/////wAAAAAAAAAAAAAAAAAA5QgAAAAAABAAAAAAAADYAAAAAAAAAAAAAKUAAAAA/////wAAAAAAAAAAAAAAAAAA7QgAAAAAABAAAAAAAADYAAAAAAAAAAAAAKUAAAAA"
+          panic-trace-mode: 0
+          light-em-up: "AQAECAIAAAAAAACAAAAAAAAAAIAAAAAAAQAECAIAAAAAAAAQAAAAAAAAABAAAAAAAQAUCAIAAAAAAACAAAAAAAAAAIAAAAAAAQAUCAIAAAAAAAAQAAAAAAAAABAAAAAA"
+          cpu_halt: "AADtCAAAAAAAEAAAAAAAALAAAAAAAAAA/wAAAAAAAAA="
+          enable_alt_trace: "AADlCAAAAAAAEAAAAAAAAGAAAAAAAAAAAAAAsAAAAADYAAAAAAAAAAAAAIIAAAAA/////wAAAAAAAAAAAAAAAAAA7QgAAAAAABAAAAAAAABgAAAAAAAAAAAAALAAAAAA2AAAAAAAAAAAAACCAAAAAP////8AAAAAAAAAAAAAAAAAAAUIAAAAAAAQAAAAAAAACAABAAAAAAAFAAAAAAAAAAgAAQAAAAAACwAIAQAAAAD/////AAAAAAAAAAAAAAAAAAAVCAAAAAAAEAAAAAAAAAgAAgAAAAAABQAAAAAAAAAIAAIAAAAAAAsACAEAAAAA/////wAAAAAAAAAAAAAAAAAA5QgAAAAAABAAAAAAAADwAAAAAAAAAAoPAAAAAAAA2AAAAAAAAAAAAAClAAAAAP////8AAAAAAAAAAAAAAAAAAO0IAAAAAAAQAAAAAAAA8AAAAAAAAAAKDwAAAAAAANgAAAAAAAAAAAAApQAAAAA="
+        marconi-bt:
+          interrupt-parent: 28
+          ps-reg-offsets: 0x202000002000
+          bluetooth-aci-bcal-calibration: "syscfg/BCAL"
+          coex: 2
+          clock-ids: 333
+          vendor-id: 0x5ac
+            function-bt_power_changing: "B"
+            function-bt_power_changing: "Crwp"
+          clock-gates: <nil>
+          bluetooth-aci-wcal-calibration: "syscfg/WCAL"
+          halt-register-offset: 20
+          2_4G_TOF: 0
+            marconi-bt-nub:
+              AAPL,phandle: 115
+              coredump-enable: " "
+              disable-in-restore: <nil>
+              compatible: "iop-nub,rtbuddy-v2"
+          bluetooth-rx-calibration: "syscfg/BTRx/0xce"
+          2_4_filter_type: 0
+          iommu-parent: "u"
+          AAPL,phandle: 114
+          radio-config-voltage: 0
+          compatible: "iop-marconi,t8006"
+          tx-throttle-support: 0
+          nmi-int: 30
+          iop-version: 1
+          voice-record: <nil>
+          bluetooth-tx-calibration: "syscfg/BTTx/0x14"
+          pwrgate-reg-offsets: 0x18000000160
+          role: "MarconiBT"
+          power-gates: <nil>
+          wait-for-sart: 1
+          transport-encoding: 6
+          interrupts: "VAEAAFMBAABYAQAAVwEAAGcBAAA="
+            reg: addr=0x52160000 sz=0x10000
+            reg: addr=0x50b14000 sz=0x4000
+            reg: addr=0x50b1c000 sz=0x4000
+            reg: addr=0x50b10000 sz=0x4000
+            reg: addr=0x50b74000 sz=0x4000
+            reg: addr=0x3d280000 sz=0x4000
+            reg: addr=0x3d29c000 sz=0x4000
+            reg: addr=0x50bd0000 sz=0x4000
+            reg: addr=0x50be8000 sz=0x4000
+            reg: addr=0x52080000 sz=0x30000
+          supported-profiles: 0x3cf9
+          bluetooth-aci-wbcl-calibration: "syscfg/WBCL"
+          local-mac-address: "macaddr/btaddr,syscfg/BMac/6,zeroes/6"
+          product-id: 0x129e
+        dart-marconi-bt:
+          interrupts: 361
+          device_type: "dart"
+          dart-options: 5
+          instance: "TRADDART"
+          sids: 1
+            mapper-marconi-bt:
+              AAPL,phandle: 117
+              reg: 0
+              compatible: "iommu-mapper"
+              device_type: "dart-mapper"
+          vm-base: 0x100000
+          compatible: "dart,t8020"
+          interrupt-parent: 28
+          diag-config: 0x80002100
+          retention: <nil>
+          page-size: 0x1000
+          clock-gates: <nil>
+          errata-30817686: <nil>
+          AAPL,phandle: 116
+          sid-mask-override: 0xffff
+          reg: addr=0x50be0000 sz=0x4000
+          error-reflector: 0x234000000
+          power-gates: <nil>
+        sart-marconi-bt-ahb:
+          device_type: "sart-marconi"
+          region: "AAAAUQAAAAAAAAACAAAAAAAAAFAAAAAAAABQAAAAAAAAALBQAAAAAAAACgAAAAAA"
+          compatible: "sart-marconi,t8006"
+          AAPL,phandle: 118
+          role: "MarconiBT-AHB"
+          max-region-count: 8
+          reg: addr=0x50bd0000 sz=0x4000
+        sart-marconi-bt-axi:
+          device_type: "sart-marconi"
+          region: "AAAJPQAAAAAAQAAAAAAAAAAAED0AAAAAAAAKAAAAAAAAAB49AAAAAAAAAQAAAAAAACAgPQAAAAAAEAAAAAAAAABgIz0AAAAAACAAAAAAAAAAACQ9AAAAAABAAAAAAAAAAMAnPQAAAAAAEAAAAAAAAAAAKD0AAAAAADAAAAAAAAAAQCs9AAAAAAAgAAAAAAAAAAAvPQAAAAAAwAAAAAAAAADAKz0AAAAAABAAAAAAAAABUCw9AAAAAAAQAAAAAAAA"
+          compatible: "sart-marconi,t8006"
+          AAPL,phandle: 119
+          role: "MarconiBT-AXI"
+          max-region-count: " "
+          reg: addr=0x50be8000 sz=0x4000
+        marconi-wifi:
+          dpd-ppsd-mode-5g: 1
+          wlan.awdl.airplaysink: 1
+          cfr-emission-mode-5g: 1
+          clock-ids: 333
+          wifi-wbcl-calibration: "syscfg/WBCL"
+          interrupts: "XAEAAFsBAABgAQAAXwEAAGgBAAA="
+          lprx: 0
+          wait-for-sart: 1
+          tpc-rf-switch-mode-5g: 0
+          wlan.nan.enabled: 1
+          cfr-emission-mode-2g: 1
+          role: "MarconiWIFI"
+          5g-switch: 0
+          5G_enabled: 1
+          2_4G_TOF: 0
+          pmpm-rf-switch-mode-2g: 1
+          tof-comp-type: 1
+          module-instance: "pavo"
+          dpd-ppsd-mode-2g: 1
+          dpd-rf-switch-mode-2g: 0
+            reg: addr=0x51530000 sz=0x10000
+            reg: addr=0x50bb4000 sz=0x4000
+            reg: addr=0x50bbc000 sz=0x4000
+            reg: addr=0x50bb0000 sz=0x4000
+            reg: addr=0x50b74000 sz=0x4000
+            reg: addr=0x3d280000 sz=0x4000
+            reg: addr=0x3d29c000 sz=0x4000
+            reg: addr=0x50bd4000 sz=0x4000
+            reg: addr=0x50bec000 sz=0x4000
+          iop-version: 1
+          interrupt-parent: 28
+          clock-gates: <nil>
+          tpc-rf-switch-mode-2g: 0
+          2_4_filter_type: 0
+          dpd-rf-switch-mode-5g: 0
+          iommu-parent: "{"
+          halt-register-offset: 24
+          local-mac-address: "macaddr/wifiaddr,syscfg/WMac/6,zeroes/6"
+          wifi-wcal-calibration: "syscfg/WCAL"
+            marconi-wifi-nub:
+              coredump-enable: " "
+              disable-in-restore: <nil>
+              compatible: "iop-nub,rtbuddy-v2"
+              AAPL,phandle: 121
+          energy-detect-thr-2g: -4554752
+          energy-detect-thr-5g: -4816896
+          nmi-int: 0
+          AAPL,phandle: 120
+          power-gates: <nil>
+          compatible: "iop-marconi,t8006"
+          tx-throttle-support: 0
+          pmpm-rf-switch-mode-5g: 1
+          ps-reg-offsets: 0x3000
+          wifi-bcal-calibration: "syscfg/BCAL"
+          wlan.lowlatency: 1
+          pwrgate-reg-offsets: 448
+        dart-marconi-wifi:
+          reg: addr=0x50be4000 sz=0x4000
+          vm-base: 0x100000
+          retention: <nil>
+          sids: 1
+            mapper-marconi-wifi:
+              AAPL,phandle: 123
+              reg: 0
+              compatible: "iommu-mapper"
+              device_type: "dart-mapper"
+          dart-options: 5
+          diag-config: 0x80002100
+          vm-size: -2097152
+          interrupt-parent: 28
+          errata-30817686: <nil>
+          error-reflector: 0x234000000
+          page-size: 0x1000
+          device_type: "dart"
+          instance: "TRADDART"
+          compatible: "dart,t8020"
+          interrupts: 362
+          clock-gates: <nil>
+          AAPL,phandle: 122
+          power-gates: <nil>
+        sart-marconi-wifi-ahb:
+          region: "AAAAUQAAAAAAAAACAAAAAAAAAFAAAAAAAABQAAAAAAAAALNQAAAAAAAACgAAAAAA"
+          compatible: "sart-marconi,t8006"
+          AAPL,phandle: 124
+          role: "MarconiWIFI-AHB"
+          max-region-count: 8
+          reg: addr=0x50bd4000 sz=0x4000
+          device_type: "sart-marconi"
+        sart-marconi-wifi-axi:
+          region: "AAAJPQAAAAAAQAAAAAAAAAAAED0AAAAAAAAKAAAAAAAAAB49AAAAAAAAAQAAAAAAACAgPQAAAAAAEAAAAAAAAABwIz0AAAAAACAAAAAAAAAAACQ9AAAAAABAAAAAAAAAAMAnPQAAAAAAEAAAAAAAAAAAKD0AAAAAACAAAAAAAAAAMCg9AAAAAAAQAAAAAAAAAEArPQAAAAAAIAAAAAAAAAAALz0AAAAAAMAAAAAAAAAAwCs9AAAAAAAQAAAAAAAAAVAsPQAAAAAAEAAAAAAAAA=="
+          compatible: "sart-marconi,t8006"
+          AAPL,phandle: 125
+          role: "MarconiWIFI-AXI"
+          max-region-count: " "
+          reg: addr=0x50bec000 sz=0x4000
+          device_type: "sart-marconi"
+        uart1-fillmore:
+            function-cts: "'"
+            function-cts: "OIPG%"
+          device_type: "uart"
+          AAPL,phandle: 126
+          uart-version: 1
+          compatible: "uart-1,samsung"
+          interrupt-parent: 28
+          interrupts: 263
+          clock-gates: 24
+          dma-types: 0x400000002
+            fillmore-uart:
+              AAPL,phandle: 127
+          reg: addr=0x2e504000 sz=0x4000
+            function-tx: "'"
+            function-tx: "OIPG""
+          dma-parent: "Z"
+          clock-ids: 0x400000146
+            dma-channels: "?"
+            dma-channels: "$"
+            dma-channels: ">"
+            dma-channels: "$"
+            function-rts: "'"
+            function-rts: "OIPG$"
+        i2c2:
+            gpio-iic_sda: "3"
+            gpio-iic_sda: "AP"
+          reg: addr=0x2e018000 sz=0x1000
+          #size-cells: 3
+          AAPL,phandle: 128
+          function-device_reset: "HgAAAFRTUkEQAAAA"
+            gpio-iic_scl: "4"
+            gpio-iic_scl: "AP"
+          interrupt-parent: 28
+          interrupts: 285
+          clock-gates: 16
+          clock-ids: 4
+          #address-cels: 1
+          device_type: "i2c"
+            als-pre-evt:
+                interrupts: "O"
+              IOHIDPlacementType: 1
+              IOHIDOrientationType: 1
+              ALSDimPdeltaSlow: 655
+              noMultiColorSupport: 1
+              AAPL,phandle: 129
+              compatible: "als,ct821"
+              interrupt-parent: "I"
+              alsCalibration: "syscfg/LSCI"
+              ALSBrightenPdeltaSlow: 655
+              useAABPlugin: 1
+              is-accessory: 1
+              als-colorCfg: 0
+              reg: addr=0x9c400000029 sz=0x0
+              device_type: "als"
+              ALSBrightenPdeltaFast: 655
+            audio-spkr:
+              calibration-MiGa: "syscfg/MiGa"
+              compatible: "audio-control,ssm3582"
+              calibration-SpEQ: "syscfg/SpEQ"
+              AAPL,phandle: 130
+              device_type: "audio-control"
+              private: "1"
+              reg: addr=0x9c400000010 sz=0x0
+            compatible: "i2c,t8006"
+            compatible: "i2c,s5l8940x"
+            compatible: "iic,soft"
+        i2c3:
+          #size-cells: 3
+          AAPL,phandle: 131
+          function-device_reset: "HgAAAFRTUkERAAAA"
+            hpm:
+              dock: 146
+              interrupt-parent: "'"
+              hpm-class-type: 0
+              compatible: "usbc,cd3217"
+              AAPL,phandle: 132
+              reg: addr=0x9c400000038 sz=0x0
+              interrupts: 0x100000004
+              usbc-flash-update: 1
+              usbc-fw-personality: "HPM,24"
+            gpio-iic_scl: "6"
+            gpio-iic_scl: "AP"
+            compatible: "i2c,t8006"
+            compatible: "i2c,s5l8940x"
+            compatible: "iic,soft"
+          interrupt-parent: 28
+          clock-gates: 17
+          clock-ids: 4
+          reg: addr=0x2e01c000 sz=0x1000
+            gpio-iic_sda: "5"
+            gpio-iic_sda: "AP"
+          interrupts: 286
+          #address-cels: 1
+          device_type: "i2c"
+        aop-i2c1-pre-evt:
+            audio-spkr:
+              device_type: "audio-control"
+              private: "1"
+              reg: addr=0x9c400000010 sz=0x0
+              calibration-MiGa: "syscfg/MiGa"
+              compatible: "audio-control,ssm3582"
+              calibration-SpEQ: "syscfg/SpEQ"
+              AAPL,phandle: 134
+            gpio-iic_scl: "U"
+            gpio-iic_scl: "AOP"
+            compatible: "i2c,t8006"
+            compatible: "i2c,s5l8940x"
+            compatible: "iic,soft"
+            gpio-iic_sda: "T"
+            gpio-iic_sda: "AOP"
+          interrupts: "h"
+          clock-gates: "h"
+          clock-ids: 4
+          #size-cells: 3
+          AAPL,phandle: 133
+          interrupt-parent: 28
+          #address-cels: 1
+          reg: addr=0x4d050000 sz=0x1000
+          device_type: "i2c"
+            function-device_reset: "TSRAh"
+        pwm0:
+          interrupt-parent: 28
+            compatible: "pwm,t8006"
+            compatible: "pwm,s5l8920x"
+          AAPL,phandle: 135
+          interrupts: 282
+          clock-gates: ""
+          device_type: "pwm"
+          reg: addr=0x2e00c000 sz=0x1000
+            pre-uvlo:
+              ior-cat: """
+              device_type: "pwm"
+              AAPL,phandle: 136
+                ior-hist-config: "`	"
+                ior-hist-config: " "
+              pwm-config: 0x100000000
+              default-pulse: 1
+        pwm1:
+            compatible: "pwm,t8006"
+            compatible: "pwm,s5l8920x"
+          AAPL,phandle: 137
+          interrupts: 282
+          clock-gates: ""
+          device_type: "pwm"
+          reg: addr=0x2e00c000 sz=0x1000
+            pre-upo:
+              default-pulse: 1
+              ior-cat: 266
+              device_type: "pwm"
+              AAPL,phandle: 138
+                ior-hist-config: " "
+              pwm-config: 0x100000001
+          interrupt-parent: 28
+        mca-switch:
+          AAPL,phandle: 139
+          compatible: "mca-switch,t8006"
+            clock-gates: "$"
+            clock-gates: "%"
+            clock-gates: "&"
+          device_type: "mca-switch"
+          mca-identity: ".0ws"
+            reg: addr=0x2e600000 sz=0x6000
+            reg: addr=0x2e700000 sz=0x18000
+            reg: addr=0x2d035068 sz=0xc
+        mca2:
+          interrupt-parent: 28
+          interrupts: 277
+          AAPL,phandle: 140
+          #size-cells: 12
+            function-switch_config: "Cacm.2lc"
+          #address-cells: 0
+            mca2a:
+              AAPL,phandle: 141
+              external-power-provider: "Z"
+                dma-channels: "0"
+                dma-channels: "!"
+                dma-channels: "`"
+                dma-channels: "0"
+                dma-channels: "1"
+                dma-channels: "!"
+                dma-channels: "0"
+                dma-channels: """
+                dma-channels: "`"
+                dma-channels: "0"
+                dma-channels: "1"
+                dma-channels: """
+              dma-parent: "Z"
+              device_type: "i2s"
+                audio-spkr:
+                  compatible: "audio-data,ssm3582"
+                  device_type: "audio-data"
+                  AAPL,phandle: 142
+                    reg: "
+"
+                    reg: "2"
+                    reg: "0"
+                  clear-output-buffers: <nil>
+              compatible: "mca,t8006"
+              function-i2s_route: "iwAAAFJzMmk0ZHVhMm5pcAICMwA="
+              mca-identity: "a2cm"
+          mca-identity: ".2lc"
+          compatible: "mcaCluster,t8006"
+            reg: addr=0x2e604000 sz=0x2000
+            reg: addr=0x2e710000 sz=0x4000
+            reg: addr=0x2e714000 sz=0x4000
+          device_type: "i2s"
+          mca_dma-version: 1
+          sio_mca-version: 2
+        alc0:
+          function-aop-device-control-id: "iaph"
+            audio-leap-mic:
+              AAPL,phandle: 144
+                reg: "0"
+              device_type: "leap-audio-data"
+              audio-stream-formatter: "pael"
+              device-name: "Digital Mic"
+              private: "1"
+              device-uid: "Digital Mic"
+              input-data-selectors: "1imi2imi3imi4imi"
+              compatible: "audio-data,external"
+                data-sources: "Leap Mic"
+              default-input-data-selectors: "1imi2imi3imi4imi"
+          alc-number: 0
+          dma-parent: "Z"
+          AAPL,phandle: 143
+            function-aop-device-control: "A"
+            function-aop-device-control: "ltCg"
+            dma-channels: "!"
+            dma-channels: """
+          external-power-provider: "A"
+          compatible: "alc,t8006"
+          device_type: "i2s"
+        aod1:
+          AAPL,phandle: 145
+            function-aod_swclk: "'"
+            function-reset: "'"
+            compatible: "aod,t8006"
+            compatible: "aod,s5l8960x"
+          probe-port: 0x1eca
+          aod-type: 4
+          preflash-type: 6
+          default-tck: "d"
+            function-aod_swdio: "'"
+          device_type: "aod"
+    dock:
+      acc_bm3-current-limit: 0x514
+      primary-port-id: 512
+      ph-override: 1
+      AAPL,phandle: 146
+      device_type: "dock"
+      compatible: "dock,usb-c"
+    defaults:
+      kern.io_throttle_period_tier3: 20
+      AAPL,phandle: 147
+      content-protect: <nil>
+      flash-use-calender-time: 1
+      cpx-encryption-mode: 1
+      kern.memstat_reaper_enabled: 1
+      kern.max_task_pmem: 650
+      kern.vm_compressor: " "
+      kern.maxvnodes: 0xdac
+      l2-ecc-correctable-panic: 1
+      kern.secluded_mem_mb: 0
+      data-journaling: <nil>
+      use-lwvm: <nil>
+      kern.maxkfsevents: 0x400
+      panic-reset-type: 1
+      kern.io_throttle_window_tier3: "d"
+      serial-device: " "
+      kern.atm_diagnostic_config: 0x8000000
+      entangle-nonce: <nil>
+      pmap-io-ranges:
+        "DART" start=0x241280000 sz=0x4000 flags=0x4007
+        "DART" start=0x22e008000 sz=0x4000 flags=0x4007
+        "DART" start=0x24d300000 sz=0x4000 flags=0x4007
+        "DART" start=0x233004000 sz=0x4000 flags=0x4007
+        "DART" start=0x229800000 sz=0x4000 flags=0x4007
+        "DART" start=0x229810000 sz=0x4000 flags=0x4007
+        "DART" start=0x229820000 sz=0x4000 flags=0x4007
+        "DART" start=0x220200000 sz=0x4000 flags=0x4007
+        "DART" start=0x218704000 sz=0x4000 flags=0x4007
+        "SMMU" start=0x218700000 sz=0x4000 flags=0x4007
+        "DART" start=0x601008000 sz=0x4000 flags=0x4007
+        "DART" start=0x602008000 sz=0x4000 flags=0x4007
+        "DART" start=0x250be0000 sz=0x4000 flags=0x4007
+        "DART" start=0x250be4000 sz=0x4000 flags=0x4007
+        "NVMe" start=0x27ace8000 sz=0x4000 flags=0x4007
+        "NVMe" start=0x27acf4000 sz=0x4000 flags=0x4007
+        "NVMe" start=0x27aa00000 sz=0x40000 flags=0x4007
+        "SRT1" start=0x27ac50000 sz=0x8000 flags=0x4007
+      kern.preferred_cpu_subtype: 2
+      kern.preferred_cpu_type: 0x100000c
+    product:
+      mlb-rev-voltage: 0
+      bluetooth-lea2: 1
+      product-id: "l2aw/kQAaW9zNqWJvWMfJJjJKt0="
+      public-key-accelerator: 1
+      allow-32bit-apps: 1
+      product-description: "HomePod mini"
+      single-stage-boot: 1
+      artwork-dynamic-displaymode: "0"
+      lockdown-certtype: 1
+        audio:
+          mic-trim-gains: "syscfg/MiGa"
+          supports-listening-on-gesture: 0
+          supports-always-listening: 0
+          speaker-eq: "syscfg/SpEQ"
+          long-form-audio-play: 1
+          supports-always-apvoicetrigger: 1
+          supports-voiceover-can-use-siri: 1
+          AAPL,phandle: 149
+          speaker-thiele-small: "syscfg/SpTS"
+      location-reminders: 1
+      chrome-identifier: "0"
+      device-colors: "AAIAAJuYmQA8OzsAAAAAAA=="
+      wifi-chipset: "marconi"
+      siri-hub: <nil>
+      device-color-policy: 0
+      has-boot-chime: 0
+      AAPL,phandle: 148
+      device_type: "product"
+      assistant: 1
+      artwork-display-gamut: "0"
+      device-perf-memory-class: 1
+      fdr-product-type: "AudioAccessory5,1"
+      artwork-device-subtype: 0
+      app-macho-architecture: "arm64"
+      framebuffer-identifier: "0"
+      mobiledevice-min-ver: "1827.100.14"
+      exclaves-enabled: 0
+      horseman: 1
+      udid-version: 2
+      has-virtualization: 1
+      compatible-device-fallback: "0"
+      RF-exposure-separation-distance: 5
+      unique-model: "B520AP"
+      partition-style: "iOS"
+      product-name: "HomePod mini"
+      sandman-support: 0
+      itunes-min-ver: 0xc0202
+      graphics-featureset-class: "APPLE5"
+      compatible-app-variant: "0"
+      bluetooth-le: 1
+      artwork-scale-factor: 0
+      artwork-device-idiom: "0"
+      graphics-featureset-fallbacks: "APPLE3:APPLE2:GLES2,0"
+      has-applelpm: 0
+      sub-product-type: "AudioAccessory5,1"
+      activation-protocol-version: 2
+      has-exclaves: 0
+      ephemeral-data-mode: 0
+      builtin-mics: 4
+    backlight-A:
+        DBV2NitsTable: ""
+        DBV2NitsTable: "'"
+        DBV2NitsTable: "4"
+        DBV2NitsTable: "A"
+        DBV2NitsTable: "N"
+        DBV2NitsTable: "["
+        DBV2NitsTable: "h"
+        DBV2NitsTable: "u"
+      backlight-id: -1
+      AAPL,phandle: 150
+      display-type-A: 1
+      use-Nits2DACTable: 1
+      aab-constraint-emax: 0x186a0
+        function-backlight_enable: "%"
+        function-backlight_enable: "EDEL"
+      device_type: "backlight"
+      display-backlight-calibration: 0
+      compatible: "backlight"
+        function-backlight_update: "%"
+        function-backlight_update: "UDEL"
+      use-AAB-architecture: 1
+      default-curve-version: 1
+      uses-percentage: 1
+      LminProduct: 0x10000
+      ledcalibration-LEDc: "syscfg/LEDc,zeroes/144"
+      DBVMin: 1
+    backlight-B:
+      compatible: "backlight"
+      use-AAB-architecture: 1
+        DBV2NitsTable: ""
+        DBV2NitsTable: "'"
+        DBV2NitsTable: "4"
+        DBV2NitsTable: "A"
+        DBV2NitsTable: "N"
+        DBV2NitsTable: "["
+        DBV2NitsTable: "h"
+        DBV2NitsTable: "u"
+      backlight-id: -1
+      ledcalibration-LEDc: "syscfg/LEDc,zeroes/144"
+        function-backlight_update: "%"
+        function-backlight_update: "SDEL"
+      DBVMin: 1
+      device_type: "backlight"
+      use-Nits2DACTable: 1
+      aab-constraint-emax: 0x186a0
+      AAPL,phandle: 151
+      default-curve-version: 1
+      uses-percentage: 1
+      display-backlight-calibration: 0
+      LminProduct: 0x10000
+        function-backlight_enable: "%"
+        function-backlight_enable: "NDEL"
+    filesystems:
+      e-apfs: 1
+      AAPL,phandle: 152
+        fstab:
+          os_env_type: 1
+          max_fs_entries: 7
+          AAPL,phandle: 153
+            xart-vol:
+              vol.fs_role: 256
+              vol.fs_name: "xART"
+              vol.fs_file: "/private/xarts"
+              vol.fs_mntopts: "nosuid,nodev,nobrowse"
+              vol.fs_passno: 1
+              vol.fs_mntorder: 2
+              AAPL,phandle: 154
+              vol.fs_type: "rw"
+            system-vol:
+              vol.fs_mntopts: <nil>
+              vol.fs_role: 1
+              vol.fs_file: "/"
+              vol.fs_passno: 1
+              vol.fs_mntorder: 0
+              AAPL,phandle: 155
+              vol.fs_type: "ro"
+              vol.fs_name: "System"
+            preboot-vol:
+              vol.fs_mntopts: "nosuid,nodev,nobrowse"
+              vol.fs_file: "/private/preboot"
+              vol.fs_passno: 1
+              AAPL,phandle: 156
+              vol.fs_type: "ro"
+              vol.fs_role: 16
+              vol.fs_name: "Preboot"
+              vol.fs_mntorder: 1
+            data-vol:
+              vol.fs_file: "/private/var"
+              vol.fs_passno: 2
+              vol.fs_mntorder: 3
+              vol.fs_mntopts: "nosuid,nodev"
+              vol.fs_type: "rw"
+              vol.fs_role: "@"
+              vol.fs_name: "Data"
+              AAPL,phandle: 157
+            update-vol:
+              vol.fs_role: 192
+              vol.fs_name: "Update"
+              vol.fs_mntorder: 5
+              AAPL,phandle: 158
+              vol.fs_mntopts: "nosuid,nodev,nobrowse"
+              vol.fs_type: "rw"
+              vol.fs_file: "/private/var/MobileSoftwareUpdate"
+              vol.fs_passno: 2
+            hardware-vol:
+              vol.fs_passno: 2
+              AAPL,phandle: 159
+              vol.fs_mntopts: "nosuid,nodev,nobrowse"
+              vol.fs_role: 320
+              vol.fs_name: "Hardware"
+              vol.fs_mntorder: 6
+              vol.fs_type: "rw"
+              vol.fs_file: "/private/var/hardware"
+        fstab-ephemeral-recovery-data:
+          max_fs_entries: 3
+          AAPL,phandle: 160
+            ephemeral-recovery-data-vol:
+              vol.fs_mntopts: "nosuid,nodev,size=524288,template=/private/var/"
+              vol.fs_file: "/private/var"
+              vol.fs_mntorder: 0
+              AAPL,phandle: 161
+              vol.fs_type: "rw"
+              vol.fs_passno: 2
+              vol.fs_name: "Data"
+              vol.fs_ephemeral: <nil>
+            preboot-vol:
+              vol.fs_name: "Preboot"
+              vol.fs_file: "/private/preboot"
+              AAPL,phandle: 162
+              vol.fs_mntopts: "nosuid,nodev,nobrowse"
+              vol.fs_role: 16
+              vol.fs_passno: 1
+              vol.fs_mntorder: 1
+              vol.fs_type: "ro"
+            hardware-vol:
+              vol.fs_type: "rw"
+              vol.fs_role: 320
+              vol.fs_file: "/private/var/hardware"
+              vol.fs_passno: 2
+              vol.fs_mntopts: "nosuid,nodev,nobrowse"
+              vol.fs_name: "Hardware"
+              vol.fs_mntorder: 6
+              AAPL,phandle: 163
+          os_env_type: 2
+        fstab-ephemeral-diag-data:
+            ephemeral-diag-data-vol:
+              vol.fs_passno: 2
+              vol.fs_file: "/private/var"
+              vol.fs_ephemeral: <nil>
+              AAPL,phandle: 165
+              vol.fs_mntopts: "nosuid,nodev,size=1048576,template=/private/var/"
+              vol.fs_type: "rw"
+              vol.fs_name: "Data"
+              vol.fs_mntorder: 0
+            update-vol:
+              vol.fs_mntopts: "nosuid,nodev,nobrowse"
+              vol.fs_type: "rw"
+              vol.fs_role: 192
+              vol.fs_name: "Update"
+              vol.fs_passno: 2
+              vol.fs_mntorder: 5
+              AAPL,phandle: 166
+              vol.fs_file: "/private/var/MobileSoftwareUpdate"
+            preboot-vol:
+              vol.fs_mntopts: "nosuid,nodev,nobrowse"
+              vol.fs_role: 16
+              vol.fs_file: "/private/preboot"
+              vol.fs_passno: 1
+              AAPL,phandle: 167
+              vol.fs_type: "ro"
+              vol.fs_name: "Preboot"
+              vol.fs_mntorder: 1
+            hardware-vol:
+              vol.fs_mntopts: "nosuid,nodev,nobrowse"
+              vol.fs_role: 320
+              vol.fs_passno: 2
+              vol.fs_type: "rw"
+              vol.fs_name: "Hardware"
+              vol.fs_file: "/private/var/hardware"
+              vol.fs_mntorder: 6
+              AAPL,phandle: 168
+          os_env_type: 3
+          max_fs_entries: 7
+          AAPL,phandle: 164
+        fstab-ephemeral-devrecov-data:
+          os_env_type: "	"
+          max_fs_entries: 4
+          AAPL,phandle: 169
+            xart-vol:
+              vol.fs_mntopts: "nosuid,nodev,nobrowse"
+              vol.fs_type: "rw"
+              vol.fs_role: 256
+              vol.fs_name: "xART"
+              vol.fs_file: "/private/xarts"
+              AAPL,phandle: 170
+              vol.fs_passno: 1
+              vol.fs_mntorder: 2
+            ephemeral-diag-data-vol:
+              vol.fs_type: "rw"
+              vol.fs_file: "/private/var"
+              vol.fs_ephemeral: <nil>
+              vol.fs_mntorder: 0
+              vol.fs_passno: 2
+              vol.fs_name: "Data"
+              AAPL,phandle: 171
+              vol.fs_mntopts: "nosuid,nodev,size=1048576,template=/private/var/"
+            preboot-vol:
+              vol.fs_type: "ro"
+              vol.fs_mntorder: 1
+              AAPL,phandle: 172
+              vol.fs_role: 16
+              vol.fs_name: "Preboot"
+              vol.fs_file: "/private/preboot"
+              vol.fs_passno: 1
+              vol.fs_mntopts: "nosuid,nodev,nobrowse"
+            hardware-vol:
+              vol.fs_file: "/private/var/hardware"
+              vol.fs_passno: 2
+              vol.fs_mntorder: 6
+              vol.fs_role: 320
+              vol.fs_name: "Hardware"
+              AAPL,phandle: 173
+              vol.fs_mntopts: "nosuid,nodev,nobrowse"
+              vol.fs_type: "rw"
+    fillmore:
+      aagp-name: "aod1"
+      fillmore-updater-bypassmask: 0
+      AAPL,phandle: 174
+      fillmore-updater-bypassmask-pp1: 3
+        config: "d"
+      local-mac-address: "macaddr/otaddr,syscfg/TMac/6,zeroes/6"
+      compatible: "fillmore,nrf"
+        function-dfu: "'"
+      device_type: "fillmore"
+        function-reset: "'"
+      fillmore-calibration: "syscfg/THCL"
+    osenvironments:
+      AAPL,phandle: 175
+        recovery-environment:
+          AAPL,phandle: 176
+            ephemeral-recovery-data-volume:
+              node: "fstab"
+              replacement: "fstab-ephemeral-recovery-data"
+              AAPL,phandle: 177
+              parent: "/filesystems"
+            ephemeral-storage:
+              property_name: "ephemeral-storage"
+              AAPL,phandle: 178
+              value: 1
+              node_path: "chosen"
+            no-sepfw-load-at-boot:
+              node_path: "chosen"
+              property_name: "sepfw-load-at-boot"
+              AAPL,phandle: 179
+              value: 0
+            no-protected-data-access:
+              property_name: "protected-data-access"
+              AAPL,phandle: 180
+              value: 0
+              node_path: "chosen"
+            amfi-allows-trust-cache-load:
+              node_path: "chosen"
+              property_name: "amfi-allows-trust-cache-load"
+              AAPL,phandle: 181
+              value: 1
+            disable-av-content-protection:
+              AAPL,phandle: 182
+              value: 1
+              node_path: "chosen"
+              property_name: "disable-av-content-protection"
+            use-recovery-securityd:
+              AAPL,phandle: 183
+              value: 1
+              node_path: "chosen"
+              property_name: "use-recovery-securityd"
+            disable-accessory-firmware:
+              node_path: "chosen"
+              property_name: "disable-accessory-firmware"
+              AAPL,phandle: 184
+              value: 1
+            image4-allow-magazine-updates:
+              AAPL,phandle: 185
+              value: 1
+              node_path: "chosen"
+              property_name: "image4-allow-magazine-updates"
+        diagnostics-environment:
+          AAPL,phandle: 186
+            ephemeral-diag-data-volume:
+              node: "fstab"
+              replacement: "fstab-ephemeral-diag-data"
+              AAPL,phandle: 187
+              parent: "/filesystems"
+            ephemeral-storage:
+              AAPL,phandle: 188
+              value: 1
+              node_path: "chosen"
+              property_name: "ephemeral-storage"
+            disable-transport-rm:
+              AAPL,phandle: 189
+              value: 1
+              node_path: "chosen"
+              property_name: "disable-transport-rm"
+            no-protected-data-access:
+              property_name: "protected-data-access"
+              AAPL,phandle: 190
+              value: 0
+              node_path: "chosen"
+            amfi-allows-trust-cache-load:
+              value: 1
+              node_path: "chosen"
+              property_name: "amfi-allows-trust-cache-load"
+              AAPL,phandle: 191
+        darwinos-ramdisk-environment:
+          AAPL,phandle: 192
+            isp-horizon:
+              AAPL,phandle: 193
+              value: 1
+              node_path: "chosen"
+              property_name: "isp-horizon"
+            ephemeral-recovery-data-volume:
+              replacement: "fstab-ephemeral-recovery-data"
+              AAPL,phandle: 194
+              parent: "/filesystems"
+              node: "fstab"
+            ephemeral-storage:
+              AAPL,phandle: 195
+              value: 1
+              node_path: "chosen"
+              property_name: "ephemeral-storage"
+            no-protected-data-access:
+              node_path: "chosen"
+              property_name: "protected-data-access"
+              AAPL,phandle: 196
+              value: 0
+            disable-ephemeral-data-mode:
+              AAPL,phandle: 197
+              value: 0
+              node_path: "product"
+              property_name: "ephemeral-data-mode"
+            no-sepfw-load-at-boot:
+              node_path: "chosen"
+              property_name: "sepfw-load-at-boot"
+              AAPL,phandle: 198
+              value: 0
+        macos-darwinos-environment:
+            set-macos-darwinos-env:
+              AAPL,phandle: 200
+              value: 4
+              node_path: "chosen"
+              property_name: "darwinos-security-environment"
+            set-unrestricted-subsystem-root:
+              AAPL,phandle: 201
+              value: 1
+              node_path: "chosen"
+              property_name: "unrestricted-subsystem-root"
+          AAPL,phandle: 199
+        embedded-darwinos-environment:
+          AAPL,phandle: 202
+            set-embedded-darwinos-env:
+              property_name: "darwinos-security-environment"
+              AAPL,phandle: 203
+              value: 5
+              node_path: "chosen"
+            set-unrestricted-subsystem-root:
+              AAPL,phandle: 204
+              value: 1
+              node_path: "chosen"
+              property_name: "unrestricted-subsystem-root"
+        trusted-darwinos-environment:
+          AAPL,phandle: 205
+            set-trusted-darwinos-env:
+              AAPL,phandle: 206
+              value: 6
+              node_path: "chosen"
+              property_name: "darwinos-security-environment"
+            set-userspace-reboot-rem:
+              value: 1
+              node_path: "chosen"
+              property_name: "darwinos-userspace-reboot"
+              AAPL,phandle: 207
+            set-unrestricted-subsystem-root:
+              AAPL,phandle: 208
+              value: 1
+              node_path: "chosen"
+              property_name: "unrestricted-subsystem-root"
+        repair-environment:
+          AAPL,phandle: 209
+            set-repair-env:
+              property_name: "repair-environment"
+              AAPL,phandle: 210
+              value: 1
+              node_path: "chosen"
+        device-recovery-environment:
+          AAPL,phandle: 211
+            ephemeral-devrecov-data-volume:
+              AAPL,phandle: 212
+              parent: "/filesystems"
+              node: "fstab"
+              replacement: "fstab-ephemeral-devrecov-data"
+            ephemeral-storage:
+              AAPL,phandle: 213
+              value: 1
+              node_path: "chosen"
+              property_name: "ephemeral-storage"
+            amfi-allows-trust-cache-load:
+              value: 1
+              node_path: "chosen"
+              property_name: "amfi-allows-trust-cache-load"
+              AAPL,phandle: 214
+  #address-cells: 2
+  AAPL,phandle: 1
+  config-number: "syscfg/CFG#/0x40,zeroes/0x40"
+  mlb-serial-number: "syscfg/MLB#/0x20,zeroes/0x20"
+  region-info: "syscfg/Regn/0x20,zeroes/0x20"
+    compatible: "B520AP"
+    compatible: "AudioAccessory5,1"
+    compatible: "AppleARM"
+  time-stamp: "Sat Apr 18 13:53:20 PDT 2026"
+  #size-cells: 2
+  serial-number: "syscfg/SrNm/0x20,zeroes/0x20"
+

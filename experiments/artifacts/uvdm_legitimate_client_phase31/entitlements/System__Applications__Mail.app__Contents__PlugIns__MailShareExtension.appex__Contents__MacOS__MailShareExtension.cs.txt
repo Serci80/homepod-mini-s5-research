@@ -1,0 +1,21 @@
+Executable=/System/Applications/Mail.app/Contents/PlugIns/MailShareExtension.appex/Contents/MacOS/MailShareExtension
+Identifier=com.apple.MailShareExtension
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=1077 flags=0x0(none) hashes=23+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=fb7f8ce3ba80dfba43a2927773bc97b54becb262
+CandidateCDHashFull sha256=fb7f8ce3ba80dfba43a2927773bc97b54becb2621da27ca0d8e1a529b340c4fc
+Hash choices=sha256
+CMSDigest=fb7f8ce3ba80dfba43a2927773bc97b54becb2621da27ca0d8e1a529b340c4fc
+CMSDigestType=2
+CDHash=fb7f8ce3ba80dfba43a2927773bc97b54becb262
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=20 Nov 2025 at 6:56:08 AM
+Info.plist entries=23
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=76

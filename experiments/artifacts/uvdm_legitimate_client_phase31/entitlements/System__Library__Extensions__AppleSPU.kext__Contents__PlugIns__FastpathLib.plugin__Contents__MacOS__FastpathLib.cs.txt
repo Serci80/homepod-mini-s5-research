@@ -1,0 +1,21 @@
+Executable=/System/Library/Extensions/AppleSPU.kext/Contents/PlugIns/FastpathLib.plugin/Contents/MacOS/FastpathLib
+Identifier=com.apple.FastpathLib
+Format=bundle with Mach-O thin (arm64e)
+CodeDirectory v=20400 size=654 flags=0x0(none) hashes=14+3 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=4c930b0c5bd67ca21a638f8cdc611374be60df1f
+CandidateCDHashFull sha256=4c930b0c5bd67ca21a638f8cdc611374be60df1f38034a154bc0ec1c219abed5
+Hash choices=sha256
+CMSDigest=4c930b0c5bd67ca21a638f8cdc611374be60df1f38034a154bc0ec1c219abed5
+CMSDigestType=2
+CDHash=4c930b0c5bd67ca21a638f8cdc611374be60df1f
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=19 Nov 2025 at 6:04:12 AM
+Info.plist entries=22
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=72

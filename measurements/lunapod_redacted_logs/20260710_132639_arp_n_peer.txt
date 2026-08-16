@@ -1,1 +1,1 @@
-? (169.254.117.139) at [REDACTED-MAC] on en11 [ethernet]
+? (<PRIVATE_IP>) at [REDACTED-MAC] on en11 [ethernet]

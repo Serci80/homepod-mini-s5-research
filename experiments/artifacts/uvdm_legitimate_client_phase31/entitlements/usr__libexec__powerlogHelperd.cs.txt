@@ -1,0 +1,21 @@
+Executable=/usr/libexec/powerlogHelperd
+Identifier=com.apple.powerlogHelperd
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=754 flags=0x0(none) hashes=13+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=fd7c997c40c059bd69b6419a25c3df36d3d65e39
+CandidateCDHashFull sha256=fd7c997c40c059bd69b6419a25c3df36d3d65e39ef3ab2c03bc402ff94588861
+Hash choices=sha256
+CMSDigest=fd7c997c40c059bd69b6419a25c3df36d3d65e39ef3ab2c03bc402ff94588861
+CMSDigestType=2
+CDHash=fd7c997c40c059bd69b6419a25c3df36d3d65e39
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 8:04:12 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=76

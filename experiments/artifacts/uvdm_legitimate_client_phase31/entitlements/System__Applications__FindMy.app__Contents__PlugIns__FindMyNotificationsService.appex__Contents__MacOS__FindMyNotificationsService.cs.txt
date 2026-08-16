@@ -1,0 +1,21 @@
+Executable=/System/Applications/FindMy.app/Contents/PlugIns/FindMyNotificationsService.appex/Contents/MacOS/FindMyNotificationsService
+Identifier=com.apple.findmy.FindMyNotificationsServiceExtension
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=1805 flags=0x0(none) hashes=45+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=c9d2e5f6913815d839cb9763efa82aae3517de44
+CandidateCDHashFull sha256=c9d2e5f6913815d839cb9763efa82aae3517de443bbb9977e3f75a49ce44f9cb
+Hash choices=sha256
+CMSDigest=c9d2e5f6913815d839cb9763efa82aae3517de443bbb9977e3f75a49ce44f9cb
+CMSDigestType=2
+CDHash=c9d2e5f6913815d839cb9763efa82aae3517de44
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 10:03:51 AM
+Info.plist entries=22
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=100

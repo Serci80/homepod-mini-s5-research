@@ -1,0 +1,5 @@
+LED_before=orange blinkend
+airplay_sichtbar=n
+normal_reaktion=n
+extra=nein
+LED_after=orange blinkend

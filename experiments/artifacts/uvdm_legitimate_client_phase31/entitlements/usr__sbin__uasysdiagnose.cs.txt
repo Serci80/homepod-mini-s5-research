@@ -1,0 +1,21 @@
+Executable=/usr/sbin/uasysdiagnose
+Identifier=com.apple.coreservices.uasysdiagnose
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=893 flags=0x0(none) hashes=17+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=da13d5df12c877845741e0a9963607c04356d8da
+CandidateCDHashFull sha256=da13d5df12c877845741e0a9963607c04356d8da0deb95004782977a9a5f6b11
+Hash choices=sha256
+CMSDigest=da13d5df12c877845741e0a9963607c04356d8da0deb95004782977a9a5f6b11
+CMSDigestType=2
+CDHash=da13d5df12c877845741e0a9963607c04356d8da
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:06:09 AM
+Info.plist entries=12
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=84

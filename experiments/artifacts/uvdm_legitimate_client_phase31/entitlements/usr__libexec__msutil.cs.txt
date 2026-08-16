@@ -1,0 +1,21 @@
+Executable=/usr/libexec/msutil
+Identifier=com.apple.msutil
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=809 flags=0x2000(library-validation) hashes=15+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=2eb2fa01fc1df8f0880dfa79abeb515e242fa56d
+CandidateCDHashFull sha256=2eb2fa01fc1df8f0880dfa79abeb515e242fa56d71e2ebf9f94387ef88380baf
+Hash choices=sha256
+CMSDigest=2eb2fa01fc1df8f0880dfa79abeb515e242fa56d71e2ebf9f94387ef88380baf
+CMSDigestType=2
+CDHash=2eb2fa01fc1df8f0880dfa79abeb515e242fa56d
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 4:11:09 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=64

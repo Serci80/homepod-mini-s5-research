@@ -1,0 +1,13 @@
+AMDCopySystemBonjourUniqueID() failed
+Authenticated, attaching network paired device.
+BonjourFullServiceName
+Device '%@' appeared on the network.
+Device '%@' disappeared from the network.
+Device's network address doesn't fit in sockaddr.
+No network paired device yet allocated.
+NotificationOptionEnableUSBMux
+T^{_AMDevice={__CFRuntimeBase=QAQ}IIS^{__CFString}^{__CFString}i^{_lockconn}^{__CFString}{_opaque_pthread_mutex_t=q[56c]}^{__CFString}IBi^v^{__CFData}^{_AMDevice}^{_AMDevice}^{__CFDictionary}i^v^{__CFString}@?^{_AMDServiceConnection}^v^v^v^v},N,V_network
+T^{_AMDevice={__CFRuntimeBase=QAQ}IIS^{__CFString}^{__CFString}i^{_lockconn}^{__CFString}{_opaque_pthread_mutex_t=q[56c]}^{__CFString}IBi^v^{__CFData}^{_AMDevice}^{_AMDevice}^{__CFDictionary}i^v^{__CFString}@?^{_AMDServiceConnection}^v^v^v^v},N,V_networkPairable
+USBMuxDisabled
+WirelessBuddyID
+kAMDBonjourSetupError

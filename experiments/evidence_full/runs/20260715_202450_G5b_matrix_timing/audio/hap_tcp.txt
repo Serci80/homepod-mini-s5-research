@@ -1,0 +1,6 @@
+HAP_FAIL port=60826 [Errno 61] Connection refused
+HAP_FAIL port=60826 [Errno 61] Connection refused
+HAP_FAIL port=60826 [Errno 61] Connection refused
+HAP_FAIL port=54164 [Errno 61] Connection refused
+HAP_FAIL port=54164 [Errno 61] Connection refused
+HAP_FAIL port=54164 [Errno 61] Connection refused

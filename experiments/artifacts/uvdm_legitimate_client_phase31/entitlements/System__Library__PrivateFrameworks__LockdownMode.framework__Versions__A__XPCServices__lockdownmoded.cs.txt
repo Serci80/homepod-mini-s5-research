@@ -1,0 +1,21 @@
+Executable=/System/Library/PrivateFrameworks/LockdownMode.framework/Versions/A/XPCServices/lockdownmoded
+Identifier=com.apple.lockdownmoded
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=2896 flags=0x0(none) hashes=80+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=04febc5613a43811ab77956d3034f30415f87ba4
+CandidateCDHashFull sha256=04febc5613a43811ab77956d3034f30415f87ba4086b5e57c69d6799fdf6b36a
+Hash choices=sha256
+CMSDigest=04febc5613a43811ab77956d3034f30415f87ba4086b5e57c69d6799fdf6b36a
+CMSDigestType=2
+CDHash=04febc5613a43811ab77956d3034f30415f87ba4
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=19 Nov 2025 at 6:33:57 AM
+Info.plist entries=19
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=72

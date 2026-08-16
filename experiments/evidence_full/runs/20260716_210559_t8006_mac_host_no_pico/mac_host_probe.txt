@@ -1,0 +1,7 @@
+apple_devices [{'pid': 4784, 'name': 'HomePod', 'locationID': 17825792}]
+pyusb_import ModuleNotFoundError No module named 'usb'
+ioreg_only 0x12B0 HomePod is_dfu False
+SKIP_EXPLOIT_PATH reason=not_0x1227
+dfu_present False
+VERDICT=BLOCKED_NO_DFU mac_host_without_pico_cannot_run_checkm8_class
+NOTE=BootedOS/Recovery expose different USB class; SecureROM race needs DFU endpoint semantics

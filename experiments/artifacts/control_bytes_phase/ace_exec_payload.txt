@@ -1,0 +1,85 @@
+   • Loaded 593 symbols from cache file: artifacts/kernel_extract/com.apple.driver.AppleUVDMDriver.a2s
+0xfffffe000a850360:  76 d4 ff 35   cbnz	w22, loc_fffffe000a84fdec ; ⤴ -0x574
+0xfffffe000a850364:  e0 03 c0 3d   ldr	q0, [sp]
+0xfffffe000a850368:  e0 3b 00 bd   str	s0, [sp, #0x38]
+0xfffffe000a85036c:  e0 03 01 91   add	x0, sp, #0x40
+0xfffffe000a850370:  e1 e3 00 91   add	x1, sp, #0x38
+0xfffffe000a850374:  82 00 80 52   mov	w2, #0x4
+0xfffffe000a850378:  5e af a5 97   bl	_memcmp
+0xfffffe000a85037c:  ff 3b 00 b9   str	wzr, [sp, #0x38]
+0xfffffe000a850380:  00 01 00 34   cbz	w0, loc_fffffe000a8503a0 ; ⤵ 0x20
+0xfffffe000a850384:  e0 03 01 91   add	x0, sp, #0x40
+0xfffffe000a850388:  e1 e3 00 91   add	x1, sp, #0x38
+0xfffffe000a85038c:  82 00 80 52   mov	w2, #0x4
+0xfffffe000a850390:  58 af a5 97   bl	_memcmp
+0xfffffe000a850394:  00 03 00 34   cbz	w0, loc_fffffe000a8503f4 ; ⤵ 0x60
+0xfffffe000a850398:  f6 0f 03 32   mov	w22, #0xe0000001
+0xfffffe000a85039c:  94 fe ff 17   b	loc_fffffe000a84fdec ; ⤴ -0x5b0
+0xfffffe000a8503a0:  ; loc_fffffe000a8503a0
+0xfffffe000a8503a0:  60 0e 40 f9   ldr	x0, [x19, #0x18]
+0xfffffe000a8503a4:  10 00 40 f9   ldr	x16, [x0]
+0xfffffe000a8503a8:  f1 03 00 aa   mov	x17, x0
+0xfffffe000a8503ac:  31 b4 f9 f2   movk	x17, #0xcda1, lsl #0x30
+0xfffffe000a8503b0:  30 1a c1 da   autda	x16, x17
+0xfffffe000a8503b4:  11 18 81 d2   mov	x17, #0x8c0
+0xfffffe000a8503b8:  10 02 11 8b   add	x16, x16, x17
+0xfffffe000a8503bc:  08 02 40 f9   ldr	x8, [x16]
+0xfffffe000a8503c0:  e9 03 10 aa   mov	x9, x16
+0xfffffe000a8503c4:  e3 e3 00 91   add	x3, sp, #0x38
+0xfffffe000a8503c8:  e1 03 15 aa   mov	x1, x21
+0xfffffe000a8503cc:  e2 03 18 aa   mov	x2, x24
+0xfffffe000a8503d0:  84 00 80 52   mov	w4, #0x4
+0xfffffe000a8503d4:  e5 03 14 aa   mov	x5, x20
+0xfffffe000a8503d8:  f1 03 09 aa   mov	x17, x9
+0xfffffe000a8503dc:  71 74 fc f2   movk	x17, #0xe3a3, lsl #0x30
+0xfffffe000a8503e0:  11 09 3f d7   blraa	x8, x17
+0xfffffe000a8503e4:  c8 5a 80 52   mov	w8, #0x2d6
+0xfffffe000a8503e8:  08 00 bc 72   movk	w8, #0xe000, lsl #0x10
+0xfffffe000a8503ec:  16 41 00 11   add	w22, w8, #0x10
+0xfffffe000a8503f0:  7f fe ff 17   b	loc_fffffe000a84fdec ; ⤴ -0x604
+0xfffffe000a8503f4:  ; loc_fffffe000a8503f4
+0xfffffe000a8503f4:  e8 17 40 f9   ldr	x8, [sp, #0x28]
+0xfffffe000a8503f8:  a8 08 00 b4   cbz	x8, loc_fffffe000a85050c ; ⤵ 0x114
+0xfffffe000a8503fc:  97 08 00 34   cbz	w23, loc_fffffe000a85050c ; ⤵ 0x110
+0xfffffe000a850400:  18 00 80 d2   mov	x24, #0
+0xfffffe000a850404:  16 08 80 52   mov	w22, #0x40
+0xfffffe000a850408:  f9 13 01 91   add	x25, sp, #0x44
+0xfffffe000a85040c:  ; loc_fffffe000a85040c
+0xfffffe000a85040c:  00 e4 00 6f   movi	v0.2d, #0
+0xfffffe000a850410:  e0 03 04 ad   stp	q0, q0, [sp, #0x80]
+0xfffffe000a850414:  e0 03 03 ad   stp	q0, q0, [sp, #0x60]
+0xfffffe000a850418:  e8 3e 00 12   and	w8, w23, #0xffff
+0xfffffe000a85041c:  1f 01 01 71   cmp	w8, #0x40
+0xfffffe000a850420:  03 04 00 54   b.lo	loc_fffffe000a8504a0 ; ⤵ 0x80
+0xfffffe000a850424:  f6 1b 00 f9   str	x22, [sp, #0x30]
+0xfffffe000a850428:  60 0e 40 f9   ldr	x0, [x19, #0x18]
+0xfffffe000a85042c:  28 03 18 8b   add	x8, x25, x24
+0xfffffe000a850430:  02 01 40 39   ldrb	w2, [x8]
+0xfffffe000a850434:  10 00 40 f9   ldr	x16, [x0]
+0xfffffe000a850438:  f1 03 00 aa   mov	x17, x0
+0xfffffe000a85043c:  31 b4 f9 f2   movk	x17, #0xcda1, lsl #0x30
+0xfffffe000a850440:  30 1a c1 da   autda	x16, x17
+0xfffffe000a850444:  11 1a 81 d2   mov	x17, #0x8d0
+0xfffffe000a850448:  10 02 11 8b   add	x16, x16, x17
+0xfffffe000a85044c:  08 02 40 f9   ldr	x8, [x16]
+0xfffffe000a850450:  e9 03 10 aa   mov	x9, x16
+0xfffffe000a850454:  e3 83 01 91   add	x3, sp, #0x60
+0xfffffe000a850458:  e4 c3 00 91   add	x4, sp, #0x30
+0xfffffe000a85045c:  e1 03 15 aa   mov	x1, x21
+0xfffffe000a850460:  e5 03 14 aa   mov	x5, x20
+0xfffffe000a850464:  f1 03 09 aa   mov	x17, x9
+0xfffffe000a850468:  d1 ab e9 f2   movk	x17, #0x4d5e, lsl #0x30
+0xfffffe000a85046c:  11 09 3f d7   blraa	x8, x17
+0xfffffe000a850470:  f7 02 01 51   sub	w23, w23, #0x40
+0xfffffe000a850474:  e0 07 43 ad   ldp	q0, q1, [sp, #0x60]
+0xfffffe000a850478:  e8 17 40 f9   ldr	x8, [sp, #0x28]
+0xfffffe000a85047c:  00 05 00 ad   stp	q0, q1, [x8]
+0xfffffe000a850480:  e0 07 44 ad   ldp	q0, q1, [sp, #0x80]
+0xfffffe000a850484:  00 05 01 ad   stp	q0, q1, [x8, #0x20]
+0xfffffe000a850488:  18 07 00 91   add	x24, x24, #0x1
+0xfffffe000a85048c:  08 01 01 91   add	x8, x8, #0x40
+0xfffffe000a850490:  e8 17 00 f9   str	x8, [sp, #0x28]
+0xfffffe000a850494:  1f 17 00 f1   cmp	x24, #0x5
+0xfffffe000a850498:  a1 fb ff 54   b.ne	loc_fffffe000a85040c ; ⤴ -0x8c
+0xfffffe000a85049c:  1c 00 00 14   b	loc_fffffe000a85050c ; ⤵ 0x70
+

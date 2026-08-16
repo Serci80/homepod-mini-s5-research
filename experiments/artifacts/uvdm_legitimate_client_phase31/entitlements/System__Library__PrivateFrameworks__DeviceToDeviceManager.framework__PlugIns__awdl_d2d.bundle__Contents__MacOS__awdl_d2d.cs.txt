@@ -1,0 +1,21 @@
+Executable=/System/Library/PrivateFrameworks/DeviceToDeviceManager.framework/PlugIns/awdl_d2d.bundle/Contents/MacOS/awdl_d2d
+Identifier=com.apple.wifi.awdl.d2d
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=624 flags=0x0(none) hashes=13+3 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=40859a247ee1d7cbc7d3eb217e3bd9ce78a67ddf
+CandidateCDHashFull sha256=40859a247ee1d7cbc7d3eb217e3bd9ce78a67ddff2bea2cf32c3a2e53df47dd1
+Hash choices=sha256
+CMSDigest=40859a247ee1d7cbc7d3eb217e3bd9ce78a67ddff2bea2cf32c3a2e53df47dd1
+CMSDigestType=2
+CDHash=40859a247ee1d7cbc7d3eb217e3bd9ce78a67ddf
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=15 Nov 2025 at 3:40:36 AM
+Info.plist entries=22
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=72

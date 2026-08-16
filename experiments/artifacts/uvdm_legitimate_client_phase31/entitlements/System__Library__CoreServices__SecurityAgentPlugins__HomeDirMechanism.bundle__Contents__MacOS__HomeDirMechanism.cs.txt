@@ -1,0 +1,21 @@
+Executable=/System/Library/CoreServices/SecurityAgentPlugins/HomeDirMechanism.bundle/Contents/MacOS/HomeDirMechanism
+Identifier=com.apple.SecurityAgentPlugin.HomeDirMechanism
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=967 flags=0x0(none) hashes=23+3 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=d330d7ea915d7925e888575bec492274b29a94f0
+CandidateCDHashFull sha256=d330d7ea915d7925e888575bec492274b29a94f04df3cecd46c3b0d4a94d7f43
+Hash choices=sha256
+CMSDigest=d330d7ea915d7925e888575bec492274b29a94f04df3cecd46c3b0d4a94d7f43
+CMSDigestType=2
+CDHash=d330d7ea915d7925e888575bec492274b29a94f0
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:05:55 AM
+Info.plist entries=22
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=96

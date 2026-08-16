@@ -1,0 +1,25 @@
+   • Searching for strings: DirectLink
+0x198b58841: "APSIsDirectLinkInterface"	image=AirPlaySupport
+0x0: "_apsession_isDirectLinkEligible"	offset=0xeaeac78	mapping=sub_cache (.symbols)
+0x0: "-[CCRapportManager activateDirectLinkToDevice:completionHandler:]"	offset=0xf6673de	mapping=sub_cache (.symbols)
+0x0: "-[CCRapportManager activateDirectLinkToDevice:completionHandler:].cold.1"	offset=0xf66d687	mapping=sub_cache (.symbols)
+0x0: "_objc_msgSend$activateDirectLinkToDevice:completionHandler:"	offset=0xf670020	mapping=sub_cache (.symbols)
+0x0: "+[InterfaceUtils interfaceIsDirectLink:]"	offset=0x11010eef	mapping=sub_cache (.symbols)
+0x0: "_objc_msgSend$interfaceIsDirectLink:"	offset=0x11088bf4	mapping=sub_cache (.symbols)
+0x19dfe1d2c: "DirectLink"	image=Rapport
+0x19dfe5cde: "DirectLink"	image=Rapport
+0x19f86266c: "DirectLink reachability"	image=AirPlaySender
+0x19f881ffb: "DirectLink"	image=AirPlaySender
+0x19f8ac89e: "DirectLink legacy"	image=AirPlaySender
+0x190372df3: "AVURLAssetUseAppleWirelessDirectLinkKey"	image=AVFCore
+0x1b97b7bbb: "disableDirectLink"	image=APTransport
+0x1b97cdebc: "raopDirectLinkDiscoveryTimeMs"	image=APTransport
+0x1b97d150f: "DirectLink"	image=APTransport
+0x1bb0a5fef: "WFImgurDirectLink"	image=ActionKit
+0x200a1e893: "AppleWirelessDirectLinkKey"	image=libobjc.A.dylib
+0x20165b546: "��DirectLink"	image=libobjc.A.dylib
+0x208edcf3d: "_AVURLAssetUseAppleWirelessDirectLinkKey"	image=libobjc.A.dylib
+0x20918f30d: "_APSIsDirectLinkInterface"	image=libobjc.A.dylib
+0x209533ecf: "_kAPSenderSessionActualTransportType_DirectLink"	image=libobjc.A.dylib
+0x184454a3f: "0NoDirectLink"	image=CoreUtils
+0x1e6665db0: "If enabled, the action will return a link to the image, and not its Imgur page. (WFImgurDirectLink)"	image=WorkflowKit

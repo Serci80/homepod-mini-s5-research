@@ -1,0 +1,22 @@
+=== precheck 2026-07-15T18:19:12Z ===
+Name             Hostname                        Identifier                             State                Model                           
+--------------   -----------------------------   ------------------------------------   ------------------   --------------------------------
+Focus-RS         Focus-RS.coredevice.local       <UUID_REDACTED>   unavailable          iPhone 16 Pro (iPhone17,1)      
+<DEVICE_NAME>   <DEVICE_NAME>-2.coredevice.local   <UUID_REDACTED>   connected (no DDI)   HomePod mini (AudioAccessory5,1)
+<UUID_REDACTED> coredevice-4     AudioAccessory5,1 B520AP   26.5 (23L471/-) -
+<UUID_REDACTED> ncm-1            AudioAccessory5,1 B520AP   26.5 (23L471/-) -
+  |   "idProduct" = 4784
+  |   "UsbPowerSinkAllocation" = 500
+  | |   "idProduct" = 4784
+  | |   "idProduct" = 4784
+  | |   "idProduct" = 4784
+  |   |   "idProduct" = 4784
+  | |   "idProduct" = 4784
+    |   "idProduct" = 4784
+      |   "idProduct" = 4784
+en12: flags=8863<UP,BROADCAST,SMART,RUNNING,SIMPLEX,MULTICAST> mtu 1500
+	options=404<VLAN_MTU,CHANNEL_IO>
+	ether <MAC_REDACTED>
+en13: flags=8863<UP,BROADCAST,SMART,RUNNING,SIMPLEX,MULTICAST> mtu 1500
+	options=404<VLAN_MTU,CHANNEL_IO>
+	ether <MAC_REDACTED>

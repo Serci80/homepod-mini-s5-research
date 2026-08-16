@@ -1,0 +1,21 @@
+Executable=/usr/libexec/automation_trampoline
+Identifier=com.apple.automation-trampoline
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=952 flags=0x2300(hard,kill,library-validation) hashes=19+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=68e937c5cf8d613847d866c0224f39ec43cd3257
+CandidateCDHashFull sha256=68e937c5cf8d613847d866c0224f39ec43cd32578d7227b2f2773a0a753dc677
+Hash choices=sha256
+CMSDigest=68e937c5cf8d613847d866c0224f39ec43cd32578d7227b2f2773a0a753dc677
+CMSDigestType=2
+CDHash=68e937c5cf8d613847d866c0224f39ec43cd3257
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 4:11:46 AM
+Info.plist entries=20
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=80

@@ -1,0 +1,21 @@
+Executable=/usr/libexec/biomesyncd
+Identifier=com.apple.biomesyncd
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=5293 flags=0x0(none) hashes=155+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=e2397f0c0f534a59c1c01615dab1404c56366c8f
+CandidateCDHashFull sha256=e2397f0c0f534a59c1c01615dab1404c56366c8f7dccfc753976ea0bd75d4098
+Hash choices=sha256
+CMSDigest=e2397f0c0f534a59c1c01615dab1404c56366c8f7dccfc753976ea0bd75d4098
+CMSDigestType=2
+CDHash=e2397f0c0f534a59c1c01615dab1404c56366c8f
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 8:16:58 AM
+Info.plist entries=12
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=68

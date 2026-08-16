@@ -1,0 +1,50 @@
+   • Loaded 593 symbols from cache file: /Users/<USER>/Desktop/HomePod_Recovery_Research/artifacts/kernel_extract/com.apple.driver.AppleUVDMDriver.a2s
+
+AppleUVDMEndpoint::unlockBus():
+0xfffffe000a84db90:  5f 24 03 d5   bti	c
+0xfffffe000a84db94:  00 58 40 f9   ldr	x0, [x0, #0xb0]
+0xfffffe000a84db98:  10 00 40 f9   ldr	x16, [x0]
+0xfffffe000a84db9c:  f1 03 00 aa   mov	x17, x0
+0xfffffe000a84dba0:  31 b4 f9 f2   movk	x17, #0xcda1, lsl #0x30
+0xfffffe000a84dba4:  30 1a c1 da   autda	x16, x17
+0xfffffe000a84dba8:  11 34 80 d2   mov	x17, #0x1a0
+0xfffffe000a84dbac:  10 02 11 8b   add	x16, x16, x17
+0xfffffe000a84dbb0:  08 02 40 f9   ldr	x8, [x16]
+0xfffffe000a84dbb4:  e1 03 10 aa   mov	x1, x16
+0xfffffe000a84dbb8:  f0 03 08 aa   mov	x16, x8
+0xfffffe000a84dbbc:  f1 03 01 aa   mov	x17, x1
+0xfffffe000a84dbc0:  91 8c f3 f2   movk	x17, #0x9c64, lsl #0x30
+0xfffffe000a84dbc4:  11 0a 1f d7   braa	x16, x17
+
+AppleUVDMEndpoint::MetaClass::~MetaClass():
+0xfffffe000a84dbc8:  5f 24 03 d5   bti	c
+0xfffffe000a84dbcc:  d5 99 9d 17   b	OSMetaClass::~OSMetaClass()
+
+GLOBAL__sub_I_AppleUVDMEndpoint.cpp:
+0xfffffe000a84dbd0:  7f 23 03 d5   pacibsp
+0xfffffe000a84dbd4:  fd 7b bf a9   stp	fp, lr, [sp, #-0x10]!
+0xfffffe000a84dbd8:  fd 03 00 91   mov	fp, sp
+0xfffffe000a84dbdc:  00 02 01 f0   adrp	x0, 0xfffffe000c890000
+0xfffffe000a84dbe0:  00 20 03 91   add	x0, x0, #0xc8 ; AppleUVDMEndpoint::gMetaClass
+0xfffffe000a84dbe4:  81 79 fe 90   adrp	x1, 0xfffffe000777d000
+0xfffffe000a84dbe8:  21 20 2e 91   add	x1, x1, #0xb88 ; "AppleUVDMEndpoint"
+0xfffffe000a84dbec:  c2 ce fe d0   adrp	x2, 0xfffffe0008227000
+0xfffffe000a84dbf0:  42 6c 45 f9   ldr	x2, [x2, #0xad8] ; __got_588bf00
+0xfffffe000a84dbf4:  03 18 80 52   mov	w3, #0xc0
+0xfffffe000a84dbf8:  95 96 9d 97   bl	OSMetaClass::OSMetaClass(char const*, OSMetaClass const*, unsigned int)
+0xfffffe000a84dbfc:  d0 ce fe f0   adrp	x16, 0xfffffe0008228000
+0xfffffe000a84dc00:  10 22 12 91   add	x16, x16, #0x488 ; vtable for AppleUVDMEndpoint::MetaClass
+0xfffffe000a84dc04:  10 42 00 91   add	x16, x16, #0x10
+0xfffffe000a84dc08:  f1 03 00 aa   mov	x17, x0
+0xfffffe000a84dc0c:  31 b4 f9 f2   movk	x17, #0xcda1, lsl #0x30
+0xfffffe000a84dc10:  30 0a c1 da   pacda	x16, x17
+0xfffffe000a84dc14:  10 00 00 f9   str	x16, [x0]
+0xfffffe000a84dc18:  fd 7b c1 a8   ldp	fp, lr, [sp], #0x10
+0xfffffe000a84dc1c:  ff 0f 5f d6   retab
+
+__GLOBAL__D_a:
+0xfffffe000a84dc20:  5f 24 03 d5   bti	c
+0xfffffe000a84dc24:  00 02 01 f0   adrp	x0, 0xfffffe000c890000
+0xfffffe000a84dc28:  00 20 03 91   add	x0, x0, #0xc8 ; AppleUVDMEndpoint::gMetaClass
+0xfffffe000a84dc2c:  bd 99 9d 17   b	OSMetaClass::~OSMetaClass()
+

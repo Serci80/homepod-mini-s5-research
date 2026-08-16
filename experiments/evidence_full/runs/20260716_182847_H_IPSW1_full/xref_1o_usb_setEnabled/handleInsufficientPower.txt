@@ -1,0 +1,88 @@
+   • Loading symbol cache file...
+
+-[HPAInsufficientPower _handleInsufficientPower:]
+0x19f219f28:  7f 23 03 d5   pacibsp
+0x19f219f2c:  ff 83 01 d1   sub	sp, sp, #0x60
+0x19f219f30:  f6 57 03 a9   stp	x22, x21, [sp, #0x30]
+0x19f219f34:  f4 4f 04 a9   stp	x20, x19, [sp, #0x40]
+0x19f219f38:  fd 7b 05 a9   stp	fp, lr, [sp, #0x50]
+0x19f219f3c:  fd 43 01 91   add	fp, sp, #0x50
+0x19f219f40:  f3 03 02 aa   mov	x19, x2
+0x19f219f44:  f4 03 00 aa   mov	x20, x0
+0x19f219f48:  88 73 24 d0   adrp	x8, 0x1e808b000
+0x19f219f4c:  08 e9 44 f9   ldr	x8, [x8, #0x9d0] ; _ptr.___stack_chk_guard
+0x19f219f50:  08 01 40 f9   ldr	x8, [x8]
+0x19f219f54:  e8 17 00 f9   str	x8, [sp, #0x28]
+0x19f219f58:  34 00 00 94   bl	_SBLogHandleHPAInsufficientPower
+0x19f219f5c:  fd 03 1d aa   mov	fp, fp
+0x19f219f60:  4c d7 b1 94   bl	_objc_retainAutoreleasedReturnValue_stub
+0x19f219f64:  f5 03 00 aa   mov	x21, x0
+0x19f219f68:  01 00 80 52   mov	w1, #0
+0x19f219f6c:  bd d7 b1 94   bl	_os_log_type_enabled_stub
+0x19f219f70:  00 03 00 34   cbz	w0, loc_19f219fd0 ; ⤵ 0x60
+0x19f219f74:  48 01 00 b0   adrp	x8, 0x19f242000
+0x19f219f78:  00 c5 40 fd   ldr	d0, [x8, #0x188]
+0x19f219f7c:  e0 03 00 bd   str	s0, [sp]
+0x19f219f80:  08 62 2a 90   adrp	x8, 0x1f3e59000
+0x19f219f84:  08 21 31 91   add	x8, x8, #0xc48 ; _ptr.__NSCFConstantString
+0x19f219f88:  e8 43 00 f8   stur	x8, [sp, #0x4]
+0x19f219f8c:  08 04 81 52   mov	w8, #0x820
+0x19f219f90:  e8 1b 00 79   strh	w8, [sp, #0xc]
+0x19f219f94:  88 02 00 d0   adrp	x8, 0x19f26b000
+0x19f219f98:  08 35 39 91   add	x8, x8, #0xe4d ; "-[HPAInsufficientPower _handleInsufficientPower:]"
+0x19f219f9c:  e8 e3 00 f8   stur	x8, [sp, #0xe]
+0x19f219fa0:  08 80 80 52   mov	w8, #0x400
+0x19f219fa4:  e8 2f 00 79   strh	w8, [sp, #0x16]
+0x19f219fa8:  f3 1b 00 b9   str	w19, [sp, #0x18]
+0x19f219fac:  00 f5 ff d0   adrp	x0, 0x19f0bb000
+0x19f219fb0:  00 00 00 91   add	x0, x0, #0 ; "\xcf\xfa\xed\xfe\f"
+0x19f219fb4:  03 02 00 d0   adrp	x3, 0x19f25b000
+0x19f219fb8:  63 44 23 91   add	x3, x3, #0x8d1 ; "%@%s: insufficientPower %d"
+0x19f219fbc:  e4 03 00 91   mov	x4, sp
+0x19f219fc0:  e1 03 15 aa   mov	x1, x21
+0x19f219fc4:  02 00 80 52   mov	w2, #0
+0x19f219fc8:  85 03 80 52   mov	w5, #0x1c
+0x19f219fcc:  7d d5 b1 94   bl	__os_log_impl_stub
+0x19f219fd0:  ; loc_19f219fd0
+0x19f219fd0:  fc d6 b1 94   bl	_objc_release_x21_stub
+0x19f219fd4:  e0 03 14 aa   mov	x0, x20
+0x19f219fd8:  e2 03 13 aa   mov	x2, x19
+0x19f219fdc:  e9 1f 02 94   bl	_objc_msgSend$applyInsufficientPowerState:
+0x19f219fe0:  e0 03 14 aa   mov	x0, x20
+0x19f219fe4:  e2 03 13 aa   mov	x2, x19
+0x19f219fe8:  e6 37 02 94   bl	_objc_msgSend$logInsufficientPowerState:
+0x19f219fec:  e0 03 14 aa   mov	x0, x20
+0x19f219ff0:  e2 03 13 aa   mov	x2, x19
+0x19f219ff4:  93 44 02 94   bl	_objc_msgSend$setActive:
+0x19f219ff8:  e8 17 40 f9   ldr	x8, [sp, #0x28]
+0x19f219ffc:  89 73 24 d0   adrp	x9, 0x1e808b000
+0x19f21a000:  29 e9 44 f9   ldr	x9, [x9, #0x9d0] ; _ptr.___stack_chk_guard
+0x19f21a004:  29 01 40 f9   ldr	x9, [x9]
+0x19f21a008:  3f 01 08 eb   cmp	x9, x8
+0x19f21a00c:  c1 00 00 54   b.ne	loc_19f21a024 ; ⤵ 0x18
+0x19f21a010:  fd 7b 45 a9   ldp	fp, lr, [sp, #0x50]
+0x19f21a014:  f4 4f 44 a9   ldp	x20, x19, [sp, #0x40]
+0x19f21a018:  f6 57 43 a9   ldp	x22, x21, [sp, #0x30]
+0x19f21a01c:  ff 83 01 91   add	sp, sp, #0x60
+0x19f21a020:  ff 0f 5f d6   retab
+0x19f21a024:  ; loc_19f21a024
+0x19f21a024:  4f d5 b1 94   bl	___stack_chk_fail_stub
+
+_SBLogHandleHPAInsufficientPower
+0x19f21a028:  7f 23 03 d5   pacibsp
+0x19f21a02c:  f4 4f be a9   stp	x20, x19, [sp, #-0x20]!
+0x19f21a030:  fd 7b 01 a9   stp	fp, lr, [sp, #0x10]
+0x19f21a034:  fd 43 00 91   add	fp, sp, #0x10
+0x19f21a038:  08 ca 28 b0   adrp	x8, 0x1f0b5b000
+0x19f21a03c:  08 e1 44 f9   ldr	x8, [x8, #0x9c0] ; _SBLogHandleHPAInsufficientPower.once
+0x19f21a040:  1f 05 00 b1   cmn	x8, #0x1
+0x19f21a044:  81 01 00 54   b.ne	loc_19f21a074 ; ⤵ 0x30
+0x19f21a048:  08 ca 28 b0   adrp	x8, 0x1f0b5b000
+0x19f21a04c:  13 e5 44 f9   ldr	x19, [x8, #0x9c8] ; _SBLogHandleHPAInsufficientPower.logger
+0x19f21a050:  1c d7 b1 94   bl	_objc_retain_x19_stub
+0x19f21a054:  e0 03 13 aa   mov	x0, x19
+0x19f21a058:  fd 7b 41 a9   ldp	fp, lr, [sp, #0x10]
+0x19f21a05c:  f4 4f c2 a8   ldp	x20, x19, [sp], #0x20
+0x19f21a060:  ff 23 03 d5   autibsp
+0x19f21a064:  d0 07 1e ca   eor	x16, lr, lr, lsl #0x1
+

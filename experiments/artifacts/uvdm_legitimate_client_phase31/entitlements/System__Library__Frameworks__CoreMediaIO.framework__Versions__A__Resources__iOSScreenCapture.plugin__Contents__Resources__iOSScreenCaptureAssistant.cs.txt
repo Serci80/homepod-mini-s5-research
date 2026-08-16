@@ -1,0 +1,21 @@
+Executable=/System/Library/Frameworks/CoreMediaIO.framework/Versions/A/Resources/iOSScreenCapture.plugin/Contents/Resources/iOSScreenCaptureAssistant
+Identifier=com.apple.iOSScreenCaptureAssistant
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=2236 flags=0x0(none) hashes=59+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=e564e91819a1b14095774df5a8d6caaee99a964d
+CandidateCDHashFull sha256=e564e91819a1b14095774df5a8d6caaee99a964d24390a5c3e0c1627a52bbc8f
+Hash choices=sha256
+CMSDigest=e564e91819a1b14095774df5a8d6caaee99a964d24390a5c3e0c1627a52bbc8f
+CMSDigestType=2
+CDHash=e564e91819a1b14095774df5a8d6caaee99a964d
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 6:57:31 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=84

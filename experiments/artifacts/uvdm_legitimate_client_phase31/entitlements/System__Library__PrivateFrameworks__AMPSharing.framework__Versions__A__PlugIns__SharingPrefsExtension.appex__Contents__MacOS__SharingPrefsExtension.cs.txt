@@ -1,0 +1,21 @@
+Executable=/System/Library/PrivateFrameworks/AMPSharing.framework/Versions/A/PlugIns/SharingPrefsExtension.appex/Contents/MacOS/SharingPrefsExtension
+Identifier=com.apple.preferences.sharing.SharingPrefsExtension
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=18284 flags=0x0(none) hashes=560+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=e6b8dc65ba687e987a2bd4c4994ffc6dda7811d0
+CandidateCDHashFull sha256=e6b8dc65ba687e987a2bd4c4994ffc6dda7811d04f64bd84aab7754d16ed47d1
+Hash choices=sha256
+CMSDigest=e6b8dc65ba687e987a2bd4c4994ffc6dda7811d04f64bd84aab7754d16ed47d1
+CMSDigestType=2
+CDHash=e6b8dc65ba687e987a2bd4c4994ffc6dda7811d0
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=10 Nov 2025 at 5:16:54 AM
+Info.plist entries=30
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=100

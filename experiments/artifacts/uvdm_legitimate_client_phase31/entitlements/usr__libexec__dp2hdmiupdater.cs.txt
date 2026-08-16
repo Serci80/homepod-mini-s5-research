@@ -1,0 +1,21 @@
+Executable=/usr/libexec/dp2hdmiupdater
+Identifier=com.apple.dp2hdmiupdater
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=593 flags=0x0(none) hashes=13+2 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=adfde18f0747ee0951b53d6b00fe956a9e139448
+CandidateCDHashFull sha256=adfde18f0747ee0951b53d6b00fe956a9e139448c0f28f4e4e67a54e7d2f85d0
+Hash choices=sha256
+CMSDigest=adfde18f0747ee0951b53d6b00fe956a9e139448c0f28f4e4e67a54e7d2f85d0
+CMSDigestType=2
+CDHash=adfde18f0747ee0951b53d6b00fe956a9e139448
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 4:12:26 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=72

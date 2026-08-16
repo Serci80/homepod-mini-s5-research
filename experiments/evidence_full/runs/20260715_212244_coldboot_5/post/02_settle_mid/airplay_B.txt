@@ -1,0 +1,9 @@
+Browsing for _airplay._tcp.local.
+DATE: ---Wed 15 Jul 2026---
+21:26:20.310  ...STARTING...
+Timestamp     A/R    Flags  if Domain               Service Type         Instance Name
+21:26:20.311  Add        3   1 local.               _airplay._tcp.       MacBook Air von <USER>
+21:26:20.311  Add        3  11 local.               _airplay._tcp.       MacBook Air von <USER>
+21:26:20.311  Add        3  11 local.               _airplay._tcp.       <DEVICE_NAME>
+21:26:20.311  Add        3  11 local.               _airplay._tcp.       <DEVICE_NAME>
+21:26:20.311  Add        2  11 local.               _airplay._tcp.       Samuel

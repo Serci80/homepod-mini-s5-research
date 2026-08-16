@@ -1,0 +1,19 @@
+[38;5;248;03m# This shell allows you to communicate directly with every service layer behind the lockdownd daemon.[39;00m
+
+[38;5;248;03m# For example, you can do the following:[39;00m
+[38;5;70;01mawait[39;00m[38;5;252m [39m[38;5;252mclient[39m[38;5;252m.[39m[38;5;252msend_plist[39m[38;5;252m([39m[38;5;252m{[39m[38;5;214m"[39m[38;5;214mCommand[39m[38;5;214m"[39m[38;5;252m:[39m[38;5;252m [39m[38;5;214m"[39m[38;5;214mDoSomething[39m[38;5;214m"[39m[38;5;252m}[39m[38;5;252m)[39m
+
+[38;5;248;03m# and view the reply[39;00m
+[38;5;38mprint[39m[38;5;252m([39m[38;5;70;01mawait[39;00m[38;5;252m [39m[38;5;252mclient[39m[38;5;252m.[39m[38;5;252mrecv_plist[39m[38;5;252m([39m[38;5;252m)[39m[38;5;252m)[39m
+
+[38;5;248;03m# or just send raw message[39;00m
+[38;5;252mclient[39m[38;5;252m.[39m[38;5;252msend[39m[38;5;252m([39m[38;5;214mb[39m[38;5;214m"[39m[38;5;214mhello[39m[38;5;214m"[39m[38;5;252m)[39m
+
+[38;5;248;03m# and view the result[39;00m
+[38;5;38mprint[39m[38;5;252m([39m[38;5;70;01mawait[39;00m[38;5;252m [39m[38;5;252mclient[39m[38;5;252m.[39m[38;5;252mrecvall[39m[38;5;252m([39m[38;5;75m20[39m[38;5;252m)[39m[38;5;252m)[39m
+
+Python 3.9.6 (default, Oct 17 2025, 17:15:53) 
+Type 'copyright', 'credits' or 'license' for more information
+IPython 8.18.1 -- An enhanced Interactive Python. Type '?' for help.
+
+In [1]: Do you really want to exit ([y]/n)? 

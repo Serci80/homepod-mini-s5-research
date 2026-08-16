@@ -1,0 +1,21 @@
+Executable=/usr/libexec/mlhostd
+Identifier=com.apple.mlhostd
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=5770 flags=0x0(none) hashes=170+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=9e6bab3c2412bb683da0dcf7a3b072116bffb9ed
+CandidateCDHashFull sha256=9e6bab3c2412bb683da0dcf7a3b072116bffb9ed3e3ad02b67e25e484c40fc7e
+Hash choices=sha256
+CMSDigest=9e6bab3c2412bb683da0dcf7a3b072116bffb9ed3e3ad02b67e25e484c40fc7e
+CMSDigestType=2
+CDHash=9e6bab3c2412bb683da0dcf7a3b072116bffb9ed
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:34:37 AM
+Info.plist entries=18
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=68

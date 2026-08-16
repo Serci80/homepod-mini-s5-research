@@ -1,0 +1,21 @@
+Executable=/Applications/Raspberry Pi Imager.app/Contents/PlugIns/imageformats/libqtga.dylib
+Identifier=libqtga
+Format=Mach-O universal (x86_64 arm64)
+CodeDirectory v=20500 size=755 flags=0x10000(runtime) hashes=18+2 location=embedded
+Hash type=sha256 size=32
+CandidateCDHash sha256=e370c891ff9a1f3d0f09d2c3e4f0458ae4daba46
+CandidateCDHashFull sha256=e370c891ff9a1f3d0f09d2c3e4f0458ae4daba46dc4eb7818f0aec239267e2bc
+Hash choices=sha256
+CMSDigest=e370c891ff9a1f3d0f09d2c3e4f0458ae4daba46dc4eb7818f0aec239267e2bc
+CMSDigestType=2
+CDHash=e370c891ff9a1f3d0f09d2c3e4f0458ae4daba46
+Signature size=8999
+Authority=Developer ID Application: Raspberry Pi Trading Ltd (8RDZTRXE62)
+Authority=Developer ID Certification Authority
+Authority=Apple Root CA
+Timestamp=21 Jul 2025 at 12:03:13 PM
+Info.plist=not bound
+TeamIdentifier=8RDZTRXE62
+Runtime Version=15.0.0
+Sealed Resources=none
+Internal requirements count=1 size=168

@@ -1,0 +1,21 @@
+Executable=/System/Library/PrivateFrameworks/SpatialAudioProfile.framework/Versions/A/XPCServices/SpatialAudioProfileXPCService.xpc/Contents/MacOS/SpatialAudioProfileXPCService
+Identifier=com.apple.SpatialAudioProfileXPCService
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=800 flags=0x0(none) hashes=14+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=39b038ea816761ceeef7b73de7b7d180941ec058
+CandidateCDHashFull sha256=39b038ea816761ceeef7b73de7b7d180941ec05820a1b749ee56d3cd7bfabeff
+Hash choices=sha256
+CMSDigest=39b038ea816761ceeef7b73de7b7d180941ec05820a1b749ee56d3cd7bfabeff
+CMSDigestType=2
+CDHash=39b038ea816761ceeef7b73de7b7d180941ec058
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 8:03:18 AM
+Info.plist entries=22
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=88

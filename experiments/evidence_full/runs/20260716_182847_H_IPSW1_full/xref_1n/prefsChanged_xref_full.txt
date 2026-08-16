@@ -1,0 +1,116 @@
+---
+pid: 64840
+cwd: "/Users/<USER>/Desktop/HomePod_Recovery_Research"
+command: "export PATH=\"/usr/bin:/bin:/usr/sbin:/sbin:/opt/homebrew/bin:$PATH\"\nRUN=/Users/<USER>/Desktop/HomePod_Recovery_Research/evidence/runs/20260716_182847_H_IPSW1_full\nOUT=$RUN/xref_1n\nDSC=\"$RUN/ipsw_tool/dyld/23L471__AudioAccessory5,1/dyld_shared_cache_arm64e\"\nAPR=\"$RUN/ipsw_tool/dylibs/AirPlayReceiver\"\n\n# Find stub address for APSSettingsSetInt64 in APR and BL callers\n# Parse mach-o stub helper - use dyld bind info via python/macholib or ipsw\nipsw dyld stubs \"$DSC\" AirPlayReceiver 2>&1 | rg -i 'APSSettingsSet' | head -20 | tee \"$OUT/APR_stubs_set.txt\"\n\n# Alternative: search all BL targets that a2s as APSSettingsSetInt64_stub\npython3 <<'PY'\nimport struct,subprocess\nfrom pathlib import Path\napr=Path(\"/Users/<USER>/Desktop/HomePod_Recovery_Research/evidence/runs/20260716_182847_H_IPSW1_full/ipsw_tool/dylibs/AirPlayReceiver\")\ndata=apr.read_bytes()\n# Find stub section - look for ADRP+ADD+BR pattern referencing APSSettingsSetInt64\n# Simpler: use nm -u and otool -I for lazy bind slot, then find stubs\nimport re\nr=subprocess.check_output([\"otool\",\"-I\",str(apr)], text=True)\n# print relevant\nfor line in r.splitlines():\n    if 'APSSettingsSet' in line or (prev_set:=False):\n        pass\n# show context\nlines=r.splitlines()\nfor i,l in enumerate(lines):\n    if 'APSSettingsSet' in l:\n        print('\\n'.join(lines[max(0,i-2):i+3]))\nPY\n\n# Brute: for each BL in text, if destination a2s contains APSSettingsSetInt64_stub — too slow\n# Instead find in __stubs via strings in symbol stubs from ipsw dyld dump of stub section\n\n# Use: rg binary for pattern - extract all stub names from dyld\nipsw dyld a2s \"$DSC\" 0x1aa580000 2>&1 | head -3\n# Find stub by grepping disassembly of known call sites - search ADRP to AirPlaySupport page... hard\n\n# Disassemble APR looking for bl to symbols - use llvm-objdump if available\nif command -v llvm-objdump >/dev/null; then\n  llvm-objdump -d --no-show-raw-insn \"$APR\" 2>/dev/null | rg 'APSSettingsSet' | head -20\nfi\n# ipsw may support:\nipsw dyld disass \"$DSC\" --vaddr 0x1aa4189d8 -c 5 2>&1 | head -5\n\n# Search CFPreferences writers of enabled in APR\nstrings -a \"$APR\" | rg -i 'CFPreferences|APSSettingsSet|SetInt64|enabled' | head -40 | tee \"$OUT/APR_prefs_write_strings.txt\"\n\n# Who posts notify com.apple.airplay.prefsChanged - search notify_post with that string\n# In AirPlaySupport\nAPS=\"$RUN/xref_1m/extract/AirPlaySupport\"\npython3 <<'PY'\n# Find cstring prefsChanged in APS and xref in APS text\nimport struct,subprocess,re\nfrom pathlib import Path\ndsc=\"/Users/<USER>/Desktop/HomePod_Recovery_Research/evidence/runs/20260716_182847_H_IPSW1_full/ipsw_tool/dyld/23L471__AudioAccessory5,1/dyld_shared_cache_arm64e\"\nout=subprocess.check_output([\"ipsw\",\"dyld\",\"str\",dsc,\"com.apple.airplay.prefsChanged\"], text=True)\nprint(out)\nfor m in re.finditer(r'(0x[0-9a-f]+):.*\"com.apple.airplay.prefsChanged\"\\s+image=(\\S+)', out):\n    print('site', m.group(1), m.group(2))\n    r=subprocess.run([\"ipsw\",\"dyld\",\"xref\",dsc,m.group(1)], capture_output=True, text=True)\n    # filter noise\n    body='\\n'.join(l for l in r.stdout.splitlines() if l.startswith('0x') or 'XREFS' in l or 'dylib=' in l)\n    print(body[:2000])\n    Path(\"/Users/<USER>/Desktop/HomePod_Recovery_Research/evidence/runs/20260716_182847_H_IPSW1_full/xref_1n/xref_prefsChanged_\"+m.group(2).replace('/','_')+\".txt\").write_text(r.stdout[:5000])\nPY\n"
+started_at: 2026-07-16T17:27:28.165Z
+running_for_ms: 165233   
+---
+   • Address location          dylib=/System/Library/PrivateFrameworks/AirPlayReceiver.framework/AirPlayReceiver section=__TEXT.__text
+0x1aa580000: _legacyPairing_HandleVerify + 176
+   • Loading symbol cache file...
+
+_getMRNowPlayingSessionManagerLocalDeviceRoutingContextIDDidChange
+0x1aa4189d8:  7f 23 03 d5   pacibsp
+0x1aa4189dc:  ff c3 01 d1   sub	sp, sp, #0x70
+[%{ptr}] IP_RECV_LINK_ADDR_TYPE enabled=%d
+[%{ptr}] IPV6_RECV_LINK_ADDR_TYPE enabled=%d
+Setting NowPlayingApplicationOverrideEnabled to true
+Setting NowPlayingApplicationOverrideEnabled to false
+MRMediaRemoteSetNowPlayingApplicationOverrideEnabled
+MRMediaRemoteCommandInfoSetEnabled
+receiverStatsEnabled
+tlsPSKEnabled
+IsTLSEnabled
+Now Playing Session Manager data source is%s enabled
+IsAirPlayEnabled
+AirPlay proximity receiver is%s enabled
+enabled
+Initial config: enabled %s
+AirPlay enabled: %s -> %s
+CloudConnectivityEnabled change: %s -> %s
+ConferenceRoomModeEnabled change: %s -> %s
+ AirPlayEnabled=%s
+ MultiPlayerEnabled=%s
+ NowPlayingSessionDataSourceEnabled=%s
+parallelSetupProcessingEnabled
+Enabled
+matAtmosPlaybackEnabled
+BTLE manager update: isEnabled: %s mode: %d state: %@.
+BTLE: enabled=%s
+StatsDisplayEnabled
+TB,N,V_isEnabled
+setLatencySensitiveModeEnabled:
+_isEnabled
+_isSubFrameEnabled
+accessory:didUpdateHH1EOLEnabled:
+home:didUpdateAutomaticSoftwareUpdateEnabled:
+home:didUpdateAutomaticThirdPartyAccessorySoftwareUpdateEnabled:
+home:didUpdateEventLogEnabled:
+home:didUpdateMediaPeerToPeerEnabled:
+homeDidSetEnableDoorbellChime:
+homeManager:didUpdateHomeSafetySecurityEnabled:
+homeManager:didUpdateResidentEnabledForThisDevice:
+isEnabled
+setIsEnabled:
+   • Searching for strings: com.apple.airplay.prefsChanged
+0x1aa5ce6d5: "com.apple.airplay.prefsChanged"	image=AirPlayReceiver
+0x1917c7249: "com.apple.airplay.prefsChanged"	image=MediaExperience
+0x1d34085e3: "com.apple.airplay.prefsChanged"	image=PineBoardServices
+0x19f2675f6: "com.apple.airplay.prefsChanged"	image=SoundBoardFramework
+0x19f869c2b: "com.apple.airplay.prefsChanged"	image=AirPlaySender
+0x195424478: "com.apple.airplay.prefsChanged"	image=ManagedConfiguration
+0x198b5d47f: "com.apple.airplay.prefsChanged"	image=AirPlaySupport
+0x1c790d0dd: "com.apple.airplay.prefsChanged"	image=HomeHubAssignment
+0x186b9abb5: "com.apple.airplay.prefsChanged"	image=MediaToolbox
+0x18a3596bd: "com.apple.airplay.prefsChanged"	image=MediaPlayer
+0x1a750c907: "com.apple.airplay.prefsChanged"	image=HomePodSettingsDaemon
+
+site 0x1aa5ce6d5 AirPlayReceiver
+0x1aa4e2abc: -[APReceiverHomeKitChangeListener _updateAccessoryInfo:pgLeaderUUID:pgModel:pgIsLeader:tsUUID:tsLeaderUUID:tsModel:groupName:groupType:groupSize:] + 1360
+0x1aa5282bc: _AirPlayReceiverServerCreate + 5584
+site 0x1917c7249 MediaExperience
+
+site 0x1d34085e3 PineBoardServices
+0x1d33d0d04: -[PBSAirPlaySettings setPreferCloudPlayback:] + 60
+0x1d33d0d8c: -[PBSAirPlaySettings setSecurityType:] + 36
+0x1d33d1104: -[PBSAirPlaySettings setOverscanAdjustment:] + 56
+0x1d33d11e4: -[PBSAirPlaySettings setRestrictToInfraAdvertising:] + 56
+0x1d33d1234: -[PBSAirPlaySettings _setHkAccessControlEnabled:] + 48
+0x1d33d1a48: -[PBSAirPlaySettings _writeAirPlayAccessSettings] + 132
+0x1d33d080c: -[PBSAirPlaySettings init] + 316
+0x1d33d0ca8: -[PBSAirPlaySettings setEnabled:] + 60
+0x1d33d0d48: -[PBSAirPlaySettings setPassword:] + 36
+site 0x19f2675f6 SoundBoardFramework
+0x19f1b3ad8: -[SBAccessControlManager setupAirplayMinimumMediaUserPrivilege:] + 76
+0x19f1b3bd0: -[SBAccessControlManager airplaySetPasswordHandler:] + 192
+0x19f1b3cfc: -[SBAccessControlManager setupAirplayP2P:] + 76
+0x19f1f3044: -[SBSoundBoard enableAirPlay:] + 148
+site 0x19f869c2b AirPlaySender
+0x19f783708: _APEndpointStreamAggregateAudioCreate + 1080
+0x19f794734: _hdpd_Start + 108
+0x19f73b3c8: _manager_registerForNotifications + 120
+0x19f745b48: ___SPEndpointManagerGetShared_block_invoke + 872
+site 0x195424478 ManagedConfiguration
+0x19534b13c: _MCSendAirPlayPreferencesChangedNotification + 92
+site 0x198b5d47f AirPlaySupport
+0x198b1b1fc: _dataSource_Start + 116
+0x198b1c218: _dataSource_SetDevicePSGInfoInternal + 1112
+site 0x1c790d0dd HomeHubAssignment
+
+site 0x186b9abb5 MediaToolbox
+0x1864a3aec: _figClusterSynchManager_DeferredInitOnce + 404
+site 0x18a3596bd MediaPlayer
+0x18a0d6d04: -[MPPlaybackUserDefaults _init] + 1276
+site 0x1a750c907 HomePodSettingsDaemon
+0x1a740efec: -[HPSettingsManager _updateCrossfadeDurationSetting:] + 516
+0x1a740f2a0: -[HPSettingsManager _updateTransitionStyleSetting:] + 508
+0x1a740b7e0: -[HPSettingsManager _setBufferedSurroundSwitch:] + 228
+0x1a740cb40: -[HPSettingsManager homeKitSettingsProvider:didEnableHKAirplayAccessControlSetting:] + 180
+0x1a740e8d0: -[HPSettingsManager _updateLosslessAudioSettingWithValue:] + 292
+0x1a740ed84: -[HPSettingsManager _updateCrossfadeEnabledSetting:] + 1144
+
+---
+exit_code: 0
+elapsed_ms: 170112
+ended_at: 2026-07-16T17:30:18.277Z
+---

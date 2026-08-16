@@ -1,0 +1,12 @@
+   • Searching for strings: PBSAirPlaySettings
+0x1fe785460: "PBSAirPlaySettings"	image=libobjc.A.dylib
+0x0: "+[PBSAirPlaySettings sharedInstance]"	offset=0x19879015	mapping=sub_cache (.symbols)
+0x0: "__OBJC_$_CLASS_METHODS_PBSAirPlaySettings"	offset=0x1988ba2f	mapping=sub_cache (.symbols)
+0x0: "__OBJC_$_INSTANCE_METHODS_PBSAirPlaySettings"	offset=0x1988cdc9	mapping=sub_cache (.symbols)
+0x0: "__OBJC_CLASS_PROTOCOLS_$_PBSAirPlaySettings"	offset=0x198a36de	mapping=sub_cache (.symbols)
+0x0: "_OBJC_IVAR_$_PBSAirPlaySettings._airPlayObserverToken"	offset=0x198aabed	mapping=sub_cache (.symbols)
+0x1d340858b: "PBSAirPlaySettingsAccessType"	image=PineBoardServices
+0x1d34172a9: "PBSAirPlaySettings"	image=PineBoardServices
+0x21c4749b0: "_OBJC_CLASS_$_PBSAirPlaySettings"	image=libLLVM.dylib
+0x20a757670: "_OBJC_CLASS_$_PBSAirPlaySettings"	image=libobjc.A.dylib
+0x20a758e95: "_OBJC_METACLASS_$_PBSAirPlaySettings"	image=libobjc.A.dylib

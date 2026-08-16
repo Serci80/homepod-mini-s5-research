@@ -1,0 +1,52 @@
+==== /System/Library/PrivateFrameworks/AMPDevices.framework/Versions/A/XPCServices/com.apple.amp.devicesui.xpc/Contents/Resources/Localizable.loctable ====
+'This HomePod is open in another window._
+%@ Recovery Mode_
+#HomePod ini dibuka di jendela lain._
+-Deze HomePod is in een ander venster geopend._
+(HomePod ini dibuka dalam tetingkap lain.]Album dipilih_
+Wiederherstelleno
+%@ wiederherstelleno
+%@-Wiederherstellungsmoduso
+)Ovaj je HomePod otvoren u drugom prozoru._
+==== /System/Library/PrivateFrameworks/AMPDevices.framework/Versions/A/Resources/Localizable.loctable ====
+HomePod Software License.rtfo
+HomePod Release Notes.rtfo
+?WHomePodo
+.\Power Ballado
+!Perangkat Lunak Pemulihan HomePodTfilmo
+Untuk memperbarui HomePod Anda tanpa menghapus kontennya, klik Perbarui.
+Untuk memulihkan HomePod ke pengaturan pabrik, klik Pulihkan HomePod.o
+CPembaruan perangkat lunak diperlukan untuk memulihkan HomePod Anda.o
+#Lisensi Perangkat Lunak HomePod.rtf_
+KMac Anda sedang bersiap untuk memulihkan perangkat lunak untuk HomePod ini._
+SHomePod Anda tidak dapat diperbarui; Anda harus memulihkannya ke pengaturan pabrik.o
+:Perangkat lunak untuk HomePod ini saat ini tidak tersedia._
+IMac Anda sedang bersiap untuk memperbarui perangkat lunak di HomePod ini._
+dUntuk memverifikasi pemulihan HomePod Anda dengan Apple, Anda harus masuk ke server proxy %1$S %2$S.o
+!Pemulihan Perangkat Lunak HomePod^1 dari 1 Artis_
+=Mac Anda sedang membangkitkan perangkat lunak di HomePod ini._
+HomePod ini sebelumnya dalam mode DFU, tapi dimulai ulang dan tidak lagi dalam mode DFU. Untuk memulihkan HomePod ini dari mode DFU, putuskan dan masuk ke mode DFU lagi.UWaktuo
+Versi perangkat lunak HomePod yang lebih baru tersedia (versi %1$S). Untuk memperbarui HomePod Anda dengan perangkat lunak terbaru, klik Perbarui._
+Mode DFU HomePod_
+:Mac Anda sedang memulihkan perangkat lunak di HomePod ini.ZBuku Audioo
+cMac Anda akan memperbarui HomePod Anda ke versi %1$S dan akan memverifikasi pembaruan dengan Apple._
+NMac Anda sedang bersiap untuk membangkitkan perangkat lunak untuk HomePod ini._
+dUntuk memverifikasi pembaruan HomePod Anda dengan Apple, Anda harus masuk ke server proxy %1$S %2$S.o
+Mode Pemulihan HomePod_
+.Server aktivasi HomePod tidak dapat dihubungi._
+Perangkat Lunak HomePod %1$S_
+uMac Anda sedang mengunduh pembaruan perangkat lunak untuk HomePod ini dan akan menginstalnya setelah selesai diunduh.o
+ZHomePod Anda akan dimulai ulang secara otomatis setelah perangkat lunak pemulihan diunduh.o
+Masalah dapat diperbaiki dengan memperbarui HomePod, yang mempertahankan pengaturan dan konten Anda. Namun, jika tidak, Anda mungkin harus mengeklik Pulihkan, yang menghapus semua pengaturan dan konten. Jika Anda mencadangkan HomePod ini ke Mac ini atau iCloud, Anda akan diminta untuk memulihkan cadangan ke HomePod. Anda akan memerlukan kata sandi iCloud jika Lacak telah diaktifkan.o
+XJika HomePod Anda tidak dapat diperbarui, Anda harus memulihkannya ke pengaturan pabrik._
+;Mac Anda sedang memperbarui perangkat lunak di HomePod ini.l
+>Versi perangkat lunak HomePod ini (%1$S) adalah versi terbaru.UMulti_
+?Server pembaruan perangkat lunak HomePod tidak dapat dihubungi.o
+zMac Anda sedang mengunduh perangkat lunak untuk HomePod ini dan akan memulihkan HomePod Anda setelah selesai mengunduhnya.o
+!Pembaruan Perangkat Lunak HomePod_
+Coba Anda pulihkan HomePod ini._
+rMac Anda telah mendeteksi HomePod dalam mode pemulihan. Anda harus memulihkan HomePod ini sebelum dapat digunakan._
+YAnda telah memilih untuk tidak menghubungi server pembaruan perangkat lunak HomePod Anda.o
+DPembaruan perangkat lunak diperlukan untuk memperbarui HomePod Anda.o
+SHomePod Anda telah dipulihkan ke pengaturan pabrik. Lepaskan HomePod dari Mac Anda._
+==== /System/Library/PrivateFrameworks/AMPDevices.framework/Versions/A/XPCServices/com.apple.amp.devicesui.xpc/Contents/Resources/DeviceSoftwareUpdatesViewController.loctable ====

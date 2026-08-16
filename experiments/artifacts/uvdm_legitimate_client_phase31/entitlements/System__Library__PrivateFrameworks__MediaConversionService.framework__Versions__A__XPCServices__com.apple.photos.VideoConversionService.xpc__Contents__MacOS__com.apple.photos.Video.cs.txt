@@ -1,0 +1,21 @@
+Executable=/System/Library/PrivateFrameworks/MediaConversionService.framework/Versions/A/XPCServices/com.apple.photos.VideoConversionService.xpc/Contents/MacOS/com.apple.photos.VideoConversionService
+Identifier=com.apple.photos.VideoConversionService
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=2912 flags=0x0(none) hashes=80+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=719f8536eca21df0f6abf879765dcdfb73b7f77a
+CandidateCDHashFull sha256=719f8536eca21df0f6abf879765dcdfb73b7f77a839adfeedd407b95eebde791
+Hash choices=sha256
+CMSDigest=719f8536eca21df0f6abf879765dcdfb73b7f77a839adfeedd407b95eebde791
+CMSDigestType=2
+CDHash=719f8536eca21df0f6abf879765dcdfb73b7f77a
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=11 Nov 2025 at 8:47:16 AM
+Info.plist entries=21
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=88

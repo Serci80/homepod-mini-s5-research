@@ -1,0 +1,22 @@
+Executable=/System/Library/PrivateFrameworks/AACCore.framework/Versions/A/XPCServices/AssessmentUIService.xpc/Contents/MacOS/AssessmentUIService
+Identifier=com.apple.assessmentmode.AssessmentUIService
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20500 size=1517 flags=0x10000(runtime) hashes=36+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=40769ba549b8c71b8f0133e29a162423c00ba9b0
+CandidateCDHashFull sha256=40769ba549b8c71b8f0133e29a162423c00ba9b01518aa653d6afdce4cc6e1c3
+Hash choices=sha256
+CMSDigest=40769ba549b8c71b8f0133e29a162423c00ba9b01518aa653d6afdce4cc6e1c3
+CMSDigestType=2
+CDHash=40769ba549b8c71b8f0133e29a162423c00ba9b0
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 8:04:02 AM
+Info.plist entries=22
+TeamIdentifier=not set
+Runtime Version=26.2.0
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=92

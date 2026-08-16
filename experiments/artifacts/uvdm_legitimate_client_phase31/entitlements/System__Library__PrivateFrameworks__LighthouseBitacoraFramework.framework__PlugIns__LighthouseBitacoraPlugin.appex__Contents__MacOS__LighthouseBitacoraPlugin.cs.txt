@@ -1,0 +1,21 @@
+Executable=/System/Library/PrivateFrameworks/LighthouseBitacoraFramework.framework/PlugIns/LighthouseBitacoraPlugin.appex/Contents/MacOS/LighthouseBitacoraPlugin
+Identifier=com.apple.LighthouseBitacoraFramework.LighthouseBitacoraPlugin
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=823 flags=0x0(none) hashes=14+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=cb461fa9ec9640c5a22b40c9a73c076fe7361a9d
+CandidateCDHashFull sha256=cb461fa9ec9640c5a22b40c9a73c076fe7361a9de3e2ef451c740bf5e97b51a5
+Hash choices=sha256
+CMSDigest=cb461fa9ec9640c5a22b40c9a73c076fe7361a9de3e2ef451c740bf5e97b51a5
+CMSDigestType=2
+CDHash=cb461fa9ec9640c5a22b40c9a73c076fe7361a9d
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 4:14:01 AM
+Info.plist entries=22
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=112

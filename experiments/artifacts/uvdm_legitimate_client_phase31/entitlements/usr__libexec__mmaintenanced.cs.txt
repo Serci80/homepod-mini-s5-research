@@ -1,0 +1,21 @@
+Executable=/usr/libexec/mmaintenanced
+Identifier=com.apple.mmaintenanced
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=2832 flags=0x0(none) hashes=78+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=1fdd7d5a8f7e3b9c5b3aad31d9b920d8468c0b93
+CandidateCDHashFull sha256=1fdd7d5a8f7e3b9c5b3aad31d9b920d8468c0b93574dfd3f6151845b9fba5058
+Hash choices=sha256
+CMSDigest=1fdd7d5a8f7e3b9c5b3aad31d9b920d8468c0b93574dfd3f6151845b9fba5058
+CMSDigestType=2
+CDHash=1fdd7d5a8f7e3b9c5b3aad31d9b920d8468c0b93
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=19 Nov 2025 at 6:40:03 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=72

@@ -1,0 +1,6 @@
+0x1a740efec: -[HPSettingsManager _updateCrossfadeDurationSetting:] + 516
+0x1a740f2a0: -[HPSettingsManager _updateTransitionStyleSetting:] + 508
+0x1a740b7e0: -[HPSettingsManager _setBufferedSurroundSwitch:] + 228
+0x1a740cb40: -[HPSettingsManager homeKitSettingsProvider:didEnableHKAirplayAccessControlSetting:] + 180
+0x1a740e8d0: -[HPSettingsManager _updateLosslessAudioSettingWithValue:] + 292
+0x1a740ed84: -[HPSettingsManager _updateCrossfadeEnabledSetting:] + 1144

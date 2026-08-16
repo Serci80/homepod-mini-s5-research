@@ -1,0 +1,21 @@
+Executable=/System/Library/PrivateFrameworks/AOSUI.framework/Versions/A/XPCServices/AccountProfileRemoteViewService.xpc/Contents/MacOS/AccountProfileRemoteViewService
+Identifier=com.apple.AccountProfileRemoteViewService
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=930 flags=0x0(none) hashes=18+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=cf3131a8668d24239913ed7632df4e11d2aa193f
+CandidateCDHashFull sha256=cf3131a8668d24239913ed7632df4e11d2aa193fa5ff97554200c7687990aaa2
+Hash choices=sha256
+CMSDigest=cf3131a8668d24239913ed7632df4e11d2aa193fa5ff97554200c7687990aaa2
+CMSDigestType=2
+CDHash=cf3131a8668d24239913ed7632df4e11d2aa193f
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 9:04:06 AM
+Info.plist entries=23
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=92

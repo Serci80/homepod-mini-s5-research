@@ -1,0 +1,67 @@
+CheckinConnectionFailed
+CheckinOutOfMemory
+CheckinReceiveFailed
+CheckinResponseFailed
+CheckinSendFailed
+CheckinSetupFailed
+CheckinTimeout
+Checking BaseSystem overlay roots existence
+Checking LUN%d
+Checking LUN=%u
+Checking RecoveryOS BaseSystem overlay roots existence
+Checking battery voltage
+Checking filesystems
+Checking for BuildManifest.plist metadata file...
+Checking for Index.plist metadata file...
+Checking for MetadataIndex.plist metadata file...
+Checking for Restore/BuildManifest.plist metatadata file...
+Checking for capabilities %@ returned %x
+Checking for inappropriate bootable partitions
+Checking for uncollected factory logs on device....
+Checking for uncollected logs
+Checking server certificate %d of %d
+Label
+ProductVersion
+ProtocolVersion
+RSDCheckin
+Request
+Request Dictionary:
+Request Tags:
+Request not a dictionary
+RequestAdditionalHeaders
+RequestBody
+RequestDisablePlatformOnlyCode
+RequestEngineeringUseOnlyUnit
+RequestFactoryPrereleaseGlobalTrust
+RequestHeaderTags
+RequestInternalUseOnlyUnit
+RequestManifestProperties
+RequestMethod
+RequestOverrides
+RequestRestoreRulesDeviceMap
+RequestRestoreSecurityOverrides0
+RequestTags
+RequestType
+RequestURL
+RequestVersion
+Requested root preprocessing with no roots
+Requested tag %@ not found in manifest, ignoring.
+RequestedEntitlements
+RequestedRecoveryEntitlements
+Requesting EAN data
+Requesting EnableSEPIdentityCreation entitlement for Shenanigans for development SoC with SEP
+Requesting FUD data
+Requesting manifest from server (%@)
+Requesting system token be cleared.
+Service
+Service connection "%@" is already closed.
+ServiceLimit
+ServiceProhibited
+StartService
+com.apple.mobile.insecure_notification_proxy
+com.apple.mobile.lockdown
+com.apple.mobile.lockdown.remote.trusted
+com.apple.mobile.lockdown.remote.untrusted
+com.apple.mobile.lockdown.request_host_buid
+com.apple.mobile.lockdown.request_pair
+com.apple.mobile.notification_proxy

@@ -1,0 +1,1 @@
+idProduct=0x12AC mapped=RestoreOS product=HomePod

@@ -1,0 +1,21 @@
+Executable=/Applications/iMovie.app/Contents/PlugIns/Compressor/CompressorKit.bundle/Contents/Frameworks/Compressor.framework/Versions/A/Frameworks/Transcoding.framework/Versions/A/Transcoding
+Identifier=com.apple.compressor.transcoding
+Format=bundle with Mach-O universal (x86_64 arm64)
+CodeDirectory v=20400 size=12996 flags=0x0(none) hashes=399+3 location=embedded
+Hash type=sha256 size=32
+CandidateCDHash sha1=089db6f137aaada1b631bb66e72bb4a24f57bbf0
+CandidateCDHashFull sha1=089db6f137aaada1b631bb66e72bb4a24f57bbf0
+CandidateCDHash sha256=79b729f63dcd8fd17d5fa84254481a04f1c6534e
+CandidateCDHashFull sha256=79b729f63dcd8fd17d5fa84254481a04f1c6534e26209b2c7cbb6633beeed27f
+Hash choices=sha1,sha256
+CMSDigest=d7f3c934eb81d08f9fce7c8a940ac958213a8b1911182419fe52b28edfab4a70
+CMSDigestType=2
+CDHash=79b729f63dcd8fd17d5fa84254481a04f1c6534e
+Signature size=4797
+Authority=Apple Mac OS Application Signing
+Authority=Apple Worldwide Developer Relations Certification Authority
+Authority=Apple Root CA
+Info.plist entries=21
+TeamIdentifier=PTN9T2S29T
+Sealed Resources version=2 rules=13 files=67
+Internal requirements count=1 size=232

@@ -1,0 +1,21 @@
+Executable=/usr/libexec/xpcroleaccountd
+Identifier=com.apple.xpc.roleaccountd
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=915 flags=0x0(none) hashes=18+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=79d27b92754f56d04dfbe8464b4bbb61e2f2d2c8
+CandidateCDHashFull sha256=79d27b92754f56d04dfbe8464b4bbb61e2f2d2c844ab6a1ddd189562f4bffe73
+Hash choices=sha256
+CMSDigest=79d27b92754f56d04dfbe8464b4bbb61e2f2d2c844ab6a1ddd189562f4bffe73
+CMSDigestType=2
+CDHash=79d27b92754f56d04dfbe8464b4bbb61e2f2d2c8
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 4:52:53 AM
+Info.plist entries=18
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=76

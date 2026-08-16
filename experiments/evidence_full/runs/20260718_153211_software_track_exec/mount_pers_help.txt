@@ -1,0 +1,55 @@
+                                                                                
+ Usage: pymobiledevice3 mounter mount-personalized [OPTIONS] IMAGE TRUST_CACHE  
+                                                   BUILD_MANIFEST               
+                                                                                
+ mount personalized image                                                       
+                                                                                
+╭─ Arguments ──────────────────────────────────────────────────────────────────╮
+│ *    image               FILE  [required]                                    │
+│ *    trust_cache         FILE  [required]                                    │
+│ *    build_manifest      FILE  [required]                                    │
+╰──────────────────────────────────────────────────────────────────────────────╯
+╭─ Options ────────────────────────────────────────────────────────────────────╮
+│ --help  -h        Show this message and exit.                                │
+╰──────────────────────────────────────────────────────────────────────────────╯
+╭─ Device Options ─────────────────────────────────────────────────────────────╮
+│ --rsd                          HOST PORT  Hostname and port of a             │
+│                                           RemoteServiceDiscovery (from any   │
+│                                           of the `start-tunnel`              │
+│                                           subcommands). Mutually exclusive   │
+│                                           with --tunnel.                     │
+│ --tunnel                       TEXT       Use a device discovered via        │
+│                                           tunneld. Provide a UDID            │
+│                                           (optionally with :PORT) or leave   │
+│                                           empty to pick interactively.       │
+│                                           Mutually exclusive with --rsd.     │
+│                                           [env var: PYMOBILEDEVICE3_TUNNEL]  │
+│ --userspace                               Establish the iOS 17+ tunnel       │
+│                                           in-process with a pure-Python      │
+│                                           userspace network stack, so NO     │
+│                                           root/admin is required. Downloads  │
+│                                           (device->host, e.g. fetch-symbols) │
+│                                           run at roughly the kernel tunnel's │
+│                                           throughput; host->device transfers │
+│                                           (DDI mounts, file pushes) are      │
+│                                           slower, as their send segments are │
+│                                           kept small for reliable delivery   │
+│                                           through the pure-Python path. Use  │
+│                                           when you cannot run a privileged   │
+│                                           tunnel.                            │
+│                                           [env var:                          │
+│                                           PYMOBILEDEVICE3_USERSPACE]         │
+│ --mobdev2      --no-mobdev2               Discover devices over              │
+│                                           bonjour/mobdev2 instead of usbmux. │
+│                                           [default: no-mobdev2]              │
+│ --usbmux                       TEXT       Address of the usbmuxd daemon      │
+│                                           (unix socket path or HOST:PORT).   │
+│                                           Defaults to the platform usbmuxd   │
+│                                           if omitted.                        │
+│                                           [env var: PYMOBILEDEVICE3_USBMUX,  │
+│                                           USBMUXD_SOCKET_ADDRESS]            │
+│ --udid                         TEXT       Target device UDID (defaults to    │
+│                                           the first USB device).             │
+│                                           [env var: PYMOBILEDEVICE3_UDID]    │
+╰──────────────────────────────────────────────────────────────────────────────╯
+

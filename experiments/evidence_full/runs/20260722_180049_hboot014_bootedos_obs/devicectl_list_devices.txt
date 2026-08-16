@@ -1,0 +1,217 @@
+Using verbose logging.
+  ▿ 2 elements
+    ▿ iPhone 16 Pro - iPhone17,1 - D93AP - <UUID_REDACTED>
+      - identifier: <UUID_REDACTED>
+      - tags: 0 elements
+      ▿ hardwareProperties: CoreDeviceClientJSONSupport.DeviceResult.HardwareProperties
+        ▿ cpuType: Optional(CoreDeviceClientJSONSupport.DeviceResult.CPUInfo(type: 16777228, subType: 2, name: "arm64e"))
+          ▿ some: CoreDeviceClientJSONSupport.DeviceResult.CPUInfo
+            - type: 16777228
+            - subType: 2
+            - name: "arm64e"
+        ▿ deviceType: Optional("iPhone")
+          - some: "iPhone"
+        ▿ ecid: Optional(23679070666780)
+          - some: 23679070666780
+        ▿ hardwareModel: Optional("D93AP")
+          - some: "D93AP"
+        ▿ internalStorageCapacity: Optional(256000000000)
+          - some: 256000000000
+        ▿ isProductionFused: Optional(true)
+          - some: true
+        ▿ marketingName: Optional("iPhone 16 Pro")
+          - some: "iPhone 16 Pro"
+        ▿ platform: Optional("iOS")
+          - some: "iOS"
+        ▿ productType: Optional("iPhone17,1")
+          - some: "iPhone17,1"
+        ▿ reality: Optional(CoreDeviceClientJSONSupport.DeviceResult.DeviceReality.physical)
+          - some: CoreDeviceClientJSONSupport.DeviceResult.DeviceReality.physical
+        ▿ serialNumber: Optional("<YOUR_SERIAL>")
+          - some: "L395RFH349"
+        ▿ supportedCPUTypes: Optional([CoreDeviceClientJSONSupport.DeviceResult.CPUInfo(type: 16777228, subType: 2, name: "arm64e"), CoreDeviceClientJSONSupport.DeviceResult.CPUInfo(type: 16777228, subType: 0, name: "arm64"), CoreDeviceClientJSONSupport.DeviceResult.CPUInfo(type: 12, subType: 13, name: "armv8")])
+          ▿ some: 3 elements
+            ▿ CoreDeviceClientJSONSupport.DeviceResult.CPUInfo
+              - type: 16777228
+              - subType: 2
+              - name: "arm64e"
+            ▿ CoreDeviceClientJSONSupport.DeviceResult.CPUInfo
+              - type: 16777228
+              - subType: 0
+              - name: "arm64"
+            ▿ CoreDeviceClientJSONSupport.DeviceResult.CPUInfo
+              - type: 12
+              - subType: 13
+              - name: "armv8"
+        ▿ supportedDeviceFamilies: Optional([1])
+          ▿ some: 1 element
+            - 1
+        ▿ thinningProductType: Optional("iPhone17,1")
+          - some: "iPhone17,1"
+        ▿ udid: <YOUR_UDID>("00008140-000015893698801C")
+          - some: "00008140-000015893698801C"
+      ▿ deviceProperties: CoreDeviceClientJSONSupport.DeviceResult.DeviceProperties
+        - bootState: nil
+        - ddiServicesAvailable: false
+        ▿ developerModeStatus: Optional(CoreDeviceClientJSONSupport.DeviceResult.DeveloperModeStatus.enabled)
+          - some: CoreDeviceClientJSONSupport.DeviceResult.DeveloperModeStatus.enabled
+        ▿ hasInternalOSBuild: Optional(false)
+          - some: false
+        ▿ name: Optional("Focus-RS")
+          - some: "Focus-RS"
+        ▿ osBuildUpdate: Optional("22H124")
+          - some: "22H124"
+        ▿ osVersionNumber: Optional("18.7.2")
+          - some: "18.7.2"
+        - provider: nil
+        - providerSpecificValues: nil
+        ▿ rootFileSystemIsWritable: Optional(false)
+          - some: false
+        - screenViewingURL: nil
+        ▿ bootedFromSnapshot: Optional(true)
+          - some: true
+        ▿ bootedSnapshotName: Optional("com.apple.os.update-81ACF5F103D3507E2062C4486F1FAB2C4331F8C687C067CEA24FA7E90C55F89B")
+          - some: "com.apple.os.update-81ACF5F103D3507E2062C4486F1FAB2C4331F8C687C067CEA24FA7E90C55F89B"
+        - releaseType: nil
+        ▿ supportsCheckedAllocations: Optional(false)
+          - some: false
+      ▿ connectionProperties: CoreDeviceClientJSONSupport.DeviceResult.ConnectionProperties
+        ▿ authenticationType: Optional(CoreDeviceClientJSONSupport.DeviceResult.AuthenticationType.manualPairing)
+          - some: CoreDeviceClientJSONSupport.DeviceResult.AuthenticationType.manualPairing
+        - isMobileDeviceOnly: false
+        ▿ lastConnectionDate: Optional(2026-04-07 20:03:51 +0000)
+          ▿ some: 2026-04-07 20:03:51 +0000
+            - timeIntervalSinceReferenceDate: 797285031.8120642
+        - localHostnames: nil
+        ▿ potentialHostnames: Optional(["Focus-RS.coredevice.local", "<UUID_REDACTED>.coredevice.local", "00008140-000015893698801C.coredevice.local"])
+          ▿ some: 3 elements
+            - "Focus-RS.coredevice.local"
+            - "<UUID_REDACTED>.coredevice.local"
+            - "00008140-000015893698801C.coredevice.local"
+        ▿ pairingState: Optional(CoreDeviceClientJSONSupport.DeviceResult.PairingState.paired)
+          - some: CoreDeviceClientJSONSupport.DeviceResult.PairingState.paired
+        - transportType: nil
+        - tunnelTransportProtocol: nil
+        - tunnelIPAddress: nil
+        - tunnelState: CoreDeviceClientJSONSupport.DeviceResult.TunnelState.unavailable
+      ▿ capabilities: 3 elements
+        ▿ Modify Tags (com.apple.coredevice.feature.tags)
+          - name: "Modify Tags"
+          - featureIdentifier: "com.apple.coredevice.feature.tags"
+        ▿ Modify credentials for default users for a device (com.apple.coredevice.feature.default.user.credentials)
+          - name: "Modify credentials for default users for a device"
+          - featureIdentifier: "com.apple.coredevice.feature.default.user.credentials"
+        ▿ Unpair Device (com.apple.coredevice.feature.unpairdevice)
+          - name: "Unpair Device"
+          - featureIdentifier: "com.apple.coredevice.feature.unpairdevice"
+      ▿ visibilityClass: Optional(CoreDeviceClientJSONSupport.DeviceResult.DeviceVisibilityClass.default)
+        - some: CoreDeviceClientJSONSupport.DeviceResult.DeviceVisibilityClass.default
+    ▿ HomePod mini - AudioAccessory5,1 - B520AP - <UUID_REDACTED>
+      - identifier: <UUID_REDACTED>
+      - tags: 0 elements
+      ▿ hardwareProperties: CoreDeviceClientJSONSupport.DeviceResult.HardwareProperties
+        ▿ cpuType: Optional(CoreDeviceClientJSONSupport.DeviceResult.CPUInfo(type: 16777228, subType: 2, name: "arm64e"))
+          ▿ some: CoreDeviceClientJSONSupport.DeviceResult.CPUInfo
+            - type: 16777228
+            - subType: 2
+            - name: "arm64e"
+        ▿ deviceType: Optional("homePod")
+          - some: "homePod"
+        ▿ ecid: Optional(6969976034639918)
+          - some: 6969976034639918
+        ▿ hardwareModel: Optional("B520AP")
+          - some: "B520AP"
+        - internalStorageCapacity: nil
+        ▿ isProductionFused: Optional(true)
+          - some: true
+        ▿ marketingName: Optional("HomePod mini")
+          - some: "HomePod mini"
+        ▿ platform: Optional("tvOS")
+          - some: "tvOS"
+        ▿ productType: Optional("AudioAccessory5,1")
+          - some: "AudioAccessory5,1"
+        ▿ reality: Optional(CoreDeviceClientJSONSupport.DeviceResult.DeviceReality.physical)
+          - some: CoreDeviceClientJSONSupport.DeviceResult.DeviceReality.physical
+        ▿ serialNumber: Optional("<YOUR_SERIAL>")
+          - some: "H0KFT14GPQ1H"
+        ▿ supportedCPUTypes: Optional([CoreDeviceClientJSONSupport.DeviceResult.CPUInfo(type: 16777228, subType: 2, name: "arm64e"), CoreDeviceClientJSONSupport.DeviceResult.CPUInfo(type: 16777228, subType: 0, name: "arm64")])
+          ▿ some: 2 elements
+            ▿ CoreDeviceClientJSONSupport.DeviceResult.CPUInfo
+              - type: 16777228
+              - subType: 2
+              - name: "arm64e"
+            ▿ CoreDeviceClientJSONSupport.DeviceResult.CPUInfo
+              - type: 16777228
+              - subType: 0
+              - name: "arm64"
+        ▿ supportedDeviceFamilies: Optional([5])
+          ▿ some: 1 element
+            - 5
+        ▿ thinningProductType: Optional("AudioAccessory5,1")
+          - some: "AudioAccessory5,1"
+        ▿ udid: <YOUR_UDID>("<YOUR_UDID>")
+          - some: "<YOUR_UDID>"
+      ▿ deviceProperties: CoreDeviceClientJSONSupport.DeviceResult.DeviceProperties
+        ▿ bootState: Optional("booted")
+          - some: "booted"
+        - ddiServicesAvailable: false
+        ▿ developerModeStatus: Optional(CoreDeviceClientJSONSupport.DeviceResult.DeveloperModeStatus.enabled)
+          - some: CoreDeviceClientJSONSupport.DeviceResult.DeveloperModeStatus.enabled
+        ▿ hasInternalOSBuild: Optional(false)
+          - some: false
+        ▿ name: Optional("HomePod")
+          - some: "HomePod"
+        ▿ osBuildUpdate: Optional("23L471")
+          - some: "23L471"
+        ▿ osVersionNumber: Optional("26.5")
+          - some: "26.5"
+        - provider: nil
+        - providerSpecificValues: nil
+        - rootFileSystemIsWritable: nil
+        - screenViewingURL: nil
+        - bootedFromSnapshot: nil
+        - bootedSnapshotName: nil
+        - releaseType: nil
+        - supportsCheckedAllocations: nil
+      ▿ connectionProperties: CoreDeviceClientJSONSupport.DeviceResult.ConnectionProperties
+        ▿ authenticationType: Optional(CoreDeviceClientJSONSupport.DeviceResult.AuthenticationType.manualPairing)
+          - some: CoreDeviceClientJSONSupport.DeviceResult.AuthenticationType.manualPairing
+        - isMobileDeviceOnly: false
+        ▿ lastConnectionDate: Optional(2026-07-18 14:45:24 +0000)
+          ▿ some: 2026-07-18 14:45:24 +0000
+            - timeIntervalSinceReferenceDate: 806078724.63135
+        - localHostnames: nil
+        ▿ potentialHostnames: Optional(["HomePod.coredevice.local", "<UUID_REDACTED>.coredevice.local", "<YOUR_UDID>.coredevice.local"])
+          ▿ some: 3 elements
+            - "HomePod.coredevice.local"
+            - "<UUID_REDACTED>.coredevice.local"
+            - "<YOUR_UDID>.coredevice.local"
+        ▿ pairingState: Optional(CoreDeviceClientJSONSupport.DeviceResult.PairingState.paired)
+          - some: CoreDeviceClientJSONSupport.DeviceResult.PairingState.paired
+        ▿ transportType: Optional(CoreDeviceClientJSONSupport.DeviceResult.TransportType.wired)
+          - some: CoreDeviceClientJSONSupport.DeviceResult.TransportType.wired
+        ▿ tunnelTransportProtocol: Optional(CoreDeviceClientJSONSupport.DeviceResult.TunnelTransportProtocol.tcp)
+          - some: CoreDeviceClientJSONSupport.DeviceResult.TunnelTransportProtocol.tcp
+        - tunnelIPAddress: nil
+        - tunnelState: CoreDeviceClientJSONSupport.DeviceResult.TunnelState.disconnected
+      ▿ capabilities: 5 elements
+        ▿ Acquire Usage Assertion (com.apple.coredevice.feature.acquireusageassertion)
+          - name: "Acquire Usage Assertion"
+          - featureIdentifier: "com.apple.coredevice.feature.acquireusageassertion"
+        ▿ Connect to Device (com.apple.coredevice.feature.connectdevice)
+          - name: "Connect to Device"
+          - featureIdentifier: "com.apple.coredevice.feature.connectdevice"
+        ▿ Modify Tags (com.apple.coredevice.feature.tags)
+          - name: "Modify Tags"
+          - featureIdentifier: "com.apple.coredevice.feature.tags"
+        ▿ Modify credentials for default users for a device (com.apple.coredevice.feature.default.user.credentials)
+          - name: "Modify credentials for default users for a device"
+          - featureIdentifier: "com.apple.coredevice.feature.default.user.credentials"
+        ▿ Unpair Device (com.apple.coredevice.feature.unpairdevice)
+          - name: "Unpair Device"
+          - featureIdentifier: "com.apple.coredevice.feature.unpairdevice"
+      ▿ visibilityClass: Optional(CoreDeviceClientJSONSupport.DeviceResult.DeviceVisibilityClass.default)
+        - some: CoreDeviceClientJSONSupport.DeviceResult.DeviceVisibilityClass.default
+
+Command Completed, took 3.206 seconds
+

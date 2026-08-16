@@ -1,0 +1,21 @@
+Executable=/usr/libexec/audinstaller
+Identifier=com.apple.audinstaller
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=591 flags=0x0(none) hashes=13+2 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=7b76fd83f72c609bc768d1d92c837a3a1886631a
+CandidateCDHashFull sha256=7b76fd83f72c609bc768d1d92c837a3a1886631aa25266788ae8776395238fe4
+Hash choices=sha256
+CMSDigest=7b76fd83f72c609bc768d1d92c837a3a1886631aa25266788ae8776395238fe4
+CMSDigestType=2
+CDHash=7b76fd83f72c609bc768d1d92c837a3a1886631a
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 7:19:36 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=72

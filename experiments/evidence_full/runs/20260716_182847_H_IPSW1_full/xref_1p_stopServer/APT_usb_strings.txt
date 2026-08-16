@@ -1,0 +1,40 @@
+InterfaceType
+InterfaceFlags
+IsUSBInterfaceSupported
+ConnectedOnPeerToPeerInterface
+APTransportSession %{ptr} set interface type option %d.
+APTransportSession %{ptr} set interface flags option 0x%x.
+session_<SESSION_REDACTED>
+Boolean session_<SESSION_REDACTED>(FigTransportSessionRef)
+[%{ptr}] Requested interface %'s unavailable, error %#m
+OSStatus session_<SESSION_REDACTED>(FigTransportSessionRef, FigTransportStreamID, CFStringRef, APTransportSessionInterfaceType, APTransportSessionInterfaceFlags, FigThreadPriority, CFDictionaryRef, APTransportConnectionRef *)
+Invalid local interface name
+Failed to map interface name to index
+Querying interface name on a disconnected Connection
+[%{ptr}] Prohibiting cellular interfaces
+[%{ptr}] Expected P2P interface but received non-P2P interface
+[%{ptr}] Expected NAN interface but received non-NAN interface
+Tried to set bound interface after stream was resumed
+ on bound interface index: 
+%s discovery over USB and Thunderbolt
+_APBonjourBrowserCopyInterfaceName
+_APBonjourBrowserSetInterfaceName
+[%{ptr}] Copying local network information: Failed to convert interface name '%@'
+[%{ptr}] Copying local network information: Failed to get interface address for '%s'. Error: %#m
+[%{ptr}] Creating UDP parameters: Failed to convert interface name '%@'
+Failed to create interface
+[%{ptr}] Getting local address: Failed to get interface address for '%s'. Error: %#m
+IsConnectedOverUSB
+networkInterfaceName
+APConnectivityHelperCreateWithWiFiInterfaceClass
+OSStatus APConnectivityHelperCreateWithWiFiInterfaceClass(APConnectivityHelperRef *, Class)
+[%{ptr}] Failed to create CWFInterface.
+[%{ptr}] CWFInterface created.
+[%{ptr}] WiFi device successfully set up on interface %@.
+OSStatus _APConnectivityHelperStartInterfaceAddedListenerIfNecessary(APConnectivityHelperRef)
+Ignoring WiFi interface monitoring on VirtualMachine
+[%{ptr}] Starting InterfaceAdded listening
+_APConnectivityHelperStartInterfaceAddedListenerIfNecessary
+void _APConnectivityHelperStartInterfaceAddedRetryTimer(APConnectivityHelperRef)
+[%{ptr}] Start InterfaceAdded timer
+_APConnectivityHelperStartInterfaceAddedRetryTimer

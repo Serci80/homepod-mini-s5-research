@@ -1,0 +1,21 @@
+Executable=/usr/libexec/bubbled
+Identifier=com.apple.bubbled
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=1066 flags=0x0(none) hashes=23+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=63f1a2a0798c967c4f50513c02095133a5ae22f6
+CandidateCDHashFull sha256=63f1a2a0798c967c4f50513c02095133a5ae22f614e30d38e0083abe7112815d
+Hash choices=sha256
+CMSDigest=63f1a2a0798c967c4f50513c02095133a5ae22f614e30d38e0083abe7112815d
+CMSDigestType=2
+CDHash=63f1a2a0798c967c4f50513c02095133a5ae22f6
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 4:11:40 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=68

@@ -1,0 +1,21 @@
+Executable=/usr/libexec/retimerd
+Identifier=com.apple.retimerd
+Format=Mach-O thin (arm64e)
+CodeDirectory v=20400 size=1099 flags=0x0(none) hashes=24+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=463b3b99251cccab5c923d06fa5ab6d90f308648
+CandidateCDHashFull sha256=463b3b99251cccab5c923d06fa5ab6d90f3086488362a1e4813710db397e8179
+Hash choices=sha256
+CMSDigest=463b3b99251cccab5c923d06fa5ab6d90f3086488362a1e4813710db397e8179
+CMSDigestType=2
+CDHash=463b3b99251cccab5c923d06fa5ab6d90f308648
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=19 Nov 2025 at 6:03:28 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=68

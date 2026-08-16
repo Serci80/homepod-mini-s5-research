@@ -15,8 +15,8 @@ default            <PRIVATE_IP>        UGdScIg               en0
 127.138.122.144    127.138.122.144    UH                    lo0       
 169.254            link#11            UCS                   en0      !
 169.254            link#20            UCSI                 en11      !
-169.254.164.100/32 link#20            UCS                  en11      !
-169.254.192.0      <MAC_ADDRESS>  UHLSW                en11    206
+<PRIVATE_IP>/32 link#20            UCS                  en11      !
+<PRIVATE_IP>      <MAC_ADDRESS>  UHLSW                en11    206
 185.65.135.67/32   <PRIVATE_IP>        UGdSc                 en0       
 192.168.0          link#11            UCS                   en0      !
 <PRIVATE_IP>/32     link#11            UCS                   en0      !

@@ -1,0 +1,21 @@
+Executable=/System/Applications/Music.app/Contents/PlugIns/MusicCacheExtension.appex/Contents/MacOS/MusicCacheExtension
+Identifier=com.apple.Music.MusicCacheExtension
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=2588 flags=0x2000(library-validation) hashes=70+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=9ca9e3b9562bf21e06d468c31e5d99ba93cdd04b
+CandidateCDHashFull sha256=9ca9e3b9562bf21e06d468c31e5d99ba93cdd04b3eb6d5e1bc7de155f6f4a528
+Hash choices=sha256
+CMSDigest=9ca9e3b9562bf21e06d468c31e5d99ba93cdd04b3eb6d5e1bc7de155f6f4a528
+CMSDigestType=2
+CDHash=9ca9e3b9562bf21e06d468c31e5d99ba93cdd04b
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=11 Nov 2025 at 8:59:42 AM
+Info.plist entries=22
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=84

@@ -1,0 +1,21 @@
+Executable=/System/Applications/Messages.app/Contents/PlugIns/iChatDockTile.docktileplugin/Contents/MacOS/iChatDockTile
+Identifier=com.apple.iChatDockTilePlugIn
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=630 flags=0x0(none) hashes=13+3 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=3ed68778cd5a449c6d0b07287248a6554491bf5d
+CandidateCDHashFull sha256=3ed68778cd5a449c6d0b07287248a6554491bf5d7f117919a734f2d7d8298c87
+Hash choices=sha256
+CMSDigest=3ed68778cd5a449c6d0b07287248a6554491bf5d7f117919a734f2d7d8298c87
+CMSDigestType=2
+CDHash=3ed68778cd5a449c6d0b07287248a6554491bf5d
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=11 Nov 2025 at 9:02:39 AM
+Info.plist entries=21
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=80

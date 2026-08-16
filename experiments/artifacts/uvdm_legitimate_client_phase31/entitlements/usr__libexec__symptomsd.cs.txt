@@ -1,0 +1,21 @@
+Executable=/usr/libexec/symptomsd
+Identifier=com.apple.symptomsd
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=620 flags=0x0(none) hashes=9+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=2dc440ae9be5417af5825ed944950edbbd5859e1
+CandidateCDHashFull sha256=2dc440ae9be5417af5825ed944950edbbd5859e1e256d9223525a2d482315952
+Hash choices=sha256
+CMSDigest=2dc440ae9be5417af5825ed944950edbbd5859e1e256d9223525a2d482315952
+CMSDigestType=2
+CDHash=2dc440ae9be5417af5825ed944950edbbd5859e1
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:25:26 AM
+Info.plist entries=18
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=68

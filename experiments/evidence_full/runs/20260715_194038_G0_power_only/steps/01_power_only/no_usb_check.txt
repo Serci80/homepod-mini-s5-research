@@ -1,0 +1,11 @@
+=== USB HomePod present? ===
+NO_SPUSB_HOMEPOD
+=== NCM en12/en13 ===
+ifconfig: interface en12 does not exist
+ifconfig: interface en13 does not exist
+=== destinectl ===
+Name             Hostname                        Identifier                             State         Model                           
+--------------   -----------------------------   ------------------------------------   -----------   --------------------------------
+Focus-RS         Focus-RS.coredevice.local       <UUID_REDACTED>   unavailable   iPhone 16 Pro (iPhone17,1)      
+<DEVICE_NAME>   <DEVICE_NAME>-2.coredevice.local   <UUID_REDACTED>   connecting    HomePod mini (AudioAccessory5,1)
+=== remotectl ===

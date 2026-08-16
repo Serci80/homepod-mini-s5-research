@@ -186,3 +186,8 @@ Die Originalprojekte sind **nicht Bestandteil** dieses Verzeichnisses. Details, 
 ## Reproduzierbarkeit
 
 Installiere externe Werkzeuge aus ihren Originalquellen und wende bei Bedarf den passenden Patch aus `patches/` gegen den in `THIRD_PARTY.md` genannten Basis-Commit an. Firmware- oder Restore-Komponenten müssen rechtmäßig aus eigenen Quellen bezogen werden und werden hier nicht verteilt.
+
+- Durchgehende Versuchskette: [`docs/REPRODUCTION_CHAIN.md`](docs/REPRODUCTION_CHAIN.md)
+- Tool-/Patch-/Build-Anleitung: [`docs/TOOL_BUILD_AND_PATCH_GUIDE.md`](docs/TOOL_BUILD_AND_PATCH_GUIDE.md)
+- Firmware-Komponentenkatalog: [`firmware/COMPONENT_IDENTIFICATION.md`](firmware/COMPONENT_IDENTIFICATION.md)
+- Noch fehlende Reproduktionsdaten: [`MISSING_FOR_REPRODUCTION.md`](MISSING_FOR_REPRODUCTION.md)

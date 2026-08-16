@@ -1,0 +1,21 @@
+Executable=/System/Library/CoreServices/ControlStrip.app/Contents/XPCServices/com.apple.DFRSystemExtra.InputMenu.xpc/Contents/MacOS/com.apple.DFRSystemExtra.InputMenu
+Identifier=com.apple.DFRSystemExtra.InputMenu
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=923 flags=0x0(none) hashes=18+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=0a1cd256576101a6b1f7b2120f9089076f22d8d3
+CandidateCDHashFull sha256=0a1cd256576101a6b1f7b2120f9089076f22d8d3c7bfbf8e0736eaabc55406c7
+Hash choices=sha256
+CMSDigest=0a1cd256576101a6b1f7b2120f9089076f22d8d3c7bfbf8e0736eaabc55406c7
+CMSDigestType=2
+CDHash=0a1cd256576101a6b1f7b2120f9089076f22d8d3
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:16:59 AM
+Info.plist entries=25
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=84

@@ -1,0 +1,3 @@
+MISSING /System/Library/Extensions/IOPortFamily.kext/Contents/MacOS/IOPortFamily
+MISSING /System/Library/Extensions/AppleHPM.kext/Contents/MacOS/AppleHPM
+MISSING /System/Library/Extensions/AppleUSBHostMergeProperties.kext/Contents/MacOS/AppleUSBHostMergeProperties

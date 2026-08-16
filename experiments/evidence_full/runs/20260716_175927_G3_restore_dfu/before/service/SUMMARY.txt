@@ -1,0 +1,9 @@
+# Service probe: 00_before_restore @ 2026-07-16T15:59:27Z
+USB pid=0x12B0 sink=500
+NCM ifaces=2 ioreg=1
+CoreDevice=none
+AirPlay Browse=0 Resolve=0 flags=
+RAOP Browse=0 Resolve=0 sf=
+Companion Resolve=0 port=na
+HAP Resolve=0 port=na
+RTSP :7000 ok=0

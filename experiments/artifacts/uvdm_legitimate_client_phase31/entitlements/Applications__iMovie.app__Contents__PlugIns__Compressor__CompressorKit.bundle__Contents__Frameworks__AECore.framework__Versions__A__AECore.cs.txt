@@ -1,0 +1,21 @@
+Executable=/Applications/iMovie.app/Contents/PlugIns/Compressor/CompressorKit.bundle/Contents/Frameworks/AECore.framework/Versions/A/AECore
+Identifier=com.apple.AECore
+Format=bundle with Mach-O universal (x86_64 arm64)
+CodeDirectory v=20400 size=9268 flags=0x0(none) hashes=283+3 location=embedded
+Hash type=sha256 size=32
+CandidateCDHash sha1=c95cbef0e0819b2a4a956c55e721a53fb3cd2def
+CandidateCDHashFull sha1=c95cbef0e0819b2a4a956c55e721a53fb3cd2def
+CandidateCDHash sha256=a43a2e8a6594fdea1755d1b009f45a17add1a165
+CandidateCDHashFull sha256=a43a2e8a6594fdea1755d1b009f45a17add1a165ba92d88beb517f6d66072dc0
+Hash choices=sha1,sha256
+CMSDigest=2a876f94278bcc3913d3189e0cfb586deedd759ad8df7ef75ca55f9af57fc40b
+CMSDigestType=2
+CDHash=a43a2e8a6594fdea1755d1b009f45a17add1a165
+Signature size=4797
+Authority=Apple Mac OS Application Signing
+Authority=Apple Worldwide Developer Relations Certification Authority
+Authority=Apple Root CA
+Info.plist entries=21
+TeamIdentifier=PTN9T2S29T
+Sealed Resources version=2 rules=13 files=66
+Internal requirements count=1 size=216

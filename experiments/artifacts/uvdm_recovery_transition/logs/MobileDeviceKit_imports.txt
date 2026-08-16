@@ -1,0 +1,55 @@
+=== MobileDeviceKit undefined symbols (recovery) ===
+_AMDeviceActivateWithOptions
+_AMDeviceConnect
+_AMDeviceCopyDeviceIdentifier
+_AMDeviceCopyProvisioningProfiles
+_AMDeviceCopyValueWithError
+_AMDeviceCreateCopy
+_AMDeviceCreateHouseArrestService
+_AMDeviceDeactivate
+_AMDeviceDisconnect
+_AMDeviceEnterRecovery
+_AMDeviceGetInterfaceType
+_AMDeviceGetUserInfo
+_AMDeviceGetWirelessBuddyFlags
+_AMDeviceInstallProvisioningProfile
+_AMDeviceIsAtLeastVersionOnPlatform
+_AMDeviceIsBackedByRemotePairing
+_AMDeviceIsValid
+_AMDeviceLookupApplications
+_AMDeviceNotificationSubscribe
+_AMDeviceNotificationUnsubscribe
+_AMDevicePairWithCallback
+_AMDevicePowerAssertionCreate
+_AMDeviceRemoveProvisioningProfile
+_AMDeviceRemoveValue
+_AMDeviceSecureCheckCapabilitiesMatch
+_AMDeviceSecureInstallApplication
+_AMDeviceSecureStartService
+_AMDeviceSecureTransferPath
+_AMDeviceSecureUninstallApplication
+_AMDeviceSecureUpgradeApplication
+_AMDeviceSetUserInfo
+_AMDeviceSetValue
+_AMDeviceSetWirelessBuddyFlags
+_AMDeviceStartSession
+_AMDeviceStopSession
+_AMDeviceUnpair
+_AMDeviceVerifySRPConnection
+_AMRestorableBuildCopyRestoreBundleURL
+_AMRestorableBuildCopySupportedBoardConfigs
+_AMRestorableBuildCopySupportedVariants
+_AMRestorableBuildCreate
+_AMRestorableDeviceCopyAMDevice
+_AMRestorableDeviceCopyBoardConfig
+_AMRestorableDeviceCopyProductString
+_AMRestorableDeviceGetBoardID
+_AMRestorableDeviceGetChipID
+_AMRestorableDeviceGetECID
+_AMRestorableDeviceGetLocationID
+_AMRestorableDeviceGetProductType
+_AMRestorableDeviceGetStateWithVersion
+(file: /Applications/Apple Configurator.app/Contents/Frameworks/ConfigurationUtilityKit.framework/Versions/A/Frameworks/MobileDeviceKit.framework/Versions/A/MobileDeviceKit)
+/Applications/Apple Configurator.app/Contents/Frameworks/ConfigurationUtilityKit.framework/Versions/A/Frameworks/MobileDeviceKit.framework/Versions/A/MobileDeviceKit: Mach-O universal binary with 2 architectures: [x86_64:Mach-O 64-bit dynamically linked shared library x86_64] [arm64:Mach-O 64-bit dynamically linked shared library arm64]
+/Applications/Apple Configurator.app/Contents/Frameworks/ConfigurationUtilityKit.framework/Versions/A/Frameworks/MobileDeviceKit.framework/Versions/A/MobileDeviceKit (for architecture x86_64):	Mach-O 64-bit dynamically linked shared library x86_64
+/Applications/Apple Configurator.app/Contents/Frameworks/ConfigurationUtilityKit.framework/Versions/A/Frameworks/MobileDeviceKit.framework/Versions/A/MobileDeviceKit (for architecture arm64):	Mach-O 64-bit dynamically linked shared library arm64

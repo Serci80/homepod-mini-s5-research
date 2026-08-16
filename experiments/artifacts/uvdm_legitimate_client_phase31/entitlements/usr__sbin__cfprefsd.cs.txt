@@ -1,0 +1,22 @@
+Executable=/usr/sbin/cfprefsd
+Identifier=com.apple.cfprefsd
+Format=Mach-O universal (x86_64 x86_64h arm64e)
+CodeDirectory v=20500 size=627 flags=0x10000(runtime) hashes=9+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=45700fadcc93fd45aa64061f79cf6799b90a35bc
+CandidateCDHashFull sha256=45700fadcc93fd45aa64061f79cf6799b90a35bc2e46d2d7eef55b1c41c60443
+Hash choices=sha256
+CMSDigest=45700fadcc93fd45aa64061f79cf6799b90a35bc2e46d2d7eef55b1c41c60443
+CMSDigestType=2
+CDHash=45700fadcc93fd45aa64061f79cf6799b90a35bc
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 3:04:02 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Runtime Version=26.2.0
+Sealed Resources=none
+Internal requirements count=1 size=68

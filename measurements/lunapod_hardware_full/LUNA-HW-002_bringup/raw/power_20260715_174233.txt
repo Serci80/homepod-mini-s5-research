@@ -1,0 +1,32 @@
+UsbPowerSinkAllocation 500
+UsbPowerSinkAllocation" = 500
+USBPortType" = 5
+IOPowerManagement" = {"PowerOverrideOn"=Yes,"DevicePowerState"=2,"CurrentPowerState"=2,"CapabilityFlags"=32768,"MaxPowerState"=2,"DriverPowerState"=0}
+port_hs_idx 3846279
+usb-drd1-port-hs@01100000  <class AppleUSB20XHCIARMPort, id 0x100000850, registered, matched, active, busy 0 (324 ms), retain 17>
+| |   | | | |   "PortNumber" = 2
+| |   | | | |   "UsbIOPort" = "IOService:/AppleARMPE/arm-io@10F00000/AppleH16GFamilyIO/nub-spmi-a0@88908000/AppleSPMIController/hpm1@A/AppleHPMARMSPMI/AppleHPMDeviceHALType3@A/Port-USB-C@2"
+| |   | | | |   "UsbProtocolCompanion (3.x)" = "IOService:/AppleARMPE/arm-io@10F00000/AppleH16GFamilyIO/usb-drd1@A280000/AppleT8132USBXHCI@01000000/usb-drd1-port-ss@01200000"
+| |   | | | |   "kUSBSleepPortCurrentLimit" = 3000
+| |   | | | |   "IOPowerManagement" = {"ChildrenPowerState"=3,"DevicePowerState"=2,"CurrentPowerState"=3,"CapabilityFlags"=32768,"MaxPowerState"=3,"DriverPowerState"=0}
+| |   | | | |   "PortType" = 2
+| |   | | | |   "port-statistics" = {"kPortStatEOF2ViolationCurrentConnectCount"=0,"kPortStatEOF2ViolationDuringResetCount"=0,"kPortStatPowerStateTime"={"kPowerStateOff"="0ms (0%)","kPowerStateSleep"="0ms (0%)","kPowerSt
+| |   | | | |   "kUSBWakePortCurrentLimit" = 3000
+| |   | | | |   "UsbCPortNumber" = 2
+| |   | | | |   "kUSBBusCurrentAllocation" = 500
+| |   | | | +-o HomePod@01100000  <class IOUSBHostDevice, id 0x100000f48, registered, matched, active, busy 0 (323 ms), retain 53>
+| |   | | |   |   "kUSBSerialNumberString" = "<YOUR_SERIAL>"
+| |   | | |   |   "USB Serial Number" = "<YOUR_SERIAL>"
+| |   | | |   |   "USB Vendor Name" = "Apple Inc."
+| |   | | |   |   "USBSpeed" = 3
+| |   | | |   |   "IOPowerManagement" = {"PowerOverrideOn"=Yes,"DevicePowerState"=2,"CurrentPowerState"=2,"CapabilityFlags"=32768,"MaxPowerState"=2,"DriverPowerState"=0}
+| |   | | |   |   "kUSBProductString" = "HomePod"
+| |   | | |   |   "kUSBVendorString" = "Apple Inc."
+| |   | | |   |   "USB Product Name" = "HomePod"
+| |   | | |   |   "kUSBCurrentConfiguration" = 1
+| |   | | |   |   "USB Address" = 1
+| |   | | |   |   "IOCFPlugInTypes" = {"<UUID_REDACTED>"="IOUSBHostFamily.kext/Contents/PlugIns/IOUSBLib.bundle"}
+| |   | | |   |   "USBPortType" = 5
+| |   | | |   |   "UsbPowerSinkAllocation" = 500
+| |   | | |   |   "kUSBAddress" = 1
+| |   | | |   |   "bcdUSB" = 528

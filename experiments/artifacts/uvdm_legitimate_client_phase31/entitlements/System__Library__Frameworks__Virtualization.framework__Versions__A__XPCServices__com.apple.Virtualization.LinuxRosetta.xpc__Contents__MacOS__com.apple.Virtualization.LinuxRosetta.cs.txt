@@ -1,0 +1,22 @@
+Executable=/System/Library/Frameworks/Virtualization.framework/Versions/A/XPCServices/com.apple.Virtualization.LinuxRosetta.xpc/Contents/MacOS/com.apple.Virtualization.LinuxRosetta
+Identifier=com.apple.Virtualization.LinuxRosetta
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20500 size=1094 flags=0x10000(runtime) hashes=23+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=8e03ca3488e7e03452daf2513341550483f2cc56
+CandidateCDHashFull sha256=8e03ca3488e7e03452daf2513341550483f2cc56b38245e165123f57fa9386d4
+Hash choices=sha256
+CMSDigest=8e03ca3488e7e03452daf2513341550483f2cc56b38245e165123f57fa9386d4
+CMSDigestType=2
+CDHash=8e03ca3488e7e03452daf2513341550483f2cc56
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:29:29 AM
+Info.plist entries=21
+TeamIdentifier=not set
+Runtime Version=26.2.0
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=88

@@ -1,0 +1,30 @@
+
+PineBoardServices Imported By:
+==============================
+
+In DSC (Dylibs)
+---------------
+/System/Library/PrivateFrameworks/PodcastsFoundation.framework/PodcastsFoundation
+/System/Library/PrivateFrameworks/CopresenceCore.framework/CopresenceCore
+/System/Library/PrivateFrameworks/HomeAI.framework/HomeAI
+/System/Library/PrivateFrameworks/HomeKitDaemon.framework/HomeKitDaemon
+/System/Library/Frameworks/AVKit.framework/AVKit
+/System/Library/Frameworks/VideoSubscriberAccount.framework/VideoSubscriberAccount
+/System/Library/PrivateFrameworks/AccessibilityRemoteUIServices.framework/AccessibilityRemoteUIServices
+/System/Library/PrivateFrameworks/AccessibilityUIViewServices.framework/AccessibilityUIViewServices
+/System/Library/PrivateFrameworks/CompanionSetupKit.framework/CompanionSetupKit
+/System/Library/PrivateFrameworks/DVTInstrumentsFoundation.framework/DVTInstrumentsFoundation
+/System/Library/PrivateFrameworks/HomeAutomationInternal.framework/HomeAutomationInternal
+/System/Library/PrivateFrameworks/HomeKitDaemonLegacy.framework/HomeKitDaemonLegacy
+/System/Library/PrivateFrameworks/KnowledgeMonitor.framework/KnowledgeMonitor
+/System/Library/PrivateFrameworks/KoaMapper.framework/KoaMapper
+/System/Library/PrivateFrameworks/MDM.framework/MDM
+/System/Library/PrivateFrameworks/PassKitCore.framework/PassKitCore
+/System/Library/PrivateFrameworks/PineBoardUIServices.framework/PineBoardUIServices
+/System/Library/PrivateFrameworks/SiriAppLaunchIntents.framework/SiriAppLaunchIntents
+/System/Library/PrivateFrameworks/SiriIdentityInternal.framework/SiriIdentityInternal
+/System/Library/PrivateFrameworks/SiriInformationSearch.framework/SiriInformationSearch
+/System/Library/PrivateFrameworks/SiriTimeInternal.framework/SiriTimeInternal
+/System/Library/PrivateFrameworks/SiriTimeTimerInternal.framework/SiriTimeTimerInternal
+/System/Library/PrivateFrameworks/SiriVideoIntents.framework/SiriVideoIntents
+/System/Library/PrivateFrameworks/TVAppServices.framework/TVAppServices

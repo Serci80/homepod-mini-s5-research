@@ -1,0 +1,21 @@
+Executable=/usr/libexec/nsurlsessiond
+Identifier=com.apple.nsurlsessiond
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=6640 flags=0x0(none) hashes=197+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=3415150fbda20da9fa8a9b9a57a89c666f171ac0
+CandidateCDHashFull sha256=3415150fbda20da9fa8a9b9a57a89c666f171ac06bf87e9c8a08e6f75bc1c54d
+Hash choices=sha256
+CMSDigest=3415150fbda20da9fa8a9b9a57a89c666f171ac06bf87e9c8a08e6f75bc1c54d
+CMSDigestType=2
+CDHash=3415150fbda20da9fa8a9b9a57a89c666f171ac0
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:22:04 AM
+Info.plist entries=20
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=72

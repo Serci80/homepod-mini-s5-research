@@ -1,0 +1,8 @@
+   • Address location          dylib=/System/Library/PrivateFrameworks/SoundBoardFramework.framework/SoundBoardFramework section=__TEXT.__text
+0x19f0c5650: -[HPActivityManager applyLimiter:] + 84
+   • Address location          dylib=/System/Library/PrivateFrameworks/SoundBoardFramework.framework/SoundBoardFramework section=__TEXT.__text
+0x19f1f2498: ___35-[SBSoundBoard getOSStateDumpDict:]_block_invoke + 400
+   • Address location          dylib=/System/Library/PrivateFrameworks/SoundBoardFramework.framework/SoundBoardFramework section=__TEXT.__text
+0x19f1f554c: -[SBSoundBoard getLEDInfo:] + 296
+   • Address location          dylib=/System/Library/PrivateFrameworks/SoundBoardFramework.framework/SoundBoardFramework section=__TEXT.__text
+0x19f21a23c: -[HPAInsufficientPower logInsufficientPowerState:] + 128

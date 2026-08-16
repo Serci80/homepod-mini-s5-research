@@ -1,0 +1,21 @@
+Executable=/System/Library/PrivateFrameworks/ContextKit.framework/Versions/A/XPCServices/ContextService.xpc/Contents/MacOS/ContextService
+Identifier=com.apple.siri.context.service
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=51255 flags=0x0(none) hashes=1591+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=b3acaf538c15d34327d8fbb69413616638a5db1c
+CandidateCDHashFull sha256=b3acaf538c15d34327d8fbb69413616638a5db1c7c7bb12573c6ec3254820a8b
+Hash choices=sha256
+CMSDigest=b3acaf538c15d34327d8fbb69413616638a5db1c7c7bb12573c6ec3254820a8b
+CMSDigestType=2
+CDHash=b3acaf538c15d34327d8fbb69413616638a5db1c
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:13:03 AM
+Info.plist entries=23
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=80

@@ -1,0 +1,13 @@
+gate=G1
+run_id=20260715_200511_G1
+run_dir=/Users/<USER>/Desktop/HomePod_Recovery_Research/evidence/runs/20260715_200511_G1
+start_utc=2026-07-15T18:05:11Z
+note=Mac USB Baseline
+dry_run=0
+root=/Users/<USER>/Desktop/HomePod_Recovery_Research
+udid=<YOUR_UDID>
+hostname=MacBook Air von <USER>
+snapshot_tool=/Users/<USER>/Desktop/HomePod_Recovery_Research/tools/capture_state_snapshot.sh
+lockdown_sweep=/Users/<USER>/Desktop/LunaPod_Export/tools/lockdown_domain_sweep
+enter_bin=/Users/<USER>/Desktop/LunaPod_Export/tools/enter_recovery_once
+exit_bin=/Users/<USER>/Desktop/LunaPod_Export/tools/exit_recovery_once

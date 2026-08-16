@@ -1,0 +1,22 @@
+Executable=/System/Applications/Podcasts.app/Contents/PlugIns/PodcastsWidget.appex/Contents/MacOS/PodcastsWidget
+Identifier=com.apple.podcasts.widget
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20500 size=954 flags=0x12000(library-validation,runtime) hashes=19+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=d2fd3cd4de3ecda9e38e1185130d2f08d14c3059
+CandidateCDHashFull sha256=d2fd3cd4de3ecda9e38e1185130d2f08d14c305974f8e68e45a0455b1a566c55
+Hash choices=sha256
+CMSDigest=d2fd3cd4de3ecda9e38e1185130d2f08d14c305974f8e68e45a0455b1a566c55
+CMSDigestType=2
+CDHash=d2fd3cd4de3ecda9e38e1185130d2f08d14c3059
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 9:21:18 AM
+Info.plist entries=24
+TeamIdentifier=not set
+Runtime Version=26.2.0
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=76

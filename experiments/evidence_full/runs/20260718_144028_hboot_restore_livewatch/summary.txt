@@ -1,0 +1,8 @@
+counts {'0x1281': 72, 'none': 48, '0x12AC': 638}
+TRANS 2026-07-18T12:40:29Z None -> 0x1281 (Recovery)
+TRANS 2026-07-18T12:40:35Z 0x1281 -> none (none)
+TRANS 2026-07-18T12:40:37Z none -> 0x1281 (Recovery)
+TRANS 2026-07-18T12:40:48Z 0x1281 -> none (none)
+TRANS 2026-07-18T12:40:57Z none -> 0x12AC (RestoreOS)
+last {'utc': '2026-07-18T12:43:29Z', 'epoch_ms': '1784378609187', 'usb_pid': '0x12AC', 'product': 'HomePod', 'mapped': 'RestoreOS'}
+RUN=/Users/<USER>/Desktop/HomePod_Recovery_Research/evidence/runs/20260718_144028_hboot_restore_livewatch

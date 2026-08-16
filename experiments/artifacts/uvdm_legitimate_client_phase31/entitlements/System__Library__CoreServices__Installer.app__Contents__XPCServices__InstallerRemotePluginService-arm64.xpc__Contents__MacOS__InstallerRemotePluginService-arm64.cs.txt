@@ -1,0 +1,21 @@
+Executable=/System/Library/CoreServices/Installer.app/Contents/XPCServices/InstallerRemotePluginService-arm64.xpc/Contents/MacOS/InstallerRemotePluginService-arm64
+Identifier=com.apple.InstallerRemotePluginService.arm64
+Format=bundle with Mach-O thin (arm64e)
+CodeDirectory v=20400 size=933 flags=0x0(none) hashes=18+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=5e7e53586faf3dfc6ca50ed8dbc1430b8bea4cb3
+CandidateCDHashFull sha256=5e7e53586faf3dfc6ca50ed8dbc1430b8bea4cb304392dcbcec5e40128701761
+Hash choices=sha256
+CMSDigest=5e7e53586faf3dfc6ca50ed8dbc1430b8bea4cb304392dcbcec5e40128701761
+CMSDigestType=2
+CDHash=5e7e53586faf3dfc6ca50ed8dbc1430b8bea4cb3
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:37:15 AM
+Info.plist entries=22
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=92

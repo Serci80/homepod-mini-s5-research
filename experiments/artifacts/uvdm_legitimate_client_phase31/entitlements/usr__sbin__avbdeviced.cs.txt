@@ -1,0 +1,21 @@
+Executable=/usr/sbin/avbdeviced
+Identifier=com.apple.avbdeviced
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=3757 flags=0x0(none) hashes=112+2 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=c216395f1e9260c59d4512b46a7c47c5fc4ad73a
+CandidateCDHashFull sha256=c216395f1e9260c59d4512b46a7c47c5fc4ad73a936b2889b9b22e2a95d8823b
+Hash choices=sha256
+CMSDigest=c216395f1e9260c59d4512b46a7c47c5fc4ad73a936b2889b9b22e2a95d8823b
+CMSDigestType=2
+CDHash=c216395f1e9260c59d4512b46a7c47c5fc4ad73a
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:24:43 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=68

@@ -1,0 +1,676 @@
+# NANDInfo multi-view differential analysis
+hypotheses	4×u32 LE | 2×u64 LE | u32+u32+u64 LE | 16 raw bytes
+highlight_deltas	[11, 61, 115, 795, 1503]
+
+## snapshot A
+path	/Users/<USER>/Desktop/LunaPod_Export/private/nand/snapshots/NANDInfo_A.bin
+size	35216
+sha256	bfe7afc180ec190f705093abbf3a7c43125524dfbae9aafa16bcfe899a442590
+blocks	2201
+## u32[0] histogram (A)
+unique	589
+  0	0x0	count=1545
+  2	0x2	count=7
+  1	0x1	count=6
+  3	0x3	count=4
+  4	0x4	count=4
+  8	0x8	count=4
+  24	0x18	count=4
+  61	0x3d	count=4
+  5	0x5	count=3
+  7	0x7	count=3
+  11	0xb	count=3
+  17	0x11	count=3
+  28	0x1c	count=3
+  27	0x1b	count=2
+  10	0xa	count=2
+  12	0xc	count=2
+  13	0xd	count=2
+  14	0xe	count=2
+  30	0x1e	count=2
+  36	0x24	count=2
+## u32[1] histogram (A)
+unique	18
+  0	0x0	count=1851
+  1	0x1	count=295
+  10	0xa	count=9
+  5	0x5	count=9
+  2	0x2	count=8
+  4	0x4	count=6
+  16	0x10	count=6
+  8	0x8	count=4
+  32	0x20	count=3
+  6	0x6	count=2
+  100	0x64	count=1
+  160	0xa0	count=1
+  161020	0x274fc	count=1
+  22	0x16	count=1
+  30	0x1e	count=1
+  45	0x2d	count=1
+  256	0x100	count=1
+  64	0x40	count=1
+## u32[2] histogram (A)
+unique	520
+  0	0x0	count=1609
+  1	0x1	count=11
+  3	0x3	count=7
+  2	0x2	count=6
+  4	0x4	count=6
+  27	0x1b	count=5
+  35	0x23	count=4
+  8588	0x218c	count=4
+  52	0x34	count=3
+  1621584802	0x60a76ba2	count=3
+  5000	0x1388	count=3
+  100000	0x186a0	count=3
+  5	0x5	count=3
+  270	0x10e	count=3
+  617	0x269	count=2
+  626	0x272	count=2
+  418	0x1a2	count=2
+  26	0x1a	count=2
+  41	0x29	count=2
+  635	0x27b	count=2
+## u32[3] histogram (A)
+unique	19
+  0	0x0	count=1991
+  1	0x1	count=159
+  10	0xa	count=12
+  2	0x2	count=7
+  4	0x4	count=6
+  8	0x8	count=5
+  2147483648	0x80000000	count=2
+  20	0x14	count=2
+  5	0x5	count=2
+  16	0x10	count=2
+  32	0x20	count=2
+  22	0x16	count=2
+  11	0xb	count=2
+  64	0x40	count=2
+  100	0x64	count=1
+  3	0x3	count=1
+  6	0x6	count=1
+  103811	0x19583	count=1
+  12	0xc	count=1
+
+## snapshot B
+path	/Users/<USER>/Desktop/LunaPod_Export/private/nand/snapshots/NANDInfo_B.bin
+size	35216
+sha256	8c0444a718c5235b9257c895bfa36b2230a012379e07199d16efb958e36d759b
+blocks	2201
+## u32[0] histogram (B)
+unique	589
+  0	0x0	count=1545
+  2	0x2	count=7
+  1	0x1	count=6
+  3	0x3	count=4
+  4	0x4	count=4
+  8	0x8	count=4
+  24	0x18	count=4
+  61	0x3d	count=4
+  5	0x5	count=3
+  7	0x7	count=3
+  11	0xb	count=3
+  17	0x11	count=3
+  28	0x1c	count=3
+  27	0x1b	count=2
+  10	0xa	count=2
+  12	0xc	count=2
+  13	0xd	count=2
+  14	0xe	count=2
+  30	0x1e	count=2
+  36	0x24	count=2
+## u32[1] histogram (B)
+unique	18
+  0	0x0	count=1851
+  1	0x1	count=295
+  10	0xa	count=9
+  5	0x5	count=9
+  2	0x2	count=8
+  4	0x4	count=6
+  16	0x10	count=6
+  8	0x8	count=4
+  32	0x20	count=3
+  6	0x6	count=2
+  100	0x64	count=1
+  160	0xa0	count=1
+  161020	0x274fc	count=1
+  22	0x16	count=1
+  30	0x1e	count=1
+  45	0x2d	count=1
+  256	0x100	count=1
+  64	0x40	count=1
+## u32[2] histogram (B)
+unique	520
+  0	0x0	count=1609
+  1	0x1	count=11
+  3	0x3	count=7
+  2	0x2	count=6
+  4	0x4	count=6
+  27	0x1b	count=5
+  35	0x23	count=4
+  8588	0x218c	count=4
+  52	0x34	count=3
+  1621584802	0x60a76ba2	count=3
+  5000	0x1388	count=3
+  100000	0x186a0	count=3
+  5	0x5	count=3
+  270	0x10e	count=3
+  617	0x269	count=2
+  626	0x272	count=2
+  418	0x1a2	count=2
+  26	0x1a	count=2
+  41	0x29	count=2
+  635	0x27b	count=2
+## u32[3] histogram (B)
+unique	19
+  0	0x0	count=1991
+  1	0x1	count=159
+  10	0xa	count=12
+  2	0x2	count=7
+  4	0x4	count=6
+  8	0x8	count=5
+  2147483648	0x80000000	count=2
+  20	0x14	count=2
+  5	0x5	count=2
+  16	0x10	count=2
+  32	0x20	count=2
+  22	0x16	count=2
+  11	0xb	count=2
+  64	0x40	count=2
+  100	0x64	count=1
+  3	0x3	count=1
+  6	0x6	count=1
+  103811	0x19583	count=1
+  12	0xc	count=1
+
+## pair A → B
+identical	2121
+changed	80
+
+### changed blocks
+offset=0x10	index=1
+  u32x4_before	(2, 1, 293221137, 0)
+  u32x4_after	(2, 1, 293221932, 0)
+  delta_u32x4	(0, 0, 795, 0)
+  u64x2_before	(4294967298, 293221137)
+  u64x2_after	(4294967298, 293221932)
+  delta_u64x2	(0, 795)
+  u32_u32_u64_before	(2, 1, 293221137)
+  u32_u32_u64_after	(2, 1, 293221932)
+  delta_u32_u32_u64	(0, 0, 795)
+  raw_before	020000000100000011337a1100000000
+  raw_after	02000000010000002c367a1100000000
+  byte_mask	0000000011000000
+
+offset=0x20	index=2
+  u32x4_before	(3, 1, 240913391, 0)
+  u32x4_after	(3, 1, 240913506, 0)
+  delta_u32x4	(0, 0, 115, 0)
+  u64x2_before	(4294967299, 240913391)
+  u64x2_after	(4294967299, 240913506)
+  delta_u64x2	(0, 115)
+  u32_u32_u64_before	(3, 1, 240913391)
+  u32_u32_u64_after	(3, 1, 240913506)
+  delta_u32_u32_u64	(0, 0, 115)
+  raw_before	0300000001000000ef0b5c0e00000000
+  raw_after	0300000001000000620c5c0e00000000
+  byte_mask	0000000011000000
+
+offset=0x30	index=3
+  u32x4_before	(4, 1, 888648279, 0)
+  u32x4_after	(4, 1, 888649782, 0)
+  delta_u32x4	(0, 0, 1503, 0)
+  u64x2_before	(4294967300, 888648279)
+  u64x2_after	(4294967300, 888649782)
+  delta_u64x2	(0, 1503)
+  u32_u32_u64_before	(4, 1, 888648279)
+  u32_u32_u64_after	(4, 1, 888649782)
+  delta_u32_u32_u64	(0, 0, 1503)
+  raw_before	040000000100000057b2f73400000000
+  raw_after	040000000100000036b8f73400000000
+  byte_mask	0000000011000000
+
+offset=0x40	index=4
+  u32x4_before	(5, 1, 572045777, 0)
+  u32x4_after	(5, 1, 572046447, 0)
+  delta_u32x4	(0, 0, 670, 0)
+  u64x2_before	(4294967301, 572045777)
+  u64x2_after	(4294967301, 572046447)
+  delta_u64x2	(0, 670)
+  u32_u32_u64_before	(5, 1, 572045777)
+  u32_u32_u64_after	(5, 1, 572046447)
+  delta_u32_u32_u64	(0, 0, 670)
+  raw_before	0500000001000000d1b9182200000000
+  raw_after	05000000010000006fbc182200000000
+  byte_mask	0000000011000000
+
+offset=0x60	index=6
+  u32x4_before	(27, 1, 285736491, 0)
+  u32x4_after	(27, 1, 285737324, 0)
+  delta_u32x4	(0, 0, 833, 0)
+  u64x2_before	(4294967323, 285736491)
+  u64x2_after	(4294967323, 285737324)
+  delta_u64x2	(0, 833)
+  u32_u32_u64_before	(27, 1, 285736491)
+  u32_u32_u64_after	(27, 1, 285737324)
+  delta_u32_u32_u64	(0, 0, 833)
+  raw_before	1b000000010000002bfe071100000000
+  raw_after	1b000000010000006c01081100000000
+  byte_mask	0000000011100000
+
+offset=0x90	index=9
+  u32x4_before	(191, 1, 278245626, 0)
+  u32x4_after	(191, 1, 278246303, 0)
+  delta_u32x4	(0, 0, 677, 0)
+  u64x2_before	(4294967487, 278245626)
+  u64x2_after	(4294967487, 278246303)
+  delta_u64x2	(0, 677)
+  u32_u32_u64_before	(191, 1, 278245626)
+  u32_u32_u64_after	(191, 1, 278246303)
+  delta_u32_u32_u64	(0, 0, 677)
+  raw_before	bf00000001000000fab0951000000000
+  raw_after	bf000000010000009fb3951000000000
+  byte_mask	0000000011000000
+
+offset=0xa0	index=10
+  u32x4_before	(7, 1, 1376922750, 0)
+  u32x4_after	(7, 1, 1376922953, 0)
+  delta_u32x4	(0, 0, 203, 0)
+  u64x2_before	(4294967303, 1376922750)
+  u64x2_after	(4294967303, 1376922953)
+  delta_u64x2	(0, 203)
+  u32_u32_u64_before	(7, 1, 1376922750)
+  u32_u32_u64_after	(7, 1, 1376922953)
+  delta_u32_u32_u64	(0, 0, 203)
+  raw_before	07000000010000007e2c125200000000
+  raw_after	0700000001000000492d125200000000
+  byte_mask	0000000011000000
+
+offset=0xb0	index=11
+  u32x4_before	(8, 1, 2131668, 0)
+  u32x4_after	(8, 1, 2131770, 0)
+  delta_u32x4	(0, 0, 102, 0)
+  u64x2_before	(4294967304, 2131668)
+  u64x2_after	(4294967304, 2131770)
+  delta_u64x2	(0, 102)
+  u32_u32_u64_before	(8, 1, 2131668)
+  u32_u32_u64_after	(8, 1, 2131770)
+  delta_u32_u32_u64	(0, 0, 102)
+  raw_before	0800000001000000d486200000000000
+  raw_after	08000000010000003a87200000000000
+  byte_mask	0000000011000000
+
+offset=0xf0	index=15
+  u32x4_before	(12, 1, 3428544, 0)
+  u32x4_after	(12, 1, 3428352, 0)
+  delta_u32x4	(0, 0, -192, 0)
+  u64x2_before	(4294967308, 3428544)
+  u64x2_after	(4294967308, 3428352)
+  delta_u64x2	(0, -192)
+  u32_u32_u64_before	(12, 1, 3428544)
+  u32_u32_u64_after	(12, 1, 3428352)
+  delta_u32_u32_u64	(0, 0, -192)
+  raw_before	0c00000001000000c050340000000000
+  raw_after	0c000000010000000050340000000000
+  byte_mask	0000000010000000
+
+offset=0x110	index=17
+  u32x4_before	(14, 10, 210978841, 0)
+  u32x4_after	(14, 10, 210979414, 0)
+  delta_u32x4	(0, 0, 573, 0)
+  u64x2_before	(42949672974, 210978841)
+  u64x2_after	(42949672974, 210979414)
+  delta_u64x2	(0, 573)
+  u32_u32_u64_before	(14, 10, 210978841)
+  u32_u32_u64_after	(14, 10, 210979414)
+  delta_u32_u32_u64	(0, 0, 573)
+  raw_before	0e0000000a0000001948930c00000000
+  raw_after	0e0000000a000000564a930c00000000
+  byte_mask	0000000011000000
+
+offset=0x120	index=18
+  u32x4_before	(23375014, 0, 48228664, 0)
+  u32x4_after	(23375075, 0, 48228808, 0)
+  delta_u32x4	(61, 0, 144, 0)
+  u64x2_before	(23375014, 48228664)
+  u64x2_after	(23375075, 48228808)
+  delta_u64x2	(61, 144)
+  u32_u32_u64_before	(23375014, 0, 48228664)
+  u32_u32_u64_after	(23375075, 0, 48228808)
+  delta_u32_u32_u64	(61, 0, 144)
+  raw_before	a6ac64010000000038e9df0200000000
+  raw_after	e3ac640100000000c8e9df0200000000
+  byte_mask	1000000010000000
+
+offset=0x130	index=19
+  u32x4_before	(5922136, 0, 1626550, 0)
+  u32x4_after	(5922152, 0, 1626551, 0)
+  delta_u32x4	(16, 0, 1, 0)
+  u64x2_before	(5922136, 1626550)
+  u64x2_after	(5922152, 1626551)
+  delta_u64x2	(16, 1)
+  u32_u32_u64_before	(5922136, 0, 1626550)
+  u32_u32_u64_after	(5922152, 0, 1626551)
+  delta_u32_u32_u64	(16, 0, 1)
+  raw_before	585d5a0000000000b6d1180000000000
+  raw_after	685d5a0000000000b7d1180000000000
+  byte_mask	1000000010000000
+
+offset=0x170	index=23
+  u32x4_before	(99170718, 0, 8591079, 0)
+  u32x4_after	(99170823, 0, 8591081, 0)
+  delta_u32x4	(105, 0, 2, 0)
+  u64x2_before	(99170718, 8591079)
+  u64x2_after	(99170823, 8591081)
+  delta_u64x2	(105, 2)
+  u32_u32_u64_before	(99170718, 0, 8591079)
+  u32_u32_u64_after	(99170823, 0, 8591081)
+  delta_u32_u32_u64	(105, 0, 2)
+  raw_before	9e39e90500000000e716830000000000
+  raw_after	073ae90500000000e916830000000000
+  byte_mask	1100000010000000
+
+offset=0x180	index=24
+  u32x4_before	(76342361, 0, 40166442, 0)
+  u32x4_after	(76342364, 0, 40166445, 0)
+  delta_u32x4	(3, 0, 3, 0)
+  u64x2_before	(76342361, 40166442)
+  u64x2_after	(76342364, 40166445)
+  delta_u64x2	(3, 3)
+  u32_u32_u64_before	(76342361, 0, 40166442)
+  u32_u32_u64_after	(76342364, 0, 40166445)
+  delta_u32_u32_u64	(3, 0, 3)
+  raw_before	59e48c04000000002ae4640200000000
+  raw_after	5ce48c04000000002de4640200000000
+  byte_mask	1000000010000000
+
+offset=0x190	index=25
+  u32x4_before	(11090858, 0, 3848045, 0)
+  u32x4_after	(11090860, 0, 3848045, 0)
+  delta_u32x4	(2, 0, 0, 0)
+  u64x2_before	(11090858, 3848045)
+  u64x2_after	(11090860, 3848045)
+  delta_u64x2	(2, 0)
+  u32_u32_u64_before	(11090858, 0, 3848045)
+  u32_u32_u64_after	(11090860, 0, 3848045)
+  delta_u32_u32_u64	(2, 0, 0)
+  raw_before	aa3ba900000000006db73a0000000000
+  raw_after	ac3ba900000000006db73a0000000000
+  byte_mask	1000000000000000
+
+offset=0x1d0	index=29
+  u32x4_before	(18, 1, 1373564314, 0)
+  u32x4_after	(18, 1, 1373565616, 0)
+  delta_u32x4	(0, 0, 1302, 0)
+  u64x2_before	(4294967314, 1373564314)
+  u64x2_after	(4294967314, 1373565616)
+  delta_u64x2	(0, 1302)
+  u32_u32_u64_before	(18, 1, 1373564314)
+  u32_u32_u64_after	(18, 1, 1373565616)
+  delta_u32_u32_u64	(0, 0, 1302)
+  raw_before	12000000010000009aedde5100000000
+  raw_after	1200000001000000b0f2de5100000000
+  byte_mask	0000000011000000
+
+offset=0x1e0	index=30
+  u32x4_before	(19, 1, 2053303534, 0)
+  u32x4_after	(19, 1, 2053303736, 0)
+  delta_u32x4	(0, 0, 202, 0)
+  u64x2_before	(4294967315, 2053303534)
+  u64x2_after	(4294967315, 2053303736)
+  delta_u64x2	(0, 202)
+  u32_u32_u64_before	(19, 1, 2053303534)
+  u32_u32_u64_after	(19, 1, 2053303736)
+  delta_u32_u32_u64	(0, 0, 202)
+  raw_before	1300000001000000eeec627a00000000
+  raw_after	1300000001000000b8ed627a00000000
+  byte_mask	0000000011000000
+
+offset=0x2b0	index=43
+  u32x4_before	(37, 1, 3118078, 0)
+  u32x4_after	(37, 1, 3118089, 0)
+  delta_u32x4	(0, 0, 11, 0)
+  u64x2_before	(4294967333, 3118078)
+  u64x2_after	(4294967333, 3118089)
+  delta_u64x2	(0, 11)
+  u32_u32_u64_before	(37, 1, 3118078)
+  u32_u32_u64_after	(37, 1, 3118089)
+  delta_u32_u32_u64	(0, 0, 11)
+  raw_before	2500000001000000fe932f0000000000
+  raw_after	250000000100000009942f0000000000
+  byte_mask	0000000011000000
+
+offset=0x2c0	index=44
+  u32x4_before	(190, 1, 17895864, 0)
+  u32x4_after	(190, 1, 17895925, 0)
+  delta_u32x4	(0, 0, 61, 0)
+  u64x2_before	(4294967486, 17895864)
+  u64x2_after	(4294967486, 17895925)
+  delta_u64x2	(0, 61)
+  u32_u32_u64_before	(190, 1, 17895864)
+  u32_u32_u64_after	(190, 1, 17895925)
+  delta_u32_u32_u64	(0, 0, 61)
+  raw_before	be00000001000000b811110100000000
+  raw_after	be00000001000000f511110100000000
+  byte_mask	0000000010000000
+
+offset=0x2f0	index=47
+  u32x4_before	(41, 1, 3923196, 0)
+  u32x4_after	(41, 1, 3923213, 0)
+  delta_u32x4	(0, 0, 17, 0)
+  u64x2_before	(4294967337, 3923196)
+  u64x2_after	(4294967337, 3923213)
+  delta_u64x2	(0, 17)
+  u32_u32_u64_before	(41, 1, 3923196)
+  u32_u32_u64_after	(41, 1, 3923213)
+  delta_u32_u32_u64	(0, 0, 17)
+  raw_before	2900000001000000fcdc3b0000000000
+  raw_after	29000000010000000ddd3b0000000000
+  byte_mask	0000000011000000
+
+offset=0xaa0	index=170
+  u32x4_before	(325171, 0, 551153, 0)
+  u32x4_after	(325172, 0, 551158, 0)
+  delta_u32x4	(1, 0, 5, 0)
+  u64x2_before	(325171, 551153)
+  u64x2_after	(325172, 551158)
+  delta_u64x2	(1, 5)
+  u32_u32_u64_before	(325171, 0, 551153)
+  u32_u32_u64_after	(325172, 0, 551158)
+  delta_u32_u32_u64	(1, 0, 5)
+  raw_before	33f6040000000000f168080000000000
+  raw_after	34f6040000000000f668080000000000
+  byte_mask	1000000010000000
+
+offset=0xab0	index=171
+  u32x4_before	(343785, 0, 146075, 0)
+  u32x4_after	(343787, 0, 146076, 0)
+  delta_u32x4	(2, 0, 1, 0)
+  u64x2_before	(343785, 146075)
+  u64x2_after	(343787, 146076)
+  delta_u64x2	(2, 1)
+  u32_u32_u64_before	(343785, 0, 146075)
+  u32_u32_u64_after	(343787, 0, 146076)
+  delta_u32_u32_u64	(2, 0, 1)
+  raw_before	e93e0500000000009b3a020000000000
+  raw_after	eb3e0500000000009c3a020000000000
+  byte_mask	1000000010000000
+
+offset=0xad0	index=173
+  u32x4_before	(24860, 0, 1440118, 0)
+  u32x4_after	(24860, 0, 1440120, 0)
+  delta_u32x4	(0, 0, 2, 0)
+  u64x2_before	(24860, 1440118)
+  u64x2_after	(24860, 1440120)
+  delta_u64x2	(0, 2)
+  u32_u32_u64_before	(24860, 0, 1440118)
+  u32_u32_u64_after	(24860, 0, 1440120)
+  delta_u32_u32_u64	(0, 0, 2)
+  raw_before	1c6100000000000076f9150000000000
+  raw_after	1c6100000000000078f9150000000000
+  byte_mask	0000000010000000
+
+offset=0xb90	index=185
+  u32x4_before	(3513, 0, 9245575, 0)
+  u32x4_after	(3513, 0, 9245618, 0)
+  delta_u32x4	(0, 0, 43, 0)
+  u64x2_before	(3513, 9245575)
+  u64x2_after	(3513, 9245618)
+  delta_u64x2	(0, 43)
+  u32_u32_u64_before	(3513, 0, 9245575)
+  u32_u32_u64_after	(3513, 0, 9245618)
+  delta_u32_u32_u64	(0, 0, 43)
+  raw_before	b90d00000000000087138d0000000000
+  raw_after	b90d000000000000b2138d0000000000
+  byte_mask	0000000010000000
+
+offset=0xba0	index=186
+  u32x4_before	(24665584, 0, 10833906, 0)
+  u32x4_after	(24665703, 0, 10833959, 0)
+  delta_u32x4	(119, 0, 53, 0)
+  u64x2_before	(24665584, 10833906)
+  u64x2_after	(24665703, 10833959)
+  delta_u64x2	(119, 53)
+  u32_u32_u64_before	(24665584, 0, 10833906)
+  u32_u32_u64_after	(24665703, 0, 10833959)
+  delta_u32_u32_u64	(119, 0, 53)
+  raw_before	f05d780100000000f24fa50000000000
+  raw_after	675e7801000000002750a50000000000
+  byte_mask	1100000011000000
+
+offset=0xbb0	index=187
+  u32x4_before	(3824563, 0, 2471487, 0)
+  u32x4_after	(3824579, 0, 2471493, 0)
+  delta_u32x4	(16, 0, 6, 0)
+  u64x2_before	(3824563, 2471487)
+  u64x2_after	(3824579, 2471493)
+  delta_u64x2	(16, 6)
+  u32_u32_u64_before	(3824563, 0, 2471487)
+  u32_u32_u64_after	(3824579, 0, 2471493)
+  delta_u32_u32_u64	(16, 0, 6)
+  raw_before	b35b3a00000000003fb6250000000000
+  raw_after	c35b3a000000000045b6250000000000
+  byte_mask	1000000010000000
+
+offset=0xc10	index=193
+  u32x4_before	(4138, 0, 20077279, 0)
+  u32x4_after	(4138, 0, 20077445, 0)
+  delta_u32x4	(0, 0, 166, 0)
+  u64x2_before	(4138, 20077279)
+  u64x2_after	(4138, 20077445)
+  delta_u64x2	(0, 166)
+  u32_u32_u64_before	(4138, 0, 20077279)
+  u32_u32_u64_after	(4138, 0, 20077445)
+  delta_u32_u32_u64	(0, 0, 166)
+  raw_before	2a10000000000000df5a320100000000
+  raw_after	2a10000000000000855b320100000000
+  byte_mask	0000000011000000
+
+offset=0xc20	index=194
+  u32x4_before	(40997118, 0, 77361880, 0)
+  u32x4_after	(40997171, 0, 77362026, 0)
+  delta_u32x4	(53, 0, 146, 0)
+  u64x2_before	(40997118, 77361880)
+  u64x2_after	(40997171, 77362026)
+  delta_u64x2	(53, 146)
+  u32_u32_u64_before	(40997118, 0, 77361880)
+  u32_u32_u64_after	(40997171, 0, 77362026)
+  delta_u32_u32_u64	(53, 0, 146)
+  raw_before	fe90710200000000d8729c0400000000
+  raw_after	33917102000000006a739c0400000000
+  byte_mask	1100000011000000
+
+offset=0xc30	index=195
+  u32x4_before	(27762443, 0, 10271659, 0)
+  u32x4_after	(27762504, 0, 10271681, 0)
+  delta_u32x4	(61, 0, 22, 0)
+  u64x2_before	(27762443, 10271659)
+  u64x2_after	(27762504, 10271681)
+  delta_u64x2	(61, 22)
+  u32_u32_u64_before	(27762443, 0, 10271659)
+  u32_u32_u64_after	(27762504, 0, 10271681)
+  delta_u32_u32_u64	(61, 0, 22)
+  raw_before	0b9fa70100000000abbb9c0000000000
+  raw_after	489fa70100000000c1bb9c0000000000
+  byte_mask	1000000010000000
+
+offset=0xc40	index=196
+  u32x4_before	(6435126, 0, 6404016, 0)
+  u32x4_after	(6435153, 0, 6404044, 0)
+  delta_u32x4	(27, 0, 28, 0)
+  u64x2_before	(6435126, 6404016)
+  u64x2_after	(6435153, 6404044)
+  delta_u64x2	(27, 28)
+  u32_u32_u64_before	(6435126, 0, 6404016)
+  u32_u32_u64_after	(6435153, 0, 6404044)
+  delta_u32_u32_u64	(27, 0, 28)
+  raw_before	3631620000000000b0b7610000000000
+  raw_after	5131620000000000ccb7610000000000
+  byte_mask	1000000010000000
+
+… truncated, total_changed=80
+
+### grouped identical deltas (count>=2 or highlighted)
+#### delta_u32x4
+  delta=(2, 0, 0, 0)	count=7	offsets=0x190,0xca0,0xd20,0xdc0,0xeb0,0x1540,0x2fa0
+  delta=(0, 0, 1, 0)	count=6	offsets=0xd90,0x2820,0x2950,0x2ff0,0x3f40,0x4170
+  delta=(1, 0, 0, 0)	count=4	offsets=0xea0,0x31f0,0x3800,0x3bd0
+  delta=(0, 0, 11, 0)	count=3	offsets=0x2b0,0x1f80,0x3850
+  delta=(0, 0, 2, 0)	count=3	offsets=0xad0,0x1590,0x36d0
+  delta=(0, 0, 795, 0)	count=3	offsets=0x10,0x2f50,0x37a0
+  delta=(0, 0, 115, 0)	count=2	offsets=0x20,0x2f20
+  delta=(0, 0, 1503, 0)	count=2	offsets=0x30,0x2250
+  delta=(0, 0, 61, 0)	count=2	offsets=0x2c0,0x2f80
+  delta=(3, 0, 3, 0)	count=2	offsets=0x180,0xc50
+  delta=(11, 0, 0, 0)	count=1	offsets=0x2f70
+  delta=(1503, 0, 0, 0)	count=1	offsets=0x2f40
+  delta=(61, 0, 144, 0)	count=1	offsets=0x120
+  delta=(61, 0, 22, 0)	count=1	offsets=0xc30
+#### delta_u64x2
+  delta=(2, 0)	count=7	offsets=0x190,0xca0,0xd20,0xdc0,0xeb0,0x1540,0x2fa0
+  delta=(0, 1)	count=6	offsets=0xd90,0x2820,0x2950,0x2ff0,0x3f40,0x4170
+  delta=(1, 0)	count=4	offsets=0xea0,0x31f0,0x3800,0x3bd0
+  delta=(0, 11)	count=3	offsets=0x2b0,0x1f80,0x3850
+  delta=(0, 2)	count=3	offsets=0xad0,0x1590,0x36d0
+  delta=(0, 795)	count=3	offsets=0x10,0x2f50,0x37a0
+  delta=(0, 115)	count=2	offsets=0x20,0x2f20
+  delta=(0, 1503)	count=2	offsets=0x30,0x2250
+  delta=(0, 61)	count=2	offsets=0x2c0,0x2f80
+  delta=(3, 3)	count=2	offsets=0x180,0xc50
+  delta=(11, 0)	count=1	offsets=0x2f70
+  delta=(1503, 0)	count=1	offsets=0x2f40
+  delta=(61, 144)	count=1	offsets=0x120
+  delta=(61, 22)	count=1	offsets=0xc30
+#### delta_legacy_u64_value
+  delta=0	count=19	offsets=0x190,0xca0,0xd20,0xdc0,0xea0,0xeb0,0x11b0,0x1510,0x1540,0x2f10,0x2f40,0x2f70,0x2fa0,0x3050,0x31e0,0x31f0,0x3800,0x3810,0x3bd0
+  delta=1	count=9	offsets=0x130,0xab0,0xd90,0xe30,0x2820,0x2950,0x2ff0,0x3f40,0x4170
+  delta=2	count=5	offsets=0x170,0xad0,0xdb0,0x1590,0x36d0
+  delta=11	count=3	offsets=0x2b0,0x1f80,0x3850
+  delta=6	count=3	offsets=0xbb0,0xda0,0x2830
+  delta=795	count=3	offsets=0x10,0x2f50,0x37a0
+  delta=115	count=2	offsets=0x20,0x2f20
+  delta=1503	count=2	offsets=0x30,0x2250
+  delta=3	count=2	offsets=0x180,0xc50
+  delta=61	count=2	offsets=0x2c0,0x2f80
+#### single_u32_component_delta (index,delta)
+  delta=u32[2]=1	count=9	offsets=0x130,0xab0,0xd90,0xe30,0x2820,0x2950,0x2ff0,0x3f40,0x4170
+  delta=u32[0]=2	count=8	offsets=0x190,0xab0,0xca0,0xd20,0xdc0,0xeb0,0x1540,0x2fa0
+  delta=u32[0]=1	count=5	offsets=0xaa0,0xea0,0x31f0,0x3800,0x3bd0
+  delta=u32[2]=2	count=5	offsets=0x170,0xad0,0xdb0,0x1590,0x36d0
+  delta=u32[0]=16	count=3	offsets=0x130,0xbb0,0x31e0
+  delta=u32[2]=11	count=3	offsets=0x2b0,0x1f80,0x3850
+  delta=u32[2]=6	count=3	offsets=0xbb0,0xda0,0x2830
+  delta=u32[2]=795	count=3	offsets=0x10,0x2f50,0x37a0
+  delta=u32[0]=3	count=2	offsets=0x180,0xc50
+  delta=u32[0]=4	count=2	offsets=0xe30,0x3810
+  delta=u32[0]=61	count=2	offsets=0x120,0xc30
+  delta=u32[2]=115	count=2	offsets=0x20,0x2f20
+  delta=u32[2]=1503	count=2	offsets=0x30,0x2250
+  delta=u32[2]=3	count=2	offsets=0x180,0xc50
+  delta=u32[2]=61	count=2	offsets=0x2c0,0x2f80
+  delta=u32[0]=11	count=1	offsets=0x2f70
+  delta=u32[0]=1503	count=1	offsets=0x2f40
+
+Wrote pair report	/Users/<USER>/Desktop/LunaPod_Export/private/nand/analysis/A_vs_B_smoke.txt
+# END

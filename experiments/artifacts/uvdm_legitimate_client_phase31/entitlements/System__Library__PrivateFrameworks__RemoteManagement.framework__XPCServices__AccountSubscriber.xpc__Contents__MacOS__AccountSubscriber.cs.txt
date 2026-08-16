@@ -1,0 +1,21 @@
+Executable=/System/Library/PrivateFrameworks/RemoteManagement.framework/XPCServices/AccountSubscriber.xpc/Contents/MacOS/AccountSubscriber
+Identifier=com.apple.remotemanagement.AccountSubscriber
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=1669 flags=0x2000(library-validation) hashes=41+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=de787cc4bd4fd059c7f9e086ad57c60f5ea25665
+CandidateCDHashFull sha256=de787cc4bd4fd059c7f9e086ad57c60f5ea25665a4140a38d2f721d873b04352
+Hash choices=sha256
+CMSDigest=de787cc4bd4fd059c7f9e086ad57c60f5ea25665a4140a38d2f721d873b04352
+CMSDigestType=2
+CDHash=de787cc4bd4fd059c7f9e086ad57c60f5ea25665
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=12 Nov 2025 at 8:02:50 AM
+Info.plist entries=23
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=92

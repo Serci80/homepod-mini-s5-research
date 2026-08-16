@@ -1,0 +1,21 @@
+Executable=/System/Library/PrivateFrameworks/IMTranscoding.framework/XPCServices/IMTranscoderAgent.xpc/Contents/MacOS/IMTranscoderAgent
+Identifier=com.apple.imtranscoding.IMTranscoderAgent
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=930 flags=0x0(none) hashes=18+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=a75014ce75f2eeb3cd30cb7c775a5ce6f86a64ab
+CandidateCDHashFull sha256=a75014ce75f2eeb3cd30cb7c775a5ce6f86a64abdf964471252d4a2a9fee3317
+Hash choices=sha256
+CMSDigest=a75014ce75f2eeb3cd30cb7c775a5ce6f86a64abdf964471252d4a2a9fee3317
+CMSDigestType=2
+CDHash=a75014ce75f2eeb3cd30cb7c775a5ce6f86a64ab
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=11 Nov 2025 at 9:35:15 AM
+Info.plist entries=25
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=92

@@ -1,0 +1,21 @@
+Executable=/System/Library/PrivateFrameworks/NearFieldPrivateServices.framework/Versions/A/XPCServices/NFStorageServer.xpc/Contents/MacOS/NFStorageServer
+Identifier=com.apple.stockholm.services.NFStorageServer
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=645 flags=0x0(none) hashes=13+3 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=8d2f29ce56e79422d3b2ff1c0f5c20e66790b79b
+CandidateCDHashFull sha256=8d2f29ce56e79422d3b2ff1c0f5c20e66790b79bd50cfb8779b82018bc0ded20
+Hash choices=sha256
+CMSDigest=8d2f29ce56e79422d3b2ff1c0f5c20e66790b79bd50cfb8779b82018bc0ded20
+CMSDigestType=2
+CDHash=8d2f29ce56e79422d3b2ff1c0f5c20e66790b79b
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 4:47:58 AM
+Info.plist entries=20
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=92

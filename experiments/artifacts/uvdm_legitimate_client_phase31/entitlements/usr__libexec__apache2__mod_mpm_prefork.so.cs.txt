@@ -1,0 +1,21 @@
+Executable=/usr/libexec/apache2/mod_mpm_prefork.so
+Identifier=com.apple.mod_mpm_prefork
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=786 flags=0x0(none) hashes=19+2 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=9671f66511a894ee2f8b97a218dff7c254310c87
+CandidateCDHashFull sha256=9671f66511a894ee2f8b97a218dff7c254310c87b5df2447ee662558b0bf4fb1
+Hash choices=sha256
+CMSDigest=9671f66511a894ee2f8b97a218dff7c254310c87b5df2447ee662558b0bf4fb1
+CMSDigestType=2
+CDHash=9671f66511a894ee2f8b97a218dff7c254310c87
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:13:41 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=76

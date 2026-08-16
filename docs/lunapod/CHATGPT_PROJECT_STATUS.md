@@ -5,8 +5,8 @@
 **Arbeitsverzeichnis:** `/Users/<USER>/Desktop/LunaPod_Export`  
 **Gerät:** HomePod mini · ProductType `AudioAccessory5,1` · Hardware `B520AP` · CPID `0x8006` · BDID `0x22`  
 **ECID:** `<REDACTED_DEVICE_ID>` · UDID: `<REDACTED_DEVICE_ID>`  
-**Aktueller Anzeigename (AirPlay):** „Wohnzimmer (2)“ · Hostname: `Wohnzimmer-F434F0779F9A.local`  
-**Frühere Namen:** „<REDACTED_NAME>“, kurz nach Restore „HomePod“, Home-App-Setup wieder „Wohnzimmer“
+**Aktueller Anzeigename (AirPlay):** „<DEVICE_NAME>“ · Hostname: `<DEVICE_NAME>-F434F0779F9A.local`  
+**Frühere Namen:** „<REDACTED_NAME>“, kurz nach Restore „HomePod“, Home-App-Setup wieder „<DEVICE_NAME>“
 
 ---
 
@@ -37,8 +37,8 @@
 | WLAN IPv4 | **`<PRIVATE_IP>`** | Bonjour + ARP |
 | MAC | **`<MAC_ADDRESS>`** | ARP; Hostname-Suffix `F434F0779F9A` |
 | audioOS | **26.5** · AirTunes/srcvers **950.7.1** | AirPlay TXT 2026-07-12 |
-| Bonjour AirPlay | **„Wohnzimmer (2)“** · `model=AudioAccessory5,1` | Netzwerk-Probe |
-| Nicht verwechseln | AirPlay **„Wohnzimmer“** = **Apple TV** `AppleTV14,1` · IP **`<PRIVATE_IP>`** | TXT `model=AppleTV14,1` |
+| Bonjour AirPlay | **„<DEVICE_NAME>“** · `model=AudioAccessory5,1` | Netzwerk-Probe |
+| Nicht verwechseln | AirPlay **„<DEVICE_NAME>“** = **Apple TV** `AppleTV14,1` · IP **`<PRIVATE_IP>`** | TXT `model=AppleTV14,1` |
 
 ### 1.2 Was zuletzt passiert ist (11.–12.07.2026)
 
@@ -47,7 +47,7 @@
 3. Software-Exit (`SetAutoBoot`+`Reboot`, irecovery) → **blieb Recovery**.
 4. Finder zeigte Gerät nicht → ECID in `iOSDevicesExcludedFromSidebar`.
 5. Finder-Update: Fehler **2006** (USB iBoot-Send), dann zweiter Versuch → **RestoreOS `0x12AC`** → Erfolg → **BootedOS**.
-6. Neu-Einrichtung in Home-App als „Wohnzimmer“; AirPlay bleibt oft „Wohnzimmer (2)“.
+6. Neu-Einrichtung in Home-App als „<DEVICE_NAME>“; AirPlay bleibt oft „<DEVICE_NAME>“.
 7. Netzwerk-Probe 2026-07-12: Mini eindeutig **`AudioAccessory5,1` @ <PRIVATE_IP>**.
 
 ### 1.3 Projektphasen (Überblick)
@@ -206,7 +206,7 @@ Orchestrator-Doku: `docs/RESTORE_ORCHESTRATOR_DECISION_ANALYSIS.md`, `docs/HOST_
 7. **IPSW** enthält DFU-Binaries und AEA-OS; kein USB-PID in Manifesten.  
 8. **file_relay** liefert auf diesem HomePod keine verwertbaren Payloads (0 Bytes / Reset).  
 9. **installation_proxy**: Browse/Lookup OK; Install-Pipeline bis Preflight; Hard-Stop Signatur.  
-10. **Netzwerk:** Mini = `Wohnzimmer (2)` / `AudioAccessory5,1` / `<PRIVATE_IP>`; Apple TV = `Wohnzimmer` / `AppleTV14,1` / `<PRIVATE_IP>`.  
+10. **Netzwerk:** Mini = `<DEVICE_NAME>` / `AudioAccessory5,1` / `<PRIVATE_IP>`; Apple TV = `<DEVICE_NAME>` / `AppleTV14,1` / `<PRIVATE_IP>`.  
 11. **Finder-Sidebar:** ECID kann in `iOSDevicesExcludedFromSidebar` landen → Gerät „unsichtbar“.  
 12. **Restore-Fehler 2006** = USB `DeviceRequest`/iBoot-Send-Fehler (`0xe00002ed`), Retry möglich.
 
@@ -244,7 +244,7 @@ Orchestrator-Doku: `docs/RESTORE_ORCHESTRATOR_DECISION_ANALYSIS.md`, `docs/HOST_
 | PutIntoDFU auf Consumer-Mac schaltet HomePod in DFU | **falsch** — No-Op ohne MRE |
 | Gorilla/Kong = Silkscreen auf mini-PCB | **falsch** — externe Fixtures |
 | Gen1-homepwn-Pogo = mini | **falsch** |
-| AirPlay „Wohnzimmer“ = HomePod mini | **falsch** — Apple TV `AppleTV14,1` |
+| AirPlay „<DEVICE_NAME>“ = HomePod mini | **falsch** — Apple TV `AppleTV14,1` |
 | Öffentlicher Mikrofon-TCP-Dienst | **nicht gefunden** |
 | WLAN-Port 62078 als Shell | **nicht** — kein Login-Pfad ohne Pairing |
 | Software-Exit Recovery ohne Restore (bisherige APIs) | **nicht belegt / fehlgeschlagen** |
@@ -377,7 +377,7 @@ Weitere: siehe Verzeichnislisting `tools/` (~80+ Quellen/Skripte).
 
 ### Sofort (sicher, passiv)
 
-1. Weiterhin **Apple TV „Wohnzimmer“** und **Mini „Wohnzimmer (2)“** getrennt halten.  
+1. Weiterhin **Apple TV „<DEVICE_NAME>“** und **Mini „<DEVICE_NAME>“** getrennt halten.  
 2. Bei Bedarf: Diff Lockdown/Property **jetzt (post-restore)** vs. ältere Inventare.  
 3. Companion/HAP nur **passiv** weiter kartieren.
 
@@ -405,8 +405,8 @@ Weitere: siehe Verzeichnislisting `tools/` (~80+ Quellen/Skripte).
 [ ] Workspace: /Users/<USER>/Desktop/LunaPod_Export
 [ ] User-Sprache: Deutsch
 [ ] Gerät: AudioAccessory5,1 / ECID <REDACTED_DEVICE_ID>
-[ ] Aktuell erwartet: BootedOS 0x12B0, WLAN <PRIVATE_IP>, AirPlay „Wohnzimmer (2)“
-[ ] Apple TV: „Wohnzimmer“ / AppleTV14,1 / <PRIVATE_IP> — NICHT der Mini
+[ ] Aktuell erwartet: BootedOS 0x12B0, WLAN <PRIVATE_IP>, AirPlay „<DEVICE_NAME>“
+[ ] Apple TV: „<DEVICE_NAME>“ / AppleTV14,1 / <PRIVATE_IP> — NICHT der Mini
 [ ] PutIntoDFU: confirmed_noop_without_MRE
 [ ] Recovery-Exit ohne Restore: bisher FAIL
 [ ] DFU-USB: nie beobachtet

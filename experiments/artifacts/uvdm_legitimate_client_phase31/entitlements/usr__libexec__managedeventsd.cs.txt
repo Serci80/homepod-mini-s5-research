@@ -1,0 +1,21 @@
+Executable=/usr/libexec/managedeventsd
+Identifier=com.apple.devicemanagementclient.managedeventsd
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=1288 flags=0x0(none) hashes=29+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=b20ef2bd4a4483b7e3764095cb87e93c7e01824c
+CandidateCDHashFull sha256=b20ef2bd4a4483b7e3764095cb87e93c7e01824c3d8eef9bccf8b94af445ca3d
+Hash choices=sha256
+CMSDigest=b20ef2bd4a4483b7e3764095cb87e93c7e01824c3d8eef9bccf8b94af445ca3d
+CMSDigestType=2
+CDHash=b20ef2bd4a4483b7e3764095cb87e93c7e01824c
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 8:02:28 AM
+Info.plist entries=21
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=96

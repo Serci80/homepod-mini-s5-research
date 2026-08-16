@@ -1,0 +1,43 @@
+SNAPSHOT reason=apple_usb_change label=T-A3_usb_replug ts=20260710T151711Z
+ts=2026-07-10T15:17:23Z hp=present vid=0x05ac pid=0x12b0 prod=HomePod speed=na ncm=yes ifc=na apple_all=apple_dev vid=0x05ac pid=0x12b0 name=HomePod; remotectl_ncm=1 irecovery_ok=no irecovery_m=ERROR: Unable to connect to device  irecovery_q=ERROR: Unable to connect to device 
+--- ioreg HomePod block ---
+    +-o HomePod@01100000  <class IOUSBHostDevice, id 0x1000156fa, registered, matched, active, busy 0 (276 ms), retain 53>
+        {
+          "kUSBSerialNumberString" = "<YOUR_SERIAL>"
+          "bDeviceClass" = 0
+          "UsbAppleDeviceECID" = <YOUR_ECID>
+          "bDeviceSubClass" = 0
+          "iSerialNumber" = 3
+          "IOServiceDEXTEntitlements" = (("com.apple.developer.driverkit.transport.usb"))
+          "iProduct" = 2
+          "USB Serial Number" = "<YOUR_SERIAL>"
+          "USB Vendor Name" = "Apple Inc."
+          "USBSpeed" = 3
+          "IOPowerManagement" = {"PowerOverrideOn"=Yes,"DevicePowerState"=2,"CurrentPowerState"=2,"CapabilityFlags"=32768,"MaxPowerState"=2,"DriverPowerState"=0}
+          "bNumConfigurations" = 1
+          "kUSBProductString" = "HomePod"
+          "kUSBVendorString" = "Apple Inc."
+          "USB Product Name" = "HomePod"
+          "iManufacturer" = 1
+          "idVendor" = 1452
+          "Device Speed" = 2
+          "kUSBCurrentConfiguration" = 1
+          "idProduct" = 4784
+          "bcdDevice" = 1281
+          "UsbDeviceSignature" = <ac05b0120105303030303830303630303138433332383031413334303245000000fffe02020d000a0001>
+          "sessionID" = 2974315205757
+          "USB Address" = 1
+          "SupportsIPhoneOS" = Yes
+          "IOCFPlugInTypes" = {"<UUID_REDACTED>"="IOUSBHostFamily.kext/Contents/PlugIns/IOUSBLib.bundle"}
+          "USBPortType" = 5
+          "UsbPowerSinkAllocation" = 500
+          "bDeviceProtocol" = 0
+          "locationID" = 17825792
+          "kUSBAddress" = 1
+          "bcdUSB" = 528
+          "bMaxPacketSize0" = 64
+        }
+        
+--- apple usb (vid 0x05ac) ---
+--- irecovery -q ---
+ERROR: Unable to connect to device

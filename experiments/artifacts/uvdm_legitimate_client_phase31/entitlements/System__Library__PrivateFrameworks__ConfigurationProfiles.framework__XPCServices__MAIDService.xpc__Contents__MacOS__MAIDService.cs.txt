@@ -1,0 +1,21 @@
+Executable=/System/Library/PrivateFrameworks/ConfigurationProfiles.framework/XPCServices/MAIDService.xpc/Contents/MacOS/MAIDService
+Identifier=com.apple.managedclient.pds.MAIDService
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=960 flags=0x2000(library-validation) hashes=19+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=fdb636541d8b398a48bfc3aea44fe35ca122a513
+CandidateCDHashFull sha256=fdb636541d8b398a48bfc3aea44fe35ca122a513807620d2edd923a1474ad786
+Hash choices=sha256
+CMSDigest=fdb636541d8b398a48bfc3aea44fe35ca122a513807620d2edd923a1474ad786
+CMSDigestType=2
+CDHash=fdb636541d8b398a48bfc3aea44fe35ca122a513
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 8:24:25 AM
+Info.plist entries=24
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=88

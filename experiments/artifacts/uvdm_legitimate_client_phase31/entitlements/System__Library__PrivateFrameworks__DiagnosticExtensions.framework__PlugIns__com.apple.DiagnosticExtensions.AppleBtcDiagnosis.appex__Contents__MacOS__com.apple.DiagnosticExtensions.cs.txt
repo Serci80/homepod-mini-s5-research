@@ -1,0 +1,21 @@
+Executable=/System/Library/PrivateFrameworks/DiagnosticExtensions.framework/PlugIns/com.apple.DiagnosticExtensions.AppleBtcDiagnosis.appex/Contents/MacOS/com.apple.DiagnosticExtensions.AppleBtcDiagnosis
+Identifier=com.apple.DiagnosticExtensions.AppleBtcDiagnosis
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=649 flags=0x0(none) hashes=13+3 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=4ff683364fa679467b0b61a5bdf3ed195cbee39a
+CandidateCDHashFull sha256=4ff683364fa679467b0b61a5bdf3ed195cbee39a29b712754e5b4e3beb11e350
+Hash choices=sha256
+CMSDigest=4ff683364fa679467b0b61a5bdf3ed195cbee39a29b712754e5b4e3beb11e350
+CMSDigestType=2
+CDHash=4ff683364fa679467b0b61a5bdf3ed195cbee39a
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 4:08:28 AM
+Info.plist entries=21
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=96

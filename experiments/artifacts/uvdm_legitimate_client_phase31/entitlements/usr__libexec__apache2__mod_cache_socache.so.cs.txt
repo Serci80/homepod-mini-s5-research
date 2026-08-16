@@ -1,0 +1,21 @@
+Executable=/usr/libexec/apache2/mod_cache_socache.so
+Identifier=com.apple.mod_cache_socache
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=884 flags=0x0(none) hashes=22+2 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=da11c3e45c6a0881b2af7e94616e6165e40caab1
+CandidateCDHashFull sha256=da11c3e45c6a0881b2af7e94616e6165e40caab168245adf03094eae01fe87c8
+Hash choices=sha256
+CMSDigest=da11c3e45c6a0881b2af7e94616e6165e40caab168245adf03094eae01fe87c8
+CMSDigestType=2
+CDHash=da11c3e45c6a0881b2af7e94616e6165e40caab1
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:13:37 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=76

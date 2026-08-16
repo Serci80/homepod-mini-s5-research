@@ -1,0 +1,8 @@
+Archive:  /Users/<USER>/Downloads/AudioAccessory5,1_26.5_23L471_Restore.ipsw
+  inflating: /Users/<USER>/Desktop/HomePod_Recovery_Research/evidence/runs/20260716_182847_H_IPSW1_full/extract/BuildManifest.plist  
+   creating: /Users/<USER>/Desktop/HomePod_Recovery_Research/evidence/runs/20260716_182847_H_IPSW1_full/extract/Firmware/dfu
+  inflating: /Users/<USER>/Desktop/HomePod_Recovery_Research/evidence/runs/20260716_182847_H_IPSW1_full/extract/Firmware/dfu/iBEC.b520.RELEASE.im4p  
+  inflating: /Users/<USER>/Desktop/HomePod_Recovery_Research/evidence/runs/20260716_182847_H_IPSW1_full/extract/Firmware/dfu/iBSS.b520.RELEASE.im4p  
+  inflating: /Users/<USER>/Desktop/HomePod_Recovery_Research/evidence/runs/20260716_182847_H_IPSW1_full/extract/Restore.plist  
+  inflating: /Users/<USER>/Desktop/HomePod_Recovery_Research/evidence/runs/20260716_182847_H_IPSW1_full/extract/RestoreVersion.plist  
+  inflating: /Users/<USER>/Desktop/HomePod_Recovery_Research/evidence/runs/20260716_182847_H_IPSW1_full/extract/kernelcache.release.b520  

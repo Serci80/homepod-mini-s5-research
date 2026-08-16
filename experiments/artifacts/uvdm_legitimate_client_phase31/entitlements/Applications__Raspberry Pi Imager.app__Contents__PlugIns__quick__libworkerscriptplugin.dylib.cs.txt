@@ -1,0 +1,21 @@
+Executable=/Applications/Raspberry Pi Imager.app/Contents/PlugIns/quick/libworkerscriptplugin.dylib
+Identifier=libworkerscriptplugin
+Format=Mach-O universal (x86_64 arm64)
+CodeDirectory v=20500 size=609 flags=0x10000(runtime) hashes=13+2 location=embedded
+Hash type=sha256 size=32
+CandidateCDHash sha256=0f88c28f203462a3ccce93e120dcc0c1ef521faf
+CandidateCDHashFull sha256=0f88c28f203462a3ccce93e120dcc0c1ef521faf8ea0bb79df87912979acd803
+Hash choices=sha256
+CMSDigest=0f88c28f203462a3ccce93e120dcc0c1ef521faf8ea0bb79df87912979acd803
+CMSDigestType=2
+CDHash=0f88c28f203462a3ccce93e120dcc0c1ef521faf
+Signature size=8998
+Authority=Developer ID Application: Raspberry Pi Trading Ltd (8RDZTRXE62)
+Authority=Developer ID Certification Authority
+Authority=Apple Root CA
+Timestamp=21 Jul 2025 at 12:02:43 PM
+Info.plist=not bound
+TeamIdentifier=8RDZTRXE62
+Runtime Version=14.4.0
+Sealed Resources=none
+Internal requirements count=1 size=184

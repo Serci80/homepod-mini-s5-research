@@ -1,0 +1,21 @@
+Executable=/usr/sbin/networksetup
+Identifier=com.apple.networksetup
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=1935 flags=0x0(none) hashes=50+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=b1c0876bd7f99ea9b9ac1e5cc3ef4b6c3ac89855
+CandidateCDHashFull sha256=b1c0876bd7f99ea9b9ac1e5cc3ef4b6c3ac8985582eabbf703fc713541523722
+Hash choices=sha256
+CMSDigest=b1c0876bd7f99ea9b9ac1e5cc3ef4b6c3ac8985582eabbf703fc713541523722
+CMSDigestType=2
+CDHash=b1c0876bd7f99ea9b9ac1e5cc3ef4b6c3ac89855
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:21:58 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=72

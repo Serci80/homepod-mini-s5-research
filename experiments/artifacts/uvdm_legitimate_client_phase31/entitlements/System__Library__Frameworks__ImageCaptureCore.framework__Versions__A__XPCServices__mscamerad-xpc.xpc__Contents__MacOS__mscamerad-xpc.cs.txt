@@ -1,0 +1,21 @@
+Executable=/System/Library/Frameworks/ImageCaptureCore.framework/Versions/A/XPCServices/mscamerad-xpc.xpc/Contents/MacOS/mscamerad-xpc
+Identifier=com.apple.mscamerad-xpc
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=2288 flags=0x0(none) hashes=61+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=71bbc5740bfac63bc62e6a71ed89e149eb79de93
+CandidateCDHashFull sha256=71bbc5740bfac63bc62e6a71ed89e149eb79de9339b08f9ee0cc48e765ee6233
+Hash choices=sha256
+CMSDigest=71bbc5740bfac63bc62e6a71ed89e149eb79de9339b08f9ee0cc48e765ee6233
+CMSDigestType=2
+CDHash=71bbc5740bfac63bc62e6a71ed89e149eb79de93
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:11:19 AM
+Info.plist entries=22
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=72

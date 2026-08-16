@@ -1,0 +1,3 @@
+utc=2026-07-15T19:07:50Z
+label=01_before_bootedos
+udid=<YOUR_UDID>

@@ -1,0 +1,92 @@
+======== SWEEP_SUMMARY ========
+stamp=20260710_152824 mode=interactive
+hardware_mode=single_usb_c
+hardware_label=Single USB-C (Power + Data)
+new_state_detected=1
+tests_ran=8 tests_skipped=4
+logdir=/Users/<USER>/Desktop/LunaPod_Export/logs/dfu_hulk_sweep/20260710_152824
+
+--- Hardware-Profil ---
+======== HARDWARE_TEST_MATRIX ========
+hardware_mode=single_usb_c
+hardware_label=Single USB-C (Power + Data)
+detected_at=2026-07-10T15:28:35Z
+
+Profil: Single USB-C (Power + Data)
+Annahme: Mac USB-C liefert Strom und Daten gleichzeitig.
+USB-Trennung = sofortiger Stromverlust.
+
+| Test | Status | Beschreibung |
+|------|--------|--------------|
+| T00 | RUN | Baseline Normal-USB |
+| T-A1 | RUN | USB-C Power Cycle 10 s |
+| T-A2 | RUN | USB-C Power Cycle 15 s |
+| T-A3 | SKIP | Datenpfad trennen — erfordert getrennte Versorgung |
+| T-B1 | RUN | Verbunden beobachten (kein Restore-Klick) |
+| T-B2 | SKIP | USB beim Boot — erfordert Strom ohne USB |
+| T-C1 | RUN | Factory Reset (USB trennen/anstecken + Touch) |
+| T-C2 | RUN | Touch-Hold Reset (USB verbunden) |
+| T-D1 | SKIP | Touch + USB anschließen — erfordert Strom ohne USB |
+| T-D2 | SKIP | USB während Reset trennen — erfordert Datenpfad ohne Stromverlust |
+| T-S1 | RUN | Cold-Boot USB-Enumeration nach Reconnect |
+| T-E1 | RUN | Post-Test Beobachtung |
+
+Nicht aussagekräftig (SKIP): T-A3, T-B2, T-D1, T-D2
+Fokus: USB enumerate/vanish, PID-Wechsel, NCM, irecovery, Touch-Reset unter durchgängiger oder zyklischer USB-Versorgung.
+======== END_MATRIX ========
+
+--- Übersprungene Tests (nicht aussagekräftig) ---
+T-A3: Erfordert getrennte Strom-/Datenpfade — auf Single USB-C ist USB-Trennung = Stromverlust.
+T-B2: Erfordert Stromversorgung ohne USB — beim Single-USB-C-Aufbau nicht möglich.
+T-D1: Erfordert eingeschaltetes Gerät ohne USB — dann USB anschließen.
+T-D2: Erfordert Datenpfad-Trennung bei laufender Stromversorgung.
+
+--- Testberichte (ausgeführt) ---
+# T-A1_report.txt
+--- Bewertung ---
+Kleinere USB/Lockdown-Änderungen ohne PID-Wechsel
+======== END_REPORT T-A1 ========
+
+# T-A2_report.txt
+--- Bewertung ---
+Kleinere USB/Lockdown-Änderungen ohne PID-Wechsel
+======== END_REPORT T-A2 ========
+
+# T-B1_report.txt
+--- Bewertung ---
+Kein messbarer Zustandswechsel in Beobachtungsfenstern
+======== END_REPORT T-B1 ========
+
+# T-C1_report.txt
+--- Bewertung ---
+Kein messbarer Zustandswechsel in Beobachtungsfenstern
+======== END_REPORT T-C1 ========
+
+# T-C2_report.txt
+--- Bewertung ---
+Kein messbarer Zustandswechsel in Beobachtungsfenstern
+======== END_REPORT T-C2 ========
+
+# T-E1_report.txt
+--- Bewertung ---
+Kein messbarer Zustandswechsel in Beobachtungsfenstern
+======== END_REPORT T-E1 ========
+
+# T-S1_report.txt
+--- Bewertung ---
+Kein messbarer Zustandswechsel in Beobachtungsfenstern
+======== END_REPORT T-S1 ========
+
+# T00_report.txt
+--- Bewertung ---
+Kein messbarer Zustandswechsel in Beobachtungsfenstern
+======== END_REPORT T00 ========
+
+--- Alerts gesamt ---
+ALERT APPLE_USB_CHANGE ts=2026-07-10T15:30:47Z hp=absent absent prod=na speed=na ncm=no ifc=na apple_all=apple_dev vid=0x05ac pid=0x12b0 name=HomePod; remotectl_ncm=0
+ALERT APPLE_USB_CHANGE ts=2026-07-10T15:33:33Z hp=absent absent prod=na speed=na ncm=no ifc=na apple_all=apple_dev vid=0x05ac pid=0x12b0 name=HomePod; remotectl_ncm=0
+
+--- Snapshots ---
+T-A1_replugged_apple_usb_change_20260710T153047Z.txt
+T-A2_replugged_apple_usb_change_20260710T153333Z.txt
+======== END_SUMMARY ========

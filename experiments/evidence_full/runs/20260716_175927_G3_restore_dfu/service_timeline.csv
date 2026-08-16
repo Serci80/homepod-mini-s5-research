@@ -1,0 +1,17 @@
+label,utc,usb_pid,sink,cd_state,ncm_ifaces,ncm_ioreg,airplay_browse,airplay_resolve,airplay_flags,raop_browse,raop_resolve,raop_sf,companion_resolve,companion_port,hap_resolve,hap_port,rtsp_ok
+00_before_restore,2026-07-16T15:59:27Z,0x12B0,500,none,2,1,0,0,,0,0,,0,,0,,0
+during_12,2026-07-16T16:01:11Z,0x12B0,500,none,2,1,0,0,,0,0,,0,,0,,0
+during_24,2026-07-16T16:02:37Z,0x12B0,500,none,2,1,0,0,,0,0,,0,,0,,0
+during_36,2026-07-16T16:04:02Z,0x12B0,500,none,2,1,0,0,,0,0,,0,,0,,0
+during_48,2026-07-16T16:05:28Z,dec:4780,500,none,1,1,0,0,,0,0,,0,,0,,0
+during_60,2026-07-16T16:06:53Z,dec:4780,500,none,1,1,0,0,,0,0,,0,,0,,0
+during_72,2026-07-16T16:08:19Z,dec:4780,500,none,1,1,0,0,,0,0,,0,,0,,0
+during_84,2026-07-16T16:09:44Z,dec:4780,500,none,1,1,0,0,,0,0,,0,,0,,0
+during_96,2026-07-16T16:11:09Z,none,na,none,0,0,0,0,,0,0,,0,,0,,0
+01_after_restore,2026-07-16T16:11:57Z,0x12B0,500,none,2,1,0,0,,0,0,,0,,0,,0
+post_mac_01,2026-07-16T16:12:44Z,0x12B0,500,none,2,1,0,0,,0,0,,0,,0,,0
+post_mac_02,2026-07-16T16:13:20Z,0x12B0,500,none,2,1,0,0,,0,0,,0,,0,,0
+post_mac_03,2026-07-16T16:13:55Z,0x12B0,500,none,2,1,0,0,,0,0,,0,,0,,0
+post_mac_04,2026-07-16T16:14:30Z,0x12B0,500,none,2,1,0,0,,0,0,,0,,0,,0
+post_mac_05,2026-07-16T16:15:06Z,0x12B0,500,none,2,1,0,0,,0,0,,0,,0,,0
+post_mac_06,2026-07-16T16:15:41Z,0x12B0,500,none,2,1,0,0,,0,0,,0,,0,,0

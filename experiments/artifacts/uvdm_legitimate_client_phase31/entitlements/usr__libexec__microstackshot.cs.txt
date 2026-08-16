@@ -1,0 +1,21 @@
+Executable=/usr/libexec/microstackshot
+Identifier=com.apple.systemstats.microstackshot
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=765 flags=0x0(none) hashes=13+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=37a08c20a050401c6693af39463d7aaa03cad266
+CandidateCDHashFull sha256=37a08c20a050401c6693af39463d7aaa03cad266de46a965964f034839c82707
+Hash choices=sha256
+CMSDigest=37a08c20a050401c6693af39463d7aaa03cad266de46a965964f034839c82707
+CMSDigestType=2
+CDHash=37a08c20a050401c6693af39463d7aaa03cad266
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:17:38 AM
+Info.plist entries=15
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=84

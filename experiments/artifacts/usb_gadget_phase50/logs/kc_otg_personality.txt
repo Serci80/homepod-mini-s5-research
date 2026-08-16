@@ -1,0 +1,40 @@
+113490:usb-device-slp-ddr
+113850:AppleNubSynopsysOTGDevice
+113851:site.AppleNubSynopsysOTGDevice
+113856:AppleNubSynopsysOTGDevice.cpp
+113869:AppleSynopsysOTGDevice
+113870:site.AppleSynopsysOTGDevice
+113878:AppleSynopsysOTGDevice.cpp
+113889:AppleSynopsysOTGDevice-debug
+113903:%s@%s: %s::%s: AppleSynopsysOTGDevice::start : failed to start provider 
+113908:AppleSynopsysOTGDevice::start : registers at %p, %p physical
+114093:%s@%s: %s::%s: AppleSynopsysOTGDevice::start : failed to start provider 
+141029:UAppleSynopsysOTGDevice
+14340:%s IONameMatch is %s
+14341:IONameMatched
+14342:%s IONameMatched is %s
+14850:IONameMatch
+154718:XAppleNubSynopsysOTGDevice
+157972:IONameMatch
+167343:<key>IONameMatch</key>
+167367:<key>IONameMatch</key>
+167494:<key>IONameMatch</key>
+167507:<key>IONameMatch</key>
+167522:<key>IONameMatch</key>
+167630:<key>IONameMatch</key>
+167740:<key>IONameMatch</key>
+167944:<key>IONameMatch</key>
+167963:<key>IONameMatch</key>
+167983:<key>IONameMatch</key>
+168001:<key>IONameMatch</key>
+168029:<key>IONameMatch</key>
+168052:<key>IONameMatch</key>
+168089:<key>IONameMatch</key>
+168106:<key>IONameMatch</key>
+168160:<key>IONameMatch</key>
+168178:<key>IONameMatch</key>
+168196:<key>IONameMatch</key>
+168214:<key>IONameMatch</key>
+168234:<key>IONameMatch</key>
+168254:<key>IONameMatch</key>
+168275:<key>IONameMatch</key>

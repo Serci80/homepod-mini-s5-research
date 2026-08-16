@@ -1,0 +1,21 @@
+Executable=/Applications/iMovie.app/Contents/Frameworks/Flexo.framework/Versions/A/PlugIns/MediaProviders/FxPlugProvider.fxp/Contents/MacOS/FxPlugProvider
+Identifier=com.apple.FxPlug.provider
+Format=bundle with Mach-O universal (x86_64 arm64)
+CodeDirectory v=20400 size=2781 flags=0x0(none) hashes=80+3 location=embedded
+Hash type=sha256 size=32
+CandidateCDHash sha1=b79f984871eeceab11a21260077dfb3668e2075e
+CandidateCDHashFull sha1=b79f984871eeceab11a21260077dfb3668e2075e
+CandidateCDHash sha256=6a462e7826edd418e12eaa8d9a1bc1f2267c860c
+CandidateCDHashFull sha256=6a462e7826edd418e12eaa8d9a1bc1f2267c860ce7082774d4179e6264ccdba8
+Hash choices=sha1,sha256
+CMSDigest=5a25f83204a97981d1ae003035031721cf7d6eedcb29af03d1434d4b630585ce
+CMSDigestType=2
+CDHash=6a462e7826edd418e12eaa8d9a1bc1f2267c860c
+Signature size=4797
+Authority=Apple Mac OS Application Signing
+Authority=Apple Worldwide Developer Relations Certification Authority
+Authority=Apple Root CA
+Info.plist entries=22
+TeamIdentifier=PTN9T2S29T
+Sealed Resources version=2 rules=13 files=1
+Internal requirements count=1 size=228

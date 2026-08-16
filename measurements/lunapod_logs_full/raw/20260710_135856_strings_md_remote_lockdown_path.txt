@@ -1,0 +1,45 @@
+AMDeviceStartSession
+AMDeviceStartSession err %d
+AMDeviceStartSession error: 0x%08x (%d)
+AMDeviceStartSession failed
+AMDeviceStartSession failed: 0x%08x
+AMDeviceStartSession failed: 0x%08x (%d)
+AMDeviceStartSession failed: 0x%08x (%s)
+AMDeviceStartSession() failed: 0x%x
+CheckinConnectionFailed
+CheckinOutOfMemory
+CheckinReceiveFailed
+CheckinResponseFailed
+CheckinSendFailed
+CheckinSetupFailed
+CheckinTimeout
+Checking BaseSystem overlay roots existence
+Checking LUN%d
+Checking LUN=%u
+Checking RecoveryOS BaseSystem overlay roots existence
+Checking battery voltage
+Checking filesystems
+Checking for BuildManifest.plist metadata file...
+Checking for Index.plist metadata file...
+Checking for MetadataIndex.plist metadata file...
+Checking for Restore/BuildManifest.plist metatadata file...
+Checking for capabilities %@ returned %x
+Checking for inappropriate bootable partitions
+Checking for uncollected factory logs on device....
+Checking for uncollected logs
+Checking server certificate %d of %d
+InvalidCheckin
+No build manifest. Checking for a different file.
+RSDCheckin
+StartSession
+amdErr = AMDeviceStartSession(tmpDevice) == 0 
+com.apple.mobile.lockdown.remote.trusted
+com.apple.mobile.lockdown.remote.untrusted
+kAMDCheckinConnectionFailedError
+kAMDCheckinOutOfMemoryError
+kAMDCheckinReceiveFailedError
+kAMDCheckinResponseFailedError
+kAMDCheckinSendFailedError
+kAMDCheckinSetupFailedError
+kAMDCheckinTimeoutError
+kAMDInvalidCheckinError

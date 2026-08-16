@@ -1,0 +1,21 @@
+Executable=/System/Library/Frameworks/PDFKit.framework/Versions/A/Plugins/PDFImporter.appex/Contents/MacOS/PDFImporter
+Identifier=com.apple.PDFKit.PDFImporter
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=757 flags=0x0(none) hashes=13+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=c15e9e38aa74d409c521ab15193732231974934e
+CandidateCDHashFull sha256=c15e9e38aa74d409c521ab15193732231974934e3543dd736dbfff3c4556748e
+Hash choices=sha256
+CMSDigest=c15e9e38aa74d409c521ab15193732231974934e3543dd736dbfff3c4556748e
+CMSDigestType=2
+CDHash=c15e9e38aa74d409c521ab15193732231974934e
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 7:01:26 AM
+Info.plist entries=24
+TeamIdentifier=not set
+Sealed Resources version=2 rules=3 files=0
+Internal requirements count=1 size=76

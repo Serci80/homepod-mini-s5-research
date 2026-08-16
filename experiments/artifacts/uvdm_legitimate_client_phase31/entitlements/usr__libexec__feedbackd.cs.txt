@@ -1,0 +1,21 @@
+Executable=/usr/libexec/feedbackd
+Identifier=com.apple.feedbackd
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=5068 flags=0x0(none) hashes=148+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=b7bf96022d06de44cf286ce56f0fb5a929183f33
+CandidateCDHashFull sha256=b7bf96022d06de44cf286ce56f0fb5a929183f33f976f498afb4b2d06f2e04d5
+Hash choices=sha256
+CMSDigest=b7bf96022d06de44cf286ce56f0fb5a929183f33f976f498afb4b2d06f2e04d5
+CMSDigestType=2
+CDHash=b7bf96022d06de44cf286ce56f0fb5a929183f33
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 8:19:56 AM
+Info.plist entries=14
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=68

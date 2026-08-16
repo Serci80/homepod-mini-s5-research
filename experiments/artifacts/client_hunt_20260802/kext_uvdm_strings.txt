@@ -1,0 +1,11 @@
+AppleUVDMUserClient
+site.AppleUVDMUserClient
+IOUserClientDefaultLocking
+IOUserClientDefaultLockingSetProperties
+IOUserClientDefaultLockingSingleThreadExternalMethod
+IOUserClientEntitlements
+com.apple.private.AppleUVDMUserClient.access
+%s::%s - User client does NOT have admin priviledge!
+%s::%s - Endpoint provider open() failed. Already opened for exclsuive access by another service
+readAccess
+writeAccess

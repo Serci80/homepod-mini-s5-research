@@ -1,0 +1,21 @@
+Executable=/System/Library/CoreServices/SecurityAgentPlugins/CryptoTokenKit.bundle/Contents/MacOS/CryptoTokenKit
+Identifier=com.apple.securityAgentPlugins.CryptoTokenKit
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=806 flags=0x0(none) hashes=18+3 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=d4dfb693a2bb6c7bce2dab64454d1e00dd59598f
+CandidateCDHashFull sha256=d4dfb693a2bb6c7bce2dab64454d1e00dd59598f49ac6faa4cd0e808843526df
+Hash choices=sha256
+CMSDigest=d4dfb693a2bb6c7bce2dab64454d1e00dd59598f49ac6faa4cd0e808843526df
+CMSDigestType=2
+CDHash=d4dfb693a2bb6c7bce2dab64454d1e00dd59598f
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:23:38 AM
+Info.plist entries=20
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=96

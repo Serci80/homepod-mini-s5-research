@@ -1,0 +1,7 @@
+   • Searching for strings: stopReceiverServer
+0x1bb334f73: "-[APRKStreamRenderingManager stopReceiverServer]"	image=AirPlayReceiverKit
+0x1bb33503c: "Called stopReceiverServer but receiver server was never started. Doing nothing."	image=AirPlayReceiverKit
+0x1bb33dea9: "stopReceiverServer"	image=AirPlayReceiverKit
+0x1fc69f8e6: "stopReceiverServer"	image=libobjc.A.dylib
+0x0: "-[APRKStreamRenderingManager stopReceiverServer]"	offset=0x15715632	mapping=sub_cache (.symbols)
+0x0: "-[APRKStreamRenderingManager stopReceiverServer].cold.1"	offset=0x1571a8f6	mapping=sub_cache (.symbols)

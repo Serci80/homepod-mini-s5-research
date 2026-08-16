@@ -1,0 +1,21 @@
+Executable=/System/Library/CoreServices/SetupAssistantPlugins/Spotlight.flplugin/Contents/MacOS/Spotlight
+Identifier=com.apple.flplugin.Spotlight
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=629 flags=0x0(none) hashes=13+3 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=184cc294601c0d54bb850b10e8fa1a38815fa485
+CandidateCDHashFull sha256=184cc294601c0d54bb850b10e8fa1a38815fa485143f1dc1fe3be0a0bb2860ad
+Hash choices=sha256
+CMSDigest=184cc294601c0d54bb850b10e8fa1a38815fa485143f1dc1fe3be0a0bb2860ad
+CMSDigestType=2
+CDHash=184cc294601c0d54bb850b10e8fa1a38815fa485
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=12 Nov 2025 at 6:58:17 AM
+Info.plist entries=26
+TeamIdentifier=not set
+Sealed Resources version=2 rules=8 files=0
+Internal requirements count=1 size=76

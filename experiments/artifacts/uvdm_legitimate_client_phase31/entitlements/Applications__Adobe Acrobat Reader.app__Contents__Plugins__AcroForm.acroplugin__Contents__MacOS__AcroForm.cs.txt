@@ -1,0 +1,21 @@
+Executable=/Applications/Adobe Acrobat Reader.app/Contents/Plugins/AcroForm.acroplugin/Contents/MacOS/AcroForm
+Identifier=com.adobe.AcrobatPlugin.AcroForm
+Format=bundle with Mach-O universal (x86_64 arm64)
+CodeDirectory v=20500 size=373548 flags=0x10000(runtime) hashes=11666+3 location=embedded
+Hash type=sha256 size=32
+CandidateCDHash sha256=07dc2dfae35ae164b86928f6cf0460b2bcfa89b7
+CandidateCDHashFull sha256=07dc2dfae35ae164b86928f6cf0460b2bcfa89b772bd4602955b51049db94088
+Hash choices=sha256
+CMSDigest=07dc2dfae35ae164b86928f6cf0460b2bcfa89b772bd4602955b51049db94088
+CMSDigestType=2
+CDHash=07dc2dfae35ae164b86928f6cf0460b2bcfa89b7
+Signature size=8990
+Authority=Developer ID Application: Adobe Inc. (JQ525L2MZD)
+Authority=Developer ID Certification Authority
+Authority=Apple Root CA
+Timestamp=22 Jul 2026 at 1:24:05 AM
+Info.plist entries=25
+TeamIdentifier=JQ525L2MZD
+Runtime Version=26.0.0
+Sealed Resources version=2 rules=13 files=126
+Internal requirements count=1 size=180

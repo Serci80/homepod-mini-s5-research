@@ -1,0 +1,16 @@
+logs/raw/20260710_133729_codesign_remoted.txt:Executable=/usr/libexec/remoted
+logs/raw/20260710_133729_codesign_remoted.txt:Identifier=com.apple.remoted
+logs/raw/20260710_133729_codesign_remoted.txt:Format=Mach-O universal (x86_64 arm64e)
+logs/raw/20260710_133729_codesign_remoted.txt:Authority=Software Signing
+logs/raw/20260710_133729_codesign_remoted.txt:Authority=Apple Code Signing Certification Authority
+logs/raw/20260710_133729_codesign_remoted.txt:Authority=Apple Root CA
+logs/raw/20260710_133729_codesign_remoted.txt:Info.plist entries=13
+logs/raw/20260710_133729_codesign_remoted.txt:TeamIdentifier=not set
+logs/raw/20260710_133729_codesign_remotectl.txt:Executable=/usr/libexec/remotectl
+logs/raw/20260710_133729_codesign_remotectl.txt:Identifier=com.apple.remotectl
+logs/raw/20260710_133729_codesign_remotectl.txt:Format=Mach-O universal (x86_64 arm64e)
+logs/raw/20260710_133729_codesign_remotectl.txt:Authority=Software Signing
+logs/raw/20260710_133729_codesign_remotectl.txt:Authority=Apple Code Signing Certification Authority
+logs/raw/20260710_133729_codesign_remotectl.txt:Authority=Apple Root CA
+logs/raw/20260710_133729_codesign_remotectl.txt:Info.plist=not bound
+logs/raw/20260710_133729_codesign_remotectl.txt:TeamIdentifier=not set

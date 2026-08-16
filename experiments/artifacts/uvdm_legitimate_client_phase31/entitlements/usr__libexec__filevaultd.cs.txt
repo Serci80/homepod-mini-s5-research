@@ -1,0 +1,21 @@
+Executable=/usr/libexec/filevaultd
+Identifier=com.apple.filevaultd
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=1005 flags=0x0(none) hashes=21+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=5db20c468f8eb61196f7fd863300a4aca855879b
+CandidateCDHashFull sha256=5db20c468f8eb61196f7fd863300a4aca855879b9085d7986b9fda594da85e5d
+Hash choices=sha256
+CMSDigest=5db20c468f8eb61196f7fd863300a4aca855879b9085d7986b9fda594da85e5d
+CMSDigestType=2
+CDHash=5db20c468f8eb61196f7fd863300a4aca855879b
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=12 Nov 2025 at 6:40:33 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=68

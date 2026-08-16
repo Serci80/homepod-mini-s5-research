@@ -1,0 +1,21 @@
+Executable=/System/Library/CoreServices/Screen Time.app/Contents/PlugIns/ScreenTimeWidgetExtension.appex/Contents/MacOS/ScreenTimeWidgetExtension
+Identifier=com.apple.ScreenTimeWidgetApplication.ScreenTimeWidgetExtension
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=3896 flags=0x0(none) hashes=110+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=b9d5a91874d7c1168df2656dce27a6cbefb902cb
+CandidateCDHashFull sha256=b9d5a91874d7c1168df2656dce27a6cbefb902cb06b4f65d227dc46b588e6ced
+Hash choices=sha256
+CMSDigest=b9d5a91874d7c1168df2656dce27a6cbefb902cb06b4f65d227dc46b588e6ced
+CMSDigestType=2
+CDHash=b9d5a91874d7c1168df2656dce27a6cbefb902cb
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 8:07:53 AM
+Info.plist entries=23
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=112

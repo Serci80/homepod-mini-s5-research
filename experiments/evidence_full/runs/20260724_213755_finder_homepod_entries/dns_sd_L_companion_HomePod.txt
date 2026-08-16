@@ -1,0 +1,7 @@
+Lookup HomePod._companion-link._tcp.local.
+DATE: ---Fri 24 Jul 2026---
+21:39:47.103  ...STARTING...
+21:39:47.105  HomePod._companion-link._tcp.local. can be reached at HomePod.local.:49153 (interface 21) Flags: 1
+ rpMac=0 rpHN=cd66bcd27bce rpFl=0x62792 rpMd=AudioAccessory5,1 rpVr=715.2 rpAD=9c39976ab61d rpBA=<MAC_REDACTED>
+21:39:47.105  HomePod._companion-link._tcp.local. can be reached at HomePod.local.:49153 (interface 21)
+ rpMac=0 rpHN=cd66bcd27bce rpFl=0x62792 rpMd=AudioAccessory5,1 rpVr=715.2 rpAD=9c39976ab61d rpBA=<MAC_REDACTED>

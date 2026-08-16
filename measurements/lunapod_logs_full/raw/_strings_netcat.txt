@@ -1,0 +1,75 @@
+ No connect() results
+%{public}s: Accepted service, started pid %d
+. Awaiting connection...
+/dev/null
+10connection_
+Connection disconnected
+Could not connect to UtunSocket: 
+Device %s not connected yet
+Failed to connect to RSD device at 
+Failed to recv bytes from tunnel: %@. Disconnecting...
+Failed to send message %@. Shutting down connection.
+Failed to send message header %@. Shutting down connection.
+In state %s, rejecting new connection
+Listener ended without a connection, shutting down.
+Listener timed out waiting for an incoming connection
+No error on connection, but Data was nil when reading header
+ProxyCommand /usr/local/bin/remotectl netcat -F %h com.apple.internal.ssh
+ProxyUseFdpass yes
+RSD failed to connect to DUT: %@
+Received 0 bytes from utun, closing connection...
+SSH tunnel connected to %s:%s on %s from %s -> %s.
+SSH tunnel privileged helper created %s from %s -> %s and is listening for a tunnel connection on ::1:%hu.
+SSH tunnel privileged helper waited longer than TCPPacketTunnelServer's timeout (%ld) for a connection.
+SSH tunnel privileged server disconnected. Exiting...
+Services that encrypt socket data are unsupported with -F
+TCP connection closed when reading header
+TCP connection closed when reading message
+TCP connection error %@ when reading header, shutting down...
+TCP connection error %@ when reading message, shutting down...
+Unable to connect to %s/%s
+Unable to find device with %@
+Unable to find service "%s"
+Unable to find service %s/%s
+UserKnownHostsFile /dev/null
+Utun in state %s at deinit, not disconnected.
+assertion failure: "local_services != ((void*)0) && xpc_get_type(local_services) == (&_xpc_type_dictionary)" -> %llu
+assertion failure: "services != ((void*)0) && xpc_get_type(services) == (&_xpc_type_array)" -> %llu
+connect
+connect() result: %d (%s)
+connectable
+connected
+disconnect
+disconnected
+local-services
+netcat
+not-connectable
+remotectl ssh-tunnel connected. 
+remotectl ssh-tunnel failed to connect.
+remotectl ssh-tunnel out waiting for connection
+service '%s'
+timeout
+usage: remotectl alias (type|name|uuid|trait) alias
+usage: remotectl bonjour ((enable|enable-loopback interface_name)|(disable))
+usage: remotectl browse [-d (type|name|uuid)] [-t timeout]
+usage: remotectl compute ((listen interface_name)|(browse interface_name)|(disconnect name|uuid|trait)|(tls [required|optional])
+usage: remotectl convert-bridge-version plist-in-path bin-out-path
+usage: remotectl dump-local-ports
+usage: remotectl dumpstate
+usage: remotectl echo [-v service_version] [-d (type|name|uuid|trait)]
+usage: remotectl echo-file (type|name|uuid|trait) path
+usage: remotectl eos-echo
+usage: remotectl get-property [-t type] (name|uuid|trait) [service] property
+usage: remotectl heartbeat (type|name|uuid|trait)
+usage: remotectl identity (show|create|delete)
+usage: remotectl list
+usage: remotectl loopback (attach [--tls]|connect|detach|suspend|resume)
+usage: remotectl netcat (type|name|uuid|trait) service
+usage: remotectl network ((enable interface_name)|disable|(connect address)|(disconnect name|uuid|trait))
+usage: remotectl relay [-b address] [-p port] [-s] (type|name|uuid|trait) service
+usage: remotectl reset (type|name|uuid|trait)
+usage: remotectl setup-ssh [-f]
+usage: remotectl show [-t type] (name|uuid|trait)
+usage: remotectl ssh-tunnel [ssh_host]
+usage: remotectl synctime (type|name|uuid|trait)
+usage: remotectl trampoline [-2 fd] service_name command args ... [ -- [-2 fd] service_name command args ... ]

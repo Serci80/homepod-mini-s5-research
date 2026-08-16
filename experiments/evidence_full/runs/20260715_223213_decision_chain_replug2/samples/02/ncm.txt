@@ -1,0 +1,26 @@
+=== ifconfig en12/en13 (historical NCM) ===
+ifconfig: interface en12 does not exist
+ifconfig: interface en13 does not exist
+=== ifconfig | rg AppleUSB/NCM-ish ===
+(no match)
+=== ioreg NCM interfaces ===
+88:  +-o NCM Control@1  <class IOUSBHostInterface, id 0x10000178f, registered, matched, active, busy 0 (83 ms), retain 10>
+101:  | |   "UsbExclusiveOwner" = "AppleUSBNCMControl"
+103:  | |   "kUSBString" = "NCM Control"
+113:  | +-o AppleUSBNCMControl  <class AppleUSBNCMControl, id 0x100001797, registered, matched, active, busy 0 (2 ms), retain 7>
+118:  |       "IOClass" = "AppleUSBNCMControl"
+128:  +-o NCM Data@2  <class IOUSBHostInterface, id 0x100001790, registered, matched, active, busy 0 (240 ms), retain 11>
+142:  | |   "UsbExclusiveOwner" = "AppleUSBNCMData"
+144:  | |   "kUSBString" = "NCM Data"
+154:  | +-o AppleUSBNCMData  <class AppleUSBNCMData, id 0x100001798, registered, matched, active, busy 0 (13 ms), retain 11>
+188:  |   |   "IOClass" = "AppleUSBNCMData"
+245:  +-o NCM Control@3  <class IOUSBHostInterface, id 0x100001791, registered, matched, active, busy 0 (29 ms), retain 9>
+258:  | |   "UsbExclusiveOwner" = "AppleUSBNCMControl"
+260:  | |   "kUSBString" = "NCM Control"
+270:  | +-o AppleUSBNCMControl  <class AppleUSBNCMControl, id 0x100001794, registered, matched, active, busy 0 (1 ms), retain 6>
+275:  |       "IOClass" = "AppleUSBNCMControl"
+285:  +-o NCM Data@4  <class IOUSBHostInterface, id 0x100001792, registered, matched, active, busy 0 (255 ms), retain 11>
+299:    |   "UsbExclusiveOwner" = "AppleUSBNCMData"
+301:    |   "kUSBString" = "NCM Data"
+311:    +-o AppleUSBNCMData  <class AppleUSBNCMData, id 0x100001793, registered, matched, active, busy 0 (28 ms), retain 11>
+347:      |   "IOClass" = "AppleUSBNCMData"

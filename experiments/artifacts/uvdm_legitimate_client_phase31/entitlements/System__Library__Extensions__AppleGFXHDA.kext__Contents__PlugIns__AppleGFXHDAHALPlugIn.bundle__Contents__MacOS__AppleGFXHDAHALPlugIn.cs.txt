@@ -1,0 +1,21 @@
+Executable=/System/Library/Extensions/AppleGFXHDA.kext/Contents/PlugIns/AppleGFXHDAHALPlugIn.bundle/Contents/MacOS/AppleGFXHDAHALPlugIn
+Identifier=com.apple.audio.AppleGFXHDAHALPlugIn
+Format=bundle with Mach-O thin (x86_64)
+CodeDirectory v=20400 size=477 flags=0x0(none) hashes=8+3 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=c23f855eaf03eee3dbe384ca177814c6348b5201
+CandidateCDHashFull sha256=c23f855eaf03eee3dbe384ca177814c6348b520195d59113d1eea1c29b7e62bf
+Hash choices=sha256
+CMSDigest=c23f855eaf03eee3dbe384ca177814c6348b520195d59113d1eea1c29b7e62bf
+CMSDigestType=2
+CDHash=c23f855eaf03eee3dbe384ca177814c6348b5201
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=19 Nov 2025 at 6:03:39 AM
+Info.plist entries=22
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=84

@@ -1,0 +1,20 @@
+Executable=/Applications/OneDrive.app/Contents/PlugIns/quick/libqtquickextrasflatplugin.dylib
+Identifier=libqtquickextrasflatplugin
+Format=Mach-O universal (x86_64 arm64)
+CodeDirectory v=20400 size=7006 flags=0x0(none) hashes=213+2 location=embedded
+Hash type=sha256 size=32
+CandidateCDHash sha256=005be6c0b47fc1e187da57df5e33d03ac73be2d4
+CandidateCDHashFull sha256=005be6c0b47fc1e187da57df5e33d03ac73be2d49edf9eb6669331b87ab366ca
+Hash choices=sha256
+CMSDigest=005be6c0b47fc1e187da57df5e33d03ac73be2d49edf9eb6669331b87ab366ca
+CMSDigestType=2
+CDHash=005be6c0b47fc1e187da57df5e33d03ac73be2d4
+Signature size=9013
+Authority=Developer ID Application: Microsoft Corporation (UBF8T346G9)
+Authority=Developer ID Certification Authority
+Authority=Apple Root CA
+Timestamp=14 Dec 2024 at 6:09:47 AM
+Info.plist=not bound
+TeamIdentifier=UBF8T346G9
+Sealed Resources=none
+Internal requirements count=1 size=188

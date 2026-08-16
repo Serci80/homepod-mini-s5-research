@@ -1,0 +1,21 @@
+Executable=/usr/libexec/syspolicyd
+Identifier=com.apple.syspolicyd
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=10317 flags=0x0(none) hashes=312+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=8cfcfd34ccb31f7dfee4a58d5fa7d130bca92c72
+CandidateCDHashFull sha256=8cfcfd34ccb31f7dfee4a58d5fa7d130bca92c7228f1aeb65e78b7f950473dbc
+Hash choices=sha256
+CMSDigest=8cfcfd34ccb31f7dfee4a58d5fa7d130bca92c7228f1aeb65e78b7f950473dbc
+CMSDigestType=2
+CDHash=8cfcfd34ccb31f7dfee4a58d5fa7d130bca92c72
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=19 Nov 2025 at 6:32:41 AM
+Info.plist entries=13
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=68

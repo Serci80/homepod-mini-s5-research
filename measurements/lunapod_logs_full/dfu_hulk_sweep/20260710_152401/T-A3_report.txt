@@ -1,0 +1,7 @@
+======== TEST_REPORT T-A3 ========
+title=T-A3
+status=SKIPPED
+skip_reason=Hardware not supported
+hardware_mode=single_usb_c
+hardware_label=Single USB-C (Power + Data)
+detail=Hardware not supported on Single USB-C (Power + Data)

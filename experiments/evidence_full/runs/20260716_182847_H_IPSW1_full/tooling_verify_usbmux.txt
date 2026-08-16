@@ -1,0 +1,123 @@
+utc=2026-07-16T18:15:29Z
+cwd=/Users/<USER>/Desktop/HomePod_Recovery_Research
+ROOT=/Users/<USER>/Desktop/HomePod_Recovery_Research
+python: /Users/<USER>/Desktop/HomePod_Recovery_Research/.venv_mobile/bin/python3 (Python 3.9.6)
+pymobiledevice3: /Users/<USER>/Desktop/HomePod_Recovery_Research/.venv_mobile/bin/pymobiledevice3
+9.36.0
+python=/Users/<USER>/Desktop/HomePod_Recovery_Research/.venv_mobile/bin/python3
+Python 3.9.6
+pymobiledevice3=/Users/<USER>/Desktop/HomePod_Recovery_Research/.venv_mobile/bin/pymobiledevice3
+9.36.0
+=== usbmux list ===
+/Users/<USER>/Desktop/HomePod_Recovery_Research/.venv_mobile/lib/python3.9/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+╭───────────────────── Traceback (most recent call last) ──────────────────────╮
+│ /Users/<USER>/Desktop/HomePod_Recovery_Research/.venv_mobile/lib/python3.9/si │
+│ te-packages/typer_injector/_inject.py:154 in wrapper                         │
+│                                                                              │
+│ /Users/<USER>/Desktop/HomePod_Recovery_Research/.venv_mobile/lib/python3.9/si │
+│ te-packages/typer_injector/_inject.py:125 in invoke_with_dependencies        │
+│                                                                              │
+│ /Users/<USER>/Desktop/HomePod_Recovery_Research/.venv_mobile/lib/python3.9/si │
+│ te-packages/pymobiledevice3/cli/cli_common.py:143 in wrapper                 │
+│                                                                              │
+│   140 │   def wrapper(*args: P.args, **kwargs: P.kwargs) -> R:               │
+│   141 │   │   task = cli_loop.create_task(func(*args, **kwargs))             │
+│   142 │   │   try:                                                           │
+│ ❱ 143 │   │   │   return cli_loop.run_until_complete(task)                   │
+│   144 │   │   except KeyboardInterrupt:                                      │
+│   145 │   │   │   # Ensure graceful coroutine finalization on Ctrl-C; otherw │
+│   146 │   │   │   # may report "coroutine ignored GeneratorExit" during GC s │
+│                                                                              │
+│ /Applications/Xcode.app/Contents/Developer/Library/Frameworks/Python3.framew │
+│ ork/Versions/3.9/lib/python3.9/asyncio/base_events.py:642 in                 │
+│ run_until_complete                                                           │
+│                                                                              │
+│    639 │   │   if not future.done():                                         │
+│    640 │   │   │   raise RuntimeError('Event loop stopped before Future comp │
+│    641 │   │                                                                 │
+│ ❱  642 │   │   return future.result()                                        │
+│    643 │                                                                     │
+│    644 │   def stop(self):                                                   │
+│    645 │   │   """Stop running the event loop.                               │
+│                                                                              │
+│ /Users/<USER>/Desktop/HomePod_Recovery_Research/.venv_mobile/lib/python3.9/si │
+│ te-packages/pymobiledevice3/cli/usbmux.py:114 in usbmux_list                 │
+│                                                                              │
+│   111 ) -> None:                                                             │
+│   112 │   """List devices known to usbmuxd (USB and Wi-Fi)."""               │
+│   113 │   connected_devices = []                                             │
+│ ❱ 114 │   for device in await usbmux.list_devices(usbmux_address=usbmux_addr │
+│   115 │   │   udid = device.serial                                           │
+│   116 │   │                                                                  │
+│   117 │   │   if usb and not device.is_usb:                                  │
+│                                                                              │
+│ /Users/<USER>/Desktop/HomePod_Recovery_Research/.venv_mobile/lib/python3.9/si │
+│ te-packages/pymobiledevice3/usbmux.py:446 in list_devices                    │
+│                                                                              │
+│   443                                                                        │
+│   444                                                                        │
+│   445 async def list_devices(usbmux_address: Optional[str] = None) -> list[M │
+│ ❱ 446 │   mux = await create_mux(usbmux_address=usbmux_address)              │
+│   447 │   try:                                                               │
+│   448 │   │   await mux.get_device_list(0.1)                                 │
+│   449 │   │   devices = mux.devices                                          │
+│                                                                              │
+│ /Users/<USER>/Desktop/HomePod_Recovery_Research/.venv_mobile/lib/python3.9/si │
+│ te-packages/pymobiledevice3/usbmux.py:442 in create_mux                      │
+│                                                                              │
+│   439                                                                        │
+│   440                                                                        │
+│   441 async def create_mux(usbmux_address: Optional[str] = None) -> MuxConne │
+│ ❱ 442 │   return await MuxConnection.create(usbmux_address=usbmux_address)   │
+│   443                                                                        │
+│   444                                                                        │
+│   445 async def list_devices(usbmux_address: Optional[str] = None) -> list[M │
+│                                                                              │
+│ /Users/<USER>/Desktop/HomePod_Recovery_Research/.venv_mobile/lib/python3.9/si │
+│ te-packages/pymobiledevice3/usbmux.py:188 in create                          │
+│                                                                              │
+│   185 │                                                                      │
+│   186 │   @staticmethod                                                      │
+│   187 │   async def create(usbmux_address: Optional[str] = None):            │
+│ ❱ 188 │   │   sock = await MuxConnection.create_usbmux_socket(usbmux_address │
+│   189 │   │   try:                                                           │
+│   190 │   │   │   probe_message = usbmuxd_request.build({                    │
+│   191 │   │   │   │   "header": {"version": usbmuxd_version.PLIST, "message" │
+│                                                                              │
+│ /Users/<USER>/Desktop/HomePod_Recovery_Research/.venv_mobile/lib/python3.9/si │
+│ te-packages/pymobiledevice3/usbmux.py:177 in create_usbmux_socket            │
+│                                                                              │
+│   174 │   │   sock = socket.socket(family, socket.SOCK_STREAM)               │
+│   175 │   │   sock.setblocking(False)                                        │
+│   176 │   │   try:                                                           │
+│ ❱ 177 │   │   │   await asyncio.get_running_loop().sock_connect(sock, addres │
+│   178 │   │   except (ConnectionRefusedError, FileNotFoundError) as e:       │
+│   179 │   │   │   sock.close()                                               │
+│   180 │   │   │   raise ConnectionFailedToUsbmuxdError() from e              │
+│                                                                              │
+│ /Applications/Xcode.app/Contents/Developer/Library/Frameworks/Python3.framew │
+│ ork/Versions/3.9/lib/python3.9/asyncio/selector_events.py:502 in             │
+│ sock_connect                                                                 │
+│                                                                              │
+│    499 │   │                                                                 │
+│    500 │   │   fut = self.create_future()                                    │
+│    501 │   │   self._sock_connect(fut, sock, address)                        │
+│ ❱  502 │   │   return await fut                                              │
+│    503 │                                                                     │
+│    504 │   def _sock_connect(self, fut, sock, address):                      │
+│    505 │   │   fd = sock.fileno()                                            │
+│                                                                              │
+│ /Applications/Xcode.app/Contents/Developer/Library/Frameworks/Python3.framew │
+│ ork/Versions/3.9/lib/python3.9/asyncio/selector_events.py:507 in             │
+│ _sock_connect                                                                │
+│                                                                              │
+│    504 │   def _sock_connect(self, fut, sock, address):                      │
+│    505 │   │   fd = sock.fileno()                                            │
+│    506 │   │   try:                                                          │
+│ ❱  507 │   │   │   sock.connect(address)                                     │
+│    508 │   │   except (BlockingIOError, InterruptedError):                   │
+│    509 │   │   │   # Issue #23618: When the C function connect() fails with  │
+│    510 │   │   │   # connection runs in background. We have to wait until th │
+╰──────────────────────────────────────────────────────────────────────────────╯
+PermissionError: [Errno 1] Operation not permitted

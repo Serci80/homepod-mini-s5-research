@@ -1,0 +1,21 @@
+Executable=/Applications/Adobe Acrobat Reader.app/Contents/Plugins/MSRMS.acroplugin/Contents/Frameworks/libmip_protection_sdk.dylib
+Identifier=libmip_protection_sdk
+Format=Mach-O universal (x86_64 arm64)
+CodeDirectory v=20500 size=28065 flags=0x10000(runtime) hashes=871+2 location=embedded
+Hash type=sha256 size=32
+CandidateCDHash sha256=ff4283bb6f799925d4f2af9ec03b5d4553c20adc
+CandidateCDHashFull sha256=ff4283bb6f799925d4f2af9ec03b5d4553c20adc67c34520ed440efa13cec433
+Hash choices=sha256
+CMSDigest=ff4283bb6f799925d4f2af9ec03b5d4553c20adc67c34520ed440efa13cec433
+CMSDigestType=2
+CDHash=ff4283bb6f799925d4f2af9ec03b5d4553c20adc
+Signature size=8989
+Authority=Developer ID Application: Adobe Inc. (JQ525L2MZD)
+Authority=Developer ID Certification Authority
+Authority=Apple Root CA
+Timestamp=22 Jul 2026 at 1:23:10 AM
+Info.plist=not bound
+TeamIdentifier=JQ525L2MZD
+Runtime Version=14.2.0
+Sealed Resources=none
+Internal requirements count=1 size=180

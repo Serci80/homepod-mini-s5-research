@@ -1,0 +1,62 @@
+=== DDI search ===
+/Library/Developer/DeveloperDiskImages
+/Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platform/DeviceSupport/16.4/DeveloperDiskImage.dmg.signature
+/Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platform/DeviceSupport/16.4/DeveloperDiskImage.dmg
+/Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platform/DeviceSupport/15.4/DeveloperDiskImage.dmg.signature
+/Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platform/DeviceSupport/15.4/DeveloperDiskImage.dmg
+/Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platform/DeviceSupport/15.2/DeveloperDiskImage.dmg.signature
+/Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platform/DeviceSupport/15.2/DeveloperDiskImage.dmg
+/Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platform/DeviceSupport/16.0/DeveloperDiskImage.dmg.signature
+/Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platform/DeviceSupport/16.0/DeveloperDiskImage.dmg
+/Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platform/DeviceSupport/16.1/DeveloperDiskImage.dmg.signature
+/Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platform/DeviceSupport/16.1/DeveloperDiskImage.dmg
+/Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platform/DeviceSupport/15.0/DeveloperDiskImage.dmg.signature
+/Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platform/DeviceSupport/15.0/DeveloperDiskImage.dmg
+/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/DeviceSupport/16.4/DeveloperDiskImage.dmg.signature
+/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/DeviceSupport/16.4/DeveloperDiskImage.dmg
+/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/DeviceSupport/15.4/DeveloperDiskImage.dmg.signature
+/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/DeviceSupport/15.4/DeveloperDiskImage.dmg
+/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/DeviceSupport/15.2/DeveloperDiskImage.dmg.signature
+/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/DeviceSupport/15.2/DeveloperDiskImage.dmg
+/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/DeviceSupport/15.5/DeveloperDiskImage.dmg.signature
+/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/DeviceSupport/15.5/DeveloperDiskImage.dmg
+/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/DeviceSupport/16.0/DeveloperDiskImage.dmg.signature
+/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/DeviceSupport/16.0/DeveloperDiskImage.dmg
+/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/DeviceSupport/16.1/DeveloperDiskImage.dmg.signature
+/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/DeviceSupport/16.1/DeveloperDiskImage.dmg
+/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/DeviceSupport/15.0/DeveloperDiskImage.dmg.signature
+/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/DeviceSupport/15.0/DeveloperDiskImage.dmg
+/Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/DeviceSupport/7.2/DeveloperDiskImage.dmg.signature
+/Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/DeviceSupport/7.2/DeveloperDiskImage.dmg
+/Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/DeviceSupport/9.4/DeveloperDiskImage.dmg.signature
+/Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/DeviceSupport/9.4/DeveloperDiskImage.dmg
+/Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/DeviceSupport/7.3/DeveloperDiskImage.dmg.signature
+/Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/DeviceSupport/7.3/DeveloperDiskImage.dmg
+/Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/DeviceSupport/7.4/DeveloperDiskImage.dmg.signature
+/Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/DeviceSupport/7.4/DeveloperDiskImage.dmg
+/Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/DeviceSupport/8.0/DeveloperDiskImage.dmg.signature
+/Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/DeviceSupport/8.0/DeveloperDiskImage.dmg
+/Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/DeviceSupport/9.0/DeveloperDiskImage.dmg.signature
+/Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/DeviceSupport/9.0/DeveloperDiskImage.dmg
+/Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/DeviceSupport/7.1/DeveloperDiskImage.dmg.signature
+/Library/Developer/CoreSimulator/Volumes/iOS_23B86/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.1.simruntime/Contents/Resources/RuntimeRoot/System/Library/LifecyclePolicy/DomainAttributes/com.apple.audioAccessoryAssetManagement.plist
+/Library/Developer/CoreSimulator/Volumes/iOS_23B86/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.1.simruntime/Contents/Resources/RuntimeRoot/System/Library/ProductDocuments/Notices/AudioAccessoryWarranty.bundle
+/Library/Developer/CoreSimulator/Volumes/iOS_23B86/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.1.simruntime/Contents/Resources/RuntimeRoot/System/Library/ProductDocuments/Notices/AudioAccessoryAcknowledgements.bundle
+/Library/Developer/CoreSimulator/Volumes/iOS_23B86/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.1.simruntime/Contents/Resources/RuntimeRoot/System/Library/ProductDocuments/SoftwareLicenseAgreements/AudioAccessory.bundle
+/Library/Developer/CoreSimulator/Volumes/iOS_23B86/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.1.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/Preferences.framework/warranty_audioaccessory.plist
+/Library/Developer/CoreSimulator/Volumes/iOS_23B86/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.1.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/HomeKitDaemonLegacy.framework/AudioAccessory-b238.plist
+/Library/Developer/CoreSimulator/Volumes/iOS_23B86/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.1.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/AudioAccessoryServices.framework
+/Library/Developer/CoreSimulator/Volumes/iOS_23B86/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.1.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/AudioAccessoryAssetManagement.framework
+/Library/Developer/CoreSimulator/Volumes/iOS_23B86/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.1.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/AudioAccessoryAssetManagement.framework/XPCServices/AudioAccessoryAssetManagementXPCService.xpc
+/Library/Developer/CoreSimulator/Volumes/iOS_23B86/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.1.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/HomeKitDaemon.framework/AudioAccessory-b238.plist
+/Library/Developer/CoreSimulator/Volumes/iOS_23B86/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.1.simruntime/Contents/Resources/RuntimeRoot/System/Library/UserNotifications/Bundles/com.apple.AudioAccessoryUserNotifications.bundle
+/Library/Developer/CommandLineTools/SDKs/MacOSX15.2.sdk/System/Library/PrivateFrameworks/AudioAccessoryServices.framework
+/Library/Developer/CommandLineTools/SDKs/MacOSX15.2.sdk/System/Library/PrivateFrameworks/AudioAccessoryServices.framework/Versions/A/AudioAccessoryServices.tbd
+/Library/Developer/CommandLineTools/SDKs/MacOSX15.2.sdk/System/Library/PrivateFrameworks/AudioAccessoryServices.framework/AudioAccessoryServices.tbd
+/Library/Developer/CommandLineTools/SDKs/MacOSX15.4.sdk/System/Library/PrivateFrameworks/AudioAccessoryServices.framework
+/Library/Developer/CommandLineTools/SDKs/MacOSX15.4.sdk/System/Library/PrivateFrameworks/AudioAccessoryServices.framework/Versions/A/AudioAccessoryServices.tbd
+/Library/Developer/CommandLineTools/SDKs/MacOSX15.4.sdk/System/Library/PrivateFrameworks/AudioAccessoryServices.framework/AudioAccessoryServices.tbd
+/Library/Developer/CommandLineTools/SDKs/MacOSX26.2.sdk/System/Library/PrivateFrameworks/AudioAccessoryServices.framework
+/Library/Developer/CommandLineTools/SDKs/MacOSX26.2.sdk/System/Library/PrivateFrameworks/AudioAccessoryServices.framework/Versions/A/AudioAccessoryServices.tbd
+/Library/Developer/CommandLineTools/SDKs/MacOSX26.2.sdk/System/Library/PrivateFrameworks/AudioAccessoryServices.framework/AudioAccessoryServices.tbd
+/Library/Developer/DeveloperDiskImages

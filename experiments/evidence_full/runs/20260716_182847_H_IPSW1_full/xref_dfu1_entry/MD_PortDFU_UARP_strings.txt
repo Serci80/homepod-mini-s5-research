@@ -1,0 +1,190 @@
+1321:20AMPortDFUDeviceProxy
+1322:15AMDeviceProxyCFIP21__AMPortDFUModeDeviceE
+1432:AudioAccessory1,2
+1434:AudioAccessory1,1
+1468:AudioAccessory5,1
+1671:AudioAccessory6,1
+1733:AudioAccessory99,1
+1735:AudioAccessory99,2
+8032:AMRestoreDeviceIsBootstrapOnly
+8033:ApBootstrapOnly
+8376:Due to leaking abstraction, AMGenericDeviceIsBootstrapOnly does not work for AMRestoreModeDeviceGetTypeID.
+8488:AMPortDFUModeDeviceGetChipID
+8490:AMPortDFUModeDeviceGetImage4Aware
+8492:AMPortDFUModeDeviceGetBoardID
+8494:AMPortDFUModeDeviceCopyAPNonce
+8500:AMPortDFUModeDeviceCopyAuthInstallPreflightOptions
+8512:%s: PortDFURestoreInfoOfferFirmware returned a NULL request. Please check your UARP binary
+8534:AMPortDFUModeDevice
+8535:_AMPortDFUModeDeviceFinalize
+8537:<AMPortDFUModeDevice %p>
+9407:AppleTconUARP
+9812:PortDFU mode device
+11512:Updating AppleTconUARP
+12701:Found no immediate match by locationID. Looking for PortDFU device in the children of the hub.
+12768:AudioAccessory
+13666:UARP Restore: %s: Query %d info properties and %d Apple properties
+13667:CoreUARPRestoreQueryOutstandingInfoProperties
+13668:UARP Restore: %s: uarpPlatformEndpointRequestInfoProperty( Info - %d )
+13669:UARP Restore: %s: uarpPlatformEndpointRequestInfoProperty( Apple - %d )
+13670:UARP Restore: Failed to offer superbinary
+13671:UARP Restore: UARP RX: Asset Processing Notification; Asset ID %u
+13672:UARP Restore: UARP RX: Asset Processing Notification ACK; Asset ID %u
+13673:UARP Restore: UARP RX: Asset Available Notification; Asset ID %u
+13674:UARP Restore: UARP RX: Buffer = %p, Payload Length = %u, Type = 0x%04x, Total Length = %u, ID = %u
+13675:UARP Restore: Failed to process rx uarp message
+13677:CoreUARPRestoreAssetTransferProgress
+13678:UARP Restore: %s: pAsset is NULL
+13679:UARP Restore: %s: pAsset->_pAsset is NULL
+13680:UARP Restore: %s: fLayer3FirmwareStageProgress is NULL
+13681:UARP Restore: %s: fLayer3AssetSolicitationProgress is NULL
+13682:CoreUARPRestoreAssetTransferStatus
+13683:UARP Restore: %s: fLayer3FirmwareStageStatus is NULL
+13684:UARP Restore: %s: fLayer3AssetSolicitationStatus is NULL
+13685:UARP Restore: %s: Firmware Asset fully transfered
+13686:UARP Restore: %s: Asset fully transfered; %c%c%c%c
+13687:CoreUARPRestoreAssetApplyStatus
+13688:UARP Restore: %s: fLayer3ApplyStatus is NULL
+13689:CoreUARPRestoreAssetRescindStatus
+13690:UARP Restore: %s: fLayer3RescindStatus is NULL
+13691:CoreUARPRestoreAssetPersonalizedFirmware
+13692:UARP Restore: %s: fLayer3PersonalizedFirmware is NULL
+13693:UARP Restore: Failed to tx uarp message
+13694:UARP.LAYER3.TRANSFER.PAUSE - Not Implemented
+13695:UARP.LAYER3.TRANSFER.PAUSE.ACK - Not Implemented
+13696:UARP.LAYER3.TRANSFER.RESUME - Not Implemented
+13697:UARP.LAYER3.TRANSFER.RESUME.ACK - Not Implemented
+13698:UARP.LAYER3.OFFER.SUPERBINARY - Not Implemented
+13699:UARP Restore: %s: Rx pRestoreAsset was NULL
+13700:fRestoreUARPDynamicAssetOffered
+13701:UARP Restore: Failed to accept superbinary; 0x%08x
+13702:UARP Restore: %s: Accepted dynamic asset
+13703:UARP.LAYER3.APPLY.ASSETS - Not Implemented
+13704:UARP Restore: Apply Staged Assets; status <0x%04x>, flags <0x%04x>
+13705:UARP.RESTORE.LAYER3.INFO.RESPONSE <Last Error> - Not Implemented
+13706:UARP.RESTORE.LAYER3.INFO.RESPONSE <Statistics> - Not Implemented
+13707:UARP.LAYER3.WATCHDOG.CANCEL
+13708:UARP.RESTORE.LAYER3.WATCHDOG.EXPIRE
+13709:UARP Restore: %s: Protocol Version Selected %d, was previously %d
+13710:fRestoreUARPProtocolVersion
+13711:UARP Restore: Read error %d, Read %zu bytes
+13712:UARP Restore: EOF %d, Read %zu bytes
+13713:CoreUARP Restore IM4M: Post-Layer3: TSS Response is NULL
+13714:CoreUARP Restore IM4M: Building Personalization Response
+13715:CoreUARP Restore IM4M: CoreUARPRestoreBuildPersonalizationResponse: %d 
+13716:CoreUARP Restore IM4M: uarpPlatformEndpointOfferAsset: %d 
+13723:CoreUARP Restore IM4M: First Pass on TLV <0x%08x>
+13730:IM4M-CoreUARPRestore-%d-%02d-%02d-%02d-%02d-%02d.uarp
+13732:UARP Restore (Asset Solicitation): %s: uarpPlatformEndpointAssetQueryNumberOfPayloads failed with status: %u
+13734:UARP Restore (Asset Solicitation): %s: No Asset Metadata
+13735:UARP Restore (Asset Solicitation): %s: uarpPlatformEndpointAssetRequestMetaData failed with status: %u
+13736:UARP Restore (Asset Solicitation): %s: fAssetMetaDataTLV not implemented
+13738:UARP Restore (Asset Solicitation): %s: uarpPlatformEndpointAssetSetPayloadIndex failed with status: %u
+13740:UARP Restore (Asset Solicitation): %s: No Payload Metadata
+13742:UARP Restore (Asset Solicitation): %s: uarpPlatformEndpointPayloadRequestMetaData failed with status: %u
+13743:UARP Restore (Asset Solicitation): %s: fPayloadMetaDataTLV not implemented
+13746:UARP Restore (Asset Solicitation): %s: uarpAssetQueryPayloadInfo failed with status: %u
+13748:UARP Restore (Asset Solicitation): %s: uarpPlatformEndpointPayloadRequestData failed with status: %u
+13749:UARP Restore (Asset Solicitation): %s: pPayload->_fp is NULL
+13751:UARP Restore (Asset Solicitation): %s: fseek failed
+13752:UARP Restore (Asset Solicitation): %s: %u bytes written
+13753:UARP Restore (Asset Solicitation): %s: Asset fully staged
+13755:UARP Restore (Asset Solicitation): %s: pAsset->_fp is NULL
+13757:UARP Restore (Asset Solicitation): %s: remove failed
+13758:UARP Restore (Asset Solicitation): %s: pEndpoint is NULL
+13760:UARP Restore (Asset Solicitation): %s: pAsset is NULL
+13763:UARP Restore (Asset Solicitation): %s: fAssetProcessingNotification2 not implemented
+13766:UARP Restore: Offered Firmware with outstanding offer
+13774:UARP Restore: Failed to tx uarp message to uarp silicon updater;status <0x%08x>, %s
+13775:UARP Restore Layer 3: Stage Status; status <0x%04x>, reason <0x%04x>
+13777:UARP Restore Layer 3: Apply Staged Assets; status <0x%04x>, flags <0x%04x>
+13779:UARP Restore Layer 3: Solicit Status; status <0x%04x>, reason <0x%04x>
+13785:UARP Restore: Tatsu Server set to %s
+13786:UARP Restore: Could not open manifest file %s
+13787:UARP Restore: Mismatch in writing to manifest file %s.Expected to write %d bytes, actually wrote %d bytes
+13790:UARP Restore: Could not open personalized firmware file %s
+13791:UARP Restore: Mismatch in writing to personalized firmware file %s.Expected to write %d bytes, actually wrote %d bytes
+13794:UARP Restore: Failed to offer superbinary, status 0x%08x
+13797:UARP Restore: %s: Protocol Version Not Selected; defer info queries
+13802:UARP Restore Initialize Common.
+13805:No available UARP Context
+13813:Ace3UARPExternalDFUStagingComplete.
+13814:Ace3UARPExternalDFUApplyComplete.
+13815:Ace3UARPExternalDFUFirmwareTssRequest.
+13818:Ace3UARPExternalDFUPersonalizedFirmware.
+13819:Ace3UARPExternalDFUApplePropertyUpdate.
+13820:Ace3UARPExternalDFUUARPPropertyUpdate.
+13821:Ace3UARPExternalDFUPropertiesComplete.
+13825:UARPSoCUpdaterExecCommand
+17440:_AMAuthInstallUpdaterSetInfoWithUARPCallbacks
+18238:UARP: TSS Request to default server
+18239:UARP: TSS Request to server %{public}@ with options %{public}@
+18240:UARP: TSS Request passed customer path / auth listed
+18241:UARP: TSS Request failed customer path / auth listed
+18242:UARP: TSS Request to server %{public}@ with SSO and options %{public}@
+18243:UARP: TSS Request failed sso modes
+18246:UARP: TSS request to signing server %{public}@
+18247:UARP: Failed to create authinstall reference
+18248:UARP: Failed to set signing server
+18249:UARP: TSS Request %{public}@%{public}@ is 
+18251:UARP: %{public}@
+18252:UARP: TSS Response %{public}@%{public}@ is 
+18253:UARP: Failed personalization response, error = %u
+18254:UARP: Personalization Message >> %{public}s
+19104:UARPMetaDataTLVDataBackDeploy
+19105:UARPMetaDataTLV32BackDeploy
+19106:UARPMetaDataTLV8BackDeploy
+19109:UARPAssetTagBackDeploy
+19113:UARPMetaDataTLV16BackDeploy
+19117:UARPSuperBinaryPayloadBackDeploy
+19119:UARPSuperBinaryBackDeploy
+19120:UARPMetaDataTLVBackDeploy
+19121:UARPTLVPersonalizationChipEpochBackDeploy
+19122:UARPTLVHostPersonalizationRequiredBackDeploy
+19123:UARPTLVPersonalizationChipIDBackDeploy
+19124:UARPTLVPersonalizationProvisioningBackDeploy
+19125:UARPTLVPersonalizationLogicalUnitNumberBackDeploy
+19126:UARPTLVPersonalizationLifeBackDeploy
+19127:UARPTLVPersonalizationPrefixNeedsLogicalUnitNumberBackDeploy
+19128:UARPTLVPersonalizationEnableMixMatchBackDeploy
+19129:UARPTLVPersonalizationFTABSubfileESECBackDeploy
+19130:UARPTLVPersonalizationSecurityDomainBackDeploy
+19131:UARPTLVPersonalizationChipRevisionBackDeploy
+19132:UARPTLVPersonalizationSuperBinaryPayloadIndexBackDeploy
+19133:UARPTLVPersonalizationTicketNeedsLogicalUnitNumberBackDeploy
+19134:UARPTLVPersonalizationRequiredBackDeploy
+19135:UARPTLVPersonalizationFTABSubfileEPROBackDeploy
+19136:UARPTLVPersonalizationFTABSubfileLongnameBackDeploy
+19137:UARPTLVPersonalizationProductionModeBackDeploy
+19138:UARPTLVRequiredPersonalizationOptionBackDeploy
+19139:UARPTLVPersonalizationFTABSubfileDigestFilenameBackDeploy
+19140:UARPTLVPersonalizationPayloadTagBackDeploy
+19141:UARPTLVPersonalizationManifestEpochBackDeploy
+19142:UARPTLVPersonalizationManifestPrefixBackDeploy
+19143:UARPTLVPersonalizationBoardIDBackDeploy
+19144:UARPTLVPersonalizationSoCLiveNonceBackDeploy
+19145:UARPTLVPersonalizedManifestBackDeploy
+19146:UARPTLVPersonalizationSecurityModeBackDeploy
+19147:UARPTLVPersonalizationFTABSubfileHashAlgorithmBackDeploy
+19148:UARPTLVPersonalizationSuffixNeedsLogicalUnitNumberBackDeploy
+19149:UARPTLVPersonalizationNonceBackDeploy
+19150:UARPTLVPersonalizationECIDBackDeploy
+19151:UARPTLVPersonalizationFTABPayloadBackDeploy
+19152:UARPTLVPersonalizationNonceHashBackDeploy
+19153:UARPTLVPersonalizationFTABSubfileDigestBackDeploy
+19154:UARPTLVPersonalizationECIDDataBackDeploy
+19155:UARPTLVPersonalizationFTABSubfileTrustedBackDeploy
+19156:UARPTLVPersonalizationSuperBinaryAssetIDBackDeploy
+19157:UARPTLVPersonalizationManifestSuffixBackDeploy
+19158:UARPTLVPersonalizationFTABSubfileTagBackDeploy
+19159:UARPMetaDataTLV64BackDeploy
+19160:UARPMetaDataTLVStringBackDeploy
+19161:UARPAssetVersionBackDeploy
+19369:T@"UARPAssetTagBackDeploy",R,V_tag
+19370:T@"UARPAssetVersionBackDeploy",R,V_version
+20701:@"UARPAssetTagBackDeploy"
+20702:@"UARPAssetVersionBackDeploy"
+20703:B24@0:8^{UARPSuperBinaryHeader=III{UARPVersion=IIII}IIII}16
+20704:B24@0:8^{UARPPayloadHeader2=I{UARP4ccTag=CCCC}{UARPVersion=IIII}IIII}16
+20708:@"<UARPSuperBinaryDelegate>"
+20709:^{uarpPlatformAsset={UARPSuperBinaryHeader=III{UARPVersion=IIII}IIII}SS{UARP4ccTag=CCCC}{UARPVersion=IIII}ICC{uarpPlatformAssetCallbacks=^?^?^?^?^?^?^?^?^?^?^?^?^?^?^?^?^?^?^?^?^?^?^?^?^?^?^?^?}i{uarpDataRequestObj=III*I*IC{UARPCompressedHeader=SISS}I^?^?IIIIIiI*I*}iiiC{uarpPayloadObj={UARPPayloadHeader2=I{UARP4ccTag=CCCC}{UARPVersion=IIII}IIII}CIICi*Ii*I*I*IiI^vIC^vI}^{uarpProcessedPayloadObj}*IC*IC*III^{uarpPlatformRemoteEndpoint}^v^{uarpPlatformAsset}^{uarpProcessedTLV}}

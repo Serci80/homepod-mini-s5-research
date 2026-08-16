@@ -1,0 +1,21 @@
+Executable=/usr/libexec/findmylocateagent
+Identifier=com.apple.findmy.findmylocateagent
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=43515 flags=0x0(none) hashes=1349+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=ff34186aac9a4bf446775e01f03f7c8ddb661369
+CandidateCDHashFull sha256=ff34186aac9a4bf446775e01f03f7c8ddb661369fc4b3f6f0b792eee18c1c0e3
+Hash choices=sha256
+CMSDigest=ff34186aac9a4bf446775e01f03f7c8ddb661369fc4b3f6f0b792eee18c1c0e3
+CMSDigestType=2
+CDHash=ff34186aac9a4bf446775e01f03f7c8ddb661369
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:29:27 AM
+Info.plist entries=19
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=84

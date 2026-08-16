@@ -1,0 +1,2 @@
+netstat: sysctl: net.route.0.0.dump estimate: Operation not permitted
+Routing tables

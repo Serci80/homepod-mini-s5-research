@@ -1,0 +1,21 @@
+Executable=/usr/libexec/wifivelocityd
+Identifier=com.apple.wifivelocityd
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=9360 flags=0x0(none) hashes=282+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=385f32d6e92e780cfefd82b160bde2cd2985524a
+CandidateCDHashFull sha256=385f32d6e92e780cfefd82b160bde2cd2985524a635f6e7db7c8252217b3922d
+Hash choices=sha256
+CMSDigest=385f32d6e92e780cfefd82b160bde2cd2985524a635f6e7db7c8252217b3922d
+CMSDigestType=2
+CDHash=385f32d6e92e780cfefd82b160bde2cd2985524a
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=15 Nov 2025 at 3:32:57 AM
+Info.plist entries=21
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=72

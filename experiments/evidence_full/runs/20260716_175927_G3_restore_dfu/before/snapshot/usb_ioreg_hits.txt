@@ -1,0 +1,8 @@
+34:  | |   "controller-statistics" = {"kControllerStatIOCount"=12650,"kControllerStatPowerStateTime"={"kPowerStateInitialize"="0ms (0%)","kPowerStateOff"="8655ms (0%)","kPowerStateSleep"="0ms (0%)","kPowerStateOn"="1281578ms (94%)","kPowerStateSuspended"="65575ms (4%)"},"kControllerStatSpuriousInterruptCount"=0}
+39:  | +-o HomePod@01100000  <class IOUSBHostDevice, id 0x100001089, registered, matched, active, busy 0 (266 ms), retain 53>
+53:  |       "kUSBProductString" = "HomePod"
+55:  |       "USB Product Name" = "HomePod"
+58:  |       "Device Speed" = 2
+60:  |       "idProduct" = 4784
+61:  |       "bcdDevice" = 1281
+68:  |       "UsbPowerSinkAllocation" = 500

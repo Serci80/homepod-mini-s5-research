@@ -1,0 +1,54 @@
+   • Loading symbol cache file...
+0x1aa41fe20:  ff 43 02 91   add	sp, sp, #0x90
+0x1aa41fe24:  ff 0f 5f d6   retab
+0x1aa41fe28:  e1 25 25 f0   adrp	x1, 0x1f48de000
+0x1aa41fe2c:  21 00 0e 91   add	x1, x1, #0x380 ; _ptr.__NSCFConstantString
+0x1aa41fe30:  e0 03 16 aa   mov	x0, x22
+0x1aa41fe34:  57 6a 19 95   bl	_CFEqual_stub
+0x1aa41fe38:  20 03 00 34   cbz	w0, loc_1aa41fe9c ; ⤵ 0x64
+0x1aa41fe3c:  68 f6 41 39   ldrb	w8, [x19, #0x7d]
+0x1aa41fe40:  e8 f4 ff 34   cbz	w8, loc_1aa41fcdc ; ⤴ -0x164
+0x1aa41fe44:  7f f6 01 39   strb	wzr, [x19, #0x7d]
+0x1aa41fe48:  e0 03 13 aa   mov	x0, x19
+0x1aa41fe4c:  e6 0d 04 94   bl	__StopServers
+0x1aa41fe50:  60 26 40 f9   ldr	x0, [x19, #0x48]
+0x1aa41fe54:  a1 25 25 f0   adrp	x1, 0x1f48d6000
+0x1aa41fe58:  21 a0 29 91   add	x1, x1, #0xa68 ; ___block_literal_global.2672
+0x1aa41fe5c:  50 92 05 94   bl	j__dispatch_sync
+0x1aa41fe60:  9f ff ff 17   b	loc_1aa41fcdc ; ⤴ -0x184
+0x1aa41fe64:  40 45 23 90   adrp	x0, 0x1f0cc7000
+0x1aa41fe68:  00 c0 0b 91   add	x0, x0, #0x2f0 ; "\xff\xff\xff\xff2"
+0x1aa41fe6c:  41 06 80 52   mov	w1, #0x32
+0x1aa41fe70:  01 40 a0 72   movk	w1, #0x200, lsl #0x10
+0x1aa41fe74:  4f 70 19 95   bl	j___LogCategory_Initialize
+0x1aa41fe78:  c0 f7 ff 35   cbnz	w0, loc_1aa41fd70 ; ⤴ -0x108
+0x1aa41fe7c:  8d 67 19 95   bl	j__APSSettingsSynchronize
+0x1aa41fe80:  e1 25 25 90   adrp	x1, 0x1f48db000
+0x1aa41fe84:  21 80 3d 91   add	x1, x1, #0xf60
+0x1aa41fe88:  e0 03 13 aa   mov	x0, x19
+0x1aa41fe8c:  02 00 80 d2   mov	x2, #0
+0x1aa41fe90:  03 00 80 d2   mov	x3, #0
+0x1aa41fe94:  aa e3 03 94   bl	0x1aa518d3c
+0x1aa41fe98:  91 ff ff 17   b	loc_1aa41fcdc ; ⤴ -0x1bc
+0x1aa41fe9c:  ; loc_1aa41fe9c
+0x1aa41fe9c:  e1 25 25 f0   adrp	x1, 0x1f48de000
+0x1aa41fea0:  21 80 0e 91   add	x1, x1, #0x3a0
+0x1aa41fea4:  e0 03 16 aa   mov	x0, x22
+0x1aa41fea8:  3a 6a 19 95   bl	j__CFEqual
+0x1aa41feac:  c0 01 00 34   cbz	w0, loc_1aa41fee4 ; ⤵ 0x38
+0x1aa41feb0:  68 16 40 f9   ldr	x8, [x19, #0x28]
+0x1aa41feb4:  48 f1 ff b4   cbz	x8, loc_1aa41fcdc ; ⤴ -0x1d8
+0x1aa41feb8:  e0 03 13 aa   mov	x0, x19
+0x1aa41febc:  e1 03 14 aa   mov	x1, x20
+0x1aa41fec0:  e2 03 18 aa   mov	x2, x24
+0x1aa41fec4:  b0 13 04 94   bl	0x1aa524d84
+0x1aa41fec8:  f4 03 00 aa   mov	x20, x0
+0x1aa41fecc:  00 fa ff 34   cbz	w0, loc_1aa41fe0c ; ⤴ -0xc0
+0x1aa41fed0:  81 0d 00 d0   adrp	x1, 0x1aa5d1000
+0x1aa41fed4:  21 e8 19 91   add	x1, x1, #0x67a ; "AirPlayReceiverServerControl"
+0x1aa41fed8:  e0 03 14 aa   mov	x0, x20
+0x1aa41fedc:  42 76 80 52   mov	w2, #0x3b2
+0x1aa41fee0:  63 00 00 14   b	loc_1aa42006c ; ⤵ 0x18c
+0x1aa41fee4:  ; loc_1aa41fee4
+0x1aa41fee4:  e1 25 25 f0   adrp	x1, 0x1f48de000
+

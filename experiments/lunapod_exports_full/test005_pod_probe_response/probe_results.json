@@ -1,0 +1,217 @@
+{
+  "host": "<PRIVATE_IP>",
+  "started": "2026-07-12T14:38:34.065852+00:00",
+  "results": [
+    {
+      "kind": "tcp_banner",
+      "port": 5000,
+      "payload_sent": null,
+      "payload_len": 0,
+      "connect_ms": 40.0,
+      "connect": "ok",
+      "recv_bytes": 0,
+      "recv_hex_head": "",
+      "recv_text_head": "",
+      "elapsed_ms": 3042.2
+    },
+    {
+      "kind": "tcp_banner",
+      "port": 7000,
+      "payload_sent": null,
+      "payload_len": 0,
+      "connect_ms": 94.1,
+      "connect": "ok",
+      "recv_bytes": 0,
+      "recv_hex_head": "",
+      "recv_text_head": "",
+      "elapsed_ms": 3096.0
+    },
+    {
+      "kind": "tcp_banner",
+      "port": 7100,
+      "payload_sent": null,
+      "payload_len": 0,
+      "connect_ms": 9.2,
+      "connect": "ok",
+      "recv_bytes": 0,
+      "recv_hex_head": "",
+      "recv_text_head": "",
+      "elapsed_ms": 3011.3
+    },
+    {
+      "kind": "tcp_banner",
+      "port": 853,
+      "payload_sent": null,
+      "payload_len": 0,
+      "connect_ms": 16.4,
+      "connect": "ok",
+      "recv_bytes": 0,
+      "recv_hex_head": "",
+      "recv_text_head": "",
+      "elapsed_ms": 3018.3
+    },
+    {
+      "kind": "tcp_banner",
+      "port": 49152,
+      "payload_sent": null,
+      "payload_len": 0,
+      "connect_ms": 8.6,
+      "connect": "ok",
+      "recv_bytes": 0,
+      "recv_hex_head": "",
+      "recv_text_head": "",
+      "elapsed_ms": 23.1
+    },
+    {
+      "kind": "tcp_banner",
+      "port": 49153,
+      "payload_sent": null,
+      "payload_len": 0,
+      "connect_ms": 9.6,
+      "connect": "ok",
+      "recv_bytes": 0,
+      "recv_hex_head": "",
+      "recv_text_head": "",
+      "elapsed_ms": 3011.2
+    },
+    {
+      "kind": "tcp_banner",
+      "port": 49396,
+      "payload_sent": null,
+      "payload_len": 0,
+      "connect_ms": 22.4,
+      "connect": "ok",
+      "recv_bytes": 0,
+      "recv_hex_head": "",
+      "recv_text_head": "",
+      "elapsed_ms": 3024.4
+    },
+    {
+      "kind": "tcp_banner",
+      "port": 62078,
+      "payload_sent": null,
+      "payload_len": 0,
+      "connect_ms": 11.8,
+      "connect": "ok",
+      "recv_bytes": 0,
+      "recv_hex_head": "",
+      "recv_text_head": "",
+      "elapsed_ms": 25.2
+    },
+    {
+      "kind": "http_get",
+      "port": 7000,
+      "payload_sent": "474554202f20485454502f312e300d0a486f73743a20576f686e7a696d6d65722d322e6c6f63616c0d0a436f6e6e656374696f6e3a20636c6f73650d0a0d0a",
+      "payload_len": 63,
+      "connect_ms": 94.8,
+      "connect": "ok",
+      "recv_bytes": 141,
+      "recv_hex_head": "485454502f312e3120343034204e6f7420466f756e640d0a436f6e74656e742d4c656e6774683a20300d0a5365727665723a2041697254756e65732f3935302e372e310d0a582d4170706c652d50726f63657373696e6754696d653a20390d0a582d4170706c652d52657175657374526563656976656454696d657374616d703a20353235303231380d0a0d0a",
+      "recv_text_head": "HTTP/1.1 404 Not Found\r\nContent-Length: 0\r\nServer: AirTunes/950.7.1\r\nX-Apple-ProcessingTime: 9\r\nX-Apple-RequestReceivedTimestamp: 5250218\r\n\r\n",
+      "elapsed_ms": 118.8
+    },
+    {
+      "kind": "http_get",
+      "port": 5000,
+      "payload_sent": "474554202f20485454502f312e300d0a486f73743a20576f686e7a696d6d65722d322e6c6f63616c0d0a436f6e6e656374696f6e3a20636c6f73650d0a0d0a",
+      "payload_len": 63,
+      "connect_ms": 10.6,
+      "connect": "ok",
+      "recv_bytes": 141,
+      "recv_hex_head": "485454502f312e3120343034204e6f7420466f756e640d0a436f6e74656e742d4c656e6774683a20300d0a5365727665723a2041697254756e65732f3935302e372e310d0a582d4170706c652d50726f63657373696e6754696d653a20340d0a582d4170706c652d52657175657374526563656976656454696d657374616d703a20353235303235310d0a0d0a",
+      "recv_text_head": "HTTP/1.1 404 Not Found\r\nContent-Length: 0\r\nServer: AirTunes/950.7.1\r\nX-Apple-ProcessingTime: 4\r\nX-Apple-RequestReceivedTimestamp: 5250251\r\n\r\n",
+      "elapsed_ms": 28.8
+    },
+    {
+      "kind": "http_get",
+      "port": 7100,
+      "payload_sent": "474554202f20485454502f312e300d0a486f73743a20576f686e7a696d6d65722d322e6c6f63616c0d0a436f6e6e656374696f6e3a20636c6f73650d0a0d0a",
+      "payload_len": 63,
+      "connect_ms": 8.1,
+      "connect": "ok",
+      "recv_bytes": 141,
+      "recv_hex_head": "485454502f312e312034303320466f7262696464656e0d0a436f6e74656e742d4c656e6774683a20300d0a5365727665723a2041697254756e65732f3935302e372e310d0a582d4170706c652d50726f63657373696e6754696d653a20300d0a582d4170706c652d52657175657374526563656976656454696d657374616d703a20353235303237370d0a0d0a",
+      "recv_text_head": "HTTP/1.1 403 Forbidden\r\nContent-Length: 0\r\nServer: AirTunes/950.7.1\r\nX-Apple-ProcessingTime: 0\r\nX-Apple-RequestReceivedTimestamp: 5250277\r\n\r\n",
+      "elapsed_ms": 19.2
+    },
+    {
+      "kind": "http_get",
+      "port": 62078,
+      "payload_sent": "474554202f20485454502f312e300d0a486f73743a20576f686e7a696d6d65722d322e6c6f63616c0d0a436f6e6e656374696f6e3a20636c6f73650d0a0d0a",
+      "payload_len": 63,
+      "connect_ms": 8.5,
+      "connect": "ok",
+      "recv_error": "RST",
+      "recv_bytes": 0,
+      "recv_hex_head": "",
+      "recv_text_head": "",
+      "elapsed_ms": 17.1
+    },
+    {
+      "kind": "tls_handshake",
+      "port": 853,
+      "tcp_connect": "ok",
+      "tls": "ok",
+      "tls_version": "TLSv1.3",
+      "cipher": [
+        "TLS_AES_256_GCM_SHA384",
+        "TLSv1.3",
+        256
+      ],
+      "peer_cert_der_len": 692,
+      "app_recv_bytes": 0,
+      "elapsed_ms": 1055.0
+    },
+    {
+      "kind": "tls_handshake",
+      "port": 7000,
+      "tcp_connect": "ok",
+      "tls": "TimeoutError",
+      "tls_error": "_ssl.c:1063: The handshake operation timed out",
+      "elapsed_ms": 3012.0
+    },
+    {
+      "kind": "tls_handshake",
+      "port": 49153,
+      "tcp_connect": "ok",
+      "tls": "TimeoutError",
+      "tls_error": "_ssl.c:1063: The handshake operation timed out",
+      "elapsed_ms": 3038.4
+    },
+    {
+      "kind": "tls_handshake",
+      "port": 49396,
+      "tcp_connect": "ok",
+      "tls": "ssl_error",
+      "tls_error": "[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1081)",
+      "elapsed_ms": 27.3
+    },
+    {
+      "kind": "tls_handshake",
+      "port": 62078,
+      "tcp_connect": "ok",
+      "tls": "RST",
+      "elapsed_ms": 21.3
+    },
+    {
+      "kind": "tls_handshake",
+      "port": 5000,
+      "tcp_connect": "ok",
+      "tls": "TimeoutError",
+      "tls_error": "_ssl.c:1063: The handshake operation timed out",
+      "elapsed_ms": 3098.6
+    },
+    {
+      "kind": "rtsp_options",
+      "port": 7000,
+      "payload_sent": "4f5054494f4e53202a20525453502f312e300d0a435365713a20310d0a557365722d4167656e743a204c756e61506f642d50726f62652f302e310d0a0d0a",
+      "payload_len": 62,
+      "connect_ms": 9.4,
+      "connect": "ok",
+      "recv_bytes": 292,
+      "recv_hex_head": "525453502f312e3020323030204f4b0d0a446174653a2053756e2c203132204a756c20323032362031343a33383a313720474d540d0a436f6e74656e742d4c656e6774683a20300d0a5075626c69633a20414e4e4f554e43452c2053455455502c205245434f52442c2050415553452c20464c5553482c2054454152444f574e2c204f5054494f4e532c204745545f504152414d455445522c205345545f504152414d455445522c20504f53542c204745542c205055540d0a5365727665723a2041697254756e65732f3935302e372e310d0a435365713a20310d0a582d4170706c652d50726f63657373696e6754696d653a20340d0a582d4170706c652d52657175657374526563656976656454696d657374616d703a20353236303536360d0a0d0a",
+      "recv_text_head": "RTSP/1.0 200 OK\r\nDate: Sun, 12 Jul 2026 14:38:17 GMT\r\nContent-Length: 0\r\nPublic: ANNOUNCE, SETUP, RECORD, PAUSE, FLUSH, TEARDOWN, OPTIONS, GET_PARAMETER, SET_PARAMETER, POST, GET, PUT\r\nServer: AirTunes/950.7.1\r\nCSeq: 1\r\nX-Apple-ProcessingTime: 4\r\nX-Apple-RequestReceivedTimestamp: 5260566\r\n\r\n",
+      "elapsed_ms": 824.9
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+PROBE_START	diagnostics_path_probe
+device	<DEVICE_NAME>
+bundle	com.apple.DiagnosticsService
+ts_utc	2026-07-10T16:57:37Z
+PROBE_END	rc=0

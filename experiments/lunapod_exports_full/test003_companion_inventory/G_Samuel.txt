@@ -1,0 +1,5 @@
+DATE: ---Sun 12 Jul 2026---
+16:28:22.590  ...STARTING...
+Timestamp     A/R  Flags         IF  Hostname                               Address                                      TTL
+16:28:22.591  Add  40000002      11  Samuel.local.                          <PRIVATE_IP>                                 4500
+16:28:24.653  Add  2             11  Samuel.local.                          0.0.0.0                                      1   No Such Record

@@ -1,0 +1,50 @@
+PersistentGroupPrefsChanged
+APReceiverMediaRemoteHelperNowPlayingAppStartedPlayingNotification
+Sending pause command to all apps listening to MediaRemote notifications
+[%{ptr}] Handling PlaybackStateDidChange notification: local=%d process=[%@-%d] playbackState=%d
+AirPlayReceiverMediaRemoteHelper.%{ptr}.notification
+-[AirPlayReceiverMediaRemoteHelper initWithPlayerID:withSystemInfo:withReceiverServer:]
+kMRMediaRemotePlayerPlaybackStateDidChangeNotification
+MRMediaRemoteSetWantsNowPlayingNotifications
+allowLegacyAdvertising
+useAssistedModeAdvertising
+systemInfo
+allowAssistedModeAdvertisingOverAWDL
+allowFullBonjourAdvertisingOverAWDL
+allowPartialBonjourAdvertisingOverAWDL
+allowOpenFullNANAdvertising
+allowOpenPartialNANAdvertising
+allowSecurePartialNANAdvertising
+Unexpected state for subAdvertiser of type %d %{flags}. AdvertisingStarted=%d SubAdvertiserStarted=%d SubAdvertiserCanStart=%d SubAdvertiserShouldBeStarted=%d
+_APAdvertiserUpdateBTLEAdvertising
+OSStatus _APAdvertiserUpdateBTLEAdvertising(APAdvertiserRef)
+Updating BTLE Advertising.
+NIRangingSession requires systemInfo to work
+Advertising: started=%-3s port=%5d interfaceIndex=%d deviceID=%llu (%@)
+ %-*s: soloSourceNearby=%s, enforceSoloAdvertising=%s
+notification
+[%{ptr}] %@ V2 notification is not supported in V1
+-[AirPlayReceiverPlatform _registerAVSystemControllerNotifications]
+[%{ptr}] <AirPlayVolume> Registering for AVSC notifications
+Registering for volume notifications from AVSystemController
+Registering for volume control notifications from AVSystemController
+-[AirPlayReceiverPlatform _unregisterAVSystemControllerNotifications]
+[%{ptr}] <AirPlayVolume> Unregistering for AVSC notifications
+prefsChanged
+_HandleReceiverUINotification
+void _HandleReceiverUINotification(CMNotificationCenterRef, const void *, CFStringRef, const void *, CFTypeRef)_block_invoke
+void _HandleReceiverUINotification(CMNotificationCenterRef, const void *, CFStringRef, const void *, CFTypeRef)
+void _UpdateAudioCapabilities(APReceiverSystemInfoRef)
+[%{ptr}] Posting system-wide notification of AirPlay network stall
+### Failed to post IsPlayingAmbientAudioChanged notification status=%u
+SimulatedATVHardwareVolume.%{ptr}.notification
+APReceiverSystemInfo
+RestrictToInfraAdvertising
+AdvertisingDeviceSettingChanged
+AdvertisingParameterChanged
+EnableAirPlayStatusChanged
+SimulateUserStop
+APReceiverSystemInfoQueue
+APReceiverSystemInfoDisplayQueue
+APReceiverSystemInfoRef APReceiverSystemInfoCreate(CFDictionaryRef)
+advertisingAddress

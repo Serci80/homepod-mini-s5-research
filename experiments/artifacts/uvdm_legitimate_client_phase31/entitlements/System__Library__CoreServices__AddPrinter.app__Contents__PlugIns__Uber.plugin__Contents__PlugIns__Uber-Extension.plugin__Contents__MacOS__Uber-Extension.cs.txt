@@ -1,0 +1,21 @@
+Executable=/System/Library/CoreServices/AddPrinter.app/Contents/PlugIns/Uber.plugin/Contents/PlugIns/Uber-Extension.plugin/Contents/MacOS/Uber-Extension
+Identifier=com.apple.printer.uber.extension
+Format=app bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=633 flags=0x0(none) hashes=13+3 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=8ca11ec76099ce409d6c5d9616ac12bbe0d37737
+CandidateCDHashFull sha256=8ca11ec76099ce409d6c5d9616ac12bbe0d3773785303771532ce51dcc6a89bc
+Hash choices=sha256
+CMSDigest=8ca11ec76099ce409d6c5d9616ac12bbe0d3773785303771532ce51dcc6a89bc
+CMSDigestType=2
+CDHash=8ca11ec76099ce409d6c5d9616ac12bbe0d37737
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 8:03:47 AM
+Info.plist entries=23
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=80

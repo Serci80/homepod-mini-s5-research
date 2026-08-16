@@ -1,0 +1,21 @@
+Executable=/Applications/Raspberry Pi Imager.app/Contents/PlugIns/imageformats/libqtiff.dylib
+Identifier=libqtiff
+Format=Mach-O universal (x86_64 arm64)
+CodeDirectory v=20500 size=3764 flags=0x10000(runtime) hashes=112+2 location=embedded
+Hash type=sha256 size=32
+CandidateCDHash sha256=a127cef7bb0907051266994304ef77b3b516dc9e
+CandidateCDHashFull sha256=a127cef7bb0907051266994304ef77b3b516dc9e01b02043576f977695c3acd8
+Hash choices=sha256
+CMSDigest=a127cef7bb0907051266994304ef77b3b516dc9e01b02043576f977695c3acd8
+CMSDigestType=2
+CDHash=a127cef7bb0907051266994304ef77b3b516dc9e
+Signature size=8999
+Authority=Developer ID Application: Raspberry Pi Trading Ltd (8RDZTRXE62)
+Authority=Developer ID Certification Authority
+Authority=Apple Root CA
+Timestamp=21 Jul 2025 at 12:03:12 PM
+Info.plist=not bound
+TeamIdentifier=8RDZTRXE62
+Runtime Version=15.0.0
+Sealed Resources=none
+Internal requirements count=1 size=168

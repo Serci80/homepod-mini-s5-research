@@ -1,0 +1,21 @@
+Executable=/System/Library/CoreServices/ControlStrip.app/Contents/XPCServices/com.apple.DFRSystemExtra.NightShift.xpc/Contents/MacOS/com.apple.DFRSystemExtra.NightShift
+Identifier=com.apple.system.night-shift
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=917 flags=0x0(none) hashes=18+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=a034a820e12e447e73acdafd77e171e2f5ec75f7
+CandidateCDHashFull sha256=a034a820e12e447e73acdafd77e171e2f5ec75f788a6df595fecba2e8ebdc9cc
+Hash choices=sha256
+CMSDigest=a034a820e12e447e73acdafd77e171e2f5ec75f788a6df595fecba2e8ebdc9cc
+CMSDigestType=2
+CDHash=a034a820e12e447e73acdafd77e171e2f5ec75f7
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 4:40:22 AM
+Info.plist entries=23
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=76

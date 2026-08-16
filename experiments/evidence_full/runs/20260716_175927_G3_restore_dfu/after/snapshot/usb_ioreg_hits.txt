@@ -1,0 +1,7 @@
+39:  | +-o HomePod@01100000  <class IOUSBHostDevice, id 0x100001137, registered, matched, active, busy 0 (255 ms), retain 53>
+53:  |       "kUSBProductString" = "HomePod"
+55:  |       "USB Product Name" = "HomePod"
+58:  |       "Device Speed" = 2
+60:  |       "idProduct" = 4784
+61:  |       "bcdDevice" = 1281
+68:  |       "UsbPowerSinkAllocation" = 500

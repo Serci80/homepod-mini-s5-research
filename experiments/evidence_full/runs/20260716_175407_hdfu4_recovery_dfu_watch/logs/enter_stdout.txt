@@ -1,0 +1,28 @@
+PROBE_START	enter_recovery_once
+TARGET_PRODUCT_TYPE	AudioAccessory5,1
+TARGET_UDID	<YOUR_UDID>
+SELECTED_UDID	<YOUR_UDID>
+INTERFACE_TYPE	1
+MODE	send-once
+REQUEST	EnterRecovery
+API	AMDeviceEnterRecovery
+AMDeviceConnect	0x00000000	kAMDSuccess
+AMDeviceStartSession	0x00000000	kAMDSuccess
+LOCKDOWN_KEY	ProductType	AudioAccessory5,1
+LOCKDOWN_KEY	DeviceClass	AudioAccessory
+LOCKDOWN_KEY	DeviceName	HomePod
+LOCKDOWN_KEY	ProductVersion	26.5
+LOCKDOWN_KEY	BuildVersion	23L471
+LOCKDOWN_KEY	HardwareModel	B520AP
+LOCKDOWN_KEY	BoardId	34
+LOCKDOWN_KEY	ChipID	32774
+LOCKDOWN_KEY	PasswordProtected	false
+LOCKDOWN_KEY	DeviceSupportsLockdown	true
+SENDING	AMDeviceEnterRecovery
+AMDeviceEnterRecovery	0x00000000	kAMDSuccess
+ENTER_RECOVERY_SENT	yes
+ENTER_RECOVERY_RC	0x00000000
+ENTER_RECOVERY_NAME	kAMDSuccess
+AMDeviceStopSession	0x00000000	kAMDSuccess
+AMDeviceDisconnect	0x00000000	kAMDSuccess
+PROBE_END	rc=0x00000000	name=kAMDSuccess

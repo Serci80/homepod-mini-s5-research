@@ -1,0 +1,12 @@
+[2026-07-15T19:34:28Z] PRE probe (current state before operator cold boot)
+[2026-07-15T19:34:49Z] WAITING: SCHRITTE #6 Kaltboot Mac:
+1. ALLE Stromquellen trennen (Mac-USB UND Netzteil).
+2. Mindestens 20 Sekunden warten.
+3. NUR Mac-USB stecken — KEIN separates Netzteil.
+4. Warten bis Pod bootet / USB erscheint.
+5. Danach Enter / READY.
+[2026-07-15T19:35:47Z] cuefile READY
+[2026-07-15T19:35:47Z] Immediate probe after operator READY
+[2026-07-15T19:36:09Z] Settle 90s with mid probes
+[2026-07-15T19:38:22Z] Timed sampler 150s
+[2026-07-15T19:41:28Z] DONE /Users/<USER>/Desktop/HomePod_Recovery_Research/evidence/runs/20260715_213428_coldboot_6

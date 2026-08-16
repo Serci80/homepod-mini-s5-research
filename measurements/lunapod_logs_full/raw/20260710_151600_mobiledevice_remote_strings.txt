@@ -1,0 +1,40 @@
+%@.shim.remote
+.shim.remote
+/System/Library/PrivateFrameworks/RemoteServiceDiscovery.framework/RemoteServiceDiscovery
+15AMDeviceProxyCFIP23__MDRemoteServiceDeviceE
+26AMRemoteServiceDeviceProxy
+@"MDRemotePairingRunLoopSource"
+@24@0:8^{__MDRemoteServiceDevice=}16
+Can't get MDRemoteServiceDeviceRef with NULL proxy
+Can't get MDRemoteServiceDeviceRef with NULL restorable
+Couldn't generate a deviceKey for an MDRemoteServiceDeviceRef.
+Failed to start service via RemoteServiceDiscovery: 0x%08x (%s)
+Host OS is too old to support communication over RemoteServiceDiscovery.
+Ignoring USBMux device at 0x%08x: supports RemoteServiceDiscovery.
+MDRemotePairingAMDeviceSet
+MDRemotePairingBrowser
+MDRemotePairingRunLoopEvent
+MDRemotePairingRunLoopSource
+MDRemoteServiceDevice
+MDRemoteServiceDeviceLoadBaseProperties
+MDRemoteServiceDeviceProvider
+MDRemoteServiceDeviceProviderProtocol
+MDRemoteServiceDeviceProviderRemotePairing
+MDRemoteServiceProxy IPC Error: %@
+MDRemoteServiceProxy returned an error: %@
+MDRemoteServiceSupportProtocol
+RemoteServiceDiscovery device
+RemoteServiceDiscovery unsupported on this OS.
+RemoteServiceDiscovery.framework is not available.
+T@"MDRemotePairingRunLoopSource",V_runLoopSource
+T@"NSRecursiveLock",R,&,N,V_remoteServiceDeviceMutex
+T^{__MDRemoteServiceDevice=},N,V_remoteServiceDevice
+T^{__MDRemoteServiceDevice=},R,N,V_mdRemoteServiceDevice
+[MDRemoteServiceCopyPreflightDictionaryWithPayload] MDRemoteServiceProxy returned an error: %@
+[MDRemoteServiceRebootToRecovery] MDRemoteServiceProxy returned an error: %@
+^{__MDRemoteServiceDevice=}
+^{__MDRemoteServiceDevice=}16@0:8
+_AMDRemotePairingCreateWakeupToken_block_invoke
+_AMDRemotePairingExtendedPairWithOptions_block_invoke
+_AMDRemotePairingPairWithCallback_block_invoke
+_IXHandleConnectionForInstallMessagesFromRemoteService_block_invoke

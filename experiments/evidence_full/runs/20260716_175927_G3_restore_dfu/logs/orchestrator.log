@@ -1,0 +1,10 @@
+[2026-07-16T15:59:27Z] BEFORE snapshot
+[2026-07-16T16:00:16Z] Start DFU watch (background, long window)
+[2026-07-16T16:00:16Z] DFU watch bg pid=49025
+[2026-07-16T16:00:16Z] Open Finder
+[2026-07-16T16:00:16Z] WAIT CUE_G3_DONE (schreibe: echo READY > evidence/runs/CUE_G3_DONE.txt)
+[2026-07-16T16:11:55Z] GOT CUE_G3_DONE
+[2026-07-16T16:11:55Z] Stop long DFU watch early if still running
+[2026-07-16T16:11:57Z] AFTER
+[2026-07-16T16:12:44Z] POST MATRIX Mac (6 probes)
+[2026-07-16T16:16:16Z] WAIT post power — echo READY > evidence/runs/CUE_G3_POST_POWER.txt

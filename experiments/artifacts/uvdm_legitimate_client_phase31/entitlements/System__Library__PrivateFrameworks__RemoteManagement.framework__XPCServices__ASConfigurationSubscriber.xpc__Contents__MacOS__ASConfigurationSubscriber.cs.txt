@@ -1,0 +1,21 @@
+Executable=/System/Library/PrivateFrameworks/RemoteManagement.framework/XPCServices/ASConfigurationSubscriber.xpc/Contents/MacOS/ASConfigurationSubscriber
+Identifier=com.apple.AuthenticationServices.ASConfigurationSubscriber
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=787 flags=0x0(none) hashes=13+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=5eab676545b4e8e0af31c809acfb4498019c90d0
+CandidateCDHashFull sha256=5eab676545b4e8e0af31c809acfb4498019c90d003cfeb89ecdd8e6189b53813
+Hash choices=sha256
+CMSDigest=5eab676545b4e8e0af31c809acfb4498019c90d003cfeb89ecdd8e6189b53813
+CMSDigestType=2
+CDHash=5eab676545b4e8e0af31c809acfb4498019c90d0
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=19 Nov 2025 at 7:10:36 AM
+Info.plist entries=15
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=108

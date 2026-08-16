@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>BonjourFullServiceName</key>
+	<string><MAC_REDACTED>@<PRIVATE_IPV6>-supportsRP-24._apple-mobdev2._tcp.local.</string>
+	<key>InstanceName</key>
+	<string><MAC_REDACTED>@<PRIVATE_IPV6>-supportsRP-24</string>
+	<key>SupportsWifi</key>
+	<true/>
+	<key>SupportsWifiSyncing</key>
+	<true/>
+</dict>
+</plist>

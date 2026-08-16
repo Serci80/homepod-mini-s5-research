@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>ChinaBrick</key>
+	<false/>
+	<key>GoogleMail</key>
+	<false/>
+	<key>NTSC</key>
+	<false/>
+	<key>NoVOIP</key>
+	<false/>
+	<key>NoWiFi</key>
+	<false/>
+	<key>ShutterClick</key>
+	<false/>
+	<key>Valid</key>
+	<true/>
+	<key>VolumeLimit</key>
+	<false/>
+</dict>
+</plist>

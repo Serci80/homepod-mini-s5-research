@@ -1,0 +1,21 @@
+Executable=/usr/libexec/apache2/mod_imagemap.so
+Identifier=com.apple.mod_imagemap
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=591 flags=0x0(none) hashes=13+2 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=5032f1544ed14850a5a49df12d167be64dfa8bef
+CandidateCDHashFull sha256=5032f1544ed14850a5a49df12d167be64dfa8bef6077e0c0490ece640d5f6431
+Hash choices=sha256
+CMSDigest=5032f1544ed14850a5a49df12d167be64dfa8bef6077e0c0490ece640d5f6431
+CMSDigestType=2
+CDHash=5032f1544ed14850a5a49df12d167be64dfa8bef
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:13:29 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=72

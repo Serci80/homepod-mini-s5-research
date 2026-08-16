@@ -1,0 +1,14 @@
+=== prefsChanged ===
+   • Address location          dylib=/System/Library/PrivateFrameworks/AirPlayReceiver.framework/AirPlayReceiver section=__TEXT.__text
+0x1aa41fd3c: _AirPlayReceiverServerControl + 260
+   • Address location          dylib=/System/Library/PrivateFrameworks/AirPlayReceiver.framework/AirPlayReceiver section=__TEXT.__text
+0x1aa508914: _mcProcessor_HandleRequest + 1080
+   • Address location          dylib=/System/Library/PrivateFrameworks/AirPlayReceiver.framework/AirPlayReceiver section=__TEXT.__text
+0x1aa518538: ___AirPlayReceiverServerPlatformInitialize_block_invoke_4 + 28
+=== updatePrefs ===
+   • Address location          dylib=/System/Library/PrivateFrameworks/AirPlayReceiver.framework/AirPlayReceiver section=__TEXT.__text
+0x1aa41fdb8: _AirPlayReceiverServerControl + 384
+   • Address location          dylib=/System/Library/PrivateFrameworks/AirPlayReceiver.framework/AirPlayReceiver section=__TEXT.__text
+0x1aa41fe80: _AirPlayReceiverServerControl + 584
+   • Address location          dylib=/System/Library/PrivateFrameworks/AirPlayReceiver.framework/AirPlayReceiver section=__TEXT.__text
+0x1aa518dec: _AirPlayReceiverServerPlatformControl + 176

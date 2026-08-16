@@ -1,0 +1,5 @@
+From docs/homepod_remotectl_inventory.md / lockdown_inventory (prior read-only remotectl dumpstate):
+com.apple.mobile.lockdown.remote.untrusted | ServiceVersion 1 | UsesRemoteXPC false
+com.apple.mobile.insecure_notification_proxy.remote | ServiceVersion 1 | UsesRemoteXPC true
+com.apple.internal.dt.coredevice.untrusted.tunnelservice | ServiceVersion 2 | UsesRemoteXPC true
+com.apple.osanalytics.logTransfer | UsesRemoteXPC true | local port 54059 on en12

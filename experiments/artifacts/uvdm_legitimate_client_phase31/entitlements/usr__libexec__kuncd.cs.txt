@@ -1,0 +1,21 @@
+Executable=/usr/libexec/kuncd
+Identifier=com.apple.kuncd
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=744 flags=0x0(none) hashes=18+2 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=944bc493864619e388bae47242db3906cf38c862
+CandidateCDHashFull sha256=944bc493864619e388bae47242db3906cf38c8621555e920254ee5c0b31f2713
+Hash choices=sha256
+CMSDigest=944bc493864619e388bae47242db3906cf38c8621555e920254ee5c0b31f2713
+CMSDigestType=2
+CDHash=944bc493864619e388bae47242db3906cf38c862
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 3:07:08 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=64

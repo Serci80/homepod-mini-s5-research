@@ -1,0 +1,21 @@
+Executable=/System/Library/Frameworks/AppKit.framework/Versions/C/XPCServices/TypographyPanelService.xpc/Contents/MacOS/TypographyPanelService
+Identifier=com.apple.xpc.TypographyPanelService
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=5245 flags=0x0(none) hashes=157+3 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=9ac97219e2419f122dd27ffcfb57838193a9b9ef
+CandidateCDHashFull sha256=9ac97219e2419f122dd27ffcfb57838193a9b9ef4a569704c09c383ef569a87a
+Hash choices=sha256
+CMSDigest=9ac97219e2419f122dd27ffcfb57838193a9b9ef4a569704c09c383ef569a87a
+CMSDigestType=2
+CDHash=9ac97219e2419f122dd27ffcfb57838193a9b9ef
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:18:07 AM
+Info.plist entries=20
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=84

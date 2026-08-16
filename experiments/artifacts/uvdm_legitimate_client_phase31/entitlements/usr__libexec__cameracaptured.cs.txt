@@ -1,0 +1,21 @@
+Executable=/usr/libexec/cameracaptured
+Identifier=com.apple.cameracaptured
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=753 flags=0x0(none) hashes=13+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=0f941477c955ca8f679027324558c9c6a9f4eb20
+CandidateCDHashFull sha256=0f941477c955ca8f679027324558c9c6a9f4eb2005830e2f7caf741426c1f4e3
+Hash choices=sha256
+CMSDigest=0f941477c955ca8f679027324558c9c6a9f4eb2005830e2f7caf741426c1f4e3
+CMSDigestType=2
+CDHash=0f941477c955ca8f679027324558c9c6a9f4eb20
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=17 Nov 2025 at 6:33:05 AM
+Info.plist entries=22
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=72

@@ -1,0 +1,21 @@
+Executable=/usr/sbin/ktutil
+Identifier=com.apple.ktutil
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=1257 flags=0x0(none) hashes=34+2 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=c01639deb627eda219415168b3893ec32a4d02b3
+CandidateCDHashFull sha256=c01639deb627eda219415168b3893ec32a4d02b319ea9bbcbb4247e017ff3382
+Hash choices=sha256
+CMSDigest=c01639deb627eda219415168b3893ec32a4d02b319ea9bbcbb4247e017ff3382
+CMSDigestType=2
+CDHash=c01639deb627eda219415168b3893ec32a4d02b3
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:12:03 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=64

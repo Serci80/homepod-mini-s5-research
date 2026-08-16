@@ -1,0 +1,21 @@
+Executable=/Applications/Adobe Acrobat Reader.app/Contents/Plugins/PDDom.acroplugin/Contents/MacOS/PDDom
+Identifier=com.adobe.AcrobatPlugin.PDDom
+Format=bundle with Mach-O universal (x86_64 arm64)
+CodeDirectory v=20500 size=5321 flags=0x10000(runtime) hashes=159+3 location=embedded
+Hash type=sha256 size=32
+CandidateCDHash sha256=562389fe239462588b4de17e1e9aa245355411ae
+CandidateCDHashFull sha256=562389fe239462588b4de17e1e9aa245355411aeb2aad8eb38f2fd9f2e4e893e
+Hash choices=sha256
+CMSDigest=562389fe239462588b4de17e1e9aa245355411aeb2aad8eb38f2fd9f2e4e893e
+CMSDigestType=2
+CDHash=562389fe239462588b4de17e1e9aa245355411ae
+Signature size=8990
+Authority=Developer ID Application: Adobe Inc. (JQ525L2MZD)
+Authority=Developer ID Certification Authority
+Authority=Apple Root CA
+Timestamp=22 Jul 2026 at 1:22:55 AM
+Info.plist entries=25
+TeamIdentifier=JQ525L2MZD
+Runtime Version=26.0.0
+Sealed Resources version=2 rules=13 files=22
+Internal requirements count=1 size=180

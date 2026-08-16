@@ -1,0 +1,131 @@
+   • Loading symbol cache file...
+
+__HandleSystemInfoNotification
+0x1aa5237e0:  7f 23 03 d5   pacibsp
+0x1aa5237e4:  ff 83 01 d1   sub	sp, sp, #0x60
+0x1aa5237e8:  f6 57 03 a9   stp	x22, x21, [sp, #0x30]
+0x1aa5237ec:  f4 4f 04 a9   stp	x20, x19, [sp, #0x40]
+0x1aa5237f0:  fd 7b 05 a9   stp	fp, lr, [sp, #0x50]
+0x1aa5237f4:  fd 43 01 91   add	fp, sp, #0x50
+0x1aa5237f8:  f5 03 04 aa   mov	x21, x4
+0x1aa5237fc:  f4 03 02 aa   mov	x20, x2
+0x1aa523800:  f3 03 01 aa   mov	x19, x1
+0x1aa523804:  c1 1d 25 b0   adrp	x1, 0x1f48dc000
+0x1aa523808:  21 80 3e 91   add	x1, x1, #0xfa0 ; _ptr.__NSCFConstantString
+0x1aa52380c:  e0 03 02 aa   mov	x0, x2
+0x1aa523810:  e0 5b 15 95   bl	_CFEqual_stub
+0x1aa523814:  40 02 00 34   cbz	w0, loc_1aa52385c ; ⤵ 0x48
+0x1aa523818:  e0 03 13 aa   mov	x0, x19
+0x1aa52381c:  8d 5c 15 95   bl	_CFRetain_stub
+0x1aa523820:  60 0e 40 f9   ldr	x0, [x19, #0x18]
+0x1aa523824:  10 00 00 f0   adrp	x16, 0x1aa526000
+0x1aa523828:  10 82 30 91   add	x16, x16, #0xc20 ; __HandleAdvertisingDeviceSettingChanged
+0x1aa52382c:  f0 23 c1 da   paciza	x16
+0x1aa523830:  ; loc_1aa523830
+0x1aa523830:  e2 03 10 aa   mov	x2, x16
+0x1aa523834:  e1 03 13 aa   mov	x1, x19
+0x1aa523838:  fd 7b 45 a9   ldp	fp, lr, [sp, #0x50]
+0x1aa52383c:  f4 4f 44 a9   ldp	x20, x19, [sp, #0x40]
+0x1aa523840:  f6 57 43 a9   ldp	x22, x21, [sp, #0x30]
+0x1aa523844:  ff 83 01 91   add	sp, sp, #0x60
+0x1aa523848:  ff 23 03 d5   autibsp
+0x1aa52384c:  d0 07 1e ca   eor	x16, lr, lr, lsl #0x1
+0x1aa523850:  50 00 f0 b6   tbz	x16, #0x3e, loc_1aa523858 ; ⤵ 0x8
+0x1aa523854:  20 8e 38 d4   brk	#0xc471
+0x1aa523858:  ; loc_1aa523858
+0x1aa523858:  79 83 01 14   b	j__dispatch_async_f
+0x1aa52385c:  ; loc_1aa52385c
+0x1aa52385c:  c1 1d 25 b0   adrp	x1, 0x1f48dc000
+0x1aa523860:  21 00 3f 91   add	x1, x1, #0xfc0
+0x1aa523864:  e0 03 14 aa   mov	x0, x20
+0x1aa523868:  ca 5b 15 95   bl	j__CFEqual
+0x1aa52386c:  a0 04 00 34   cbz	w0, loc_1aa523900 ; ⤵ 0x94
+0x1aa523870:  c1 1d 25 b0   adrp	x1, 0x1f48dc000
+0x1aa523874:  21 80 3f 91   add	x1, x1, #0xfe0
+0x1aa523878:  e0 03 15 aa   mov	x0, x21
+0x1aa52387c:  02 00 80 d2   mov	x2, #0
+0x1aa523880:  84 5b 15 95   bl	j__CFDictionaryGetInt64
+0x1aa523884:  1f 00 00 f1   cmp	x0, #0
+0x1aa523888:  f4 17 9f 1a   cset	w20, eq
+0x1aa52388c:  e0 03 13 aa   mov	x0, x19
+0x1aa523890:  70 5c 15 95   bl	j__CFRetain
+0x1aa523894:  60 0e 40 f9   ldr	x0, [x19, #0x18]
+0x1aa523898:  e8 03 00 91   mov	x8, sp
+0x1aa52389c:  50 db 1e 90   adrp	x16, 0x1e808b000
+0x1aa5238a0:  10 d6 44 f9   ldr	x16, [x16, #0x9a8] ; _ptr.2178c81d8 (libsystem_blocks.dylib/__DATA_DIRTY.__objc_data)
+0x1aa5238a4:  f1 03 08 aa   mov	x17, x8
+0x1aa5238a8:  31 5c ed f2   movk	x17, #0x6ae1, lsl #0x30
+0x1aa5238ac:  30 0a c1 da   pacda	x16, x17
+0x1aa5238b0:  f0 03 00 f9   str	x16, [sp]
+0x1aa5238b4:  a9 04 00 b0   adrp	x9, 0x1aa5b8000
+0x1aa5238b8:  20 65 44 fd   ldr	d0, [x9, #0x8c8]
+0x1aa5238bc:  e0 07 00 fd   str	d0, [sp, #0x8]
+0x1aa5238c0:  08 41 00 91   add	x8, x8, #0x10
+0x1aa5238c4:  69 51 1f f0   adrp	x9, 0x1e8f52000
+0x1aa5238c8:  29 c1 02 91   add	x9, x9, #0xb0 ; data_1e8f520b0 (AirPlayReceiver/__DATA_CONST.__const)
+0x1aa5238cc:  10 00 00 90   adrp	x16, 0x1aa523000
+0x1aa5238d0:  10 92 28 91   add	x16, x16, #0xa24
+0x1aa5238d4:  10 01 c1 da   pacia	x16, x8
+0x1aa5238d8:  f0 27 01 a9   stp	x16, x9, [sp, #0x10]
+0x1aa5238dc:  f3 13 00 f9   str	x19, [sp, #0x20]
+0x1aa5238e0:  f4 a3 00 39   strb	w20, [sp, #0x28]
+0x1aa5238e4:  e1 03 00 91   mov	x1, sp
+0x1aa5238e8:  51 83 01 94   bl	j__dispatch_async
+0x1aa5238ec:  fd 7b 45 a9   ldp	fp, lr, [sp, #0x50]
+0x1aa5238f0:  f4 4f 44 a9   ldp	x20, x19, [sp, #0x40]
+0x1aa5238f4:  f6 57 43 a9   ldp	x22, x21, [sp, #0x30]
+0x1aa5238f8:  ff 83 01 91   add	sp, sp, #0x60
+0x1aa5238fc:  ff 0f 5f d6   retab
+0x1aa523900:  ; loc_1aa523900
+0x1aa523900:  c1 1d 25 d0   adrp	x1, 0x1f48dd000
+0x1aa523904:  21 80 00 91   add	x1, x1, #0x20
+0x1aa523908:  e0 03 14 aa   mov	x0, x20
+0x1aa52390c:  a1 5b 15 95   bl	j__CFEqual
+0x1aa523910:  00 01 00 34   cbz	w0, loc_1aa523930 ; ⤵ 0x20
+0x1aa523914:  e0 03 13 aa   mov	x0, x19
+0x1aa523918:  4e 5c 15 95   bl	j__CFRetain
+0x1aa52391c:  60 0e 40 f9   ldr	x0, [x19, #0x18]
+0x1aa523920:  10 00 00 f0   adrp	x16, 0x1aa526000
+0x1aa523924:  10 12 2c 91   add	x16, x16, #0xb04
+0x1aa523928:  f0 23 c1 da   paciza	x16
+0x1aa52392c:  c1 ff ff 17   b	loc_1aa523830 ; ⤴ -0xfc
+0x1aa523930:  ; loc_1aa523930
+0x1aa523930:  c1 1d 25 d0   adrp	x1, 0x1f48dd000
+0x1aa523934:  21 00 01 91   add	x1, x1, #0x40
+0x1aa523938:  e0 03 14 aa   mov	x0, x20
+0x1aa52393c:  95 5b 15 95   bl	j__CFEqual
+0x1aa523940:  20 01 00 34   cbz	w0, loc_1aa523964 ; ⤵ 0x24
+0x1aa523944:  e0 03 13 aa   mov	x0, x19
+0x1aa523948:  42 5c 15 95   bl	j__CFRetain
+0x1aa52394c:  40 db 1e 90   adrp	x0, 0x1e808b000
+0x1aa523950:  00 08 44 f9   ldr	x0, [x0, #0x810] ; _ptr.1f06a63c0 (libdispatch.dylib/__DATA_DIRTY.__data)
+0x1aa523954:  10 00 00 f0   adrp	x16, 0x1aa526000
+0x1aa523958:  10 52 27 91   add	x16, x16, #0x9d4
+0x1aa52395c:  f0 23 c1 da   paciza	x16
+0x1aa523960:  b4 ff ff 17   b	loc_1aa523830 ; ⤴ -0x130
+0x1aa523964:  ; loc_1aa523964
+0x1aa523964:  c1 1d 25 d0   adrp	x1, 0x1f48dd000
+0x1aa523968:  21 80 01 91   add	x1, x1, #0x60
+0x1aa52396c:  e0 03 14 aa   mov	x0, x20
+0x1aa523970:  88 5b 15 95   bl	j__CFEqual
+0x1aa523974:  00 01 00 34   cbz	w0, loc_1aa523994 ; ⤵ 0x20
+0x1aa523978:  e0 03 13 aa   mov	x0, x19
+0x1aa52397c:  35 5c 15 95   bl	j__CFRetain
+0x1aa523980:  60 0e 40 f9   ldr	x0, [x19, #0x18]
+0x1aa523984:  10 00 00 b0   adrp	x16, 0x1aa524000
+0x1aa523988:  10 52 15 91   add	x16, x16, #0x554
+0x1aa52398c:  f0 23 c1 da   paciza	x16
+0x1aa523990:  a8 ff ff 17   b	loc_1aa523830 ; ⤴ -0x160
+0x1aa523994:  ; loc_1aa523994
+0x1aa523994:  c1 1d 25 d0   adrp	x1, 0x1f48dd000
+0x1aa523998:  21 00 02 91   add	x1, x1, #0x80
+0x1aa52399c:  e0 03 14 aa   mov	x0, x20
+0x1aa5239a0:  7c 5b 15 95   bl	j__CFEqual
+0x1aa5239a4:  00 01 00 34   cbz	w0, loc_1aa5239c4 ; ⤵ 0x20
+0x1aa5239a8:  e0 03 13 aa   mov	x0, x19
+0x1aa5239ac:  29 5c 15 95   bl	j__CFRetain
+0x1aa5239b0:  60 0e 40 f9   ldr	x0, [x19, #0x18]
+0x1aa5239b4:  10 00 00 90   adrp	x16, 0x1aa523000
+0x1aa5239b8:  10 a2 3c 91   add	x16, x16, #0xf28
+0x1aa5239bc:  f0 23 c1 da   paciza	x16
+

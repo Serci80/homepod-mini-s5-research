@@ -1,0 +1,21 @@
+Executable=/usr/sbin/securityd
+Identifier=com.apple.securityd
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=5516 flags=0x0(none) hashes=162+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=27907ff588eed9c2a83a800a225c5bd4494350c4
+CandidateCDHashFull sha256=27907ff588eed9c2a83a800a225c5bd4494350c4fc8e6a8d3e1fbd3ec45f1127
+Hash choices=sha256
+CMSDigest=27907ff588eed9c2a83a800a225c5bd4494350c4fc8e6a8d3e1fbd3ec45f1127
+CMSDigestType=2
+CDHash=27907ff588eed9c2a83a800a225c5bd4494350c4
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 6:01:58 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=68

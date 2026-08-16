@@ -1,0 +1,98 @@
+=== MobileDevice nm PutIntoDFU ===
+000655e4 T _AMDFUModeDeviceCopyAPNonce
+00066e8c T _AMDFUModeDeviceCopyAuthInstallPreflightOptions
+00065537 T _AMDFUModeDeviceCopyBoardConfig
+000653bc T _AMDFUModeDeviceCopyEcid
+00065600 T _AMDFUModeDeviceCopySEPNonce
+000654f3 T _AMDFUModeDeviceGetBoardID
+00065404 T _AMDFUModeDeviceGetChipID
+00065384 T _AMDFUModeDeviceGetECID
+0006548a T _AMDFUModeDeviceGetEffectiveProductionMode
+000654ad T _AMDFUModeDeviceGetEffectiveSecurityMode
+000654d0 T _AMDFUModeDeviceGetImage4Aware
+00065234 T _AMDFUModeDeviceGetLocationID
+0006552c T _AMDFUModeDeviceGetOperation
+0006524d T _AMDFUModeDeviceGetProductID
+00065269 T _AMDFUModeDeviceGetProductType
+00065444 T _AMDFUModeDeviceGetProductionMode
+00065212 T _AMDFUModeDeviceGetProgress
+00065424 T _AMDFUModeDeviceGetSecurityDomain
+0006529f T _AMDFUModeDeviceGetSecurityEpoch
+00065467 T _AMDFUModeDeviceGetSecurityMode
+0006753f T _AMDFUModeDeviceGetTypeID
+00065339 T _AMDFUModeDeviceIsBootstrapOnly
+00067550 T _AMDFUModeDeviceRequestAbbreviatedSendSync
+0006561c T _AMDFUModeDeviceResetAuthInstallSettings
+00106384 T _AMRLocalizedCopyStringForAMRError
+00067cdf T _AMRecoveryModeDeviceCopyAPNonce
+00069fa7 T _AMRecoveryModeDeviceCopyAuthInstallPreflightOptions
+00067b4f T _AMRecoveryModeDeviceCopyBoardConfig
+00067af5 T _AMRecoveryModeDeviceCopyEcid
+000682e7 T _AMRecoveryModeDeviceCopyEnvironmentVariableFromDevice
+00067c99 T _AMRecoveryModeDeviceCopyIMEI
+00067cfb T _AMRecoveryModeDeviceCopySEPNonce
+00067c53 T _AMRecoveryModeDeviceCopySerialNumber
+00064db9 T _AMRecoveryModeDeviceCreateWithIOService
+00067956 T _AMRecoveryModeDeviceGetBoardID
+0006791d T _AMRecoveryModeDeviceGetChipID
+000678f5 T _AMRecoveryModeDeviceGetECID
+00067a41 T _AMRecoveryModeDeviceGetEffectiveProductionMode
+00067ab9 T _AMRecoveryModeDeviceGetEffectiveSecurityMode
+000677c5 T _AMRecoveryModeDeviceGetLocationID
+=== Framework hunt ===
+DeviceInterface.framework
+DeviceInterfaceClient.framework
+DeviceLink.framework
+MobileDevice.framework
+=== existing phase2 result ===
+PROBE_START	put_into_dfu_phase2
+TARGET_UDID	<YOUR_UDID>
+MODE	phase2
+ACTIVE_ACTION_GATE	explicit_user_approval_required_before_putintodfu
+TARGET_ECID	<YOUR_ECID>
+TARGET_CPID	0x8006
+TARGET_BDID	0x22
+RESTORABLE_CALLBACK_RAW	#1	event=0(Discovered)	device=0xbdacf8000	flags=0
+AMRestorableDeviceRegisterForNotifications	1
+ENTER_RECOVERY_SENT	skipped_already_in_recovery
+RESTORABLE_WAIT_AFTER_RECOVERY_SEC	180
+VALIDATE	ok	product=AudioAccessory5,1	state=2	ecid=<YOUR_ECID>	chip=0x8006	board=0x22
+RESTORABLE_EVENT	event=Discovered	state=2	product=AudioAccessory5,1	udid=(none)	ecid=<YOUR_ECID>	chip=0x8006	board=0x22
+RESTORABLE_MATCH	yes	product=AudioAccessory5,1	ecid=<YOUR_ECID>	chip=0x8006	board=0x22	state=2
+RESTORABLE_REF	0xbdacf8000
+RESTORABLE_REF_VALID	real_callback_non_null
+MRE_DYLIB_PRESENT	no
+MREPutIntoDFU_DLSYM	NULL
+PUTINTODFU_SYMBOL_SOURCE	MobileDevice_only_expected_no_op
+DEVICE_SNAPSHOT	before_putintodfu	state=2	product=AudioAccessory5,1	usb_pid=0x1281	ecid=<YOUR_ECID>	chip=0x8006	board=0x22
+PUTINTODFU_CONFIRM	auto_yes
+SENDING	AMRestorableDevicePutIntoDFU
+AMRestorableDevicePutIntoDFU	0x00000000	kAMDSuccess
+PUT_INTO_DFU_SENT	yes
+PUT_INTO_DFU_RC	0x00000000
+PUT_INTO_DFU_NAME	kAMDSuccess
+DEVICE_SNAPSHOT	after_putintodfu	state=2	product=AudioAccessory5,1	usb_pid=0x1281	ecid=<YOUR_ECID>	chip=0x8006	board=0x22
+AMRestorableDeviceUnregisterForNotifications	0x00000001
+PROBE_END	rc=0x00000000	name=kAMDSuccess
+=== evaluation ===
+phase=2_putintodfu_send_complete
+timestamp_utc=2026-07-11T19:25:09Z
+put_into_dfu_sent=yes
+put_into_dfu_rc=0x00000000
+put_into_dfu_name=kAMDSuccess
+restorable_ref=0xbdacf8000
+mre_dylib_present=no
+mre_putintodfu_dlsym=NULL
+usb_pid_before=0x1281
+usb_pid_after_putintodfu=0x1281
+usb_pid_after_observe_120s=0x1281
+restorable_state_before=2
+restorable_state_after=2
+usb_attach_detach=no_change_observed
+amdfumode_device_log=no_hits_last_5m
+amdfumode_usb_product=not_seen
+irecovery_mode_before=Recovery
+irecovery_mode_after=Recovery
+verdict=no_op
+verdict_detail=API_returned_kAMDSuccess_but_no_USB_DFU_transition_and_no_AMDFUModeDevice
+note=rc_zero_alone_is_not_dfu_proof;_MREPutIntoDFU_NULL_expected_no_hardware_effect

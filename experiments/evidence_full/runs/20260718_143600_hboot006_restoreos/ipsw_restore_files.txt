@@ -1,0 +1,11 @@
+Archive:  /Users/<USER>/Downloads/AudioAccessory5,1_26.5_23L471_Restore.ipsw
+   191401  01-09-2007 09:41   BuildManifest.plist
+    21878  01-09-2007 09:41   Firmware/all_flash/DeviceTree.b520ap.im4p
+  1114340  01-09-2007 09:41   Firmware/all_flash/LLB.b520.RELEASE.im4p
+  3391746  01-09-2007 09:41   Firmware/all_flash/sep-firmware.b520.RELEASE.im4p
+      474  01-09-2007 09:41   Firmware/all_flash/sep-firmware.b520.RELEASE.im4p.plist
+  1114349  01-09-2007 09:41   Firmware/dfu/iBEC.b520.RELEASE.im4p
+  1114340  01-09-2007 09:41   Firmware/dfu/iBSS.b520.RELEASE.im4p
+     1099  01-09-2007 09:41   Restore.plist
+      362  01-09-2007 09:41   RestoreVersion.plist
+ 16949681  01-09-2007 09:41   kernelcache.release.b520

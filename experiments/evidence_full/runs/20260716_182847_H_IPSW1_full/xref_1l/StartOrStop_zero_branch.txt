@@ -1,0 +1,56 @@
+   • Loading symbol cache file...
+0x1aa524868:  a8 83 5d f8   ldur	x8, [fp, #-0x28]
+0x1aa52486c:  29 db 1e f0   adrp	x9, 0x1e808b000
+0x1aa524870:  29 e9 44 f9   ldr	x9, [x9, #0x9d0] ; _ptr.___stack_chk_guard
+0x1aa524874:  29 01 40 f9   ldr	x9, [x9]
+0x1aa524878:  3f 01 08 eb   cmp	x9, x8
+0x1aa52487c:  21 28 00 54   b.ne	loc_1aa524d80 ; ⤵ 0x504
+0x1aa524880:  e0 03 13 aa   mov	x0, x19
+0x1aa524884:  fd 7b 46 a9   ldp	fp, lr, [sp, #0x60]
+0x1aa524888:  f4 4f 45 a9   ldp	x20, x19, [sp, #0x50]
+0x1aa52488c:  f6 57 44 a9   ldp	x22, x21, [sp, #0x40]
+0x1aa524890:  ff c3 01 91   add	sp, sp, #0x70
+0x1aa524894:  ff 23 03 d5   autibsp
+0x1aa524898:  d0 07 1e ca   eor	x16, lr, lr, lsl #0x1
+0x1aa52489c:  50 00 f0 b6   tbz	x16, #0x3e, loc_1aa5248a4 ; ⤵ 0x8
+0x1aa5248a0:  20 8e 38 d4   brk	#0xc471
+0x1aa5248a4:  ; loc_1aa5248a4
+0x1aa5248a4:  50 fb ff 17   b	__StopServers
+0x1aa5248a8:  00 3d 23 f0   adrp	x0, 0x1f0cc7000
+0x1aa5248ac:  00 c0 0b 91   add	x0, x0, #0x2f0 ; _gLogCategory_AirPlayReceiverServer
+0x1aa5248b0:  41 06 80 52   mov	w1, #0x32
+0x1aa5248b4:  01 40 a0 72   movk	w1, #0x200, lsl #0x10
+0x1aa5248b8:  be 5d 15 95   bl	__LogCategory_Initialize_stub
+0x1aa5248bc:  c0 fb ff 35   cbnz	w0, loc_1aa524834 ; ⤴ -0x88
+0x1aa5248c0:  68 e6 43 39   ldrb	w8, [x19, #0xf9]
+0x1aa5248c4:  28 03 00 34   cbz	w8, loc_1aa524928 ; ⤵ 0x64
+0x1aa5248c8:  c8 f2 42 b9   ldr	w8, [x22, #0x2f0]
+0x1aa5248cc:  1f c9 00 71   cmp	w8, #0x32
+0x1aa5248d0:  cc 02 00 54   b.gt	loc_1aa524928 ; ⤵ 0x58
+0x1aa5248d4:  1f 05 00 31   cmn	w8, #0x1
+0x1aa5248d8:  c0 01 00 54   b.eq	loc_1aa524910 ; ⤵ 0x38
+0x1aa5248dc:  ; loc_1aa5248dc
+0x1aa5248dc:  68 22 40 f9   ldr	x8, [x19, #0x40]
+0x1aa5248e0:  08 31 40 b9   ldr	w8, [x8, #0x30]
+0x1aa5248e4:  e8 03 00 f9   str	x8, [sp]
+0x1aa5248e8:  00 3d 23 f0   adrp	x0, 0x1f0cc7000
+0x1aa5248ec:  00 c0 0b 91   add	x0, x0, #0x2f0 ; _gLogCategory_AirPlayReceiverServer
+0x1aa5248f0:  61 05 00 d0   adrp	x1, 0x1aa5d2000
+0x1aa5248f4:  21 7c 29 91   add	x1, x1, #0xa5f ; "void _StartServers(AirPlayReceiverServerRef)"
+0x1aa5248f8:  63 05 00 d0   adrp	x3, 0x1aa5d2000
+0x1aa5248fc:  63 a4 2a 91   add	x3, x3, #0xaa9 ; "<APUGLPort> Started UGL HTTP server on port %d\n"
+0x1aa524900:  42 06 80 52   mov	w2, #0x32
+0x1aa524904:  02 40 a0 72   movk	w2, #0x200, lsl #0x10
+0x1aa524908:  16 5c 15 95   bl	_LogPrintF_stub
+0x1aa52490c:  07 00 00 14   b	loc_1aa524928 ; ⤵ 0x1c
+0x1aa524910:  ; loc_1aa524910
+0x1aa524910:  00 3d 23 f0   adrp	x0, 0x1f0cc7000
+0x1aa524914:  00 c0 0b 91   add	x0, x0, #0x2f0 ; _gLogCategory_AirPlayReceiverServer
+0x1aa524918:  41 06 80 52   mov	w1, #0x32
+0x1aa52491c:  01 40 a0 72   movk	w1, #0x200, lsl #0x10
+0x1aa524920:  a4 5d 15 95   bl	__LogCategory_Initialize_stub
+0x1aa524924:  c0 fd ff 35   cbnz	w0, loc_1aa5248dc ; ⤴ -0x48
+0x1aa524928:  ; loc_1aa524928
+0x1aa524928:  68 d2 43 39   ldrb	w8, [x19, #0xf4]
+0x1aa52492c:  68 09 00 34   cbz	w8, loc_1aa524a58 ; ⤵ 0x12c
+

@@ -1,0 +1,21 @@
+Executable=/Applications/Raspberry Pi Imager.app/Contents/PlugIns/quick/libqtquickcontrols2fluentwinui3styleplugin.dylib
+Identifier=libqtquickcontrols2fluentwinui3styleplugin
+Format=Mach-O universal (x86_64 arm64)
+CodeDirectory v=20500 size=18806 flags=0x10000(runtime) hashes=581+2 location=embedded
+Hash type=sha256 size=32
+CandidateCDHash sha256=45b84f14b32c92ac1d0131f020817ec0b2eb3cde
+CandidateCDHashFull sha256=45b84f14b32c92ac1d0131f020817ec0b2eb3cde1cd0a1b46a3d7e598ede92f2
+Hash choices=sha256
+CMSDigest=45b84f14b32c92ac1d0131f020817ec0b2eb3cde1cd0a1b46a3d7e598ede92f2
+CMSDigestType=2
+CDHash=45b84f14b32c92ac1d0131f020817ec0b2eb3cde
+Signature size=8999
+Authority=Developer ID Application: Raspberry Pi Trading Ltd (8RDZTRXE62)
+Authority=Developer ID Certification Authority
+Authority=Apple Root CA
+Timestamp=21 Jul 2025 at 12:02:49 PM
+Info.plist=not bound
+TeamIdentifier=8RDZTRXE62
+Runtime Version=14.4.0
+Sealed Resources=none
+Internal requirements count=1 size=204

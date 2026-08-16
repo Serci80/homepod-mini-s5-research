@@ -1,0 +1,5 @@
+AMPDevices.framework
+MobileDevice.framework
+RemotePairingDevice.framework
+RemoteServiceDiscovery.framework
+RemoteXPC.framework

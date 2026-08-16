@@ -1,0 +1,3 @@
+utc=2026-07-15T19:50:54Z
+label=A_ncm_rtsp_after
+udid=<YOUR_UDID>

@@ -1,0 +1,22 @@
+(lldb) target create "/usr/libexec/remotectl"
+Current executable set to '/usr/libexec/remotectl' (arm64e).
+(lldb) image lookup -r -n echo
+9 matches found in /System/Library/Frameworks/Network.framework/Versions/A/Network:
+        Address: Network[0x0000000188a1a9a4] (Network.__TEXT.__text + 1999292)
+        Summary: Network`_nw_quic_connection_get_disable_ecn_echo
+        Address: Network[0x0000000188a1aa58] (Network.__TEXT.__text + 1999472)
+        Summary: Network`_nw_quic_connection_set_disable_ecn_echo
+        Address: Network[0x00000001890dcc20] (Network.__TEXT.__text + 9086008)
+        Summary: Network`nw_quic_connection_get_disable_ecn_echo
+        Address: Network[0x00000001890dc990] (Network.__TEXT.__text + 9085352)
+        Summary: Network`nw_quic_connection_set_disable_ecn_echo
+        Address: Network[0x00000001890dcef8] (Network.__TEXT.__text + 9086736)
+        Summary: Network`nw_quic_get_disable_ecn_echo
+        Address: Network[0x00000001890dceb4] (Network.__TEXT.__text + 9086668)
+        Summary: Network`nw_quic_set_disable_ecn_echo
+        Address: Network[0x0000000188ad9740] (Network.__TEXT.__text + 2781016)
+        Summary: Network`Network.ECN.init(echoEnabled: Swift.Bool, markingEnabled: Swift.Bool, l4sEnabled: Swift.Bool) -> Network.ECN
+        Address: Network[0x0000000188ad9688] (Network.__TEXT.__text + 2780832)
+        Summary: Network`Network.ECN.echoEnabled.getter : Swift.Bool
+        Address: Network[0x0000000188ad9ba4] (Network.__TEXT.__text + 2782140)
+        Summary: Network`Network.ECNPath.echoEnabled.getter : Swift.Bool

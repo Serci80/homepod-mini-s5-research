@@ -1,0 +1,2 @@
+===== 1) idevice_id -l =====
+SKIP: idevice_id nicht installiert (libimobiledevice fehlt im PATH)

@@ -1,0 +1,21 @@
+Executable=/usr/libexec/wspd
+Identifier=com.apple.wspd
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=2407 flags=0x0(none) hashes=70+2 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=6e4f02de2b3d60949d73b057f9d1fa03e2208f72
+CandidateCDHashFull sha256=6e4f02de2b3d60949d73b057f9d1fa03e2208f72a3194569a773bec600a27a18
+Hash choices=sha256
+CMSDigest=6e4f02de2b3d60949d73b057f9d1fa03e2208f72a3194569a773bec600a27a18
+CMSDigestType=2
+CDHash=6e4f02de2b3d60949d73b057f9d1fa03e2208f72
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 4:48:35 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=64

@@ -1,0 +1,21 @@
+Executable=/usr/libexec/ssdupdater
+Identifier=com.apple.ssdupdater
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=589 flags=0x0(none) hashes=13+2 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=9beaa0ec9d671434c1f236738eed1b9b7d8b4ad8
+CandidateCDHashFull sha256=9beaa0ec9d671434c1f236738eed1b9b7d8b4ad841bc6a82062e0257d851949f
+Hash choices=sha256
+CMSDigest=9beaa0ec9d671434c1f236738eed1b9b7d8b4ad841bc6a82062e0257d851949f
+CMSDigestType=2
+CDHash=9beaa0ec9d671434c1f236738eed1b9b7d8b4ad8
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 4:09:11 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=68

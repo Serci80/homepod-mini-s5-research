@@ -1,0 +1,21 @@
+Executable=/usr/libexec/postfix/local
+Identifier=com.apple.local
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=3176 flags=0x0(none) hashes=94+2 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=889d4e9b387c535f9cc6774b8bd3cfce7fcc166c
+CandidateCDHashFull sha256=889d4e9b387c535f9cc6774b8bd3cfce7fcc166c81e078863031a9acf0212f2e
+Hash choices=sha256
+CMSDigest=889d4e9b387c535f9cc6774b8bd3cfce7fcc166c81e078863031a9acf0212f2e
+CMSDigestType=2
+CDHash=889d4e9b387c535f9cc6774b8bd3cfce7fcc166c
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:10:32 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=64

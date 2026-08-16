@@ -1,0 +1,167 @@
+# HomePod IORegistry XML
+# Zeitpunkt: Sa. 11 Juli 2026 16:11:13 CEST
+# Befehl: ioreg -a -p IOUSB -n HomePod
+
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>IOObjectClass</key>
+	<string>IORegistryEntry</string>
+	<key>IOObjectRetainCount</key>
+	<integer>30</integer>
+	<key>IORegistryEntryChildren</key>
+	<array>
+		<dict>
+			<key>IOObjectClass</key>
+			<string>AppleT8132USBXHCI</string>
+			<key>IOObjectRetainCount</key>
+			<integer>36</integer>
+			<key>IORegistryEntryID</key>
+			<integer>4294968356</integer>
+			<key>IORegistryEntryLocation</key>
+			<string>00000000</string>
+			<key>IORegistryEntryName</key>
+			<string>AppleT8132USBXHCI</string>
+			<key>IOServiceBusyState</key>
+			<integer>0</integer>
+			<key>IOServiceBusyTime</key>
+			<integer>5705291</integer>
+			<key>IOServiceState</key>
+			<integer>30</integer>
+		</dict>
+		<dict>
+			<key>IOObjectClass</key>
+			<string>AppleT8132USBXHCI</string>
+			<key>IOObjectRetainCount</key>
+			<integer>88</integer>
+			<key>IORegistryEntryChildren</key>
+			<array>
+				<dict>
+					<key>Device Speed</key>
+					<integer>2</integer>
+					<key>IOCFPlugInTypes</key>
+					<dict>
+						<key><UUID_REDACTED></key>
+						<string>IOUSBHostFamily.kext/Contents/PlugIns/IOUSBLib.bundle</string>
+					</dict>
+					<key>IOObjectClass</key>
+					<string>IOUSBHostDevice</string>
+					<key>IOObjectRetainCount</key>
+					<integer>55</integer>
+					<key>IOPowerManagement</key>
+					<dict>
+						<key>CapabilityFlags</key>
+						<integer>32768</integer>
+						<key>CurrentPowerState</key>
+						<integer>2</integer>
+						<key>DevicePowerState</key>
+						<integer>2</integer>
+						<key>DriverPowerState</key>
+						<integer>0</integer>
+						<key>MaxPowerState</key>
+						<integer>2</integer>
+						<key>PowerOverrideOn</key>
+						<true/>
+					</dict>
+					<key>IORegistryEntryID</key>
+					<integer>4294971810</integer>
+					<key>IORegistryEntryLocation</key>
+					<string>01100000</string>
+					<key>IORegistryEntryName</key>
+					<string>HomePod</string>
+					<key>IOServiceBusyState</key>
+					<integer>0</integer>
+					<key>IOServiceBusyTime</key>
+					<integer>261469750</integer>
+					<key>IOServiceDEXTEntitlements</key>
+					<array>
+						<array>
+							<string>com.apple.developer.driverkit.transport.usb</string>
+						</array>
+					</array>
+					<key>IOServiceState</key>
+					<integer>30</integer>
+					<key>SupportsIPhoneOS</key>
+					<true/>
+					<key>USB Address</key>
+					<integer>1</integer>
+					<key>USB Product Name</key>
+					<string>HomePod</string>
+					<key>USB Serial Number</key>
+					<string>00008006<YOUR_ECID></string>
+					<key>USB Vendor Name</key>
+					<string>Apple Inc.</string>
+					<key>USBPortType</key>
+					<integer>5</integer>
+					<key>USBSpeed</key>
+					<integer>3</integer>
+					<key>UsbAppleDeviceECID</key>
+					<integer>6969976034639918</integer>
+					<key>UsbDeviceSignature</key>
+					<data>
+					rAWwEgEFMDAwMDgwMDYwMDE4QzMyODAxQTM0
+					MDJFAAAA//4CAg0ACgAB
+					</data>
+					<key>UsbPowerSinkAllocation</key>
+					<integer>500</integer>
+					<key>bDeviceClass</key>
+					<integer>0</integer>
+					<key>bDeviceProtocol</key>
+					<integer>0</integer>
+					<key>bDeviceSubClass</key>
+					<integer>0</integer>
+					<key>bMaxPacketSize0</key>
+					<integer>64</integer>
+					<key>bNumConfigurations</key>
+					<integer>1</integer>
+					<key>bcdDevice</key>
+					<integer>1281</integer>
+					<key>bcdUSB</key>
+					<integer>528</integer>
+					<key>iManufacturer</key>
+					<integer>1</integer>
+					<key>iProduct</key>
+					<integer>2</integer>
+					<key>iSerialNumber</key>
+					<integer>3</integer>
+					<key>idProduct</key>
+					<integer>4784</integer>
+					<key>idVendor</key>
+					<integer>1452</integer>
+					<key>kUSBAddress</key>
+					<integer>1</integer>
+					<key>kUSBCurrentConfiguration</key>
+					<integer>1</integer>
+					<key>kUSBProductString</key>
+					<string>HomePod</string>
+					<key>kUSBSerialNumberString</key>
+					<string>00008006<YOUR_ECID></string>
+					<key>kUSBVendorString</key>
+					<string>Apple Inc.</string>
+					<key>locationID</key>
+					<integer>17825792</integer>
+					<key>sessionID</key>
+					<integer>120833744888</integer>
+				</dict>
+			</array>
+			<key>IORegistryEntryID</key>
+			<integer>4294968483</integer>
+			<key>IORegistryEntryLocation</key>
+			<string>01000000</string>
+			<key>IORegistryEntryName</key>
+			<string>AppleT8132USBXHCI</string>
+			<key>IOServiceBusyState</key>
+			<integer>0</integer>
+			<key>IOServiceBusyTime</key>
+			<integer>548604125</integer>
+			<key>IOServiceState</key>
+			<integer>30</integer>
+		</dict>
+	</array>
+	<key>IORegistryEntryID</key>
+	<integer>4294967552</integer>
+	<key>IORegistryEntryName</key>
+	<string>Root</string>
+</dict>
+</plist>

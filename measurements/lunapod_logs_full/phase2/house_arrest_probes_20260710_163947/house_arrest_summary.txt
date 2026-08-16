@@ -1,0 +1,6 @@
+VEND_FAIL	VendContainer	com.apple.DiagnosticsService	err=InstallationLookupFailed
+VEND_FAIL	VendDocuments	com.apple.DiagnosticsService	err=InstallationLookupFailed
+VEND_FAIL	VendContainer	com.apple.HPSetup	err=InstallationLookupFailed
+VEND_FAIL	VendDocuments	com.apple.HPSetup	err=InstallationLookupFailed
+VEND_FAIL	VendContainer	com.apple.Music	err=InstallationLookupFailed
+VEND_FAIL	VendDocuments	com.apple.NowPlayingCap	err=InstallationLookupFailed

@@ -1,0 +1,21 @@
+Executable=/System/Library/PrivateFrameworks/StreamingExtractor.framework/Versions/A/XPCServices/STExtractionService.xpc/Contents/MacOS/STExtractionService
+Identifier=com.apple.STExtractionService
+Format=bundle with Mach-O universal (x86_64 arm64)
+CodeDirectory v=20400 size=1046 flags=0x0(none) hashes=22+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=74d19c99528e78cfb173e7a8de6d34501e5e3195
+CandidateCDHashFull sha256=74d19c99528e78cfb173e7a8de6d34501e5e31954272bf0e74b49d3a0de8031d
+Hash choices=sha256
+CMSDigest=74d19c99528e78cfb173e7a8de6d34501e5e31954272bf0e74b49d3a0de8031d
+CMSDigestType=2
+CDHash=74d19c99528e78cfb173e7a8de6d34501e5e3195
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 4:08:49 AM
+Info.plist entries=21
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=80

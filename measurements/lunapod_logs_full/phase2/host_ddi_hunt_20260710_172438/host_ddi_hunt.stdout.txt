@@ -1,0 +1,223 @@
+HUNT_START	host_ddi_asset_hunt
+purpose	tools_vs_apple_input_verdict
+ts_utc	2026-07-10T17:24:38Z
+target_product_type	AudioAccessory5,1
+target_identity	b520ap board=34(0x22) chip=32774(0x8006)
+xcode_select	/Applications/Xcode.app/Contents/Developer
+xcode_version	Xcode 26.1.1 Build version 17B100 
+
+SECTION	xcode_installs
+xcode_app	/Applications/Xcode.app
+
+SECTION	toolchain_paths
+path_coredevice	/Library/Developer/PrivateFrameworks/CoreDevice.framework/Versions/A/CoreDevice	exists=yes
+path_devicectl	/usr/bin/devicectl
+path_ddi_root	/Library/Developer/DeveloperDiskImages	exists=yes
+path_candidate_ddis	/Library/Developer/CoreDevice/CandidateDDIs	exists=yes
+note	coredevice_lives_under	/Library/Developer/PrivateFrameworks (not /System)
+
+SECTION	devicectl_manage_ddis
+manage_ddis_cli	yes
+manage_ddis_help	Provides commands to clean out the existing set of developer disk images
+manage_ddis_help	present on the host and to update the set of DDIs present on the host (given a
+manage_ddis_help	SUBCOMMANDS:
+manage_ddis_help	  clean                   Removes any developer disk images installed on the
+manage_ddis_help	  update                  Update the DDIs installed on the host.
+
+SECTION	preferredDDI
+preferredDDI	Host CoreDevice version: 477.39
+preferredDDI	The DDI used for the iOS platform:
+preferredDDI	• hostDDI: file:///Library/Developer/DeveloperDiskImages/iOS_DDI/
+preferredDDI	▿ ddiMetadata:
+preferredDDI	    • buildUpdate: 17B100
+preferredDDI	    • contentIsCompatible: true
+preferredDDI	    • coreDeviceVersionChecksIncludeDevelopmentRevision: true
+preferredDDI	    • developmentRevision: 0
+preferredDDI	    • enforcingCoreDeviceVersionChecks: true
+preferredDDI	    • platform: iOS
+preferredDDI	    ▿ projectMetadata:
+preferredDDI	        • Citrine-1400
+preferredDDI	        • CoreDevice-477.39
+preferredDDI	        • DTDeveloperDiskImageSupport-14.0.0
+preferredDDI	        • DTOCMock-23002
+preferredDDI	        • GPUToolsDevice_DDI-311.2
+preferredDDI	        • JetsamProperties-2648.0.21
+preferredDDI	        • LiveExecutionResultsLogger-20100
+preferredDDI	        • Mercury-65
+preferredDDI	        • Playgrounds-11
+preferredDDI	        • XCTest-24419
+preferredDDI	    • isUsable: true
+preferredDDI	    • variant: external
+preferredDDI	WARNING: No DDI was found for the macOS platform.
+preferredDDI	The DDI used for the tvOS platform:
+preferredDDI	• hostDDI: file:///Library/Developer/DeveloperDiskImages/tvOS_DDI/
+preferredDDI	▿ ddiMetadata:
+preferredDDI	    • buildUpdate: 17B100
+preferredDDI	    • contentIsCompatible: true
+preferredDDI	    • coreDeviceVersionChecksIncludeDevelopmentRevision: true
+preferredDDI	    • developmentRevision: 0
+preferredDDI	    • enforcingCoreDeviceVersionChecks: true
+preferredDDI	    • platform: tvOS
+preferredDDI	    ▿ projectMetadata:
+preferredDDI	        • Citrine-1400
+preferredDDI	        • CoreDevice-477.39
+preferredDDI	        • DTDeveloperDiskImageSupport-14.0.0
+preferredDDI	        • DTOCMock-23002
+preferredDDI	        • GPUToolsDevice_DDI-311.2
+preferredDDI	        • JetsamProperties-2648.0.21
+preferredDDI	        • LiveExecutionResultsLogger-20100
+preferredDDI	        • Mercury-65
+preferredDDI	        • Playgrounds-11
+preferredDDI	        • XCTest-24419
+preferredDDI	    • isUsable: true
+preferredDDI	    • variant: external
+preferredDDI	The DDI used for the watchOS platform:
+preferredDDI	• hostDDI: file:///Library/Developer/DeveloperDiskImages/watchOS_DDI/
+preferredDDI	▿ ddiMetadata:
+preferredDDI	    • buildUpdate: 17B100
+preferredDDI	    • contentIsCompatible: true
+preferredDDI	    • coreDeviceVersionChecksIncludeDevelopmentRevision: true
+preferredDDI	    • developmentRevision: 0
+preferredDDI	    • enforcingCoreDeviceVersionChecks: true
+preferredDDI	    • platform: watchOS
+preferredDDI	    ▿ projectMetadata:
+preferredDDI	        • Citrine-1400
+preferredDDI	        • CoreDevice-477.39
+preferredDDI	        • DTDeveloperDiskImageSupport-14.0.0
+preferredDDI	        • DTOCMock-23002
+preferredDDI	        • GPUToolsDevice_DDI-311.2
+preferredDDI	        • JetsamProperties-2648.0.21
+preferredDDI	        • LiveExecutionResultsLogger-20100
+preferredDDI	        • Mercury-65
+preferredDDI	        • Playgrounds-11
+preferredDDI	        • XCTest-24419
+preferredDDI	    • isUsable: true
+preferredDDI	    • variant: external
+preferredDDI	The DDI used for the visionOS platform:
+preferredDDI	• hostDDI: file:///Library/Developer/DeveloperDiskImages/xrOS_DDI/
+preferredDDI	▿ ddiMetadata:
+preferredDDI	    • buildUpdate: 17B100
+preferredDDI	    • contentIsCompatible: true
+preferredDDI	    • coreDeviceVersionChecksIncludeDevelopmentRevision: true
+preferredDDI	    • developmentRevision: 0
+preferredDDI	    • enforcingCoreDeviceVersionChecks: true
+preferredDDI	    • platform: xrOS
+preferredDDI	    ▿ projectMetadata:
+preferredDDI	        • Citrine-1400
+preferredDDI	        • CoreDevice-477.39
+preferredDDI	        • DTDeveloperDiskImageSupport-14.0.0
+preferredDDI	        • DTOCMock-23002
+preferredDDI	        • GPUToolsDevice_DDI-311.2
+preferredDDI	        • JetsamProperties-2648.0.21
+preferredDDI	        • LiveExecutionResultsLogger-20100
+preferredDDI	        • Mercury-65
+preferredDDI	        • Playgrounds-11
+preferredDDI	        • XCTest-24419
+preferredDDI	    • isUsable: true
+preferredDDI	    • variant: external
+preferredDDI_platforms_summary	The DDI used for the iOS platform:,iOS,The DDI used for the tvOS platform:,tvOS,The DDI used for the watchOS platform:,watchOS,The DDI used for the visionOS platform:,xrOS
+
+SECTION	installed_ddi_platforms
+ddi_installed	iOS_DDI	platform=iOS	build=17B100
+ddi_installed	tvOS_DDI	platform=tvOS	build=17B100
+ddi_installed	watchOS_DDI	platform=watchOS	build=17B100
+ddi_installed	xrOS_DDI	platform=xrOS	build=17B100
+ddi_dir	total 0
+ddi_dir	drwxr-xr-x  6 root  wheel  192 Feb  7 19:32 .
+ddi_dir	drwxr-xr-x  8 root  wheel  256 Feb  7 19:32 ..
+ddi_dir	drwxr-xr-x  4 root  wheel  128 Nov  7  2025 iOS_DDI
+ddi_dir	drwxr-xr-x  4 root  wheel  128 Nov  7  2025 tvOS_DDI
+ddi_dir	drwxr-xr-x  4 root  wheel  128 Nov  7  2025 watchOS_DDI
+ddi_dir	drwxr-xr-x  4 root  wheel  128 Nov  7  2025 xrOS_DDI
+candidate	total 151176
+candidate	drwxr-xr-x  10 root  wheel       320 Feb  7 19:31 .
+candidate	drwxr-xr-x   3 root  wheel        96 Feb  7 19:31 ..
+candidate	drwxr-xr-x   3 root  wheel        96 Nov  7  2025 iOS
+candidate	-rw-r--r--   1 root  wheel  20612491 Jan  1  1970 iOS_DDI.dmg
+candidate	drwxr-xr-x   3 root  wheel        96 Nov  7  2025 tvOS
+candidate	-rw-r--r--   1 root  wheel  20466542 Jan  1  1970 tvOS_DDI.dmg
+candidate	drwxr-xr-x   3 root  wheel        96 Nov  7  2025 watchOS
+candidate	-rw-r--r--   1 root  wheel  19117134 Jan  1  1970 watchOS_DDI.dmg
+candidate	drwxr-xr-x   3 root  wheel        96 Nov  7  2025 xrOS
+candidate	-rw-r--r--   1 root  wheel  17197264 Jan  1  1970 xrOS_DDI.dmg
+
+SECTION	apple_input_search
+input_audioOS_DDI_dir	no
+input_pattern	AudioAccessory5,1	hits=0
+input_pattern	AudioAccessory5	hits=0
+input_pattern	audioOS_DDI	hits=0
+input_pattern	audioOS	hits=0
+input_pattern	B520AP	hits=0
+input_pattern	b520ap	hits=0
+
+SECTION	manifest_product_types
+manifest_audioaccessory_hit	none
+manifest_AudioAccessory5_1	no
+
+SECTION	manifest_board_chip_note
+note	HomePod needs ApBoardID=0x22 (34 dec) + ApChipID=0x8006 + AudioAccessory5,1
+note	tvOS_DDI AppleTV5,3: ApBoardID=0x34 (52 dec) + ApChipID=0x7000 — similar digit, wrong device
+note	watchOS_DDI: ApChipID=0x8006 exists for Watch*, not with board 0x22 / AudioAccessory5,1
+manifest_snip	tvOS_DDI	      "ApBoardID" => "0x34"
+manifest_snip	watchOS_DDI	      "ApChipID" => "0x8006"
+manifest_snip	watchOS_DDI	      "ApChipID" => "0x8006"
+manifest_snip	watchOS_DDI	      "ApChipID" => "0x8006"
+manifest_snip	watchOS_DDI	      "ApChipID" => "0x8006"
+manifest_snip	watchOS_DDI	      "ApChipID" => "0x8006"
+manifest_snip	watchOS_DDI	      "ApChipID" => "0x8006"
+manifest_snip	watchOS_DDI	      "ApChipID" => "0x8006"
+manifest_snip	watchOS_DDI	      "ApChipID" => "0x8006"
+manifest_snip	watchOS_DDI	      "ApChipID" => "0x8006"
+manifest_snip	watchOS_DDI	      "ApChipID" => "0x8006"
+manifest_snip	watchOS_DDI	      "ApChipID" => "0x8006"
+manifest_snip	watchOS_DDI	      "ApChipID" => "0x8006"
+manifest_snip	watchOS_DDI	      "ApBoardID" => "0x34"
+manifest_snip	watchOS_DDI	      "ApBoardID" => "0x22"
+
+SECTION	coredevice_capabilities
+coredevice_cap	$s10CoreDevice22ManageHostDDIsProtocolP
+coredevice_cap	ActionManageHostDDIsCapabilityImplementation
+coredevice_cap	ManageHostDDIsCapability
+coredevice_cap	ManageHostDDIsProtocol
+coredevice_cap	RemoveHostDDIsAction
+coredevice_cap	RemoveHostDDIsResult
+coredevice_cap	UpdateHostDDIsAction
+coredevice_cap	UpdateHostDDIsActionOptions
+coredevice_cap	UpdateHostDDIsOptions
+coredevice_cap	UpdateHostDDIsResult
+coredevice_cap	candidateDDIDirectories
+coredevice_cap	com.apple.coredevice.action.removehostddis
+coredevice_cap	com.apple.coredevice.action.updatehostddis
+coredevice_cap	com.apple.dt.coredevice.removehostddis
+coredevice_cap	com.apple.dt.coredevice.updatehostddis
+coredevice_cap	comparingDDIsAgainstHostDDIs
+coredevice_cap	hostDDI
+coredevice_product	AudioAccessory1,2
+coredevice_product	AudioAccessory99,1
+
+SECTION	mobiledevice_product_types
+md_product	AudioAccessory
+md_product	AudioAccessory1,1
+md_product	AudioAccessory1,2
+md_product	AudioAccessory5,1
+md_product	AudioAccessory6,1
+md_product	AudioAccessory99,1
+md_product	AudioAccessory99,2
+
+SECTION	VERDICT
+check	devicectl	yes
+check	devicectl_manage_ddis	yes
+check	coredevice_binary	yes
+check	coredevice_manage_host_ddis	yes
+check	ddi_root	yes
+check	candidate_ddis	yes
+check	preferredDDI	yes
+check	audioOS_DDI_dir	no
+check	AudioAccessory5_1_files	0
+check	b520ap_files	0
+check	manifest_AudioAccessory5_1	no
+tools_present	yes
+apple_input_AudioAccessory5_1	no
+CONCLUSION_CODE	TOOLS_OK_INPUT_MISSING
+CONCLUSION	Werkzeug vorhanden, Apple-Input für AudioAccessory5,1 fehlt
+HUNT_END	rc=0

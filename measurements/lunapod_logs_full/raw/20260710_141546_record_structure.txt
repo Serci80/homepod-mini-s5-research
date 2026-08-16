@@ -1,0 +1,78 @@
+size	35216
+size_mod_16	0
+sha256	bfe7afc180ec190f705093abbf3a7c43125524dfbae9aafa16bcfe899a442590
+entropy	0.959840
+zero_bytes	32223
+nonzero_bytes	2993
+trailing_zero_bytes	13019
+record_size_assumed	16
+record_count	2201
+unique_tag_field0	589
+field1_histogram	{0: 1851, 1: 295, 2: 8, 4: 6, 5: 9, 6: 2, 8: 4, 10: 9, 16: 6, 22: 1, 30: 1, 32: 3, 45: 1, 64: 1, 100: 1, 160: 1, 256: 1, 161020: 1}
+tag_histogram_top30:
+  tag=0	hex=0x0	count=1545
+  tag=2	hex=0x2	count=7
+  tag=1	hex=0x1	count=6
+  tag=3	hex=0x3	count=4
+  tag=4	hex=0x4	count=4
+  tag=8	hex=0x8	count=4
+  tag=24	hex=0x18	count=4
+  tag=61	hex=0x3d	count=4
+  tag=5	hex=0x5	count=3
+  tag=7	hex=0x7	count=3
+  tag=11	hex=0xb	count=3
+  tag=17	hex=0x11	count=3
+  tag=28	hex=0x1c	count=3
+  tag=27	hex=0x1b	count=2
+  tag=10	hex=0xa	count=2
+  tag=12	hex=0xc	count=2
+  tag=13	hex=0xd	count=2
+  tag=14	hex=0xe	count=2
+  tag=30	hex=0x1e	count=2
+  tag=36	hex=0x24	count=2
+  tag=41	hex=0x29	count=2
+  tag=42	hex=0x2a	count=2
+  tag=45	hex=0x2d	count=2
+  tag=335	hex=0x14f	count=2
+  tag=49	hex=0x31	count=2
+  tag=57	hex=0x39	count=2
+  tag=69	hex=0x45	count=2
+  tag=72	hex=0x48	count=2
+  tag=81	hex=0x51	count=2
+  tag=20260	hex=0x4f24	count=2
+first_24_records:
+  off=0x0000	tag=1	field1=1	value=9223372036854775809	hex=0x8000000000000001
+  off=0x0010	tag=2	field1=1	value=293221137	hex=0x117a3311
+  off=0x0020	tag=3	field1=1	value=240913391	hex=0xe5c0bef
+  off=0x0030	tag=4	field1=1	value=888648279	hex=0x34f7b257
+  off=0x0040	tag=5	field1=1	value=572045777	hex=0x2218b9d1
+  off=0x0050	tag=6	field1=1	value=30866011	hex=0x1d6fa5b
+  off=0x0060	tag=27	field1=1	value=285736491	hex=0x1107fe2b
+  off=0x0070	tag=99	field1=1	value=0	hex=0x0
+  off=0x0080	tag=107	field1=1	value=0	hex=0x0
+  off=0x0090	tag=191	field1=1	value=278245626	hex=0x1095b0fa
+  off=0x00a0	tag=7	field1=1	value=1376922750	hex=0x52122c7e
+  off=0x00b0	tag=8	field1=1	value=2131668	hex=0x2086d4
+  off=0x00c0	tag=9	field1=1	value=128	hex=0x80
+  off=0x00d0	tag=10	field1=1	value=617	hex=0x269
+  off=0x00e0	tag=11	field1=1	value=512	hex=0x200
+  off=0x00f0	tag=12	field1=1	value=3428544	hex=0x3450c0
+  off=0x0100	tag=13	field1=1	value=4198400	hex=0x401000
+  off=0x0110	tag=14	field1=10	value=210978841	hex=0xc934819
+  off=0x0120	tag=23375014	field1=0	value=48228664	hex=0x2dfe938
+  off=0x0130	tag=5922136	field1=0	value=1626550	hex=0x18d1b6
+  off=0x0140	tag=1736135	field1=0	value=388699	hex=0x5ee5b
+  off=0x0150	tag=564889	field1=0	value=400209	hex=0x61b51
+  off=0x0160	tag=0	field1=0	value=42949672975	hex=0xa0000000f
+  off=0x0170	tag=99170718	field1=0	value=8591079	hex=0x8316e7
+last_nonzero_record	off=0x56b0	tag=1410	field1=1	value=0
+all_zero_records	1374
+non_zero_records	827
+tags_once	544
+tags_gt1	45
+first8_hex	0100000001000000
+is_bplist00	False
+is_gzip	False
+leading_byte	0x01
+max_tag	1621584802
+min_tag	0

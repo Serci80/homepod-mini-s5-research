@@ -1,0 +1,21 @@
+Executable=/System/Library/Frameworks/MediaPlayer.framework/Versions/A/PlugIns/MediaPlayerDiagnosticExtension.appex/Contents/MacOS/MediaPlayerDiagnosticExtension
+Identifier=com.apple.MediaPlayer.DiagnosticExtension
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=770 flags=0x0(none) hashes=13+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=0c219223ccfdef085a57dabaa1cf27fd9650b676
+CandidateCDHashFull sha256=0c219223ccfdef085a57dabaa1cf27fd9650b67644cd6ccf88f830d3fc0937ef
+Hash choices=sha256
+CMSDigest=0c219223ccfdef085a57dabaa1cf27fd9650b67644cd6ccf88f830d3fc0937ef
+CMSDigestType=2
+CDHash=0c219223ccfdef085a57dabaa1cf27fd9650b676
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:33:29 AM
+Info.plist entries=22
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=92

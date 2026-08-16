@@ -1,0 +1,324 @@
+=== MD PutIntoDFU / reboot strings ===
+15AMDeviceProxyCFIP23__MDRemoteServiceDeviceE
+Can't get DFU file for NULL options
+Can't restore DFU device with NULL prepared boot options
+Can't restore Port DFU device with NULL prepared boot options
+Entering recovery mode
+EnterRecovery
+Could not enter recovery mode for device %u: %s
+MDRemoteServiceProxy IPC Error: %@
+MDRemoteServiceDeviceLoadBaseProperties
+[MDRemoteServiceRebootToRecovery] MDRemoteServiceProxy returned an error: %@
+[MDRemoteServiceCopyPreflightDictionaryWithPayload] MDRemoteServiceProxy returned an error: %@
+com.apple.MDRemoteServiceSupport
+com.apple.MDRemoteServiceSupport.mapper
+com.apple.MDRemoteServiceSupport.rsdBrowser
+com.apple.MDRemoteServiceSupport.rsdEvent
+MDRemoteServiceDevice
+MDRemoteServiceProxy returned an error: %@
+kAMDRemoteServicesUnsupportedByHostError
+Can't return DFU mode device from NULL restorable
+Can't return DFU mode device for NULL restorable
+Can't return DFU device since device is not in DFU mode
+Can't get MDRemoteServiceDeviceRef with NULL restorable
+Can't get MDRemoteServiceDeviceRef with NULL proxy
+Can't add DFU devices with NULL dictionary
+Can't generate fake tracking identifier for device that's not of type recovery or DFU
+Can't generate fake tracking identifier for device that's not of type recovery, DFU, or Port DFU
+Couldn't generate a deviceKey for an MDRemoteServiceDeviceRef.
+mdrsDevice:%p attached to restorableDevice:%p, ECID:0x%lX
+AMRestorableDeviceRebootToRecovery
+mdrsDevice:%p detached from restorableDevice:%p, ECID:0x%lX
+Can't restore device in this state - please reboot into Recovery or DFU
+Can't reboot with NULL mdrsDevice
+Can't reboot to recovery with NULL restorableDevice
+Can't reboot to recovery with NULL mdrsDevice
+Can't copy properties with NULL mdrsDevice
+Failed to get properties from mdrsDevice
+MDRemoteServiceDeviceProvider
+MDRemoteServiceDeviceProviderProtocol
+MDRemoteServiceSupportProtocol
+MDRemoteServiceDeviceProviderRemotePairing
+T^{__MDRemoteServiceDevice=},N,V_remoteServiceDevice
+T^{__MDRemoteServiceDevice=},R,N,V_mdRemoteServiceDevice
+_mdRemoteServiceDevice
+copyMDRemoteServiceDevice
+initWithMDRemoteServiceDevice:
+mdRemoteServiceDevice
+refreshMDRemoteServiceDevice
+^{__MDRemoteServiceDevice=}16@0:8
+@24@0:8^{__MDRemoteServiceDevice=}16
+^{__MDRemoteServiceDevice=}
+v24@0:8^{__MDRemoteServiceDevice=}16
+
+=== CoreDevice EnterDFU ===
+ButtonHIDCapability
+DigitizerHIDCapability
+GamepadHIDCapability
+EnterDFUAction
+KeyboardHIDCapability
+OrientationControlCapability
+PointerHIDCapability
+ScrollHIDCapability
+AuthListingIdentifiersCapability
+CollectDeviceDiagnosticsCapability
+CreateServiceConnectionCapability
+CreateServiceSocketCapability
+DefaultUserCredentialsCapability
+DisplayInfoCapability
+EnterDFUCapability
+FeatureFlagsCapability
+FetchAppIconsCapability
+FetchDDIMetadataCapability
+FetchSymbolsCapability
+FirmwareVariableCapability
+HIDDeviceCapability
+InstallAppCapability
+InstallRootCapability
+InternalRestoreOSCapability
+ListAppsCapability
+ListFilesCapability
+ListProcessesCapability
+LockStateCapability
+MobileGestaltQueryCapability
+PostDarwinNotificationCapability
+SendMemoryWarningCapability
+SendSignalCapability
+SnapshotCreationCapability
+SnapshotFetchScreenshotsCapability
+SnapshotRemoveCapability
+SnapshotResumeCapability
+SnapshotSetNameCapability
+TagsCapability
+TransferFilesCapability
+UninstallAppCapability
+UninstallRootCapability
+UniversalHIDServicePoolCapability
+ActionBasedDeviceCapabilityImplementation
+ActionCollectDeviceDiagnosticsCapabilityImplementation
+ActionFetchAppIconsCapabilityImplementation
+ActionListFilesCapabilityImplementation
+ActionTransferFilesCapabilityImplementation
+EnterDFU
+CoreDeviceCapabilityImplementations
+RSDCapabilityHandler
+DeviceCapability
+CapabilityStaticMember
+DeviceCapabilityProtocol
+DeviceCapabilityImplementation
+CapabilityImplementationProvider
+DeviceCapabilityImplementationProvider
+HostCapabilityImplementationProvider
+ManageHostDDIsCapability
+TrainNameForBuildUpdateCapability
+ActionBasedHostCapabilityImplementation
+ActionManageHostDDIsCapabilityImplementation
+HostCapability
+HostCapabilityProtocol
+HostCapabilityImplementation
+ device capability targeting 
+Unsupported capability. Please use getImplementation(for: .installRoot) instead
+ to 'any DeviceCapabilityProtocol'
+ to '[any HostCapabilityProtocol]' for caching.
+ host capability.
+CapabilityFeatureIdentifier
+com.apple.coredevice.action.enterdfu
+ActionInstallAppCapabilityImplementation
+CoreDevice/HIDCapabilityUtils.swift
+Failed to put the device into DFU mode.
+_TtC10CoreDevice20RSDCapabilityHandler
+pluginDeviceCapabilityImplementationProviders
+capabilityImplementations
+capability
+AudioAccessory1,2
+AudioAccessory99,1
+RemoteDevice: Capability (%{public}s) is not currently supported by this device (UUID: %{public}s).
+10capability_
+10capability_
+10capability_
+$s10CoreDevice0B10CapabilityP
+$s10CoreDevice8EnterDFUP
+$s10CoreDevice0B18CapabilityProtocolP
+$s10CoreDevice0B24CapabilityImplementationP
+$s10CoreDevice32CapabilityImplementationProviderP
+$s10CoreDevice0B32CapabilityImplementationProviderP
+$s10CoreDevice36HostCapabilityImplementationProviderP
+$s10CoreDevice14HostCapabilityP
+$s10CoreDevice22HostCapabilityProtocolP
+$s10CoreDevice28HostCapabilityImplementationP
+pluginDeviceCapabilityImplementationProviders
+capabilityImplementations
+capability
+capability
+
+=== AMPDevicesAgent recovery path ===
+kRestoringWaitingForMobileRestoreRestore
+kRestoringWaitingForMobileRestoreCommitStashBag
+AMPDevicesAgent: Using MobileRestore state machine
+mState == kRestoringWaitingForMobileRestoreCommitStashBag
+(mState == kUpdating) || (mState == kRestoringWaitingForRecoveryModeAppearance) || (mState == kRestoringWaitingForMobileRestoreRestore)
+AMPDevicesAgent: Entering recovery mode, device %p
+::AMRecoveryModeDeviceSetAutoBoot(mRecoveryDeviceRef, false) == kAMRestoreNoError
+::AMRecoveryModeDeviceReboot(mRecoveryDeviceRef) == kAMRestoreNoError
+::AMRecoveryModeDeviceSetAutoBoot(recoveryDeviceRef, true) == kAMRestoreNoError
+::AMRecoveryModeDeviceReboot(recoveryDeviceRef) == kAMRestoreNoError
+((mobileDeviceDFUProductTypeID != 0) && (mobileDeviceRecoveryProductTypeID == 0)) || ((mobileDeviceDFUProductTypeID == 0) && (mobileDeviceRecoveryProductTypeID != 0))
+MobileDeviceReverseDFUProductTypeIDs
+deviceUpdaterFamilyInfo.mobileDeviceRecoveryProductTypeID == 0
+(deviceUpdaterFamilyInfo.mobileDeviceDFUProductTypeID != 0) || (deviceUpdaterFamilyInfo.mobileDeviceRecoveryProductTypeID != 0)
+(deviceSoftwareType == kDeviceSoftwareTypeCarrierInfo) || (deviceUpdaterFamilyInfo.mobileDeviceDFUProductTypeID != 0)
+outRecoveryProductTypeID != nullptr
+recoveryProductTypeIDsDictionary != nullptr
+AudioAccessory
+AMDeviceEnterRecovery failed (0x%08X)
+FactoryActivated
+recoveryProductTypeID != 0
+mRestorableBootedOSDevicesArray != nullptr
+BootedOS
+(UInt32)(device->deviceInfo.versionInfo.dfuProductTypeID != 0) + (UInt32)(device->deviceInfo.versionInfo.recoveryProductTypeID != 0) == 1
+unknown family ID; using MobileRestore
+Failed to register for MobileRestore notifications!
+Failed to unregister with MobileRestore!
+%{public}s of ECID 0x%016llX product type ID 0x%x %{public}s mode; %{public}susing MobileRestore
+Duplicate BootedOS appearance!
+unsupported device class
+objectIDForBootedOSDevice:
+objectIDForDevice:onlyBootedOSMode:onlySetupComplete:
+processRequestBlockOnMainThread:forDevice:onlyBootedOSMode:waitForDevice:withTimeoutBlock:
+
+=== Discovery Agent ===
+_AMRestorableDeviceCopyProductString
+_AMRestorableDeviceCopySerialNumber
+_AMRestorableDeviceGetChipID
+_AMRestorableDeviceGetDeviceClass
+_AMRestorableDeviceGetECID
+_AMRestorableDeviceGetLocationID
+_AMRestorableDeviceGetProductID
+_AMRestorableDeviceGetProductType
+_AMRestorableDeviceGetState
+_AMRestorableDeviceRegisterForNotificationsForDevices
+_AMRestorableDeviceUnregisterForNotifications
+_AMRestoreEnableExtraDFUDevices
+_kAMRestorableInvalidClientID
+_AMRestorableDeviceCopyProductString
+_AMRestorableDeviceCopySerialNumber
+_AMRestorableDeviceGetChipID
+_AMRestorableDeviceGetDeviceClass
+_AMRestorableDeviceGetECID
+_AMRestorableDeviceGetLocationID
+_AMRestorableDeviceGetProductID
+_AMRestorableDeviceGetProductType
+_AMRestorableDeviceGetState
+_AMRestorableDeviceRegisterForNotificationsForDevices
+_AMRestorableDeviceUnregisterForNotifications
+_AMRestoreEnableExtraDFUDevices
+_kAMRestorableInvalidClientID
+iPodDFU-%04X-%08X
+iPod DFU discovered
+iPod DFU disappeared
+AudioAccessory
+switching to recovery mode for device %{public}@
+AMRestoreEnableExtraDFUDevices(): %d
+handleIPodDFURestorableDeviceEvent: %{public}@ %{public}@
+ignoring DFU device event; update/restore in progress for this device
+handleIPodDFURestorableDeviceEvent:withDevice:
+
+=== AMPDevicesAgent AMRestorable/AMRestore/Enter imports ===
+_AMDFUModeDeviceCopyAuthInstallPreflightOptions
+_AMDFUModeDeviceGetECID
+_AMDFUModeDeviceGetLocationID
+_AMDFUModeDeviceGetProductID
+_AMDFUModeDeviceGetProductType
+_AMDFUModeDeviceGetSecurityEpoch
+_AMDFUModeDeviceRequestAbbreviatedSendSync
+_AMDeviceEnterRecovery
+_AMRecoveryModeDeviceCopyAuthInstallPreflightOptions
+_AMRecoveryModeDeviceCopyIMEI
+_AMRecoveryModeDeviceCopySerialNumber
+_AMRecoveryModeDeviceGetECID
+_AMRecoveryModeDeviceGetLocationID
+_AMRecoveryModeDeviceGetProductType
+_AMRecoveryModeDeviceGetSecurityEpoch
+_AMRecoveryModeDeviceReboot
+_AMRecoveryModeDeviceRequestAbbreviatedSendSync
+_AMRecoveryModeDeviceSetAutoBoot
+_AMRestorableCommitStashBagWithManifest
+_AMRestorableDeviceCopyAMDevice
+_AMRestorableDeviceCopyDFUModeDevice
+_AMRestorableDeviceCopyDefaultRestoreOptions
+_AMRestorableDeviceCopyProductString
+_AMRestorableDeviceCopyRecoveryModeDevice
+_AMRestorableDeviceCopySerialNumber
+_AMRestorableDeviceEnableExtraDFUDevices
+_AMRestorableDeviceGetBoardID
+_AMRestorableDeviceGetChipID
+_AMRestorableDeviceGetECID
+_AMRestorableDeviceGetProductType
+_AMRestorableDeviceGetState
+_AMRestorableDeviceRegisterForNotifications
+_AMRestorableDeviceRegisterForNotificationsForDevices
+_AMRestorableDeviceRestore
+_AMRestorableDeviceSetLogFileURL
+_AMRestorableDeviceTriggerUpdateForBoardAndChipIDWithPrompt
+_AMRestorableDeviceUnregisterForNotifications
+_AMRestorableGetCheckpointData
+_AMRestorableGetIdentifyingErrorCode
+_AMRestorableSetLogLevel
+_AMRestoreCreateDefaultOptions
+_AMRestoreDisableFileLogging
+_AMRestoreEnableExtraDFUDevices
+_AMRestoreEnableFileLogging
+_AMRestoreModeDeviceCopyEcid
+_AMRestoreModeDeviceCreate
+_AMRestoreModeGetLastFailureLog
+_AMRestorePerformDFURestore
+_AMRestorePerformRecoveryModeRestore
+_AMRestorePerformRestoreModeRestore
+_AMRestoreRegisterForDeviceNotifications
+_AMRestoreSetLogLevel
+
+=== entitlements Discovery ===
+{
+  "com.apple.amp.devices.client" => true
+  "com.apple.application-identifier" => "com.apple.AMPDeviceDiscoveryAgent"
+  "com.apple.cdp.recoverykey" => true
+  "com.apple.PairingManager.Read" => true
+  "com.apple.PairingManager.RemovePeer" => true
+  "com.apple.PairingManager.Write" => true
+  "com.apple.private.applemediaservices" => true
+  "com.apple.private.DeviceSupportUpdater.requestor" => true
+  "com.apple.private.fpsd.client" => true
+  "com.apple.private.security.storage.mobilesync.heritable" => true
+  "com.apple.private.sqlite.sqlite-encryption" => true
+  "com.apple.private.tcc.allow" => [
+    0 => "kTCCServiceSystemPolicyRemovableVolumes"
+  ]
+  "com.apple.private.usernotifications.bundle-identifiers" => [
+    0 => "com.apple.TV"
+  ]
+  "com.apple.security.app-sandbox" => true
+  "com.apple.security.device.usb" => true
+  "com.apple.security.network.client" => true
+  "com.apple.security.temporary-exception.mach-lookup.global-name" => [
+    0 => "com.apple.ipodserver"
+    1 => "com.apple.unmountassistant.useragent"
+    2 => "com.apple.amp.devicesd"
+    3 => "com.apple.remotepairing.version"
+    4 => "com.apple.remotepairing.service"
+    5 => "com.apple.deviceinterfaced.tadfu-transport-server"
+  ]
+  "com.apple.security.temporary-exception.sbpl" => "(allow network-outbound (literal "/private/var/run/usbmuxd"))"
+  "com.apple.security.temporary-exception.shared-preference.read-only" => [
+    0 => "com.apple.AMPDevicesAgent"
+    1 => "com.apple.AMPLibraryAgent"
+    2 => "com.apple.iTunes"
+    3 => "com.apple.iPod"
+  ]
+  "com.apple.security.temporary-exception.shared-preference.read-write" => [
+    0 => "com.apple.AMPDeviceDiscoveryAgent"
+    1 => "com.apple.MobileDevice"
+    2 => "com.apple.TV"
+    3 => "com.apple.AppleMediaServices.notbackedup"
+  ]
+  "com.apple.security.temporary-exception.yasb" => true
+}

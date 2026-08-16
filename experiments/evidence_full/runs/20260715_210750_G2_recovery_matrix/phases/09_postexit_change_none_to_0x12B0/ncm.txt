@@ -1,0 +1,38 @@
+=== ifconfig en12/en13 (historical NCM) ===
+en12: flags=8863<UP,BROADCAST,SMART,RUNNING,SIMPLEX,MULTICAST> mtu 1500
+	options=404<VLAN_MTU,CHANNEL_IO>
+	ether <MAC_REDACTED>
+	inet6 <PRIVATE_IPV6>n12 prefixlen 64 scopeid 0x14 
+	nd6 options=201<PERFORMNUD,DAD>
+	media: autoselect
+	status: active
+en13: flags=8863<UP,BROADCAST,SMART,RUNNING,SIMPLEX,MULTICAST> mtu 1500
+	options=404<VLAN_MTU,CHANNEL_IO>
+	ether <MAC_REDACTED>
+	nd6 options=201<PERFORMNUD,DAD>
+	media: autoselect (none)
+	status: inactive
+=== ifconfig | rg AppleUSB/NCM-ish ===
+99:en12: flags=8863<UP,BROADCAST,SMART,RUNNING,SIMPLEX,MULTICAST> mtu 1500
+102:	inet6 <PRIVATE_IPV6>n12 prefixlen 64 scopeid 0x14 
+106:en13: flags=8863<UP,BROADCAST,SMART,RUNNING,SIMPLEX,MULTICAST> mtu 1500
+=== ioreg NCM interfaces ===
+88:  +-o NCM Control@1  <class IOUSBHostInterface, id 0x1000013eb, registered, matched, active, busy 0 (61 ms), retain 10>
+101:  | |   "UsbExclusiveOwner" = "AppleUSBNCMControl"
+103:  | |   "kUSBString" = "NCM Control"
+113:  | +-o AppleUSBNCMControl  <class AppleUSBNCMControl, id 0x1000013ef, registered, matched, active, busy 0 (2 ms), retain 7>
+118:  |       "IOClass" = "AppleUSBNCMControl"
+128:  +-o NCM Data@2  <class IOUSBHostInterface, id 0x1000013ec, registered, matched, active, busy 0 (242 ms), retain 7>
+143:  | |   "kUSBString" = "NCM Data"
+153:  | +-o AppleUSBNCMData  <class AppleUSBNCMData, id 0x1000013f1, registered, matched, active, busy 0 (25 ms), retain 7>
+187:  |   |   "IOClass" = "AppleUSBNCMData"
+243:  +-o NCM Control@3  <class IOUSBHostInterface, id 0x1000013ed, registered, matched, active, busy 0 (27 ms), retain 9>
+256:  | |   "UsbExclusiveOwner" = "AppleUSBNCMControl"
+258:  | |   "kUSBString" = "NCM Control"
+268:  | +-o AppleUSBNCMControl  <class AppleUSBNCMControl, id 0x1000013f0, registered, matched, active, busy 0 (2 ms), retain 6>
+273:  |       "IOClass" = "AppleUSBNCMControl"
+283:  +-o NCM Data@4  <class IOUSBHostInterface, id 0x1000013ee, registered, matched, active, busy 0 (240 ms), retain 11>
+297:    |   "UsbExclusiveOwner" = "AppleUSBNCMData"
+299:    |   "kUSBString" = "NCM Data"
+309:    +-o AppleUSBNCMData  <class AppleUSBNCMData, id 0x1000013f2, registered, matched, active, busy 0 (24 ms), retain 11>
+345:      |   "IOClass" = "AppleUSBNCMData"

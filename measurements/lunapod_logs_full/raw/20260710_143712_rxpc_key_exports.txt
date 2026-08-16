@@ -1,0 +1,5 @@
+        0x000012F0  _xpc_remote_connection_activate
+        0x000078A4  _xpc_remote_connection_cancel
+        0x00006F6C  _xpc_remote_connection_create_with_connected_fd
+        0x00000E80  _xpc_remote_connection_create_with_remote_service
+        0x0000127C  _xpc_remote_connection_set_event_handler

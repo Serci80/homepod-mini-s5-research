@@ -1,0 +1,21 @@
+Executable=/System/Library/CoreServices/AddPrinter.app/Contents/PlugIns/Uber.plugin/Contents/PlugIns/Uber-Netinfo.plugin/Contents/MacOS/Uber-Netinfo
+Identifier=com.apple.printer.uber.netinfo
+Format=app bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=663 flags=0x0(none) hashes=14+3 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=2ed37f2067e515fbada4027878084efc568c5249
+CandidateCDHashFull sha256=2ed37f2067e515fbada4027878084efc568c5249a78f7801b6b265a2afa76713
+Hash choices=sha256
+CMSDigest=2ed37f2067e515fbada4027878084efc568c5249a78f7801b6b265a2afa76713
+CMSDigestType=2
+CDHash=2ed37f2067e515fbada4027878084efc568c5249
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 8:03:47 AM
+Info.plist entries=22
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=80

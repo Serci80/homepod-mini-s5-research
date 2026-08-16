@@ -1,0 +1,42 @@
+   • Loading symbol cache file...
+0x1aa529100:  d8 92 00 f9   str	x24, [x22, #0x120]
+0x1aa529104:  a1 03 03 d1   sub	x1, fp, #0xc0
+0x1aa529108:  e0 03 14 aa   mov	x0, x20
+0x1aa52910c:  48 6d 01 94   bl	j__dispatch_async
+0x1aa529110:  f8 03 15 aa   mov	x24, x21
+0x1aa529114:  e0 03 14 aa   mov	x0, x20
+0x1aa529118:  65 6d 01 94   bl	j__dispatch_release
+0x1aa52911c:  40 05 00 90   adrp	x0, 0x1aa5d1000
+0x1aa529120:  00 d0 18 91   add	x0, x0, #0x634 ; "com.apple.airplay.advertisingDidChange"
+0x1aa529124:  e1 2f 40 f9   ldr	x1, [sp, #0x58]
+0x1aa529128:  d6 4c 15 95   bl	j__notify_register_check
+0x1aa52912c:  e8 3c 23 d0   adrp	x8, 0x1f0cc7000
+0x1aa529130:  13 c1 05 f9   str	x19, [x8, #0xb80]
+0x1aa529134:  4f 47 15 95   bl	j__CMNotificationCenterGetDefaultLocalCenter
+0x1aa529138:  f4 03 00 aa   mov	x20, x0
+0x1aa52913c:  64 4e 40 f9   ldr	x4, [x19, #0x98]
+0x1aa529140:  83 1d 25 f0   adrp	x3, 0x1f48dc000
+0x1aa529144:  63 80 3e 91   add	x3, x3, #0xfa0
+0x1aa529148:  d0 ff ff d0   adrp	x16, 0x1aa523000
+0x1aa52914c:  10 82 1f 91   add	x16, x16, #0x7e0
+0x1aa529150:  f0 23 c1 da   paciza	x16
+0x1aa529154:  f7 03 10 aa   mov	x23, x16
+0x1aa529158:  e1 03 13 aa   mov	x1, x19
+0x1aa52915c:  e2 03 10 aa   mov	x2, x16
+0x1aa529160:  05 00 80 52   mov	w5, #0
+0x1aa529164:  3f 47 15 95   bl	j__CMNotificationCenterAddListener
+0x1aa529168:  64 4e 40 f9   ldr	x4, [x19, #0x98]
+0x1aa52916c:  83 1d 25 f0   adrp	x3, 0x1f48dc000
+0x1aa529170:  63 00 3f 91   add	x3, x3, #0xfc0
+0x1aa529174:  e0 03 14 aa   mov	x0, x20
+0x1aa529178:  e1 03 13 aa   mov	x1, x19
+0x1aa52917c:  e2 03 17 aa   mov	x2, x23
+0x1aa529180:  05 00 80 52   mov	w5, #0
+0x1aa529184:  37 47 15 95   bl	j__CMNotificationCenterAddListener
+0x1aa529188:  64 4e 40 f9   ldr	x4, [x19, #0x98]
+0x1aa52918c:  a3 1d 25 90   adrp	x3, 0x1f48dd000
+0x1aa529190:  63 80 00 91   add	x3, x3, #0x20
+0x1aa529194:  e0 03 14 aa   mov	x0, x20
+0x1aa529198:  e1 03 13 aa   mov	x1, x19
+0x1aa52919c:  e2 03 17 aa   mov	x2, x23
+

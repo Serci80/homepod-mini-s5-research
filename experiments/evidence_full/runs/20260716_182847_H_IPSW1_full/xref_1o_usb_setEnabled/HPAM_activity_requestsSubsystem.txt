@@ -1,0 +1,44 @@
+   • Loading symbol cache file...
+
+-[HPActivityManager activity:requestsSubsystem:enabled:]
+0x19f1c3e58:  7f 23 03 d5   pacibsp
+0x19f1c3e5c:  ff 43 02 d1   sub	sp, sp, #0x90
+0x19f1c3e60:  fa 67 04 a9   stp	x26, x25, [sp, #0x40]
+0x19f1c3e64:  f8 5f 05 a9   stp	x24, x23, [sp, #0x50]
+0x19f1c3e68:  f6 57 06 a9   stp	x22, x21, [sp, #0x60]
+0x19f1c3e6c:  f4 4f 07 a9   stp	x20, x19, [sp, #0x70]
+0x19f1c3e70:  fd 7b 08 a9   stp	fp, lr, [sp, #0x80]
+0x19f1c3e74:  fd 03 02 91   add	fp, sp, #0x80
+0x19f1c3e78:  f4 03 04 aa   mov	x20, x4
+0x19f1c3e7c:  f5 03 03 aa   mov	x21, x3
+0x19f1c3e80:  f3 03 02 aa   mov	x19, x2
+0x19f1c3e84:  f6 03 00 aa   mov	x22, x0
+0x19f1c3e88:  48 76 24 90   adrp	x8, 0x1e808b000
+0x19f1c3e8c:  08 e9 44 f9   ldr	x8, [x8, #0x9d0] ; _ptr.___stack_chk_guard
+0x19f1c3e90:  08 01 40 f9   ldr	x8, [x8]
+0x19f1c3e94:  e8 1f 00 f9   str	x8, [sp, #0x38]
+0x19f1c3e98:  8a 2f b3 94   bl	_objc_retain_x19_stub
+0x19f1c3e9c:  97 fb fb 97   bl	_SBLogHandleHPActivityManager
+0x19f1c3ea0:  fd 03 1d aa   mov	fp, fp
+0x19f1c3ea4:  7b 2f b3 94   bl	_objc_retainAutoreleasedReturnValue_stub
+0x19f1c3ea8:  f7 03 00 aa   mov	x23, x0
+0x19f1c3eac:  01 00 80 52   mov	w1, #0
+0x19f1c3eb0:  ec 2f b3 94   bl	_os_log_type_enabled_stub
+0x19f1c3eb4:  60 05 00 34   cbz	w0, loc_19f1c3f60 ; ⤵ 0xac
+0x19f1c3eb8:  e0 03 13 aa   mov	x0, x19
+0x19f1c3ebc:  01 76 03 94   bl	_objc_msgSend$activityName
+0x19f1c3ec0:  fd 03 1d aa   mov	fp, fp
+0x19f1c3ec4:  73 2f b3 94   bl	_objc_retainAutoreleasedReturnValue_stub
+0x19f1c3ec8:  a8 06 00 d1   sub	x8, x21, #0x1
+0x19f1c3ecc:  1f 15 00 f1   cmp	x8, #0x5
+0x19f1c3ed0:  42 07 00 54   b.hs	loc_19f1c3fb8 ; ⤵ 0xe8
+0x19f1c3ed4:  f8 03 00 aa   mov	x24, x0
+0x19f1c3ed8:  89 d6 24 90   adrp	x9, 0x1e8c93000
+0x19f1c3edc:  29 61 0c 91   add	x9, x9, #0x318
+0x19f1c3ee0:  39 79 68 f8   ldr	x25, [x9, x8, lsl #0x3]
+0x19f1c3ee4:  93 2f b3 94   bl	_objc_retain_x25_stub
+0x19f1c3ee8:  e8 03 00 f0   adrp	x8, 0x19f242000
+0x19f1c3eec:  00 ad 40 fd   ldr	d0, [x8, #0x158]
+0x19f1c3ef0:  c8 64 2a 90   adrp	x8, 0x1f3e5b000
+0x19f1c3ef4:  08 21 29 91   add	x8, x8, #0xa48 ; _ptr.__NSCFConstantString
+

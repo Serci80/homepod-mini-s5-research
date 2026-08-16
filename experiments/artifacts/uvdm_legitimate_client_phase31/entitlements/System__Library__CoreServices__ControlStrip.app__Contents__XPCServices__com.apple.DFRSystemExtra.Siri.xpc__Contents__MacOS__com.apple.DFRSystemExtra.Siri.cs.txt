@@ -1,0 +1,21 @@
+Executable=/System/Library/CoreServices/ControlStrip.app/Contents/XPCServices/com.apple.DFRSystemExtra.Siri.xpc/Contents/MacOS/com.apple.DFRSystemExtra.Siri
+Identifier=com.apple.DFRSystemExtra.Siri
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=758 flags=0x0(none) hashes=13+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=99283e0e72e442d89586db086804b4d0208ab610
+CandidateCDHashFull sha256=99283e0e72e442d89586db086804b4d0208ab61042d953acc90193f34497f096
+Hash choices=sha256
+CMSDigest=99283e0e72e442d89586db086804b4d0208ab61042d953acc90193f34497f096
+CMSDigestType=2
+CDHash=99283e0e72e442d89586db086804b4d0208ab610
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 8:53:18 AM
+Info.plist entries=24
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=80

@@ -1,0 +1,110 @@
+AppleUVDMUserClient
+site.AppleUVDMUserClient
+121111121222121211111111111112
+%s::%s - Provider not an AppleUVDMEndpoint
+start
+IOUserClientDefaultLocking
+IOUserClientDefaultLockingSetProperties
+IOUserClientDefaultLockingSingleThreadExternalMethod
+IOUserClientEntitlements
+com.apple.private.AppleUVDMUserClient.access
+root
+%s::%s - User client does NOT have admin priviledge!
+initWithTask
+%s::%s - Attempting to open for a different client
+open
+%s::%s - Service inactive
+%s::%s - Endpoint provider open() failed. Already opened for exclsuive access by another service
+%s::%s - Could not open user client
+%s::%s - Attempting to close for a different client
+close
+%s::%s - Not attached
+readAccess
+%s::%s - Not open
+%s::%s - outBufLen %u
+%s::%s - Can't create descriptor
+%s::%s - failCode 0x%X
+%s::%s - Failed
+writeAccess
+%s::%s - inBufLen %u, offset 0x%X
+writeStream
+%s::%s - inBufLen %u, protoLen %u
+readStream
+%s::%s - outBufLen %u, protoBufLen %u
+lockBus
+%s::%s - Cannot lock
+unlockBus
+getTransportParameters
+AppleUVDMEndpointInterface
+site.AppleUVDMEndpointInterface
+121111121222121211
+4`n@
+7`n@
+4`n@
+!@y(
+{@9()
+TCs@
+@9()
+@9()
+6`n@
+com.apple.driver.AppleUVDM
+1.0.0
+AppleUVDMEndpoint
+site.AppleUVDMEndpoint
+%s::%s - [%s] Provider not IOPortTransportProtocolAppleUVDM
+AppleUVDMUserClient
+AppleUVDM.kext/Contents/PlugIns/AppleUVDMLib.plugin
+%s::%s - [%s] ProtocolVDO is 0!
+Protocol Type
+Protocol ID
+%s::%s - [%s] Can't get protocol ID, failCode 0x%X
+Discovery
+Charger FW Update Protocol
+Charger Telemetry Update
+IECS Protocol
+Diagnostic Tester
+Charger Authentication
+writeStream
+readStream
+readAccess
+writeAccess
+AppleUVDMAceInterface
+site.AppleUVDMAceInterface
+isUVDMModeActive
+%s::%s - No AppleUVDM version
+%s::%s - Cannot lock
+%s::%s - atomic4cc failed or couldn't lock
+%s::%s - Message length exceeds maximum supported by this PD controller (%u > %u). See getTransportParameters.
+Number of VDOs
+%s::%s - VDO count: %u
+getAppleVDOs
+EP Length
+%s::%s - Found AppleVDO of type %s and of length %u at offset %u
+%s::%s - Failed to get VDO %u
+%s::%s - Failed to fetch the number of VDOs
+setUVDMMode
+resetAccess
+IOPortTransportProtocolAppleUVDM
+site.IOPortTransportProtocolAppleUVDM
+%s::%s - [%s] Provider not an IOPortTransportComponentCC
+uvdmlog
+uvdmdebug
+%s::%s - [%s] uvdmlog boot-arg: 0x%X, uvdmdebug boot-arg: 0x%X
+AppleUVDM
+%s::%s - [%s] VDO count: %u
+%s::%s - [%s] WARNING: potentially bad number of AppleVDOs returned, numVDOs=0x%X; Setting the max to read to %u
+%s::%s - [%s] Found AppleVDO of type %s and of length %u at offset 0x%X
+%s::%s - [%s] Failed to get VDO%d content, status=0x%X, failCode=0x%X
+%s::%s - [%s] Failed to get VDO%d info, status=0x%X, failCode=0x%X
+%s::%s - [%s] Failed to fetch the number of VDOs, status=0x%X, failCode=0x%X
+%s::%s - [%s] ERROR: loopIter=0x%X >= MAX_ACCESS_TIMES=0x%X OR bytesRead=0x%X >= MAX_APPLEVDO_LEN=0x%X
+readAccessForStart
+%s::%s - [%s] AUVDM mode not active
+%s::%s - [%s] Failed to lock for the entire sequence
+AppleUVDMPDControllerInterface
+site.AppleUVDMPDControllerInterface
+%s::%s - Lock alloc failed
+%s::%s - SMC-HPM lock not acquired after writing to their lock key
+lockBus
+%s::%s - SOPx lock not acquired, retrying
+com.apple.driver.AppleUVDMDriver

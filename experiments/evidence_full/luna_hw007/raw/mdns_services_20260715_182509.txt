@@ -1,0 +1,40 @@
+Browsing for _services._dns-sd._udp.local.
+DATE: ---Wed 15 Jul 2026---
+18:25:40.649  ...STARTING...
+Timestamp     A/R    Flags  if Domain               Service Type         Instance Name
+18:25:40.650  Add        3  20 .                    _tcp.local.          _remoted
+18:25:40.650  Add        3  11 .                    _tcp.local.          _rp-tunnel
+18:25:40.650  Add        3  11 .                    _tcp.local.          _hap
+18:25:40.650  Add        3  20 .                    _udp.local.          _sleep-proxy
+18:25:40.650  Add        3  20 .                    _tcp.local.          _rp-tunnel
+18:25:40.650  Add        3  20 .                    _tcp.local.          _hap
+18:25:40.650  Add        3  21 .                    _udp.local.          _sleep-proxy
+18:25:40.650  Add        3  21 .                    _tcp.local.          _rp-tunnel
+18:25:40.650  Add        3  21 .                    _tcp.local.          _hap
+18:25:40.650  Add        3  20 .                    _tcp.local.          _airplay
+18:25:40.650  Add        3  20 .                    _tcp.local.          _raop
+18:25:40.650  Add        3  20 .                    _tcp.local.          _companion-link
+18:25:40.650  Add        3   1 .                    _tcp.local.          _airplay
+18:25:40.650  Add        3   1 .                    _tcp.local.          _raop
+18:25:40.650  Add        3   1 .                    _tcp.local.          _companion-link
+18:25:40.650  Add        3  21 .                    _tcp.local.          _airplay
+18:25:40.650  Add        3  21 .                    _tcp.local.          _raop
+18:25:40.650  Add        3  21 .                    _tcp.local.          _companion-link
+18:25:40.650  Add        3  20 .                    _udp.local.          _trel
+18:25:40.650  Add        3  20 .                    _udp.local.          _meshcop
+18:25:40.650  Add        3  21 .                    _udp.local.          _trel
+18:25:40.650  Add        3  21 .                    _udp.local.          _meshcop
+18:25:40.650  Add        3  11 .                    _udp.local.          _trel
+18:25:40.650  Add        3  11 .                    _udp.local.          _meshcop
+18:25:40.650  Add        3  20 .                    _tcp.local.          _srpl-tls
+18:25:40.650  Add        3  21 .                    _tcp.local.          _srpl-tls
+18:25:40.650  Add        3  11 .                    _tcp.local.          _srpl-tls
+18:25:40.650  Add        3  20 .                    _tcp.local.          _remotepairing
+18:25:40.650  Add        3  21 .                    _tcp.local.          _remotepairing
+18:25:40.650  Add        3  11 .                    _tcp.local.          _remotepairing
+18:25:40.650  Add        3  11 .                    _tcp.local.          _apple-mobdev2
+18:25:40.650  Add        3  11 .                    _tcp.local.          _companion-link
+18:25:40.650  Add        3  11 .                    _tcp.local.          _airplay
+18:25:40.650  Add        3  11 .                    _tcp.local.          _raop
+18:25:40.650  Add        3  11 .                    _tcp.local.          _homekit
+18:25:40.650  Add        2  11 .                    _udp.local.          _sleep-proxy

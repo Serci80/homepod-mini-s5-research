@@ -1,0 +1,21 @@
+Executable=/usr/libexec/storagekitd
+Identifier=com.apple.storagekitd
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=22798 flags=0x0(none) hashes=702+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=9832341f986419deb75d0a0e2d3c2827af460744
+CandidateCDHashFull sha256=9832341f986419deb75d0a0e2d3c2827af46074419a4852c11f867510478839f
+Hash choices=sha256
+CMSDigest=9832341f986419deb75d0a0e2d3c2827af46074419a4852c11f867510478839f
+CMSDigestType=2
+CDHash=9832341f986419deb75d0a0e2d3c2827af460744
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=19 Nov 2025 at 6:33:23 AM
+Info.plist entries=15
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=72

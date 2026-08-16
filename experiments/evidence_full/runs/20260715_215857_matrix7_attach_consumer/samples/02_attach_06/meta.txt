@@ -1,0 +1,3 @@
+utc=2026-07-15T20:08:03Z
+label=02_attach_06
+udid=<YOUR_UDID>

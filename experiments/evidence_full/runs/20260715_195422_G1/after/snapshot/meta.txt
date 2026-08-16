@@ -1,0 +1,1 @@
+DRY_RUN mock snapshot note=G1 after Mac-USB baseline

@@ -1,0 +1,21 @@
+Executable=/System/Library/Frameworks/ParavirtualizedGraphics.framework/Versions/A/XPCServices/com.apple.gpusw.ParavirtualizedGraphicsGPUTask.xpc/Contents/MacOS/com.apple.gpusw.ParavirtualizedGraphicsGPUTask
+Identifier=com.apple.gpusw.ParavirtualizedGraphicsGPUTask
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=5383 flags=0x0(none) hashes=157+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=9dd4e0326e517a431c53fc4e78b5f53b554cfa5a
+CandidateCDHashFull sha256=9dd4e0326e517a431c53fc4e78b5f53b554cfa5a8751c066eff76a3ed0ed77ce
+Hash choices=sha256
+CMSDigest=9dd4e0326e517a431c53fc4e78b5f53b554cfa5a8751c066eff76a3ed0ed77ce
+CMSDigestType=2
+CDHash=9dd4e0326e517a431c53fc4e78b5f53b554cfa5a
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=12 Nov 2025 at 6:13:39 AM
+Info.plist entries=21
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=96

@@ -1,0 +1,21 @@
+Executable=/Applications/Keynote.app/Contents/XPCServices/com.apple.iWork.ExternalResourceAccessor.xpc/Contents/XPCServices/com.apple.iWork.TCMovieExtractor.xpc/Contents/MacOS/com.apple.iWork.TCMovieExtractor
+Identifier=com.apple.iWork.TCMovieExtractor
+Format=bundle with Mach-O universal (x86_64 arm64)
+CodeDirectory v=20400 size=1764 flags=0x0(none) hashes=48+3 location=embedded
+Hash type=sha256 size=32
+CandidateCDHash sha1=51d291f9727dc50808c1084b80b4cfb199bd73a1
+CandidateCDHashFull sha1=51d291f9727dc50808c1084b80b4cfb199bd73a1
+CandidateCDHash sha256=c753ebb50d20509a01476ede7a38a1b4d79fee6f
+CandidateCDHashFull sha256=c753ebb50d20509a01476ede7a38a1b4d79fee6f81d4f9a33f0459291c0e1643
+Hash choices=sha1,sha256
+CMSDigest=57ce3fe69695c341e0d4032fb0a3f279e3b368f751b10a0f8cbe3e2e3565e4a6
+CMSDigestType=2
+CDHash=c753ebb50d20509a01476ede7a38a1b4d79fee6f
+Signature size=4797
+Authority=Apple Mac OS Application Signing
+Authority=Apple Worldwide Developer Relations Certification Authority
+Authority=Apple Root CA
+Info.plist entries=22
+TeamIdentifier=74J34U3R6X
+Sealed Resources version=2 rules=13 files=2
+Internal requirements count=1 size=232

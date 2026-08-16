@@ -1,0 +1,21 @@
+Executable=/Applications/Adobe Acrobat Reader.app/Contents/Plugins/MakeAccessible.acroplugin/Contents/MacOS/MakeAccessible
+Identifier=com.adobe.AcrobatPlugin.MakeAccessible
+Format=bundle with Mach-O universal (x86_64 arm64)
+CodeDirectory v=20500 size=60178 flags=0x10000(runtime) hashes=1873+3 location=embedded
+Hash type=sha256 size=32
+CandidateCDHash sha256=9b04e70d07ef552a9ce5118b1f8436ba57246b16
+CandidateCDHashFull sha256=9b04e70d07ef552a9ce5118b1f8436ba57246b161ed3fb4fd82d65f99917c0a0
+Hash choices=sha256
+CMSDigest=9b04e70d07ef552a9ce5118b1f8436ba57246b161ed3fb4fd82d65f99917c0a0
+CMSDigestType=2
+CDHash=9b04e70d07ef552a9ce5118b1f8436ba57246b16
+Signature size=8990
+Authority=Developer ID Application: Adobe Inc. (JQ525L2MZD)
+Authority=Developer ID Certification Authority
+Authority=Apple Root CA
+Timestamp=22 Jul 2026 at 1:23:04 AM
+Info.plist entries=25
+TeamIdentifier=JQ525L2MZD
+Runtime Version=26.0.0
+Sealed Resources version=2 rules=13 files=22
+Internal requirements count=1 size=180

@@ -1,0 +1,216 @@
+   • Loading symbol cache file...
+
++[SBUtils(InsufficientPower) insufficientPowerToBoot]
+0x19f0bf048:  7f 23 03 d5   pacibsp
+0x19f0bf04c:  ff 03 07 d1   sub	sp, sp, #0x1c0
+0x19f0bf050:  fc 6f 17 a9   stp	x28, x27, [sp, #0x170]
+0x19f0bf054:  f8 5f 18 a9   stp	x24, x23, [sp, #0x180]
+0x19f0bf058:  f6 57 19 a9   stp	x22, x21, [sp, #0x190]
+0x19f0bf05c:  f4 4f 1a a9   stp	x20, x19, [sp, #0x1a0]
+0x19f0bf060:  fd 7b 1b a9   stp	fp, lr, [sp, #0x1b0]
+0x19f0bf064:  fd c3 06 91   add	fp, sp, #0x1b0
+0x19f0bf068:  68 7e 24 90   adrp	x8, 0x1e808b000
+0x19f0bf06c:  08 e9 44 f9   ldr	x8, [x8, #0x9d0] ; _ptr.___stack_chk_guard
+0x19f0bf070:  08 01 40 f9   ldr	x8, [x8]
+0x19f0bf074:  a8 83 1b f8   stur	x8, [fp, #-0x48]
+0x19f0bf078:  93 de 24 b0   adrp	x19, 0x1e8c90000
+0x19f0bf07c:  60 ee 43 f9   ldr	x0, [x19, #0x7d8] ; "0\x9f\xb5p"
+0x19f0bf080:  70 9a 07 94   bl	_objc_msgSend$hasInternalPowerAdapter
+0x19f0bf084:  80 0a 00 37   tbnz	w0, #0, loc_19f0bf1d4 ; ⤵ 0x150
+0x19f0bf088:  60 ee 43 f9   ldr	x0, [x19, #0x7d8]
+0x19f0bf08c:  25 a1 07 94   bl	_objc_msgSend$isInternalBuild
+0x19f0bf090:  f3 03 00 aa   mov	x19, x0
+0x19f0bf094:  95 de 24 b0   adrp	x21, 0x1e8c90000
+0x19f0bf098:  a0 46 43 f9   ldr	x0, [x21, #0x688] ; "Xr\xb5p"
+0x19f0bf09c:  02 09 80 52   mov	w2, #0x48
+0x19f0bf0a0:  38 8d 07 94   bl	_objc_msgSend$boolForDefault:
+0x19f0bf0a4:  60 00 00 36   tbz	w0, #0, loc_19f0bf0b0 ; ⤵ 0xc
+0x19f0bf0a8:  34 00 80 52   mov	w20, #0x1
+0x19f0bf0ac:  05 00 00 14   b	loc_19f0bf0c0 ; ⤵ 0x14
+0x19f0bf0b0:  ; loc_19f0bf0b0
+0x19f0bf0b0:  a0 46 43 f9   ldr	x0, [x21, #0x688]
+0x19f0bf0b4:  22 09 80 52   mov	w2, #0x49
+0x19f0bf0b8:  32 8d 07 94   bl	_objc_msgSend$boolForDefault:
+0x19f0bf0bc:  f4 03 00 aa   mov	x20, x0
+0x19f0bf0c0:  ; loc_19f0bf0c0
+0x19f0bf0c0:  f8 43 00 91   add	x24, sp, #0x10
+0x19f0bf0c4:  a0 46 43 f9   ldr	x0, [x21, #0x688]
+0x19f0bf0c8:  62 0f 80 52   mov	w2, #0x7b
+0x19f0bf0cc:  2d 8d 07 94   bl	_objc_msgSend$boolForDefault:
+0x19f0bf0d0:  f5 03 00 aa   mov	x21, x0
+0x19f0bf0d4:  a3 f7 04 94   bl	_SBLogHandleUtils.6531
+0x19f0bf0d8:  fd 03 1d aa   mov	fp, fp
+0x19f0bf0dc:  ed 42 b7 94   bl	_objc_retainAutoreleasedReturnValue_stub
+0x19f0bf0e0:  f6 03 00 aa   mov	x22, x0
+0x19f0bf0e4:  21 00 80 52   mov	w1, #0x1
+0x19f0bf0e8:  5e 43 b7 94   bl	_os_log_type_enabled_stub
+0x19f0bf0ec:  e0 02 00 34   cbz	w0, loc_19f0bf148 ; ⤵ 0x5c
+0x19f0bf0f0:  08 0c 00 f0   adrp	x8, 0x19f242000
+0x19f0bf0f4:  00 ad 40 fd   ldr	d0, [x8, #0x158]
+0x19f0bf0f8:  e0 c3 00 bd   str	s0, [sp, #0xc0]
+0x19f0bf0fc:  c8 6c 2a d0   adrp	x8, 0x1f3e59000
+0x19f0bf100:  08 21 31 91   add	x8, x8, #0xc48 ; _ptr.__NSCFConstantString
+0x19f0bf104:  08 43 0b f8   stur	x8, [x24, #0xb4]
+0x19f0bf108:  08 80 80 52   mov	w8, #0x400
+0x19f0bf10c:  e8 9b 01 79   strh	w8, [sp, #0xcc]
+0x19f0bf110:  13 e3 0b b8   stur	w19, [x24, #0xbe]
+0x19f0bf114:  e8 a7 01 79   strh	w8, [sp, #0xd2]
+0x19f0bf118:  f4 d7 00 b9   str	w20, [sp, #0xd4]
+0x19f0bf11c:  e8 b3 01 79   strh	w8, [sp, #0xd8]
+0x19f0bf120:  15 a3 0c b8   stur	w21, [x24, #0xca]
+0x19f0bf124:  e0 ff ff 90   adrp	x0, 0x19f0bb000
+0x19f0bf128:  00 00 00 91   add	x0, x0, #0 ; "\xcf\xfa\xed\xfe\f"
+0x19f0bf12c:  c3 0c 00 d0   adrp	x3, 0x19f259000
+0x19f0bf130:  63 d4 2a 91   add	x3, x3, #0xab5 ; "%@Is Internal: %d, Ignore Insufficient Power Mode: %d, Simulate Insufficient Power: %d"
+0x19f0bf134:  e4 03 03 91   add	x4, sp, #0xc0
+0x19f0bf138:  e1 03 16 aa   mov	x1, x22
+0x19f0bf13c:  22 00 80 52   mov	w2, #0x1
+0x19f0bf140:  c5 03 80 52   mov	w5, #0x1e
+0x19f0bf144:  1f 41 b7 94   bl	__os_log_impl_stub
+0x19f0bf148:  ; loc_19f0bf148
+0x19f0bf148:  a2 42 b7 94   bl	_objc_release_x22_stub
+0x19f0bf14c:  68 02 14 0a   and	w8, w19, w20
+0x19f0bf150:  28 04 00 37   tbnz	w8, #0, loc_19f0bf1d4 ; ⤵ 0x84
+0x19f0bf154:  68 02 15 0a   and	w8, w19, w21
+0x19f0bf158:  68 00 00 36   tbz	w8, #0, loc_19f0bf164 ; ⤵ 0xc
+0x19f0bf15c:  35 00 80 52   mov	w21, #0x1
+0x19f0bf160:  1e 00 00 14   b	loc_19f0bf1d8 ; ⤵ 0x78
+0x19f0bf164:  ; loc_19f0bf164
+0x19f0bf164:  f7 03 03 91   add	x23, sp, #0xc0
+0x19f0bf168:  e1 13 00 91   add	x1, sp, #0x4
+0x19f0bf16c:  00 00 80 52   mov	w0, #0
+0x19f0bf170:  7c 3f b7 94   bl	_IOMainPort_stub
+0x19f0bf174:  e0 04 00 34   cbz	w0, loc_19f0bf210 ; ⤵ 0x9c
+0x19f0bf178:  7a f7 04 94   bl	_SBLogHandleUtils.6531
+0x19f0bf17c:  fd 03 1d aa   mov	fp, fp
+0x19f0bf180:  c4 42 b7 94   bl	_objc_retainAutoreleasedReturnValue_stub
+0x19f0bf184:  f3 03 00 aa   mov	x19, x0
+0x19f0bf188:  01 02 80 52   mov	w1, #0x10
+0x19f0bf18c:  35 43 b7 94   bl	_os_log_type_enabled_stub
+0x19f0bf190:  00 02 00 34   cbz	w0, loc_19f0bf1d0 ; ⤵ 0x40
+0x19f0bf194:  08 0c 00 f0   adrp	x8, 0x19f242000
+0x19f0bf198:  00 bd 40 fd   ldr	d0, [x8, #0x178]
+0x19f0bf19c:  e0 c3 00 bd   str	s0, [sp, #0xc0]
+0x19f0bf1a0:  c8 6c 2a d0   adrp	x8, 0x1f3e59000
+0x19f0bf1a4:  08 21 31 91   add	x8, x8, #0xc48 ; _ptr.__NSCFConstantString
+0x19f0bf1a8:  e8 42 00 f8   stur	x8, [x23, #0x4]
+0x19f0bf1ac:  e0 ff ff 90   adrp	x0, 0x19f0bb000
+0x19f0bf1b0:  00 00 00 91   add	x0, x0, #0 ; "\xcf\xfa\xed\xfe\f"
+0x19f0bf1b4:  c3 0c 00 d0   adrp	x3, 0x19f259000
+0x19f0bf1b8:  63 ec 2d 91   add	x3, x3, #0xb7b ; "%@IOMainPort failed."
+0x19f0bf1bc:  e4 03 03 91   add	x4, sp, #0xc0
+0x19f0bf1c0:  e1 03 13 aa   mov	x1, x19
+0x19f0bf1c4:  02 02 80 52   mov	w2, #0x10
+0x19f0bf1c8:  85 01 80 52   mov	w5, #0xc
+0x19f0bf1cc:  fd 40 b7 94   bl	__os_log_impl_stub
+0x19f0bf1d0:  ; loc_19f0bf1d0
+0x19f0bf1d0:  74 42 b7 94   bl	_objc_release_x19_stub
+0x19f0bf1d4:  ; loc_19f0bf1d4
+0x19f0bf1d4:  15 00 80 52   mov	w21, #0
+0x19f0bf1d8:  ; loc_19f0bf1d8
+0x19f0bf1d8:  a8 83 5b f8   ldur	x8, [fp, #-0x48]
+0x19f0bf1dc:  69 7e 24 90   adrp	x9, 0x1e808b000
+0x19f0bf1e0:  29 e9 44 f9   ldr	x9, [x9, #0x9d0] ; _ptr.___stack_chk_guard
+0x19f0bf1e4:  29 01 40 f9   ldr	x9, [x9]
+0x19f0bf1e8:  3f 01 08 eb   cmp	x9, x8
+0x19f0bf1ec:  61 16 00 54   b.ne	loc_19f0bf4b8 ; ⤵ 0x2cc
+0x19f0bf1f0:  e0 03 15 aa   mov	x0, x21
+0x19f0bf1f4:  fd 7b 5b a9   ldp	fp, lr, [sp, #0x1b0]
+0x19f0bf1f8:  f4 4f 5a a9   ldp	x20, x19, [sp, #0x1a0]
+0x19f0bf1fc:  f6 57 59 a9   ldp	x22, x21, [sp, #0x190]
+0x19f0bf200:  f8 5f 58 a9   ldp	x24, x23, [sp, #0x180]
+0x19f0bf204:  fc 6f 57 a9   ldp	x28, x27, [sp, #0x170]
+0x19f0bf208:  ff 03 07 91   add	sp, sp, #0x1c0
+0x19f0bf20c:  ff 0f 5f d6   retab
+0x19f0bf210:  ; loc_19f0bf210
+0x19f0bf210:  f3 07 40 b9   ldr	w19, [sp, #0x4]
+0x19f0bf214:  40 0d 00 90   adrp	x0, 0x19f267000
+0x19f0bf218:  00 7c 2b 91   add	x0, x0, #0xadf ; "AppleSMC"
+0x19f0bf21c:  81 3f b7 94   bl	_IOServiceMatching_stub
+0x19f0bf220:  e1 03 00 aa   mov	x1, x0
+0x19f0bf224:  e0 03 13 aa   mov	x0, x19
+0x19f0bf228:  76 3f b7 94   bl	_IOServiceGetMatchingService_stub
+0x19f0bf22c:  f3 03 00 aa   mov	x19, x0
+0x19f0bf230:  ff c3 00 b9   str	wzr, [sp, #0xc0]
+0x19f0bf234:  68 7e 24 90   adrp	x8, 0x1e808b000
+0x19f0bf238:  08 0d 46 f9   ldr	x8, [x8, #0xc18] ; _ptr._mach_task_self_
+0x19f0bf23c:  01 01 40 b9   ldr	w1, [x8]
+0x19f0bf240:  e3 03 03 91   add	x3, sp, #0xc0
+0x19f0bf244:  02 00 80 52   mov	w2, #0
+0x19f0bf248:  7a 3f b7 94   bl	_IOServiceOpen_stub
+0x19f0bf24c:  e0 04 00 34   cbz	w0, loc_19f0bf2e8 ; ⤵ 0x9c
+0x19f0bf250:  ; loc_19f0bf250
+0x19f0bf250:  44 f7 04 94   bl	_SBLogHandleUtils.6531
+0x19f0bf254:  fd 03 1d aa   mov	fp, fp
+0x19f0bf258:  8e 42 b7 94   bl	_objc_retainAutoreleasedReturnValue_stub
+0x19f0bf25c:  f4 03 00 aa   mov	x20, x0
+0x19f0bf260:  01 02 80 52   mov	w1, #0x10
+0x19f0bf264:  ff 42 b7 94   bl	_os_log_type_enabled_stub
+0x19f0bf268:  00 02 00 34   cbz	w0, loc_19f0bf2a8 ; ⤵ 0x40
+0x19f0bf26c:  08 0c 00 f0   adrp	x8, 0x19f242000
+0x19f0bf270:  00 bd 40 fd   ldr	d0, [x8, #0x178]
+0x19f0bf274:  e0 c3 00 bd   str	s0, [sp, #0xc0]
+0x19f0bf278:  c8 6c 2a d0   adrp	x8, 0x1f3e59000
+0x19f0bf27c:  08 21 31 91   add	x8, x8, #0xc48 ; _ptr.__NSCFConstantString
+0x19f0bf280:  e8 42 00 f8   stur	x8, [x23, #0x4]
+0x19f0bf284:  e0 ff ff 90   adrp	x0, 0x19f0bb000
+0x19f0bf288:  00 00 00 91   add	x0, x0, #0 ; "\xcf\xfa\xed\xfe\f"
+0x19f0bf28c:  c3 0c 00 d0   adrp	x3, 0x19f259000
+0x19f0bf290:  63 7c 2d 91   add	x3, x3, #0xb5f ; "%@SMCOpenConnection failed."
+0x19f0bf294:  e4 03 03 91   add	x4, sp, #0xc0
+0x19f0bf298:  e1 03 14 aa   mov	x1, x20
+0x19f0bf29c:  02 02 80 52   mov	w2, #0x10
+0x19f0bf2a0:  85 01 80 52   mov	w5, #0xc
+0x19f0bf2a4:  c7 40 b7 94   bl	__os_log_impl_stub
+0x19f0bf2a8:  ; loc_19f0bf2a8
+0x19f0bf2a8:  42 42 b7 94   bl	_objc_release_x20_stub
+0x19f0bf2ac:  14 00 80 52   mov	w20, #0
+0x19f0bf2b0:  15 00 80 52   mov	w21, #0
+0x19f0bf2b4:  e0 03 14 aa   mov	x0, x20
+0x19f0bf2b8:  21 00 80 52   mov	w1, #0x1
+0x19f0bf2bc:  02 00 80 d2   mov	x2, #0
+0x19f0bf2c0:  03 00 80 52   mov	w3, #0
+0x19f0bf2c4:  04 00 80 d2   mov	x4, #0
+0x19f0bf2c8:  05 00 80 d2   mov	x5, #0
+0x19f0bf2cc:  d1 3e b7 94   bl	_IOConnectCallScalarMethod_stub
+0x19f0bf2d0:  60 00 00 35   cbnz	w0, loc_19f0bf2dc ; ⤵ 0xc
+0x19f0bf2d4:  e0 03 14 aa   mov	x0, x20
+0x19f0bf2d8:  46 3f b7 94   bl	_IOServiceClose_stub
+0x19f0bf2dc:  ; loc_19f0bf2dc
+0x19f0bf2dc:  e0 03 13 aa   mov	x0, x19
+0x19f0bf2e0:  24 3f b7 94   bl	_IOObjectRelease_stub
+0x19f0bf2e4:  bd ff ff 17   b	loc_19f0bf1d8 ; ⤴ -0x10c
+0x19f0bf2e8:  ; loc_19f0bf2e8
+0x19f0bf2e8:  e0 c3 40 b9   ldr	w0, [sp, #0xc0]
+0x19f0bf2ec:  20 fb ff 34   cbz	w0, loc_19f0bf250 ; ⤴ -0x9c
+0x19f0bf2f0:  01 00 80 52   mov	w1, #0
+0x19f0bf2f4:  02 00 80 d2   mov	x2, #0
+0x19f0bf2f8:  03 00 80 52   mov	w3, #0
+0x19f0bf2fc:  04 00 80 d2   mov	x4, #0
+0x19f0bf300:  05 00 80 d2   mov	x5, #0
+0x19f0bf304:  c3 3e b7 94   bl	_IOConnectCallScalarMethod_stub
+0x19f0bf308:  40 fa ff 35   cbnz	w0, loc_19f0bf250 ; ⤴ -0xb8
+0x19f0bf30c:  f4 c3 40 b9   ldr	w20, [sp, #0xc0]
+0x19f0bf310:  14 fa ff 34   cbz	w20, loc_19f0bf250 ; ⤴ -0xc0
+0x19f0bf314:  00 e4 00 6f   movi	v0.2d, #0
+0x19f0bf318:  00 43 8b 3c   stur	q0, [x24, #0xb4]
+0x19f0bf31c:  00 43 8c 3c   stur	q0, [x24, #0xc4]
+0x19f0bf320:  00 43 8d 3c   stur	q0, [x24, #0xd4]
+0x19f0bf324:  00 43 8e 3c   stur	q0, [x24, #0xe4]
+0x19f0bf328:  00 43 8f 3c   stur	q0, [x24, #0xf4]
+0x19f0bf32c:  e0 42 85 3c   stur	q0, [x23, #0x54]
+0x19f0bf330:  e0 42 86 3c   stur	q0, [x23, #0x64]
+0x19f0bf334:  e0 42 87 3c   stur	q0, [x23, #0x74]
+0x19f0bf338:  e0 42 88 3c   stur	q0, [x23, #0x84]
+0x19f0bf33c:  e0 42 89 3c   stur	q0, [x23, #0x94]
+0x19f0bf340:  ff 67 01 b9   str	wzr, [sp, #0x164]
+0x19f0bf344:  e0 83 00 ad   stp	q0, q0, [sp, #0x10]
+0x19f0bf348:  e0 83 01 ad   stp	q0, q0, [sp, #0x30]
+0x19f0bf34c:  e0 83 02 ad   stp	q0, q0, [sp, #0x50]
+0x19f0bf350:  e0 83 03 ad   stp	q0, q0, [sp, #0x70]
+0x19f0bf354:  00 03 04 ad   stp	q0, q0, [x24, #0x80]
+0x19f0bf358:  1f 53 00 f9   str	xzr, [x24, #0xa0]
+0x19f0bf35c:  88 6e 8a 52   mov	w8, #0x5374
+0x19f0bf360:  68 28 a8 72   movk	w8, #0x4143, lsl #0x10
+0x19f0bf364:  89 00 80 52   mov	w9, #0x4
+

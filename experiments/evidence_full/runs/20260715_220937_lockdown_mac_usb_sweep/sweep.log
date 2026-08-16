@@ -1,0 +1,11 @@
+SWEEP_START	lockdown_domain_sweep
+RUN_ID	macusb
+PASS	1
+OUTDIR	/Users/<USER>/Desktop/HomePod_Recovery_Research/evidence/runs/20260715_220937_lockdown_mac_usb_sweep
+DOMAINS_FILE	/Users/<USER>/Desktop/HomePod_Recovery_Research/evidence/runs/20260715_220937_lockdown_mac_usb_sweep/domains.txt
+DOMAIN_COUNT	12
+TARGET_PRODUCT_TYPE	AudioAccessory5,1
+PAIRING_REQUIRED	yes
+DDI_REQUIRED	no
+DEVELOPER_MODE_REQUIRED	no_for_lockdown_getvalue
+FATAL	subscribe_failed	-402653085

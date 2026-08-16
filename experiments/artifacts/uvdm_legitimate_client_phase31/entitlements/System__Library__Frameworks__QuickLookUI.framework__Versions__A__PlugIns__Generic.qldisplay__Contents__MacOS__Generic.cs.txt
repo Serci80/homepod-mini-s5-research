@@ -1,0 +1,21 @@
+Executable=/System/Library/Frameworks/QuickLookUI.framework/Versions/A/PlugIns/Generic.qldisplay/Contents/MacOS/Generic
+Identifier=com.apple.qldisplay.Generic
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=820 flags=0x0(none) hashes=19+3 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=dfa0362d4d5249d87336973ac6fbeabe3e994064
+CandidateCDHashFull sha256=dfa0362d4d5249d87336973ac6fbeabe3e99406475024394e9c8180d5468c1f5
+Hash choices=sha256
+CMSDigest=dfa0362d4d5249d87336973ac6fbeabe3e99406475024394e9c8180d5468c1f5
+CMSDigestType=2
+CDHash=dfa0362d4d5249d87336973ac6fbeabe3e994064
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 8:14:34 AM
+Info.plist entries=22
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=76

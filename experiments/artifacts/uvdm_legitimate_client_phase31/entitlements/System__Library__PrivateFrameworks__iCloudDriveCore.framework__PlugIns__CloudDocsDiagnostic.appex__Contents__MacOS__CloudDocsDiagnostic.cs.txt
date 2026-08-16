@@ -1,0 +1,21 @@
+Executable=/System/Library/PrivateFrameworks/iCloudDriveCore.framework/PlugIns/CloudDocsDiagnostic.appex/Contents/MacOS/CloudDocsDiagnostic
+Identifier=com.apple.CloudDocsDaemon.diagnostic
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=925 flags=0x0(none) hashes=18+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=45d812efb8170289c301e8a9a31bed61371e08d8
+CandidateCDHashFull sha256=45d812efb8170289c301e8a9a31bed61371e08d86f8cd662eee5c901ff887a36
+Hash choices=sha256
+CMSDigest=45d812efb8170289c301e8a9a31bed61371e08d86f8cd662eee5c901ff887a36
+CMSDigestType=2
+CDHash=45d812efb8170289c301e8a9a31bed61371e08d8
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 8:05:35 AM
+Info.plist entries=25
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=84

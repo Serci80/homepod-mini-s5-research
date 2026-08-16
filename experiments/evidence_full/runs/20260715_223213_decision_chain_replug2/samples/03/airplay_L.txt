@@ -1,0 +1,2 @@
+DNSServiceResolve failed -65563 (Service Not Running)
+Lookup <DEVICE_NAME>._airplay._tcp.local.

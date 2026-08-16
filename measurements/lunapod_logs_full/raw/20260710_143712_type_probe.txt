@@ -1,0 +1,20 @@
+ncm-device => 8 (ncm-device)
+  1: loopback
+  2: eos
+  3: bridge
+  4: host
+  5: bridge-external
+  6: host-external
+  7: bonjour-peer
+  8: ncm-device
+  9: ncm-host
+  10: coredevice-device
+  11: display-device
+  12: display-host
+  13: coredevice-host
+  14: network-peer
+  15: compute-controller
+  16: compute-node
+  17: virtualmachine
+  18: virtualmachine-host
+  19: <unknown>

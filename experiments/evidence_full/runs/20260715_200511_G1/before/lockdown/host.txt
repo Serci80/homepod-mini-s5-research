@@ -1,0 +1,5 @@
+  "BuildVersion" => "23L471"
+  "FirmwareVersion" => "iBoot-13822.120.5"
+  "HostAttached" => true
+  "ProductType" => "AudioAccessory5,1"
+  "TrustedHostAttached" => true

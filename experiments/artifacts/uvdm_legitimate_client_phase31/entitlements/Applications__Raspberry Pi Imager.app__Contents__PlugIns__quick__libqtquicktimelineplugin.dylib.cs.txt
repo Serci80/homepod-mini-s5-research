@@ -1,0 +1,21 @@
+Executable=/Applications/Raspberry Pi Imager.app/Contents/PlugIns/quick/libqtquicktimelineplugin.dylib
+Identifier=libqtquicktimelineplugin
+Format=Mach-O universal (x86_64 arm64)
+CodeDirectory v=20500 size=740 flags=0x10000(runtime) hashes=17+2 location=embedded
+Hash type=sha256 size=32
+CandidateCDHash sha256=db28f57a9426e09c8c035dd60e07fa28199011af
+CandidateCDHashFull sha256=db28f57a9426e09c8c035dd60e07fa28199011af8587164d0cc0029774dc0dc7
+Hash choices=sha256
+CMSDigest=db28f57a9426e09c8c035dd60e07fa28199011af8587164d0cc0029774dc0dc7
+CMSDigestType=2
+CDHash=db28f57a9426e09c8c035dd60e07fa28199011af
+Signature size=8999
+Authority=Developer ID Application: Raspberry Pi Trading Ltd (8RDZTRXE62)
+Authority=Developer ID Certification Authority
+Authority=Apple Root CA
+Timestamp=21 Jul 2025 at 12:02:47 PM
+Info.plist=not bound
+TeamIdentifier=8RDZTRXE62
+Runtime Version=14.4.0
+Sealed Resources=none
+Internal requirements count=1 size=184

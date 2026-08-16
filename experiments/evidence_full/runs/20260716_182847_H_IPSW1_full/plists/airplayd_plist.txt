@@ -1,0 +1,96 @@
+{
+  "EnablePressuredExit" => true
+  "EnableTransactions" => true
+  "KeepAlive" => false
+  "Label" => "com.apple.airplayd"
+  "LaunchEvents" => {
+    "com.apple.iokit.matching" => {
+      "com.apple.device-attach.b137" => {
+        "idProduct" => 4781
+        "idVendor" => 1452
+        "IOMatchLaunchStream" => true
+        "IOProviderClass" => "IOUSBHostDevice"
+      }
+      "com.apple.device-attach.b165" => {
+        "idProduct" => 4782
+        "idVendor" => 1452
+        "IOMatchLaunchStream" => true
+        "IOProviderClass" => "IOUSBHostDevice"
+      }
+    }
+  }
+  "MachServices" => {
+    "com.apple.airplay.autoconnect.services" => {
+      "#IfFeatureFlagEnabled" => "AirPlay/airplayd"
+      "#Then" => true
+    }
+    "com.apple.airplay.discoverybroker" => {
+      "#IfFeatureFlagEnabled" => "AirPlay/airplayd"
+      "#Then" => true
+    }
+    "com.apple.airplay.endpoint.xpc" => {
+      "#IfFeatureFlagEnabled" => "AirPlay/airplayd"
+      "#Then" => true
+    }
+    "com.apple.airplay.overlays.service" => {
+      "#IfFeatureFlagEnabled" => "AirPlay/airplayd"
+      "#Then" => true
+    }
+    "com.apple.airplay.receiver.services" => {
+      "#IfFeatureFlagEnabled" => "AirPlay/airplayd"
+      "#Then" => true
+    }
+    "com.apple.carkit.sessionRequestHandler" => {
+      "#IfFeatureFlagEnabled" => "AirPlay/airplayd"
+      "#Then" => true
+    }
+    "com.apple.coremedia.airplayd.audioprocessingtap.xpc" => {
+      "#IfFeatureFlagEnabled" => "AirPlay/airplayd"
+      "#Then" => true
+    }
+    "com.apple.coremedia.bufferedairplayglobalroutingregistry.xpc" => {
+      "#IfFeatureFlagEnabled" => "AirPlay/airplayd"
+      "#Then" => true
+    }
+    "com.apple.coremedia.carplayavvc.xpc" => {
+      "#IfFeatureFlagEnabled" => "AirPlay/airplayd"
+      "#Then" => true
+    }
+    "com.apple.coremedia.endpointmanager.xpc" => {
+      "#IfFeatureFlagEnabled" => "AirPlay/airplayd"
+      "#Then" => true
+    }
+    "com.apple.coremedia.endpointplaybacksession.xpc" => {
+      "#IfFeatureFlagEnabled" => "AirPlay/airplayd"
+      "#Then" => true
+    }
+    "com.apple.coremedia.endpointremotecontrolsession.xpc" => {
+      "#IfFeatureFlagEnabled" => "AirPlay/airplayd"
+      "#Then" => true
+    }
+    "com.apple.coremedia.endpointstream.xpc" => {
+      "#IfFeatureFlagEnabled" => "AirPlay/airplayd"
+      "#Then" => true
+    }
+    "com.apple.coremedia.endpointstreamaudioengine.xpc" => {
+      "#IfFeatureFlagEnabled" => "AirPlay/airplayd"
+      "#Then" => true
+    }
+    "com.apple.coremedia.nerotransportconnectionxpc" => {
+      "#IfFeatureFlagEnabled" => "AirPlay/airplayd"
+      "#Then" => true
+    }
+    "com.apple.coremedia.samplebufferconsumer.xpc" => {
+      "#IfFeatureFlagEnabled" => "AirPlay/airplayd"
+      "#Then" => true
+    }
+  }
+  "ProcessType" => "Interactive"
+  "Program" => "/usr/libexec/airplayd"
+  "ProgramArguments" => [
+    0 => "/usr/libexec/airplayd"
+  ]
+  "RunAtLoad" => false
+  "ThrottleInterval" => 5
+  "UserName" => "mobile"
+}

@@ -1,0 +1,21 @@
+Executable=/usr/libexec/smb-sync-preferences
+Identifier=com.apple.smb-sync-preferences
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=663 flags=0x0(none) hashes=15+2 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=61d2d8966bc3340455315f6276d13fc527443f74
+CandidateCDHashFull sha256=61d2d8966bc3340455315f6276d13fc527443f743e9d13ae15f14a270ac8bf88
+Hash choices=sha256
+CMSDigest=61d2d8966bc3340455315f6276d13fc527443f743e9d13ae15f14a270ac8bf88
+CMSDigestType=2
+CDHash=61d2d8966bc3340455315f6276d13fc527443f74
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 4:48:34 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=80

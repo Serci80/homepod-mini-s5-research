@@ -1,0 +1,7 @@
+   • Searching for strings: enableAirPlay
+0x1fd8b70cd: "enableAirPlay:"	image=libobjc.A.dylib
+0x0: "-[SBSoundBoard enableAirPlay:]"	offset=0xe90dc45	mapping=sub_cache (.symbols)
+0x0: "_objc_msgSend$enableAirPlay:"	offset=0xe9371e5	mapping=sub_cache (.symbols)
+0x1819acb6b: "enableAirPlay2"	image=CoreFoundation
+0x1819ea08e: "enableAirPlay2Syncing"	image=CoreFoundation
+0x19f28dbbe: "enableAirPlay:"	image=SoundBoardFramework

@@ -1,4 +1,4 @@
-manuela.local (169.254.117.139) at [REDACTED-MAC] on en11 [ethernet]
+<DEVICE_NAME>.local (<PRIVATE_IP>) at [REDACTED-MAC] on en11 [ethernet]
 ? (<PRIVATE_IP>) at [REDACTED-MAC] on en0 ifscope [ethernet]
 ? (<PRIVATE_IP>) at [REDACTED-MAC] on en0 ifscope [ethernet]
 ? (<PRIVATE_IP>) at [REDACTED-MAC] on en0 ifscope [ethernet]

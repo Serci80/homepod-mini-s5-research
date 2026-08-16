@@ -1,0 +1,21 @@
+Executable=/usr/libexec/ftp-proxy
+Identifier=com.apple.ftp-proxy
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=908 flags=0x0(none) hashes=18+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=03e9ee97414a7b0952565af20b2f7b5e8374ba5e
+CandidateCDHashFull sha256=03e9ee97414a7b0952565af20b2f7b5e8374ba5e6757047305ffcab3a2fd7a9c
+Hash choices=sha256
+CMSDigest=03e9ee97414a7b0952565af20b2f7b5e8374ba5e6757047305ffcab3a2fd7a9c
+CMSDigestType=2
+CDHash=03e9ee97414a7b0952565af20b2f7b5e8374ba5e
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 4:11:07 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=68

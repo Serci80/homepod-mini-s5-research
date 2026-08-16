@@ -1,0 +1,23 @@
+Executable=/usr/libexec/feedback/fb_collect
+Identifier=com.apple.fb_collect
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=749 flags=0x0(none) hashes=18+2 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha1=c98fa8e5d517f8f01c7cc543e18bb7e83fe929fe
+CandidateCDHashFull sha1=c98fa8e5d517f8f01c7cc543e18bb7e83fe929fe
+CandidateCDHash sha256=1051759694c42251b5019fa918f3a53e3a19cb82
+CandidateCDHashFull sha256=1051759694c42251b5019fa918f3a53e3a19cb8276a2d19cc5f57a9420fb45c1
+Hash choices=sha1,sha256
+CMSDigest=7f784b8dab0bec3c8956562c629be921bddb1f904e5eb57ff55519564cf028a2
+CMSDigestType=2
+CDHash=1051759694c42251b5019fa918f3a53e3a19cb82
+Signature size=4523
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 8:05:22 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=68

@@ -1,0 +1,22 @@
+Executable=/System/Library/CoreServices/Applications/Directory Utility.app/Contents/PlugIns/BSD.daplug/Contents/MacOS/BSD
+Identifier=com.apple.DirectoryService.Config.BSD
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20500 size=774 flags=0x10000(runtime) hashes=17+3 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=cf3b270fbaa26d59e9e6eb407b064a4c6c0f39ff
+CandidateCDHashFull sha256=cf3b270fbaa26d59e9e6eb407b064a4c6c0f39ff1ed0614a3826c318f753c837
+Hash choices=sha256
+CMSDigest=cf3b270fbaa26d59e9e6eb407b064a4c6c0f39ff1ed0614a3826c318f753c837
+CMSDigestType=2
+CDHash=cf3b270fbaa26d59e9e6eb407b064a4c6c0f39ff
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:23:54 AM
+Info.plist entries=22
+TeamIdentifier=not set
+Runtime Version=26.2.0
+Sealed Resources version=2 rules=3 files=0
+Internal requirements count=1 size=88

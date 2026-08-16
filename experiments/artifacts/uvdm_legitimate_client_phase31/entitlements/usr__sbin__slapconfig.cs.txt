@@ -1,0 +1,21 @@
+Executable=/usr/sbin/slapconfig
+Identifier=com.apple.slapconfig
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=4397 flags=0x0(none) hashes=132+2 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=35b4efff5cb3733f64dacb9043f898dcddaafe7b
+CandidateCDHashFull sha256=35b4efff5cb3733f64dacb9043f898dcddaafe7b471bfd5004d3f390c6c855fd
+Hash choices=sha256
+CMSDigest=35b4efff5cb3733f64dacb9043f898dcddaafe7b471bfd5004d3f390c6c855fd
+CMSDigestType=2
+CDHash=35b4efff5cb3733f64dacb9043f898dcddaafe7b
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:06:19 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=68

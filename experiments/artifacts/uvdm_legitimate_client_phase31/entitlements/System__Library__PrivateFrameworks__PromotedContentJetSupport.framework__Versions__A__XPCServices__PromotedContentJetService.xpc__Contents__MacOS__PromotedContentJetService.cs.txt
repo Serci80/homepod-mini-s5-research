@@ -1,0 +1,21 @@
+Executable=/System/Library/PrivateFrameworks/PromotedContentJetSupport.framework/Versions/A/XPCServices/PromotedContentJetService.xpc/Contents/MacOS/PromotedContentJetService
+Identifier=com.apple.ap.PromotedContentJetService
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=1279 flags=0x0(none) hashes=29+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=19718ed4d29a1dfb4b5a52c49fae85b9346a0644
+CandidateCDHashFull sha256=19718ed4d29a1dfb4b5a52c49fae85b9346a0644881ff2b36491aa0f6daf6db3
+Hash choices=sha256
+CMSDigest=19718ed4d29a1dfb4b5a52c49fae85b9346a0644881ff2b36491aa0f6daf6db3
+CMSDigestType=2
+CDHash=19718ed4d29a1dfb4b5a52c49fae85b9346a0644
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=17 Nov 2025 at 6:48:51 AM
+Info.plist entries=14
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=88

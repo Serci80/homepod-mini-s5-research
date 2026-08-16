@@ -1,7 +1,7 @@
 # HomePod mini — Netzwerk-Dienst-Identifikation
 
 **Datum:** 2026-07-11T23:31–23:33 (Lokal)  
-**Gerät:** HomePod mini · `AudioAccessory5,1` · Anzeige **„Wohnzimmer (2)“**  
+**Gerät:** HomePod mini · `AudioAccessory5,1` · Anzeige **„<DEVICE_NAME>“**  
 **UDID (USB-Pairing):** `<REDACTED_DEVICE_ID>`  
 **Methode:** passiv — `dns-sd`, `nc`, `curl -I`, `openssl s_client` (ohne Client-Zertifikat), Auswertung vorhandener Host-Logs  
 **Keine:** neuen Pairings, Passworttests, Dienststarts, Geräte-Dateiänderungen, Exploits
@@ -15,11 +15,11 @@
 | Feld | Wert |
 |------|------|
 | IPv4 (WLAN, en0) | **`<PRIVATE_IP>`** |
-| mDNS (aktuell) | **`Wohnzimmer-2.local`** |
-| mDNS (AirPlay-Instanz) | `Wohnzimmer-F434F0779F9A.local` → gleiche IPv4 |
+| mDNS (aktuell) | **`<DEVICE_NAME>-2.local`** |
+| mDNS (AirPlay-Instanz) | `<DEVICE_NAME>-F434F0779F9A.local` → gleiche IPv4 |
 | MAC (ARP) | `<MAC_ADDRESS>` |
-| USB-NCM (wenn verbunden) | Link-Local **`fe80::508a:3aff:fe9c:e6c4%en12`**, APIPA `169.254.158.54` |
-| Projektname (historisch) | `<REDACTED_NAME>.local` — Bonjour nutzt jetzt **`Wohnzimmer-2`** |
+| USB-NCM (wenn verbunden) | Link-Local **`fe80::508a:3aff:fe9c:e6c4%en12`**, APIPA `<PRIVATE_IP>` |
+| Projektname (historisch) | `<REDACTED_NAME>.local` — Bonjour nutzt jetzt **`<DEVICE_NAME>-2`** |
 
 **Hinweis:** Bonjour-Ports sind **dynamisch** (wechseln zwischen Scans). Nur **Well-Known-Ports** (7000, 853) sind stabil; HAP/Sleep-Proxy/TREL nutzen Ephemeral-Ports.
 
@@ -44,9 +44,9 @@
 
 ## 3. Bonjour TXT-Records (vollständig, Scan 23:31Z)
 
-### 3.1 `_airplay._tcp` — „Wohnzimmer (2)“
+### 3.1 `_airplay._tcp` — „<DEVICE_NAME>“
 
-**Ziel:** `Wohnzimmer-F434F0779F9A.local:7000`
+**Ziel:** `<DEVICE_NAME>-F434F0779F9A.local:7000`
 
 ```
 acl=0
@@ -76,7 +76,7 @@ vv=1
 | audioOS | **26.5** |
 | Modell | **AudioAccessory5,1** |
 
-### 3.2 `_raop._tcp` — `66721CA2BAB6@Wohnzimmer (2)`
+### 3.2 `_raop._tcp` — `66721CA2BAB6@<DEVICE_NAME>`
 
 **Ziel:** `:7000` (shared mit AirPlay)
 
@@ -98,7 +98,7 @@ vv=1
 
 ### 3.3 `_hap._tcp` — `HomePodSensor 138543`
 
-**Ziel:** `Wohnzimmer-2.local:63879` *(Port variiert; früher 57534)*
+**Ziel:** `<DEVICE_NAME>-2.local:63879` *(Port variiert; früher 57534)*
 
 ```
 c#=2
@@ -119,9 +119,9 @@ sh=tADr9A==
 | `c#` / `s#` | Konfigurations-/Status-Counter |
 | `sh` | Setup-Hash (Pairing-Referenz) |
 
-### 3.4 `_companion-link._tcp` — „Wohnzimmer (2)“
+### 3.4 `_companion-link._tcp` — „<DEVICE_NAME>“
 
-**Ziel:** `Wohnzimmer-2.local:49153`
+**Ziel:** `<DEVICE_NAME>-2.local:49153`
 
 ```
 rpMac=2
@@ -135,12 +135,12 @@ rpHI=ec2c3c66b554
 rpBA=<MAC_ADDRESS>
 ```
 
-### 3.5 `_sleep-proxy._udp` — `70-35-60-63.1 Wohnzimmer (2)`
+### 3.5 `_sleep-proxy._udp` — `70-35-60-63.1 <DEVICE_NAME>`
 
-**Ziel:** `Wohnzimmer-2.local:65066` *(ephemeral)*  
+**Ziel:** `<DEVICE_NAME>-2.local:65066` *(ephemeral)*  
 *(kein TXT außer implizit über Instanzname)*
 
-### 3.6 `_meshcop._udp` — „Wohnzimmer (2)“
+### 3.6 `_meshcop._udp` — „<DEVICE_NAME>“
 
 **Ziel:** `:49153`
 
@@ -155,7 +155,7 @@ dn=DefaultDomain
 (+ Binärfelder xp, xa, dd, sb, at, pt, sq, bb)
 ```
 
-### 3.7 `_srpl-tls._tcp` — „Wohnzimmer (2)“
+### 3.7 `_srpl-tls._tcp` — „<DEVICE_NAME>“
 
 **Ziel:** `:853`
 
@@ -169,7 +169,7 @@ priority=64
 
 ### 3.8 `_trel._udp` — `8e73584b4a1930e6`
 
-**Ziel:** `Wohnzimmer-2.local:50709` *(ephemeral)*
+**Ziel:** `<DEVICE_NAME>-2.local:50709` *(ephemeral)*
 
 ```
 xa=<binär>
@@ -224,12 +224,12 @@ Gleiches Verhalten wie 62078 bei TLS (Reset, kein Zertifikat). **Nicht** in Bonj
 
 | Dienst | Bonjour-Instanz | Host | Port | Protokoll | Auth |
 |--------|-----------------|------|------|-----------|------|
-| AirPlay | Wohnzimmer (2) | Wohnzimmer-F434F0779F9A.local | **7000** | HTTP/RTSP, AirTunes/950.7.1 | `/info` offen; Stream pairing |
+| AirPlay | <DEVICE_NAME> | <DEVICE_NAME>-F434F0779F9A.local | **7000** | HTTP/RTSP, AirTunes/950.7.1 | `/info` offen; Stream pairing |
 | RAOP | 66721CA2BAB6@… | (shared) | **7000** | UDP Audio + TCP Control | Pairing für Audio |
-| HomeKit HAP | HomePodSensor 138543 | Wohnzimmer-2.local | **63879** *(dyn.)* | HTTP/HAP | **470 Authorization Required** |
-| Companion | Wohnzimmer (2) | Wohnzimmer-2.local | **49153** | Binary Continuity | Paired ecosystem |
-| Thread SRPL | Wohnzimmer (2) | … | **853** | TLS (Apple dnssd-proxy CN) | TLS, kein anon. HTTP |
-| MeshCoP | Wohnzimmer (2) | … | **49153** | UDP | Commissioning |
+| HomeKit HAP | HomePodSensor 138543 | <DEVICE_NAME>-2.local | **63879** *(dyn.)* | HTTP/HAP | **470 Authorization Required** |
+| Companion | <DEVICE_NAME> | <DEVICE_NAME>-2.local | **49153** | Binary Continuity | Paired ecosystem |
+| Thread SRPL | <DEVICE_NAME> | … | **853** | TLS (Apple dnssd-proxy CN) | TLS, kein anon. HTTP |
+| MeshCoP | <DEVICE_NAME> | … | **49153** | UDP | Commissioning |
 | TREL | 8e73584b4a1930e6 | … | **50709** *(dyn.)* | UDP | Thread infra |
 | Sleep Proxy | 70-35-60-63.1 … | … | **65066** *(dyn.)* | UDP | mDNS |
 | **Lockdown (MobileDevice)** | *nicht advertised* | <PRIVATE_IP> / NCM | **62078** | Plist binary | **USB-Pairing erforderlich** |
@@ -280,7 +280,7 @@ Gleiches Verhalten wie 62078 bei TLS (Reset, kein Zertifikat). **Nicht** in Bonj
 1. **62078 auf WLAN** akzeptiert TCP, verweigert aber fremde Protokolle — konsistent mit **Lockdown**, nicht mit HTTP-Administration.
 2. **Kein `_remoted._tcp`** für HomePod auf WLAN (nur historisch **`ncm`** über USB-NCM IF 22).
 3. **Dynamische HAP/Sleep/TREL-Ports** — Portscans müssen Bonjour-Lookup voranstellen.
-4. **Zwei mDNS-Namen:** `Wohnzimmer-F434F0779F9A.local` (AirPlay) vs. `Wohnzimmer-2.local` (HAP/Companion) → gleiche IPv4.
+4. **Zwei mDNS-Namen:** `<DEVICE_NAME>-F434F0779F9A.local` (AirPlay) vs. `<DEVICE_NAME>-2.local` (HAP/Companion) → gleiche IPv4.
 5. **Keine Shell-Dienste:** kein SSH (22), kein Telnet, kein offenes HTTPS-Admin-UI.
 
 ---
@@ -315,7 +315,7 @@ Der HomePod mini exponiert im LAN **Apple-Media-/Smart-Home-Protokolle** (AirPla
 | Datei | Inhalt |
 |-------|--------|
 | `exports/network_service_id_20260711/bonjour_txt.txt` | Vollständige TXT-Lookups |
-| `exports/network_service_id_20260711/resolve_wohnzimmer2.txt` | Host-Auflösung |
+| `exports/network_service_id_20260711/resolve_DEVICE_NAME2.txt` | Host-Auflösung |
 | `exports/network_service_id_20260711/ports_recheck.txt` | Port-Status |
 | `exports/network_service_id_20260711/hap_auth.txt` | HAP HTTP 470 |
 | `exports/network_scan_20260711/` | Vorheriger Breitscan |

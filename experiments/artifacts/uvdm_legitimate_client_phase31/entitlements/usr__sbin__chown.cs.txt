@@ -1,0 +1,21 @@
+Executable=/usr/sbin/chown
+Identifier=com.apple.chown
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=584 flags=0x0(none) hashes=13+2 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=825c16311446d53cf29d3eaab59ad21783b72514
+CandidateCDHashFull sha256=825c16311446d53cf29d3eaab59ad21783b725140362960c2672c9621675e1fe
+Hash choices=sha256
+CMSDigest=825c16311446d53cf29d3eaab59ad21783b725140362960c2672c9621675e1fe
+CMSDigestType=2
+CDHash=825c16311446d53cf29d3eaab59ad21783b72514
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 2:41:02 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=64

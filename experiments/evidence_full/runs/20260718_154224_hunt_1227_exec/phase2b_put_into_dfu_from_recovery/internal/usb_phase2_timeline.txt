@@ -1,0 +1,3 @@
+2026-07-18T13:45:22Z	event=phase2_start	present=yes	vid=na	pid=na	product=na	class=no_device
+2026-07-18T13:45:48Z	event=before_observe	present=yes	vid=na	pid=na	product=na	class=no_device
+2026-07-18T13:46:23Z	event=after_observe	present=yes	vid=na	pid=na	product=na	class=no_device

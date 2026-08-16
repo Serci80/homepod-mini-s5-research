@@ -1,0 +1,21 @@
+Executable=/usr/libexec/xscertd
+Identifier=com.apple.xscertd
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=938 flags=0x0(none) hashes=24+2 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=c2904b70b68e8dcbefe5f1ea35c55f20b8824f4a
+CandidateCDHashFull sha256=c2904b70b68e8dcbefe5f1ea35c55f20b8824f4a75a1192d3885c38892ea9652
+Hash choices=sha256
+CMSDigest=c2904b70b68e8dcbefe5f1ea35c55f20b8824f4a75a1192d3885c38892ea9652
+CMSDigestType=2
+CDHash=c2904b70b68e8dcbefe5f1ea35c55f20b8824f4a
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:06:07 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=68

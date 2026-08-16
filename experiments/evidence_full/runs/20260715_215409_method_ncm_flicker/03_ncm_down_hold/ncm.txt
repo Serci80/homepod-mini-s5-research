@@ -1,0 +1,35 @@
+=== ifconfig en12/en13 (historical NCM) ===
+en12: flags=8822<BROADCAST,SMART,SIMPLEX,MULTICAST> mtu 1500
+	options=404<VLAN_MTU,CHANNEL_IO>
+	ether <MAC_REDACTED>
+	nd6 options=201<PERFORMNUD,DAD>
+	media: autoselect (none)
+	status: inactive
+en13: flags=8822<BROADCAST,SMART,SIMPLEX,MULTICAST> mtu 1500
+	options=404<VLAN_MTU,CHANNEL_IO>
+	ether <MAC_REDACTED>
+	nd6 options=201<PERFORMNUD,DAD>
+	media: autoselect (none)
+	status: inactive
+=== ifconfig | rg AppleUSB/NCM-ish ===
+99:en13: flags=8822<BROADCAST,SMART,SIMPLEX,MULTICAST> mtu 1500
+105:en12: flags=8822<BROADCAST,SMART,SIMPLEX,MULTICAST> mtu 1500
+=== ioreg NCM interfaces ===
+88:  +-o NCM Control@1  <class IOUSBHostInterface, id 0x10000142d, registered, matched, active, busy 0 (77 ms), retain 10>
+101:  | |   "UsbExclusiveOwner" = "AppleUSBNCMControl"
+103:  | |   "kUSBString" = "NCM Control"
+113:  | +-o AppleUSBNCMControl  <class AppleUSBNCMControl, id 0x100001433, registered, matched, active, busy 0 (1 ms), retain 7>
+118:  |       "IOClass" = "AppleUSBNCMControl"
+128:  +-o NCM Data@2  <class IOUSBHostInterface, id 0x10000142e, registered, matched, active, busy 0 (225 ms), retain 8>
+143:  | |   "kUSBString" = "NCM Data"
+153:  | +-o AppleUSBNCMData  <class AppleUSBNCMData, id 0x100001436, registered, matched, active, busy 0 (13 ms), retain 7>
+187:  |   |   "IOClass" = "AppleUSBNCMData"
+244:  +-o NCM Control@3  <class IOUSBHostInterface, id 0x10000142f, registered, matched, active, busy 0 (20 ms), retain 9>
+257:  | |   "UsbExclusiveOwner" = "AppleUSBNCMControl"
+259:  | |   "kUSBString" = "NCM Control"
+269:  | +-o AppleUSBNCMControl  <class AppleUSBNCMControl, id 0x100001431, registered, matched, active, busy 0 (5 ms), retain 6>
+274:  |       "IOClass" = "AppleUSBNCMControl"
+284:  +-o NCM Data@4  <class IOUSBHostInterface, id 0x100001430, registered, matched, active, busy 0 (246 ms), retain 8>
+299:    |   "kUSBString" = "NCM Data"
+309:    +-o AppleUSBNCMData  <class AppleUSBNCMData, id 0x100001432, registered, matched, active, busy 0 (34 ms), retain 7>
+345:      |   "IOClass" = "AppleUSBNCMData"

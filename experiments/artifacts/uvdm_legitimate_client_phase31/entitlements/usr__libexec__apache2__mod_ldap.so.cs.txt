@@ -1,0 +1,21 @@
+Executable=/usr/libexec/apache2/mod_ldap.so
+Identifier=com.apple.mod_ldap
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=1291 flags=0x0(none) hashes=35+2 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=ecf62b2a170351f77ff7d8945c7377b749d04e6a
+CandidateCDHashFull sha256=ecf62b2a170351f77ff7d8945c7377b749d04e6a822a73daf5e2839c2f3ce57d
+Hash choices=sha256
+CMSDigest=ecf62b2a170351f77ff7d8945c7377b749d04e6a822a73daf5e2839c2f3ce57d
+CMSDigestType=2
+CDHash=ecf62b2a170351f77ff7d8945c7377b749d04e6a
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:13:30 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=68

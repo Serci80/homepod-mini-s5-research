@@ -1,0 +1,125 @@
+{
+  "utc": "2026-07-18T13:34:37.291916+00:00",
+  "udid": "<YOUR_UDID>",
+  "usb": [
+    {
+      "idProduct": "0x12B0",
+      "idProduct_dec": 4784,
+      "mapped": "BootedOS",
+      "product": "HomePod"
+    }
+  ],
+  "mre_dylib_present": false,
+  "mre_path": "/Library/Apple/usr/appleinternal/lib/libMobileRestoreInternalExtensions.dylib",
+  "lockdown": {
+    "paired": true,
+    "product_type": "AudioAccessory5,1",
+    "product_version": "26.5",
+    "values": {
+      "ActivationState": "Unactivated",
+      "BrickState": true,
+      "DeviceName": "<DEVICE_NAME>",
+      "ProductType": "AudioAccessory5,1",
+      "ProductVersion": "26.5",
+      "BuildVersion": "23L471",
+      "HardwareModel": "B520AP",
+      "HostAttached": true,
+      "TrustedHostAttached": true,
+      "UniqueDeviceID": "<YOUR_UDID>",
+      "SerialNumber": "<YOUR_SERIAL>",
+      "ProductionSOC": true
+    },
+    "domains": {
+      "com.apple.mobile.battery": {
+        "keys": [
+          "BatteryCurrentCapacity",
+          "BatteryIsCharging",
+          "ExternalChargeCapable",
+          "ExternalConnected",
+          "GasGaugeCapability",
+          "HasBattery"
+        ],
+        "n": 6
+      },
+      "com.apple.mobile.software_behavior": {
+        "keys": [
+          "ChinaBrick",
+          "GoogleMail",
+          "NTSC",
+          "NoVOIP",
+          "NoWiFi",
+          "ShutterClick",
+          "Valid",
+          "VolumeLimit"
+        ],
+        "n": 8
+      },
+      "com.apple.mobile.software_update": {
+        "keys": [],
+        "n": 0
+      },
+      "com.apple.disk_usage": {
+        "keys": [
+          "AmountDataAvailable",
+          "AmountDataReserved",
+          "AmountRestoreAvailable",
+          "CalculateDiskUsage",
+          "NANDInfo",
+          "TotalDataAvailable",
+          "TotalDataCapacity",
+          "TotalDiskCapacity",
+          "TotalSystemAvailable",
+          "TotalSystemCapacity"
+        ],
+        "n": 10
+      },
+      "com.apple.mobile.iTunes": {
+        "keys": [
+          "FairPlayGUID",
+          "FairPlayID"
+        ],
+        "n": 2
+      },
+      "com.apple.mobile.internal": {
+        "keys": [
+          "CarrierBuild",
+          "IsInternal",
+          "UIBuild"
+        ],
+        "n": 3
+      }
+    }
+  },
+  "afc": {
+    "root": [
+      "Downloads",
+      "Photos",
+      "DCIM",
+      "iTunes_Control",
+      "PhotoData"
+    ]
+  },
+  "mounter_list": {
+    "rc": 0,
+    "stdout": "[]\n",
+    "stderr": ""
+  },
+  "developer_mode_status": {
+    "rc": 0,
+    "stdout": "true\n",
+    "stderr": ""
+  },
+  "personalization_identifiers": {
+    "rc": 0,
+    "stdout": "{\n    \"BoardId\": 34,\n    \"CertificateProductionStatus\": true,\n    \"CertificateSecurityMode\": true,\n    \"ChipID\": 32774,\n    \"EffectiveProductionStatusAp\": true,\n    \"EffectiveSecurityModeAp\": true,\n    \"SecurityDomain\": 1,\n    \"UniqueChipID\": 6969976034639918\n}\n",
+    "stderr": ""
+  },
+  "verdict": {
+    "usb_state": "BootedOS",
+    "activation": "Unactivated",
+    "brick_state": true,
+    "ddi_mountable_hint": "CoreDevice showed connected (no DDI); auto-mount needs matching personalized image",
+    "putintodfu_soft": "blocked \u2014 MRE dylib absent",
+    "software_only_pid_changes": true
+  }
+}

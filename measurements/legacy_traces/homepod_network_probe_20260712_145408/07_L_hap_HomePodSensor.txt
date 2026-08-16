@@ -1,5 +1,5 @@
 Lookup HomePodSensor 138543._hap._tcp.local.
 DATE: ---Sun 12 Jul 2026---
 14:58:49.644  ...STARTING...
-14:58:49.646  HomePodSensor\032138543._hap._tcp.local. can be reached at Wohnzimmer-F434F0779F9A.local.:65204 (interface 11)
+14:58:49.646  HomePodSensor\032138543._hap._tcp.local. can be reached at <DEVICE_NAME>-F434F0779F9A.local.:65204 (interface 11)
  c#=2 ff=2 id=<MAC_ADDRESS> md=HomePod pv=1.1 s#=1 sf=0 ci=10 sh=apeO7Q==

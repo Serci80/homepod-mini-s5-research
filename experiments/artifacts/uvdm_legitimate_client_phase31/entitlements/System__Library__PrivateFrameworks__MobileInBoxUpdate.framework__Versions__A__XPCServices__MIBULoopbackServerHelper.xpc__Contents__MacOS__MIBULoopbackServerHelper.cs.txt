@@ -1,0 +1,21 @@
+Executable=/System/Library/PrivateFrameworks/MobileInBoxUpdate.framework/Versions/A/XPCServices/MIBULoopbackServerHelper.xpc/Contents/MacOS/MIBULoopbackServerHelper
+Identifier=com.apple.MIBULoopbackServerHelper
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=1115 flags=0x0(none) hashes=28+3 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=c68393f84656fdf51fa263f5cdb14af67b3cdaf0
+CandidateCDHashFull sha256=c68393f84656fdf51fa263f5cdb14af67b3cdaf0a870dc7ed6cdb9bbf775eb76
+Hash choices=sha256
+CMSDigest=c68393f84656fdf51fa263f5cdb14af67b3cdaf0a870dc7ed6cdb9bbf775eb76
+CMSDigestType=2
+CDHash=c68393f84656fdf51fa263f5cdb14af67b3cdaf0
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 4:29:14 AM
+Info.plist entries=21
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=84

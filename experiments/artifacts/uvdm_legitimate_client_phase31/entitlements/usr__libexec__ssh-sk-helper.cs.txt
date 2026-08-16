@@ -1,0 +1,22 @@
+Executable=/usr/libexec/ssh-sk-helper
+Identifier=com.apple.ssh-sk-helper
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20500 size=2264 flags=0x10000(runtime) hashes=60+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=c42725cb9366e7acc882f6e2dda66691ad982ee2
+CandidateCDHashFull sha256=c42725cb9366e7acc882f6e2dda66691ad982ee2c7f51bcdaeeb2a8db0413a95
+Hash choices=sha256
+CMSDigest=c42725cb9366e7acc882f6e2dda66691ad982ee2c7f51bcdaeeb2a8db0413a95
+CMSDigestType=2
+CDHash=c42725cb9366e7acc882f6e2dda66691ad982ee2
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:08:42 AM
+Info.plist entries=17
+TeamIdentifier=not set
+Runtime Version=26.2.0
+Sealed Resources=none
+Internal requirements count=1 size=72

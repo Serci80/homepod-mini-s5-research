@@ -2,7 +2,7 @@
 set -euo pipefail
 cd "$(dirname "$0")/.."
 source tools/env_mobile.sh
-UDID="${UDID:<REDACTED_DEVICE_ID>}"
+UDID="${UDID:-}"  # required: export UDID=<YOUR_UDID>
 LOGDIR="evidence/runs/$(date +%Y%m%d_%H%M%S)_syslog_probe"
 mkdir -p "$LOGDIR"
 export PYTHONWARNINGS=ignore

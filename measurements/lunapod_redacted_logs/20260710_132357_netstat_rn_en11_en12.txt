@@ -1,7 +1,7 @@
 169.254            link#11            UCS                   en0      !
 169.254            link#21            UCSI                 en11      !
-169.254.117.139    [REDACTED-MAC]  UHLSW                en11      !
-169.254.154.125/32 link#21            UCS                  en11      !
+<PRIVATE_IP>    [REDACTED-MAC]  UHLSW                en11      !
+<PRIVATE_IP>/32 link#21            UCS                  en11      !
 224.0.0/4          link#21            UmCSI                en11      !
 255.255.255.255/32 link#21            UCSI                 en11      !
 fe80::%en11/64                          link#21                                 UCI                  en11       

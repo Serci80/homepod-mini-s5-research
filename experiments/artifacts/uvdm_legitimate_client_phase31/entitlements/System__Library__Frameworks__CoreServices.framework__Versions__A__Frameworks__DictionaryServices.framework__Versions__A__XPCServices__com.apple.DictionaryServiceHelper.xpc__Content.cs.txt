@@ -1,0 +1,21 @@
+Executable=/System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/DictionaryServices.framework/Versions/A/XPCServices/com.apple.DictionaryServiceHelper.xpc/Contents/MacOS/com.apple.DictionaryServiceHelper
+Identifier=com.apple.DictionaryServiceHelper
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=890 flags=0x0(none) hashes=21+3 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=f87914aa4190dda198653c9478881fc4acfe66d5
+CandidateCDHashFull sha256=f87914aa4190dda198653c9478881fc4acfe66d51ddb45a7cc9c25c54f9c6cf6
+Hash choices=sha256
+CMSDigest=f87914aa4190dda198653c9478881fc4acfe66d51ddb45a7cc9c25c54f9c6cf6
+CMSDigestType=2
+CDHash=f87914aa4190dda198653c9478881fc4acfe66d5
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 4:33:56 AM
+Info.plist entries=22
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=84

@@ -1,0 +1,21 @@
+Executable=/System/Library/Frameworks/_DeviceActivity_SwiftUI.framework/Versions/A/PlugIns/DeviceActivityReportService.appex/Contents/MacOS/DeviceActivityReportService
+Identifier=com.apple.DeviceActivityUI.DeviceActivityReportService
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=1999 flags=0x0(none) hashes=51+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=e3c1c60cf33f4bcb06c47d97c929446e8fbfbb5f
+CandidateCDHashFull sha256=e3c1c60cf33f4bcb06c47d97c929446e8fbfbb5fbd601a464f202d9ffcb3a7f6
+Hash choices=sha256
+CMSDigest=e3c1c60cf33f4bcb06c47d97c929446e8fbfbb5fbd601a464f202d9ffcb3a7f6
+CMSDigestType=2
+CDHash=e3c1c60cf33f4bcb06c47d97c929446e8fbfbb5f
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 7:59:40 AM
+Info.plist entries=22
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=104

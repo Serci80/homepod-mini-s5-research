@@ -1,0 +1,1308 @@
++-o HomePod@01100000  <class IOUSBHostDevice, id 0x100000f48, registered, matched, active, busy 0 (323 ms), retain 53>
+    | |   | | |   | {
+    | |   | | |   |   "kUSBSerialNumberString" = "<YOUR_SERIAL>"
+    | |   | | |   |   "bDeviceClass" = 0
+    | |   | | |   |   "UsbAppleDeviceECID" = <YOUR_ECID>
+    | |   | | |   |   "bDeviceSubClass" = 0
+    | |   | | |   |   "iSerialNumber" = 3
+    | |   | | |   |   "IOServiceDEXTEntitlements" = (("com.apple.developer.driverkit.transport.usb"))
+    | |   | | |   |   "iProduct" = 2
+    | |   | | |   |   "USB Serial Number" = "<YOUR_SERIAL>"
+    | |   | | |   |   "USB Vendor Name" = "Apple Inc."
+    | |   | | |   |   "USBSpeed" = 3
+    | |   | | |   |   "IOPowerManagement" = {"PowerOverrideOn"=Yes,"DevicePowerState"=2,"CurrentPowerState"=2,"CapabilityFlags"=32768,"MaxPowerState"=2,"DriverPowerState"=0}
+    | |   | | |   |   "bNumConfigurations" = 1
+    | |   | | |   |   "kUSBProductString" = "HomePod"
+    | |   | | |   |   "kUSBVendorString" = "Apple Inc."
+    | |   | | |   |   "USB Product Name" = "HomePod"
+    | |   | | |   |   "iManufacturer" = 1
+    | |   | | |   |   "idVendor" = 1452
+    | |   | | |   |   "Device Speed" = 2
+    | |   | | |   |   "kUSBCurrentConfiguration" = 1
+    | |   | | |   |   "idProduct" = 4784
+    | |   | | |   |   "bcdDevice" = 1281
+    | |   | | |   |   "UsbDeviceSignature" = <ac05b0120105303030303830303630303138433332383031413334303245000000fffe02020d000a0001>
+    | |   | | |   |   "sessionID" = 1386492419
+    | |   | | |   |   "USB Address" = 1
+    | |   | | |   |   "SupportsIPhoneOS" = Yes
+    | |   | | |   |   "IOCFPlugInTypes" = {"<UUID_REDACTED>"="IOUSBHostFamily.kext/Contents/PlugIns/IOUSBLib.bundle"}
+    | |   | | |   |   "USBPortType" = 5
+    | |   | | |   |   "UsbPowerSinkAllocation" = 500
+    | |   | | |   |   "bDeviceProtocol" = 0
+    | |   | | |   |   "locationID" = 17825792
+    | |   | | |   |   "kUSBAddress" = 1
+    | |   | | |   |   "bcdUSB" = 528
+    | |   | | |   |   "bMaxPacketSize0" = 64
+    | |   | | |   | }
+    | |   | | |   | 
+    | |   | | |   +-o AppleUSBHostiOSDevice  <class AppleUSBHostiOSDevice, id 0x100000f4b, !registered, !matched, active, busy 0, retain 5>
+    | |   | | |   |   {
+    | |   | | |   |     "IOClass" = "AppleUSBHostiOSDevice"
+    | |   | | |   |     "CFBundleIdentifier" = "com.apple.driver.usb.AppleUSBHostiOSDevice"
+    | |   | | |   |     "IOProviderClass" = "IOUSBHostDevice"
+    | |   | | |   |     "idProductArray" = (4752,4768,4784)
+    | |   | | |   |     "idProductMask" = 65520
+    | |   | | |   |     "IOProbeScore" = 99000
+    | |   | | |   |     "IOMatchedAtBoot" = Yes
+    | |   | | |   |     "IOMatchCategory" = "IODefaultMatchCategory"
+    | |   | | |   |     "IOPersonalityPublisher" = "com.apple.driver.usb.AppleUSBHostiOSDevice"
+    | |   | | |   |     "idVendor" = 1452
+    | |   | | |   |     "CFBundleIdentifierKernel" = "com.apple.driver.usb.AppleUSBHostiOSDevice"
+    | |   | | |   |     "IOPrimaryDriverTerminateOptions" = Yes
+    | |   | | |   |   }
+    | |   | | |   |   
+    | |   | | |   +-o Apple USB Multiplexor@0  <class IOUSBHostInterface, id 0x100000f52, registered, matched, active, busy 0 (22 ms), retain 11>
+    | |   | | |   | | {
+    | |   | | |   | |   "USBSpeed" = 3
+    | |   | | |   | |   "iInterface" = 8
+    | |   | | |   | |   "bInterfaceProtocol" = 2
+    | |   | | |   | |   "bAlternateSetting" = 0
+    | |   | | |   | |   "idProduct" = 4784
+    | |   | | |   | |   "bcdDevice" = 1281
+    | |   | | |   | |   "USB Product Name" = "HomePod"
+    | |   | | |   | |   "locationID" = 17825792
+    | |   | | |   | |   "bInterfaceClass" = 255
+    | |   | | |   | |   "bInterfaceSubClass" = 254
+    | |   | | |   | |   "IOCFPlugInTypes" = {"<UUID_REDACTED>"="IOUSBHostFamily.kext/Contents/PlugIns/IOUSBLib.bundle"}
+    | |   | | |   | |   "UsbExclusiveOwner" = "pid 141, usbmuxd"
+    | |   | | |   | |   "USBPortType" = 5
+    | |   | | |   | |   "kUSBString" = "Apple USB Multiplexor"
+    | |   | | |   | |   "bInterfaceNumber" = 0
+    | |   | | |   | |   "bConfigurationValue" = 1
+    | |   | | |   | |   "USB Vendor Name" = "Apple Inc."
+    | |   | | |   | |   "idVendor" = 1452
+    | |   | | |   | |   "IOServiceDEXTEntitlements" = (("com.apple.developer.driverkit.transport.usb"))
+    | |   | | |   | |   "bNumEndpoints" = 2
+    | |   | | |   | |   "USB Serial Number" = "<YOUR_SERIAL>"
+    | |   | | |   | |   "IOGeneralInterest" = "IOCommand is not serializable"
+    | |   | | |   | | }
+    | |   | | |   | | 
+    | |   | | |   | +-o usbmuxd  <class AppleUSBHostInterfaceUserClient, id 0x100000f60, !registered, !matched, active, busy 0, retain 6>
+    | |   | | |   |     {
+    | |   | | |   |       "UsbUserClientBufferStatistics" = {"IOMemoryDescriptor"=946,"IOBufferMemoryDescriptor"=0,"IOSubMemoryDescriptor"=0}
+    | |   | | |   |       "IOUserClientCreator" = "pid 141, usbmuxd"
+    | |   | | |   |       "UsbUserClientBufferAllocations" = {"Bytes"=0,"Descriptors"=0}
+    | |   | | |   |       "IOUserClientDefaultLocking" = Yes
+    | |   | | |   |     }
+    | |   | | |   |     
+    | |   | | |   +-o NCM Control@1  <class IOUSBHostInterface, id 0x100000f53, registered, matched, active, busy 0 (89 ms), retain 10>
+    | |   | | |   | | {
+    | |   | | |   | |   "USBSpeed" = 3
+    | |   | | |   | |   "iInterface" = 10
+    | |   | | |   | |   "bInterfaceProtocol" = 0
+    | |   | | |   | |   "bAlternateSetting" = 0
+    | |   | | |   | |   "idProduct" = 4784
+    | |   | | |   | |   "bcdDevice" = 1281
+    | |   | | |   | |   "USB Product Name" = "HomePod"
+    | |   | | |   | |   "locationID" = 17825792
+    | |   | | |   | |   "bInterfaceClass" = 2
+    | |   | | |   | |   "bInterfaceSubClass" = 13
+    | |   | | |   | |   "IOCFPlugInTypes" = {"<UUID_REDACTED>"="IOUSBHostFamily.kext/Contents/PlugIns/IOUSBLib.bundle"}
+    | |   | | |   | |   "UsbExclusiveOwner" = "AppleUSBNCMControl"
+    | |   | | |   | |   "USBPortType" = 5
+    | |   | | |   | |   "kUSBString" = "NCM Control"
+    | |   | | |   | |   "bInterfaceNumber" = 1
+    | |   | | |   | |   "bConfigurationValue" = 1
+    | |   | | |   | |   "USB Vendor Name" = "Apple Inc."
+    | |   | | |   | |   "idVendor" = 1452
+    | |   | | |   | |   "IOServiceDEXTEntitlements" = (("com.apple.developer.driverkit.transport.usb"))
+    | |   | | |   | |   "bNumEndpoints" = 1
+    | |   | | |   | |   "USB Serial Number" = "<YOUR_SERIAL>"
+    | |   | | |   | | }
+    | |   | | |   | | 
+    | |   | | |   | +-o AppleUSBNCMControl  <class AppleUSBNCMControl, id 0x100000f58, registered, matched, active, busy 0 (1 ms), retain 7>
+    | |   | | |   |     {
+    | |   | | |   |       "IOProbeScore" = 59000
+    | |   | | |   |       "CFBundleIdentifier" = "com.apple.driver.usb.cdc.ncm"
+    | |   | | |   |       "IOProviderClass" = "IOUSBHostInterface"
+    | |   | | |   |       "IOClass" = "AppleUSBNCMControl"
+    | |   | | |   |       "IOPersonalityPublisher" = "com.apple.driver.usb.cdc.ncm"
+    | |   | | |   |       "bInterfaceClass" = 2
+    | |   | | |   |       "CFBundleIdentifierKernel" = "com.apple.driver.usb.cdc.ncm"
+    | |   | | |   |       "IOMatchedAtBoot" = Yes
+    | |   | | |   |       "bInterfaceSubClass" = 13
+    | |   | | |   |       "IOMatchCategory" = "IODefaultMatchCategory"
+    | |   | | |   |       "bInterfaceProtocol" = "*"
+    | |   | | |   |     }
+    | |   | | |   |     
+    | |   | | |   +-o NCM Data@2  <class IOUSBHostInterface, id 0x100000f54, registered, matched, active, busy 0 (253 ms), retain 11>
+    | |   | | |   | | {
+    | |   | | |   | |   "USBSpeed" = 3
+    | |   | | |   | |   "iInterface" = 11
+    | |   | | |   | |   "bInterfaceProtocol" = 1
+    | |   | | |   | |   "bAlternateSetting" = 1
+    | |   | | |   | |   "idProduct" = 4784
+    | |   | | |   | |   "bcdDevice" = 1281
+    | |   | | |   | |   "USB Product Name" = "HomePod"
+    | |   | | |   | |   "locationID" = 17825792
+    | |   | | |   | |   "Product Name" = "HomePod"
+    | |   | | |   | |   "bInterfaceClass" = 10
+    | |   | | |   | |   "bInterfaceSubClass" = 0
+    | |   | | |   | |   "IOCFPlugInTypes" = {"<UUID_REDACTED>"="IOUSBHostFamily.kext/Contents/PlugIns/IOUSBLib.bundle"}
+    | |   | | |   | |   "UsbExclusiveOwner" = "AppleUSBNCMData"
+    | |   | | |   | |   "USBPortType" = 5
+    | |   | | |   | |   "kUSBString" = "NCM Data"
+    | |   | | |   | |   "bInterfaceNumber" = 2
+    | |   | | |   | |   "bConfigurationValue" = 1
+    | |   | | |   | |   "USB Vendor Name" = "Apple Inc."
+    | |   | | |   | |   "idVendor" = 1452
+    | |   | | |   | |   "IOServiceDEXTEntitlements" = (("com.apple.developer.driverkit.transport.usb"))
+    | |   | | |   | |   "bNumEndpoints" = 2
+    | |   | | |   | |   "USB Serial Number" = "<YOUR_SERIAL>"
+    | |   | | |   | | }
+    | |   | | |   | | 
+    | |   | | |   | +-o AppleUSBNCMData  <class AppleUSBNCMData, id 0x100000f5c, registered, matched, active, busy 0 (22 ms), retain 11>
+    | |   | | |   |   | {
+    | |   | | |   |   |   "DatagramOutputCountCalculatedMax" = 512
+    | |   | | |   |   |   "IOMatchedAtBoot" = Yes
+    | |   | | |   |   |   "AppleNCMEnvironment" = 0
+    | |   | | |   |   |   "InputRecordCount" = 4
+    | |   | | |   |   |   "IOMaxPacketSize" = 16018
+    | |   | | |   |   |   "IOPacketFilters" = {"IONetworkFilterGroup"=307,"IOEthernetWakeOnLANFilterGroup"=0}
+    | |   | | |   |   |   "AppleNCMVersion" = 6480
+    | |   | | |   |   |   "DatagramSizePreferred" = 0
+    | |   | | |   |   |   "IORevision" = ""
+    | |   | | |   |   |   "IOMinPacketSize" = 64
+    | |   | | |   |   |   "NTBFormatsSupported" = 3
+    | |   | | |   |   |   "OutputSizeMax" = 32764
+    | |   | | |   |   |   "IOModel" = "USB"
+    | |   | | |   |   |   "OutputSize" = 32764
+    | |   | | |   |   |   "IOPersonalityPublisher" = "com.apple.driver.usb.cdc.ncm"
+    | |   | | |   |   |   "NTBFormat" = 0
+    | |   | | |   |   |   "IOMediumDictionary" = {"00000020"={"Index"=0,"Type"=32,"Flags"=0,"Speed"=0},"00100023"={"Index"=0,"Type"=1048611,"Flags"=0,"Speed"=10000000},"00100036"={"Index"=0,"Type"=1048630,"Flags"=0,"Speed"=2500000000},"00100026"={"Index"=0,"Type"=1048614,"Flags"=0,"Speed"=100000000},"00000022"={"Index"=0,"Type"=34,"Flags"=0,"Speed"=0},"00100030"={"Index"=0,"Type"=1048624,"Flags"=0,"Speed"=1000000000},"00100037"={"Index"=0,"Type"=1048631,"Flags"=0,"Speed"=5000000000}}
+    | |   | | |   |   |   "idVendor" = 1452
+    | |   | | |   |   |   "InputSize" = 32764
+    | |   | | |   |   |   "bInterfaceProtocol" = 1
+    | |   | | |   |   |   "idProduct" = 4784
+    | |   | | |   |   |   "AVBControllerState" = 1
+    | |   | | |   |   |   "IOLinkSpeed" = 100000000
+    | |   | | |   |   |   "InputSizeMax" = 32764
+    | |   | | |   |   |   "CFBundleIdentifier" = "com.apple.driver.usb.cdc.ncm"
+    | |   | | |   |   |   "DatagramSizeMax" = 16014
+    | |   | | |   |   |   "HiddenConfiguration" = Yes
+    | |   | | |   |   |   "IOProviderClass" = "IOUSBHostInterface"
+    | |   | | |   |   |   "IOSelectedMedium" = "00000020"
+    | |   | | |   |   |   "DatagramOutputCountMax" = 512
+    | |   | | |   |   |   "IOVendor" = "USB NCM"
+    | |   | | |   |   |   "IOFeatures" = 4
+    | |   | | |   |   |   "IOClass" = "AppleUSBNCMData"
+    | |   | | |   |   |   "CFBundleIdentifierKernel" = "com.apple.driver.usb.cdc.ncm"
+    | |   | | |   |   |   "IOLinkStatus" = 3
+    | |   | | |   |   |   "IOActiveMedium" = "00100026"
+    | |   | | |   |   |   "NetworkInterfaceFlags" = 0
+    | |   | | |   |   |   "IOMACAddress" = <528a3a9ce65b>
+    | |   | | |   |   |   "bInterfaceSubClass" = 0
+    | |   | | |   |   |   "IOMatchCategory" = "IODefaultMatchCategory"
+    | |   | | |   |   |   "IOProbeScore" = 60000
+    | |   | | |   |   |   "OutputRecordCount" = 4
+    | |   | | |   |   |   "bInterfaceClass" = 10
+    | |   | | |   |   |   "DatagramOutputCount" = 512
+    | |   | | |   |   | }
+    | |   | | |   |   | 
+    | |   | | |   |   +-o en13  <class IOEthernetInterface, id 0x100000f63, registered, matched, active, busy 0 (24 ms), retain 11>
+    | |   | | |   |     | {
+    | |   | | |   |     |   "IOLocation" = ""
+    | |   | | |   |     |   "IORequiredPacketFilters" = {"IONetworkFilterGroup"=19,"IOEthernetWakeOnLANFilterGroup"=0}
+    | |   | | |   |     |   "IOLinkActiveCount" = 1
+    | |   | | |   |     |   "BSD Name" = "en13"
+    | |   | | |   |     |   "IOMaxTransferUnit" = 1500
+    | |   | | |   |     |   "IOInterfaceType" = 6
+    | |   | | |   |     |   "IOInterfaceFlags" = 34915
+    | |   | | |   |     |   "IOMediaAddressLength" = 6
+    | |   | | |   |     |   "IOInterfaceState" = 3
+    | |   | | |   |     |   "IOGeneralInterest" = "IOCommand is not serializable"
+    | |   | | |   |     |   "IOMediaHeaderLength" = 14
+    | |   | | |   |     |   "IOActivePacketFilters" = {"IONetworkFilterGroup"=19,"IOEthernetWakeOnLANFilterGroup"=0}
+    | |   | | |   |     |   "IOInterfaceExtraFlags" = 1073744065
+    | |   | | |   |     |   "IOPrimaryInterface" = No
+    | |   | | |   |     |   "IOControllerEnabled" = Yes
+    | |   | | |   |     |   "IOInterfaceUnit" = 13
+    | |   | | |   |     |   "IOInterfaceNamePrefix" = "en"
+    | |   | | |   |     |   "IOBuiltin" = No
+    | |   | | |   |     |   "IONetworkData" = {"IONetworkStatsKey"={"Size"=20,"Data"=<b901000000000000760000000000000000000000>,"Access Types"=9},"IOEthernetStatsKey"={"Size"=216,"Data"=<000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000>,"Access Types"=9}}
+    | |   | | |   |     | }
+    | |   | | |   |     | 
+    | |   | | |   |     +-o IONetworkStack  <class IONetworkStack, id 0x10000075b, registered, matched, active, busy 0 (0 ms), retain 24>
+    | |   | | |   |       | {
+    | |   | | |   |       |   "IOProbeScore" = 0
+    | |   | | |   |       |   "CFBundleIdentifier" = "com.apple.iokit.IONetworkingFamily"
+    | |   | | |   |       |   "IOMatchCategory" = "IONetworkStack"
+    | |   | | |   |       |   "IOClass" = "IONetworkStack"
+    | |   | | |   |       |   "IOPersonalityPublisher" = "com.apple.iokit.IONetworkingFamily"
+    | |   | | |   |       |   "IOProviderClass" = "IOResources"
+    | |   | | |   |       |   "CFBundleIdentifierKernel" = "com.apple.iokit.IONetworkingFamily"
+    | |   | | |   |       |   "IOMatchedAtBoot" = Yes
+    | |   | | |   |       |   "IOUserClientClass" = "IONetworkStackUserClient"
+    | |   | | |   |       |   "IOResourceMatch" = "IOBSD"
+    | |   | | |   |       | }
+    | |   | | |   |       | 
+    | |   | | |   |       +-o IONetworkStackUserClient  <class IONetworkStackUserClient, id 0x100000abb, !registered, !matched, active, busy 0, retain 5>
+    | |   | | |   |           {
+    | |   | | |   |             "IOUserClientCreator" = "pid 108, configd"
+    | |   | | |   |             "IOUserClientDefaultLocking" = Yes
+    | |   | | |   |           }
+    | |   | | |   |           
+    | |   | | |   +-o NCM Control@3  <class IOUSBHostInterface, id 0x100000f55, registered, matched, active, busy 0 (27 ms), retain 9>
+    | |   | | |   | | {
+    | |   | | |   | |   "USBSpeed" = 3
+    | |   | | |   | |   "iInterface" = 7
+    | |   | | |   | |   "bInterfaceProtocol" = 0
+    | |   | | |   | |   "bAlternateSetting" = 0
+    | |   | | |   | |   "idProduct" = 4784
+    | |   | | |   | |   "bcdDevice" = 1281
+    | |   | | |   | |   "USB Product Name" = "HomePod"
+    | |   | | |   | |   "locationID" = 17825792
+    | |   | | |   | |   "bInterfaceClass" = 2
+    | |   | | |   | |   "bInterfaceSubClass" = 13
+    | |   | | |   | |   "IOCFPlugInTypes" = {"<UUID_REDACTED>"="IOUSBHostFamily.kext/Contents/PlugIns/IOUSBLib.bundle"}
+    | |   | | |   | |   "UsbExclusiveOwner" = "AppleUSBNCMControl"
+    | |   | | |   | |   "USBPortType" = 5
+    | |   | | |   | |   "kUSBString" = "NCM Control"
+    | |   | | |   | |   "bInterfaceNumber" = 3
+    | |   | | |   | |   "bConfigurationValue" = 1
+    | |   | | |   | |   "USB Vendor Name" = "Apple Inc."
+    | |   | | |   | |   "idVendor" = 1452
+    | |   | | |   | |   "IOServiceDEXTEntitlements" = (("com.apple.developer.driverkit.transport.usb"))
+    | |   | | |   | |   "bNumEndpoints" = 0
+    | |   | | |   | |   "USB Serial Number" = "<YOUR_SERIAL>"
+    | |   | | |   | | }
+    | |   | | |   | | 
+    | |   | | |   | +-o AppleUSBNCMControl  <class AppleUSBNCMControl, id 0x100000f57, registered, matched, active, busy 0 (0 ms), retain 6>
+    | |   | | |   |     {
+    | |   | | |   |       "IOProbeScore" = 59000
+    | |   | | |   |       "CFBundleIdentifier" = "com.apple.driver.usb.cdc.ncm"
+    | |   | | |   |       "IOProviderClass" = "IOUSBHostInterface"
+    | |   | | |   |       "IOClass" = "AppleUSBNCMControl"
+    | |   | | |   |       "IOPersonalityPublisher" = "com.apple.driver.usb.cdc.ncm"
+    | |   | | |   |       "bInterfaceClass" = 2
+    | |   | | |   |       "CFBundleIdentifierKernel" = "com.apple.driver.usb.cdc.ncm"
+    | |   | | |   |       "IOMatchedAtBoot" = Yes
+    | |   | | |   |       "bInterfaceSubClass" = 13
+    | |   | | |   |       "IOMatchCategory" = "IODefaultMatchCategory"
+    | |   | | |   |       "bInterfaceProtocol" = "*"
+    | |   | | |   |     }
+    | |   | | |   |     
+    | |   | | |   +-o NCM Data@4  <class IOUSBHostInterface, id 0x100000f56, registered, matched, active, busy 0 (267 ms), retain 11>
+    | |   | | |     | {
+    | |   | | |     |   "USBSpeed" = 3
+    | |   | | |     |   "iInterface" = 12
+    | |   | | |     |   "bInterfaceProtocol" = 1
+    | |   | | |     |   "bAlternateSetting" = 1
+    | |   | | |     |   "idProduct" = 4784
+    | |   | | |     |   "bcdDevice" = 1281
+    | |   | | |     |   "USB Product Name" = "HomePod"
+    | |   | | |     |   "locationID" = 17825792
+    | |   | | |     |   "Product Name" = "HomePod"
+    | |   | | |     |   "bInterfaceClass" = 10
+    | |   | | |     |   "bInterfaceSubClass" = 0
+    | |   | | |     |   "IOCFPlugInTypes" = {"<UUID_REDACTED>"="IOUSBHostFamily.kext/Contents/PlugIns/IOUSBLib.bundle"}
+    | |   | | |     |   "UsbExclusiveOwner" = "AppleUSBNCMData"
+    | |   | | |     |   "USBPortType" = 5
+    | |   | | |     |   "kUSBString" = "NCM Data"
+    | |   | | |     |   "bInterfaceNumber" = 4
+    | |   | | |     |   "bConfigurationValue" = 1
+    | |   | | |     |   "USB Vendor Name" = "Apple Inc."
+    | |   | | |     |   "idVendor" = 1452
+    | |   | | |     |   "IOServiceDEXTEntitlements" = (("com.apple.developer.driverkit.transport.usb"))
+    | |   | | |     |   "bNumEndpoints" = 2
+    | |   | | |     |   "USB Serial Number" = "<YOUR_SERIAL>"
+    | |   | | |     | }
+    | |   | | |     | 
+    | |   | | |     +-o AppleUSBNCMData  <class AppleUSBNCMData, id 0x100000f59, registered, matched, active, busy 0 (43 ms), retain 11>
+    | |   | | |       | {
+    | |   | | |       |   "DatagramOutputCountCalculatedMax" = 512
+    | |   | | |       |   "waitBsdSuccess" = 58069
+    | |   | | |       |   "IOMatchedAtBoot" = Yes
+    | |   | | |       |   "AppleNCMEnvironment" = 0
+    | |   | | |       |   "InputRecordCount" = 4
+    | |   | | |       |   "IOMaxPacketSize" = 16018
+    | |   | | |       |   "IOPacketFilters" = {"IONetworkFilterGroup"=307,"IOEthernetWakeOnLANFilterGroup"=0}
+    | |   | | |       |   "AppleNCMVersion" = 6480
+    | |   | | |       |   "DatagramSizePreferred" = 0
+    | |   | | |       |   "IORevision" = ""
+    | |   | | |       |   "IOMinPacketSize" = 64
+    | |   | | |       |   "NTBFormatsSupported" = 3
+    | |   | | |       |   "OutputSizeMax" = 32764
+    | |   | | |       |   "IOModel" = "USB"
+    | |   | | |       |   "OutputSize" = 32764
+    | |   | | |       |   "HiddenInterface" = Yes
+    | |   | | |       |   "IOPersonalityPublisher" = "com.apple.driver.usb.cdc.ncm"
+    | |   | | |       |   "NTBFormat" = 0
+    | |   | | |       |   "IOMediumDictionary" = {"00000020"={"Index"=0,"Type"=32,"Flags"=0,"Speed"=0},"00100023"={"Index"=0,"Type"=1048611,"Flags"=0,"Speed"=10000000},"00100036"={"Index"=0,"Type"=1048630,"Flags"=0,"Speed"=2500000000},"00100026"={"Index"=0,"Type"=1048614,"Flags"=0,"Speed"=100000000},"00000022"={"Index"=0,"Type"=34,"Flags"=0,"Speed"=0},"00100030"={"Index"=0,"Type"=1048624,"Flags"=0,"Speed"=1000000000},"00100037"={"Index"=0,"Type"=1048631,"Flags"=0,"Speed"=5000000000}}
+    | |   | | |       |   "idVendor" = 1452
+    | |   | | |       |   "InputSize" = 32764
+    | |   | | |       |   "bInterfaceProtocol" = 1
+    | |   | | |       |   "idProduct" = 4784
+    | |   | | |       |   "AVBControllerState" = 1
+    | |   | | |       |   "IOLinkSpeed" = 0
+    | |   | | |       |   "InputSizeMax" = 32764
+    | |   | | |       |   "CFBundleIdentifier" = "com.apple.driver.usb.cdc.ncm"
+    | |   | | |       |   "DatagramSizeMax" = 16014
+    | |   | | |       |   "IOVendor" = "USB NCM"
+    | |   | | |       |   "IOProviderClass" = "IOUSBHostInterface"
+    | |   | | |       |   "IOSelectedMedium" = "00000020"
+    | |   | | |       |   "DatagramOutputCountMax" = 512
+    | |   | | |       |   "IOFeatures" = 4
+    | |   | | |       |   "IOMACAddress" = <528a3a9ce63b>
+    | |   | | |       |   "IOClass" = "AppleUSBNCMData"
+    | |   | | |       |   "CFBundleIdentifierKernel" = "com.apple.driver.usb.cdc.ncm"
+    | |   | | |       |   "IOLinkStatus" = 3
+    | |   | | |       |   "IOActiveMedium" = "00000020"
+    | |   | | |       |   "NetworkInterfaceFlags" = 536870912
+    | |   | | |       |   "waitBsdStart" = 58028
+    | |   | | |       |   "bInterfaceSubClass" = 0
+    | |   | | |       |   "IOMatchCategory" = "IODefaultMatchCategory"
+    | |   | | |       |   "IOProbeScore" = 60000
+    | |   | | |       |   "OutputRecordCount" = 4
+    | |   | | |       |   "bInterfaceClass" = 10
+    | |   | | |       |   "DatagramOutputCount" = 512
+    | |   | | |       | }
+    | |   | | |       | 
+    | |   | | |       +-o en12  <class IOEthernetInterface, id 0x100000f62, registered, matched, active, busy 0 (45 ms), retain 11>
+    | |   | | |         | {
+    | |   | | |         |   "IOLocation" = ""
+    | |   | | |         |   "IORequiredPacketFilters" = {"IONetworkFilterGroup"=19,"IOEthernetWakeOnLANFilterGroup"=0}
+    | |   | | |         |   "IOLinkActiveCount" = 1
+    | |   | | |         |   "BSD Name" = "en12"
+    | |   | | |         |   "IOMaxTransferUnit" = 1500
+    | |   | | |         |   "IOInterfaceType" = 6
+    | |   | | |         |   "IOInterfaceFlags" = 34915
+    | |   | | |         |   "IOMediaAddressLength" = 6
+    | |   | | |         |   "IOInterfaceState" = 3
+    | |   | | |         |   "IOGeneralInterest" = "IOCommand is not serializable"
+    | |   | | |         |   "IOMediaHeaderLength" = 14
+    | |   | | |         |   "IOActivePacketFilters" = {"IONetworkFilterGroup"=19,"IOEthernetWakeOnLANFilterGroup"=0}
+    | |   | | |         |   "IOInterfaceExtraFlags" = 1610612864
+    | |   | | |         |   "IOPrimaryInterface" = No
+    | |   | | |         |   "IOControllerEnabled" = Yes
+    | |   | | |         |   "IOInterfaceUnit" = 12
+    | |   | | |         |   "IOInterfaceNamePrefix" = "en"
+    | |   | | |         |   "IOBuiltin" = No
+    | |   | | |         |   "IONetworkData" = {"IONetworkStatsKey"={"Size"=20,"Data"=<02120000000000001a1100000000000000000000>,"Access Types"=9},"IOEthernetStatsKey"={"Size"=216,"Data"=<000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000>,"Access Types"=9}}
+    | |   | | |         | }
+    | |   | | |         | 
+    | |   | | |         +-o IONetworkStack  <class IONetworkStack, id 0x10000075b, registered, matched, active, busy 0 (0 ms), retain 24>
+    | |   | | |           | {
+    | |   | | |           |   "IOProbeScore" = 0
+    | |   | | |           |   "CFBundleIdentifier" = "com.apple.iokit.IONetworkingFamily"
+    | |   | | |           |   "IOMatchCategory" = "IONetworkStack"
+    | |   | | |           |   "IOClass" = "IONetworkStack"
+    | |   | | |           |   "IOPersonalityPublisher" = "com.apple.iokit.IONetworkingFamily"
+    | |   | | |           |   "IOProviderClass" = "IOResources"
+    | |   | | |           |   "CFBundleIdentifierKernel" = "com.apple.iokit.IONetworkingFamily"
+    | |   | | |           |   "IOMatchedAtBoot" = Yes
+    | |   | | |           |   "IOUserClientClass" = "IONetworkStackUserClient"
+    | |   | | |           |   "IOResourceMatch" = "IOBSD"
+    | |   | | |           | }
+    | |   | | |           | 
+    | |   | | |           +-o IONetworkStackUserClient  <class IONetworkStackUserClient, id 0x100000abb, !registered, !matched, active, busy 0, retain 5>
+    | |   | | |               {
+    | |   | | |                 "IOUserClientCreator" = "pid 108, configd"
+    | |   | | |                 "IOUserClientDefaultLocking" = Yes
+    | |   | | |               }
+    | |   | | |               
+    | |   | | +-o usb-drd1-port-ss@01200000  <class AppleUSB30XHCIARMPort, id 0x10000085a, registered, matched, active, busy 0 (6 ms), retain 11>
+    | |   | |     {
+    | |   | |       "PortNumber" = 2
+    | |   | |       "AAPL,phandle" = <ff000000>
+    | |   | |       "UsbIOPort" = "IOService:/AppleARMPE/arm-io@10F00000/AppleH16GFamilyIO/nub-spmi-a0@88908000/AppleSPMIController/hpm1@A/AppleHPMARMSPMI/AppleHPMDeviceHALType3@A/Port-USB-C@2"
+    | |   | |       "kUSBSleepPortCurrentLimit" = 3000
+    | |   | |       "IOPowerManagement" = {"DevicePowerState"=2,"CurrentPowerState"=2,"CapabilityFlags"=65536,"MaxPowerState"=3,"DriverPowerState"=0}
+    | |   | |       "usb-port-type" = <04000000>
+    | |   | |       "link-error-count" = 0
+    | |   | |       "PortType" = 2
+    | |   | |       "port-statistics" = {"kPortStatEOF2ViolationCurrentConnectCount"=0,"kPortStatEOF2ViolationDuringResetCount"=0,"kPortStatPowerStateTime"={"kPowerStateOff"="0ms (0%)","kPowerStateSleep"="0ms (0%)","kPowerStateOn"="305ms (0%)","kPowerStateSuspended"="523820ms (99%)"},"kPortStatConnectCount"=0,"kPortStatRemoteWakeCount"=0,"kPortStatEOF2ViolationRecoveryDuringResetCount"=0,"kPortStatAddressFailureCount"=0,"kPortStatEOF2ViolationCount"=0,"kPortStatEnumerationFailureCount"=0,"kPortStatOverCurrentCount"=0,"kPortStatEOF2ViolationDuringResumeCount"=0}
+    | |   | |       "UsbProtocolCompanion (2.0)" = "IOService:/AppleARMPE/arm-io@10F00000/AppleH16GFamilyIO/usb-drd1@A280000/AppleT8132USBXHCI@01000000/usb-drd1-port-hs@01100000"
+    | |   | |       "UsbProtocol (3.x)" = Yes
+    | |   | |       "name" = <"usb-drd1-port-ss">
+    | |   | |       "usb-port-number" = <02000000>
+    | |   | |       "locationID" = 18874368
+    | |   | |       "kUSBWakePortCurrentLimit" = 3000
+    | |   | |       "port" = <02000000>
+    | |   | |       "port-status" = 5
+    | |   | |       "UsbCPortNumber" = 2
+    | |   | |       "usb-c-port-number" = <02000000>
+    | |   | |       "device_type" = <"usb-drd1-port-ss">
+    | |   | |       "UsbProtocolCompanion (1.x)" = "IOService:/AppleARMPE/arm-io@10F00000/AppleH16GFamilyIO/usb-drd1@A280000/AppleT8132USBXHCI@01000000/usb-drd1-port-hs@01100000"
+    | |   | |     }
+    | |   | |     
+    | |   | +-o AppleT8132USBXDCI@1  <class AppleT8132USBXDCI, id 0x100000415, registered, matched, active, busy 0 (18 ms), retain 23>
+    | |   |   | {
+    | |   |   |   "IOClass" = "AppleT8132USBXDCI"
+    | |   |   |   "IOPlatformPanicAction" = 1000
+    | |   |   |   "IOPersonalityPublisher" = "com.apple.driver.AppleUSBXDCIARM"
+    | |   |   |   "IOMatchedAtBoot" = Yes
+    | |   |   |   "ConfigurationType" = "ncmAuxBringup"
+    | |   |   |   "IOPowerManagement" = {"PowerOverrideOn"=Yes,"DevicePowerState"=0,"CurrentPowerState"=0,"CapabilityFlags"=256,"MaxPowerState"=4,"DriverPowerState"=0}
+    | |   |   |   "IOProviderClass" = "AppleARMIODevice"
+    | |   |   |   "DeviceDescription" = {"MaxPower"=18446744073709551615,"deviceProtocol"=0,"productID"=6405,"vendorID"=1452,"DefaultBcdUSBVersion"=528,"ConfigurationDescriptors"=({"Attributes"=192,"Interfaces"=("AppleUSBNCMControl","AppleUSBNCMData","AppleUSBNCMControlAux","AppleUSBNCMDataAux"),"MaxPower"=0}),"deviceClass"=0,"manufacturerString"="Apple Inc.","BcdUSBVersion"=528,"productString"="Mac","Attributes"=192,"MPS0"=64,"deviceID"=5650,"deviceSubClass"=0}
+    | |   |   |   "IOProbeScore" = 0
+    | |   |   |   "CreatedTimestamp" = 123494411
+    | |   |   |   "CurrentState" = {"DeviceAddress"=0,"DeviceState"="Disconnected","DefaultPreferredConfiguration"=1,"ConnectionSpeed"=0,"SoftwareLinkState"="L0 (Normal)","OnBus"=No,"PreferredConfiguration"=1,"RemoteWakeEnabled"=No,"ConnectionSpeedDescription"="Unknown","SelectedConfiguration"=0}
+    | |   |   |   "IONameMatch" = "usb-drd,t8132"
+    | |   |   |   "FinalizedDurationMS" = 13
+    | |   |   |   "CFBundleIdentifierKernel" = "com.apple.driver.AppleUSBXDCIARM"
+    | |   |   |   "ScatterGatherSupport" = Yes
+    | |   |   |   "IOMatchCategory" = "usb-device"
+    | |   |   |   "CFBundleIdentifier" = "com.apple.driver.AppleUSBXDCIARM"
+    | |   |   |   "IONameMatched" = "usb-drd,t8132"
+    | |   |   |   "DefaultDeviceDescription" = {"productString"="Mac","deviceClass"=0,"manufacturerString"="Apple Inc.","deviceID"=5650,"productID"=6405,"vendorID"=1452,"deviceSubClass"=0,"Attributes"=192,"deviceProtocol"=0,"MaxPower"=18446744073709551615,"DefaultBcdUSBVersion"=528}
+    | |   |   |   "MapperPageSize" = 16384
+    | |   |   |   "FinalizedTimestamp" = 123818529
+    | |   |   | }
+    | |   |   | 
+    | |   |   +-o IOUSBDeviceConfigurator  <class IOUSBDeviceConfigurator, id 0x100000838, !registered, !matched, active, busy 0, retain 4>
+    | |   |   |   {
+    | |   |   |     "IOPropertyMatch" = {"ConfigurationType"="ncmAuxBringup"}
+    | |   |   |     "CFBundleIdentifier" = "com.apple.iokit.IOUSBDeviceFamily"
+    | |   |   |     "IOProviderClass" = "IOUSBDeviceController"
+    | |   |   |     "IOClass" = "IOUSBDeviceConfigurator"
+    | |   |   |     "IOPersonalityPublisher" = "com.apple.iokit.IOUSBDeviceFamily"
+    | |   |   |     "CFBundleIdentifierKernel" = "com.apple.iokit.IOUSBDeviceFamily"
+    | |   |   |     "IOProbeScore" = 0
+    | |   |   |     "DeviceDescription" = {"ConfigurationDescriptors"=({"Attributes"=192,"Interfaces"=("AppleUSBNCMControl","AppleUSBNCMData","AppleUSBNCMControlAux","AppleUSBNCMDataAux"),"MaxPower"=0})}
+    | |   |   |     "IOMatchedAtBoot" = Yes
+    | |   |   |     "IOMatchCategory" = "IODefaultMatchCategory"
+    | |   |   |   }
+    | |   |   |   
+    | |   |   +-o AppleUSBNCMControl@0  <class IOUSBDeviceInterface, id 0x100000839, registered, matched, active, busy 0 (8 ms), retain 9>
+    | |   |   | | {
+    | |   |   | |   "IOCFPlugInTypes" = {"<UUID_REDACTED>"="IOUSBDeviceFamily.kext/Contents/PlugIns/IOUSBDeviceLib.plugin"}
+    | |   |   | |   "IsActive" = No
+    | |   |   | |   "StartedTimestamp" = 123493738
+    | |   |   | |   "IOUserClientClass" = "IOUSBDeviceInterfaceUserClient"
+    | |   |   | |   "USBDeviceFunction" = "AppleUSBNCMControl"
+    | |   |   | |   "FinalizedTimestamp" = 123638899
+    | |   |   | |   "FinalizedDurationMS" = 6
+    | |   |   | | }
+    | |   |   | | 
+    | |   |   | +-o AppleUSBDeviceNCMControl@0  <class AppleUSBDeviceNCMControl, id 0x10000085b, registered, matched, active, busy 0 (1 ms), retain 7>
+    | |   |   |     {
+    | |   |   |       "IOPropertyMatch" = {"USBDeviceFunction"="AppleUSBNCMControl"}
+    | |   |   |       "CFBundleIdentifier" = "com.apple.driver.AppleUSBDeviceNCM"
+    | |   |   |       "IOProviderClass" = "IOUSBDeviceInterface"
+    | |   |   |       "IOClass" = "AppleUSBDeviceNCMControl"
+    | |   |   |       "IOPersonalityPublisher" = "com.apple.driver.AppleUSBDeviceNCM"
+    | |   |   |       "CFBundleIdentifierKernel" = "com.apple.driver.AppleUSBDeviceNCM"
+    | |   |   |       "IOProbeScore" = 0
+    | |   |   |       "IOMatchedAtBoot" = Yes
+    | |   |   |       "IOMatchCategory" = "IODefaultMatchCategory"
+    | |   |   |     }
+    | |   |   |     
+    | |   |   +-o AppleUSBNCMData@1  <class IOUSBDeviceInterface, id 0x10000083b, registered, matched, active, busy 0 (12 ms), retain 9>
+    | |   |   | | {
+    | |   |   | |   "IOCFPlugInTypes" = {"<UUID_REDACTED>"="IOUSBDeviceFamily.kext/Contents/PlugIns/IOUSBDeviceLib.plugin"}
+    | |   |   | |   "IsActive" = No
+    | |   |   | |   "StartedTimestamp" = 123493876
+    | |   |   | |   "IOUserClientClass" = "IOUSBDeviceInterfaceUserClient"
+    | |   |   | |   "USBDeviceFunction" = "AppleUSBNCMData"
+    | |   |   | |   "FinalizedTimestamp" = 123688964
+    | |   |   | |   "FinalizedDurationMS" = 8
+    | |   |   | | }
+    | |   |   | | 
+    | |   |   | +-o AppleUSBDeviceNCMData  <class AppleUSBDeviceNCMData, id 0x100000853, registered, matched, active, busy 0 (4 ms), retain 8>
+    | |   |   |   | {
+    | |   |   |   |   "IOClass" = "AppleUSBDeviceNCMData"
+    | |   |   |   |   "IOActiveMedium" = "00000022"
+    | |   |   |   |   "waitControlStart" = 5152
+    | |   |   |   |   "IOPersonalityPublisher" = "com.apple.driver.AppleUSBDeviceNCM"
+    | |   |   |   |   "IOMatchedAtBoot" = Yes
+    | |   |   |   |   "IOMinPacketSize" = 64
+    | |   |   |   |   "IOProviderClass" = "IOUSBDeviceInterface"
+    | |   |   |   |   "IOLinkStatus" = 1
+    | |   |   |   |   "waitControlFinish" = 5152
+    | |   |   |   |   "IOPacketFilters" = {"IONetworkFilterGroup"=307,"IOEthernetWakeOnLANFilterGroup"=0}
+    | |   |   |   |   "IOProbeScore" = 0
+    | |   |   |   |   "IOPropertyMatch" = {"USBDeviceFunction"="AppleUSBNCMData"}
+    | |   |   |   |   "AVBControllerState" = 1
+    | |   |   |   |   "IOMediumDictionary" = {"00100026"={"Index"=1,"Type"=1048614,"Flags"=0,"Speed"=100},"00000022"={"Index"=0,"Type"=34,"Flags"=0,"Speed"=0}}
+    | |   |   |   |   "CFBundleIdentifierKernel" = "com.apple.driver.AppleUSBDeviceNCM"
+    | |   |   |   |   "IOMACAddress" = <c6004dffa161>
+    | |   |   |   |   "IOMatchCategory" = "IODefaultMatchCategory"
+    | |   |   |   |   "CFBundleIdentifier" = "com.apple.driver.AppleUSBDeviceNCM"
+    | |   |   |   |   "IOMaxPacketSize" = 16018
+    | |   |   |   |   "IOSelectedMedium" = "00000022"
+    | |   |   |   |   "IOLinkSpeed" = 0
+    | |   |   |   |   "HiddenConfiguration" = Yes
+    | |   |   |   |   "IOFeatures" = 0
+    | |   |   |   | }
+    | |   |   |   | 
+    | |   |   |   +-o en4  <class IOEthernetInterface, id 0x100000864, registered, matched, active, busy 0 (2 ms), retain 11>
+    | |   |   |     | {
+    | |   |   |     |   "IOLocation" = ""
+    | |   |   |     |   "IORequiredPacketFilters" = {"IONetworkFilterGroup"=19,"IOEthernetWakeOnLANFilterGroup"=0}
+    | |   |   |     |   "IOLinkActiveCount" = 0
+    | |   |   |     |   "BSD Name" = "en4"
+    | |   |   |     |   "IOMulticastAddressList" = <0180c2000003>
+    | |   |   |     |   "IOInterfaceType" = 6
+    | |   |   |     |   "IOMaxTransferUnit" = 1500
+    | |   |   |     |   "IOInterfaceFlags" = 34915
+    | |   |   |     |   "IOInterfaceState" = 3
+    | |   |   |     |   "IOMediaAddressLength" = 6
+    | |   |   |     |   "IOMediaHeaderLength" = 14
+    | |   |   |     |   "IOActivePacketFilters" = {"IONetworkFilterGroup"=19,"IOEthernetWakeOnLANFilterGroup"=0}
+    | |   |   |     |   "IOInterfaceExtraFlags" = 1073741952
+    | |   |   |     |   "IOPrimaryInterface" = No
+    | |   |   |     |   "IOControllerEnabled" = Yes
+    | |   |   |     |   "IOInterfaceUnit" = 4
+    | |   |   |     |   "IOInterfaceNamePrefix" = "en"
+    | |   |   |     |   "IOBuiltin" = No
+    | |   |   |     |   "IONetworkData" = {"IONetworkStatsKey"={"Size"=20,"Data"=<0000000000000000000000000000000000000000>,"Access Types"=9},"IOEthernetStatsKey"={"Size"=216,"Data"=<000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000>,"Access Types"=9}}
+    | |   |   |     | }
+    | |   |   |     | 
+    | |   |   |     +-o IONetworkStack  <class IONetworkStack, id 0x10000075b, registered, matched, active, busy 0 (0 ms), retain 24>
+    | |   |   |       | {
+    | |   |   |       |   "IOProbeScore" = 0
+    | |   |   |       |   "CFBundleIdentifier" = "com.apple.iokit.IONetworkingFamily"
+    | |   |   |       |   "IOMatchCategory" = "IONetworkStack"
+    | |   |   |       |   "IOClass" = "IONetworkStack"
+    | |   |   |       |   "IOPersonalityPublisher" = "com.apple.iokit.IONetworkingFamily"
+    | |   |   |       |   "IOProviderClass" = "IOResources"
+    | |   |   |       |   "CFBundleIdentifierKernel" = "com.apple.iokit.IONetworkingFamily"
+    | |   |   |       |   "IOMatchedAtBoot" = Yes
+    | |   |   |       |   "IOUserClientClass" = "IONetworkStackUserClient"
+    | |   |   |       |   "IOResourceMatch" = "IOBSD"
+    | |   |   |       | }
+    | |   |   |       | 
+    | |   |   |       +-o IONetworkStackUserClient  <class IONetworkStackUserClient, id 0x100000abb, !registered, !matched, active, busy 0, retain 5>
+    | |   |   |           {
+    | |   |   |             "IOUserClientCreator" = "pid 108, configd"
+    | |   |   |             "IOUserClientDefaultLocking" = Yes
+    | |   |   |           }
+    | |   |   |           
+    | |   |   +-o AppleUSBNCMControlAux@2  <class IOUSBDeviceInterface, id 0x10000083c, registered, matched, active, busy 0 (7 ms), retain 9>
+    | |   |   | | {
+    | |   |   | |   "IOCFPlugInTypes" = {"<UUID_REDACTED>"="IOUSBDeviceFamily.kext/Contents/PlugIns/IOUSBDeviceLib.plugin"}
+    | |   |   | |   "IsActive" = No
+    | |   |   | |   "StartedTimestamp" = 123493978
+    | |   |   | |   "IOUserClientClass" = "IOUSBDeviceInterfaceUserClient"
+    | |   |   | |   "USBDeviceFunction" = "AppleUSBNCMControlAux"
+    | |   |   | |   "FinalizedTimestamp" = 123636355
+    | |   |   | |   "FinalizedDurationMS" = 5
+    | |   |   | | }
+    | |   |   | | 
+    | |   |   | +-o AppleUSBDeviceNCMControl@2  <class AppleUSBDeviceNCMControl, id 0x100000859, registered, matched, active, busy 0 (1 ms), retain 7>
+    | |   |   |     {
+    | |   |   |       "IOPropertyMatch" = {"USBDeviceFunction"="AppleUSBNCMControlAux"}
+    | |   |   |       "CFBundleIdentifier" = "com.apple.driver.AppleUSBDeviceNCM"
+    | |   |   |       "IOProviderClass" = "IOUSBDeviceInterface"
+    | |   |   |       "IOClass" = "AppleUSBDeviceNCMControl"
+    | |   |   |       "IOPersonalityPublisher" = "com.apple.driver.AppleUSBDeviceNCM"
+    | |   |   |       "NetworkInterfaceFlags" = 536870912
+    | |   |   |       "ncm-control-use-aux" = <01000000>
+    | |   |   |       "CFBundleIdentifierKernel" = "com.apple.driver.AppleUSBDeviceNCM"
+    | |   |   |       "IOProbeScore" = 0
+    | |   |   |       "IOMatchedAtBoot" = Yes
+    | |   |   |       "IOMatchCategory" = "IODefaultMatchCategory"
+    | |   |   |     }
+    | |   |   |     
+    | |   |   +-o AppleUSBNCMDataAux@3  <class IOUSBDeviceInterface, id 0x10000083e, registered, matched, active, busy 0 (11 ms), retain 9>
+    | |   |     | {
+    | |   |     |   "IOCFPlugInTypes" = {"<UUID_REDACTED>"="IOUSBDeviceFamily.kext/Contents/PlugIns/IOUSBDeviceLib.plugin"}
+    | |   |     |   "IsActive" = No
+    | |   |     |   "StartedTimestamp" = 123494300
+    | |   |     |   "IOUserClientClass" = "IOUSBDeviceInterfaceUserClient"
+    | |   |     |   "USBDeviceFunction" = "AppleUSBNCMDataAux"
+    | |   |     |   "FinalizedTimestamp" = 123818239
+    | |   |     |   "FinalizedDurationMS" = 13
+    | |   |     | }
+    | |   |     | 
+    | |   |     +-o AppleUSBDeviceNCMData  <class AppleUSBDeviceNCMData, id 0x100000873, registered, matched, active, busy 0 (3 ms), retain 8>
+    | |   |       | {
+    | |   |       |   "IOClass" = "AppleUSBDeviceNCMData"
+    | |   |       |   "IOActiveMedium" = "00000022"
+    | |   |       |   "waitControlStart" = 5159
+    | |   |       |   "IOPersonalityPublisher" = "com.apple.driver.AppleUSBDeviceNCM"
+    | |   |       |   "IOMatchedAtBoot" = Yes
+    | |   |       |   "IOMinPacketSize" = 64
+    | |   |       |   "IOProviderClass" = "IOUSBDeviceInterface"
+    | |   |       |   "IOLinkStatus" = 1
+    | |   |       |   "waitControlFinish" = 5159
+    | |   |       |   "IOPacketFilters" = {"IONetworkFilterGroup"=307,"IOEthernetWakeOnLANFilterGroup"=0}
+    | |   |       |   "IOProbeScore" = 0
+    | |   |       |   "HiddenInterface" = Yes
+    | |   |       |   "IOPropertyMatch" = {"USBDeviceFunction"="AppleUSBNCMDataAux"}
+    | |   |       |   "AVBControllerState" = 1
+    | |   |       |   "IOMediumDictionary" = {"00100026"={"Index"=1,"Type"=1048614,"Flags"=0,"Speed"=100},"00000022"={"Index"=0,"Type"=34,"Flags"=0,"Speed"=0}}
+    | |   |       |   "CFBundleIdentifierKernel" = "com.apple.driver.AppleUSBDeviceNCM"
+    | |   |       |   "IOMACAddress" = <c6004dffa181>
+    | |   |       |   "IOMatchCategory" = "IODefaultMatchCategory"
+    | |   |       |   "CFBundleIdentifier" = "com.apple.driver.AppleUSBDeviceNCM"
+    | |   |       |   "IOMaxPacketSize" = 16018
+    | |   |       |   "IOSelectedMedium" = "00000022"
+    | |   |       |   "SelfNamed" = Yes
+    | |   |       |   "IOLinkSpeed" = 0
+    | |   |       |   "HiddenConfiguration" = Yes
+    | |   |       |   "IOFeatures" = 0
+    | |   |       | }
+    | |   |       | 
+    | |   |       +-o anpi1  <class AppleUSBDeviceNCMPrivateEthernetInterface, id 0x100000890, registered, matched, active, busy 0 (3 ms), retain 11>
+    | |   |         | {
+    | |   |         |   "IOLocation" = ""
+    | |   |         |   "IORequiredPacketFilters" = {"IONetworkFilterGroup"=3,"IOEthernetWakeOnLANFilterGroup"=0}
+    | |   |         |   "IOLinkActiveCount" = 0
+    | |   |         |   "BSD Name" = "anpi1"
+    | |   |         |   "IOMaxTransferUnit" = 1500
+    | |   |         |   "IOInterfaceType" = 6
+    | |   |         |   "IOInterfaceFlags" = 34915
+    | |   |         |   "IOMediaAddressLength" = 6
+    | |   |         |   "IOInterfaceState" = 3
+    | |   |         |   "IOGeneralInterest" = "IOCommand is not serializable"
+    | |   |         |   "IOMediaHeaderLength" = 14
+    | |   |         |   "IOActivePacketFilters" = {"IONetworkFilterGroup"=3,"IOEthernetWakeOnLANFilterGroup"=0}
+    | |   |         |   "IOInterfaceExtraFlags" = 1073741952
+    | |   |         |   "IOPrimaryInterface" = No
+    | |   |         |   "IOControllerEnabled" = Yes
+    | |   |         |   "IOInterfaceUnit" = 1
+    | |   |         |   "IOInterfaceNamePrefix" = "anpi"
+    | |   |         |   "IOBuiltin" = No
+    | |   |         |   "IONetworkData" = {"IONetworkStatsKey"={"Size"=20,"Data"=<0000000000000000000000000000000000000000>,"Access Types"=9},"IOEthernetStatsKey"={"Size"=216,"Data"=<000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000>,"Access Types"=9}}
+    | |   |         | }
+    | |   |         | 
+    | |   |         +-o IONetworkStack  <class IONetworkStack, id 0x10000075b, registered, matched, active, busy 0 (0 ms), retain 24>
+    | |   |           | {
+    | |   |           |   "IOProbeScore" = 0
+    | |   |           |   "CFBundleIdentifier" = "com.apple.iokit.IONetworkingFamily"
+    | |   |           |   "IOMatchCategory" = "IONetworkStack"
+    | |   |           |   "IOClass" = "IONetworkStack"
+    | |   |           |   "IOPersonalityPublisher" = "com.apple.iokit.IONetworkingFamily"
+    | |   |           |   "IOProviderClass" = "IOResources"
+    | |   |           |   "CFBundleIdentifierKernel" = "com.apple.iokit.IONetworkingFamily"
+    | |   |           |   "IOMatchedAtBoot" = Yes
+    | |   |           |   "IOUserClientClass" = "IONetworkStackUserClient"
+    | |   |           |   "IOResourceMatch" = "IOBSD"
+    | |   |           | }
+    | |   |           | 
+    | |   |           +-o IONetworkStackUserClient  <class IONetworkStackUserClient, id 0x100000abb, !registered, !matched, active, busy 0, retain 5>
+    | |   |               {
+    | |   |                 "IOUserClientCreator" = "pid 108, configd"
+    | |   |                 "IOUserClientDefaultLocking" = Yes
+    | |   |               }
+    | |   |               
+    | |   +-o nub-spmi0@88714000  <class AppleARMIODevice, id 0x100000328, registered, matched, active, busy 0 (361 ms), retain 10>
+    | |   | | {
+    | |   | |   "queue-depth" = <0001000000010000>
+    | |   | |   "IOInterruptSpecifiers" = (<00010000>,<01020000>,<19010000>,<04010000>,<05010000>,<08010000>,<09010000>,<0a010000>,<0c010000>,<0d010000>,<17010000>,<18010000>,<1a010000>,<1b010000>,<1c010000>,<1d010000>,<10010000>,<11010000>,<06010000>,<07010000>,<0b010000>)
+    | |   | |   "other-interrupts" = <06010000070100000b010000>
+    | |   | |   "#address-cells" = <00000000>
+    | |   | |   "fatal-interrupts" = <19010000>
+    | |   | |   "AAPL,phandle" = <00010000>
+    | |   | |   "IODeviceMemory" = (({"address"=15174025216,"length"=16384}),({"address"=15173959680,"length"=16384}),({"address"=15173943296,"length"=16384}))
+    | |   | |   "IOReportLegendPublic" = Yes
+    | |   | |   "gen" = <03000000>
+    | |   | |   "InterruptControllerName" = "IOInterruptController00000100"
+    | |   | |   "IOInterruptControllers" = ("IOInterruptController00000100","IOInterruptController0000009C","IOInterruptController00000100","IOInterruptController00000100","IOInterruptController00000100","IOInterruptController00000100","IOInterruptController00000100","IOInterruptController00000100","IOInterruptController00000100","IOInterruptController00000100","IOInterruptController00000100","IOInterruptController00000100","IOInterruptController00000100","IOInterruptController00000100","IOInterruptController00000100","IOInterruptController00000100","IOInterruptController00000100","IOInterruptController00000100","IOInterruptController00000100","IOInterruptController00000100","IOInterruptController00000100")
+    | |   | |   "name" = <"nub-spmi0">
+    | |   | |   "interrupt-parent" = <000100009c00000000010000>
+    | |   | |   "error-interrupts" = <040100000501000008010000090100000a0100000c0100000d01000017010000180100001a0100001b0100001c0100001d0100001001000011010000>
+    | |   | |   "interrupt-controller" = <>
+    | |   | |   "compatible" = <"aapl,spmi">
+    | |   | |   "interrupts" = <000100000102000019010000040100000501000008010000090100000a0100000c0100000d01000017010000180100001a0100001b0100001c0100001d010000100100001101000006010000070100000b010000>
+    | |   | |   "#interrupt-cells" = <01000000>
+    | |   | |   "IOReportLegend" = ({"IOReportGroupName"="Interrupt Statistics (by index)","IOReportChannels"=((5291294645182005248,4295098369,"               First Level Interrupt Handler Count"),(5291294645182005249,4295098369,"              Second Level Interrupt Handler Count"),(5291294645182005250,4295098369,"        First Level Interrupt Handler Time (MATUs)"),(5291294645182005251,4295098369,"   Second Level Interrupt Handler CPU Time (MATUs)"),(5291294645182005252,4295098369,"Second Level Interrupt Handler System Time (MATUs)")),"IOReportChannelInfo"={"IOReportChannelUnit"=0},"IOReportSubGroupName"="nub-spmi0 0"})
+    | |   | |   "device_type" = <"interrupt-controller">
+    | |   | |   "reg" = <004071880100000000400000000000000040708801000000004000000000000000007088010000000040000000000000>
+    | |   | | }
+    | |   | | 
+    | |   | +-o AppleSPMIController  <class AppleSPMIController, id 0x100000573, registered, matched, active, busy 0 (159 ms), retain 8>
+    | |   |   | {
+    | |   |   |   "IOClass" = "AppleSPMIController"
+    | |   |   |   "CFBundleIdentifier" = "com.apple.driver.AppleSPMI"
+    | |   |   |   "IOProviderClass" = "AppleARMIODevice"
+    | |   |   |   "IOPlatformWakeAction" = 500
+    | |   |   |   "IOUserClientClass" = "AppleARMSPMIControllerUserClient"
+    | |   |   |   "IOPlatformSleepAction" = 500
+    | |   |   |   "IOProbeScore" = 0
+    | |   |   |   "IONameMatch" = "aapl,spmi"
+    | |   |   |   "IOMatchedAtBoot" = Yes
+    | |   |   |   "IOMatchCategory" = "IODefaultMatchCategory"
+    | |   |   |   "IOReportLegend" = ({"IOReportGroupName"="nub-spmi0","IOReportChannels"=((5071463764062122034,6442450945,"SOC-TxFltr Count"),(5071463764062122035,6442450945,"ExtOp-WR Count"),(5071463764062122036,6442450945,"ExtOp-RD Count"),(5071463764062122037,6442450945,"BusPr-CmdPrty-BOM Count"),(5071463764062122038,6442450945,"BusPr-CmdPrty-NoBOM Count"),(5071463764062122039,6442450945,"BusPr-AdrPrty Count"),(5071463764062122040,6442450945,"BusPr-CmdUnrecog Count"),(5071463764062122041,6442450945,"BusPr-ExtColl Count"),(5071463764062122288,6442450945,"SOC-WrDis-Fltr Count"),(5071463764062122289,6442450945,"SOC-WrDis-Rset Count"),(5071463764062122290,6442450945,"SOC-HWQ-OvfUnf Count"),(5071463764062122291,6442450945,"SOC-SWQ-OvfUnf Count"),(5071463764062122292,6442450945,"SOC-BLQ-ReqOvf Count"),(5071463764062122293,6442450945,"SOC-BLQ-RspUnf Count"),(5071463764062122294,6442450945,"BusPr-Contention Count"),(5071463764062122295,6442450945,"BusPr-Disconnect Count"),(5071463764062122296,6442450945,"ExtOp-NoRSP Count"),(5071463764062122297,6442450945,"ExtOp-NoACK Count"),(5071463764062122544,6442450945,"BusPr-DatPrty Count")),"IOReportChannelInfo"={"IOReportChannelUnit"=0},"IOReportSubGroupName"="SPMI Fault Interrupts"})
+    | |   |   |   "IOReportLegendPublic" = Yes
+    | |   |   |   "IONameMatched" = "aapl,spmi"
+    | |   |   |   "IOPersonalityPublisher" = "com.apple.driver.AppleSPMI"
+    | |   |   |   "InterruptControllerName" = "IOInterruptController00000100"
+    | |   |   |   "CFBundleIdentifierKernel" = "com.apple.driver.AppleSPMI"
+    | |   |   | }
+    | |   |   | 
+    | |   |   +-o pmu-main@E  <class AppleARMSPMIDevice, id 0x10000067c, registered, matched, active, busy 0 (129 ms), retain 9>
+    | |   |   | | {
+    | |   |   | |   "info-scrpad_lpm_ctrl" = <dca70000>
+    | |   |   | |   "info-fault_name-11" = <"ov,vddmain_ovlo">
+    | |   |   | |   "info-fault_name-16" = <"btn_rst,two_finger_rst">
+    | |   |   | |   "info-fault_name-20" = <"wdog,reset_in_1">
+    | |   |   | |   "info-fault_name-1" = <"rst,rst_vddrtc">
+    | |   |   | |   "info-leg_scrpad" = <00f80000>
+    | |   |   | |   "info-fault_name-25" = <"ntc_shdn">
+    | |   |   | |   "general-config" = <0068000000040000>
+    | |   |   | |   "info-fault_name-34" = <"ot,temp_abs_buck2">
+    | |   |   | |   "IOReportLegendPublic" = Yes
+    | |   |   | |   "info-fault_name-43" = <"timeout,wdog_fw_timeout">
+    | |   |   | |   "info-fault_name-48" = <"pgood_error_idx0">
+    | |   |   | |   "info-fault_name-52" = <"target_off_conflict">
+    | |   |   | |   "IOInterruptSpecifiers" = (<02000000>,<3e000000>)
+    | |   |   | |   "info-fault_name-57" = <"ot,tdie_overtemp_idx1">
+    | |   |   | |   "IOReportLegend" = ({"IOReportGroupName"="Interrupt Statistics (by index)","IOReportChannels"=((5291294645182070784,4295098369,"               First Level Interrupt Handler Count"),(5291294645182070785,4295098369,"              Second Level Interrupt Handler Count"),(5291294645182070786,4295098369,"        First Level Interrupt Handler Time (MATUs)"),(5291294645182070787,4295098369,"   Second Level Interrupt Handler CPU Time (MATUs)"),(5291294645182070788,4295098369,"Second Level Interrupt Handler System Time (MATUs)")),"IOReportChannelInfo"={"IOReportChannelUnit"=0},"IOReportSubGroupName"="pmu-main 1"},{"IOReportGroupName"="Interrupt Statistics (by index)","IOReportChannels"=((5291294645182005248,4295098369,"               First Level Interrupt Handler Count"),(5291294645182005249,4295098369,"              Second Level Interrupt Handler Count"),(5291294645182005250,4295098369,"        First Level Interrupt Handler Time (MATUs)"),(5291294645182005251,4295098369,"   Second Level Interrupt Handler CPU Time (MATUs)"),(5291294645182005252,4295098369,"Second Level Interrupt Handler System Time (MATUs)")),"IOReportChannelInfo"={"IOReportChannelUnit"=0},"IOReportSubGroupName"="pmu-main 0"})
+    | |   |   | |   "info-fault_name-70" = <"uv,ldo9b_uv">
+    | |   |   | |   "info-fault_name-66" = <"cp_wdog_expiry">
+    | |   |   | |   "hw-name" = <"abbey">
+    | |   |   | |   "compatible" = <"pmu,spmi","pmu,abbey">
+    | |   |   | |   "info-pm_setting" = <01200000>
+    | |   |   | |   "ptmu-region-15-data" = <006c000000040000>
+    | |   |   | |   "ptmu-region-14-data" = <0068000000040000>
+    | |   |   | |   "ptmu-region-13-data" = <0066000000020000>
+    | |   |   | |   "ptmu-region-12-data" = <0064000000020000>
+    | |   |   | |   "info-rtc_irq_mask_offset" = <0e200000>
+    | |   |   | |   "ptmu-region-10-data" = <0063000080000000>
+    | |   |   | |   "info-rtc_alarm_event_mask" = <02000000>
+    | |   |   | |   "ptmu-region-11-data" = <8063000080000000>
+    | |   |   | |   "is-primary" = <01000000>
+    | |   |   | |   "info-fault_shadow" = <7b86000010000000>
+    | |   |   | |   "info-fault_name-2" = <"uv,por_warn">
+    | |   |   | |   "info-fault_name-19" = <"rst_in,reset_in_0">
+    | |   |   | |   "info-fault_name-23" = <"rst_in,reset_in_1_deassert">
+    | |   |   | |   "info-fault_name-28" = <"timeout,watchdog_timeout">
+    | |   |   | |   "info-fault_name-32" = <"ot,temp_abs_buck0">
+    | |   |   | |   "info-fault_name-41" = <"crash,hyp_hw_crash">
+    | |   |   | |   "info-fault_name-37" = <"btn_shdn">
+    | |   |   | |   "info-fault_name-50" = <"target_off_restart">
+    | |   |   | |   "info-has_phra" = <01000000>
+    | |   |   | |   "info-scrpad" = <0080000000280000>
+    | |   |   | |   "info-has_slpsmc" = <01000000>
+    | |   |   | |   "fw-mcom-address" = <602b0000>
+    | |   |   | |   "info-fault_name-69" = <"ov,ldo9_ov">
+    | |   |   | |   "info-fault_name-64" = <"uv,cp_uvlo">
+    | |   |   | |   "fw-mcom-int-index" = <01000000>
+    | |   |   | |   "info-rtc_alarm_ctrl_en_mask" = <40000000>
+    | |   |   | |   "info-rtc_alarm_mask" = <01000000>
+    | |   |   | |   "info-rtc_alarm_ctrl" = <00200000>
+    | |   |   | |   "info-fault_name-12" = <"uv,vddmain_uvlo_hold">
+    | |   |   | |   "ptmu-secure-region-4-data" = <007e000000020000>
+    | |   |   | |   "ptmu-secure-region-2-data" = <0078000000040000>
+    | |   |   | |   "info-fault_name-3" = <"uv,vddmain_uvlo">
+    | |   |   | |   "ptmu-secure-region-3-data" = <007c000000020000>
+    | |   |   | |   "info-fault_name-26" = <"timeout,dblclick_timeout">
+    | |   |   | |   "ptmu-secure-region-0-data" = <0070000000040000>
+    | |   |   | |   "info-fault_name-8" = <"por">
+    | |   |   | |   "info-fault_name-35" = <"otp_crc">
+    | |   |   | |   "ptmu-secure-region-1-data" = <0074000000040000>
+    | |   |   | |   "info-rtc_alarm_event" = <00200000>
+    | |   |   | |   "interrupts" = <020000003e000000>
+    | |   |   | |   "info-fault_name-30" = <"crash,crash1_in">
+    | |   |   | |   "info-fault_name-44" = <"emerg_shdn">
+    | |   |   | |   "info-fault_name-49" = <"pgood_error_idx1">
+    | |   |   | |   "info-fault_name-17" = <"crash,crash0_in">
+    | |   |   | |   "info-fault_name-21" = <"dbg_rst,reset_in_2">
+    | |   |   | |   "info-fault_name-58" = <"ot,tdie_overtemp_idx2">
+    | |   |   | |   "info-scrpad_socd" = <008b000000180000>
+    | |   |   | |   "info-fault_name-67" = <"ldo_dig_ovs">
+    | |   |   | |   "info-fault_name-71" = <"ov,ldo9b_ov">
+    | |   |   | |   "upo-shutdown-delay" = <00000000>
+    | |   |   | |   "info-fault_name-10" = <"ot,overtemp">
+    | |   |   | |   "info-fault_name-4" = <"uv,ext_vddmain_uvlo">
+    | |   |   | |   "info-fault_name-24" = <"spmi,spmi_fault">
+    | |   |   | |   "info-fault_name-33" = <"ot,temp_abs_buck1">
+    | |   |   | |   "info-fault_name-9" = <"rst">
+    | |   |   | |   "info-fault_name-29" = <"sstate,button_dfu_recover">
+    | |   |   | |   "info-fault_name-38" = <"crash,crash2_in">
+    | |   |   | |   "info-fault_name-42" = <"timeout,target_st_wdog_timeout">
+    | |   |   | |   "info-fault_name-51" = <"target_off_shutdown">
+    | |   |   | |   "name" = <"pmu-main">
+    | |   |   | |   "info-fault_name-60" = <"ot,tdie_overtemp">
+    | |   |   | |   "info-rtc_alarm_offset" = <08200000>
+    | |   |   | |   "info-fault_name-56" = <"ot,tdie_overtemp_idx0">
+    | |   |   | |   "info-fault_name-65" = <"ov,cp_ovlo">
+    | |   |   | |   "info-fault_log" = <0010000009000000>
+    | |   |   | |   "ptmu-region-9-data" = <8062000080000000>
+    | |   |   | |   "ptmu-region-8-data" = <0062000080000000>
+    | |   |   | |   "info-rtc_alarm_monitor_mask" = <01000000>
+    | |   |   | |   "ptmu-region-7-data" = <c061000040000000>
+    | |   |   | |   "ptmu-region-6-data" = <8061000040000000>
+    | |   |   | |   "ptmu-region-5-data" = <4061000040000000>
+    | |   |   | |   "ptmu-region-4-data" = <0061000040000000>
+    | |   |   | |   "IOInterruptControllers" = ("IOInterruptController00000100","IOInterruptController00000100")
+    | |   |   | |   "reg" = <0e0000000300000000000000040000000000000000000000>
+    | |   |   | |   "info-fault_name-0" = <"por,por_vddrtc">
+    | |   |   | |   "ptmu-region-3-data" = <c060000040000000>
+    | |   |   | |   "ptmu-region-2-data" = <8060000040000000>
+    | |   |   | |   "info-fault_name-18" = <"btn_rst,btn_seq_reset">
+    | |   |   | |   "info-fault_name-22" = <"sochot,reset_in_3">
+    | |   |   | |   "info-fault_name-5" = <"uv,vdd_boost_uvlo">
+    | |   |   | |   "info-fault_name-13" = <"uv,ext_vddmain_uvlo_hold">
+    | |   |   | |   "ptmu-region-1-data" = <4060000040000000>
+    | |   |   | |   "ptmu-region-0-data" = <0060000040000000>
+    | |   |   | |   "info-fault_name-36" = <"sgpio">
+    | |   |   | |   "info-fault_name-40" = <"crash,hyp_fw_crash">
+    | |   |   | |   "interrupt-parent" = <00010000>
+    | |   |   | |   "info-fault_name-27" = <"sstate,wallet_crash_seq">
+    | |   |   | |   "info-clock_offset" = <0021000006000000>
+    | |   |   | |   "IOUserClientClass" = "AppleARMSPMIDeviceUserClient"
+    | |   |   | |   "info-fault_name-59" = <"ot,tdie_overtemp_idx3">
+    | |   |   | |   "info-fault_name-68" = <"uv,ldo9_uv">
+    | |   |   | |   "fw-host-irq-address" = <082b0000>
+    | |   |   | |   "function-external_standby" = <d40000005779656b4553424d>
+    | |   |   | |   "info-rtc" = <02200000>
+    | |   |   | |   "AAPL,phandle" = <01010000>
+    | |   |   | |   "info-id" = <000000000a000000>
+    | |   |   | |   "has-fw" = <01000000>
+    | |   |   | |   "info-rtc_scrpad" = <00210000>
+    | |   |   | |   "info-scrpad_lpm_log" = <80a70000>
+    | |   |   | | }
+    | |   |   | | 
+    | |   |   | +-o ApplePMUFirmwareDriver  <class ApplePMUFirmwareDriver, id 0x1000006ad, registered, matched, active, busy 0 (3 ms), retain 5>
+    | |   |   | |   {
+    | |   |   | |     "IOClass" = "ApplePMUFirmwareDriver"
+    | |   |   | |     "CFBundleIdentifier" = "com.apple.driver.ApplePMUFirmwareDriver"
+    | |   |   | |     "IOProviderClass" = "AppleARMSPMIDevice"
+    | |   |   | |     "IOPropertyMatch" = {"has-fw"=<01000000>}
+    | |   |   | |     "IOUserClientClass" = "ApplePMUFirmwareDriverUserClient"
+    | |   |   | |     "IOProbeScore" = 0
+    | |   |   | |     "IONameMatch" = "pmu,spmi"
+    | |   |   | |     "IOMatchedAtBoot" = Yes
+    | |   |   | |     "IOMatchCategory" = "IODefaultMatchCategory"
+    | |   |   | |     "IONameMatched" = "pmu,spmi"
+    | |   |   | |     "IOPersonalityPublisher" = "com.apple.driver.ApplePMUFirmwareDriver"
+    | |   |   | |     "CFBundleIdentifierKernel" = "com.apple.driver.ApplePMUFirmwareDriver"
+    | |   |   | |     "PMUName" = "pmu-main"
+    | |   |   | |   }
+    | |   |   | |   
+    | |   |   | +-o AppleDialogSPMIPMU  <class AppleDialogSPMIPMU, id 0x1000006ae, registered, matched, active, busy 0 (7 ms), retain 8>
+    | |   |   |   | {
+    | |   |   |   |   "IOPMUBootUPOState" = 0
+    | |   |   |   |   "IOMatchedAtBoot" = Yes
+    | |   |   |   |   "IOPMUBootErrorAppName" = 0
+    | |   |   |   |   "IOPMUBootLPMLog" = {"CAPA"=0,"BTLC"=0,"TMSc"=0,"PDDc"=0,"CCCs"=0,"STAT"=0,"TMS0"=0,"PDD0"=0,"CCCn"=0,"GGTm"=0,"VOLT"=0,"CCCu"=0}
+    | |   |   |   |   "IOPMUBootErrorStage" = 0
+    | |   |   |   |   "IOPMUSPMITimeoutCount" = 0
+    | |   |   |   |   "IOPMUBootErrorFaults" = ()
+    | |   |   |   |   "IONameMatched" = "pmu,spmi"
+    | |   |   |   |   "IOPMUBootLPMCtrl" = {"lpm1"=0,"imgIdx"=0,"lpm2"=0,"imgIdxFindMy"=0,"lpm3"=0,"lpm0"=0,"lpm4"=0}
+    | |   |   |   |   "IOPMUBootReasonLPMSU" = 0
+    | |   |   |   |   "IOPMUBootOff2WakeSource" = ()
+    | |   |   |   |   "IOPMUBootFaultInfo" = ("target_off_restart","target_off_shutdown")
+    | |   |   |   |   "IOPersonalityPublisher" = "com.apple.driver.AppleSPMIPMU"
+    | |   |   |   |   "IOPowerManagement" = {"CapabilityFlags"=32768,"MaxPowerState"=1,"CurrentPowerState"=1}
+    | |   |   |   |   "IOPlatformActiveAction" = 3000
+    | |   |   |   |   "IOPMUPrimary" = 1
+    | |   |   |   |   "IOPlatformSleepAction" = 400
+    | |   |   |   |   "IOFunctionParent00000101" = <>
+    | |   |   |   |   "IOPMUBootDebug" = 32
+    | |   |   |   |   "IOPlatformQuiesceAction" = 98000
+    | |   |   |   |   "IOPMUBootAppName" = 0
+    | |   |   |   |   "IOPMUBootErrorFailCount" = 0
+    | |   |   |   |   "CFBundleIdentifier" = "com.apple.driver.AppleSPMIPMU"
+    | |   |   |   |   "IOPMUBootErrorClear" = 0
+    | |   |   |   |   "IOPMUBootErrorPanicCount" = 0
+    | |   |   |   |   "IOProviderClass" = "AppleARMSPMIDevice"
+    | |   |   |   |   "IOPMUBootLPMFWSCC" = 0
+    | |   |   |   |   "IOPMUBootSOCDClear" = 0
+    | |   |   |   |   "IONameMatch" = "pmu,spmi"
+    | |   |   |   |   "IOClass" = "AppleDialogSPMIPMU"
+    | |   |   |   |   "CFBundleIdentifierKernel" = "com.apple.driver.AppleSPMIPMU"
+    | |   |   |   |   "IOPlatformWakeAction" = 400
+    | |   |   |   |   "IOPMUBootLPMState" = 0
+    | |   |   |   |   "IOPMUSPMIParityErrCount" = 0
+    | |   |   |   |   "IOPMUBootLPMFWOK" = 0
+    | |   |   |   |   "IOMatchCategory" = "AppleSPMIPMU"
+    | |   |   |   |   "IOPMUBootStage" = 254
+    | |   |   |   |   "IOProbeScore" = 0
+    | |   |   |   |   "IOPMUBootUPOCounter" = 0
+    | |   |   |   |   "IOPMUSPMINakCount" = 0
+    | |   |   |   | }
+    | |   |   |   | 
+    | |   |   |   +-o AppleDialogSPMIPMURTC  <class AppleDialogSPMIPMURTC, id 0x1000006d1, registered, matched, active, busy 0 (5 ms), retain 6>
+    | |   |   |       {
+    | |   |   |         "IOProbeScore" = 0
+    | |   |   |         "CFBundleIdentifier" = "com.apple.driver.AppleSPMIPMU"
+    | |   |   |         "IOMatchCategory" = "AppleSPMIPMURTC"
+    | |   |   |         "IOClass" = "AppleDialogSPMIPMURTC"
+    | |   |   |         "IOPersonalityPublisher" = "com.apple.driver.AppleSPMIPMU"
+    | |   |   |         "IOProviderClass" = "AppleDialogSPMIPMU"
+    | |   |   |         "CFBundleIdentifierKernel" = "com.apple.driver.AppleSPMIPMU"
+    | |   |   |         "IOMatchedAtBoot" = Yes
+    | |   |   |         "IOPlatformSleepAction" = 0
+    | |   |   |       }
+    | |   |   |       
+    | |   |   +-o btm@E  <class AppleARMSPMIDevice, id 0x100000970, registered, matched, active, busy 0 (4 ms), retain 8>
+    | |   |     | {
+    | |   |     |   "btm-pmu-type" = <0f000000>
+    | |   |     |   "compatible" = <"btm,phone">
+    | |   |     |   "interrupt-parent" = <d8000000>
+    | |   |     |   "reg" = <0e0000000300000000000000040000000000000000000000>
+    | |   |     |   "interrupts" = <"0mtb1mtb">
+    | |   |     |   "AAPL,phandle" = <02010000>
+    | |   |     |   "function_ptd_read_mult" = <d8000000524d7470>
+    | |   |     |   "IOInterruptControllers" = ("IOInterruptController000000D8","IOInterruptController000000D8")
+    | |   |     |   "device_type" = <"btm">
+    | |   |     |   "IOInterruptSpecifiers" = (<"0mtb">,<"1mtb">)
+    | |   |     |   "IOUserClientClass" = "AppleARMSPMIDeviceUserClient"
+    | |   |     |   "IOReportLegend" = ({"IOReportGroupName"="Interrupt Statistics (by index)","IOReportChannels"=((5291294645182005248,4295098369,"               First Level Interrupt Handler Count"),(5291294645182005249,4295098369,"              Second Level Interrupt Handler Count"),(5291294645182005250,4295098369,"        First Level Interrupt Handler Time (MATUs)"),(5291294645182005251,4295098369,"   Second Level Interrupt Handler CPU Time (MATUs)"),(5291294645182005252,4295098369,"Second Level Interrupt Handler System Time (MATUs)")),"IOReportChannelInfo"={"IOReportChannelUnit"=0},"IOReportSubGroupName"="btm 0"},{"IOReportGroupName"="Interrupt Statistics (by index)","IOReportChannels"=((5291294645182070784,4295098369,"               First Level Interrupt Handler Count"),(5291294645182070785,4295098369,"              Second Level Interrupt Handler Count"),(5291294645182070786,4295098369,"        First Level Interrupt Handler Time (MATUs)"),(5291294645182070787,4295098369,"   Second Level Interrupt Handler CPU Time (MATUs)"),(5291294645182070788,4295098369,"Second Level Interrupt Handler System Time (MATUs)")),"IOReportChannelInfo"={"IOReportChannelUnit"=0},"IOReportSubGroupName"="btm 1"})
+    | |   |     |   "IOReportLegendPublic" = Yes
+    | |   |     |   "name" = <"btm">
+    | |   |     | }
+    | |   |     | 
+    | |   |     +-o AppleBTM  <class AppleBTM, id 0x100000972, registered, matched, active, busy 0 (3 ms), retain 10>
+    | |   |       | {
+    | |   |       |   "IOClass" = "AppleBTM"
+    | |   |       |   "InputReportElements" = ({"ReportID"=1,"ElementCookie"=13,"Size"=8,"ReportCount"=1,"Type"=1,"VariableSize"=0,"UsagePage"=0,"ReportSize"=8,"Usage"=0},{"ReportID"=2,"ElementCookie"=14,"Size"=16032,"ReportCount"=1,"Type"=1,"VariableSize"=0,"UsagePage"=0,"ReportSize"=16032,"Usage"=0})
+    | |   |       |   "Transport" = "SPMI"
+    | |   |       |   "IOPersonalityPublisher" = "com.apple.driver.AppleBTM"
+    | |   |       |   "IOMatchedAtBoot" = Yes
+    | |   |       |   "IOReportLegendPublic" = Yes
+    | |   |       |   "MaxInputReportSize" = 2004
+    | |   |       |   "IOProviderClass" = "AppleARMSPMIDevice"
+    | |   |       |   "Manufacturer" = "APPL"
+    | |   |       |   "Product" = "BTM"
+    | |   |       |   "DeviceUsagePairs" = ({"DeviceUsagePage"=65280,"DeviceUsage"=72})
+    | |   |       |   "IOProbeScore" = 0
+    | |   |       |   "ReportDescriptor" = <0600ff0a4800a1010629ff8501257f950175080901b1020902b1020925a10385022476983e090381220904761804b102c0c0>
+    | |   |       |   "MaxOutputReportSize" = 1
+    | |   |       |   "IOUserClientClass" = "IOHIDLibUserClient"
+    | |   |       |   "IONameMatch" = "btm"
+    | |   |       |   "IOCFPlugInTypes" = {"<UUID_REDACTED>"="IOHIDFamily.kext/Contents/PlugIns/IOHIDLib.plugin","<UUID_REDACTED>"="IOHIDFamily.kext/Contents/PlugIns/IOHIDLib.plugin","<UUID_REDACTED>"="IOHIDFamily.kext/Contents/PlugIns/IOHIDLib.plugin"}
+    | |   |       |   "CFBundleIdentifierKernel" = "com.apple.driver.AppleBTM"
+    | |   |       |   "IOMatchCategory" = "AppleBTM"
+    | |   |       |   "CFBundleIdentifier" = "com.apple.driver.AppleBTM"
+    | |   |       |   "IONameMatched" = "btm"
+    | |   |       |   "PrimaryUsage" = 72
+    | |   |       |   "Elements" = ({"ReportID"=0,"ElementCookie"=1,"CollectionType"=1,"Type"=513,"VariableSize"=0,"Elements"=({"ReportID"=0,"ElementCookie"=2,"CollectionType"=3,"Type"=513,"VariableSize"=0,"Elements"=({"VariableSize"=0,"UnitExponent"=0,"IsRelative"=No,"UsagePage"=65321,"Max"=0,"IsArray"=No,"Type"=1,"Size"=16024,"Min"=0,"Flags"=34,"ReportID"=2,"Usage"=3,"ReportCount"=1,"Unit"=0,"HasNullState"=No,"ReportSize"=16024,"HasPreferredState"=No,"IsNonLinear"=No,"ScaledMin"=0,"IsWrapping"=No,"ScaledMax"=0,"ElementCookie"=9},{"VariableSize"=0,"UnitExponent"=0,"IsRelative"=No,"UsagePage"=65321,"Max"=0,"IsArray"=No,"Type"=257,"Size"=1048,"Min"=0,"Flags"=2,"ReportID"=2,"Usage"=4,"ReportCount"=1,"Unit"=0,"HasNullState"=No,"ReportSize"=1048,"HasPreferredState"=Yes,"IsNonLinear"=No,"ScaledMin"=0,"IsWrapping"=No,"ScaledMax"=0,"ElementCookie"=12}),"UsagePage"=65321,"Usage"=37},{"VariableSize"=0,"UnitExponent"=0,"IsRelative"=No,"UsagePage"=65321,"Max"=127,"IsArray"=No,"Type"=257,"Size"=8,"Min"=0,"Flags"=2,"ReportID"=1,"Usage"=1,"ReportCount"=1,"Unit"=0,"HasNullState"=No,"ReportSize"=8,"HasPreferredState"=Yes,"IsNonLinear"=No,"ScaledMin"=0,"IsWrapping"=No,"ScaledMax"=127,"ElementCookie"=10},{"VariableSize"=0,"UnitExponent"=0,"IsRelative"=No,"UsagePage"=65321,"Max"=127,"IsArray"=No,"Type"=257,"Size"=8,"Min"=0,"Flags"=2,"ReportID"=1,"Usage"=2,"ReportCount"=1,"Unit"=0,"HasNullState"=No,"ReportSize"=8,"HasPreferredState"=Yes,"IsNonLinear"=No,"ScaledMin"=0,"IsWrapping"=No,"ScaledMax"=127,"ElementCookie"=11}),"UsagePage"=65280,"Usage"=72},{"VariableSize"=0,"UnitExponent"=0,"IsRelative"=No,"UsagePage"=0,"Max"=0,"IsArray"=Yes,"Type"=5,"Size"=0,"Min"=0,"Flags"=0,"ReportID"=0,"Usage"=18446744073709551615,"ReportCount"=1,"Unit"=0,"HasNullState"=No,"ReportSize"=0,"HasPreferredState"=Yes,"IsNonLinear"=No,"ScaledMin"=0,"IsWrapping"=No,"ScaledMax"=0,"ElementCookie"=4},{"VariableSize"=0,"UnitExponent"=0,"IsRelative"=No,"UsagePage"=0,"Max"=1,"IsArray"=Yes,"Type"=5,"Size"=1,"Min"=0,"Flags"=0,"ReportID"=0,"Usage"=0,"ReportCount"=1,"Unit"=0,"HasNullState"=No,"ReportSize"=1,"HasPreferredState"=Yes,"IsNonLinear"=No,"ScaledMin"=0,"IsWrapping"=No,"ScaledMax"=1,"ElementCookie"=3},{"VariableSize"=0,"UnitExponent"=0,"IsRelative"=No,"UsagePage"=0,"Max"=0,"IsArray"=Yes,"Type"=5,"Size"=0,"Min"=0,"Flags"=0,"ReportID"=1,"Usage"=18446744073709551615,"ReportCount"=1,"Unit"=0,"HasNullState"=No,"ReportSize"=0,"HasPreferredState"=Yes,"IsNonLinear"=No,"ScaledMin"=0,"IsWrapping"=No,"ScaledMax"=0,"ElementCookie"=6},{"VariableSize"=0,"UnitExponent"=0,"IsRelative"=No,"UsagePage"=0,"Max"=1,"IsArray"=Yes,"Type"=5,"Size"=1,"Min"=0,"Flags"=0,"ReportID"=1,"Usage"=0,"ReportCount"=1,"Unit"=0,"HasNullState"=No,"ReportSize"=1,"HasPreferredState"=Yes,"IsNonLinear"=No,"ScaledMin"=0,"IsWrapping"=No,"ScaledMax"=1,"ElementCookie"=5},{"VariableSize"=0,"UnitExponent"=0,"IsRelative"=No,"UsagePage"=0,"Max"=0,"IsArray"=Yes,"Type"=5,"Size"=0,"Min"=0,"Flags"=0,"ReportID"=2,"Usage"=18446744073709551615,"ReportCount"=1,"Unit"=0,"HasNullState"=No,"ReportSize"=0,"HasPreferredState"=Yes,"IsNonLinear"=No,"ScaledMin"=0,"IsWrapping"=No,"ScaledMax"=0,"ElementCookie"=8},{"VariableSize"=0,"UnitExponent"=0,"IsRelative"=No,"UsagePage"=0,"Max"=1,"IsArray"=Yes,"Type"=5,"Size"=1,"Min"=0,"Flags"=0,"ReportID"=2,"Usage"=0,"ReportCount"=1,"Unit"=0,"HasNullState"=No,"ReportSize"=1,"HasPreferredState"=Yes,"IsNonLinear"=No,"ScaledMin"=0,"IsWrapping"=No,"ScaledMax"=1,"ElementCookie"=7})
+    | |   |       |   "ReportInterval" = 8000
+    | |   |       |   "IOReportLegend" = ({"IOReportGroupName"="IOHIDDevice Input Report Errors","IOReportChannels"=((1,4295098369,"Report 1"),(2,4295098369,"Report 2")),"IOReportChannelInfo"={"IOReportChannelUnit"=0},"IOReportSubGroupName"="Input Report IDs"})
+    | |   |       |   "PrimaryUsagePage" = 65280
+    | |   |       |   "IOFunctionParent00000102" = <>
+    | |   |       |   "IOKitDebug" = 65535
+    | |   |       |   "MaxFeatureReportSize" = 132
+    | |   |       | }
+    | |   |       | 
+    | |   |       +-o IOHIDInterface  <class IOHIDInterface, id 0x100000977, registered, matched, active, busy 0 (3 ms), retain 6>
+    | |   |           {
+    | |   |             "MaxOutputReportSize" = 1
+    | |   |             "DebugState" = {"ReleasedBuffers"=0,"ReportAvailableCalls"=0,"ReportAvailableRuns"=0,"CreatedBuffers"=0}
+    | |   |             "IOServiceDEXTEntitlements" = ("com.apple.developer.driverkit.transport.hid")
+    | |   |             "Product" = "BTM"
+    | |   |             "PrimaryUsage" = 72
+    | |   |             "DeviceUsagePairs" = ({"DeviceUsagePage"=65280,"DeviceUsage"=72})
+    | |   |             "Transport" = "SPMI"
+    | |   |             "ReportInterval" = 8000
+    | |   |             "ReportDescriptor" = <0600ff0a4800a1010629ff8501257f950175080901b1020902b1020925a10385022476983e090381220904761804b102c0c0>
+    | |   |             "Manufacturer" = "APPL"
+    | |   |             "PrimaryUsagePage" = 65280
+    | |   |             "MaxFeatureReportSize" = 132
+    | |   |             "MaxInputReportSize" = 2004
+    | |   |           }
+    | |   |           
+    | |   +-o nub-spmi1@88614000  <class AppleARMIODevice, id 0x100000329, registered, matched, active, busy 0 (115 ms), retain 9>
+    | |   | | {
+    | |   | |   "queue-depth" = <0001000000010000>
+    | |   | |   "IOInterruptSpecifiers" = (<00010000>,<06020000>,<19010000>,<04010000>,<05010000>,<08010000>,<09010000>,<0a010000>,<0c010000>,<0d010000>,<17010000>,<18010000>,<1a010000>,<1b010000>,<1c010000>,<1d010000>,<10010000>,<11010000>,<06010000>,<07010000>,<0b010000>)
+    | |   | |   "other-interrupts" = <06010000070100000b010000>
+    | |   | |   "#address-cells" = <00000000>
+    | |   | |   "fatal-interrupts" = <19010000>
+    | |   | |   "AAPL,phandle" = <03010000>
+    | |   | |   "IODeviceMemory" = (({"address"=15172976640,"length"=16384}),({"address"=15172911104,"length"=16384}),({"address"=15172894720,"length"=16384}))
+    | |   | |   "IOReportLegendPublic" = Yes
+    | |   | |   "gen" = <03000000>
+    | |   | |   "InterruptControllerName" = "IOInterruptController00000103"
+    | |   | |   "IOInterruptControllers" = ("IOInterruptController00000103","IOInterruptController0000009C","IOInterruptController00000103","IOInterruptController00000103","IOInterruptController00000103","IOInterruptController00000103","IOInterruptController00000103","IOInterruptController00000103","IOInterruptController00000103","IOInterruptController00000103","IOInterruptController00000103","IOInterruptController00000103","IOInterruptController00000103","IOInterruptController00000103","IOInterruptController00000103","IOInterruptController00000103","IOInterruptController00000103","IOInterruptController00000103","IOInterruptController00000103","IOInterruptController00000103","IOInterruptController00000103")
+    | |   | |   "name" = <"nub-spmi1">
+    | |   | |   "interrupt-parent" = <030100009c00000003010000>
+    | |   | |   "error-interrupts" = <040100000501000008010000090100000a0100000c0100000d01000017010000180100001a0100001b0100001c0100001d0100001001000011010000>
+    | |   | |   "interrupt-controller" = <>
+    | |   | |   "compatible" = <"aapl,spmi">
+    | |   | |   "interrupts" = <000100000602000019010000040100000501000008010000090100000a0100000c0100000d01000017010000180100001a0100001b0100001c0100001d010000100100001101000006010000070100000b010000>
+    | |   | |   "#interrupt-cells" = <01000000>
+    | |   | |   "IOReportLegend" = ({"IOReportGroupName"="Interrupt Statistics (by index)","IOReportChannels"=((5291294645182005248,4295098369,"               First Level Interrupt Handler Count"),(5291294645182005249,4295098369,"              Second Level Interrupt Handler Count"),(5291294645182005250,4295098369,"        First Level Interrupt Handler Time (MATUs)"),(5291294645182005251,4295098369,"   Second Level Interrupt Handler CPU Time (MATUs)"),(5291294645182005252,4295098369,"Second Level Interrupt Handler System Time (MATUs)")),"IOReportChannelInfo"={"IOReportChannelUnit"=0},"IOReportSubGroupName"="nub-spmi1 0"})
+    | |   | |   "device_type" = <"interrupt-controller">
+    | |   | |   "reg" = <004061880100000000400000000000000040608801000000004000000000000000006088010000000040000000000000>
+    | |   | | }
+    | |   | | 
+    | |   | +-o AppleSPMIController  <class AppleSPMIController, id 0x100000417, registered, matched, active, busy 0 (15 ms), retain 7>
+    | |   |   | {
+    | |   |   |   "IOClass" = "AppleSPMIController"
+    | |   |   |   "CFBundleIdentifier" = "com.apple.driver.AppleSPMI"
+    | |   |   |   "IOProviderClass" = "AppleARMIODevice"
+    | |   |   |   "IOPlatformWakeAction" = 500
+    | |   |   |   "IOUserClientClass" = "AppleARMSPMIControllerUserClient"
+    | |   |   |   "IOPlatformSleepAction" = 500
+    | |   |   |   "IOProbeScore" = 0
+    | |   |   |   "IONameMatch" = "aapl,spmi"
+    | |   |   |   "IOMatchedAtBoot" = Yes
+    | |   |   |   "IOMatchCategory" = "IODefaultMatchCategory"
+    | |   |   |   "IOReportLegend" = ({"IOReportGroupName"="nub-spmi1","IOReportChannels"=((5071463764062122034,6442450945,"SOC-TxFltr Count"),(5071463764062122035,6442450945,"ExtOp-WR Count"),(5071463764062122036,6442450945,"ExtOp-RD Count"),(5071463764062122037,6442450945,"BusPr-CmdPrty-BOM Count"),(5071463764062122038,6442450945,"BusPr-CmdPrty-NoBOM Count"),(5071463764062122039,6442450945,"BusPr-AdrPrty Count"),(5071463764062122040,6442450945,"BusPr-CmdUnrecog Count"),(5071463764062122041,6442450945,"BusPr-ExtColl Count"),(5071463764062122288,6442450945,"SOC-WrDis-Fltr Count"),(5071463764062122289,6442450945,"SOC-WrDis-Rset Count"),(5071463764062122290,6442450945,"SOC-HWQ-OvfUnf Count"),(5071463764062122291,6442450945,"SOC-SWQ-OvfUnf Count"),(5071463764062122292,6442450945,"SOC-BLQ-ReqOvf Count"),(5071463764062122293,6442450945,"SOC-BLQ-RspUnf Count"),(5071463764062122294,6442450945,"BusPr-Contention Count"),(5071463764062122295,6442450945,"BusPr-Disconnect Count"),(5071463764062122296,6442450945,"ExtOp-NoRSP Count"),(5071463764062122297,6442450945,"ExtOp-NoACK Count"),(5071463764062122544,6442450945,"BusPr-DatPrty Count")),"IOReportChannelInfo"={"IOReportChannelUnit"=0},"IOReportSubGroupName"="SPMI Fault Interrupts"})
+    | |   |   |   "IOReportLegendPublic" = Yes
+    | |   |   |   "IONameMatched" = "aapl,spmi"
+    | |   |   |   "IOPersonalityPublisher" = "com.apple.driver.AppleSPMI"
+    | |   |   |   "InterruptControllerName" = "IOInterruptController00000103"
+    | |   |   |   "CFBundleIdentifierKernel" = "com.apple.driver.AppleSPMI"
+    | |   |   | }
+    | |   |   | 
+    | |   |   +-o pmu-aux@E  <class AppleARMSPMIDevice, id 0x100000418, registered, matched, active, busy 0 (15 ms), retain 9>
+    | |   |     | {
+    | |   |     |   "fw-host-irq-address" = <08280000>
+    | |   |     |   "info-fault_name-29" = <"rsvd0">
+    | |   |     |   "info-fault_name-36" = <"uv,ldo9_uv">
+    | |   |     |   "IOInterruptControllers" = ("IOInterruptController00000103","IOInterruptController00000103")
+    | |   |     |   "info-id" = <000000000a000000>
+    | |   |     |   "info-fault_name-22" = <"rsvd0">
+    | |   |     |   "info-fault_name-15" = <"rsvd0">
+    | |   |     |   "ptmu-region-15-data" = <006c000000040000>
+    | |   |     |   "ptmu-region-1-data" = <4060000040000000>
+    | |   |     |   "info-fault_name-37" = <"ov,ldo9_ov">
+    | |   |     |   "ptmu-region-3-data" = <c060000040000000>
+    | |   |     |   "info-fault_name-23" = <"rsvd0">
+    | |   |     |   "info-fault_name-16" = <"crash,hyp_fw_crash">
+    | |   |     |   "has-fw" = <01000000>
+    | |   |     |   "info-fault_name-30" = <"rsvd0">
+    | |   |     |   "ptmu-region-5-data" = <4061000040000000>
+    | |   |     |   "reg" = <0e0000000300000000000000040000000000000000000000>
+    | |   |     |   "info-fault_log" = <0010000005000000>
+    | |   |     |   "info-fault_name-38" = <"uv,ldo9b_uv">
+    | |   |     |   "fw-mcom-int-index" = <01000000>
+    | |   |     |   "info-fault_name-0" = <"por">
+    | |   |     |   "ptmu-region-7-data" = <c061000040000000>
+    | |   |     |   "IOUserClientClass" = "AppleARMSPMIDeviceUserClient"
+    | |   |     |   "IOReportLegend" = ({"IOReportGroupName"="Interrupt Statistics (by index)","IOReportChannels"=((5291294645182070784,4295098369,"               First Level Interrupt Handler Count"),(5291294645182070785,4295098369,"              Second Level Interrupt Handler Count"),(5291294645182070786,4295098369,"        First Level Interrupt Handler Time (MATUs)"),(5291294645182070787,4295098369,"   Second Level Interrupt Handler CPU Time (MATUs)"),(5291294645182070788,4295098369,"Second Level Interrupt Handler System Time (MATUs)")),"IOReportChannelInfo"={"IOReportChannelUnit"=0},"IOReportSubGroupName"="pmu-aux 1"},{"IOReportGroupName"="Interrupt Statistics (by index)","IOReportChannels"=((5291294645182005248,4295098369,"               First Level Interrupt Handler Count"),(5291294645182005249,4295098369,"              Second Level Interrupt Handler Count"),(5291294645182005250,4295098369,"        First Level Interrupt Handler Time (MATUs)"),(5291294645182005251,4295098369,"   Second Level Interrupt Handler CPU Time (MATUs)"),(5291294645182005252,4295098369,"Second Level Interrupt Handler System Time (MATUs)")),"IOReportChannelInfo"={"IOReportChannelUnit"=0},"IOReportSubGroupName"="pmu-aux 0"})
+    | |   |     |   "info-fault_name-24" = <"ot,tdie_overtemp_idx0">
+    | |   |     |   "info-fault_name-1" = <"rst">
+    | |   |     |   "info-fault_name-17" = <"crash,hyp_hw_crash">
+    | |   |     |   "info-fault_name-31" = <"rsvd0">
+    | |   |     |   "ptmu-region-9-data" = <8062000080000000>
+    | |   |     |   "ptmu-region-10-data" = <0063000080000000>
+    | |   |     |   "info-fault_name-10" = <"otp_crc">
+    | |   |     |   "info-fault_name-39" = <"ov,ldo9b_ov">
+    | |   |     |   "info-fault_name-2" = <"ot,overtemp">
+    | |   |     |   "hw-name" = <"club">
+    | |   |     |   "info-fault_name-18" = <"ot,temp_abs_buck8">
+    | |   |     |   "info-fault_name-32" = <"uv,cp_uvlo">
+    | |   |     |   "info-fault_name-25" = <"ot,tdie_overtemp_idx1">
+    | |   |     |   "info-fault_name-3" = <"uv,vddmain_uvlo">
+    | |   |     |   "name" = <"pmu-aux">
+    | |   |     |   "ptmu-region-11-data" = <8063000080000000>
+    | |   |     |   "info-fault_name-11" = <"sgpio">
+    | |   |     |   "AAPL,phandle" = <04010000>
+    | |   |     |   "info-fault_name-4" = <"ov,vddmain_ovlo">
+    | |   |     |   "IOInterruptSpecifiers" = (<02000000>,<3e000000>)
+    | |   |     |   "compatible" = <"pmu,spmi","pmu,club">
+    | |   |     |   "IOReportLegendPublic" = Yes
+    | |   |     |   "ptmu-region-0-data" = <0060000040000000>
+    | |   |     |   "info-fault_name-19" = <"emerg_shdn">
+    | |   |     |   "general-config" = <0068000000040000>
+    | |   |     |   "info-fault_name-5" = <"rst_in,reset_in_rise">
+    | |   |     |   "info-fault_name-33" = <"ov,cp_ovlo">
+    | |   |     |   "info-fault_name-26" = <"ot,tdie_overtemp_idx2">
+    | |   |     |   "info-scrpad" = <0080000000100000>
+    | |   |     |   "ptmu-region-2-data" = <8060000040000000>
+    | |   |     |   "info-fault_name-12" = <"spmi,spmi_fault">
+    | |   |     |   "ptmu-region-12-data" = <0064000000020000>
+    | |   |     |   "info-fault_name-6" = <"rst_in,reset_in_fall">
+    | |   |     |   "ptmu-region-4-data" = <0061000040000000>
+    | |   |     |   "info-leg_scrpad" = <00f80000>
+    | |   |     |   "info-fault_name-27" = <"ot,tdie_overtemp_idx3">
+    | |   |     |   "info-fault_name-34" = <"wdog,cp_wdog_expiry">
+    | |   |     |   "fw-mcom-address" = <60280000>
+    | |   |     |   "info-fault_name-7" = <"crash,crash0_in">
+    | |   |     |   "interrupts" = <020000003e000000>
+    | |   |     |   "ptmu-region-6-data" = <8061000040000000>
+    | |   |     |   "info-fault_name-13" = <"crash,crash1_in">
+    | |   |     |   "info-fault_name-20" = <"rsvd0">
+    | |   |     |   "ptmu-region-13-data" = <0066000000020000>
+    | |   |     |   "ptmu-region-8-data" = <0062000080000000>
+    | |   |     |   "info-fault_name-8" = <"ntc_shdn,ntc_shutdown">
+    | |   |     |   "interrupt-parent" = <03010000>
+    | |   |     |   "info-fault_name-28" = <"ot,tdie_overtemp">
+    | |   |     |   "info-fault_name-35" = <"ldo_dig_ovs">
+    | |   |     |   "info-fault_name-9" = <"timeout,watchdog_to">
+    | |   |     |   "info-fault_name-14" = <"rsvd0">
+    | |   |     |   "info-fault_name-21" = <"rsvd0">
+    | |   |     |   "ptmu-region-14-data" = <0068000000040000>
+    | |   |     | }
+    | |   |     | 
+    | |   |     +-o ApplePMUFirmwareDriver  <class ApplePMUFirmwareDriver, id 0x100000419, registered, matched, active, busy 0 (0 ms), retain 5>
+    | |   |     |   {
+    | |   |     |     "IOClass" = "ApplePMUFirmwareDriver"
+    | |   |     |     "CFBundleIdentifier" = "com.apple.driver.ApplePMUFirmwareDriver"
+    | |   |     |     "IOProviderClass" = "AppleARMSPMIDevice"
+    | |   |     |     "IOPropertyMatch" = {"has-fw"=<01000000>}
+    | |   |     |     "IOUserClientClass" = "ApplePMUFirmwareDriverUserClient"
+    | |   |     |     "IOProbeScore" = 0
+    | |   |     |     "IONameMatch" = "pmu,spmi"
+    | |   |     |     "IOMatchedAtBoot" = Yes
+    | |   |     |     "IOMatchCategory" = "IODefaultMatchCategory"
+    | |   |     |     "IONameMatched" = "pmu,spmi"
+    | |   |     |     "IOPersonalityPublisher" = "com.apple.driver.ApplePMUFirmwareDriver"
+    | |   |     |     "CFBundleIdentifierKernel" = "com.apple.driver.ApplePMUFirmwareDriver"
+    | |   |     |     "PMUName" = "pmu-aux"
+    | |   |     |   }
+    | |   |     |   
+    | |   |     +-o AppleDialogSPMIPMU  <class AppleDialogSPMIPMU, id 0x10000041a, registered, matched, active, busy 0 (0 ms), retain 6>
+    | |   |         {
+    | |   |           "IOPMUBootUPOState" = 0
+    | |   |           "IOMatchedAtBoot" = Yes
+    | |   |           "IOFunctionParent00000104" = <>
+    | |   |           "IOPMUBootErrorAppName" = 0
+    | |   |           "IOPMUBootErrorStage" = 0
+    | |   |           "IOPMUSPMITimeoutCount" = 0
+    | |   |           "IOPMUBootErrorFaults" = ()
+    | |   |           "IONameMatched" = "pmu,spmi"
+    | |   |           "IOPMUBootReasonLPMSU" = 0
+    | |   |           "IOPMUBootOff2WakeSource" = ()
+    | |   |           "IOPMUBootFaultInfo" = ("rst_in,reset_in_rise","rst_in,reset_in_fall")
+    | |   |           "IOPersonalityPublisher" = "com.apple.driver.AppleSPMIPMU"
+    | |   |           "IOPowerManagement" = {"CapabilityFlags"=32768,"MaxPowerState"=1,"CurrentPowerState"=1}
+    | |   |           "IOPlatformActiveAction" = 3000
+    | |   |           "IOPlatformSleepAction" = 400
+    | |   |           "IOPMUBootDebug" = 0
+    | |   |           "IOPlatformQuiesceAction" = 98000
+    | |   |           "IOPMUBootAppName" = 0
+    | |   |           "IOPMUBootErrorFailCount" = 0
+    | |   |           "CFBundleIdentifier" = "com.apple.driver.AppleSPMIPMU"
+    | |   |           "IOPMUBootErrorClear" = 0
+    | |   |           "IOPMUBootErrorPanicCount" = 0
+    | |   |           "IOProviderClass" = "AppleARMSPMIDevice"
+    | |   |           "IOPMUBootLPMFWSCC" = 0
+    | |   |           "IOPMUBootSOCDClear" = 0
+    | |   |           "IONameMatch" = "pmu,spmi"
+    | |   |           "IOClass" = "AppleDialogSPMIPMU"
+    | |   |           "CFBundleIdentifierKernel" = "com.apple.driver.AppleSPMIPMU"
+    | |   |           "IOPlatformWakeAction" = 400
+    | |   |           "IOPMUBootLPMState" = 0
+    | |   |           "IOPMUSPMIParityErrCount" = 0
+    | |   |           "IOMatchCategory" = "AppleSPMIPMU"
+    | |   |           "IOPMUBootStage" = 48
+    | |   |           "IOProbeScore" = 0
+    | |   |           "IOPMUBootUPOCounter" = 0
+    | |   |           "IOPMUSPMINakCount" = 0
+    | |   |         }
+    | |   |         
+    | |   +-o nub-spmi-a0@88908000  <class AppleARMIODevice, id 0x10000032a, registered, matched, active, busy 0 (240 ms), retain 11>
+    | |   | | {
+    | |   | |   "queue-depth" = <0001000000010000>
+    | |   | |   "IOInterruptSpecifiers" = (<00010000>,<08020000>,<19010000>,<04010000>,<05010000>,<08010000>,<09010000>,<0a010000>,<0c010000>,<0d010000>,<17010000>,<18010000>,<1a010000>,<1b010000>,<1c010000>,<1d010000>,<10010000>,<11010000>,<06010000>,<07010000>,<0b010000>)
+    | |   | |   "other-interrupts" = <06010000070100000b010000>
+    | |   | |   "#address-cells" = <00000000>
+    | |   | |   "fatal-interrupts" = <19010000>
+    | |   | |   "AAPL,phandle" = <05010000>
+    | |   | |   "IODeviceMemory" = (({"address"=15176073216,"length"=16384}),({"address"=15176056832,"length"=16384}),({"address"=15176040448,"length"=16384}))
+    | |   | |   "IOReportLegendPublic" = Yes
+    | |   | |   "gen" = <03000000>
+    | |   | |   "InterruptControllerName" = "IOInterruptController00000105"
+    | |   | |   "IOInterruptControllers" = ("IOInterruptController00000105","IOInterruptController0000009C","IOInterruptController00000105","IOInterruptController00000105","IOInterruptController00000105","IOInterruptController00000105","IOInterruptController00000105","IOInterruptController00000105","IOInterruptController00000105","IOInterruptController00000105","IOInterruptController00000105","IOInterruptController00000105","IOInterruptController00000105","IOInterruptController00000105","IOInterruptController00000105","IOInterruptController00000105","IOInterruptController00000105","IOInterruptController00000105","IOInterruptController00000105","IOInterruptController00000105","IOInterruptController00000105")
+    | |   | |   "name" = <"nub-spmi-a0">
+    | |   | |   "interrupt-parent" = <050100009c00000005010000>
+    | |   | |   "error-interrupts" = <040100000501000008010000090100000a0100000c0100000d01000017010000180100001a0100001b0100001c0100001d0100001001000011010000>
+    | |   | |   "interrupt-controller" = <>
+    | |   | |   "compatible" = <"aapl,spmi">
+    | |   | |   "interrupts" = <000100000802000019010000040100000501000008010000090100000a0100000c0100000d01000017010000180100001a0100001b0100001c0100001d010000100100001101000006010000070100000b010000>
+    | |   | |   "#interrupt-cells" = <01000000>
+    | |   | |   "IOReportLegend" = ({"IOReportGroupName"="Interrupt Statistics (by index)","IOReportChannels"=((5291294645182005248,4295098369,"               First Level Interrupt Handler Count"),(5291294645182005249,4295098369,"              Second Level Interrupt Handler Count"),(5291294645182005250,4295098369,"        First Level Interrupt Handler Time (MATUs)"),(5291294645182005251,4295098369,"   Second Level Interrupt Handler CPU Time (MATUs)"),(5291294645182005252,4295098369,"Second Level Interrupt Handler System Time (MATUs)")),"IOReportChannelInfo"={"IOReportChannelUnit"=0},"IOReportSubGroupName"="nub-spmi-a0 0"})
+    | |   | |   "device_type" = <"interrupt-controller">
+    | |   | |   "reg" = <008090880100000000400000000000000040908801000000004000000000000000009088010000000040000000000000>
+    | |   | | }
+    | |   | | 
+    | |   | +-o AppleSPMIController  <class AppleSPMIController, id 0x100000368, registered, matched, active, busy 0 (195 ms), retain 9>
+    | |   |   | {
+    | |   |   |   "IOClass" = "AppleSPMIController"
+    | |   |   |   "CFBundleIdentifier" = "com.apple.driver.AppleSPMI"
+    | |   |   |   "IOProviderClass" = "AppleARMIODevice"
+    | |   |   |   "IOPlatformWakeAction" = 500
+    | |   |   |   "IOUserClientClass" = "AppleARMSPMIControllerUserClient"
+    | |   |   |   "IOPlatformSleepAction" = 500
+    | |   |   |   "IOProbeScore" = 0
+    | |   |   |   "IONameMatch" = "aapl,spmi"
+    | |   |   |   "IOMatchedAtBoot" = Yes
+    | |   |   |   "IOMatchCategory" = "IODefaultMatchCategory"
+    | |   |   |   "IOReportLegend" = ({"IOReportGroupName"="nub-spmi-a0","IOReportChannels"=((5071463764062122034,6442450945,"SOC-TxFltr Count"),(5071463764062122035,6442450945,"ExtOp-WR Count"),(5071463764062122036,6442450945,"ExtOp-RD Count"),(5071463764062122037,6442450945,"BusPr-CmdPrty-BOM Count"),(5071463764062122038,6442450945,"BusPr-CmdPrty-NoBOM Count"),(5071463764062122039,6442450945,"BusPr-AdrPrty Count"),(5071463764062122040,6442450945,"BusPr-CmdUnrecog Count"),(5071463764062122041,6442450945,"BusPr-ExtColl Count"),(5071463764062122288,6442450945,"SOC-WrDis-Fltr Count"),(5071463764062122289,6442450945,"SOC-WrDis-Rset Count"),(5071463764062122290,6442450945,"SOC-HWQ-OvfUnf Count"),(5071463764062122291,6442450945,"SOC-SWQ-OvfUnf Count"),(5071463764062122292,6442450945,"SOC-BLQ-ReqOvf Count"),(5071463764062122293,6442450945,"SOC-BLQ-RspUnf Count"),(5071463764062122294,6442450945,"BusPr-Contention Count"),(5071463764062122295,6442450945,"BusPr-Disconnect Count"),(5071463764062122296,6442450945,"ExtOp-NoRSP Count"),(5071463764062122297,6442450945,"ExtOp-NoACK Count"),(5071463764062122544,6442450945,"BusPr-DatPrty Count")),"IOReportChannelInfo"={"IOReportChannelUnit"=0},"IOReportSubGroupName"="SPMI Fault Interrupts"})
+    | |   |   |   "IOReportLegendPublic" = Yes
+    | |   |   |   "IONameMatched" = "aapl,spmi"
+    | |   |   |   "IOPersonalityPublisher" = "com.apple.driver.AppleSPMI"
+    | |   |   |   "InterruptControllerName" = "IOInterruptController00000105"
+    | |   |   |   "CFBundleIdentifierKernel" = "com.apple.driver.AppleSPMI"
+    | |   |   | }
+    | |   |   | 
+    | |   |   +-o hpm0@C  <class AppleARMSPMIDevice, id 0x100000369, registered, matched, active, busy 0 (167 ms), retain 9>
+    | |   |   | | {
+    | |   |   | |   "dock" = <68010000>
+    | |   |   | |   "reg" = <0c0000000300000000000000040000000000000000000000>
+    | |   |   | |   "port-location" = <"left-front">
+    | |   |   | |   "IOInterruptSpecifiers" = (<0b000000>,<11000000>,<13000000>)
+    | |   |   | |   "AAPL,phandle" = <06010000>
+    | |   |   | |   "IOReportLegendPublic" = Yes
+    | |   |   | |   "uart-hpm-rids" = <01000000>
+    | |   |   | |   "feature-ldcm-arch-version" = <04000000>
+    | |   |   | |   "acio-parent" = <57000000>
+    | |   |   | |   "IOInterruptControllers" = ("IOInterruptController00000105","IOInterruptController00000105","IOInterruptController00000105")
+    | |   |   | |   "IOUserClientClass" = "AppleARMSPMIDeviceUserClient"
+    | |   |   | |   "transports-supported" = <0100000002000000030000000400000005000000>
+    | |   |   | |   "features-supported" = <010000000200000003000000>
+    | |   |   | |   "interrupt-parent" = <05010000>
+    | |   |   | |   "port-type" = <02000000>
+    | |   |   | |   "name" = <"hpm0">
+    | |   |   | |   "compatible" = <"usbc,sn201202x,spmi">
+    | |   |   | |   "interrupts" = <0b0000001100000013000000>
+    | |   |   | |   "interrupt-type" = <000000000200000003000000>
+    | |   |   | |   "hpm-class-type" = <0a000000>
+    | |   |   | |   "tag-number" = <01000000>
+    | |   |   | |   "port-number" = <01000000>
+    | |   |   | |   "IOReportLegend" = ({"IOReportGroupName"="Interrupt Statistics (by index)","IOReportChannels"=((5291294645182070784,4295098369,"               First Level Interrupt Handler Count"),(5291294645182070785,4295098369,"              Second Level Interrupt Handler Count"),(5291294645182070786,4295098369,"        First Level Interrupt Handler Time (MATUs)"),(5291294645182070787,4295098369,"   Second Level Interrupt Handler CPU Time (MATUs)"),(5291294645182070788,4295098369,"Second Level Interrupt Handler System Time (MATUs)")),"IOReportChannelInfo"={"IOReportChannelUnit"=0},"IOReportSubGroupName"="hpm0 1"},{"IOReportGroupName"="Interrupt Statistics (by index)","IOReportChannels"=((5291294645182136320,4295098369,"               First Level Interrupt Handler Count"),(5291294645182136321,4295098369,"              Second Level Interrupt Handler Count"),(5291294645182136322,4295098369,"        First Level Interrupt Handler Time (MATUs)"),(5291294645182136323,4295098369,"   Second Level Interrupt Handler CPU Time (MATUs)"),(5291294645182136324,4295098369,"Second Level Interrupt Handler System Time (MATUs)")),"IOReportChannelInfo"={"IOReportChannelUnit"=0},"IOReportSubGroupName"="hpm0 2"},{"IOReportGroupName"="Interrupt Statistics (by index)","IOReportChannels"=((5291294645182005248,4295098369,"               First Level Interrupt Handler Count"),(5291294645182005249,4295098369,"              Second Level Interrupt Handler Count"),(5291294645182005250,4295098369,"        First Level Interrupt Handler Time (MATUs)"),(5291294645182005251,4295098369,"   Second Level Interrupt Handler CPU Time (MATUs)"),(5291294645182005252,4295098369,"Second Level Interrupt Handler System Time (MATUs)")),"IOReportChannelInfo"={"IOReportChannelUnit"=0},"IOReportSubGroupName"="hpm0 0"})
+    | |   |   | |   "aod" = <4f0000002f311304>
+    | |   |   | |   "usbc-update-protocol" = <01000000>
+    | |   |   | |   "rid" = <00000000>
+    | |   |   | |   "feature-ldcm-hw-version" = <01000000>
+    | |   |   | | }
+    | |   |   | | 
+    | |   |   | +-o AppleHPMARMSPMI  <class AppleHPMARMSPMI, id 0x10000036a, registered, matched, active, busy 0 (166 ms), retain 11>
+    | |   |   |   | {
+    | |   |   |   |   "IOClass" = "AppleHPMARMSPMI"
+    | |   |   |   |   "CFBundleIdentifier" = "com.apple.driver.AppleHPM"
+    | |   |   |   |   "IOProviderClass" = "AppleARMSPMIDevice"
+    | |   |   |   |   "IOCFPlugInTypes" = {"<UUID_REDACTED>"="AppleHPM.kext/Contents/PlugIns/AppleHPMLib.plugin"}
+    | |   |   |   |   "IOPowerManagement" = {"ChildrenPowerState"=1,"CurrentPowerState"=1,"CapabilityFlags"=32768,"MaxPowerState"=1,"DriverPowerState"=1}
+    | |   |   |   |   "IOUserClientClass" = "AppleHPMUserClient"
+    | |   |   |   |   "IOProbeScore" = 0
+    | |   |   |   |   "IONameMatch" = "usbc,sn201202x,spmi"
+    | |   |   |   |   "IOMatchedAtBoot" = Yes
+    | |   |   |   |   "IOMatchCategory" = "IODefaultMatchCategory"
+    | |   |   |   |   "HPM RTPC Enabled" = Yes
+    | |   |   |   |   "RID" = 0
+    | |   |   |   |   "HPM In RTPC" = Yes
+    | |   |   |   |   "IONameMatched" = "usbc,sn201202x,spmi"
+    | |   |   |   |   "IOPersonalityPublisher" = "com.apple.driver.AppleHPM"
+    | |   |   |   |   "CFBundleIdentifierKernel" = "com.apple.driver.AppleHPM"
+    | |   |   |   | }
+    | |   |   |   | 
+    | |   |   |   +-o AppleHPMDeviceHALType3@C  <class AppleHPMDeviceHALType3, id 0x10000036d, registered, matched, active, busy 0 (166 ms), retain 9>
+    | |   |   |   | | {
+    | |   |   |   | |   "I2C Read Failed" = No
+    | |   |   |   | |   "HPM Mode Register on Boot" = <"APP ">
+    | |   |   |   | |   "Status Reg" = 268435456
+    | |   |   |   | |   "Version" = 3171072
+    | |   |   |   | |   "Revision" = 34
+    | |   |   |   | |   "Data Status Reg" = 0
+    | |   |   |   | |   "CF VID Status Reg" = <00000000000000000000000000000000000000000000>
+    | |   |   |   | |   "RID" = 0
+    | |   |   |   | |   "UUID" = "48ADC225-CC20-BE12-B281-2A2EFB1E5903"
+    | |   |   |   | |   "Address" = 12
+    | |   |   |   | |   "Device ID" = 33628197
+    | |   |   |   | |   "Revision ID" = 164
+    | |   |   |   | |   "Vendor ID" = 40
+    | |   |   |   | | }
+    | |   |   |   | | 
+    | |   |   |   | +-o Port-USB-C@1  <class AppleHPMInterfaceType10, id 0x1000004e0, registered, matched, active, busy 0 (37 ms), retain 28>
+    | |   |   |   |   | {
+    | |   |   |   |   |   "IOAccessoryActivePowerMode" = 1
+    | |   |   |   |   |   "PortTypeDescription" = "USB-C"
+    | |   |   |   |   |   "FeaturesEnabled" = ("TRM","LDCM","Power In")
+    | |   |   |   |   |   "IOPersonalityPublisher" = "com.apple.driver.AppleHPM"
+    | |   |   |   |   |   "FW Version" = <00633000>
+    | |   |   |   |   |   "ActiveCable" = No
+    | |   |   |   |   |   "IOAccessoryPowerMode" = 1
+    | |   |   |   |   |   "IOMatchCategory" = "IODefaultMatchCategory"
+    | |   |   |   |   |   "ConnectionCount" = 0
+    | |   |   |   |   |   "LDCM_StateDescription" = "Idle"
+    | |   |   |   |   |   "IOAccessoryUSBConnectType" = 0
+    | |   |   |   |   |   "Pin Configuration" = {"sbu1"=0,"tx1"=0,"rx2"=0,"tx2"=0,"sbu2"=0,"rx1"=0}
+    | |   |   |   |   |   "IOMatchedAtBoot" = Yes
+    | |   |   |   |   |   "IOProbeScore" = 110
+    | |   |   |   |   |   "IOClass" = "AppleHPMInterfaceType10"
+    | |   |   |   |   |   "IOAccessoryPowerCurrentLimits" = (0,0,0,0,0)
+    | |   |   |   |   |   "LDCM_State" = 1
+    | |   |   |   |   |   "IOGeneralInterest" = "IOCommand is not serializabl

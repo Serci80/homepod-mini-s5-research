@@ -1,0 +1,4 @@
+forceAirPlayIncomingRequestsPairingPassword
+allowAirPlayIncomingRequests
+isAirPlayIncomingRequestsAllowed
+isAirPlayIncomingRequestsPairingPasswordRequired

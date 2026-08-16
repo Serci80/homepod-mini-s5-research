@@ -1,0 +1,4 @@
+PROBE_START	installation_proxy_inspection_probe
+fixtures_dir	/Users/<USER>/Desktop/LunaPod_Export/tools/fixtures/inspection
+watch_bundle	com.luna.probe.inspection
+case_count	21

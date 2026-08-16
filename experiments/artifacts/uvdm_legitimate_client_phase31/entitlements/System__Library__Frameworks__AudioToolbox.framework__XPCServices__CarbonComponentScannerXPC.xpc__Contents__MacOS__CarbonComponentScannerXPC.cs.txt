@@ -1,0 +1,21 @@
+Executable=/System/Library/Frameworks/AudioToolbox.framework/XPCServices/CarbonComponentScannerXPC.xpc/Contents/MacOS/CarbonComponentScannerXPC
+Identifier=com.apple.audio.CarbonComponentScanner.x86-64
+Format=bundle with Mach-O thin (x86_64)
+CodeDirectory v=20400 size=422 flags=0x0(none) hashes=6+3 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=beafd5a28efedcecca67fb2b73e5ca71203769aa
+CandidateCDHashFull sha256=beafd5a28efedcecca67fb2b73e5ca71203769aa398ea7514d139aa74ae7e23d
+Hash choices=sha256
+CMSDigest=beafd5a28efedcecca67fb2b73e5ca71203769aa398ea7514d139aa74ae7e23d
+CMSDigestType=2
+CDHash=beafd5a28efedcecca67fb2b73e5ca71203769aa
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 4:08:16 AM
+Info.plist entries=21
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=96

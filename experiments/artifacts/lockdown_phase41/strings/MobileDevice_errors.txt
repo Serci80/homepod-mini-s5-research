@@ -1,0 +1,80 @@
+%s: Device not paired, exit...
+%s: Failed to get remote_device_t from AMDeviceRef using AMDeviceCopyRemoteDeviceWithError() : %s
+%s:%d %s invalid USBMuxListenerRef %p
+%s:%d USBMuxIntNewSocket failed.
+%s:%d USBMuxRecvWithTimeout failed
+%s:%d USBMuxSendWithTimeout failed sending body of %d bytes: %d
+%s:%d USBMuxSendWithTimeout failed sending header of %d bytes: %d
+%s::%s: No device info
+27AMRestoreMuxedDeviceChannel
+27AMRestoreMuxedDeviceMessage
+29AMRestoreMuxedInternalChannel
+29AMRestoreMuxedInternalMessage
+33AMBootedLockdownlessOSDeviceProxy
+33AMRestoreMuxedDeviceRamrodChannel
+33AMRestoreMuxedDeviceRamrodMessage
+@24@0:8^{_AMDeviceNotificationContext={__CFRuntimeBase=QAQ}i^{__CFArray}^{USBMuxListener}^{__CFRunLoopSource}{_opaque_pthread_mutex_t=q[56c]}^vBBBBBBB^?^v}16
+@32@0:8^{_AMDeviceNotificationContext={__CFRuntimeBase=QAQ}i^{__CFArray}^{USBMuxListener}^{__CFRunLoopSource}{_opaque_pthread_mutex_t=q[56c]}^vBBBBBBB^?^v}16^i24
+AMDeviceCopyValueWithError returned wrong type: %@ (%lu)
+AMDeviceCopyValueWithError: 0x%08x
+AMRestoreMuxed.cpp
+AMSBackup: No device identifier passed in
+AMSBackup: No device info passed in
+CompanionLockdownProxyPort
+Delivering kAMDNotificationFacePlant on conn %@.
+DeviceSupportsLockdown
+DisableRestoreModeUSBMux
+DiscoveredByMux
+Failed to get remote_device_t from AMDeviceRef using AMDeviceCopyRemoteDeviceWithError() : %s
+Failed to start service via AppleUSBDeviceMux: 0x%08x (%s)
+First message is not a protocol upgrade, assuming Mux socket
+Ignoring USBMux device at 0x%08x: supports RemoteServiceDiscovery.
+Ignoring USBMux device at 0x%08x: supports newer protocols.
+Ignoring USBMux device at 0x%08x: unsupported device type (%d).
+Lockdown didn't respond. The restore succeeded but maybe the device did not complete the boot process.
+Mux ID not found in mapping dictionary
+Mux version 3 event happened
+MuxSocket
+Muxed callback error %d
+Muxed callbacks stopped, attempting to register again...
+Muxed device disconnected with ECID: 0x%lX
+Muxed mode device connected with ECID: 0x%lX
+NSt3__110__function6__funcIZL14_sendLargeFileP27AMRestoreMuxedDeviceMessageiPK10__CFStringE3$_0NS_9allocatorIS7_EEFvvEEE
+NSt3__110__function6__funcIZL22_handleDiagDataRequestP27AMRestoreMuxedDeviceMessageE3$_0NS_9allocatorIS4_EEFvP15__AMAuthInstallEEE
+NSt3__110__function6__funcIZL24_handleDeviceTreeRequestP27AMRestoreMuxedDeviceMessageE3$_0NS_9allocatorIS4_EEFvP15__AMAuthInstallEEE
+NSt3__110__function6__funcIZL24_loadAndSendNORImageDataP27AMRestoreMuxedDeviceMessagePK10__CFStringPK9__CFArrayE3$_0NS_9allocatorISA_EEFvP15__AMAuthInstallEEE
+NSt3__110__function6__funcIZL25_handleAttestationMessageP27AMRestoreMuxedDeviceMessageE3$_0NS_9allocatorIS4_EEFvP15__AMAuthInstallEEE
+NSt3__110__function6__funcIZL25_handleAttestationMessageP27AMRestoreMuxedDeviceMessageE3$_1NS_9allocatorIS4_EEFvP15__AMAuthInstallEEE
+NSt3__110__function6__funcIZL25_handleKernelCacheRequestP27AMRestoreMuxedDeviceMessageE3$_0NS_9allocatorIS4_EEFvP15__AMAuthInstallEEE
+NSt3__110__function6__funcIZL28_handleRecoveryOSFileRequestP27AMRestoreMuxedDeviceMessagePK14__CFDictionaryPP9__CFErrorE3$_0NS_9allocatorISA_EEFvP15__AMAuthInstallEEE
+NSt3__110__function6__funcIZL29_handleFirmwareUpdaterRequestP27AMRestoreMuxedDeviceMessagePK14__CFDictionaryPPK10__CFStringE3$_0NS_9allocatorISB_EEFvvEEE
+NSt3__110__function6__funcIZL29_handleRecoveryOSImageRequestP27AMRestoreMuxedDeviceMessagePP9__CFErrorE3$_0NS_9allocatorIS7_EEFvP15__AMAuthInstallEEE
+NSt3__110__function6__funcIZL31_handleFirmwareUpdaterPreflightP27AMRestoreMuxedDeviceMessagePK14__CFDictionaryPPK10__CFStringE3$_0NS_9allocatorISB_EEFvP15__AMAuthInstallEEE
+NSt3__110__function6__funcIZL33_handleSystemImageRootHashRequestP27AMRestoreMuxedDeviceMessageE3$_0NS_9allocatorIS4_EEFvP15__AMAuthInstallEEE
+NSt3__110__function6__funcIZL35_handleBootabilityBundleDataRequestP27AMRestoreMuxedDeviceMessagePP9__CFErrorE3$_0NS_9allocatorIS7_EEFvP15__AMAuthInstallEEE
+NSt3__110__function6__funcIZL35_handleRecoveryOSLocalPolicyRequestP27AMRestoreMuxedDeviceMessagePK14__CFDictionaryPP9__CFErrorE3$_0NS_9allocatorISA_EEFvP15__AMAuthInstallEEE
+NSt3__110__function6__funcIZL35_handleRecoveryOSVersionDataRequestP27AMRestoreMuxedDeviceMessagePK14__CFDictionaryPP9__CFErrorE3$_0NS_9allocatorISA_EEFvP15__AMAuthInstallEEE
+NSt3__110__function6__funcIZL35_handleRecoveryOSiBootFWFileRequestP27AMRestoreMuxedDeviceMessagePK14__CFDictionaryPP9__CFErrorE3$_0NS_9allocatorISA_EEFvP15__AMAuthInstallEEE
+NSt3__110__function6__funcIZL42_handleSystemImageCanonicalMetadataRequestP27AMRestoreMuxedDeviceMessageE3$_0NS_9allocatorIS4_EEFvP15__AMAuthInstallEEE
+No device
+No device found despite matching a previous AP ECID. File a radar!
+No device found despite matching a previous Port DFU locationID. File a radar!
+No device found with UDID '%@'
+NotificationOptionEnableUSBMux
+T^{_AMDeviceNotificationContext={__CFRuntimeBase=QAQ}i^{__CFArray}^{USBMuxListener}^{__CFRunLoopSource}{_opaque_pthread_mutex_t=q[56c]}^vBBBBBBB^?^v},N,V_note
+T^{_AMDeviceNotificationContext={__CFRuntimeBase=QAQ}i^{__CFArray}^{USBMuxListener}^{__CFRunLoopSource}{_opaque_pthread_mutex_t=q[56c]}^vBBBBBBB^?^v},V_note
+Test Automation Lockdown Root CA
+The device is not paired.
+USBMuxConnectByPort
+USBMuxConnectByPort failed to connect to the device %@ on port %u: %s
+USBMuxDisabled
+USBMuxExamineEnvironment
+USBMuxHandleAttachDictionary
+USBMuxHandleDetachDictionary
+USBMuxHandleDictionary
+USBMuxHandlePairedDictionary
+USBMuxIntCFSocketCallback
+USBMuxIntDisableListener
+USBMuxIntNewSocket
+USBMuxListenerClose
+USBMuxListenerCreate: %s

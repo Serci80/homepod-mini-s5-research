@@ -1,0 +1,21 @@
+Executable=/System/Library/PrivateFrameworks/SystemMigration.framework/Versions/A/XPCServices/QuarantineDocumentGeneration.xpc/Contents/MacOS/QuarantineDocumentGeneration
+Identifier=com.apple.installandsetup.SystemMigration.QuarantineDocumentGeneration
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=671 flags=0x0(none) hashes=13+3 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=abcb57bc8ebe73608aa603fe22fcd3749cde1711
+CandidateCDHashFull sha256=abcb57bc8ebe73608aa603fe22fcd3749cde171151be18f7537c2621618cb21d
+Hash choices=sha256
+CMSDigest=abcb57bc8ebe73608aa603fe22fcd3749cde171151be18f7537c2621618cb21d
+CMSDigestType=2
+CDHash=abcb57bc8ebe73608aa603fe22fcd3749cde1711
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=20 Nov 2025 at 6:57:58 AM
+Info.plist entries=22
+TeamIdentifier=not set
+Sealed Resources version=2 rules=4 files=0
+Internal requirements count=1 size=120

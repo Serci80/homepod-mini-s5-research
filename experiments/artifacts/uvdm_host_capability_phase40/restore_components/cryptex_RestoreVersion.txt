@@ -1,0 +1,5 @@
+{
+  "RestoreBuildGroup" => "0"
+  "RestoreLongVersion" => "25.3.56.0.0,0"
+  "RestoreVersion" => "25.3.56.0.0"
+}

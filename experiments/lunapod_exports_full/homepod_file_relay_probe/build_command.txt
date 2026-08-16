@@ -1,0 +1,7 @@
+clang -O2 -Wall -Wextra -o tools/file_relay_probe tools/file_relay_probe.c \
+  /System/Library/PrivateFrameworks/MobileDevice.framework/Versions/A/MobileDevice \
+  -framework CoreFoundation -lz
+
+# Geräteauswahl (UDID im Log redigiert):
+# UDID=$(/usr/libexec/remotectl get-property ncm-1 UniqueDeviceID | tail -1 | sed 's/.*=> //')
+# ./tools/file_relay_probe "$UDID" exports/homepod_file_relay_probe/filename_inventory_redacted.txt

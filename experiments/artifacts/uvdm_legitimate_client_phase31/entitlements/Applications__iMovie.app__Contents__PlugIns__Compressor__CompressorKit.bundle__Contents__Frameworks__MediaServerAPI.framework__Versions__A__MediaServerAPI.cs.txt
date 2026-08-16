@@ -1,0 +1,21 @@
+Executable=/Applications/iMovie.app/Contents/PlugIns/Compressor/CompressorKit.bundle/Contents/Frameworks/MediaServerAPI.framework/Versions/A/MediaServerAPI
+Identifier=com.apple.compressor.MediaServerAPI
+Format=bundle with Mach-O universal (x86_64 arm64)
+CodeDirectory v=20400 size=1319 flags=0x0(none) hashes=34+3 location=embedded
+Hash type=sha256 size=32
+CandidateCDHash sha1=1355ee6ff75d8807ef0832cf30425115323a02e7
+CandidateCDHashFull sha1=1355ee6ff75d8807ef0832cf30425115323a02e7
+CandidateCDHash sha256=a34792a5eb08668619f70fc1b178206553b79cd6
+CandidateCDHashFull sha256=a34792a5eb08668619f70fc1b178206553b79cd6d47fbce8bc0a4667dd2657e1
+Hash choices=sha1,sha256
+CMSDigest=1053474b4d906c01adf9f4260d4c26077716ed43b8b1f5c3589b7317480e4f32
+CMSDigestType=2
+CDHash=a34792a5eb08668619f70fc1b178206553b79cd6
+Signature size=4797
+Authority=Apple Mac OS Application Signing
+Authority=Apple Worldwide Developer Relations Certification Authority
+Authority=Apple Root CA
+Info.plist entries=21
+TeamIdentifier=PTN9T2S29T
+Sealed Resources version=2 rules=13 files=34
+Internal requirements count=1 size=236

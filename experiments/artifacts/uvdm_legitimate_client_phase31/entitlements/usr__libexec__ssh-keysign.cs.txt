@@ -1,0 +1,22 @@
+Executable=/usr/libexec/ssh-keysign
+Identifier=com.apple.ssh-keysign
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20500 size=2646 flags=0x10000(runtime) hashes=77+2 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=271a06f5f9384dceb6550a8a98568a67acf891f5
+CandidateCDHashFull sha256=271a06f5f9384dceb6550a8a98568a67acf891f502adc4624fd301e5ce15b07e
+Hash choices=sha256
+CMSDigest=271a06f5f9384dceb6550a8a98568a67acf891f502adc4624fd301e5ce15b07e
+CMSDigestType=2
+CDHash=271a06f5f9384dceb6550a8a98568a67acf891f5
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:08:43 AM
+Info.plist entries=17
+TeamIdentifier=not set
+Runtime Version=26.2.0
+Sealed Resources=none
+Internal requirements count=1 size=72

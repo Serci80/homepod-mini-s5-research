@@ -1,0 +1,5 @@
+(lldb) target create "/usr/libexec/remotectl"
+Current executable set to '/usr/libexec/remotectl' (arm64e).
+(lldb) expression -- (int)remote_device_type_parse("ncm-device")
+                     
+error: Can't evaluate the expression without a running target due to: Interpreter doesn't handle one of the expression's opcodes

@@ -1,0 +1,3 @@
+WATCH_START duration_s=30 interval_ms=250
+STATE ts=2026-07-10T14:48:28Z vid=0x05ac pid=0x12b0 prod=USB Product Name speed=na ncm=no ifc=na remotectl_ncm=1 irecovery_m=ERROR: Unable to connect to device irecovery_q=ERROR: Unable to connect to device
+WATCH_END

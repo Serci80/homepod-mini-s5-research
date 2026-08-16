@@ -1,0 +1,21 @@
+Executable=/usr/libexec/apache2/mod_proxy_wstunnel.so
+Identifier=com.apple.mod_proxy_wstunnel
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=725 flags=0x0(none) hashes=17+2 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=0f1524dd2840f10641e06a5b4a9d45e5cb5ac89a
+CandidateCDHashFull sha256=0f1524dd2840f10641e06a5b4a9d45e5cb5ac89ab20cba43546f84d90119eeef
+Hash choices=sha256
+CMSDigest=0f1524dd2840f10641e06a5b4a9d45e5cb5ac89ab20cba43546f84d90119eeef
+CMSDigestType=2
+CDHash=0f1524dd2840f10641e06a5b4a9d45e5cb5ac89a
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:13:25 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=76

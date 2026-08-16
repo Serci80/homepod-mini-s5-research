@@ -1,0 +1,21 @@
+Executable=/System/Library/Extensions/AppleBluetoothRemote.kext/Contents/PlugIns/AEBSensorsHID.plugin/Contents/MacOS/AEBSensorsHID
+Identifier=com.apple.AEBSensorsHID
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=688 flags=0x0(none) hashes=15+3 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=68b5a109d4613ddf3b9e0f33ba5644cb10142907
+CandidateCDHashFull sha256=68b5a109d4613ddf3b9e0f33ba5644cb1014290742b780c11a479f87dd933ea5
+Hash choices=sha256
+CMSDigest=68b5a109d4613ddf3b9e0f33ba5644cb1014290742b780c11a479f87dd933ea5
+CMSDigestType=2
+CDHash=68b5a109d4613ddf3b9e0f33ba5644cb10142907
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=21 Nov 2025 at 7:00:49 AM
+Info.plist entries=24
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=72

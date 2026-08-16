@@ -1,0 +1,6 @@
+==== 0x1f3e5a688 → 0x19f2631fd ====
+   • Address location          dylib=/System/Library/PrivateFrameworks/SoundBoardFramework.framework/SoundBoardFramework section=__TEXT.__cstring
+0x19f2631fd: "com.apple.airplay"
+==== 0x1f3e5d7a8 → 0x19f266364 ====
+   • Address location          dylib=/System/Library/PrivateFrameworks/SoundBoardFramework.framework/SoundBoardFramework section=__TEXT.__cstring
+0x19f266364: "enabled"

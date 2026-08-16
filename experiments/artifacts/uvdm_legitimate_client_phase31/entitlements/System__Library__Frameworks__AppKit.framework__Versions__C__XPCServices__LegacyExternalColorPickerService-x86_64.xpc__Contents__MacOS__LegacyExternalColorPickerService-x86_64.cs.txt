@@ -1,0 +1,21 @@
+Executable=/System/Library/Frameworks/AppKit.framework/Versions/C/XPCServices/LegacyExternalColorPickerService-x86_64.xpc/Contents/MacOS/LegacyExternalColorPickerService-x86_64
+Identifier=com.apple.appkit.xpc.LegacyExternalColorPickerService.x86_64
+Format=bundle with Mach-O thin (x86_64)
+CodeDirectory v=20400 size=661 flags=0x0(none) hashes=9+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=e6d58388125a9447b3a8ca05d1c71911bfcdd301
+CandidateCDHashFull sha256=e6d58388125a9447b3a8ca05d1c71911bfcdd3018bd422518eaa027af201cf1e
+Hash choices=sha256
+CMSDigest=e6d58388125a9447b3a8ca05d1c71911bfcdd3018bd422518eaa027af201cf1e
+CMSDigestType=2
+CDHash=e6d58388125a9447b3a8ca05d1c71911bfcdd301
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=18 Nov 2025 at 6:01:01 AM
+Info.plist entries=23
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=108

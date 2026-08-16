@@ -1,0 +1,88 @@
+   • Loaded 593 symbols from cache file: /Users/<USER>/Desktop/HomePod_Recovery_Research/artifacts/kernel_extract/com.apple.driver.AppleUVDMDriver.a2s
+
+AppleUVDMEndpoint::initWithSelf(IOService*):
+0xfffffe000a84c418:  7f 23 03 d5   pacibsp
+0xfffffe000a84c41c:  ff 03 01 d1   sub	sp, sp, #0x40
+0xfffffe000a84c420:  f4 4f 02 a9   stp	x20, x19, [sp, #0x20]
+0xfffffe000a84c424:  fd 7b 03 a9   stp	fp, lr, [sp, #0x30]
+0xfffffe000a84c428:  fd c3 00 91   add	fp, sp, #0x30
+0xfffffe000a84c42c:  f4 03 01 aa   mov	x20, x1
+0xfffffe000a84c430:  f3 03 00 aa   mov	x19, x0
+0xfffffe000a84c434:  c8 ce fe f0   adrp	x8, 0xfffffe0008227000
+0xfffffe000a84c438:  08 81 45 f9   ldr	x8, [x8, #0xb00] ; __got_1222eb0
+0xfffffe000a84c43c:  09 e1 02 91   add	x9, x8, #0xb8
+0xfffffe000a84c440:  08 5d 40 f9   ldr	x8, [x8, #0xb8]
+0xfffffe000a84c444:  f1 03 09 aa   mov	x17, x9
+0xfffffe000a84c448:  51 4d e9 f2   movk	x17, #0x4a6a, lsl #0x30
+0xfffffe000a84c44c:  11 09 3f d7   blraa	x8, x17
+0xfffffe000a84c450:  c0 03 00 36   tbz	w0, #0, loc_fffffe000a84c4c8 ; ⤵ 0x78
+0xfffffe000a84c454:  c0 00 80 52   mov	w0, #0x6
+0xfffffe000a84c458:  d9 d4 9d 97   bl	OSDictionary::withCapacity(unsigned int)
+0xfffffe000a84c45c:  60 4e 00 f9   str	x0, [x19, #0x98]
+0xfffffe000a84c460:  00 05 00 b4   cbz	x0, loc_fffffe000a84c500 ; ⤵ 0xa0
+0xfffffe000a84c464:  74 4a 00 f9   str	x20, [x19, #0x90]
+0xfffffe000a84c468:  e8 ce fe 90   adrp	x8, 0xfffffe0008228000
+0xfffffe000a84c46c:  08 01 23 91   add	x8, x8, #0x8c0 ; IOPortTransportProtocolAppleUVDM::metaClass
+0xfffffe000a84c470:  01 01 40 f9   ldr	x1, [x8]
+0xfffffe000a84c474:  e0 03 14 aa   mov	x0, x20
+0xfffffe000a84c478:  e7 9c 9d 97   bl	OSMetaClassBase::safeMetaCast(OSMetaClassBase const*, OSMetaClass const*)
+0xfffffe000a84c47c:  60 56 00 f9   str	x0, [x19, #0xa8]
+0xfffffe000a84c480:  20 07 00 b4   cbz	x0, loc_fffffe000a84c564 ; ⤵ 0xe4
+0xfffffe000a84c484:  10 00 40 f9   ldr	x16, [x0]
+0xfffffe000a84c488:  f1 03 00 aa   mov	x17, x0
+0xfffffe000a84c48c:  31 b4 f9 f2   movk	x17, #0xcda1, lsl #0x30
+0xfffffe000a84c490:  30 1a c1 da   autda	x16, x17
+0xfffffe000a84c494:  08 0e 42 f8   ldr	x8, [x16, #0x20]!
+0xfffffe000a84c498:  e9 03 10 aa   mov	x9, x16
+0xfffffe000a84c49c:  f1 03 09 aa   mov	x17, x9
+0xfffffe000a84c4a0:  51 c9 e5 f2   movk	x17, #0x2e4a, lsl #0x30
+0xfffffe000a84c4a4:  11 09 3f d7   blraa	x8, x17
+0xfffffe000a84c4a8:  68 56 40 f9   ldr	x8, [x19, #0xa8]
+0xfffffe000a84c4ac:  08 81 40 f9   ldr	x8, [x8, #0x100]
+0xfffffe000a84c4b0:  68 5a 00 f9   str	x8, [x19, #0xb0]
+0xfffffe000a84c4b4:  e0 03 13 aa   mov	x0, x19
+0xfffffe000a84c4b8:  54 00 00 94   bl	AppleUVDMEndpoint::_createDescription() const
+0xfffffe000a84c4bc:  60 5e 00 f9   str	x0, [x19, #0xb8]
+0xfffffe000a84c4c0:  20 00 80 52   mov	w0, #0x1
+0xfffffe000a84c4c4:  4d 00 00 14   b	loc_fffffe000a84c5f8 ; ⤵ 0x134
+0xfffffe000a84c4c8:  ; loc_fffffe000a84c4c8
+0xfffffe000a84c4c8:  60 5e 40 f9   ldr	x0, [x19, #0xb8]
+0xfffffe000a84c4cc:  60 03 00 b4   cbz	x0, loc_fffffe000a84c538 ; ⤵ 0x6c
+0xfffffe000a84c4d0:  10 00 40 f9   ldr	x16, [x0]
+0xfffffe000a84c4d4:  f1 03 00 aa   mov	x17, x0
+0xfffffe000a84c4d8:  31 b4 f9 f2   movk	x17, #0xcda1, lsl #0x30
+0xfffffe000a84c4dc:  30 1a c1 da   autda	x16, x17
+0xfffffe000a84c4e0:  11 2d 80 d2   mov	x17, #0x168
+0xfffffe000a84c4e4:  10 02 11 8b   add	x16, x16, x17
+0xfffffe000a84c4e8:  08 02 40 f9   ldr	x8, [x16]
+0xfffffe000a84c4ec:  e9 03 10 aa   mov	x9, x16
+0xfffffe000a84c4f0:  f1 03 09 aa   mov	x17, x9
+0xfffffe000a84c4f4:  f1 30 e5 f2   movk	x17, #0x2987, lsl #0x30
+0xfffffe000a84c4f8:  11 09 3f d7   blraa	x8, x17
+0xfffffe000a84c4fc:  11 00 00 14   b	loc_fffffe000a84c540 ; ⤵ 0x44
+0xfffffe000a84c500:  ; loc_fffffe000a84c500
+0xfffffe000a84c500:  60 5e 40 f9   ldr	x0, [x19, #0xb8]
+0xfffffe000a84c504:  c0 04 00 b4   cbz	x0, loc_fffffe000a84c59c ; ⤵ 0x98
+0xfffffe000a84c508:  10 00 40 f9   ldr	x16, [x0]
+0xfffffe000a84c50c:  f1 03 00 aa   mov	x17, x0
+0xfffffe000a84c510:  31 b4 f9 f2   movk	x17, #0xcda1, lsl #0x30
+0xfffffe000a84c514:  30 1a c1 da   autda	x16, x17
+0xfffffe000a84c518:  11 2d 80 d2   mov	x17, #0x168
+0xfffffe000a84c51c:  10 02 11 8b   add	x16, x16, x17
+0xfffffe000a84c520:  08 02 40 f9   ldr	x8, [x16]
+0xfffffe000a84c524:  e9 03 10 aa   mov	x9, x16
+0xfffffe000a84c528:  f1 03 09 aa   mov	x17, x9
+0xfffffe000a84c52c:  f1 30 e5 f2   movk	x17, #0x2987, lsl #0x30
+0xfffffe000a84c530:  11 09 3f d7   blraa	x8, x17
+0xfffffe000a84c534:  1c 00 00 14   b	loc_fffffe000a84c5a4 ; ⤵ 0x70
+0xfffffe000a84c538:  ; loc_fffffe000a84c538
+0xfffffe000a84c538:  80 79 fe b0   adrp	x0, 0xfffffe000777d000
+0xfffffe000a84c53c:  00 d4 2f 91   add	x0, x0, #0xbf5 ; data_fffffe000777dbf5 (__TEXT.__cstring)
+0xfffffe000a84c540:  ; loc_fffffe000a84c540
+0xfffffe000a84c540:  88 79 fe b0   adrp	x8, 0xfffffe000777d000
+0xfffffe000a84c544:  08 a1 2f 91   add	x8, x8, #0xbe8 ; "initWithSelf"
+0xfffffe000a84c548:  89 79 fe b0   adrp	x9, 0xfffffe000777d000
+0xfffffe000a84c54c:  29 21 2e 91   add	x9, x9, #0xb88 ; "AppleUVDMEndpoint"
+0xfffffe000a84c550:  e8 83 00 a9   stp	x8, x0, [sp, #0x8]
+0xfffffe000a84c554:  e9 03 00 f9   str	x9, [sp]
+

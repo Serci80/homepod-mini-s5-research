@@ -1,0 +1,23 @@
+Executable=/usr/libexec/logkextloadsd
+Identifier=com.apple.logkextloadsd
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=496 flags=0x0(none) hashes=10+2 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha1=f0672e19f1af617ba1816a472fe8f506b342a5a2
+CandidateCDHashFull sha1=f0672e19f1af617ba1816a472fe8f506b342a5a2
+CandidateCDHash sha256=37aa62d9dfa5b7cfbc4ecf5b677bc253c007c0e6
+CandidateCDHashFull sha256=37aa62d9dfa5b7cfbc4ecf5b677bc253c007c0e6329af9e5587d0fbcd3eb551f
+Hash choices=sha1,sha256
+CMSDigest=20d19932f3536fade5fa1449ee654c83658ff89ce4076c99d850b6135c2d2316
+CMSDigestType=2
+CDHash=37aa62d9dfa5b7cfbc4ecf5b677bc253c007c0e6
+Signature size=4523
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=19 Nov 2025 at 6:22:22 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=72

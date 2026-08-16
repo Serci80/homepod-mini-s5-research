@@ -1,0 +1,3 @@
+isUsingWiredEthernet
+EthernetMacAddress
+wired

@@ -1,0 +1,4 @@
+time=15:37:58
+idProduct=0x12B0 dec=4784 mapped=BootedOS
+product=HomePod
+serial=00008006<YOUR_ECID>

@@ -1,0 +1,21 @@
+Executable=/usr/sbin/lsof
+Identifier=com.apple.lsof
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=1447 flags=0x0(none) hashes=35+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=36237fe2c1e7199252314de24ebb684b029024e5
+CandidateCDHashFull sha256=36237fe2c1e7199252314de24ebb684b029024e56047a40285157bf6fffc4725
+Hash choices=sha256
+CMSDigest=36237fe2c1e7199252314de24ebb684b029024e56047a40285157bf6fffc4725
+CMSDigestType=2
+CDHash=36237fe2c1e7199252314de24ebb684b029024e5
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 2:40:59 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=64

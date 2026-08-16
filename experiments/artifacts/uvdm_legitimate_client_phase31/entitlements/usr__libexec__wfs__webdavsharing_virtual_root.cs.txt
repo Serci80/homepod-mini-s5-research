@@ -1,0 +1,21 @@
+Executable=/usr/libexec/wfs/webdavsharing_virtual_root
+Identifier=com.apple.webdavsharing_virtual_root
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=669 flags=0x0(none) hashes=15+2 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=9b73a341764fc387aa2c816c58dc98ada8019fa1
+CandidateCDHashFull sha256=9b73a341764fc387aa2c816c58dc98ada8019fa1483a403c9dc31e4004918b44
+Hash choices=sha256
+CMSDigest=9b73a341764fc387aa2c816c58dc98ada8019fa1483a403c9dc31e4004918b44
+CMSDigestType=2
+CDHash=9b73a341764fc387aa2c816c58dc98ada8019fa1
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 4:11:59 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=84

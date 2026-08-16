@@ -1,0 +1,20 @@
+2026-07-18 14:24:35.301 Df AMPDevicesAgent[22011:48c8c] (MobileDevice) RestoreOS mode device disconnected
+2026-07-18 14:24:46.072 Df AMPDevicesAgent[22011:48c8e] (MobileDevice) Entered:_AMRecoveryDeviceConnected, libusbrestore-device:0x0x9dad78500
+2026-07-18 14:24:46.072 Df AMPDevicesAgent[22011:48c8e] (MobileDevice) Entered:__thr_AMRecoveryDeviceConnected, libusbrestore-device:0x0x9dad78500
+2026-07-18 14:24:46.072 Df AMPDevicesAgent[22011:48c8e] (MobileDevice) Recovery mode device connected
+2026-07-18 14:24:46.072 Df AMPDevicesAgent[22011:48c8e] (MobileDevice) State is now set to error: RestoreOS device removed before restored completed
+2026-07-18 14:24:46.072 Df AMPDevicesAgent[22011:48c8e] (MobileDevice) RestoreOS device removed before restored completed
+2026-07-18 14:24:46.148 Df AMPDevicesAgent[22011:48171] (MobileDevice) AMPDevicesAgent: Restore error 9
+2026-07-18 14:24:49.391 Df AMPDevicesAgent[22011:48171] [com.apple.amp.core:powermanagement] pm) sys-allow        0 0 'common'
+2026-07-18 14:25:33.032 Df AMPDevicesAgent[22011:4883a] (MobileDevice) <Restore Device 0x9dacf6300>: Restore failed (result = 9)
+2026-07-18 14:25:33.034 Df AMPDevicesAgent[22011:4883a] (MobileDevice) AMRestorePerformRestoreModeRestoreWithError failed with error: 9
+2026-07-18 14:25:33.035 Df AMPDevicesAgent[22011:4883a] (MobileDevice) State Machine Dump, status:ERROR - [state:BootedOS remaining-cycles:0] -> [state:Recovery remaining-cycles:0] -> [state:RestoreOS remaining-cycles:0 (current state)]
+2026-07-18 14:25:33.035 Df AMPDevicesAgent[22011:4883a] (MobileDevice) State is now set to error: RestoreOS device removed before restored completed
+2026-07-18 14:25:33.061 Df AMPDevicesAgent[22011:4883a] (MobileDevice) Device doesn't have a power assertion to remove
+2026-07-18 14:25:35.286 Df AMPDevicesAgent[22011:481c9] (MobileDevice) ASRServerHandleConnection failed: 32 (Broken pipe)
+2026-07-18 14:25:35.286 Df AMPDevicesAgent[22011:481c9] (MobileDevice) ASRServerHandleConnection failure is possibly-recoverable network error
+2026-07-18 14:26:07.576 Df AMPDevicesAgent[22011:49ad4] (MobileDevice) Entered:_AMRecoveryDeviceDisconnected, libusbrestore-device:0x0x9dad78500
+2026-07-18 14:26:07.576 Df AMPDevicesAgent[22011:4a08b] (MobileDevice) Entered:__thr_AMRecoveryDeviceDisconnected, libusbrestore-device:0x0x9dad78500
+2026-07-18 14:26:07.577 Df AMPDevicesAgent[22011:4a08b] (MobileDevice) Recovery mode device disconnected
+2026-07-18 14:26:15.048 Df AMPDevicesAgent[22011:49ad4] (MobileDevice) Entered:_AMRecoveryDeviceConnected, libusbrestore-device:0x0x9dad78b00
+2026-07-18 14:26:15.048 Df AMPDevicesAgent[22011:49ad4] (MobileDevice) Entered:__thr_AMRecoveryDeviceConnected, libusbrestore-device:0x0x9dad78b00

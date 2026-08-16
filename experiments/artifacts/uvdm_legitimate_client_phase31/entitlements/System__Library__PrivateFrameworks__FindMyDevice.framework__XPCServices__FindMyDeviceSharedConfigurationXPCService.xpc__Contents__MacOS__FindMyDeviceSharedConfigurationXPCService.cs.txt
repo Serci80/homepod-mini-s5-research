@@ -1,0 +1,21 @@
+Executable=/System/Library/PrivateFrameworks/FindMyDevice.framework/XPCServices/FindMyDeviceSharedConfigurationXPCService.xpc/Contents/MacOS/FindMyDeviceSharedConfigurationXPCService
+Identifier=com.apple.icloud.FindMyDevice.FindMyDeviceSharedConfigurationXPCService
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=1312 flags=0x0(none) hashes=29+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=0be42fb6cd7d53ee1ac0cf55ef80f393ec74a6eb
+CandidateCDHashFull sha256=0be42fb6cd7d53ee1ac0cf55ef80f393ec74a6eb11dc15d6a1f9f6897493774c
+Hash choices=sha256
+CMSDigest=0be42fb6cd7d53ee1ac0cf55ef80f393ec74a6eb11dc15d6a1f9f6897493774c
+CMSDigestType=2
+CDHash=0be42fb6cd7d53ee1ac0cf55ef80f393ec74a6eb
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 8:03:48 AM
+Info.plist entries=20
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=120

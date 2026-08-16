@@ -5,7 +5,7 @@
 
 ## Aktion (User-bestätigt)
 
-Raum auf **Wohnzimmer** geändert während 90 s Monitor-Fenster.
+Raum auf **<DEVICE_NAME>** geändert während 90 s Monitor-Fenster.
 
 ## Ergebnis
 
@@ -29,7 +29,7 @@ Raum auf **Wohnzimmer** geändert während 90 s Monitor-Fenster.
 
 ## Interpretation
 
-Home-App-Raumänderung (Wohnzimmer) erreicht **keinen** der 15 USB-`notification_proxy`-Observe-Namen und ändert **keine** Lockdown-Domain sichtbar (inkl. `mobile.home` / `mobile.homekit` — beide leer).
+Home-App-Raumänderung (<DEVICE_NAME>) erreicht **keinen** der 15 USB-`notification_proxy`-Observe-Namen und ändert **keine** Lockdown-Domain sichtbar (inkl. `mobile.home` / `mobile.homekit` — beide leer).
 Home-Konfiguration läuft über HomeKit/iCloud, nicht über den klassischen Lockdown-Notification-Kanal.
 
 ## Events (Log-Auszug)

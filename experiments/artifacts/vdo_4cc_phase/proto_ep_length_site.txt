@@ -1,0 +1,86 @@
+   • Loaded 593 symbols from cache file: /Users/<USER>/Desktop/HomePod_Recovery_Research/artifacts/kernel_extract/com.apple.driver.AppleUVDMDriver.a2s
+0xfffffe000a851500:  e0 03 13 aa   mov	x0, x19
+0xfffffe000a851504:  02 49 1c 94   bl	IOPortFamily::getDescription() const
+0xfffffe000a851508:  03 00 00 14   b	loc_fffffe000a851514 ; ⤵ 0xc
+0xfffffe000a85150c:  60 79 fe 90   adrp	x0, 0xfffffe000777d000
+0xfffffe000a851510:  00 d4 2f 91   add	x0, x0, #0xbf5 ; data_fffffe000777dbf5 (__TEXT.__cstring)
+0xfffffe000a851514:  ; loc_fffffe000a851514
+0xfffffe000a851514:  f7 01 80 52   mov	w23, #0xf
+0xfffffe000a851518:  f6 df 01 a9   stp	x22, x23, [sp, #0x18]
+0xfffffe000a85151c:  68 79 fe b0   adrp	x8, 0xfffffe000777e000
+0xfffffe000a851520:  08 31 0d 91   add	x8, x8, #0x34c ; "getAppleVDOs"
+0xfffffe000a851524:  e8 83 00 a9   stp	x8, x0, [sp, #0x8]
+0xfffffe000a851528:  68 79 fe b0   adrp	x8, 0xfffffe000777e000
+0xfffffe000a85152c:  08 41 13 91   add	x8, x8, #0x4d0 ; "IOPortTransportProtocolAppleUVDM"
+0xfffffe000a851530:  e8 03 00 f9   str	x8, [sp]
+0xfffffe000a851534:  60 79 fe b0   adrp	x0, 0xfffffe000777e000
+0xfffffe000a851538:  00 80 1b 91   add	x0, x0, #0x6e0 ; "%s::%s - [%s] WARNING: potentially bad number of AppleVDOs returned, numVDOs=0x%X; Setting the max to read to %u\n\n"
+0xfffffe000a85153c:  ff 82 9f 97   bl	_IOLog
+0xfffffe000a851540:  f6 03 17 aa   mov	x22, x23
+0xfffffe000a851544:  e0 9b 40 79   ldrh	w0, [sp, #0x4c]
+0xfffffe000a851548:  01 02 80 52   mov	w1, #0x10
+0xfffffe000a85154c:  a2 7f 9e 97   bl	OSNumber::withNumber(unsigned long long, unsigned int)
+0xfffffe000a851550:  00 04 00 b4   cbz	x0, loc_fffffe000a8515d0 ; ⤵ 0x80
+0xfffffe000a851554:  f7 03 00 aa   mov	x23, x0
+0xfffffe000a851558:  90 02 40 f9   ldr	x16, [x20]
+0xfffffe000a85155c:  f1 03 14 aa   mov	x17, x20
+0xfffffe000a851560:  31 b4 f9 f2   movk	x17, #0xcda1, lsl #0x30
+0xfffffe000a851564:  30 1a c1 da   autda	x16, x17
+0xfffffe000a851568:  11 40 80 d2   mov	x17, #0x200
+0xfffffe000a85156c:  10 02 11 8b   add	x16, x16, x17
+0xfffffe000a851570:  08 02 40 f9   ldr	x8, [x16]
+0xfffffe000a851574:  e9 03 10 aa   mov	x9, x16
+0xfffffe000a851578:  61 79 fe b0   adrp	x1, 0xfffffe000777e000
+0xfffffe000a85157c:  21 64 0d 91   add	x1, x1, #0x359 ; "EP Length"
+0xfffffe000a851580:  e0 03 14 aa   mov	x0, x20
+0xfffffe000a851584:  e2 03 17 aa   mov	x2, x23
+0xfffffe000a851588:  f1 03 09 aa   mov	x17, x9
+0xfffffe000a85158c:  71 64 f8 f2   movk	x17, #0xc323, lsl #0x30
+0xfffffe000a851590:  11 09 3f d7   blraa	x8, x17
+0xfffffe000a851594:  f1 03 17 aa   mov	x17, x23
+0xfffffe000a851598:  f0 02 40 f9   ldr	x16, [x23]
+0xfffffe000a85159c:  31 b4 f9 f2   movk	x17, #0xcda1, lsl #0x30
+0xfffffe000a8515a0:  30 1a c1 da   autda	x16, x17
+0xfffffe000a8515a4:  f1 03 10 aa   mov	x17, x16
+0xfffffe000a8515a8:  f1 47 c1 da   xpacd	x17
+0xfffffe000a8515ac:  1f 02 11 eb   cmp	x16, x17
+0xfffffe000a8515b0:  40 00 00 54   b.eq	loc_fffffe000a8515b8 ; ⤵ 0x8
+0xfffffe000a8515b4:  40 8e 38 d4   brk	#0xc472
+0xfffffe000a8515b8:  ; loc_fffffe000a8515b8
+0xfffffe000a8515b8:  08 a2 00 91   add	x8, x16, #0x28
+0xfffffe000a8515bc:  09 16 40 f9   ldr	x9, [x16, #0x28]
+0xfffffe000a8515c0:  e0 03 17 aa   mov	x0, x23
+0xfffffe000a8515c4:  f1 03 08 aa   mov	x17, x8
+0xfffffe000a8515c8:  f1 50 e7 f2   movk	x17, #0x3a87, lsl #0x30
+0xfffffe000a8515cc:  31 09 3f d7   blraa	x9, x17
+0xfffffe000a8515d0:  ; loc_fffffe000a8515d0
+0xfffffe000a8515d0:  f6 22 00 34   cbz	w22, loc_fffffe000a851a2c ; ⤵ 0x45c
+0xfffffe000a8515d4:  f4 1f 00 f9   str	x20, [sp, #0x38]
+0xfffffe000a8515d8:  1c 00 80 52   mov	w28, #0
+0xfffffe000a8515dc:  77 a6 04 91   add	x23, x19, #0x129
+0xfffffe000a8515e0:  34 00 80 52   mov	w20, #0x1
+0xfffffe000a8515e4:  58 00 80 52   mov	w24, #0x2
+0xfffffe000a8515e8:  ff 23 00 f9   str	xzr, [sp, #0x40]
+0xfffffe000a8515ec:  e2 03 01 91   add	x2, sp, #0x40
+0xfffffe000a8515f0:  20 00 80 52   mov	w0, #0x1
+0xfffffe000a8515f4:  01 48 88 52   mov	w1, #0x4240
+0xfffffe000a8515f8:  e1 01 a0 72   movk	w1, #0xf, lsl #0x10
+0xfffffe000a8515fc:  10 38 81 97   bl	_clock_interval_to_deadline
+0xfffffe000a851600:  60 8e 40 f9   ldr	x0, [x19, #0x118]
+0xfffffe000a851604:  23 29 a1 97   bl	IOEventSource::closeGate()
+0xfffffe000a851608:  74 a6 04 39   strb	w20, [x19, #0x129]
+0xfffffe000a85160c:  60 8e 40 f9   ldr	x0, [x19, #0x118]
+0xfffffe000a851610:  e2 23 40 f9   ldr	x2, [sp, #0x40]
+0xfffffe000a851614:  10 00 40 f9   ldr	x16, [x0]
+0xfffffe000a851618:  f1 03 00 aa   mov	x17, x0
+0xfffffe000a85161c:  31 b4 f9 f2   movk	x17, #0xcda1, lsl #0x30
+0xfffffe000a851620:  30 1a c1 da   autda	x16, x17
+0xfffffe000a851624:  f1 03 10 aa   mov	x17, x16
+0xfffffe000a851628:  f1 47 c1 da   xpacd	x17
+0xfffffe000a85162c:  1f 02 11 eb   cmp	x16, x17
+0xfffffe000a851630:  40 00 00 54   b.eq	loc_fffffe000a851638 ; ⤵ 0x8
+0xfffffe000a851634:  40 8e 38 d4   brk	#0xc472
+0xfffffe000a851638:  ; loc_fffffe000a851638
+0xfffffe000a851638:  08 42 08 91   add	x8, x16, #0x210
+0xfffffe000a85163c:  09 0a 41 f9   ldr	x9, [x16, #0x210]
+

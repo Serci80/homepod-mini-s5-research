@@ -1,0 +1,4 @@
+Name       Hostname                    Identifier                             State         Model                           
+--------   -------------------------   ------------------------------------   -----------   --------------------------------
+Focus-RS   Focus-RS.coredevice.local   <UUID_REDACTED>   unavailable   iPhone 16 Pro (iPhone17,1)      
+HomePod    HomePod.coredevice.local    <UUID_REDACTED>   unavailable   HomePod mini (AudioAccessory5,1)

@@ -1,0 +1,3 @@
+utc=2026-07-15T19:44:15Z
+label=09_cd_after_activity
+udid=<YOUR_UDID>

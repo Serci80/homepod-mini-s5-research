@@ -1,0 +1,21 @@
+Executable=/System/Library/Frameworks/NetworkExtension.framework/PlugIns/NEIKEv2Provider.appex/Contents/MacOS/NEIKEv2Provider
+Identifier=com.apple.NetworkExtension.IKEv2Provider
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=769 flags=0x0(none) hashes=13+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=0c38b92657eda24846d80d03b3afa733804da1f5
+CandidateCDHashFull sha256=0c38b92657eda24846d80d03b3afa733804da1f572f0090564a5a9def2bef67c
+Hash choices=sha256
+CMSDigest=0c38b92657eda24846d80d03b3afa733804da1f572f0090564a5a9def2bef67c
+CMSDigestType=2
+CDHash=0c38b92657eda24846d80d03b3afa733804da1f5
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:25:10 AM
+Info.plist entries=23
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=88

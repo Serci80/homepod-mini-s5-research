@@ -1,0 +1,21 @@
+Executable=/System/Library/Frameworks/OpenCL.framework/Versions/A/Libraries/libCLVMIGCPlugin.dylib
+Identifier=com.apple.libCLVMIGCPlugin
+Format=Mach-O thin (x86_64)
+CodeDirectory v=20400 size=723 flags=0x0(none) hashes=17+2 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=d17c14375c225142d57c71cdb64b6ba5f09c560a
+CandidateCDHashFull sha256=d17c14375c225142d57c71cdb64b6ba5f09c560a40f19bcce9b6d3e1a8407bc5
+Hash choices=sha256
+CMSDigest=d17c14375c225142d57c71cdb64b6ba5f09c560a40f19bcce9b6d3e1a8407bc5
+CMSDigestType=2
+CDHash=d17c14375c225142d57c71cdb64b6ba5f09c560a
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=19 Nov 2025 at 6:56:07 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=76

@@ -1,0 +1,5 @@
+LED_before=dry-run-mock
+airplay_sichtbar=unbekannt (dry-run)
+normal_reaktion=unbekannt (dry-run)
+extra=dry-run
+LED_after=dry-run-mock

@@ -1,0 +1,21 @@
+Executable=/System/Library/Frameworks/AppKit.framework/Versions/C/XPCServices/DefaultSyncService.xpc/Contents/MacOS/DefaultSyncService
+Identifier=com.apple.appkit.xpc.defaultSyncService
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=1056 flags=0x0(none) hashes=22+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=86895b45a583d57c15010801eb0bc1ee69e3076d
+CandidateCDHashFull sha256=86895b45a583d57c15010801eb0bc1ee69e3076d8f591ef386348b212052b4c7
+Hash choices=sha256
+CMSDigest=86895b45a583d57c15010801eb0bc1ee69e3076d8f591ef386348b212052b4c7
+CMSDigestType=2
+CDHash=86895b45a583d57c15010801eb0bc1ee69e3076d
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=18 Nov 2025 at 6:11:20 AM
+Info.plist entries=22
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=88

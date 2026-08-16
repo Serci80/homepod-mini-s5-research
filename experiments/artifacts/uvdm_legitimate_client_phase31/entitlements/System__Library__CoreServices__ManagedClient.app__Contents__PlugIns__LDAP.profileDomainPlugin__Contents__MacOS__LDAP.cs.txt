@@ -1,0 +1,21 @@
+Executable=/System/Library/CoreServices/ManagedClient.app/Contents/PlugIns/LDAP.profileDomainPlugin/Contents/MacOS/LDAP
+Identifier=com.apple.managedclient.profileplugin.LDAP
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=1091 flags=0x0(none) hashes=27+3 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=e3f7bf5d6c7a8641ce40dd024f42c071129e7bbe
+CandidateCDHashFull sha256=e3f7bf5d6c7a8641ce40dd024f42c071129e7bbefb3e0c2c3d414efcffce198d
+Hash choices=sha256
+CMSDigest=e3f7bf5d6c7a8641ce40dd024f42c071129e7bbefb3e0c2c3d414efcffce198d
+CMSDigestType=2
+CDHash=e3f7bf5d6c7a8641ce40dd024f42c071129e7bbe
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 7:53:28 AM
+Info.plist entries=21
+TeamIdentifier=not set
+Sealed Resources version=2 rules=3 files=0
+Internal requirements count=1 size=92

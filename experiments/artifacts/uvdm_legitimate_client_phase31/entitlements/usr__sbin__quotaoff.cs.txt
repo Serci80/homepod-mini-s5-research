@@ -1,0 +1,21 @@
+Executable=/usr/sbin/quotaoff
+Identifier=com.apple.quotaon
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=586 flags=0x0(none) hashes=13+2 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=3df305e65bc023280422ad8fb512a0547e82859c
+CandidateCDHashFull sha256=3df305e65bc023280422ad8fb512a0547e82859c20529d039e4afe072160abb7
+Hash choices=sha256
+CMSDigest=3df305e65bc023280422ad8fb512a0547e82859c20529d039e4afe072160abb7
+CMSDigestType=2
+CDHash=3df305e65bc023280422ad8fb512a0547e82859c
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:29:06 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=68

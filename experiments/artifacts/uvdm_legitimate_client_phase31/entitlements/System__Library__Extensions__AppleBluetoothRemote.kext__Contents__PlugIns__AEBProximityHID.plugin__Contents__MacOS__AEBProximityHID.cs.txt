@@ -1,0 +1,21 @@
+Executable=/System/Library/Extensions/AppleBluetoothRemote.kext/Contents/PlugIns/AEBProximityHID.plugin/Contents/MacOS/AEBProximityHID
+Identifier=com.apple.AEBProximityHID
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=722 flags=0x0(none) hashes=16+3 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=f61e47a69697a50a68929461a116f7aa18e2fb6d
+CandidateCDHashFull sha256=f61e47a69697a50a68929461a116f7aa18e2fb6d724764edb86b0842fb45bf89
+Hash choices=sha256
+CMSDigest=f61e47a69697a50a68929461a116f7aa18e2fb6d724764edb86b0842fb45bf89
+CMSDigestType=2
+CDHash=f61e47a69697a50a68929461a116f7aa18e2fb6d
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=21 Nov 2025 at 7:00:49 AM
+Info.plist entries=24
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=76

@@ -1,0 +1,6 @@
+OUT=/Users/<USER>/Desktop/HomePod_Recovery_Research/evidence/runs/20260718_154224_hunt_1227_exec
+UDID=<YOUR_UDID>
+OBSERVE_SEC=40
+POLL_MS=50
+LUNA=/Users/<USER>/Desktop/LunaPod_Export
+2026-07-18T13:42:24Z

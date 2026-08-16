@@ -1,0 +1,21 @@
+Executable=/System/Library/PrivateFrameworks/DiagnosticExtensions.framework/PlugIns/ToolKitDiagnosticExtension.appex/Contents/MacOS/ToolKitDiagnosticExtension
+Identifier=com.apple.DiagnosticExtensions.ToolKit.shortcuts
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=1257 flags=0x0(none) hashes=28+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=14358f8606708dc40c4389e5eb94fa4be640ee3a
+CandidateCDHashFull sha256=14358f8606708dc40c4389e5eb94fa4be640ee3a31c561e5635a3b281ae76a3b
+Hash choices=sha256
+CMSDigest=14358f8606708dc40c4389e5eb94fa4be640ee3a31c561e5635a3b281ae76a3b
+CMSDigestType=2
+CDHash=14358f8606708dc40c4389e5eb94fa4be640ee3a
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 9:01:56 AM
+Info.plist entries=20
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=96

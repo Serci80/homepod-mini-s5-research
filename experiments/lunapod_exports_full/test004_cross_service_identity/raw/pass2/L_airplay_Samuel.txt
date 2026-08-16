@@ -1,0 +1,5 @@
+Lookup Samuel._airplay._tcp.local.
+DATE: ---Sun 12 Jul 2026---
+16:34:33.993  ...STARTING...
+16:34:34.002  Samuel._airplay._tcp.local. can be reached at Samuel.local.:7000 (interface 11)
+ acl=0 btaddr=<MAC_REDACTED> deviceid=<MAC_REDACTED> fex=1d9/St5/Fzw4oY58 features=0x4A7FDFD5,0x3C177FDE flags=0x244 gid=<UUID_REDACTED> igl=1 gcgl=1 model=AppleTV14,1 protovers=1.1 pi=<UUID_REDACTED> psi=<UUID_REDACTED> pk=181004bb8506b555eeeadca13e97e2d53690a920928046e04e97628278c82557 srcvers=950.7.1 osvers=26.5 vv=1

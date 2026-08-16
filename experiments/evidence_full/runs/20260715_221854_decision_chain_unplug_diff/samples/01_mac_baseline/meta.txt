@@ -1,0 +1,3 @@
+utc=2026-07-15T20:18:54Z
+label=01_mac_baseline
+udid=<YOUR_UDID>

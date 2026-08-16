@@ -1,0 +1,9 @@
+6a11 %s::%s(0x%x@0x%x): AppleHPMInterface::execute4Cc(@0x%x) - 4cc = %s
+6a56 execute4Cc
+eeb4 %s::%s(0x%x@0x%x): AppleTCController::execute4Cc(@0x%x) - 4cc = %s
+12e12 aUFC
+12e17 sUFC
+12e1c mUFC
+12e21 pUFC
+12e26 AppleHPM::atomic4cc -- UBaS/SAlr/NSup detected
+12e56 AppleHPM::atomic4cc -- PD3 alert message WA error 0x%X

@@ -1,0 +1,6 @@
+MISSING /System/Library/PrivateFrameworks/RemoteServiceDiscovery.framework/Versions/A/RemoteServiceDiscovery
+MISSING /System/Library/PrivateFrameworks/RemoteXPC.framework/Versions/A/RemoteXPC
+EXISTS /System/Library/PrivateFrameworks/RemotePairingDevice.framework/Versions/A/RemotePairingDevice
+EXISTS /Library/Developer/PrivateFrameworks/CoreDevice.framework/Versions/A/CoreDevice
+EXISTS /usr/libexec/remoted
+EXISTS /usr/libexec/remotectl

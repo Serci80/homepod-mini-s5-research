@@ -1,0 +1,67 @@
+   • Loaded 593 symbols from cache file: artifacts/kernel_extract/com.apple.driver.AppleUVDMDriver.a2s
+
+IOPortTransportProtocolAppleUVDM::readAccess(unsigned char, unsigned char, unsigned char*, unsigned char, unsigned char*, unsigned short, unsigned char*):
+0xfffffe000a8527b8:  7f 23 03 d5   pacibsp
+0xfffffe000a8527bc:  fc 6f ba a9   stp	x28, x27, [sp, #-0x60]!
+0xfffffe000a8527c0:  fa 67 01 a9   stp	x26, x25, [sp, #0x10]
+0xfffffe000a8527c4:  f8 5f 02 a9   stp	x24, x23, [sp, #0x20]
+0xfffffe000a8527c8:  f6 57 03 a9   stp	x22, x21, [sp, #0x30]
+0xfffffe000a8527cc:  f4 4f 04 a9   stp	x20, x19, [sp, #0x40]
+0xfffffe000a8527d0:  fd 7b 05 a9   stp	fp, lr, [sp, #0x50]
+0xfffffe000a8527d4:  fd 43 01 91   add	fp, sp, #0x50
+0xfffffe000a8527d8:  f4 03 07 aa   mov	x20, x7
+0xfffffe000a8527dc:  f5 03 06 aa   mov	x21, x6
+0xfffffe000a8527e0:  f6 03 05 aa   mov	x22, x5
+0xfffffe000a8527e4:  f7 03 04 aa   mov	x23, x4
+0xfffffe000a8527e8:  f8 03 03 aa   mov	x24, x3
+0xfffffe000a8527ec:  f9 03 02 aa   mov	x25, x2
+0xfffffe000a8527f0:  fa 03 01 aa   mov	x26, x1
+0xfffffe000a8527f4:  f3 03 00 aa   mov	x19, x0
+0xfffffe000a8527f8:  fb 5a 80 52   mov	w27, #0x2d7
+0xfffffe000a8527fc:  1b 00 bc 72   movk	w27, #0xe000, lsl #0x10
+0xfffffe000a852800:  68 2b 00 11   add	w8, w27, #0xa
+0xfffffe000a852804:  9f 50 00 71   cmp	w4, #0x14
+0xfffffe000a852808:  1c 81 9f 1a   csel	w28, w8, wzr, hi
+0xfffffe000a85280c:  00 8c 40 f9   ldr	x0, [x0, #0x118]
+0xfffffe000a852810:  a0 24 a1 97   bl	IOEventSource::closeGate()
+0xfffffe000a852814:  68 46 44 39   ldrb	w8, [x19, #0x111]
+0xfffffe000a852818:  1f 01 00 72   tst	w8, #0x1
+0xfffffe000a85281c:  7b 13 9c 1a   csel	w27, w27, w28, ne
+0xfffffe000a852820:  bb 02 00 35   cbnz	w27, loc_fffffe000a852874 ; ⤵ 0x54
+0xfffffe000a852824:  60 82 40 f9   ldr	x0, [x19, #0x100]
+0xfffffe000a852828:  10 00 40 f9   ldr	x16, [x0]
+0xfffffe000a85282c:  f1 03 00 aa   mov	x17, x0
+0xfffffe000a852830:  31 b4 f9 f2   movk	x17, #0xcda1, lsl #0x30
+0xfffffe000a852834:  30 1a c1 da   autda	x16, x17
+0xfffffe000a852838:  11 28 80 d2   mov	x17, #0x140
+0xfffffe000a85283c:  10 02 11 8b   add	x16, x16, x17
+0xfffffe000a852840:  08 02 40 f9   ldr	x8, [x16]
+0xfffffe000a852844:  e9 03 10 aa   mov	x9, x16
+0xfffffe000a852848:  e1 03 1a aa   mov	x1, x26
+0xfffffe000a85284c:  e2 03 19 aa   mov	x2, x25
+0xfffffe000a852850:  e3 03 18 aa   mov	x3, x24
+0xfffffe000a852854:  e4 03 17 aa   mov	x4, x23
+0xfffffe000a852858:  e5 03 16 aa   mov	x5, x22
+0xfffffe000a85285c:  e6 03 15 aa   mov	x6, x21
+0xfffffe000a852860:  e7 03 14 aa   mov	x7, x20
+0xfffffe000a852864:  f1 03 09 aa   mov	x17, x9
+0xfffffe000a852868:  f1 f1 fb f2   movk	x17, #0xdf8f, lsl #0x30
+0xfffffe000a85286c:  11 09 3f d7   blraa	x8, x17
+0xfffffe000a852870:  fb 03 00 aa   mov	x27, x0
+0xfffffe000a852874:  ; loc_fffffe000a852874
+0xfffffe000a852874:  60 8e 40 f9   ldr	x0, [x19, #0x118]
+0xfffffe000a852878:  64 24 a1 97   bl	IOEventSource::openGate()
+0xfffffe000a85287c:  e0 03 1b aa   mov	x0, x27
+0xfffffe000a852880:  fd 7b 45 a9   ldp	fp, lr, [sp, #0x50]
+0xfffffe000a852884:  f4 4f 44 a9   ldp	x20, x19, [sp, #0x40]
+0xfffffe000a852888:  f6 57 43 a9   ldp	x22, x21, [sp, #0x30]
+0xfffffe000a85288c:  f8 5f 42 a9   ldp	x24, x23, [sp, #0x20]
+0xfffffe000a852890:  fa 67 41 a9   ldp	x26, x25, [sp, #0x10]
+0xfffffe000a852894:  fc 6f c6 a8   ldp	x28, x27, [sp], #0x60
+0xfffffe000a852898:  ff 0f 5f d6   retab
+
+IOPortTransportProtocolAppleUVDM::writeAccess(unsigned char, unsigned char, unsigned char*, unsigned char, unsigned short, unsigned char*):
+0xfffffe000a85289c:  7f 23 03 d5   pacibsp
+0xfffffe000a8528a0:  fa 67 bb a9   stp	x26, x25, [sp, #-0x50]!
+0xfffffe000a8528a4:  f8 5f 01 a9   stp	x24, x23, [sp, #0x10]
+

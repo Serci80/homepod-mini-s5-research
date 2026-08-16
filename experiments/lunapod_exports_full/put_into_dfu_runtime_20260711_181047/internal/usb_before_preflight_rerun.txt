@@ -1,0 +1,12 @@
+# USB snapshot before_preflight_rerun 2026-07-11T18:21:05Z
+awk: illegal primary in regular expression +-o HomePod@ at -o HomePod@
+ source line number 1
+ context is
+	/+-o >>>  HomePod@/ <<< 
+Bus 001 Device 001: ID 05ac:12b0  
+  idVendor           0x05ac 
+  idProduct          0x12b0 
+  iProduct                2 
+  (Bus Powered)
+Focus-RS   Focus-RS.coredevice.local   <UUID_REDACTED>   unavailable          iPhone 16 Pro (iPhone17,1)      
+HomePod    HomePod.coredevice.local    <UUID_REDACTED>   available (paired)   HomePod mini (AudioAccessory5,1)

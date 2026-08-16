@@ -1,0 +1,15 @@
+=== FourCC in KC (Ace host cmds) ===
+26511: %uGVDMs
+51791:%s::%s(0x%x@0x%x): AppleHPMInterfaceType1::setPowerStateHPM(@0x%x) - SSPS executed, status = 0x%x
+51880:%s::%s(0x%x@0x%x): AppleTCControllerType1::setPowerStateHPM(@0x%x) - SSPS executed, status = 0x%x
+52002:%s::%s(0x%x@0x%x): AppleTCController::setPowerStateHPM(@0x%x) - SSPS executed, status = 0x%x
+52003:%s::%s(0x%x@0x%x): AppleTCController::setPowerStateHPM(@0x%x) - SSPS transition to 0x%x skipped, waiting for USB
+52393:%s::%s(0x%x@0x%x): AppleHPMInterface::setPowerStateHPM(@0x%x) - SSPS executed, status = 0x%x
+52394:%s::%s(0x%x@0x%x): AppleHPMInterface::setPowerStateHPM(@0x%x) - SSPS transition to 0x%x skipped, waiting for USB
+52395:%s::%s(0x%x@0x%x): SSPS blocked due to forced usb device role and UFPf
+52576:aUFC
+52577:sUFC
+52578:mUFC
+52579:pUFC
+52865:%lldus AppleUSBCController<%p>::setSystemPowerState - error executing 'SSPS': 0x%X
+52866:AppleUSBCController<%p>::setSystemPowerState - error executing 'SSPS': 0x%X

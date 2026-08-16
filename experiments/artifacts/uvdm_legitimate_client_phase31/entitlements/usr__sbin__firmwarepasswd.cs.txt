@@ -1,0 +1,21 @@
+Executable=/usr/sbin/firmwarepasswd
+Identifier=com.apple.firmwarepasswd
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=881 flags=0x0(none) hashes=17+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=4c6b9d57e189dce44e0a87ca0dcb552bd6f5ca0a
+CandidateCDHashFull sha256=4c6b9d57e189dce44e0a87ca0dcb552bd6f5ca0aa50e11f981e1f9834f54f8ca
+Hash choices=sha256
+CMSDigest=4c6b9d57e189dce44e0a87ca0dcb552bd6f5ca0aa50e11f981e1f9834f54f8ca
+CMSDigestType=2
+CDHash=4c6b9d57e189dce44e0a87ca0dcb552bd6f5ca0a
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:15:17 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=72

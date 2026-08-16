@@ -1,0 +1,21 @@
+Executable=/usr/libexec/replayd
+Identifier=com.apple.replayd
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=11306 flags=0x0(none) hashes=343+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=2cd9555d3adaec321f82ee047f0c479e5730ee02
+CandidateCDHashFull sha256=2cd9555d3adaec321f82ee047f0c479e5730ee0262416ca8294676028fb7a83f
+Hash choices=sha256
+CMSDigest=2cd9555d3adaec321f82ee047f0c479e5730ee0262416ca8294676028fb7a83f
+CMSDigestType=2
+CDHash=2cd9555d3adaec321f82ee047f0c479e5730ee02
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=15 Nov 2025 at 3:54:21 AM
+Info.plist entries=17
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=68

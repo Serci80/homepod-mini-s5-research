@@ -1,0 +1,21 @@
+Executable=/System/Library/Frameworks/SceneKit.framework/PlugIns/SceneKitQLPreviewExtension.appex/Contents/MacOS/SceneKitQLPreviewExtension
+Identifier=com.apple.SceneKitQLPreviewExtension
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=765 flags=0x0(none) hashes=13+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=2f9d419ce22ada650691a9b0640f45533c21782f
+CandidateCDHashFull sha256=2f9d419ce22ada650691a9b0640f45533c21782f579ea37822f5db4b3d3a7e76
+Hash choices=sha256
+CMSDigest=2f9d419ce22ada650691a9b0640f45533c21782f579ea37822f5db4b3d3a7e76
+CMSDigestType=2
+CDHash=2f9d419ce22ada650691a9b0640f45533c21782f
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:22:28 AM
+Info.plist entries=22
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=84

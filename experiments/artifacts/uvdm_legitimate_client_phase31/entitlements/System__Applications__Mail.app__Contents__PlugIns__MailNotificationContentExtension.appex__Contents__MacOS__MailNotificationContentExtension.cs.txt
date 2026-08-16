@@ -1,0 +1,21 @@
+Executable=/System/Applications/Mail.app/Contents/PlugIns/MailNotificationContentExtension.appex/Contents/MacOS/MailNotificationContentExtension
+Identifier=com.apple.mail.MailNotificationContentExtension
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=1672 flags=0x0(none) hashes=41+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=777cba4f4e6fb1f9174704ad12904dc8a3145152
+CandidateCDHashFull sha256=777cba4f4e6fb1f9174704ad12904dc8a314515215113d5df9351479e8d4efa7
+Hash choices=sha256
+CMSDigest=777cba4f4e6fb1f9174704ad12904dc8a314515215113d5df9351479e8d4efa7
+CMSDigestType=2
+CDHash=777cba4f4e6fb1f9174704ad12904dc8a3145152
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=20 Nov 2025 at 6:56:08 AM
+Info.plist entries=22
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=96

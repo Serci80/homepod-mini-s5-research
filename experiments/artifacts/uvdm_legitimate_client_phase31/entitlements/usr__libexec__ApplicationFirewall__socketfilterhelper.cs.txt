@@ -1,0 +1,21 @@
+Executable=/usr/libexec/ApplicationFirewall/socketfilterhelper
+Identifier=com.apple.socketfilterhelper
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=629 flags=0x0(none) hashes=9+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=88a0768f6711635dbc270be25349d653a2616cc4
+CandidateCDHashFull sha256=88a0768f6711635dbc270be25349d653a2616cc41bab4f1d771c6f969044a4e7
+Hash choices=sha256
+CMSDigest=88a0768f6711635dbc270be25349d653a2616cc41bab4f1d771c6f969044a4e7
+CMSDigestType=2
+CDHash=88a0768f6711635dbc270be25349d653a2616cc4
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=19 Nov 2025 at 6:20:01 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=76

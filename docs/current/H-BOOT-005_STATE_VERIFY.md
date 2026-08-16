@@ -97,7 +97,7 @@ Artefakt: `irecovery_q.txt`
 HomePod   <UUID>   unavailable   HomePod mini
 ```
 
-Kein normales CoreDevice (kein Darwin-Tunnel). Stale Identity möglich (Name „HomePod“ statt früher „Wohnzimmer (2)“). **BELEGT** unavailable.
+Kein normales CoreDevice (kein Darwin-Tunnel). Stale Identity möglich (Name „HomePod“ statt früher „<DEVICE_NAME>“). **BELEGT** unavailable.
 
 ### 2.5 Finder — warum beide Texte?
 

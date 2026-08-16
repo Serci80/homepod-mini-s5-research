@@ -1,0 +1,21 @@
+Executable=/System/Applications/Books.app/Contents/PlugIns/BooksStorageExtension.appex/Contents/MacOS/BooksStorageExtension
+Identifier=com.apple.iBooksX.DiskSpaceEfficiency
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=926 flags=0x0(none) hashes=18+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=9cabe55ee217d7f0d565c57f04fe6162f774ae33
+CandidateCDHashFull sha256=9cabe55ee217d7f0d565c57f04fe6162f774ae33d37adf4d19548cba8bc6154e
+Hash choices=sha256
+CMSDigest=9cabe55ee217d7f0d565c57f04fe6162f774ae33d37adf4d19548cba8bc6154e
+CMSDigestType=2
+CDHash=9cabe55ee217d7f0d565c57f04fe6162f774ae33
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=11 Nov 2025 at 9:15:30 AM
+Info.plist entries=24
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=88

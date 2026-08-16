@@ -1,0 +1,35 @@
+=== processes ===
+_usbmuxd           141   1.4  0.0 435365840  12224   ??  Ss   11:22AM   0:01.22 /System/Library/PrivateFrameworks/MobileDevice.framework/Versions/A/Resources/usbmuxd -launchd
+<USER>              740   0.1  0.1 435362560  20080   ??  S    11:22AM   0:04.40 /Library/Apple/System/Library/PrivateFrameworks/RemotePairing.framework/Versions/A/XPCServices/remotepairingd.xpc/Contents/MacOS/remotepairingd
+<USER>             1114   0.0  0.0 435316784   4352   ??  Ss   12:00PM   0:00.02 /Library/Apple/System/Library/PrivateFrameworks/MobileDevice.framework/Versions/A/XPCServices/MDRemoteServiceSupport.xpc/Contents/MacOS/MDRemoteServiceSupport
+<USER>              982   0.0  0.0 435317248   4320   ??  Ss   11:23AM   0:00.03 /Library/Apple/System/Library/PrivateFrameworks/MobileDevice.framework/Versions/A/XPCServices/MDRemoteServiceSupport.xpc/Contents/MacOS/MDRemoteServiceSupport
+<USER>              981   0.0  0.0 435321200   5072   ??  Ss   11:23AM   0:00.36 /Library/Apple/System/Library/PrivateFrameworks/MobileDevice.framework/Versions/A/XPCServices/MDRemoteServiceSupport.xpc/Contents/MacOS/MDRemoteServiceSupport
+<USER>              980   0.0  0.2 435541888  50272   ??  S    11:23AM   0:00.30 /System/Library/PrivateFrameworks/MobileDevice.framework/Resources/MobileDeviceUpdater.app/Contents/MacOS/MobileDeviceUpdater
+<USER>              806   0.0  0.1 435367872  28288   ??  SN   11:22AM   0:01.65 /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/Metadata.framework/Versions/A/Support/mdbulkimport -s mdworker-bundle -c MDSImporterBundleFinder -m com.apple.metadata.mdbulkimport
+_usbmuxd           742   0.0  0.0 435308800   5584   ??  Ss   11:22AM   0:00.02 /Library/Apple/System/Library/PrivateFrameworks/RemotePairing.framework/Versions/A/Resources/bin/RemotePairingDataVaultHelper
+<USER>              737   0.0  0.1 435383376  31296   ??  S    11:22AM   0:04.96 /Library/Developer/PrivateFrameworks/CoreDevice.framework/Versions/A/XPCServices/CoreDeviceService.xpc/Contents/MacOS/CoreDeviceService
+<USER>              572   0.0  0.1 435356064  14000   ??  S    11:22AM   0:00.28 /System/Library/PrivateFrameworks/DeviceCheckInternal.framework/devicecheckd
+<USER>              543   0.0  0.2 439817552  57408   ??  S    11:22AM   0:01.55 /System/Library/PrivateFrameworks/AppleMediaServicesUI.framework/amsengagementd
+<USER>              540   0.0  0.1 435361344  24160   ??  S    11:22AM   0:00.31 /System/Library/PrivateFrameworks/AppleMediaServices.framework/Resources/amsaccountsd
+<USER>              487   0.0  0.1 435368016  12720   ??  S    11:22AM   0:00.18 /System/Library/PrivateFrameworks/AMPDevices.framework/Versions/A/Support/AMPDeviceDiscoveryAgent --launchd
+<USER>             1509   0.0  0.0 435299696   1136   ??  S    12:22PM   0:00.00 tee /Users/<USER>/Desktop/HomePod_Recovery_Research/evidence/runs/20260718_122231_finder_double_homepod/procs.txt
+<USER>             1387   0.0  0.2 435657536  52960   ??  Ss   12:19PM   0:00.32 /System/Library/PrivateFrameworks/AMPDevices.framework/Versions/A/XPCServices/com.apple.amp.devicesui.xpc/Contents/MacOS/com.apple.amp.devicesui
+<USER>             1381   0.0  0.5 435728864 133120   ??  S    12:18PM   0:01.64 /System/Library/CoreServices/Finder.app/Contents/MacOS/Finder
+<USER>             1338   0.0  0.0 435317008   4192   ??  Ss   12:12PM   0:00.03 /Library/Apple/System/Library/PrivateFrameworks/MobileDevice.framework/Versions/A/XPCServices/MDRemoteServiceSupport.xpc/Contents/MacOS/MDRemoteServiceSupport
+<USER>             1337   0.0  0.2 435441280  54976   ??  S    12:12PM   0:00.82 /System/Library/PrivateFrameworks/AMPDevices.framework/Versions/A/Support/AMPDevicesAgent --launchd
+=== launchctl AMP / CoreDevice ===
+-	0	com.apple.amp.mediasharingd
+572	0	com.apple.devicecheckd
+-	0	com.apple.appkit.xpc.ColorSampler
+740	0	com.apple.CoreDevice.remotepairingd
+1339	0	com.apple.AMPLibraryAgent
+996	0	com.apple.amsondevicestoraged
+-	0	com.apple.security.XPCTimeStampingService
+487	0	com.apple.AMPDeviceDiscoveryAgent
+1340	0	com.apple.AMPArtworkAgent
+759	0	com.apple.CoreSimulator.SimulatorTrampoline
+737	0	com.apple.CoreDevice.CoreDeviceService
+980	0	com.apple.mobiledeviceupdater
+-	0	com.apple.AMPSystemPlayerAgent
+-	0	com.apple.icloud.findmydeviced.findmydevice-user-agent
+1337	0	com.apple.AMPDevicesAgent

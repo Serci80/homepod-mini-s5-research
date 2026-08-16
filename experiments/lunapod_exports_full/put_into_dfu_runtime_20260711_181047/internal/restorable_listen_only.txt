@@ -1,0 +1,17 @@
+PROBE_START	restorable_listen_only
+MODE	listen_only
+TARGET_PRODUCT_TYPE	AudioAccessory5,1
+TARGET_ECID	<YOUR_ECID>
+PUT_INTO_DFU	no
+ENTER_RECOVERY	no
+ACTIVE_ACTION_GATE	explicit_user_approval_required_before_enter_recovery_or_putintodfu
+RESTORABLE_CALLBACK	#1	event=0(Discovered)	device=0x8354a8000	flags=0
+AMRestorableDeviceRegisterForNotifications	1
+WAIT_SEC	60
+VALIDATE	ok	product=AudioAccessory5,1	usb_pid=0x1281	state=2	ecid=<YOUR_ECID>	chip=0x8006	board=0x22
+RESTORABLE_EVENT	#1	Discovered	device=0x8354a8000	product=AudioAccessory5,1	state=2	ecid=<YOUR_ECID>
+RESTORABLE_RECOVERY_REF	0x8354a8000	retained=yes
+AMRestorableDeviceUnregisterForNotifications	0x00000001
+CALLBACKS_TOTAL	1
+RESTORABLE_RECOVERY_REF_FINAL	0x8354a8000
+PROBE_END	rc=0

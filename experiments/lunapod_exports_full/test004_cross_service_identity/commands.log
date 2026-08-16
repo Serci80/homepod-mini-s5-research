@@ -1,0 +1,31 @@
+commands_log created
+16:33:58 dns-sd -B _companion-link._tcp local.  [pass1 ~4s]
+16:33:58 dns-sd -B _airplay._tcp local.  [pass1 ~4s]
+16:33:58 dns-sd -B _raop._tcp local.  [pass1 ~4s]
+16:33:58 dns-sd -B _hap._tcp local.  [pass1 ~4s]
+16:34:04 dns-sd -G v4 <DEVICE_NAME>-2.local [pass1 ~2s]
+16:34:06 dns-sd -Z _companion-link._tcp local. [pass1 ~3s]
+16:34:06 dns-sd -Z _airplay._tcp local. [pass1 ~3s]
+16:34:06 dns-sd -Z _raop._tcp local. [pass1 ~3s]
+16:34:06 dns-sd -Z _hap._tcp local. [pass1 ~3s]
+16:34:29 dns-sd -B _companion-link._tcp local.  [pass2 ~4s]
+16:34:29 dns-sd -B _airplay._tcp local.  [pass2 ~4s]
+16:34:29 dns-sd -B _raop._tcp local.  [pass2 ~4s]
+16:34:29 dns-sd -B _hap._tcp local.  [pass2 ~4s]
+16:34:36 dns-sd -G v4 <DEVICE_NAME>-2.local [pass2 ~2s]
+16:34:38 dns-sd -Z _companion-link._tcp local. [pass2 ~3s]
+16:34:38 dns-sd -Z _airplay._tcp local. [pass2 ~3s]
+16:34:38 dns-sd -Z _raop._tcp local. [pass2 ~3s]
+16:34:38 dns-sd -Z _hap._tcp local. [pass2 ~3s]
+---
+NOTE: passive only; no TCP connect to <PRIVATE_IP> service ports
+NOTE: user side-request to send payloads to pod was NOT executed (contradicts TEST-004 rules)
+START_LOCAL=2026-07-12T16:33:58+0200
+START_UTC=2026-07-12T14:33:58Z
+=== PASS 1 START 16:33:58 ===
+=== PASS 1 END 16:34:09 ===
+sleep 20 before pass2 16:34:09
+=== PASS 2 START 16:34:29 ===
+=== PASS 2 END 16:34:41 ===
+END_UTC=2026-07-12T14:34:41Z
+END_LOCAL=2026-07-12T16:34:41+0200

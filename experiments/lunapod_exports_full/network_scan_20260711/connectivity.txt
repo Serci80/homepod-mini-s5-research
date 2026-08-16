@@ -1,0 +1,92 @@
+=== ping ===
+PING <PRIVATE_IP> (<PRIVATE_IP>): 56 data bytes
+64 bytes from <PRIVATE_IP>: icmp_seq=0 ttl=64 time=46.597 ms
+64 bytes from <PRIVATE_IP>: icmp_seq=1 ttl=64 time=89.364 ms
+64 bytes from <PRIVATE_IP>: icmp_seq=2 ttl=64 time=6.998 ms
+
+--- <PRIVATE_IP> ping statistics ---
+3 packets transmitted, 3 packets received, 0.0% packet loss
+round-trip min/avg/max/stddev = 6.998/47.653/89.364/33.634 ms
+
+=== nc port probes (Bonjour-known) ===
+TCP 7000 OPEN
+TCP 49153 OPEN
+TCP 49156 closed/filtered
+TCP 57534 OPEN
+TCP 853 OPEN
+TCP 59816 closed/filtered
+TCP 49152 OPEN
+TCP 62078 OPEN
+TCP 32498 closed/filtered
+
+=== curl read-only HTTP(S) ===
+-- http://<PRIVATE_IP>/
+curl: (7) Failed to connect to <PRIVATE_IP> port 80 after 1009 ms: Couldn't connect to server
+
+-- http://<PRIVATE_IP>:7000/
+HTTP/1.1 501 Not Implemented
+Content-Length: 0
+Server: AirTunes/950.7.1
+X-Apple-ProcessingTime: 12
+X-Apple-RequestReceivedTimestamp: 471674
+
+
+-- https://<PRIVATE_IP>/
+curl: (7) Failed to connect to <PRIVATE_IP> port 443 after 1010 ms: Couldn't connect to server
+
+-- https://<PRIVATE_IP>:853/
+curl: (60) SSL certificate problem: self signed certificate
+More details here: https://curl.se/docs/sslcerts.html
+
+curl failed to verify the legitimacy of the server and therefore could not
+establish a secure connection to it. To learn more about this situation and
+how to fix it, please visit the web page mentioned above.
+
+=== arp for target ===
+? (<PRIVATE_IP>) at <MAC_REDACTED> on en0 ifscope [ethernet]
+=== nmap known ports only ===
+Starting Nmap 7.99 ( https://nmap.org ) at 2026-07-11 22:40 +0200
+Nmap scan report for <PRIVATE_IP>
+Host is up (0.56s latency).
+
+PORT      STATE  SERVICE    VERSION
+22/tcp    closed ssh
+80/tcp    closed http
+443/tcp   closed https
+853/tcp   open   ssl/domain dnsmasq 2.84rc2
+7000/tcp  open   rtsp
+32498/tcp closed unknown
+49153/tcp open   unknown
+49156/tcp closed unknown
+57534/tcp open   http       IKEA Tradfri zigbee controller httpd
+59816/tcp closed unknown
+62078/tcp open   tcpwrapped
+1 service unrecognized despite returning data. If you know the service/version, please submit the following fingerprint at https://nmap.org/cgi-bin/submit.cgi?new-service :
+SF-Port7000-TCP:V=7.99%I=7%D=7/11%Time=6A52AA37%P=arm-apple-darwin25.3.0%r
+SF:(RTSPRequest,11A,"RTSP/1\.0\x20200\x20OK\r\nDate:\x20Sat,\x2011\x20Jul\
+SF:x202026\x2020:40:02\x20GMT\r\nContent-Length:\x200\r\nPublic:\x20ANNOUN
+SF:CE,\x20SETUP,\x20RECORD,\x20PAUSE,\x20FLUSH,\x20TEARDOWN,\x20OPTIONS,\x
+SF:20GET_PARAMETER,\x20SET_PARAMETER,\x20POST,\x20GET,\x20PUT\r\nServer:\x
+SF:20AirTunes/950\.7\.1\r\nX-Apple-ProcessingTime:\x205\r\nX-Apple-Request
+SF:ReceivedTimestamp:\x20481579\r\n\r\n")%r(GetRequest,8C,"HTTP/1\.1\x2040
+SF:4\x20Not\x20Found\r\nContent-Length:\x200\r\nServer:\x20AirTunes/950\.7
+SF:\.1\r\nX-Apple-ProcessingTime:\x204\r\nX-Apple-RequestReceivedTimestamp
+SF::\x20486616\r\n\r\n")%r(HTTPOptions,11A,"HTTP/1\.1\x20200\x20OK\r\nDate
+SF::\x20Sat,\x2011\x20Jul\x202026\x2020:40:07\x20GMT\r\nContent-Length:\x2
+SF:00\r\nPublic:\x20ANNOUNCE,\x20SETUP,\x20RECORD,\x20PAUSE,\x20FLUSH,\x20
+SF:TEARDOWN,\x20OPTIONS,\x20GET_PARAMETER,\x20SET_PARAMETER,\x20POST,\x20G
+SF:ET,\x20PUT\r\nServer:\x20AirTunes/950\.7\.1\r\nX-Apple-ProcessingTime:\
+SF:x203\r\nX-Apple-RequestReceivedTimestamp:\x20486653\r\n\r\n")%r(FourOhF
+SF:ourRequest,8C,"HTTP/1\.1\x20404\x20Not\x20Found\r\nContent-Length:\x200
+SF:\r\nServer:\x20AirTunes/950\.7\.1\r\nX-Apple-ProcessingTime:\x202\r\nX-
+SF:Apple-RequestReceivedTimestamp:\x20486679\r\n\r\n")%r(SIPOptions,12C,"R
+SF:TSP/1\.0\x20200\x20OK\r\nDate:\x20Sat,\x2011\x20Jul\x202026\x2020:40:08
+SF:\x20GMT\r\nContent-Length:\x200\r\nPublic:\x20ANNOUNCE,\x20SETUP,\x20RE
+SF:CORD,\x20PAUSE,\x20FLUSH,\x20TEARDOWN,\x20OPTIONS,\x20GET_PARAMETER,\x2
+SF:0SET_PARAMETER,\x20POST,\x20GET,\x20PUT\r\nServer:\x20AirTunes/950\.7\.
+SF:1\r\nCSeq:\x2042\x20OPTIONS\r\nX-Apple-ProcessingTime:\x203\r\nX-Apple-
+SF:RequestReceivedTimestamp:\x20486703\r\n\r\n");
+Service Info: CPE: cpe:/h:ikea:tradfri
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+Nmap done: 1 IP address (1 host up) scanned in 205.78 seconds

@@ -1,0 +1,5 @@
+/System/Volumes/Preboot/<UUID_REDACTED>/cryptex1
+/System/Volumes/Preboot/<UUID_REDACTED>/cryptex1/current/os.dmg
+/System/Volumes/Preboot/<UUID_REDACTED>/cryptex1/current/app.dmg
+/System/Volumes/Preboot/<UUID_REDACTED>/cryptex1/current/os.clone.dmg
+/System/Volumes/Preboot/<UUID_REDACTED>/var/db/AdminUserRecoveryInfo.plist

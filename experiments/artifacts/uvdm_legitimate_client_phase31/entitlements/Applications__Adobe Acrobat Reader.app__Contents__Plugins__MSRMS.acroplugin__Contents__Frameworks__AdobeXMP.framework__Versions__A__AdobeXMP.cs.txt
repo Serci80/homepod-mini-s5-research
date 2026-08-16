@@ -1,0 +1,21 @@
+Executable=/Applications/Adobe Acrobat Reader.app/Contents/Plugins/MSRMS.acroplugin/Contents/Frameworks/AdobeXMP.framework/Versions/A/AdobeXMP
+Identifier=com.adobe.AdobeXMPCore
+Format=bundle with Mach-O universal (x86_64 arm64)
+CodeDirectory v=20500 size=22050 flags=0x10000(runtime) hashes=682+3 location=embedded
+Hash type=sha256 size=32
+CandidateCDHash sha256=0ef81546d00a332eba879dbda0b8388796b165f4
+CandidateCDHashFull sha256=0ef81546d00a332eba879dbda0b8388796b165f480c7f16e4f05b896641af699
+Hash choices=sha256
+CMSDigest=0ef81546d00a332eba879dbda0b8388796b165f480c7f16e4f05b896641af699
+CMSDigestType=2
+CDHash=0ef81546d00a332eba879dbda0b8388796b165f4
+Signature size=8989
+Authority=Developer ID Application: Adobe Inc. (JQ525L2MZD)
+Authority=Developer ID Certification Authority
+Authority=Apple Root CA
+Timestamp=22 Jul 2026 at 1:23:28 AM
+Info.plist entries=26
+TeamIdentifier=JQ525L2MZD
+Runtime Version=12.3.0
+Sealed Resources version=2 rules=13 files=1
+Internal requirements count=1 size=180

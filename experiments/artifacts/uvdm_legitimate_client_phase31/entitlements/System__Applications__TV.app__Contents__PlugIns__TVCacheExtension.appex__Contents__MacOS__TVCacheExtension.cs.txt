@@ -1,0 +1,21 @@
+Executable=/System/Applications/TV.app/Contents/PlugIns/TVCacheExtension.appex/Contents/MacOS/TVCacheExtension
+Identifier=com.apple.TV.TVCacheExtension
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=2582 flags=0x0(none) hashes=70+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=0320765088c858221498eb412c1a142697cb4653
+CandidateCDHashFull sha256=0320765088c858221498eb412c1a142697cb46530e116f375e3f8a14ad10748b
+Hash choices=sha256
+CMSDigest=0320765088c858221498eb412c1a142697cb46530e116f375e3f8a14ad10748b
+CMSDigestType=2
+CDHash=0320765088c858221498eb412c1a142697cb4653
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=10 Nov 2025 at 5:39:37 AM
+Info.plist entries=22
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=80

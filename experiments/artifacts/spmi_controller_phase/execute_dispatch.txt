@@ -1,0 +1,86 @@
+   • Loaded 359 symbols from cache file: /Users/<USER>/Desktop/HomePod_Recovery_Research/artifacts/bus_provider_phase/kexts/com.apple.driver.AppleSPMI.a2s
+0xfffffe000a3b38dc:  9f 2e 00 71   cmp	w20, #0xb
+0xfffffe000a3b38e0:  28 1b 00 54   b.hi	loc_fffffe000a3b3c44 ; ⤵ 0x364
+0xfffffe000a3b38e4:  28 00 80 52   mov	w8, #0x1
+0xfffffe000a3b38e8:  08 21 d4 1a   lsl	w8, w8, w20
+0xfffffe000a3b38ec:  1f 11 19 72   tst	w8, #0xf80
+0xfffffe000a3b38f0:  c0 00 00 54   b.eq	loc_fffffe000a3b3908 ; ⤵ 0x18
+0xfffffe000a3b38f4:  e0 03 13 aa   mov	x0, x19
+0xfffffe000a3b38f8:  e1 03 16 aa   mov	x1, x22
+0xfffffe000a3b38fc:  e2 03 17 aa   mov	x2, x23
+0xfffffe000a3b3900:  99 fd ff 97   bl	AppleSPMIController::performPayloadlessTransaction(AppleARMSPMICommand*, bool)
+0xfffffe000a3b3904:  07 00 00 14   b	loc_fffffe000a3b3920 ; ⤵ 0x1c
+0xfffffe000a3b3908:  ; loc_fffffe000a3b3908
+0xfffffe000a3b3908:  1f 05 1b 72   tst	w8, #0x60
+0xfffffe000a3b390c:  40 19 00 54   b.eq	loc_fffffe000a3b3c34 ; ⤵ 0x328
+0xfffffe000a3b3910:  e0 03 13 aa   mov	x0, x19
+0xfffffe000a3b3914:  e1 03 16 aa   mov	x1, x22
+0xfffffe000a3b3918:  e2 03 17 aa   mov	x2, x23
+0xfffffe000a3b391c:  b3 fb ff 97   bl	AppleSPMIController::registerReadWriteCommand(AppleARMSPMICommand*, bool)
+0xfffffe000a3b3920:  ; loc_fffffe000a3b3920
+0xfffffe000a3b3920:  f5 03 00 aa   mov	x21, x0
+0xfffffe000a3b3924:  08 53 00 11   add	w8, w24, #0x14
+0xfffffe000a3b3928:  1f 00 08 6b   cmp	w0, w8
+0xfffffe000a3b392c:  a1 07 00 54   b.ne	loc_fffffe000a3b3a20 ; ⤵ 0xf4
+0xfffffe000a3b3930:  60 6a 40 f9   ldr	x0, [x19, #0xd0]
+0xfffffe000a3b3934:  10 00 40 f9   ldr	x16, [x0]
+0xfffffe000a3b3938:  f1 03 00 aa   mov	x17, x0
+0xfffffe000a3b393c:  31 b4 f9 f2   movk	x17, #0xcda1, lsl #0x30
+0xfffffe000a3b3940:  30 1a c1 da   autda	x16, x17
+0xfffffe000a3b3944:  11 2d 80 d2   mov	x17, #0x168
+0xfffffe000a3b3948:  10 02 11 8b   add	x16, x16, x17
+0xfffffe000a3b394c:  08 02 40 f9   ldr	x8, [x16]
+0xfffffe000a3b3950:  e9 03 10 aa   mov	x9, x16
+0xfffffe000a3b3954:  f1 03 09 aa   mov	x17, x9
+0xfffffe000a3b3958:  f1 30 e5 f2   movk	x17, #0x2987, lsl #0x30
+0xfffffe000a3b395c:  11 09 3f d7   blraa	x8, x17
+0xfffffe000a3b3960:  77 83 80 52   mov	w23, #0x41b
+0xfffffe000a3b3964:  78 94 fe f0   adrp	x24, 0xfffffe0007642000
+0xfffffe000a3b3968:  18 7b 34 91   add	x24, x24, #0xd1e ; "executeSPMICommand"
+0xfffffe000a3b396c:  f8 df 00 a9   stp	x24, x23, [sp, #0x8]
+0xfffffe000a3b3970:  e0 03 00 f9   str	x0, [sp]
+0xfffffe000a3b3974:  60 94 fe f0   adrp	x0, 0xfffffe0007642000
+0xfffffe000a3b3978:  00 c4 34 91   add	x0, x0, #0xd31 ; "[%s]:%s:%d:[error] SPMI command timed out.\n"
+0xfffffe000a3b397c:  ef f9 b1 97   bl	0xfffffe0009032138
+0xfffffe000a3b3980:  76 82 40 f9   ldr	x22, [x19, #0x100]
+0xfffffe000a3b3984:  60 6a 40 f9   ldr	x0, [x19, #0xd0]
+0xfffffe000a3b3988:  10 00 40 f9   ldr	x16, [x0]
+0xfffffe000a3b398c:  f1 03 00 aa   mov	x17, x0
+0xfffffe000a3b3990:  31 b4 f9 f2   movk	x17, #0xcda1, lsl #0x30
+0xfffffe000a3b3994:  30 1a c1 da   autda	x16, x17
+0xfffffe000a3b3998:  f1 03 10 aa   mov	x17, x16
+0xfffffe000a3b399c:  f1 47 c1 da   xpacd	x17
+0xfffffe000a3b39a0:  1f 02 11 eb   cmp	x16, x17
+0xfffffe000a3b39a4:  40 00 00 54   b.eq	loc_fffffe000a3b39ac ; ⤵ 0x8
+0xfffffe000a3b39a8:  40 8e 38 d4   brk	#0xc472
+0xfffffe000a3b39ac:  ; loc_fffffe000a3b39ac
+0xfffffe000a3b39ac:  08 a2 05 91   add	x8, x16, #0x168
+0xfffffe000a3b39b0:  09 b6 40 f9   ldr	x9, [x16, #0x168]
+0xfffffe000a3b39b4:  f1 03 08 aa   mov	x17, x8
+0xfffffe000a3b39b8:  f1 30 e5 f2   movk	x17, #0x2987, lsl #0x30
+0xfffffe000a3b39bc:  31 09 3f d7   blraa	x9, x17
+0xfffffe000a3b39c0:  f8 df 00 a9   stp	x24, x23, [sp, #0x8]
+0xfffffe000a3b39c4:  e0 03 00 f9   str	x0, [sp]
+0xfffffe000a3b39c8:  60 94 fe d0   adrp	x0, 0xfffffe0007641000
+0xfffffe000a3b39cc:  00 80 23 91   add	x0, x0, #0x8e0 ; "\xcf\xfa\xed\xfe\f"
+0xfffffe000a3b39d0:  83 94 fe b0   adrp	x3, 0xfffffe0007644000
+0xfffffe000a3b39d4:  63 3c 19 91   add	x3, x3, #0x64f ; AppleSPMIController::executeSPMICommand(AppleARMSPMICommand*)::_os_log_fmt
+0xfffffe000a3b39d8:  e1 03 16 aa   mov	x1, x22
+0xfffffe000a3b39dc:  02 00 80 52   mov	w2, #0
+0xfffffe000a3b39e0:  b6 4d b1 97   bl	0xfffffe00090070b8
+0xfffffe000a3b39e4:  f1 03 13 aa   mov	x17, x19
+0xfffffe000a3b39e8:  70 02 40 f9   ldr	x16, [x19]
+0xfffffe000a3b39ec:  31 b4 f9 f2   movk	x17, #0xcda1, lsl #0x30
+0xfffffe000a3b39f0:  30 1a c1 da   autda	x16, x17
+0xfffffe000a3b39f4:  f1 03 10 aa   mov	x17, x16
+0xfffffe000a3b39f8:  f1 47 c1 da   xpacd	x17
+0xfffffe000a3b39fc:  1f 02 11 eb   cmp	x16, x17
+0xfffffe000a3b3a00:  40 00 00 54   b.eq	loc_fffffe000a3b3a08 ; ⤵ 0x8
+0xfffffe000a3b3a04:  40 8e 38 d4   brk	#0xc472
+0xfffffe000a3b3a08:  ; loc_fffffe000a3b3a08
+0xfffffe000a3b3a08:  08 42 28 91   add	x8, x16, #0xa10
+0xfffffe000a3b3a0c:  09 0a 45 f9   ldr	x9, [x16, #0xa10]
+0xfffffe000a3b3a10:  e0 03 13 aa   mov	x0, x19
+0xfffffe000a3b3a14:  f1 03 08 aa   mov	x17, x8
+0xfffffe000a3b3a18:  51 30 e4 f2   movk	x17, #0x2182, lsl #0x30
+

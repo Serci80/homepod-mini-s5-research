@@ -1,0 +1,21 @@
+Executable=/System/Library/PrivateFrameworks/MFAAuthentication.framework/Versions/A/XPCServices/MFAANetwork.xpc/Contents/MacOS/MFAANetwork
+Identifier=com.apple.MFAAuthentication.MFAANetwork
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=14528 flags=0x0(none) hashes=443+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=8795f39301db40aa1b453207bcbedb873df6d890
+CandidateCDHashFull sha256=8795f39301db40aa1b453207bcbedb873df6d890c9e7e2146e73661c2b97319e
+Hash choices=sha256
+CMSDigest=8795f39301db40aa1b453207bcbedb873df6d890c9e7e2146e73661c2b97319e
+CMSDigestType=2
+CDHash=8795f39301db40aa1b453207bcbedb873df6d890
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=19 Nov 2025 at 6:09:46 AM
+Info.plist entries=21
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=88

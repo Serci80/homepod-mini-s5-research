@@ -1,0 +1,21 @@
+Executable=/System/Library/PrivateFrameworks/AssetCacheServicesExtensions.framework/Versions/A/XPCServices/AssetCacheManagerService.xpc/Contents/MacOS/AssetCacheManagerService
+Identifier=com.apple.AssetCacheManagerService
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=1339 flags=0x0(none) hashes=31+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=d7319006328c8079e440bc3ee48800db50890dd1
+CandidateCDHashFull sha256=d7319006328c8079e440bc3ee48800db50890dd19574febea068ac31bc5bc0b9
+Hash choices=sha256
+CMSDigest=d7319006328c8079e440bc3ee48800db50890dd19574febea068ac31bc5bc0b9
+CMSDigestType=2
+CDHash=d7319006328c8079e440bc3ee48800db50890dd1
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 7:59:28 AM
+Info.plist entries=23
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=84

@@ -1,0 +1,50 @@
++-o nub-spmi-a0@88908000  <class AppleARMIODevice, id 0x100000332, registered, matched, active, busy 0 (568 ms), retain 11>
+  |   "#address-cells" = <00000000>
+  |   "IODeviceMemory" = (({"address"=15176073216,"length"=16384}),({"address"=15176056832,"length"=16384}),({"address"=15176040448,"length"=16384}))
+  |   "InterruptControllerName" = "IOInterruptController00000105"
+  |   "name" = <"nub-spmi-a0">
+  |   "compatible" = <"aapl,spmi">
+  |   "IOReportLegend" = ({"IOReportGroupName"="Interrupt Statistics (by index)","IOReportChannels"=((5291294645182005248,4295098369,"               First Level Interrupt Handler Count"),(5291294645182005249,4295098369,"              Second Level Interrupt Handler Count"),(5291294645182005250,4295098369,"        First Level Interrupt Handler Time (MATUs)"),(5291294645182005251,4295098369,"   Second Level Interrupt Handler CPU Time (MATUs)"),(5291294645182005252,4295098369,"Second Level Interrupt Handler System Time (MATUs)")),"IOReportChannelInfo"={"IOReportChannelUnit"=0},"IOReportSubGroupName"="nub-spmi-a0 0"})
+  +-o AppleSPMIController  <class AppleSPMIController, id 0x100000334, registered, matched, active, busy 0 (471 ms), retain 9>
+    |   "IOClass" = "AppleSPMIController"
+    |   "CFBundleIdentifier" = "com.apple.driver.AppleSPMI"
+    |   "IOUserClientClass" = "AppleARMSPMIControllerUserClient"
+    |   "IONameMatch" = "aapl,spmi"
+    |   "IOReportLegend" = ({"IOReportGroupName"="nub-spmi-a0","IOReportChannels"=((5071463764062122034,6442450945,"SOC-TxFltr Count"),(5071463764062122035,6442450945,"ExtOp-WR Count"),(5071463764062122036,6442450945,"ExtOp-RD Count"),(5071463764062122037,6442450945,"BusPr-CmdPrty-BOM Count"),(5071463764062122038,6442450945,"BusPr-CmdPrty-NoBOM Count"),(5071463764062122039,6442450945,"BusPr-AdrPrty Count"),(5071463764062122040,6442450945,"BusPr-CmdUnrecog Count"),(5071463764062122041,6442450945,"BusPr-ExtColl Count"),(5071463764062122288,6442450945,"SOC-WrDis-Fltr Count"),(5071463764062122289,6442450945,"SOC-WrDis-Rset Count"),(5071463764062122290,6442450945,"SOC-HWQ-OvfUnf Count"),(5071463764062122291,6442450945,"SOC-SWQ-OvfUnf Count"),(5071463764062122292,6442450945,"SOC-BLQ-ReqOvf Count"),(5071463764062122293,6442450945,"SOC-BLQ-RspUnf Count"),(5071463764062122294,6442450945,"BusPr-Contention Count"),(5071463764062122295,6442450945,"BusPr-Disconnect Count"),(5071463764062122296,6442450945,"ExtOp-NoRSP Count"),(5071463764062122297,6442450945,"ExtOp-NoACK Count"),(5071463764062122544,6442450945,"BusPr-DatPrty Count")),"IOReportChannelInfo"={"IOReportChannelUnit"=0},"IOReportSubGroupName"="SPMI Fault Interrupts"})
+    |   "IONameMatched" = "aapl,spmi"
+    |   "IOPersonalityPublisher" = "com.apple.driver.AppleSPMI"
+    |   "InterruptControllerName" = "IOInterruptController00000105"
+    |   "CFBundleIdentifierKernel" = "com.apple.driver.AppleSPMI"
+    +-o hpm0@C  <class AppleARMSPMIDevice, id 0x100000498, registered, matched, active, busy 0 (276 ms), retain 9>
+    | |   "uart-hpm-rids" = <01000000>
+    | |   "IOUserClientClass" = "AppleARMSPMIDeviceUserClient"
+    | |   "name" = <"hpm0">
+    | |   "compatible" = <"usbc,sn201202x,spmi">
+    | |   "hpm-class-type" = <0a000000>
+    | |   "IOReportLegend" = ({"IOReportGroupName"="Interrupt Statistics (by index)","IOReportChannels"=((5291294645182070784,4295098369,"               First Level Interrupt Handler Count"),(5291294645182070785,4295098369,"              Second Level Interrupt Handler Count"),(5291294645182070786,4295098369,"        First Level Interrupt Handler Time (MATUs)"),(5291294645182070787,4295098369,"   Second Level Interrupt Handler CPU Time (MATUs)"),(5291294645182070788,4295098369,"Second Level Interrupt Handler System Time (MATUs)")),"IOReportChannelInfo"={"IOReportChannelUnit"=0},"IOReportSubGroupName"="hpm0 1"},{"IOReportGroupName"="Interrupt Statistics (by index)","IOReportChannels"=((5291294645182136320,4295098369,"               First Level Interrupt Handler Count"),(5291294645182136321,4295098369,"              Second Level Interrupt Handler Count"),(5291294645182136322,4295098369,"        First Level Interrupt Handler Time (MATUs)"),(5291294645182136323,4295098369,"   Second Level Interrupt Handler CPU Time (MATUs)"),(5291294645182136324,4295098369,"Second Level Interrupt Handler System Time (MATUs)")),"IOReportChannelInfo"={"IOReportChannelUnit"=0},"IOReportSubGroupName"="hpm0 2"},{"IOReportGroupName"="Interrupt Statistics (by index)","IOReportChannels"=((5291294645182005248,4295098369,"               First Level Interrupt Handler Count"),(5291294645182005249,4295098369,"              Second Level Interrupt Handler Count"),(5291294645182005250,4295098369,"        First Level Interrupt Handler Time (MATUs)"),(5291294645182005251,4295098369,"   Second Level Interrupt Handler CPU Time (MATUs)"),(5291294645182005252,4295098369,"Second Level Interrupt Handler System Time (MATUs)")),"IOReportChannelInfo"={"IOReportChannelUnit"=0},"IOReportSubGroupName"="hpm0 0"})
+    | +-o AppleHPMARMSPMI  <class AppleHPMARMSPMI, id 0x10000053c, registered, matched, active, busy 0 (257 ms), retain 12>
+    |   |   "IOClass" = "AppleHPMARMSPMI"
+    |   |   "CFBundleIdentifier" = "com.apple.driver.AppleHPM"
+    |   |   "IOProviderClass" = "AppleARMSPMIDevice"
+    |   |   "IOCFPlugInTypes" = {"<UUID_REDACTED>"="AppleHPM.kext/Contents/PlugIns/AppleHPMLib.plugin"}
+    |   |   "IOUserClientClass" = "AppleHPMUserClient"
+    |   |   "IONameMatch" = "usbc,sn201202x,spmi"
+    |   |   "HPM RTPC Enabled" = Yes
+    |   |   "HPM In RTPC" = Yes
+    |   |   "IONameMatched" = "usbc,sn201202x,spmi"
+    |   |   "IOPersonalityPublisher" = "com.apple.driver.AppleHPM"
+    |   |   "CFBundleIdentifierKernel" = "com.apple.driver.AppleHPM"
+    |   +-o AppleHPMDeviceHALType3@C  <class AppleHPMDeviceHALType3, id 0x100000540, registered, matched, active, busy 0 (257 ms), retain 9>
+    |   | |   "HPM Mode Register on Boot" = <"APP ">
+    |   | |   "Address" = 12
+    |   | +-o Port-USB-C@1  <class AppleHPMInterfaceType10, id 0x100000867, registered, matched, active, busy 0 (195 ms), retain 41>
+    |   |   |   "IOPersonalityPublisher" = "com.apple.driver.AppleHPM"
+    |   |   |   "IOClass" = "AppleHPMInterfaceType10"
+    |   |   |   "HPM Mode Block Active" = No
+    |   |   |   "CFBundleIdentifier" = "com.apple.driver.AppleHPM"
+    |   |   |   "CFBundleIdentifierKernel" = "com.apple.driver.AppleHPM"
+    |   |   |   "IOProviderClass" = "AppleHPMDeviceHAL"
+    |   |   |   |   "AddressDescription" = "SOP"
+    |   |   |   |   "Address Description" = "SOP"
+    |   |   |   |   "ComponentName" = "SOP"
+    |   |   |   |   "Address" = 1

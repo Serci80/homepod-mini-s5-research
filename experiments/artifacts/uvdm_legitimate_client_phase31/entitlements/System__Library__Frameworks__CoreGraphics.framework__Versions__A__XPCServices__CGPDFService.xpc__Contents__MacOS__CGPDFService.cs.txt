@@ -1,0 +1,21 @@
+Executable=/System/Library/Frameworks/CoreGraphics.framework/Versions/A/XPCServices/CGPDFService.xpc/Contents/MacOS/CGPDFService
+Identifier=com.apple.CoreGraphics.CGPDFService
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=1020 flags=0x0(none) hashes=21+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=f301011fb408bf9f9814afb6a5a8f4507653dcd5
+CandidateCDHashFull sha256=f301011fb408bf9f9814afb6a5a8f4507653dcd500690960343c02771cc60759
+Hash choices=sha256
+CMSDigest=f301011fb408bf9f9814afb6a5a8f4507653dcd500690960343c02771cc60759
+CMSDigestType=2
+CDHash=f301011fb408bf9f9814afb6a5a8f4507653dcd5
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=14 Nov 2025 at 7:14:29 AM
+Info.plist entries=23
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=84

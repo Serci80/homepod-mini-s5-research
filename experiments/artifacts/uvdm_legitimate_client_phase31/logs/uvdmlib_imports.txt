@@ -1,0 +1,6 @@
+_CFPlugInAddInstanceForFactory
+_CFPlugInRemoveInstanceForFactory
+_IOConnectCallScalarMethod
+_IOConnectCallStructMethod
+_IOServiceClose
+_IOServiceOpen

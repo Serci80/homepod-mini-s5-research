@@ -1,0 +1,21 @@
+Executable=/usr/libexec/textcomposerd
+Identifier=com.apple.textcomposerd
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=752 flags=0x0(none) hashes=13+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=5afd5efca0fdbd474140d82dbc45b9f6fc43e4e3
+CandidateCDHashFull sha256=5afd5efca0fdbd474140d82dbc45b9f6fc43e4e397cd23d66c8c93c9ad87e625
+Hash choices=sha256
+CMSDigest=5afd5efca0fdbd474140d82dbc45b9f6fc43e4e397cd23d66c8c93c9ad87e625
+CMSDigestType=2
+CDHash=5afd5efca0fdbd474140d82dbc45b9f6fc43e4e3
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 7:19:23 AM
+Info.plist entries=19
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=72

@@ -1,0 +1,2 @@
+=== irecovery getenv (selected) ===
+build-version=build-style=product-type=model=radio-error=auto-boot=boot-args=debug-uarts=recovery-reason=display-text=

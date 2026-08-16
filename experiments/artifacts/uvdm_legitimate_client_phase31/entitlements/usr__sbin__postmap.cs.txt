@@ -1,0 +1,21 @@
+Executable=/usr/sbin/postmap
+Identifier=com.apple.postmap
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=2282 flags=0x0(none) hashes=66+2 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=db6ae0fc6ef850cb6a43f12b059a77a71df7064f
+CandidateCDHashFull sha256=db6ae0fc6ef850cb6a43f12b059a77a71df7064f993351959c6046a3f8621599
+Hash choices=sha256
+CMSDigest=db6ae0fc6ef850cb6a43f12b059a77a71df7064f993351959c6046a3f8621599
+CMSDigestType=2
+CDHash=db6ae0fc6ef850cb6a43f12b059a77a71df7064f
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:10:34 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=68

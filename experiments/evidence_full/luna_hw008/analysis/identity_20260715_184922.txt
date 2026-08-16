@@ -1,0 +1,15 @@
+  "BoardId" => 34
+  "BuildVersion" => "23L471"
+  "ChipID" => 32774
+  "DeviceName" => "<DEVICE_NAME>"
+  "FirmwareVersion" => "iBoot-13822.120.5"
+  "HardwareModel" => "B520AP"
+  "HardwarePlatform" => "t8006"
+  "HumanReadableProductVersionString" => "26.5"
+  "ProductionSOC" => true
+  "ProductName" => "Apple TVOS"
+  "ProductType" => "AudioAccessory5,1"
+  "ProductVersion" => "26.5"
+  "ProtocolVersion" => "2"
+  "SoftwareBundleVersion" => ""
+  "UniqueChipID" => 6969976034639918

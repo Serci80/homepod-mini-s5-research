@@ -1,0 +1,3 @@
+utc=2026-07-15T19:52:02Z
+label=B_cd_watch_mid
+udid=<YOUR_UDID>

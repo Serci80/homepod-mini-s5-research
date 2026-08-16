@@ -1,0 +1,21 @@
+Executable=/usr/sbin/softwareupdate
+Identifier=com.apple.softwareupdate
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=1489 flags=0x0(none) hashes=36+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=77a9922d2e45316b57902cb1ed3bd2fd8deba3fc
+CandidateCDHashFull sha256=77a9922d2e45316b57902cb1ed3bd2fd8deba3fc6d2ab8fd921ab5b516c387be
+Hash choices=sha256
+CMSDigest=77a9922d2e45316b57902cb1ed3bd2fd8deba3fc6d2ab8fd921ab5b516c387be
+CMSDigestType=2
+CDHash=77a9922d2e45316b57902cb1ed3bd2fd8deba3fc
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=13 Nov 2025 at 6:57:55 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=72

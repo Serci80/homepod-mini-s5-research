@@ -1,0 +1,21 @@
+Executable=/System/Library/Frameworks/ImageIO.framework/Versions/A/XPCServices/ImageIOXPCService.xpc/Contents/MacOS/ImageIOXPCService
+Identifier=com.apple.ImageIOXPCService
+Format=bundle with Mach-O universal (x86_64 x86_64h arm64e)
+CodeDirectory v=20400 size=628 flags=0x0(none) hashes=9+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=c0ac68138e96c9368cba9b650ba2665dc267e103
+CandidateCDHashFull sha256=c0ac68138e96c9368cba9b650ba2665dc267e1033deceef5ea5d97bebc55874f
+Hash choices=sha256
+CMSDigest=c0ac68138e96c9368cba9b650ba2665dc267e1033deceef5ea5d97bebc55874f
+CMSDigestType=2
+CDHash=c0ac68138e96c9368cba9b650ba2665dc267e103
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=14 Nov 2025 at 7:24:25 AM
+Info.plist entries=22
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=76

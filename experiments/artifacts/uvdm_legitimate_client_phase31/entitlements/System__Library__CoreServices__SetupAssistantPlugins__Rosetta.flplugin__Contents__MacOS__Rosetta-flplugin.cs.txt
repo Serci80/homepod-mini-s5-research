@@ -1,0 +1,22 @@
+Executable=/System/Library/CoreServices/SetupAssistantPlugins/Rosetta.flplugin/Contents/MacOS/Rosetta-flplugin
+Identifier=com.apple.flplugin.Rosetta
+Format=bundle with Mach-O thin (arm64e)
+CodeDirectory v=20500 size=667 flags=0x13300(hard,kill,enforcement,library-validation,runtime) hashes=14+3 location=embedded
+Platform identifier=13
+Hash type=sha256 size=32
+CandidateCDHash sha256=a36426ec43580a7acef8b28e25b0ccbd65af7d6b
+CandidateCDHashFull sha256=a36426ec43580a7acef8b28e25b0ccbd65af7d6b95749cd598731a272950d6b2
+Hash choices=sha256
+CMSDigest=a36426ec43580a7acef8b28e25b0ccbd65af7d6b95749cd598731a272950d6b2
+CMSDigestType=2
+CDHash=a36426ec43580a7acef8b28e25b0ccbd65af7d6b
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:33:17 AM
+Info.plist entries=12
+TeamIdentifier=not set
+Runtime Version=26.2.0
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=76

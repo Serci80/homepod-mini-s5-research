@@ -1,0 +1,21 @@
+Executable=/usr/libexec/ucupdate
+Identifier=com.apple.ucupdate
+Format=Mach-O thin (x86_64)
+CodeDirectory v=20400 size=363 flags=0x0(none) hashes=6+2 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=fdf1cf03ab9d6cf7fab12ebc2bd4949b869b7a44
+CandidateCDHashFull sha256=fdf1cf03ab9d6cf7fab12ebc2bd4949b869b7a44c15138b8c57c0810c5f0fccf
+Hash choices=sha256
+CMSDigest=fdf1cf03ab9d6cf7fab12ebc2bd4949b869b7a44c15138b8c57c0810c5f0fccf
+CMSDigestType=2
+CDHash=fdf1cf03ab9d6cf7fab12ebc2bd4949b869b7a44
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 2:39:52 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=68

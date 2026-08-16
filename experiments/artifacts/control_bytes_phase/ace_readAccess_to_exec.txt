@@ -1,0 +1,111 @@
+   • Loaded 593 symbols from cache file: artifacts/kernel_extract/com.apple.driver.AppleUVDMDriver.a2s
+0xfffffe000a84e5b0:  ff 4b 00 b9   str	wzr, [sp, #0x48]
+0xfffffe000a84e5b4:  f8 23 01 39   strb	w24, [sp, #0x48]
+0xfffffe000a84e5b8:  08 7f 08 53   lsr	w8, w24, #0x8
+0xfffffe000a84e5bc:  e8 27 01 39   strb	w8, [sp, #0x49]
+0xfffffe000a84e5c0:  48 6b 1b 53   lsl	w8, w26, #0x5
+0xfffffe000a84e5c4:  28 0b 1e 33   bfi	w8, w25, #0x2, #0x3
+0xfffffe000a84e5c8:  08 01 00 32   orr	w8, w8, #0x1
+0xfffffe000a84e5cc:  e8 2b 01 39   strb	w8, [sp, #0x4a]
+0xfffffe000a84e5d0:  a8 0e 40 b9   ldr	w8, [x21, #0xc]
+0xfffffe000a84e5d4:  1f 0d 00 71   cmp	w8, #0x3
+0xfffffe000a84e5d8:  60 01 00 54   b.eq	loc_fffffe000a84e604 ; ⤵ 0x2c
+0xfffffe000a84e5dc:  1f 09 00 71   cmp	w8, #0x2
+0xfffffe000a84e5e0:  c0 00 00 54   b.eq	loc_fffffe000a84e5f8 ; ⤵ 0x18
+0xfffffe000a84e5e4:  1f 05 00 71   cmp	w8, #0x1
+0xfffffe000a84e5e8:  a1 01 00 54   b.ne	loc_fffffe000a84e61c ; ⤵ 0x34
+0xfffffe000a84e5ec:  18 00 80 52   mov	w24, #0
+0xfffffe000a84e5f0:  e8 12 00 12   and	w8, w23, #0x1f
+0xfffffe000a84e5f4:  07 00 00 14   b	loc_fffffe000a84e610 ; ⤵ 0x1c
+0xfffffe000a84e5f8:  ; loc_fffffe000a84e5f8
+0xfffffe000a84e5f8:  18 00 80 52   mov	w24, #0
+0xfffffe000a84e5fc:  08 08 80 52   mov	w8, #0x40
+0xfffffe000a84e600:  03 00 00 14   b	loc_fffffe000a84e60c ; ⤵ 0xc
+0xfffffe000a84e604:  ; loc_fffffe000a84e604
+0xfffffe000a84e604:  18 00 80 52   mov	w24, #0
+0xfffffe000a84e608:  08 10 80 52   mov	w8, #0x80
+0xfffffe000a84e60c:  ; loc_fffffe000a84e60c
+0xfffffe000a84e60c:  e8 12 00 33   bfxil	w8, w23, #0, #0x5
+0xfffffe000a84e610:  ; loc_fffffe000a84e610
+0xfffffe000a84e610:  e8 2f 01 39   strb	w8, [sp, #0x4b]
+0xfffffe000a84e614:  39 00 80 52   mov	w25, #0x1
+0xfffffe000a84e618:  09 00 00 14   b	loc_fffffe000a84e63c ; ⤵ 0x24
+0xfffffe000a84e61c:  ; loc_fffffe000a84e61c
+0xfffffe000a84e61c:  fc 6f 00 a9   stp	x28, x27, [sp]
+0xfffffe000a84e620:  80 79 fe 90   adrp	x0, 0xfffffe000777e000
+0xfffffe000a84e624:  00 e8 03 91   add	x0, x0, #0xfa ; "%s::%s - Unsupported target\n"
+0xfffffe000a84e628:  c4 8e 9f 97   bl	_IOLog
+0xfffffe000a84e62c:  19 00 80 52   mov	w25, #0
+0xfffffe000a84e630:  88 57 80 52   mov	w8, #0x2bc
+0xfffffe000a84e634:  08 00 bc 72   movk	w8, #0xe000, lsl #0x10
+0xfffffe000a84e638:  18 2d 00 11   add	w24, w8, #0xb
+0xfffffe000a84e63c:  ; loc_fffffe000a84e63c
+0xfffffe000a84e63c:  68 02 40 39   ldrb	w8, [x19]
+0xfffffe000a84e640:  e8 00 08 36   tbz	w8, #0x1, loc_fffffe000a84e65c ; ⤵ 0x1c
+0xfffffe000a84e644:  e8 4b 40 b9   ldr	w8, [sp, #0x48]
+0xfffffe000a84e648:  fb a3 00 a9   stp	x27, x8, [sp, #0x8]
+0xfffffe000a84e64c:  fc 03 00 f9   str	x28, [sp]
+0xfffffe000a84e650:  80 79 fe 90   adrp	x0, 0xfffffe000777e000
+0xfffffe000a84e654:  00 5c 04 91   add	x0, x0, #0x117 ; "%s::%s - extData: 0x%X\n\n"
+0xfffffe000a84e658:  b8 8e 9f 97   bl	_IOLog
+0xfffffe000a84e65c:  ; loc_fffffe000a84e65c
+0xfffffe000a84e65c:  ff 47 00 b9   str	wzr, [sp, #0x44]
+0xfffffe000a84e660:  99 03 00 34   cbz	w25, loc_fffffe000a84e6d0 ; ⤵ 0x70
+0xfffffe000a84e664:  a0 0a 40 f9   ldr	x0, [x21, #0x10]
+0xfffffe000a84e668:  3e 91 9f 97   bl	_IORecursiveLockHaveLock
+0xfffffe000a84e66c:  e0 04 00 34   cbz	w0, loc_fffffe000a84e708 ; ⤵ 0x9c
+0xfffffe000a84e670:  b0 02 40 f9   ldr	x16, [x21]
+0xfffffe000a84e674:  f1 03 15 aa   mov	x17, x21
+0xfffffe000a84e678:  31 b4 f9 f2   movk	x17, #0xcda1, lsl #0x30
+0xfffffe000a84e67c:  30 1a c1 da   autda	x16, x17
+0xfffffe000a84e680:  11 35 80 d2   mov	x17, #0x1a8
+0xfffffe000a84e684:  10 02 11 8b   add	x16, x16, x17
+0xfffffe000a84e688:  08 02 40 f9   ldr	x8, [x16]
+0xfffffe000a84e68c:  e9 03 10 aa   mov	x9, x16
+0xfffffe000a84e690:  ff 1b 00 b9   str	wzr, [sp, #0x18]
+0xfffffe000a84e694:  2a 00 80 52   mov	w10, #0x1
+0xfffffe000a84e698:  ea ff 00 a9   stp	x10, xzr, [sp, #0x8]
+0xfffffe000a84e69c:  f7 03 00 79   strh	w23, [sp]
+0xfffffe000a84e6a0:  e2 33 01 91   add	x2, sp, #0x4c
+0xfffffe000a84e6a4:  e4 23 01 91   add	x4, sp, #0x48
+0xfffffe000a84e6a8:  e6 13 01 91   add	x6, sp, #0x44
+0xfffffe000a84e6ac:  e0 03 15 aa   mov	x0, x21
+0xfffffe000a84e6b0:  21 00 80 52   mov	w1, #0x1
+0xfffffe000a84e6b4:  03 00 80 d2   mov	x3, #0
+0xfffffe000a84e6b8:  e5 03 16 aa   mov	x5, x22
+0xfffffe000a84e6bc:  07 00 80 52   mov	w7, #0
+0xfffffe000a84e6c0:  f1 03 09 aa   mov	x17, x9
+0xfffffe000a84e6c4:  51 56 f3 f2   movk	x17, #0x9ab2, lsl #0x30
+0xfffffe000a84e6c8:  11 09 3f d7   blraa	x8, x17
+0xfffffe000a84e6cc:  f8 03 00 aa   mov	x24, x0
+0xfffffe000a84e6d0:  ; loc_fffffe000a84e6d0
+0xfffffe000a84e6d0:  98 08 00 34   cbz	w24, loc_fffffe000a84e7e0 ; ⤵ 0x110
+0xfffffe000a84e6d4:  fc 6f 00 a9   stp	x28, x27, [sp]
+0xfffffe000a84e6d8:  80 79 fe 90   adrp	x0, 0xfffffe000777e000
+0xfffffe000a84e6dc:  00 e8 05 91   add	x0, x0, #0x17a ; "%s::%s - atomic4cc failed or couldn't lock\n"
+0xfffffe000a84e6e0:  96 8e 9f 97   bl	_IOLog
+0xfffffe000a84e6e4:  68 02 40 39   ldrb	w8, [x19]
+0xfffffe000a84e6e8:  a8 0c 08 36   tbz	w8, #0x1, loc_fffffe000a84e87c ; ⤵ 0x194
+0xfffffe000a84e6ec:  e9 a3 48 29   ldp	w9, w8, [sp, #0x44]
+0xfffffe000a84e6f0:  e8 27 01 a9   stp	x8, x9, [sp, #0x10]
+0xfffffe000a84e6f4:  fc 6f 00 a9   stp	x28, x27, [sp]
+0xfffffe000a84e6f8:  80 79 fe 90   adrp	x0, 0xfffffe000777e000
+0xfffffe000a84e6fc:  00 98 06 91   add	x0, x0, #0x1a6 ; "%s::%s - Failed: extData: 0x%x, outExtData: 0x%x\n"
+0xfffffe000a84e700:  8e 8e 9f 97   bl	_IOLog
+0xfffffe000a84e704:  5e 00 00 14   b	loc_fffffe000a84e87c ; ⤵ 0x178
+0xfffffe000a84e708:  ; loc_fffffe000a84e708
+0xfffffe000a84e708:  b0 02 40 f9   ldr	x16, [x21]
+0xfffffe000a84e70c:  f1 03 15 aa   mov	x17, x21
+0xfffffe000a84e710:  31 b4 f9 f2   movk	x17, #0xcda1, lsl #0x30
+0xfffffe000a84e714:  30 1a c1 da   autda	x16, x17
+0xfffffe000a84e718:  11 33 80 d2   mov	x17, #0x198
+0xfffffe000a84e71c:  10 02 11 8b   add	x16, x16, x17
+0xfffffe000a84e720:  08 02 40 f9   ldr	x8, [x16]
+0xfffffe000a84e724:  e9 03 10 aa   mov	x9, x16
+0xfffffe000a84e728:  e0 03 15 aa   mov	x0, x21
+0xfffffe000a84e72c:  21 00 80 52   mov	w1, #0x1
+0xfffffe000a84e730:  f1 03 09 aa   mov	x17, x9
+0xfffffe000a84e734:  f1 6e fc f2   movk	x17, #0xe377, lsl #0x30
+0xfffffe000a84e738:  11 09 3f d7   blraa	x8, x17
+0xfffffe000a84e73c:  20 0b 00 34   cbz	w0, loc_fffffe000a84e8a0 ; ⤵ 0x164
+

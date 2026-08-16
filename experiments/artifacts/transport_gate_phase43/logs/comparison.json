@@ -1,0 +1,50 @@
+{
+  "live_now": {
+    "port": "Port-USB-C@1",
+    "SOPMfg": "HomePod",
+    "SOPPID": "0x7700",
+    "ConnectionActive": true,
+    "TransportsProvisioned": [
+      "CC",
+      "USB3",
+      "USB2"
+    ],
+    "TransportsActive": [
+      "CC"
+    ],
+    "USB2_Active": false,
+    "USB3_Active": false,
+    "USB2_DataRate": "None",
+    "USB3_DataRate": "None",
+    "USB2_Driver": "Ready",
+    "USB2_Auth": "Policy Authorized",
+    "PortDataRole": "Host",
+    "IOAccessoryUSBConnectString": "Device",
+    "IOAccessoryUSBActive": true,
+    "IOAccessoryUSBSuperSpeedActive": true,
+    "XHCI_ConnectCount": 0,
+    "IOUSBHostDevice": 0,
+    "PD_ID_USB_Device_Capable": 1,
+    "PD_ID_USB_Host_Capable": 1,
+    "PD_ModalOperation": 0,
+    "AppleUVDM": true
+  },
+  "hboot014_positive_usb_enum": {
+    "date": "2026-07-22",
+    "idProduct": "0x12B0",
+    "interfaces": "Mux+Dual-NCM",
+    "UsbPowerSinkAllocation_mA": 500,
+    "usbmux": true,
+    "lockdown": true,
+    "Finder_relevant": true,
+    "note": "Port TransportsActive not captured in that run; USB enum proves data link was up"
+  },
+  "phase42_same_failure": {
+    "date": "2026-08-02",
+    "port": "Port-USB-C@2",
+    "TransportsActive": [
+      "CC"
+    ],
+    "XHCI_ConnectCount": 0
+  }
+}

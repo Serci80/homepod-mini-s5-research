@@ -1,0 +1,21 @@
+Executable=/System/Library/CoreServices/UAUPlugins/HomeKitUAUPlugin.bundle/Contents/MacOS/HomeKitUAUPlugin
+Identifier=com.apple.HomeKitUAUPlugin
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=627 flags=0x0(none) hashes=13+3 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=cc2d84299451febb2bfe9cb8c004005d32c3b6a6
+CandidateCDHashFull sha256=cc2d84299451febb2bfe9cb8c004005d32c3b6a68d4548e83ae043a8e184b3f5
+Hash choices=sha256
+CMSDigest=cc2d84299451febb2bfe9cb8c004005d32c3b6a68d4548e83ae043a8e184b3f5
+CMSDigestType=2
+CDHash=cc2d84299451febb2bfe9cb8c004005d32c3b6a6
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 8:21:12 AM
+Info.plist entries=21
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=76

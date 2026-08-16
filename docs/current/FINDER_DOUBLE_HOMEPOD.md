@@ -45,7 +45,7 @@
 | USB `IOUSBHostDevice` | 1 | **BELEGT** |
 | usbmux | 1 Identifier | **BELEGT** |
 | CoreDevice | 1 (`BE5777EF-…`, connected no DDI) | **BELEGT** |
-| WLAN + Companion-Link „Wohnzimmer (2)“ | erreichbar parallel zu USB (Ping `<PRIVATE_IP>`, mDNS if 11/21/22) | **BELEGT** |
+| WLAN + Companion-Link „<DEVICE_NAME>“ | erreichbar parallel zu USB (Ping `<PRIVATE_IP>`, mDNS if 11/21/22) | **BELEGT** |
 | AMP intern: USB-Ref **und** `wifiDeviceRef` | Architektur in Binary-Strings | **BELEGT** (Strings); dass Finder daraus **zwei Sidebar-Zeilen** macht | **WAHRSCHEINLICH** |
 
 **BELEGT**-Strings in `AMPDeviceDiscoveryAgent` / `AMPDevicesAgent` u. a.:
@@ -65,7 +65,7 @@
 | iPhone/iPad: USB **und** „Show this … when on Wi-Fi“ → Sidebar bleibt/netzwerkseitig sichtbar | AMPDevices-Design (George Garside u. a.) | **BELEGT** für iOS-Geräte allgemein |
 | Dieselbe Mechanik für HomePod | Framework-Strings `HomePod`/`AudioAccessory` + Wi‑Fi-Ref-Modell | **WAHRSCHEINLICH** |
 | Finder-Sidebar-Geister bei Volumes (`sidebarlists.plist`) | bekannte macOS-UI-Bugs | **BELEGT** als Klasse; **HYPOTHESE** ob hier aktiv (nicht geprüft) |
-| Anzeigename „Wohnzimmer **(2)**“ | Bonjour-Kollision mit Apple TV „Wohnzimmer“ (historisch dokumentiert) | **BELEGT** als **Namens**-Phänomen — **≠** Beweis für zwei Finder-Zeilen |
+| Anzeigename „<DEVICE_NAME> **(2)**“ | Bonjour-Kollision mit Apple TV „<DEVICE_NAME>“ (historisch dokumentiert) | **BELEGT** als **Namens**-Phänomen — **≠** Beweis für zwei Finder-Zeilen |
 
 ---
 
@@ -134,7 +134,7 @@ Voraussetzung: Doppelanzeige im Finder sichtbar; USB + WLAN wie jetzt.
 ```
 USB:        1× IOUSBHostDevice 0x12B0          [BELEGT]
 usbmux:     1× UDID                             [BELEGT]
-CoreDevice: 1× Wohnzimmer (2)                   [BELEGT]
+CoreDevice: 1× <DEVICE_NAME>                   [BELEGT]
 Netz:       WLAN <PRIVATE_IP> + Companion (2)  [BELEGT]
 AMP Binary: USB-Ref + wifiDeviceRef-Modell      [BELEGT]
 Finder UI:  2 Einträge (Operator)               [BELEGT als Beobachtung]
@@ -159,7 +159,7 @@ Schluss:    Aggregation USB+Netz in AMP/Finder  [WAHRSCHEINLICH]
 ## 10. Artefakte dieses Runs
 
 - `usb.txt` — 1× Apple USB  
-- `mux.txt` — usbmux + Lockdown-Ausschnitt (`DeviceName=Wohnzimmer (2)`)  
+- `mux.txt` — usbmux + Lockdown-Ausschnitt (`DeviceName=<DEVICE_NAME>`)  
 - `procs.txt` — Finder/AMP/CoreDevice/usbmuxd  
 - `coredevice.txt` — `devicectl`  
 - `amp_strings.txt` — Wi‑Fi-Device-Ref / HomePod-Strings  

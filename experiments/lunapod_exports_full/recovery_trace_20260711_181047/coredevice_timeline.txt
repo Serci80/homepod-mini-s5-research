@@ -1,0 +1,6 @@
+2026-07-11T18:10:49Z CHANGE HomePod    HomePod.coredevice.local    <UUID_REDACTED>   connected (no DDI)   HomePod mini (AudioAccessory5,1)
+2026-07-11T18:10:54Z SAME HomePod    HomePod.coredevice.local    <UUID_REDACTED>   connected (no DDI)   HomePod mini (AudioAccessory5,1)
+2026-07-11T18:10:59Z SAME HomePod    HomePod.coredevice.local    <UUID_REDACTED>   connected (no DDI)   HomePod mini (AudioAccessory5,1)
+2026-07-11T18:11:04Z CHANGE HomePod    HomePod.coredevice.local    <UUID_REDACTED>   available (paired)   HomePod mini (AudioAccessory5,1)
+2026-07-11T18:11:09Z SAME HomePod    HomePod.coredevice.local    <UUID_REDACTED>   available (paired)   HomePod mini (AudioAccessory5,1)
+2026-07-11T18:11:14Z SAME HomePod    HomePod.coredevice.local    <UUID_REDACTED>   available (paired)   HomePod mini (AudioAccessory5,1)

@@ -1,0 +1,6 @@
+[2026-07-18T13:42:24Z] PREFLIGHT MRE
+[2026-07-18T13:42:30Z] PHASE_A soft reboot via pymobiledevice3 (if BootedOS)
+[2026-07-18T13:43:02Z] PHASE_B EnterRecovery
+[2026-07-18T13:43:16Z] PHASE_C PutIntoDFU via Luna phase2 (OBSERVE=40s)
+[2026-07-18T13:44:36Z] PHASE_D SoftExit recovery if in 0x1281
+[2026-07-18T13:44:56Z] DONE seen_1227=0 mre=ABSENT

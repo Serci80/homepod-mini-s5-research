@@ -1,0 +1,22 @@
+Executable=/Applications/GarageBand.app/Contents/Frameworks/MAResourcesPlugInsShared.framework/Versions/A/MAResourcesPlugInsShared
+Identifier=com.apple.music.apps.MAResourcesPlugInsShared
+Format=bundle with Mach-O universal (x86_64 arm64)
+CodeDirectory v=20500 size=665 flags=0x10000(runtime) hashes=13+3 location=embedded
+Hash type=sha256 size=32
+CandidateCDHash sha1=7eedaabd811f1069a06e4aba771fc9b45b5157b8
+CandidateCDHashFull sha1=7eedaabd811f1069a06e4aba771fc9b45b5157b8
+CandidateCDHash sha256=2a38cbe8c42c70a7761a634abfb151261d57667c
+CandidateCDHashFull sha256=2a38cbe8c42c70a7761a634abfb151261d57667c894bdd0a6616706331377bfc
+Hash choices=sha1,sha256
+CMSDigest=e4887c23da122cdfefdca35d82ce0562c3ee9235e628340e0b373e5757979cdd
+CMSDigestType=2
+CDHash=2a38cbe8c42c70a7761a634abfb151261d57667c
+Signature size=4797
+Authority=Apple Mac OS Application Signing
+Authority=Apple Worldwide Developer Relations Certification Authority
+Authority=Apple Root CA
+Info.plist entries=25
+TeamIdentifier=F3LWYJ7GM7
+Runtime Version=15.0.0
+Sealed Resources version=2 rules=13 files=1410
+Internal requirements count=1 size=248

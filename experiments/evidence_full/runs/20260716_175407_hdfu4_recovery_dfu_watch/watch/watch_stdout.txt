@@ -1,0 +1,7 @@
+start_utc=2026-07-16T15:54:07Z secs=120 interval_ms=50
+seen_1227=0 end_utc=2026-07-16T15:56:07Z
+ 522 0x1281
+5617 0x12B0
+1184 none
+   1 usb_pid
+OUT=/Users/<USER>/Desktop/HomePod_Recovery_Research/evidence/runs/20260716_175407_dfu_pid_watch

@@ -1,0 +1,21 @@
+Executable=/System/Applications/Journal.app/Contents/PlugIns/JournalWidgets.appex/Contents/MacOS/JournalWidgets
+Identifier=com.apple.journal.widgets
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=5266 flags=0x0(none) hashes=154+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=5736f6fdd1b38f3a9bae8877ae90b5fcc657dcd1
+CandidateCDHashFull sha256=5736f6fdd1b38f3a9bae8877ae90b5fcc657dcd114f5f794bf268e32cd4fd6d2
+Hash choices=sha256
+CMSDigest=5736f6fdd1b38f3a9bae8877ae90b5fcc657dcd114f5f794bf268e32cd4fd6d2
+CMSDigestType=2
+CDHash=5736f6fdd1b38f3a9bae8877ae90b5fcc657dcd1
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 9:36:22 AM
+Info.plist entries=24
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=76

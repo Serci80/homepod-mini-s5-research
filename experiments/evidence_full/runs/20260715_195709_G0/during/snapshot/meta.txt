@@ -1,0 +1,4 @@
+ts_local=2026-07-15 19:58:46 +0200
+ts_utc=2026-07-15T17:58:46Z
+note=G0 power-only network
+host=MacBook Air von <USER>

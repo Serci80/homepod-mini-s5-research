@@ -1,0 +1,4 @@
+ts_local=2026-07-15 19:44:05 +0200
+ts_utc=2026-07-15T17:44:05Z
+note=G0 Mac-USB after operator reconnect
+host=MacBook Air von <USER>

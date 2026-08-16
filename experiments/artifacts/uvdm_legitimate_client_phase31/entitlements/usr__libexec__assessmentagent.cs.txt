@@ -1,0 +1,22 @@
+Executable=/usr/libexec/assessmentagent
+Identifier=com.apple.assessmentagent
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20500 size=7738 flags=0x10000(runtime) hashes=231+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=9e0c6b0b0e13b250337d9fe1046539172aca1fa5
+CandidateCDHashFull sha256=9e0c6b0b0e13b250337d9fe1046539172aca1fa54207d94e9da88403ad7a8c29
+Hash choices=sha256
+CMSDigest=9e0c6b0b0e13b250337d9fe1046539172aca1fa54207d94e9da88403ad7a8c29
+CMSDigestType=2
+CDHash=9e0c6b0b0e13b250337d9fe1046539172aca1fa5
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 8:04:02 AM
+Info.plist entries=14
+TeamIdentifier=not set
+Runtime Version=26.2.0
+Sealed Resources=none
+Internal requirements count=1 size=76

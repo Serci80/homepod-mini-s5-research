@@ -1,0 +1,21 @@
+Executable=/usr/libexec/audioclocksyncd
+Identifier=com.apple.audioclocksyncd
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=2994 flags=0x0(none) hashes=83+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=9ca86ce6756802e06b7a594cb6cf185c415c3a96
+CandidateCDHashFull sha256=9ca86ce6756802e06b7a594cb6cf185c415c3a96e860abef9c63f698e088c20b
+Hash choices=sha256
+CMSDigest=9ca86ce6756802e06b7a594cb6cf185c415c3a96e860abef9c63f698e088c20b
+CMSDigestType=2
+CDHash=9ca86ce6756802e06b7a594cb6cf185c415c3a96
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 4:28:28 AM
+Info.plist entries=13
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=76

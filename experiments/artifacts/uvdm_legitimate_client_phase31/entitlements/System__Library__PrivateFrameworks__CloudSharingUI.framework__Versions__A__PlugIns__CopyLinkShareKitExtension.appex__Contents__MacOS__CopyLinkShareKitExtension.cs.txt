@@ -1,0 +1,21 @@
+Executable=/System/Library/PrivateFrameworks/CloudSharingUI.framework/Versions/A/PlugIns/CopyLinkShareKitExtension.appex/Contents/MacOS/CopyLinkShareKitExtension
+Identifier=com.apple.CloudSharingUI.CopyLink
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=954 flags=0x0(none) hashes=19+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=4347707457107ac64e5fc2a32029cfb635613d2d
+CandidateCDHashFull sha256=4347707457107ac64e5fc2a32029cfb635613d2dac04d8a75f59348b8507b3ff
+Hash choices=sha256
+CMSDigest=4347707457107ac64e5fc2a32029cfb635613d2dac04d8a75f59348b8507b3ff
+CMSDigestType=2
+CDHash=4347707457107ac64e5fc2a32029cfb635613d2d
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 8:07:32 AM
+Info.plist entries=25
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=84

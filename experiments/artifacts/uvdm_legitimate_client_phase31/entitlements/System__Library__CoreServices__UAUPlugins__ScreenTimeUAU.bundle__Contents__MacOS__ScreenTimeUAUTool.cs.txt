@@ -1,0 +1,21 @@
+Executable=/System/Library/CoreServices/UAUPlugins/ScreenTimeUAU.bundle/Contents/MacOS/ScreenTimeUAUTool
+Identifier=com.apple.ScreenTimeUAUTool
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=756 flags=0x0(none) hashes=13+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=1c48afb33dd172e7980b9d643d371e21c06785b9
+CandidateCDHashFull sha256=1c48afb33dd172e7980b9d643d371e21c06785b9f84732716c7d4047b93f668e
+Hash choices=sha256
+CMSDigest=1c48afb33dd172e7980b9d643d371e21c06785b9f84732716c7d4047b93f668e
+CMSDigestType=2
+CDHash=1c48afb33dd172e7980b9d643d371e21c06785b9
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 10:21:30 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=76

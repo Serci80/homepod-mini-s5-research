@@ -1,0 +1,21 @@
+Executable=/usr/sbin/distnoted
+Identifier=com.apple.distnoted
+Format=Mach-O universal (x86_64 x86_64h arm64e)
+CodeDirectory v=20400 size=1068 flags=0x0(none) hashes=23+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=cc9bffd2f9893cbd9f656554c05b8121e97d1b5f
+CandidateCDHashFull sha256=cc9bffd2f9893cbd9f656554c05b8121e97d1b5fcb69de2960701b83594992e1
+Hash choices=sha256
+CMSDigest=cc9bffd2f9893cbd9f656554c05b8121e97d1b5fcb69de2960701b83594992e1
+CMSDigestType=2
+CDHash=cc9bffd2f9893cbd9f656554c05b8121e97d1b5f
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 3:04:02 AM
+Info.plist entries=16
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=68

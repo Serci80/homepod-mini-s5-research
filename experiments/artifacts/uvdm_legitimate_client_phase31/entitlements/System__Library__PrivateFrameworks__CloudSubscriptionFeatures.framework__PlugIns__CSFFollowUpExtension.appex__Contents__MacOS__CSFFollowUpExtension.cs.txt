@@ -1,0 +1,21 @@
+Executable=/System/Library/PrivateFrameworks/CloudSubscriptionFeatures.framework/PlugIns/CSFFollowUpExtension.appex/Contents/MacOS/CSFFollowUpExtension
+Identifier=com.apple.CloudSubscriptionFeatures.CSFFollowUpExtension
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=945 flags=0x0(none) hashes=18+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=3c3a517b54ce38a9a0c388695826921805a87ad8
+CandidateCDHashFull sha256=3c3a517b54ce38a9a0c388695826921805a87ad87e68be8db17996059a25aac6
+Hash choices=sha256
+CMSDigest=3c3a517b54ce38a9a0c388695826921805a87ad87e68be8db17996059a25aac6
+CMSDigestType=2
+CDHash=3c3a517b54ce38a9a0c388695826921805a87ad8
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 7:21:46 AM
+Info.plist entries=23
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=104

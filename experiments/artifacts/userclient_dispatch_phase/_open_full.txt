@@ -1,0 +1,112 @@
+
+AppleUVDMUserClient::_open(OSObject*, void*, IOExternalMethodArguments*):
+0xfffffe000a84a850:  7f 23 03 d5   pacibsp
+0xfffffe000a84a854:  fd 7b bf a9   stp	fp, lr, [sp, #-0x10]!
+0xfffffe000a84a858:  fd 03 00 91   mov	fp, sp
+0xfffffe000a84a85c:  21 02 01 b0   adrp	x1, 0xfffffe000c88f000
+0xfffffe000a84a860:  21 60 3b 91   add	x1, x1, #0xed8 ; AppleUVDMUserClient::gMetaClass
+0xfffffe000a84a864:  ec a3 9d 97   bl	OSMetaClassBase::safeMetaCast(OSMetaClassBase const*, OSMetaClass const*)
+0xfffffe000a84a868:  40 02 00 b4   cbz	x0, loc_fffffe000a84a8b0 ; ⤵ 0x48
+0xfffffe000a84a86c:  10 00 40 f9   ldr	x16, [x0]
+0xfffffe000a84a870:  f1 03 00 aa   mov	x17, x0
+0xfffffe000a84a874:  31 b4 f9 f2   movk	x17, #0xcda1, lsl #0x30
+0xfffffe000a84a878:  30 1a c1 da   autda	x16, x17
+0xfffffe000a84a87c:  11 c0 80 d2   mov	x17, #0x600
+0xfffffe000a84a880:  10 02 11 8b   add	x16, x16, x17
+0xfffffe000a84a884:  08 02 40 f9   ldr	x8, [x16]
+0xfffffe000a84a888:  e9 03 10 aa   mov	x9, x16
+0xfffffe000a84a88c:  e1 03 00 aa   mov	x1, x0
+0xfffffe000a84a890:  02 00 80 52   mov	w2, #0
+0xfffffe000a84a894:  03 00 80 d2   mov	x3, #0
+0xfffffe000a84a898:  f1 03 09 aa   mov	x17, x9
+0xfffffe000a84a89c:  31 a5 e8 f2   movk	x17, #0x4529, lsl #0x30
+0xfffffe000a84a8a0:  11 09 3f d7   blraa	x8, x17
+0xfffffe000a84a8a4:  e8 03 00 aa   mov	x8, x0
+0xfffffe000a84a8a8:  00 00 80 52   mov	w0, #0
+0xfffffe000a84a8ac:  68 00 00 37   tbnz	w8, #0, loc_fffffe000a84a8b8 ; ⤵ 0xc
+0xfffffe000a84a8b0:  ; loc_fffffe000a84a8b0
+0xfffffe000a84a8b0:  a0 59 80 52   mov	w0, #0x2cd
+0xfffffe000a84a8b4:  00 00 bc 72   movk	w0, #0xe000, lsl #0x10
+0xfffffe000a84a8b8:  ; loc_fffffe000a84a8b8
+0xfffffe000a84a8b8:  fd 7b c1 a8   ldp	fp, lr, [sp], #0x10
+0xfffffe000a84a8bc:  ff 0f 5f d6   retab
+
+AppleUVDMUserClient::close(IOService*, unsigned int):
+0xfffffe000a84a8c0:  7f 23 03 d5   pacibsp
+0xfffffe000a84a8c4:  ff c3 00 d1   sub	sp, sp, #0x30
+0xfffffe000a84a8c8:  f4 4f 01 a9   stp	x20, x19, [sp, #0x10]
+0xfffffe000a84a8cc:  fd 7b 02 a9   stp	fp, lr, [sp, #0x20]
+0xfffffe000a84a8d0:  fd 83 00 91   add	fp, sp, #0x20
+0xfffffe000a84a8d4:  3f 00 00 eb   cmp	x1, x0
+0xfffffe000a84a8d8:  a0 01 00 54   b.eq	loc_fffffe000a84a90c ; ⤵ 0x34
+0xfffffe000a84a8dc:  88 79 fe f0   adrp	x8, 0xfffffe000777d000
+0xfffffe000a84a8e0:  08 71 0e 91   add	x8, x8, #0x39c ; "close"
+0xfffffe000a84a8e4:  89 79 fe f0   adrp	x9, 0xfffffe000777d000
+0xfffffe000a84a8e8:  29 21 04 91   add	x9, x9, #0x108 ; "AppleUVDMUserClient"
+0xfffffe000a84a8ec:  e9 23 00 a9   stp	x9, x8, [sp]
+0xfffffe000a84a8f0:  80 79 fe f0   adrp	x0, 0xfffffe000777d000
+0xfffffe000a84a8f4:  00 9c 0d 91   add	x0, x0, #0x367 ; "%s::%s - Attempting to close for a different client\n"
+0xfffffe000a84a8f8:  10 9e 9f 97   bl	_IOLog
+0xfffffe000a84a8fc:  ; loc_fffffe000a84a8fc
+0xfffffe000a84a8fc:  fd 7b 42 a9   ldp	fp, lr, [sp, #0x20]
+0xfffffe000a84a900:  f4 4f 41 a9   ldp	x20, x19, [sp, #0x10]
+0xfffffe000a84a904:  ff c3 00 91   add	sp, sp, #0x30
+0xfffffe000a84a908:  ff 0f 5f d6   retab
+0xfffffe000a84a90c:  ; loc_fffffe000a84a90c
+0xfffffe000a84a90c:  f3 03 00 aa   mov	x19, x0
+0xfffffe000a84a910:  e8 ce fe 90   adrp	x8, 0xfffffe0008226000
+0xfffffe000a84a914:  08 35 41 f9   ldr	x8, [x8, #0x268] ; __got_d87ca8
+0xfffffe000a84a918:  09 61 18 91   add	x9, x8, #0x618
+0xfffffe000a84a91c:  08 0d 43 f9   ldr	x8, [x8, #0x618]
+0xfffffe000a84a920:  e1 03 00 aa   mov	x1, x0
+0xfffffe000a84a924:  02 00 80 52   mov	w2, #0
+0xfffffe000a84a928:  f1 03 09 aa   mov	x17, x9
+0xfffffe000a84a92c:  f1 73 ec f2   movk	x17, #0x639f, lsl #0x30
+0xfffffe000a84a930:  11 09 3f d7   blraa	x8, x17
+0xfffffe000a84a934:  60 6e 40 f9   ldr	x0, [x19, #0xd8]
+0xfffffe000a84a938:  20 fe ff b4   cbz	x0, loc_fffffe000a84a8fc ; ⤴ -0x3c
+0xfffffe000a84a93c:  10 00 40 f9   ldr	x16, [x0]
+0xfffffe000a84a940:  f1 03 00 aa   mov	x17, x0
+0xfffffe000a84a944:  31 b4 f9 f2   movk	x17, #0xcda1, lsl #0x30
+0xfffffe000a84a948:  30 1a c1 da   autda	x16, x17
+0xfffffe000a84a94c:  11 c2 80 d2   mov	x17, #0x610
+0xfffffe000a84a950:  10 02 11 8b   add	x16, x16, x17
+0xfffffe000a84a954:  08 02 40 f9   ldr	x8, [x16]
+0xfffffe000a84a958:  e9 03 10 aa   mov	x9, x16
+0xfffffe000a84a95c:  e1 03 13 aa   mov	x1, x19
+0xfffffe000a84a960:  f1 03 09 aa   mov	x17, x9
+0xfffffe000a84a964:  71 9f f9 f2   movk	x17, #0xccfb, lsl #0x30
+0xfffffe000a84a968:  11 09 3f d7   blraa	x8, x17
+0xfffffe000a84a96c:  80 fc ff 34   cbz	w0, loc_fffffe000a84a8fc ; ⤴ -0x70
+0xfffffe000a84a970:  60 6e 40 f9   ldr	x0, [x19, #0xd8]
+0xfffffe000a84a974:  10 00 40 f9   ldr	x16, [x0]
+0xfffffe000a84a978:  f1 03 00 aa   mov	x17, x0
+0xfffffe000a84a97c:  31 b4 f9 f2   movk	x17, #0xcda1, lsl #0x30
+0xfffffe000a84a980:  30 1a c1 da   autda	x16, x17
+0xfffffe000a84a984:  11 c1 80 d2   mov	x17, #0x608
+0xfffffe000a84a988:  10 02 11 8b   add	x16, x16, x17
+0xfffffe000a84a98c:  08 02 40 f9   ldr	x8, [x16]
+0xfffffe000a84a990:  e3 03 10 aa   mov	x3, x16
+0xfffffe000a84a994:  f0 03 08 aa   mov	x16, x8
+0xfffffe000a84a998:  e1 03 13 aa   mov	x1, x19
+0xfffffe000a84a99c:  02 00 80 52   mov	w2, #0
+0xfffffe000a84a9a0:  fd 7b 42 a9   ldp	fp, lr, [sp, #0x20]
+0xfffffe000a84a9a4:  f4 4f 41 a9   ldp	x20, x19, [sp, #0x10]
+0xfffffe000a84a9a8:  ff c3 00 91   add	sp, sp, #0x30
+0xfffffe000a84a9ac:  ff 23 03 d5   autibsp
+0xfffffe000a84a9b0:  d1 07 1e ca   eor	x17, lr, lr, lsl #0x1
+0xfffffe000a84a9b4:  51 00 f0 b6   tbz	x17, #0x3e, loc_fffffe000a84a9bc ; ⤵ 0x8
+0xfffffe000a84a9b8:  20 8e 38 d4   brk	#0xc471
+0xfffffe000a84a9bc:  ; loc_fffffe000a84a9bc
+0xfffffe000a84a9bc:  f1 03 03 aa   mov	x17, x3
+0xfffffe000a84a9c0:  f1 73 ec f2   movk	x17, #0x639f, lsl #0x30
+0xfffffe000a84a9c4:  11 0a 1f d7   braa	x16, x17
+
+AppleUVDMUserClient::_close(OSObject*, void*, IOExternalMethodArguments*):
+0xfffffe000a84a9c8:  7f 23 03 d5   pacibsp
+0xfffffe000a84a9cc:  fd 7b bf a9   stp	fp, lr, [sp, #-0x10]!
+0xfffffe000a84a9d0:  fd 03 00 91   mov	fp, sp
+0xfffffe000a84a9d4:  21 02 01 b0   adrp	x1, 0xfffffe000c88f000
+0xfffffe000a84a9d8:  21 60 3b 91   add	x1, x1, #0xed8 ; AppleUVDMUserClient::gMetaClass
+0xfffffe000a84a9dc:  8e a3 9d 97   bl	OSMetaClassBase::safeMetaCast(OSMetaClassBase const*, OSMetaClass const*)
+

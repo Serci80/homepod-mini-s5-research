@@ -1,0 +1,20 @@
+=== usbmux ===
+[
+    {
+        "BuildVersion": "23L471",
+        "ConnectionType": "USB",
+        "DeviceClass": "AudioAccessory",
+        "DeviceName": "<DEVICE_NAME>",
+        "Identifier": "<YOUR_UDID>",
+        "ProductType": "AudioAccessory5,1",
+        "ProductVersion": "26.5",
+        "UniqueDeviceID": "<YOUR_UDID>"
+    }
+]
+=== lockdown short ===
+Usage: pymobiledevice3 lockdown get [OPTIONS]
+Try 'pymobiledevice3 lockdown get -h' for help.
+╭─ Error ──────────────────────────────────────────────────────────────────────╮
+│ Got unexpected extra arguments (ProductType ProductVersion BuildVersion      │
+│ DeviceName HardwareModel)                                                    │
+╰──────────────────────────────────────────────────────────────────────────────╯

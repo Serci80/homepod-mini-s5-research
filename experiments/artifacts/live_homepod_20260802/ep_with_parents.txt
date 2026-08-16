@@ -1,0 +1,34 @@
+AppleUVDM (IOPortTransportProtocolAppleUVDM)
+IOClass = "IOPortTransportProtocolAppleUVDM"
+ProtocolName = "AppleUVDM"
+Number of Data EPs = 1
+Product = "HomePod"
+Serial Number = "<YOUR_SERIAL>"
+Vendor ID = 1452
+Number of VDOs = 3
+EP Length = 44
+Product ID = 30464
+  DataEP1 (AppleUVDMEndpoint)
+    Number of VDOs = 0
+    SOPType = "SOP"
+    EP Length = 76
+    IOUserClientClass = "AppleUVDMUserClient"
+    Protocol Type = "IECS Protocol"
+    Protocol ID = 4
+AppleUVDM (IOPortTransportProtocolAppleUVDM)
+Number of Data EPs = 2
+Product = "0"
+Serial Number = "<YOUR_SERIAL>"
+EP Length = 512
+ProtocolName = "AppleUVDM"
+Number of VDOs = 9
+User String = "20W USB-C Power Adapter"
+IOClass = "IOPortTransportProtocolAppleUVDM"
+Vendor = "Apple Inc."
+Firmware Version = "01050068"
+  DataEP1 (AppleUVDMEndpoint)
+IOUserClientClass = "AppleUVDMUserClient"
+SOPType = "SOP"
+  DataEP2 (AppleUVDMEndpoint)
+    IOUserClientClass = "AppleUVDMUserClient"
+    SOPType = "SOP"

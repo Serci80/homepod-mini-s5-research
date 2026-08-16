@@ -1,0 +1,20 @@
+Executable=/Applications/OneDrive.app/Contents/PlugIns/platforms/libqcocoa.dylib
+Identifier=libqcocoa
+Format=Mach-O universal (x86_64 arm64)
+CodeDirectory v=20400 size=18925 flags=0x0(none) hashes=586+2 location=embedded
+Hash type=sha256 size=32
+CandidateCDHash sha256=6f38129143c8fd73cb5e9ac8663a272d99baadc6
+CandidateCDHashFull sha256=6f38129143c8fd73cb5e9ac8663a272d99baadc63262dac40a5060daa1851aae
+Hash choices=sha256
+CMSDigest=6f38129143c8fd73cb5e9ac8663a272d99baadc63262dac40a5060daa1851aae
+CMSDigestType=2
+CDHash=6f38129143c8fd73cb5e9ac8663a272d99baadc6
+Signature size=9012
+Authority=Developer ID Application: Microsoft Corporation (UBF8T346G9)
+Authority=Developer ID Certification Authority
+Authority=Apple Root CA
+Timestamp=14 Dec 2024 at 6:09:46 AM
+Info.plist=not bound
+TeamIdentifier=UBF8T346G9
+Sealed Resources=none
+Internal requirements count=1 size=172

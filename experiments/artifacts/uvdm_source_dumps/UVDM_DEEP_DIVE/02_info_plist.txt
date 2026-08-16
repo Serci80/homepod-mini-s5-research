@@ -1,0 +1,45 @@
+{
+  "BuildMachineOSBuild" => "23A344014"
+  "CFBundleDevelopmentRegion" => "en"
+  "CFBundleExecutable" => "AppleUVDMDriver"
+  "CFBundleGetInfoString" => "Copyright © 2022-2023 Apple Inc. All rights reserved."
+  "CFBundleIdentifier" => "com.apple.driver.AppleUVDMDriver"
+  "CFBundleInfoDictionaryVersion" => "6.0"
+  "CFBundleName" => "AppleUVDMDriver"
+  "CFBundlePackageType" => "KEXT"
+  "CFBundleShortVersionString" => "1.0.0"
+  "CFBundleSupportedPlatforms" => [
+    0 => "MacOSX"
+  ]
+  "CFBundleVersion" => "1.0.0"
+  "DTCompiler" => "com.apple.compilers.llvm.clang.1_0"
+  "DTPlatformBuild" => "25C52"
+  "DTPlatformName" => "macosx"
+  "DTPlatformVersion" => "26.2"
+  "DTSDKBuild" => "25C52"
+  "DTSDKName" => "macosx26.2.internal"
+  "DTXcode" => "2600"
+  "DTXcodeBuild" => "17A6264l"
+  "IOKitPersonalities" => {
+    "AppleUVDMDriver" => {
+      "CFBundleIdentifier" => "com.apple.driver.AppleUVDMDriver"
+      "IOClass" => "IOPortTransportProtocolAppleUVDM"
+      "IOProviderClass" => "IOPortTransportComponentCC"
+    }
+  }
+  "LSMinimumSystemVersion" => "26.2"
+  "OSBundleCompatibleVersion" => "1.0.0"
+  "OSBundleLibraries" => {
+    "com.apple.driver.AppleHPM" => "3.4.4"
+    "com.apple.driver.AppleUVDM" => "1.0.0"
+    "com.apple.iokit.IOAccessoryManager" => "1.0.0"
+    "com.apple.iokit.IOPortFamily" => "1.0"
+    "com.apple.kpi.iokit" => "9.0.0"
+    "com.apple.kpi.libkern" => "9.0"
+    "com.apple.kpi.mach" => "9.0"
+    "com.apple.kpi.private" => "22.0"
+  }
+  "OSBundleLibraries_x86_64" => {
+  }
+  "OSBundleRequired" => "Local-Root"
+}

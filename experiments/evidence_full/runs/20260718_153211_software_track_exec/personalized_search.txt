@@ -1,0 +1,22 @@
+/Users/<USER>/Library/Developer/Xcode/iOS DeviceSupport/iPhone17,1 18.7.2 (22H124)/Symbols/System/Library/PrivateFrameworks/PersonalizedSensing.framework
+/Users/<USER>/Library/Developer/Xcode/iOS DeviceSupport/iPhone17,1 18.7.2 (22H124)/Symbols/System/Library/PrivateFrameworks/PersonalizedSensing.framework/PersonalizedSensing
+/Library/Developer/CoreSimulator/Volumes/iOS_23B86/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.1.simruntime/Contents/Resources/RuntimeRoot/System/Library/LifecyclePolicy/DomainAttributes/com.apple.audioAccessoryAssetManagement.plist
+/Library/Developer/CoreSimulator/Volumes/iOS_23B86/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.1.simruntime/Contents/Resources/RuntimeRoot/System/Library/ProductDocuments/Notices/AudioAccessoryWarranty.bundle
+/Library/Developer/CoreSimulator/Volumes/iOS_23B86/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.1.simruntime/Contents/Resources/RuntimeRoot/System/Library/ProductDocuments/Notices/AudioAccessoryAcknowledgements.bundle
+/Library/Developer/CoreSimulator/Volumes/iOS_23B86/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.1.simruntime/Contents/Resources/RuntimeRoot/System/Library/ProductDocuments/SoftwareLicenseAgreements/AudioAccessory.bundle
+/Library/Developer/CoreSimulator/Volumes/iOS_23B86/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.1.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/Preferences.framework/warranty_audioaccessory.plist
+/Library/Developer/CoreSimulator/Volumes/iOS_23B86/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.1.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/HomeKitDaemonLegacy.framework/AudioAccessory-b238.plist
+/Library/Developer/CoreSimulator/Volumes/iOS_23B86/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.1.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/AudioAccessoryServices.framework
+/Library/Developer/CoreSimulator/Volumes/iOS_23B86/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.1.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/AudioAccessoryAssetManagement.framework
+/Library/Developer/CoreSimulator/Volumes/iOS_23B86/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.1.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/AudioAccessoryAssetManagement.framework/XPCServices/AudioAccessoryAssetManagementXPCService.xpc
+/Library/Developer/CoreSimulator/Volumes/iOS_23B86/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.1.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/HomeKitDaemon.framework/AudioAccessory-b238.plist
+/Library/Developer/CoreSimulator/Volumes/iOS_23B86/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.1.simruntime/Contents/Resources/RuntimeRoot/System/Library/UserNotifications/Bundles/com.apple.AudioAccessoryUserNotifications.bundle
+/Library/Developer/CommandLineTools/SDKs/MacOSX15.2.sdk/System/Library/PrivateFrameworks/AudioAccessoryServices.framework
+/Library/Developer/CommandLineTools/SDKs/MacOSX15.2.sdk/System/Library/PrivateFrameworks/AudioAccessoryServices.framework/Versions/A/AudioAccessoryServices.tbd
+/Library/Developer/CommandLineTools/SDKs/MacOSX15.2.sdk/System/Library/PrivateFrameworks/AudioAccessoryServices.framework/AudioAccessoryServices.tbd
+/Library/Developer/CommandLineTools/SDKs/MacOSX15.4.sdk/System/Library/PrivateFrameworks/AudioAccessoryServices.framework
+/Library/Developer/CommandLineTools/SDKs/MacOSX15.4.sdk/System/Library/PrivateFrameworks/AudioAccessoryServices.framework/Versions/A/AudioAccessoryServices.tbd
+/Library/Developer/CommandLineTools/SDKs/MacOSX15.4.sdk/System/Library/PrivateFrameworks/AudioAccessoryServices.framework/AudioAccessoryServices.tbd
+/Library/Developer/CommandLineTools/SDKs/MacOSX26.2.sdk/System/Library/PrivateFrameworks/AudioAccessoryServices.framework
+/Library/Developer/CommandLineTools/SDKs/MacOSX26.2.sdk/System/Library/PrivateFrameworks/AudioAccessoryServices.framework/Versions/A/AudioAccessoryServices.tbd
+/Library/Developer/CommandLineTools/SDKs/MacOSX26.2.sdk/System/Library/PrivateFrameworks/AudioAccessoryServices.framework/AudioAccessoryServices.tbd

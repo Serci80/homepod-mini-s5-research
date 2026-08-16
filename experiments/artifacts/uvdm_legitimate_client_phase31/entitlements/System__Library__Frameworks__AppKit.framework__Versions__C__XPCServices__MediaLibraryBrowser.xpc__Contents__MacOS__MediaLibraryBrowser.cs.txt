@@ -1,0 +1,22 @@
+Executable=/System/Library/Frameworks/AppKit.framework/Versions/C/XPCServices/MediaLibraryBrowser.xpc/Contents/MacOS/MediaLibraryBrowser
+Identifier=com.apple.MediaLibraryBrowser
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20500 size=926 flags=0x10000(runtime) hashes=18+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=51ee238f04a87f95797497c0094ad708cf9be5d6
+CandidateCDHashFull sha256=51ee238f04a87f95797497c0094ad708cf9be5d6f4b303657d0930b13e9e3c32
+Hash choices=sha256
+CMSDigest=51ee238f04a87f95797497c0094ad708cf9be5d6f4b303657d0930b13e9e3c32
+CMSDigestType=2
+CDHash=51ee238f04a87f95797497c0094ad708cf9be5d6
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=18 Nov 2025 at 6:11:19 AM
+Info.plist entries=25
+TeamIdentifier=not set
+Runtime Version=26.2.0
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=80

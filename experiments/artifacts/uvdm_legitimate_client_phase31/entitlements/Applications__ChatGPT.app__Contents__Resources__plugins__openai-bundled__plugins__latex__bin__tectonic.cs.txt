@@ -1,0 +1,21 @@
+Executable=/Applications/ChatGPT.app/Contents/Resources/plugins/openai-bundled/plugins/latex/bin/tectonic
+Identifier=tectonic-49a59ec511967149
+Format=Mach-O thin (arm64)
+CodeDirectory v=20500 size=392581 flags=0x10000(runtime) hashes=12257+7 location=embedded
+Hash type=sha256 size=32
+CandidateCDHash sha256=dc5fa4a642994a7ad767573214d48f8b012fc287
+CandidateCDHashFull sha256=dc5fa4a642994a7ad767573214d48f8b012fc287e801beb6a0c9d40c9378714d
+Hash choices=sha256
+CMSDigest=dc5fa4a642994a7ad767573214d48f8b012fc287e801beb6a0c9d40c9378714d
+CMSDigestType=2
+CDHash=dc5fa4a642994a7ad767573214d48f8b012fc287
+Signature size=9046
+Authority=Developer ID Application: OpenAI OpCo, LLC (2DC432GLL2)
+Authority=Developer ID Certification Authority
+Authority=Apple Root CA
+Timestamp=30 Jul 2026 at 6:44:42 PM
+Info.plist=not bound
+TeamIdentifier=2DC432GLL2
+Runtime Version=15.5.0
+Sealed Resources=none
+Internal requirements count=1 size=188

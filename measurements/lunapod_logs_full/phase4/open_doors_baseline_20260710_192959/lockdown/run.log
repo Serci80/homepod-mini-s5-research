@@ -1,0 +1,346 @@
+BUILD lockdown_domain_sweep
+LOGDIR=/Users/<USER>/Desktop/LunaPod_Export/logs/phase4/open_doors_baseline_20260710_192959/lockdown
+SCENARIO=baseline
+UDID=<YOUR_UDID>
+SWEEP_START	lockdown_domain_sweep
+RUN_ID	baseline_pass1
+PASS	1
+OUTDIR	/Users/<USER>/Desktop/LunaPod_Export/logs/phase4/open_doors_baseline_20260710_192959/lockdown
+DOMAINS_FILE	/Users/<USER>/Desktop/LunaPod_Export/tools/lockdown_domain_candidates.txt
+DOMAIN_COUNT	56
+TARGET_PRODUCT_TYPE	AudioAccessory5,1
+PAIRING_REQUIRED	yes
+DDI_REQUIRED	no
+DEVELOPER_MODE_REQUIRED	no_for_lockdown_getvalue
+AMDeviceIsPaired	1
+DOMAIN	domain=(global)	status=OK	keys=45	response_size=45	pass=1	requery=single	plist_saved=yes	api=AMDeviceCopyValue	err_code=0	detail=-
+KEY	domain=(global)	key=TrustedHostAttached	type=CFBoolean	size=1
+KEY	domain=(global)	key=CPUArchitecture	type=CFString	size=6
+KEY	domain=(global)	key=ProductionSOC	type=CFBoolean	size=1
+KEY	domain=(global)	key=BasebandStatus	type=CFString	size=20
+KEY	domain=(global)	key=ProductVersion	type=CFString	size=4
+KEY	domain=(global)	key=PairRecordProtectionClass	type=CFNumber	size=1
+KEY	domain=(global)	key=SoftwareBehavior	type=CFData	size=16
+KEY	domain=(global)	key=ProtocolVersion	type=CFString	size=1
+KEY	domain=(global)	key=HumanReadableProductVersionString	type=CFString	size=4
+KEY	domain=(global)	key=UniqueChipID	type=CFNumber	size=1
+KEY	domain=(global)	key=FirmwareVersion	type=CFString	size=17
+KEY	domain=(global)	key=DeviceClass	type=CFString	size=14
+KEY	domain=(global)	key=ProductName	type=CFString	size=10
+KEY	domain=(global)	key=SerialNumber	type=CFString	size=12
+KEY	domain=(global)	key=TimeZoneOffsetFromUTC	type=CFNumber	size=1
+KEY	domain=(global)	key=TimeIntervalSince1970	type=CFNumber	size=1
+KEY	domain=(global)	key=ChipID	type=CFNumber	size=1
+KEY	domain=(global)	key=EthernetAddress	type=CFString	size=17
+KEY	domain=(global)	key=NonVolatileRAM	type=CFDictionary	size=9
+KEY	domain=(global)	key=BoardId	type=CFNumber	size=1
+KEY	domain=(global)	key=DieID	type=CFNumber	size=1
+KEY	domain=(global)	key=HostAttached	type=CFBoolean	size=1
+KEY	domain=(global)	key=HardwarePlatform	type=CFString	size=5
+KEY	domain=(global)	key=TimeZone	type=CFString	size=13
+KEY	domain=(global)	key=DeviceColor	type=CFString	size=1
+KEY	domain=(global)	key=SoftwareBundleVersion	type=CFString	size=0
+KEY	domain=(global)	key=TelephonyCapability	type=CFBoolean	size=1
+KEY	domain=(global)	key=PasswordProtected	type=CFBoolean	size=1
+KEY	domain=(global)	key=UniqueDeviceID	type=CFString	size=25
+KEY	domain=(global)	key=Uses24HourClock	type=CFBoolean	size=1
+KEY	domain=(global)	key=MLBSerialNumber	type=CFString	size=17
+KEY	domain=(global)	key=WiFiAddress	type=CFString	size=17
+KEY	domain=(global)	key=RegionInfo	type=CFString	size=3
+KEY	domain=(global)	key=BootSessionID	type=CFString	size=36
+KEY	domain=(global)	key=BluetoothAddress	type=CFString	size=17
+KEY	domain=(global)	key=ModelNumber	type=CFString	size=5
+KEY	domain=(global)	key=ActivationState	type=CFString	size=9
+KEY	domain=(global)	key=PartitionType	type=CFString	size=21
+KEY	domain=(global)	key=BrickState	type=CFBoolean	size=1
+KEY	domain=(global)	key=SupportedDeviceFamilies	type=CFArray	size=1
+KEY	domain=(global)	key=DeviceName	type=CFString	size=7
+KEY	domain=(global)	key=BuildVersion	type=CFString	size=6
+KEY	domain=(global)	key=UseRaptorCerts	type=CFBoolean	size=1
+KEY	domain=(global)	key=HardwareModel	type=CFString	size=6
+KEY	domain=(global)	key=ProductType	type=CFString	size=17
+DOMAIN	domain=com.apple.disk_usage	status=OK	keys=10	response_size=10	pass=1	requery_stable=no	plist_saved=yes	api=AMDeviceCopyValue	err_code=0	detail=-
+KEY	domain=com.apple.disk_usage	key=AmountRestoreAvailable	type=CFNumber	size=1
+KEY	domain=com.apple.disk_usage	key=AmountDataAvailable	type=CFNumber	size=1
+KEY	domain=com.apple.disk_usage	key=TotalDataCapacity	type=CFNumber	size=1
+KEY	domain=com.apple.disk_usage	key=AmountDataReserved	type=CFNumber	size=1
+KEY	domain=com.apple.disk_usage	key=TotalDataAvailable	type=CFNumber	size=1
+KEY	domain=com.apple.disk_usage	key=TotalSystemAvailable	type=CFNumber	size=1
+KEY	domain=com.apple.disk_usage	key=CalculateDiskUsage	type=CFString	size=11
+KEY	domain=com.apple.disk_usage	key=TotalDiskCapacity	type=CFNumber	size=1
+KEY	domain=com.apple.disk_usage	key=TotalSystemCapacity	type=CFNumber	size=1
+KEY	domain=com.apple.disk_usage	key=NANDInfo	type=CFData	size=35216
+DOMAIN	domain=com.apple.mobile.battery	status=OK	keys=6	response_size=6	pass=1	requery_stable=yes	plist_saved=yes	api=AMDeviceCopyValue	err_code=0	detail=-
+KEY	domain=com.apple.mobile.battery	key=HasBattery	type=CFBoolean	size=1
+KEY	domain=com.apple.mobile.battery	key=BatteryIsCharging	type=CFBoolean	size=1
+KEY	domain=com.apple.mobile.battery	key=ExternalChargeCapable	type=CFBoolean	size=1
+KEY	domain=com.apple.mobile.battery	key=BatteryCurrentCapacity	type=CFNumber	size=1
+KEY	domain=com.apple.mobile.battery	key=GasGaugeCapability	type=CFBoolean	size=1
+KEY	domain=com.apple.mobile.battery	key=ExternalConnected	type=CFBoolean	size=1
+DOMAIN	domain=com.apple.mobile.iTunes	status=OK	keys=2	response_size=2	pass=1	requery_stable=yes	plist_saved=yes	api=AMDeviceCopyValue	err_code=0	detail=-
+KEY	domain=com.apple.mobile.iTunes	key=FairPlayID	type=CFData	size=25
+KEY	domain=com.apple.mobile.iTunes	key=FairPlayGUID	type=CFString	size=25
+DOMAIN	domain=com.apple.international	status=OK	keys=4	response_size=4	pass=1	requery_stable=yes	plist_saved=yes	api=AMDeviceCopyValue	err_code=0	detail=-
+KEY	domain=com.apple.international	key=SupportedLocales	type=CFArray	size=354
+KEY	domain=com.apple.international	key=Language	type=CFString	size=5
+KEY	domain=com.apple.international	key=Locale	type=CFString	size=5
+KEY	domain=com.apple.international	key=SupportedLanguages	type=CFArray	size=44
+DOMAIN	domain=com.apple.fairplay	status=OK	keys=0	response_size=0	pass=1	requery_stable=yes	plist_saved=yes	api=AMDeviceCopyValue	err_code=0	detail=-
+DOMAIN	domain=com.apple.mobile.internal	status=OK	keys=3	response_size=3	pass=1	requery_stable=yes	plist_saved=yes	api=AMDeviceCopyValue	err_code=0	detail=-
+KEY	domain=com.apple.mobile.internal	key=IsInternal	type=CFBoolean	size=1
+KEY	domain=com.apple.mobile.internal	key=CarrierBuild	type=CFBoolean	size=1
+KEY	domain=com.apple.mobile.internal	key=UIBuild	type=CFBoolean	size=1
+DOMAIN	domain=com.apple.Accessibility	status=OK	keys=6	response_size=6	pass=1	requery_stable=yes	plist_saved=yes	api=AMDeviceCopyValue	err_code=0	detail=-
+KEY	domain=com.apple.Accessibility	key=MonoAudioEnabledByiTunes	type=CFNumber	size=1
+KEY	domain=com.apple.Accessibility	key=VoiceOverTouchEnabledByiTunes	type=CFNumber	size=1
+KEY	domain=com.apple.Accessibility	key=ClosedCaptioningEnabledByiTunes	type=CFNumber	size=1
+KEY	domain=com.apple.Accessibility	key=SpeakAutoCorrectionsEnabledByiTunes	type=CFNumber	size=1
+KEY	domain=com.apple.Accessibility	key=InvertDisplayEnabledByiTunes	type=CFNumber	size=1
+KEY	domain=com.apple.Accessibility	key=ZoomTouchEnabledByiTunes	type=CFNumber	size=1
+DOMAIN	domain=com.apple.mobile.restriction	status=OK	keys=2	response_size=2	pass=1	requery_stable=yes	plist_saved=yes	api=AMDeviceCopyValue	err_code=0	detail=-
+KEY	domain=com.apple.mobile.restriction	key=ProhibitAppInstall	type=CFBoolean	size=1
+KEY	domain=com.apple.mobile.restriction	key=ProhibitAppDelete	type=CFBoolean	size=1
+DOMAIN	domain=com.apple.mobile.user_preferences	status=OK	keys=0	response_size=0	pass=1	requery_stable=yes	plist_saved=yes	api=AMDeviceCopyValue	err_code=0	detail=-
+DOMAIN	domain=com.apple.mobile.backup	status=OK	keys=1	response_size=1	pass=1	requery_stable=yes	plist_saved=yes	api=AMDeviceCopyValue	err_code=0	detail=-
+KEY	domain=com.apple.mobile.backup	key=RequiresEncryption	type=CFNumber	size=1
+DOMAIN	domain=com.apple.mobile.data_sync	status=OK	keys=0	response_size=0	pass=1	requery_stable=yes	plist_saved=yes	api=AMDeviceCopyValue	err_code=0	detail=-
+DOMAIN	domain=com.apple.mobile.wireless_lockdown	status=OK	keys=4	response_size=4	pass=1	requery_stable=yes	plist_saved=yes	api=AMDeviceCopyValue	err_code=0	detail=-
+KEY	domain=com.apple.mobile.wireless_lockdown	key=InstanceName	type=CFString	size=57
+KEY	domain=com.apple.mobile.wireless_lockdown	key=BonjourFullServiceName	type=CFString	size=84
+KEY	domain=com.apple.mobile.wireless_lockdown	key=SupportsWifi	type=CFBoolean	size=1
+KEY	domain=com.apple.mobile.wireless_lockdown	key=SupportsWifiSyncing	type=CFBoolean	size=1
+DOMAIN	domain=com.apple.developer	status=OK	keys=0	response_size=0	pass=1	requery_stable=yes	plist_saved=yes	api=AMDeviceCopyValue	err_code=0	detail=-
+DOMAIN	domain=com.apple.iTunes	status=OK	keys=0	response_size=0	pass=1	requery_stable=yes	plist_saved=yes	api=AMDeviceCopyValue	err_code=0	detail=-
+DOMAIN	domain=com.apple.mobile.debug	status=OK	keys=0	response_size=0	pass=1	requery_stable=yes	plist_saved=yes	api=AMDeviceCopyValue	err_code=0	detail=-
+DOMAIN	domain=com.apple.mobile.tethered_sync	status=OK	keys=0	response_size=0	pass=1	requery_stable=yes	plist_saved=yes	api=AMDeviceCopyValue	err_code=0	detail=-
+DOMAIN	domain=com.apple.mobile.software_behavior	status=OK	keys=8	response_size=8	pass=1	requery_stable=yes	plist_saved=yes	api=AMDeviceCopyValue	err_code=0	detail=-
+KEY	domain=com.apple.mobile.software_behavior	key=NoWiFi	type=CFBoolean	size=1
+KEY	domain=com.apple.mobile.software_behavior	key=NoVOIP	type=CFBoolean	size=1
+KEY	domain=com.apple.mobile.software_behavior	key=ChinaBrick	type=CFBoolean	size=1
+KEY	domain=com.apple.mobile.software_behavior	key=NTSC	type=CFBoolean	size=1
+KEY	domain=com.apple.mobile.software_behavior	key=GoogleMail	type=CFBoolean	size=1
+KEY	domain=com.apple.mobile.software_behavior	key=VolumeLimit	type=CFBoolean	size=1
+KEY	domain=com.apple.mobile.software_behavior	key=ShutterClick	type=CFBoolean	size=1
+KEY	domain=com.apple.mobile.software_behavior	key=Valid	type=CFBoolean	size=1
+DOMAIN	domain=com.apple.mobile.chaperone	status=OK	keys=0	response_size=0	pass=1	requery_stable=yes	plist_saved=yes	api=AMDeviceCopyValue	err_code=0	detail=-
+DOMAIN	domain=com.apple.mobile.sync_data_class	status=OK	keys=9	response_size=9	pass=1	requery_stable=yes	plist_saved=yes	api=AMDeviceCopyValue	err_code=0	detail=-
+KEY	domain=com.apple.mobile.sync_data_class	key=Contacts	type=CFDictionary	size=0
+KEY	domain=com.apple.mobile.sync_data_class	key=DeviceHandlesDefaultCalendar	type=CFBoolean	size=1
+KEY	domain=com.apple.mobile.sync_data_class	key=DeviceSupportsClearingData	type=CFBoolean	size=1
+KEY	domain=com.apple.mobile.sync_data_class	key=SyncSupportsCalDAV	type=CFBoolean	size=1
+KEY	domain=com.apple.mobile.sync_data_class	key=Calendars	type=CFDictionary	size=0
+KEY	domain=com.apple.mobile.sync_data_class	key=Bookmarks	type=CFDictionary	size=0
+KEY	domain=com.apple.mobile.sync_data_class	key=Mail Accounts	type=CFDictionary	size=1
+KEY	domain=com.apple.mobile.sync_data_class	key=SupportsEncryptedBackups	type=CFBoolean	size=1
+KEY	domain=com.apple.mobile.sync_data_class	key=Notes	type=CFDictionary	size=0
+DOMAIN	domain=com.apple.mobile.MessagingAgent	status=OK	keys=0	response_size=0	pass=1	requery_stable=yes	plist_saved=yes	api=AMDeviceCopyValue	err_code=0	detail=-
+DOMAIN	domain=com.apple.mobile.carrier	status=OK	keys=0	response_size=0	pass=1	requery_stable=yes	plist_saved=yes	api=AMDeviceCopyValue	err_code=0	detail=-
+DOMAIN	domain=com.apple.mobile.diagnostics	status=OK	keys=0	response_size=0	pass=1	requery_stable=yes	plist_saved=yes	api=AMDeviceCopyValue	err_code=0	detail=-
+DOMAIN	domain=com.apple.mobile.mobile.config	status=OK	keys=0	response_size=0	pass=1	requery_stable=yes	plist_saved=yes	api=AMDeviceCopyValue	err_code=0	detail=-
+DOMAIN	domain=com.apple.mobile.provisioning	status=OK	keys=0	response_size=0	pass=1	requery_stable=yes	plist_saved=yes	api=AMDeviceCopyValue	err_code=0	detail=-
+DOMAIN	domain=com.apple.mobile.storage	status=OK	keys=0	response_size=0	pass=1	requery_stable=yes	plist_saved=yes	api=AMDeviceCopyValue	err_code=0	detail=-
+DOMAIN	domain=com.apple.mobile.software_update	status=OK	keys=0	response_size=0	pass=1	requery_stable=yes	plist_saved=yes	api=AMDeviceCopyValue	err_code=0	detail=-
+DOMAIN	domain=com.apple.mobile.home	status=OK	keys=0	response_size=0	pass=1	requery_stable=yes	plist_saved=yes	api=AMDeviceCopyValue	err_code=0	detail=-
+DOMAIN	domain=com.apple.mobile.homekit	status=OK	keys=0	response_size=0	pass=1	requery_stable=yes	plist_saved=yes	api=AMDeviceCopyValue	err_code=0	detail=-
+DOMAIN	domain=com.apple.mobile.lockdown	status=OK	keys=0	response_size=0	pass=1	requery_stable=yes	plist_saved=yes	api=AMDeviceCopyValue	err_code=0	detail=-
+DOMAIN	domain=com.apple.mis	status=OK	keys=0	response_size=0	pass=1	requery_stable=yes	plist_saved=yes	api=AMDeviceCopyValue	err_code=0	detail=-
+DOMAIN	domain=com.apple.misagent	status=OK	keys=0	response_size=0	pass=1	requery_stable=yes	plist_saved=yes	api=AMDeviceCopyValue	err_code=0	detail=-
+DOMAIN	domain=com.apple.afc	status=OK	keys=0	response_size=0	pass=1	requery_stable=yes	plist_saved=yes	api=AMDeviceCopyValue	err_code=0	detail=-
+DOMAIN	domain=com.apple.corecrypto	status=OK	keys=0	response_size=0	pass=1	requery_stable=yes	plist_saved=yes	api=AMDeviceCopyValue	err_code=0	detail=-
+DOMAIN	domain=com.apple.directory_manifest	status=OK	keys=0	response_size=0	pass=1	requery_stable=yes	plist_saved=yes	api=AMDeviceCopyValue	err_code=0	detail=-
+DOMAIN	domain=com.apple.preboardservice	status=OK	keys=0	response_size=0	pass=1	requery_stable=yes	plist_saved=yes	api=AMDeviceCopyValue	err_code=0	detail=-
+DOMAIN	domain=com.apple.preboardservice_v2	status=OK	keys=0	response_size=0	pass=1	requery_stable=yes	plist_saved=yes	api=AMDeviceCopyValue	err_code=0	detail=-
+DOMAIN	domain=com.apple.xpc.mobile.lockdown	status=OK	keys=0	response_size=0	pass=1	requery_stable=yes	plist_saved=yes	api=AMDeviceCopyValue	err_code=0	detail=-
+DOMAIN	domain=com.apple.mobileactivationd	status=OK	keys=0	response_size=0	pass=1	requery_stable=yes	plist_saved=yes	api=AMDeviceCopyValue	err_code=0	detail=-
+DOMAIN	domain=com.apple.mobile.installation	status=OK	keys=0	response_size=0	pass=1	requery_stable=yes	plist_saved=yes	api=AMDeviceCopyValue	err_code=0	detail=-
+DOMAIN	domain=com.apple.mobile.diagnostics_relay	status=OK	keys=0	response_size=0	pass=1	requery_stable=yes	plist_saved=yes	api=AMDeviceCopyValue	err_code=0	detail=-
+DOMAIN	domain=com.apple.mobile.network	status=OK	keys=0	response_size=0	pass=1	requery_stable=yes	plist_saved=yes	api=AMDeviceCopyValue	err_code=0	detail=-
+DOMAIN	domain=com.apple.mobile.wireless	status=OK	keys=0	response_size=0	pass=1	requery_stable=yes	plist_saved=yes	api=AMDeviceCopyValue	err_code=0	detail=-
+DOMAIN	domain=com.apple.mobile.audio	status=OK	keys=0	response_size=0	pass=1	requery_stable=yes	plist_saved=yes	api=AMDeviceCopyValue	err_code=0	detail=-
+DOMAIN	domain=com.apple.mobile.siri	status=OK	keys=0	response_size=0	pass=1	requery_stable=yes	plist_saved=yes	api=AMDeviceCopyValue	err_code=0	detail=-
+DOMAIN	domain=com.apple.mobile.voice	status=OK	keys=0	response_size=0	pass=1	requery_stable=yes	plist_saved=yes	api=AMDeviceCopyValue	err_code=0	detail=-
+DOMAIN	domain=com.apple.mobile.thermal	status=OK	keys=0	response_size=0	pass=1	requery_stable=yes	plist_saved=yes	api=AMDeviceCopyValue	err_code=0	detail=-
+DOMAIN	domain=com.apple.mobile.power	status=OK	keys=0	response_size=0	pass=1	requery_stable=yes	plist_saved=yes	api=AMDeviceCopyValue	err_code=0	detail=-
+DOMAIN	domain=com.apple.mobile.sensor	status=OK	keys=0	response_size=0	pass=1	requery_stable=yes	plist_saved=yes	api=AMDeviceCopyValue	err_code=0	detail=-
+DOMAIN	domain=com.apple.mobile.bluetooth	status=OK	keys=0	response_size=0	pass=1	requery_stable=yes	plist_saved=yes	api=AMDeviceCopyValue	err_code=0	detail=-
+DOMAIN	domain=com.apple.mobile.wifi	status=OK	keys=0	response_size=0	pass=1	requery_stable=yes	plist_saved=yes	api=AMDeviceCopyValue	err_code=0	detail=-
+DOMAIN	domain=com.apple.mobile.pairing	status=OK	keys=0	response_size=0	pass=1	requery_stable=yes	plist_saved=yes	api=AMDeviceCopyValue	err_code=0	detail=-
+DOMAIN	domain=com.apple.mobile.hub	status=OK	keys=0	response_size=0	pass=1	requery_stable=yes	plist_saved=yes	api=AMDeviceCopyValue	err_code=0	detail=-
+DOMAIN	domain=com.apple.mobile.accessory	status=OK	keys=0	response_size=0	pass=1	requery_stable=yes	plist_saved=yes	api=AMDeviceCopyValue	err_code=0	detail=-
+DOMAIN	domain=com.apple.mobile.media	status=OK	keys=0	response_size=0	pass=1	requery_stable=yes	plist_saved=yes	api=AMDeviceCopyValue	err_code=0	detail=-
+DOMAIN	domain=com.apple.mobile.airplay	status=OK	keys=0	response_size=0	pass=1	requery_stable=yes	plist_saved=yes	api=AMDeviceCopyValue	err_code=0	detail=-
+DOMAIN	domain=com.apple.mobile.spotlight	status=OK	keys=0	response_size=0	pass=1	requery_stable=yes	plist_saved=yes	api=AMDeviceCopyValue	err_code=0	detail=-
+SWEEP_END	rc=0
+SWEEP_START	lockdown_domain_sweep
+RUN_ID	baseline_pass2
+PASS	2
+OUTDIR	/Users/<USER>/Desktop/LunaPod_Export/logs/phase4/open_doors_baseline_20260710_192959/lockdown
+DOMAINS_FILE	/Users/<USER>/Desktop/LunaPod_Export/tools/lockdown_domain_candidates.txt
+DOMAIN_COUNT	56
+TARGET_PRODUCT_TYPE	AudioAccessory5,1
+PAIRING_REQUIRED	yes
+DDI_REQUIRED	no
+DEVELOPER_MODE_REQUIRED	no_for_lockdown_getvalue
+AMDeviceIsPaired	1
+DOMAIN	domain=(global)	status=OK	keys=45	response_size=45	pass=2	requery=single	plist_saved=yes	api=AMDeviceCopyValue	err_code=0	detail=-
+KEY	domain=(global)	key=TrustedHostAttached	type=CFBoolean	size=1
+KEY	domain=(global)	key=CPUArchitecture	type=CFString	size=6
+KEY	domain=(global)	key=ProductionSOC	type=CFBoolean	size=1
+KEY	domain=(global)	key=BasebandStatus	type=CFString	size=20
+KEY	domain=(global)	key=ProductVersion	type=CFString	size=4
+KEY	domain=(global)	key=PairRecordProtectionClass	type=CFNumber	size=1
+KEY	domain=(global)	key=SoftwareBehavior	type=CFData	size=16
+KEY	domain=(global)	key=ProtocolVersion	type=CFString	size=1
+KEY	domain=(global)	key=HumanReadableProductVersionString	type=CFString	size=4
+KEY	domain=(global)	key=UniqueChipID	type=CFNumber	size=1
+KEY	domain=(global)	key=FirmwareVersion	type=CFString	size=17
+KEY	domain=(global)	key=DeviceClass	type=CFString	size=14
+KEY	domain=(global)	key=ProductName	type=CFString	size=10
+KEY	domain=(global)	key=SerialNumber	type=CFString	size=12
+KEY	domain=(global)	key=TimeZoneOffsetFromUTC	type=CFNumber	size=1
+KEY	domain=(global)	key=TimeIntervalSince1970	type=CFNumber	size=1
+KEY	domain=(global)	key=ChipID	type=CFNumber	size=1
+KEY	domain=(global)	key=EthernetAddress	type=CFString	size=17
+KEY	domain=(global)	key=NonVolatileRAM	type=CFDictionary	size=9
+KEY	domain=(global)	key=BoardId	type=CFNumber	size=1
+KEY	domain=(global)	key=DieID	type=CFNumber	size=1
+KEY	domain=(global)	key=HostAttached	type=CFBoolean	size=1
+KEY	domain=(global)	key=HardwarePlatform	type=CFString	size=5
+KEY	domain=(global)	key=TimeZone	type=CFString	size=13
+KEY	domain=(global)	key=DeviceColor	type=CFString	size=1
+KEY	domain=(global)	key=SoftwareBundleVersion	type=CFString	size=0
+KEY	domain=(global)	key=TelephonyCapability	type=CFBoolean	size=1
+KEY	domain=(global)	key=PasswordProtected	type=CFBoolean	size=1
+KEY	domain=(global)	key=UniqueDeviceID	type=CFString	size=25
+KEY	domain=(global)	key=Uses24HourClock	type=CFBoolean	size=1
+KEY	domain=(global)	key=MLBSerialNumber	type=CFString	size=17
+KEY	domain=(global)	key=WiFiAddress	type=CFString	size=17
+KEY	domain=(global)	key=RegionInfo	type=CFString	size=3
+KEY	domain=(global)	key=BootSessionID	type=CFString	size=36
+KEY	domain=(global)	key=BluetoothAddress	type=CFString	size=17
+KEY	domain=(global)	key=ModelNumber	type=CFString	size=5
+KEY	domain=(global)	key=ActivationState	type=CFString	size=9
+KEY	domain=(global)	key=PartitionType	type=CFString	size=21
+KEY	domain=(global)	key=BrickState	type=CFBoolean	size=1
+KEY	domain=(global)	key=SupportedDeviceFamilies	type=CFArray	size=1
+KEY	domain=(global)	key=DeviceName	type=CFString	size=7
+KEY	domain=(global)	key=BuildVersion	type=CFString	size=6
+KEY	domain=(global)	key=UseRaptorCerts	type=CFBoolean	size=1
+KEY	domain=(global)	key=HardwareModel	type=CFString	size=6
+KEY	domain=(global)	key=ProductType	type=CFString	size=17
+DOMAIN	domain=com.apple.disk_usage	status=OK	keys=10	response_size=10	pass=2	requery_stable=no	plist_saved=yes	api=AMDeviceCopyValue	err_code=0	detail=-
+KEY	domain=com.apple.disk_usage	key=AmountRestoreAvailable	type=CFNumber	size=1
+KEY	domain=com.apple.disk_usage	key=AmountDataAvailable	type=CFNumber	size=1
+KEY	domain=com.apple.disk_usage	key=TotalDataCapacity	type=CFNumber	size=1
+KEY	domain=com.apple.disk_usage	key=AmountDataReserved	type=CFNumber	size=1
+KEY	domain=com.apple.disk_usage	key=TotalDataAvailable	type=CFNumber	size=1
+KEY	domain=com.apple.disk_usage	key=TotalSystemAvailable	type=CFNumber	size=1
+KEY	domain=com.apple.disk_usage	key=CalculateDiskUsage	type=CFString	size=11
+KEY	domain=com.apple.disk_usage	key=TotalDiskCapacity	type=CFNumber	size=1
+KEY	domain=com.apple.disk_usage	key=TotalSystemCapacity	type=CFNumber	size=1
+KEY	domain=com.apple.disk_usage	key=NANDInfo	type=CFData	size=35216
+DOMAIN	domain=com.apple.mobile.battery	status=OK	keys=6	response_size=6	pass=2	requery_stable=yes	plist_saved=yes	api=AMDeviceCopyValue	err_code=0	detail=-
+KEY	domain=com.apple.mobile.battery	key=HasBattery	type=CFBoolean	size=1
+KEY	domain=com.apple.mobile.battery	key=BatteryIsCharging	type=CFBoolean	size=1
+KEY	domain=com.apple.mobile.battery	key=ExternalChargeCapable	type=CFBoolean	size=1
+KEY	domain=com.apple.mobile.battery	key=BatteryCurrentCapacity	type=CFNumber	size=1
+KEY	domain=com.apple.mobile.battery	key=GasGaugeCapability	type=CFBoolean	size=1
+KEY	domain=com.apple.mobile.battery	key=ExternalConnected	type=CFBoolean	size=1
+DOMAIN	domain=com.apple.mobile.iTunes	status=OK	keys=2	response_size=2	pass=2	requery_stable=yes	plist_saved=yes	api=AMDeviceCopyValue	err_code=0	detail=-
+KEY	domain=com.apple.mobile.iTunes	key=FairPlayID	type=CFData	size=25
+KEY	domain=com.apple.mobile.iTunes	key=FairPlayGUID	type=CFString	size=25
+DOMAIN	domain=com.apple.international	status=OK	keys=4	response_size=4	pass=2	requery_stable=yes	plist_saved=yes	api=AMDeviceCopyValue	err_code=0	detail=-
+KEY	domain=com.apple.international	key=SupportedLocales	type=CFArray	size=354
+KEY	domain=com.apple.international	key=Language	type=CFString	size=5
+KEY	domain=com.apple.international	key=Locale	type=CFString	size=5
+KEY	domain=com.apple.international	key=SupportedLanguages	type=CFArray	size=44
+DOMAIN	domain=com.apple.fairplay	status=OK	keys=0	response_size=0	pass=2	requery_stable=yes	plist_saved=yes	api=AMDeviceCopyValue	err_code=0	detail=-
+DOMAIN	domain=com.apple.mobile.internal	status=OK	keys=3	response_size=3	pass=2	requery_stable=yes	plist_saved=yes	api=AMDeviceCopyValue	err_code=0	detail=-
+KEY	domain=com.apple.mobile.internal	key=IsInternal	type=CFBoolean	size=1
+KEY	domain=com.apple.mobile.internal	key=CarrierBuild	type=CFBoolean	size=1
+KEY	domain=com.apple.mobile.internal	key=UIBuild	type=CFBoolean	size=1
+DOMAIN	domain=com.apple.Accessibility	status=OK	keys=6	response_size=6	pass=2	requery_stable=yes	plist_saved=yes	api=AMDeviceCopyValue	err_code=0	detail=-
+KEY	domain=com.apple.Accessibility	key=MonoAudioEnabledByiTunes	type=CFNumber	size=1
+KEY	domain=com.apple.Accessibility	key=VoiceOverTouchEnabledByiTunes	type=CFNumber	size=1
+KEY	domain=com.apple.Accessibility	key=ClosedCaptioningEnabledByiTunes	type=CFNumber	size=1
+KEY	domain=com.apple.Accessibility	key=SpeakAutoCorrectionsEnabledByiTunes	type=CFNumber	size=1
+KEY	domain=com.apple.Accessibility	key=InvertDisplayEnabledByiTunes	type=CFNumber	size=1
+KEY	domain=com.apple.Accessibility	key=ZoomTouchEnabledByiTunes	type=CFNumber	size=1
+DOMAIN	domain=com.apple.mobile.restriction	status=OK	keys=2	response_size=2	pass=2	requery_stable=yes	plist_saved=yes	api=AMDeviceCopyValue	err_code=0	detail=-
+KEY	domain=com.apple.mobile.restriction	key=ProhibitAppInstall	type=CFBoolean	size=1
+KEY	domain=com.apple.mobile.restriction	key=ProhibitAppDelete	type=CFBoolean	size=1
+DOMAIN	domain=com.apple.mobile.user_preferences	status=OK	keys=0	response_size=0	pass=2	requery_stable=yes	plist_saved=yes	api=AMDeviceCopyValue	err_code=0	detail=-
+DOMAIN	domain=com.apple.mobile.backup	status=OK	keys=1	response_size=1	pass=2	requery_stable=yes	plist_saved=yes	api=AMDeviceCopyValue	err_code=0	detail=-
+KEY	domain=com.apple.mobile.backup	key=RequiresEncryption	type=CFNumber	size=1
+DOMAIN	domain=com.apple.mobile.data_sync	status=OK	keys=0	response_size=0	pass=2	requery_stable=yes	plist_saved=yes	api=AMDeviceCopyValue	err_code=0	detail=-
+DOMAIN	domain=com.apple.mobile.wireless_lockdown	status=OK	keys=4	response_size=4	pass=2	requery_stable=yes	plist_saved=yes	api=AMDeviceCopyValue	err_code=0	detail=-
+KEY	domain=com.apple.mobile.wireless_lockdown	key=InstanceName	type=CFString	size=57
+KEY	domain=com.apple.mobile.wireless_lockdown	key=BonjourFullServiceName	type=CFString	size=84
+KEY	domain=com.apple.mobile.wireless_lockdown	key=SupportsWifi	type=CFBoolean	size=1
+KEY	domain=com.apple.mobile.wireless_lockdown	key=SupportsWifiSyncing	type=CFBoolean	size=1
+DOMAIN	domain=com.apple.developer	status=OK	keys=0	response_size=0	pass=2	requery_stable=yes	plist_saved=yes	api=AMDeviceCopyValue	err_code=0	detail=-
+DOMAIN	domain=com.apple.iTunes	status=OK	keys=0	response_size=0	pass=2	requery_stable=yes	plist_saved=yes	api=AMDeviceCopyValue	err_code=0	detail=-
+DOMAIN	domain=com.apple.mobile.debug	status=OK	keys=0	response_size=0	pass=2	requery_stable=yes	plist_saved=yes	api=AMDeviceCopyValue	err_code=0	detail=-
+DOMAIN	domain=com.apple.mobile.tethered_sync	status=OK	keys=0	response_size=0	pass=2	requery_stable=yes	plist_saved=yes	api=AMDeviceCopyValue	err_code=0	detail=-
+DOMAIN	domain=com.apple.mobile.software_behavior	status=OK	keys=8	response_size=8	pass=2	requery_stable=yes	plist_saved=yes	api=AMDeviceCopyValue	err_code=0	detail=-
+KEY	domain=com.apple.mobile.software_behavior	key=NoWiFi	type=CFBoolean	size=1
+KEY	domain=com.apple.mobile.software_behavior	key=NoVOIP	type=CFBoolean	size=1
+KEY	domain=com.apple.mobile.software_behavior	key=ChinaBrick	type=CFBoolean	size=1
+KEY	domain=com.apple.mobile.software_behavior	key=NTSC	type=CFBoolean	size=1
+KEY	domain=com.apple.mobile.software_behavior	key=GoogleMail	type=CFBoolean	size=1
+KEY	domain=com.apple.mobile.software_behavior	key=VolumeLimit	type=CFBoolean	size=1
+KEY	domain=com.apple.mobile.software_behavior	key=ShutterClick	type=CFBoolean	size=1
+KEY	domain=com.apple.mobile.software_behavior	key=Valid	type=CFBoolean	size=1
+DOMAIN	domain=com.apple.mobile.chaperone	status=OK	keys=0	response_size=0	pass=2	requery_stable=yes	plist_saved=yes	api=AMDeviceCopyValue	err_code=0	detail=-
+DOMAIN	domain=com.apple.mobile.sync_data_class	status=OK	keys=9	response_size=9	pass=2	requery_stable=yes	plist_saved=yes	api=AMDeviceCopyValue	err_code=0	detail=-
+KEY	domain=com.apple.mobile.sync_data_class	key=Contacts	type=CFDictionary	size=0
+KEY	domain=com.apple.mobile.sync_data_class	key=DeviceHandlesDefaultCalendar	type=CFBoolean	size=1
+KEY	domain=com.apple.mobile.sync_data_class	key=DeviceSupportsClearingData	type=CFBoolean	size=1
+KEY	domain=com.apple.mobile.sync_data_class	key=SyncSupportsCalDAV	type=CFBoolean	size=1
+KEY	domain=com.apple.mobile.sync_data_class	key=Calendars	type=CFDictionary	size=0
+KEY	domain=com.apple.mobile.sync_data_class	key=Bookmarks	type=CFDictionary	size=0
+KEY	domain=com.apple.mobile.sync_data_class	key=Mail Accounts	type=CFDictionary	size=1
+KEY	domain=com.apple.mobile.sync_data_class	key=SupportsEncryptedBackups	type=CFBoolean	size=1
+KEY	domain=com.apple.mobile.sync_data_class	key=Notes	type=CFDictionary	size=0
+DOMAIN	domain=com.apple.mobile.MessagingAgent	status=OK	keys=0	response_size=0	pass=2	requery_stable=yes	plist_saved=yes	api=AMDeviceCopyValue	err_code=0	detail=-
+DOMAIN	domain=com.apple.mobile.carrier	status=OK	keys=0	response_size=0	pass=2	requery_stable=yes	plist_saved=yes	api=AMDeviceCopyValue	err_code=0	detail=-
+DOMAIN	domain=com.apple.mobile.diagnostics	status=OK	keys=0	response_size=0	pass=2	requery_stable=yes	plist_saved=yes	api=AMDeviceCopyValue	err_code=0	detail=-
+DOMAIN	domain=com.apple.mobile.mobile.config	status=OK	keys=0	response_size=0	pass=2	requery_stable=yes	plist_saved=yes	api=AMDeviceCopyValue	err_code=0	detail=-
+DOMAIN	domain=com.apple.mobile.provisioning	status=OK	keys=0	response_size=0	pass=2	requery_stable=yes	plist_saved=yes	api=AMDeviceCopyValue	err_code=0	detail=-
+DOMAIN	domain=com.apple.mobile.storage	status=OK	keys=0	response_size=0	pass=2	requery_stable=yes	plist_saved=yes	api=AMDeviceCopyValue	err_code=0	detail=-
+DOMAIN	domain=com.apple.mobile.software_update	status=OK	keys=0	response_size=0	pass=2	requery_stable=yes	plist_saved=yes	api=AMDeviceCopyValue	err_code=0	detail=-
+DOMAIN	domain=com.apple.mobile.home	status=OK	keys=0	response_size=0	pass=2	requery_stable=yes	plist_saved=yes	api=AMDeviceCopyValue	err_code=0	detail=-
+DOMAIN	domain=com.apple.mobile.homekit	status=OK	keys=0	response_size=0	pass=2	requery_stable=yes	plist_saved=yes	api=AMDeviceCopyValue	err_code=0	detail=-
+DOMAIN	domain=com.apple.mobile.lockdown	status=OK	keys=0	response_size=0	pass=2	requery_stable=yes	plist_saved=yes	api=AMDeviceCopyValue	err_code=0	detail=-
+DOMAIN	domain=com.apple.mis	status=OK	keys=0	response_size=0	pass=2	requery_stable=yes	plist_saved=yes	api=AMDeviceCopyValue	err_code=0	detail=-
+DOMAIN	domain=com.apple.misagent	status=OK	keys=0	response_size=0	pass=2	requery_stable=yes	plist_saved=yes	api=AMDeviceCopyValue	err_code=0	detail=-
+DOMAIN	domain=com.apple.afc	status=OK	keys=0	response_size=0	pass=2	requery_stable=yes	plist_saved=yes	api=AMDeviceCopyValue	err_code=0	detail=-
+DOMAIN	domain=com.apple.corecrypto	status=OK	keys=0	response_size=0	pass=2	requery_stable=yes	plist_saved=yes	api=AMDeviceCopyValue	err_code=0	detail=-
+DOMAIN	domain=com.apple.directory_manifest	status=OK	keys=0	response_size=0	pass=2	requery_stable=yes	plist_saved=yes	api=AMDeviceCopyValue	err_code=0	detail=-
+DOMAIN	domain=com.apple.preboardservice	status=OK	keys=0	response_size=0	pass=2	requery_stable=yes	plist_saved=yes	api=AMDeviceCopyValue	err_code=0	detail=-
+DOMAIN	domain=com.apple.preboardservice_v2	status=OK	keys=0	response_size=0	pass=2	requery_stable=yes	plist_saved=yes	api=AMDeviceCopyValue	err_code=0	detail=-
+DOMAIN	domain=com.apple.xpc.mobile.lockdown	status=OK	keys=0	response_size=0	pass=2	requery_stable=yes	plist_saved=yes	api=AMDeviceCopyValue	err_code=0	detail=-
+DOMAIN	domain=com.apple.mobileactivationd	status=OK	keys=0	response_size=0	pass=2	requery_stable=yes	plist_saved=yes	api=AMDeviceCopyValue	err_code=0	detail=-
+DOMAIN	domain=com.apple.mobile.installation	status=OK	keys=0	response_size=0	pass=2	requery_stable=yes	plist_saved=yes	api=AMDeviceCopyValue	err_code=0	detail=-
+DOMAIN	domain=com.apple.mobile.diagnostics_relay	status=OK	keys=0	response_size=0	pass=2	requery_stable=yes	plist_saved=yes	api=AMDeviceCopyValue	err_code=0	detail=-
+DOMAIN	domain=com.apple.mobile.network	status=OK	keys=0	response_size=0	pass=2	requery_stable=yes	plist_saved=yes	api=AMDeviceCopyValue	err_code=0	detail=-
+DOMAIN	domain=com.apple.mobile.wireless	status=OK	keys=0	response_size=0	pass=2	requery_stable=yes	plist_saved=yes	api=AMDeviceCopyValue	err_code=0	detail=-
+DOMAIN	domain=com.apple.mobile.audio	status=OK	keys=0	response_size=0	pass=2	requery_stable=yes	plist_saved=yes	api=AMDeviceCopyValue	err_code=0	detail=-
+DOMAIN	domain=com.apple.mobile.siri	status=OK	keys=0	response_size=0	pass=2	requery_stable=yes	plist_saved=yes	api=AMDeviceCopyValue	err_code=0	detail=-
+DOMAIN	domain=com.apple.mobile.voice	status=OK	keys=0	response_size=0	pass=2	requery_stable=yes	plist_saved=yes	api=AMDeviceCopyValue	err_code=0	detail=-
+DOMAIN	domain=com.apple.mobile.thermal	status=OK	keys=0	response_size=0	pass=2	requery_stable=yes	plist_saved=yes	api=AMDeviceCopyValue	err_code=0	detail=-
+DOMAIN	domain=com.apple.mobile.power	status=OK	keys=0	response_size=0	pass=2	requery_stable=yes	plist_saved=yes	api=AMDeviceCopyValue	err_code=0	detail=-
+DOMAIN	domain=com.apple.mobile.sensor	status=OK	keys=0	response_size=0	pass=2	requery_stable=yes	plist_saved=yes	api=AMDeviceCopyValue	err_code=0	detail=-
+DOMAIN	domain=com.apple.mobile.bluetooth	status=OK	keys=0	response_size=0	pass=2	requery_stable=yes	plist_saved=yes	api=AMDeviceCopyValue	err_code=0	detail=-
+DOMAIN	domain=com.apple.mobile.wifi	status=OK	keys=0	response_size=0	pass=2	requery_stable=yes	plist_saved=yes	api=AMDeviceCopyValue	err_code=0	detail=-
+DOMAIN	domain=com.apple.mobile.pairing	status=OK	keys=0	response_size=0	pass=2	requery_stable=yes	plist_saved=yes	api=AMDeviceCopyValue	err_code=0	detail=-
+DOMAIN	domain=com.apple.mobile.hub	status=OK	keys=0	response_size=0	pass=2	requery_stable=yes	plist_saved=yes	api=AMDeviceCopyValue	err_code=0	detail=-
+DOMAIN	domain=com.apple.mobile.accessory	status=OK	keys=0	response_size=0	pass=2	requery_stable=yes	plist_saved=yes	api=AMDeviceCopyValue	err_code=0	detail=-
+DOMAIN	domain=com.apple.mobile.media	status=OK	keys=0	response_size=0	pass=2	requery_stable=yes	plist_saved=yes	api=AMDeviceCopyValue	err_code=0	detail=-
+DOMAIN	domain=com.apple.mobile.airplay	status=OK	keys=0	response_size=0	pass=2	requery_stable=yes	plist_saved=yes	api=AMDeviceCopyValue	err_code=0	detail=-
+DOMAIN	domain=com.apple.mobile.spotlight	status=OK	keys=0	response_size=0	pass=2	requery_stable=yes	plist_saved=yes	api=AMDeviceCopyValue	err_code=0	detail=-
+SWEEP_END	rc=0
+CONVERT plist -> json
+GENERATE docs
+Wrote /Users/<USER>/Desktop/LunaPod_Export/docs/lockdown_domain_map.md /Users/<USER>/Desktop/LunaPod_Export/docs/lockdown_interesting_domains.md /Users/<USER>/Desktop/LunaPod_Export/docs/lockdown_domain_diff.md
+DONE Track1 sweep: /Users/<USER>/Desktop/LunaPod_Export/logs/phase4/open_doors_baseline_20260710_192959/lockdown

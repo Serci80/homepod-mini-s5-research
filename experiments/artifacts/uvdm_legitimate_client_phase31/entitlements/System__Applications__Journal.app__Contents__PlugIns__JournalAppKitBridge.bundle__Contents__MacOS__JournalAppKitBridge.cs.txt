@@ -1,0 +1,21 @@
+Executable=/System/Applications/Journal.app/Contents/PlugIns/JournalAppKitBridge.bundle/Contents/MacOS/JournalAppKitBridge
+Identifier=com.apple.JournalAppKitBridge
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=790 flags=0x0(none) hashes=18+3 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=5475cf76bfc71896637cef6c607924a668f86b76
+CandidateCDHashFull sha256=5475cf76bfc71896637cef6c607924a668f86b768da4f284bea8c455069361a6
+Hash choices=sha256
+CMSDigest=5475cf76bfc71896637cef6c607924a668f86b768da4f284bea8c455069361a6
+CMSDigestType=2
+CDHash=5475cf76bfc71896637cef6c607924a668f86b76
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 9:36:23 AM
+Info.plist entries=19
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=80

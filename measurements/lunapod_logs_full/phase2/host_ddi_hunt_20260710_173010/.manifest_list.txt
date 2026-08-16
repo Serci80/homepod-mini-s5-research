@@ -1,0 +1,4 @@
+/Library/Developer/DeveloperDiskImages/iOS_DDI/Restore/BuildManifest.plist
+/Library/Developer/DeveloperDiskImages/tvOS_DDI/Restore/BuildManifest.plist
+/Library/Developer/DeveloperDiskImages/watchOS_DDI/Restore/BuildManifest.plist
+/Library/Developer/DeveloperDiskImages/xrOS_DDI/Restore/BuildManifest.plist

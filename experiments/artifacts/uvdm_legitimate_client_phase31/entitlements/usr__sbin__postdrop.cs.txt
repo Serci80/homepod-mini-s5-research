@@ -1,0 +1,21 @@
+Executable=/usr/sbin/postdrop
+Identifier=com.apple.postdrop
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=2283 flags=0x0(none) hashes=66+2 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=d31e2ef186579f5bf2005c463b21cc33fcc49a0a
+CandidateCDHashFull sha256=d31e2ef186579f5bf2005c463b21cc33fcc49a0a36d24f939d4addda68a8e3a3
+Hash choices=sha256
+CMSDigest=d31e2ef186579f5bf2005c463b21cc33fcc49a0a36d24f939d4addda68a8e3a3
+CMSDigestType=2
+CDHash=d31e2ef186579f5bf2005c463b21cc33fcc49a0a
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:10:31 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=68

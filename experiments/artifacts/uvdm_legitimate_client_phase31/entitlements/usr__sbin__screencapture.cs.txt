@@ -1,0 +1,21 @@
+Executable=/usr/sbin/screencapture
+Identifier=com.apple.screencapture
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=6672 flags=0x0(none) hashes=198+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=e42e13453a6519398e6644c9359ed3f649e02f1b
+CandidateCDHashFull sha256=e42e13453a6519398e6644c9359ed3f649e02f1b09ecd74f4a36e7c69514cd8a
+Hash choices=sha256
+CMSDigest=e42e13453a6519398e6644c9359ed3f649e02f1b09ecd74f4a36e7c69514cd8a
+CMSDigestType=2
+CDHash=e42e13453a6519398e6644c9359ed3f649e02f1b
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 8:26:22 AM
+Info.plist entries=12
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=72

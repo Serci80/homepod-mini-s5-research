@@ -1,0 +1,21 @@
+Executable=/usr/libexec/cups/backend/socket
+Identifier=com.apple.socket
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=745 flags=0x0(none) hashes=18+2 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=2fe7794e842c63dff4045d7903067a5ad462b84a
+CandidateCDHashFull sha256=2fe7794e842c63dff4045d7903067a5ad462b84aa3079774ab6bd171481d83da
+Hash choices=sha256
+CMSDigest=2fe7794e842c63dff4045d7903067a5ad462b84aa3079774ab6bd171481d83da
+CMSDigestType=2
+CDHash=2fe7794e842c63dff4045d7903067a5ad462b84a
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 4:57:24 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=64

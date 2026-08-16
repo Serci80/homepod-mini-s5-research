@@ -1,0 +1,21 @@
+Executable=/usr/libexec/modelmanagerd
+Identifier=com.apple.modelmanagerd
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=16624 flags=0x0(none) hashes=509+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=b632d1e8dda5cd2ef026e52a2370b43544367111
+CandidateCDHashFull sha256=b632d1e8dda5cd2ef026e52a2370b43544367111f9cac6df350c8e87d7f24031
+Hash choices=sha256
+CMSDigest=b632d1e8dda5cd2ef026e52a2370b43544367111f9cac6df350c8e87d7f24031
+CMSDigestType=2
+CDHash=b632d1e8dda5cd2ef026e52a2370b43544367111
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:21:43 AM
+Info.plist entries=19
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=72

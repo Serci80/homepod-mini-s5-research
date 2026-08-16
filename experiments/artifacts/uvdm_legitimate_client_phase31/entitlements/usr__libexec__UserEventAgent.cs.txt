@@ -1,0 +1,21 @@
+Executable=/usr/libexec/UserEventAgent
+Identifier=com.apple.UserEventAgent
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=945 flags=0x3200(kill,enforcement,library-validation) hashes=19+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=97a68bb9f1bac7c29d11def4c83859103916888a
+CandidateCDHashFull sha256=97a68bb9f1bac7c29d11def4c83859103916888a18ef605b52217299418005a7
+Hash choices=sha256
+CMSDigest=97a68bb9f1bac7c29d11def4c83859103916888a18ef605b52217299418005a7
+CMSDigestType=2
+CDHash=97a68bb9f1bac7c29d11def4c83859103916888a
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 4:44:35 AM
+Info.plist entries=2
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=72

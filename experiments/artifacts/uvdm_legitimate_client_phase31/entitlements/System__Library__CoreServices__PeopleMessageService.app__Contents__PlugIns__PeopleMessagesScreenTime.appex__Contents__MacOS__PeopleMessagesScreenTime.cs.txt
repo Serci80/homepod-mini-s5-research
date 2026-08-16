@@ -1,0 +1,21 @@
+Executable=/System/Library/CoreServices/PeopleMessageService.app/Contents/PlugIns/PeopleMessagesScreenTime.appex/Contents/MacOS/PeopleMessagesScreenTime
+Identifier=com.apple.PeopleMessageService.ScreenTime
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=2594 flags=0x0(none) hashes=70+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=8f0f27a75488cf671a5a64a97e45e8ba53a9d9de
+CandidateCDHashFull sha256=8f0f27a75488cf671a5a64a97e45e8ba53a9d9def24a3f6b4b24a6653a149512
+Hash choices=sha256
+CMSDigest=8f0f27a75488cf671a5a64a97e45e8ba53a9d9def24a3f6b4b24a6653a149512
+CMSDigestType=2
+CDHash=8f0f27a75488cf671a5a64a97e45e8ba53a9d9de
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 9:58:55 AM
+Info.plist entries=33
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=92

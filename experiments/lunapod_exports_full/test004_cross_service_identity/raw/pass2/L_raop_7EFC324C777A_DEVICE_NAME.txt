@@ -1,0 +1,5 @@
+Lookup 7EFC324C777A@<DEVICE_NAME>._raop._tcp.local.
+DATE: ---Sun 12 Jul 2026---
+16:34:33.997  ...STARTING...
+16:34:34.002  7EFC324C777A@<DEVICE_NAME>._raop._tcp.local. can be reached at <DEVICE_NAME>.local.:7000 (interface 11)
+ cn=0,1,2,3 da=true et=0,3,5 ft=0x4A7FDFD5,0x3C177FDE sf=0x644 md=0,1,2 am=AppleTV14,1 pk=40a4d7b8362294d604f4e2f7a854b33c1c63aee6696b74b2ddc21550ea2fc39f tp=UDP vn=65537 vs=980.58.1 ov=27.0 vv=1

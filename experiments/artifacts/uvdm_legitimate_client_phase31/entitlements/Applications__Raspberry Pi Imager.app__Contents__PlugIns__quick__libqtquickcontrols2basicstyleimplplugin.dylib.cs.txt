@@ -1,0 +1,21 @@
+Executable=/Applications/Raspberry Pi Imager.app/Contents/PlugIns/quick/libqtquickcontrols2basicstyleimplplugin.dylib
+Identifier=libqtquickcontrols2basicstyleimplplugin
+Format=Mach-O universal (x86_64 arm64)
+CodeDirectory v=20500 size=627 flags=0x10000(runtime) hashes=13+2 location=embedded
+Hash type=sha256 size=32
+CandidateCDHash sha256=2f8b6b006dd106aa8d86bf3fbdd90d72717c22ee
+CandidateCDHashFull sha256=2f8b6b006dd106aa8d86bf3fbdd90d72717c22eeccd57a401f064c6e3068103e
+Hash choices=sha256
+CMSDigest=2f8b6b006dd106aa8d86bf3fbdd90d72717c22eeccd57a401f064c6e3068103e
+CMSDigestType=2
+CDHash=2f8b6b006dd106aa8d86bf3fbdd90d72717c22ee
+Signature size=8999
+Authority=Developer ID Application: Raspberry Pi Trading Ltd (8RDZTRXE62)
+Authority=Developer ID Certification Authority
+Authority=Apple Root CA
+Timestamp=21 Jul 2025 at 12:03:03 PM
+Info.plist=not bound
+TeamIdentifier=8RDZTRXE62
+Runtime Version=14.4.0
+Sealed Resources=none
+Internal requirements count=1 size=200

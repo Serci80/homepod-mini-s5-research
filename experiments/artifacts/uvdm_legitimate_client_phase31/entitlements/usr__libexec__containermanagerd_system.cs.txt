@@ -1,0 +1,22 @@
+Executable=/usr/libexec/containermanagerd_system
+Identifier=com.apple.containermanagerd_system
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20500 size=643 flags=0x12000(library-validation,runtime) hashes=9+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=24817090527e064cf676ced96056cb4728215a88
+CandidateCDHashFull sha256=24817090527e064cf676ced96056cb4728215a881681d0f2ec2d23cc370ebe30
+Hash choices=sha256
+CMSDigest=24817090527e064cf676ced96056cb4728215a881681d0f2ec2d23cc370ebe30
+CMSDigestType=2
+CDHash=24817090527e064cf676ced96056cb4728215a88
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=12 Nov 2025 at 5:53:43 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Runtime Version=26.2.0
+Sealed Resources=none
+Internal requirements count=1 size=84

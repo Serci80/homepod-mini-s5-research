@@ -1,0 +1,40 @@
+=== ifaces ===
+en12: flags=8863<UP,BROADCAST,SMART,RUNNING,SIMPLEX,MULTICAST> mtu 1500
+	options=404<VLAN_MTU,CHANNEL_IO>
+	ether <MAC_REDACTED>
+	inet6 <PRIVATE_IPV6>n12 prefixlen 64 scopeid 0x14 
+	nd6 options=201<PERFORMNUD,DAD>
+	media: autoselect
+	status: active
+en13: flags=8863<UP,BROADCAST,SMART,RUNNING,SIMPLEX,MULTICAST> mtu 1500
+	options=404<VLAN_MTU,CHANNEL_IO>
+	ether <MAC_REDACTED>
+	inet6 <PRIVATE_IPV6>n13 prefixlen 64 secured scopeid 0x15 
+	inet <PRIVATE_IP> netmask 0xffff0000 broadcast <PRIVATE_IP>
+	nd6 options=201<PERFORMNUD,DAD>
+	media: autoselect (100baseTX <full-duplex>)
+	status: active
+=== traffic burst ===
+tcp49153_1=ok
+tcp7000_1=fail
+tcp49153_2=ok
+tcp7000_2=fail
+tcp49153_3=ok
+tcp7000_3=fail
+tcp49153_4=ok
+tcp7000_4=fail
+tcp49153_5=ok
+tcp7000_5=fail
+tcp49153_6=ok
+tcp7000_6=fail
+tcp49153_7=ok
+tcp7000_7=fail
+tcp49153_8=ok
+tcp7000_8=fail
+Name       Mtu   Network       Address            Ipkts Ierrs     Ibytes    Opkts Oerrs     Obytes  Coll
+en12       1500  <Link#20>   <MAC_REDACTED>     6955     0    1050473     6345     0     998058     0
+en12       1500  macbook-air <PRIVATE_IPV6>     6955     -    1050473     6345     -     998058     -
+Name       Mtu   Network       Address            Ipkts Ierrs     Ibytes    Opkts Oerrs     Obytes  Coll
+en13       1500  <Link#21>   <MAC_REDACTED>      794     0     180243      259     0     100670     0
+en13       1500  macbook-air <PRIVATE_IPV6>      794     -     180243      259     -     100670     -
+en13       1500  169.254       macbook-air-von      794     -     180243      259     -     100670     -

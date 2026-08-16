@@ -1,0 +1,12 @@
+   • Address location          dylib=/System/Library/PrivateFrameworks/AirPlayReceiver.framework/AirPlayReceiver section=__TEXT.__text
+0x1aa41fc08: ___62-[AirPlayReceiverPlatform _handleNowPlayingAppStartedPlaying:]_block_invoke + 176
+   • Address location          dylib=/System/Library/PrivateFrameworks/AirPlayReceiver.framework/AirPlayReceiver section=__TEXT.__text
+0x1aa515634: -[AirPlayReceiverPlatform _handleAVAudioSessionServicesReset:] + 164
+   • Address location          dylib=/System/Library/PrivateFrameworks/AirPlayReceiver.framework/AirPlayReceiver section=__TEXT.__text
+0x1aa515918: -[AirPlayReceiverPlatform _handleAVAudioSessionInterruption:] + 544
+   • Address location          dylib=/System/Library/PrivateFrameworks/AirPlayReceiver.framework/AirPlayReceiver section=__TEXT.__text
+0x1aa517d0c: -[AirPlayReceiverPlatform _updateVolume:andMute:becauseVolumeChanged:] + 360
+   • Address location          dylib=/System/Library/PrivateFrameworks/AirPlayReceiver.framework/AirPlayReceiver section=__TEXT.__text
+0x1aa524580: __HandleSimulateUserStop + 44
+   • Address location          dylib=/System/Library/PrivateFrameworks/AirPlayReceiver.framework/AirPlayReceiver section=__TEXT.__text
+0x1aa52b190: ___AirPlayReceiverServerUpdateStatus_block_invoke + 528

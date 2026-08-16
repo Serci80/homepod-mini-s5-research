@@ -1,0 +1,21 @@
+Executable=/usr/libexec/lsd
+Identifier=com.apple.lsd
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=614 flags=0x0(none) hashes=9+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=31ddca7881e2a7866945819db8a42933be7038ed
+CandidateCDHashFull sha256=31ddca7881e2a7866945819db8a42933be7038ed20626d8c486de3dd6dd761a1
+Hash choices=sha256
+CMSDigest=31ddca7881e2a7866945819db8a42933be7038ed20626d8c486de3dd6dd761a1
+CMSDigestType=2
+CDHash=31ddca7881e2a7866945819db8a42933be7038ed
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=20 Nov 2025 at 6:30:43 AM
+Info.plist entries=1
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=64

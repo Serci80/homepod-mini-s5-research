@@ -1,0 +1,21 @@
+Executable=/Applications/OneDrive.app/Contents/PlugIns/FinderSync.appex/Contents/MacOS/FinderSync
+Identifier=com.microsoft.OneDrive.FinderSync
+Format=bundle with Mach-O universal (x86_64 arm64)
+CodeDirectory v=20500 size=781 flags=0x10000(runtime) hashes=13+7 location=embedded
+Hash type=sha256 size=32
+CandidateCDHash sha256=d0c29a2890825e0f74b1a71e251aa00ca894cee1
+CandidateCDHashFull sha256=d0c29a2890825e0f74b1a71e251aa00ca894cee1aa87bd3bd075b8393fc62c16
+Hash choices=sha256
+CMSDigest=d0c29a2890825e0f74b1a71e251aa00ca894cee1aa87bd3bd075b8393fc62c16
+CMSDigestType=2
+CDHash=d0c29a2890825e0f74b1a71e251aa00ca894cee1
+Signature size=9013
+Authority=Developer ID Application: Microsoft Corporation (UBF8T346G9)
+Authority=Developer ID Certification Authority
+Authority=Apple Root CA
+Timestamp=14 Dec 2024 at 6:09:51 AM
+Info.plist entries=26
+TeamIdentifier=UBF8T346G9
+Runtime Version=14.4.0
+Sealed Resources version=2 rules=13 files=26
+Internal requirements count=1 size=196

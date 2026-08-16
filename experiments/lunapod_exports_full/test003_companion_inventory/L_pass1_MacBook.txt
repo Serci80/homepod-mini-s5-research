@@ -1,0 +1,7 @@
+Lookup MacBook Air von <USER>._companion-link._tcp.local.
+DATE: ---Sun 12 Jul 2026---
+16:27:26.012  ...STARTING...
+16:27:26.013  MacBook\032Air\032von\032Serci._companion-link._tcp.local. can be reached at MacBook-Air-von-<USER>-2.local.:49585 (interface 11) Flags: 1
+ rpBA=<MAC_REDACTED> rpAD=293430c9d490 rpFl=0x20040 rpHN=8648300679a5 rpMac=0 rpVr=715.2
+16:27:26.013  MacBook\032Air\032von\032Serci._companion-link._tcp.local. can be reached at MacBook-Air-von-<USER>-2.local.:49585 (interface 11)
+ rpBA=<MAC_REDACTED> rpAD=293430c9d490 rpFl=0x20040 rpHN=8648300679a5 rpMac=0 rpVr=715.2

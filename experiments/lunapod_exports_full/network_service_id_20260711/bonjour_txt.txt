@@ -1,0 +1,92 @@
+===== LOOKUP: [<DEVICE_NAME>] _airplay._tcp =====
+Lookup <DEVICE_NAME>._airplay._tcp.local
+DATE: ---Sat 11 Jul 2026---
+23:31:06.026  ...STARTING...
+23:31:06.026  <DEVICE_NAME>\032(2)._airplay._tcp.local. can be reached at <DEVICE_NAME>-F434F0779F9A.local.:7000 (interface 11)
+ acl=0 btaddr=<MAC_REDACTED> deviceid=<MAC_REDACTED> c=1 fex=AMp/StBrNTwQoS54 features=0x4A7FCA00,0x3C356BD0 flags=0x80404 gid=<UUID_REDACTED>+<UUID_REDACTED> igl=1 gcgl=1 model=AudioAccessory5,1 protovers=1.1 pi=<UUID_REDACTED> psi=<UUID_REDACTED> pk=79bc7dfc766ea87d0db92fd17d56cc1765aa636a6e21c96b0954a82ff4e90775 srcvers=950.7.1 osvers=26.5 vv=1
+
+===== LOOKUP: [66721CA2BAB6@<DEVICE_NAME>] _raop._tcp =====
+Lookup 66721CA2BAB6@<DEVICE_NAME>._raop._tcp.local
+DATE: ---Sat 11 Jul 2026---
+23:31:14.037  ...STARTING...
+23:31:14.038  66721CA2BAB6@<DEVICE_NAME>\032(2)._raop._tcp.local. can be reached at <DEVICE_NAME>-F434F0779F9A.local.:7000 (interface 11)
+ cn=0,1,2,3 da=true et=0,3,5 ft=0x4A7FCA00,0x3C356BD0 sf=0x80404 md=0,1,2 am=AudioAccessory5,1 pk=79bc7dfc766ea87d0db92fd17d56cc1765aa636a6e21c96b0954a82ff4e90775 tp=UDP vn=65537 vs=950.7.1 ov=26.5 vv=1
+
+===== LOOKUP: [HomePodSensor 138543] _hap._tcp =====
+Lookup HomePodSensor 138543._hap._tcp.local
+DATE: ---Sat 11 Jul 2026---
+23:31:22.049  ...STARTING...
+23:31:22.050  HomePodSensor\032138543._hap._tcp.local. can be reached at <DEVICE_NAME>-2.local.:63879 (interface 11) Flags: 1
+ c#=2 ff=2 id=<MAC_REDACTED> md=HomePod pv=1.1 s#=4 sf=0 ci=10 sh=tADr9A==
+23:31:22.050  HomePodSensor\032138543._hap._tcp.local. can be reached at <DEVICE_NAME>-2.local.:63879 (interface 11) Flags: 1
+ c#=2 ff=2 id=<MAC_REDACTED> md=HomePod pv=1.1 s#=4 sf=0 ci=10 sh=tADr9A==
+23:31:22.050  HomePodSensor\032138543._hap._tcp.local. can be reached at <DEVICE_NAME>-2.local.:63879 (interface 11)
+ c#=2 ff=2 id=<MAC_REDACTED> md=HomePod pv=1.1 s#=4 sf=0 ci=10 sh=tADr9A==
+
+===== LOOKUP: [<DEVICE_NAME>] _companion-link._tcp =====
+Lookup <DEVICE_NAME>._companion-link._tcp.local
+DATE: ---Sat 11 Jul 2026---
+23:31:30.058  ...STARTING...
+23:31:30.059  <DEVICE_NAME>\032(2)._companion-link._tcp.local. can be reached at <DEVICE_NAME>-2.local.:49153 (interface 11) Flags: 1
+ rpMac=2 rpHN=b3f7b1029eb6 rpFl=0x62792 rpHA=04d15c6143fc rpMd=AudioAccessory5,1 rpVr=715.2 rpAD=04209c58df51 rpHI=ec2c3c66b554 rpBA=<MAC_REDACTED>
+23:31:30.059  <DEVICE_NAME>\032(2)._companion-link._tcp.local. can be reached at <DEVICE_NAME>-2.local.:49153 (interface 11) Flags: 1
+ rpMac=2 rpHN=b3f7b1029eb6 rpFl=0x62792 rpHA=04d15c6143fc rpMd=AudioAccessory5,1 rpVr=715.2 rpAD=04209c58df51 rpHI=ec2c3c66b554 rpBA=<MAC_REDACTED>
+23:31:30.059  <DEVICE_NAME>\032(2)._companion-link._tcp.local. can be reached at <DEVICE_NAME>-2.local.:49153 (interface 11)
+ rpMac=2 rpHN=b3f7b1029eb6 rpFl=0x62792 rpHA=04d15c6143fc rpMd=AudioAccessory5,1 rpVr=715.2 rpAD=04209c58df51 rpHI=ec2c3c66b554 rpBA=<MAC_REDACTED>
+
+===== LOOKUP: [70-35-60-63.1 <DEVICE_NAME>] _sleep-proxy._udp =====
+Lookup 70-35-60-63.1 <DEVICE_NAME>._sleep-proxy._udp.local
+DATE: ---Sat 11 Jul 2026---
+23:31:38.070  ...STARTING...
+23:31:38.070  70-35-60-63\.1\032<DEVICE_NAME>\032(2)._sleep-proxy._udp.local. can be reached at <DEVICE_NAME>-2.local.:65066 (interface 11) Flags: 1
+23:31:38.070  70-35-60-63\.1\032<DEVICE_NAME>\032(2)._sleep-proxy._udp.local. can be reached at <DEVICE_NAME>-2.local.:65066 (interface 11) Flags: 1
+23:31:38.070  70-35-60-63\.1\032<DEVICE_NAME>\032(2)._sleep-proxy._udp.local. can be reached at <DEVICE_NAME>-2.local.:65066 (interface 11)
+
+===== LOOKUP: [<DEVICE_NAME>] _meshcop._udp =====
+Lookup <DEVICE_NAME>._meshcop._udp.local
+DATE: ---Sat 11 Jul 2026---
+23:31:46.082  ...STARTING...
+23:31:46.084  <DEVICE_NAME>\032(2)._meshcop._udp.local. can be reached at <DEVICE_NAME>-2.local.:49153 (interface 11) Flags: 1
+ rv=1 vn=Apple mn=BorderRouter nn=MyHome1425590921 xp=�\\x1FI���C� tv=1.3.0 xa=�sXKJ\\x190� dd=�sXKJ\\x190� vp=1 sb=\\\x00\\\x00\\x0F� at=\\\x00\\\x00g���\\\x00\\\x00 pt=��N\\x04 sq=\\x0F bb=� dn=DefaultDomain
+23:31:46.084  <DEVICE_NAME>\032(2)._meshcop._udp.local. can be reached at <DEVICE_NAME>-2.local.:49153 (interface 11) Flags: 1
+ rv=1 vn=Apple mn=BorderRouter nn=MyHome1425590921 xp=�\\x1FI���C� tv=1.3.0 xa=�sXKJ\\x190� dd=�sXKJ\\x190� vp=1 sb=\\\x00\\\x00\\x0F� at=\\\x00\\\x00g���\\\x00\\\x00 pt=��N\\x04 sq=\\x0F bb=� dn=DefaultDomain
+23:31:46.084  <DEVICE_NAME>\032(2)._meshcop._udp.local. can be reached at <DEVICE_NAME>-2.local.:49153 (interface 11)
+ rv=1 vn=Apple mn=BorderRouter nn=MyHome1425590921 xp=�\\x1FI���C� tv=1.3.0 xa=�sXKJ\\x190� dd=�sXKJ\\x190� vp=1 sb=\\\x00\\\x00\\x0F� at=\\\x00\\\x00g���\\\x00\\\x00 pt=��N\\x04 sq=\\x0F bb=� dn=DefaultDomain
+
+===== LOOKUP: [<DEVICE_NAME>] _srpl-tls._tcp =====
+Lookup <DEVICE_NAME>._srpl-tls._tcp.local
+DATE: ---Sat 11 Jul 2026---
+23:31:54.094  ...STARTING...
+23:31:54.095  <DEVICE_NAME>\032(2)._srpl-tls._tcp.local. can be reached at <DEVICE_NAME>-2.local.:853 (interface 11) Flags: 1
+ dn=openthread.thread.home.arpa. pid=b3435d47fce96b1f did=805def6c4cc86df3 xpanid=c81f49e6f7da438a priority=64
+23:31:54.095  <DEVICE_NAME>\032(2)._srpl-tls._tcp.local. can be reached at <DEVICE_NAME>-2.local.:853 (interface 11) Flags: 1
+ dn=openthread.thread.home.arpa. pid=b3435d47fce96b1f did=805def6c4cc86df3 xpanid=c81f49e6f7da438a priority=64
+23:31:54.095  <DEVICE_NAME>\032(2)._srpl-tls._tcp.local. can be reached at <DEVICE_NAME>-2.local.:853 (interface 11)
+ dn=openthread.thread.home.arpa. pid=b3435d47fce96b1f did=805def6c4cc86df3 xpanid=c81f49e6f7da438a priority=64
+
+===== BROWSE _trel._udp =====
+Browsing for _trel._udp.local
+DATE: ---Sat 11 Jul 2026---
+23:32:02.107  ...STARTING...
+Timestamp     A/R    Flags  if Domain               Service Type         Instance Name
+23:32:02.108  Add        3  21 local.               _trel._udp.          8e73584b4a1930e6
+23:32:02.108  Add        3  20 local.               _trel._udp.          8e73584b4a1930e6
+23:32:02.108  Add        2  11 local.               _trel._udp.          8e73584b4a1930e6
+===== LOOKUP: [8e73584b4a1930e6] _trel._udp =====
+Lookup 8e73584b4a1930e6._trel._udp.local
+DATE: ---Sat 11 Jul 2026---
+23:32:10.119  ...STARTING...
+23:32:10.121  8e73584b4a1930e6._trel._udp.local. can be reached at <DEVICE_NAME>-2.local.:50709 (interface 11) Flags: 1
+ xa=�sXKJ\\x190� xp=�\\x1FI���C�
+23:32:10.121  8e73584b4a1930e6._trel._udp.local. can be reached at <DEVICE_NAME>-2.local.:50709 (interface 11) Flags: 1
+ xa=�sXKJ\\x190� xp=�\\x1FI���C�
+23:32:10.121  8e73584b4a1930e6._trel._udp.local. can be reached at <DEVICE_NAME>-2.local.:50709 (interface 11)
+ xa=�sXKJ\\x190� xp=�\\x1FI���C�
+
+===== BROWSE _apple-mobdev2._tcp =====
+Browsing for _apple-mobdev2._tcp.local
+DATE: ---Sat 11 Jul 2026---
+23:32:18.129  ...STARTING...
+Timestamp     A/R    Flags  if Domain               Service Type         Instance Name
+23:32:18.131  Add        3  11 local.               _apple-mobdev2._tcp. <MAC_REDACTED>@<PRIVATE_IPV6>-supportsRP-24
+23:32:18.131  Add        2  11 local.               _apple-mobdev2._tcp. <MAC_REDACTED>@<PRIVATE_IPV6>-supportsRP-24

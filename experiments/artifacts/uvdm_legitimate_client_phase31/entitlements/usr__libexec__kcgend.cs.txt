@@ -1,0 +1,22 @@
+Executable=/usr/libexec/kcgend
+Identifier=com.apple.kcgend
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20500 size=7281 flags=0x10000(runtime) hashes=217+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=34a18c663ea7eb64b5c4289271079f086f65d47f
+CandidateCDHashFull sha256=34a18c663ea7eb64b5c4289271079f086f65d47f3d0dc0c739b9bf890f2eb689
+Hash choices=sha256
+CMSDigest=34a18c663ea7eb64b5c4289271079f086f65d47f3d0dc0c739b9bf890f2eb689
+CMSDigestType=2
+CDHash=34a18c663ea7eb64b5c4289271079f086f65d47f
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:42:04 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Runtime Version=26.2.0
+Sealed Resources=none
+Internal requirements count=1 size=64

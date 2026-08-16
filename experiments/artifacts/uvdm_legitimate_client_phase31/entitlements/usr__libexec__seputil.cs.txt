@@ -1,0 +1,21 @@
+Executable=/usr/libexec/seputil
+Identifier=com.apple.seputil
+Format=Mach-O thin (arm64e)
+CodeDirectory v=20400 size=1642 flags=0x0(none) hashes=41+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=2bf3d0b02a9b57f4b7ff782cec87605ba111247a
+CandidateCDHashFull sha256=2bf3d0b02a9b57f4b7ff782cec87605ba111247ad4639d9dba74850ba1789b01
+Hash choices=sha256
+CMSDigest=2bf3d0b02a9b57f4b7ff782cec87605ba111247ad4639d9dba74850ba1789b01
+CMSDigestType=2
+CDHash=2bf3d0b02a9b57f4b7ff782cec87605ba111247a
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=19 Nov 2025 at 6:03:49 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=68

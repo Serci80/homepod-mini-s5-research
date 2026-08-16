@@ -1,0 +1,21 @@
+Executable=/System/Library/PrivateFrameworks/StorageManagement.framework/PlugIns/DeveloperStorageExtension.appex/Contents/MacOS/DeveloperStorageExtension
+Identifier=com.apple.STMExtension.Developer
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=1081 flags=0x0(none) hashes=23+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=a46623ae98820efaa7d9a52a8116034a6d117a8f
+CandidateCDHashFull sha256=a46623ae98820efaa7d9a52a8116034a6d117a8fd2fe51d031ffe369e7d9e4c1
+Hash choices=sha256
+CMSDigest=a46623ae98820efaa7d9a52a8116034a6d117a8fd2fe51d031ffe369e7d9e4c1
+CMSDigestType=2
+CDHash=a46623ae98820efaa7d9a52a8116034a6d117a8f
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:17:12 AM
+Info.plist entries=25
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=80

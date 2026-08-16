@@ -1,0 +1,21 @@
+Executable=/System/Library/PrivateFrameworks/AmbientDisplay.framework/Versions/A/XPCServices/com.apple.AmbientDisplayAgent.xpc/Contents/MacOS/com.apple.AmbientDisplayAgent
+Identifier=com.apple.AmbientDisplayAgent
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=1142 flags=0x0(none) hashes=25+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=242dac3a72d5563884181b830ff91b46af68189d
+CandidateCDHashFull sha256=242dac3a72d5563884181b830ff91b46af68189d86ad75cc8a658fac0290fe15
+Hash choices=sha256
+CMSDigest=242dac3a72d5563884181b830ff91b46af68189d86ad75cc8a658fac0290fe15
+CMSDigestType=2
+CDHash=242dac3a72d5563884181b830ff91b46af68189d
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:15:52 AM
+Info.plist entries=22
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=80

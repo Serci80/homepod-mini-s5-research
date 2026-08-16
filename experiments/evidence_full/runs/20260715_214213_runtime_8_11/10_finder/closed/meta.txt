@@ -1,0 +1,3 @@
+utc=2026-07-15T19:44:48Z
+label=10_finder_closed
+udid=<YOUR_UDID>

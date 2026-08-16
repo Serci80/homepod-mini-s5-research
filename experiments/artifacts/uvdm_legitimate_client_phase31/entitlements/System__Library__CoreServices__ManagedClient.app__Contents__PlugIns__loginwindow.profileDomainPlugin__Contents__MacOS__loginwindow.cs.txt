@@ -1,0 +1,21 @@
+Executable=/System/Library/CoreServices/ManagedClient.app/Contents/PlugIns/loginwindow.profileDomainPlugin/Contents/MacOS/loginwindow
+Identifier=com.apple.managedclient.profileplugin.loginwindow
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=970 flags=0x0(none) hashes=23+3 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=42c171af92ac1bb1eb4e86e23a262803a428d348
+CandidateCDHashFull sha256=42c171af92ac1bb1eb4e86e23a262803a428d3486ffcf6bb2e755e77fcfc0e05
+Hash choices=sha256
+CMSDigest=42c171af92ac1bb1eb4e86e23a262803a428d3486ffcf6bb2e755e77fcfc0e05
+CMSDigestType=2
+CDHash=42c171af92ac1bb1eb4e86e23a262803a428d348
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 7:53:26 AM
+Info.plist entries=20
+TeamIdentifier=not set
+Sealed Resources version=2 rules=3 files=0
+Internal requirements count=1 size=100

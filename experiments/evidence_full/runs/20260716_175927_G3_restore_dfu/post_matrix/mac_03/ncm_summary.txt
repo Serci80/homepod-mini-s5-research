@@ -1,0 +1,1 @@
+ncm_ifaces=2 ncm_ioreg=1

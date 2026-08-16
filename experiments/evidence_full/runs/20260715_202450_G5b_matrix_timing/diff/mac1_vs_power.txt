@@ -1,0 +1,18 @@
+# MAC1 vs POWER
+
+## MAC1 (USB 0x12B0 Sink500, n=5)
+- AirPlay Browse=0/5
+- AirPlay Resolve=5/5 flags={0x180404}
+- RAOP Browse=0/5 Resolve=5/5
+- TCP :7000 = Connection refused (mac1 audio probe)
+
+## POWER (no USB, n=7)
+- AirPlay Browse=7/7
+- AirPlay Resolve=7/7 flags={0x180404}
+- RAOP Browse=7/7 Resolve=7/7
+- TCP :7000 = RTSP 200 OK AirTunes/950.7.1 (functional)
+
+## Labels
+BEWIESEN: Mac-USB unterdrückt Browse + blockiert AirPlay-TCP; Power-only Browse+RTSP offen.
+WAHRSCHEINLICH: Gatekeeper sitzt am Consumer-AirPlay-Listener/Advertising, nicht nur TXT flags (flags hier gleich 0x180404).
+SPEKULATION: sticky flags nach früherem USB-Attach.

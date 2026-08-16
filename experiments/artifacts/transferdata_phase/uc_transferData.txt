@@ -1,0 +1,139 @@
+
+AppleARMIICUserClient::transferData(AppleARMIICDevice*, IOExternalMethodArguments*):
+0xfffffe000931b124:  5f 24 03 d5   bti	c
+0xfffffe000931b128:  e0 03 01 aa   mov	x0, x1
+0xfffffe000931b12c:  48 28 40 b9   ldr	w8, [x2, #0x28]
+0xfffffe000931b130:  a8 00 00 34   cbz	w8, loc_fffffe000931b144 ; ⤵ 0x14
+0xfffffe000931b134:  48 10 40 f9   ldr	x8, [x2, #0x20]
+0xfffffe000931b138:  08 01 40 b9   ldr	w8, [x8]
+0xfffffe000931b13c:  0a 75 1e 12   and	w10, w8, #0xfffffffc
+0xfffffe000931b140:  02 00 00 14   b	loc_fffffe000931b148 ; ⤵ 0x8
+0xfffffe000931b144:  ; loc_fffffe000931b144
+0xfffffe000931b144:  0a 00 80 52   mov	w10, #0
+0xfffffe000931b148:  ; loc_fffffe000931b148
+0xfffffe000931b148:  44 60 40 b9   ldr	w4, [x2, #0x60]
+0xfffffe000931b14c:  48 38 40 b9   ldr	w8, [x2, #0x38]
+0xfffffe000931b150:  49 18 40 f9   ldr	x9, [x2, #0x30]
+0xfffffe000931b154:  24 02 00 34   cbz	w4, loc_fffffe000931b198 ; ⤵ 0x44
+0xfffffe000931b158:  45 2c 40 f9   ldr	x5, [x2, #0x58]
+0xfffffe000931b15c:  10 00 40 f9   ldr	x16, [x0]
+0xfffffe000931b160:  f1 03 00 aa   mov	x17, x0
+0xfffffe000931b164:  31 b4 f9 f2   movk	x17, #0xcda1, lsl #0x30
+0xfffffe000931b168:  30 1a c1 da   autda	x16, x17
+0xfffffe000931b16c:  11 14 81 d2   mov	x17, #0x8a0
+0xfffffe000931b170:  10 02 11 8b   add	x16, x16, x17
+0xfffffe000931b174:  0b 02 40 f9   ldr	x11, [x16]
+0xfffffe000931b178:  e6 03 10 aa   mov	x6, x16
+0xfffffe000931b17c:  41 01 00 32   orr	w1, w10, #0x1
+0xfffffe000931b180:  f0 03 0b aa   mov	x16, x11
+0xfffffe000931b184:  e2 03 08 aa   mov	x2, x8
+0xfffffe000931b188:  e3 03 09 aa   mov	x3, x9
+0xfffffe000931b18c:  f1 03 06 aa   mov	x17, x6
+0xfffffe000931b190:  f1 d7 e9 f2   movk	x17, #0x4ebf, lsl #0x30
+0xfffffe000931b194:  11 0a 1f d7   braa	x16, x17
+0xfffffe000931b198:  ; loc_fffffe000931b198
+0xfffffe000931b198:  10 00 40 f9   ldr	x16, [x0]
+0xfffffe000931b19c:  f1 03 00 aa   mov	x17, x0
+0xfffffe000931b1a0:  31 b4 f9 f2   movk	x17, #0xcda1, lsl #0x30
+0xfffffe000931b1a4:  30 1a c1 da   autda	x16, x17
+0xfffffe000931b1a8:  11 14 81 d2   mov	x17, #0x8a0
+0xfffffe000931b1ac:  10 02 11 8b   add	x16, x16, x17
+0xfffffe000931b1b0:  0b 02 40 f9   ldr	x11, [x16]
+0xfffffe000931b1b4:  e6 03 10 aa   mov	x6, x16
+0xfffffe000931b1b8:  41 01 1f 32   orr	w1, w10, #0x2
+0xfffffe000931b1bc:  f0 03 0b aa   mov	x16, x11
+0xfffffe000931b1c0:  02 00 80 d2   mov	x2, #0
+0xfffffe000931b1c4:  03 00 80 d2   mov	x3, #0
+0xfffffe000931b1c8:  e4 03 08 aa   mov	x4, x8
+0xfffffe000931b1cc:  e5 03 09 aa   mov	x5, x9
+0xfffffe000931b1d0:  f1 03 06 aa   mov	x17, x6
+0xfffffe000931b1d4:  f1 d7 e9 f2   movk	x17, #0x4ebf, lsl #0x30
+0xfffffe000931b1d8:  11 0a 1f d7   braa	x16, x17
+
+AppleARMIICUserClient::copyLogEntries(AppleARMIICDevice*, IOExternalMethodArguments*):
+0xfffffe000931b1dc:  7f 23 03 d5   pacibsp
+0xfffffe000931b1e0:  ff c3 00 d1   sub	sp, sp, #0x30
+0xfffffe000931b1e4:  f4 4f 01 a9   stp	x20, x19, [sp, #0x10]
+0xfffffe000931b1e8:  fd 7b 02 a9   stp	fp, lr, [sp, #0x20]
+0xfffffe000931b1ec:  fd 83 00 91   add	fp, sp, #0x20
+0xfffffe000931b1f0:  f3 03 02 aa   mov	x19, x2
+0xfffffe000931b1f4:  e0 03 01 aa   mov	x0, x1
+0xfffffe000931b1f8:  48 60 40 b9   ldr	w8, [x2, #0x60]
+0xfffffe000931b1fc:  e8 0f 00 b9   str	w8, [sp, #0xc]
+0xfffffe000931b200:  41 2c 40 f9   ldr	x1, [x2, #0x58]
+0xfffffe000931b204:  e2 33 00 91   add	x2, sp, #0xc
+0xfffffe000931b208:  36 fd ff 97   bl	AppleARMIICDevice::copyLogs(void*, unsigned int*)
+0xfffffe000931b20c:  a0 00 00 34   cbz	w0, loc_fffffe000931b220 ; ⤵ 0x14
+0xfffffe000931b210:  68 26 40 f9   ldr	x8, [x19, #0x48]
+0xfffffe000931b214:  68 00 00 b4   cbz	x8, loc_fffffe000931b220 ; ⤵ 0xc
+0xfffffe000931b218:  e9 0f 40 b9   ldr	w9, [sp, #0xc]
+0xfffffe000931b21c:  09 01 00 f9   str	x9, [x8]
+0xfffffe000931b220:  ; loc_fffffe000931b220
+0xfffffe000931b220:  00 00 80 52   mov	w0, #0
+0xfffffe000931b224:  fd 7b 42 a9   ldp	fp, lr, [sp, #0x20]
+0xfffffe000931b228:  f4 4f 41 a9   ldp	x20, x19, [sp, #0x10]
+0xfffffe000931b22c:  ff c3 00 91   add	sp, sp, #0x30
+0xfffffe000931b230:  ff 0f 5f d6   retab
+
+AppleARMIICUserClient::externalMethod(unsigned int, IOExternalMethodArguments*, IOExternalMethodDispatch*, OSObject*, void*):
+0xfffffe000931b234:  7f 23 03 d5   pacibsp
+0xfffffe000931b238:  f6 57 bd a9   stp	x22, x21, [sp, #-0x30]!
+0xfffffe000931b23c:  f4 4f 01 a9   stp	x20, x19, [sp, #0x10]
+0xfffffe000931b240:  fd 7b 02 a9   stp	fp, lr, [sp, #0x20]
+0xfffffe000931b244:  fd 83 00 91   add	fp, sp, #0x20
+0xfffffe000931b248:  f4 03 02 aa   mov	x20, x2
+0xfffffe000931b24c:  f5 03 01 aa   mov	x21, x1
+0xfffffe000931b250:  13 58 80 52   mov	w19, #0x2c0
+0xfffffe000931b254:  13 00 bc 72   movk	w19, #0xe000, lsl #0x10
+0xfffffe000931b258:  10 00 40 f9   ldr	x16, [x0]
+0xfffffe000931b25c:  f1 03 00 aa   mov	x17, x0
+0xfffffe000931b260:  31 b4 f9 f2   movk	x17, #0xcda1, lsl #0x30
+0xfffffe000931b264:  30 1a c1 da   autda	x16, x17
+0xfffffe000931b268:  11 d6 80 d2   mov	x17, #0x6b0
+0xfffffe000931b26c:  10 02 11 8b   add	x16, x16, x17
+0xfffffe000931b270:  08 02 40 f9   ldr	x8, [x16]
+0xfffffe000931b274:  e9 03 10 aa   mov	x9, x16
+0xfffffe000931b278:  f1 03 09 aa   mov	x17, x9
+0xfffffe000931b27c:  f1 76 f2 f2   movk	x17, #0x93b7, lsl #0x30
+0xfffffe000931b280:  11 09 3f d7   blraa	x8, x17
+0xfffffe000931b284:  21 a2 01 90   adrp	x1, 0xfffffe000c75f000
+0xfffffe000931b288:  21 60 23 91   add	x1, x1, #0x8d8 ; AppleARMIICDevice::gMetaClass
+0xfffffe000931b28c:  62 61 f2 97   bl	0xfffffe0008fb3814
+0xfffffe000931b290:  80 02 00 b4   cbz	x0, loc_fffffe000931b2e0 ; ⤵ 0x50
+0xfffffe000931b294:  bf 06 00 71   cmp	w21, #0x1
+0xfffffe000931b298:  80 01 00 54   b.eq	loc_fffffe000931b2c8 ; ⤵ 0x30
+0xfffffe000931b29c:  15 02 00 35   cbnz	w21, loc_fffffe000931b2dc ; ⤵ 0x40
+0xfffffe000931b2a0:  e1 03 00 aa   mov	x1, x0
+0xfffffe000931b2a4:  e2 03 14 aa   mov	x2, x20
+0xfffffe000931b2a8:  fd 7b 42 a9   ldp	fp, lr, [sp, #0x20]
+0xfffffe000931b2ac:  f4 4f 41 a9   ldp	x20, x19, [sp, #0x10]
+0xfffffe000931b2b0:  f6 57 c3 a8   ldp	x22, x21, [sp], #0x30
+0xfffffe000931b2b4:  ff 23 03 d5   autibsp
+0xfffffe000931b2b8:  d0 07 1e ca   eor	x16, lr, lr, lsl #0x1
+0xfffffe000931b2bc:  50 00 f0 b6   tbz	x16, #0x3e, loc_fffffe000931b2c4 ; ⤵ 0x8
+0xfffffe000931b2c0:  20 8e 38 d4   brk	#0xc471
+0xfffffe000931b2c4:  ; loc_fffffe000931b2c4
+0xfffffe000931b2c4:  98 ff ff 17   b	AppleARMIICUserClient::transferData(AppleARMIICDevice*, IOExternalMethodArguments*)
+0xfffffe000931b2c8:  ; loc_fffffe000931b2c8
+0xfffffe000931b2c8:  e1 03 00 aa   mov	x1, x0
+0xfffffe000931b2cc:  e2 03 14 aa   mov	x2, x20
+0xfffffe000931b2d0:  c3 ff ff 97   bl	AppleARMIICUserClient::copyLogEntries(AppleARMIICDevice*, IOExternalMethodArguments*)
+0xfffffe000931b2d4:  13 00 80 52   mov	w19, #0
+0xfffffe000931b2d8:  02 00 00 14   b	loc_fffffe000931b2e0 ; ⤵ 0x8
+0xfffffe000931b2dc:  ; loc_fffffe000931b2dc
+0xfffffe000931b2dc:  73 0a 00 11   add	w19, w19, #0x2
+0xfffffe000931b2e0:  ; loc_fffffe000931b2e0
+0xfffffe000931b2e0:  e0 03 13 aa   mov	x0, x19
+0xfffffe000931b2e4:  fd 7b 42 a9   ldp	fp, lr, [sp, #0x20]
+0xfffffe000931b2e8:  f4 4f 41 a9   ldp	x20, x19, [sp, #0x10]
+0xfffffe000931b2ec:  f6 57 c3 a8   ldp	x22, x21, [sp], #0x30
+0xfffffe000931b2f0:  ff 0f 5f d6   retab
+
+AppleARMIICController::MetaClass::~MetaClass():
+0xfffffe000931b2f4:  5f 24 03 d5   bti	c
+0xfffffe000931b2f8:  0a 64 f2 17   b	0xfffffe0008fb4320
+
+AppleARMIICDevice::MetaClass::~MetaClass():
+0xfffffe000931b2fc:  5f 24 03 d5   bti	c
+0xfffffe000931b300:  08 64 f2 17   b	0xfffffe0008fb4320
+

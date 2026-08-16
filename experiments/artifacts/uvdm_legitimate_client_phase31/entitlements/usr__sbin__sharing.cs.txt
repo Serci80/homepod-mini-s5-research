@@ -1,0 +1,21 @@
+Executable=/usr/sbin/sharing
+Identifier=com.apple.sharing
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=618 flags=0x0(none) hashes=14+2 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=be29f230a5d0ebbbfcdddc9e710c9cac2564bc57
+CandidateCDHashFull sha256=be29f230a5d0ebbbfcdddc9e710c9cac2564bc5707ecdf57295e4f38e437ff3a
+Hash choices=sha256
+CMSDigest=be29f230a5d0ebbbfcdddc9e710c9cac2564bc5707ecdf57295e4f38e437ff3a
+CMSDigestType=2
+CDHash=be29f230a5d0ebbbfcdddc9e710c9cac2564bc57
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 4:44:01 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=68

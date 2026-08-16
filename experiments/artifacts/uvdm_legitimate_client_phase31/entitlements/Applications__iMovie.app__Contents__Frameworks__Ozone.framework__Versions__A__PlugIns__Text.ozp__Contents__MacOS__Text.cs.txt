@@ -1,0 +1,21 @@
+Executable=/Applications/iMovie.app/Contents/Frameworks/Ozone.framework/Versions/A/PlugIns/Text.ozp/Contents/MacOS/Text
+Identifier=com.apple.motion.Text
+Format=bundle with Mach-O universal (x86_64 arm64)
+CodeDirectory v=20400 size=1497 flags=0x0(none) hashes=40+3 location=embedded
+Hash type=sha256 size=32
+CandidateCDHash sha1=a2ac1c6b2f1e931251163b1822155ad79c9bbc3b
+CandidateCDHashFull sha1=a2ac1c6b2f1e931251163b1822155ad79c9bbc3b
+CandidateCDHash sha256=7a7a98e7375d02e4b0d0afabbe31a63702486ce6
+CandidateCDHashFull sha256=7a7a98e7375d02e4b0d0afabbe31a63702486ce65ccee86933c8bedc10f8bfad
+Hash choices=sha1,sha256
+CMSDigest=254707de9e32fdf9ca635d5c5076f7a04d66eddacdb630428118639e27e68d99
+CMSDigestType=2
+CDHash=7a7a98e7375d02e4b0d0afabbe31a63702486ce6
+Signature size=4797
+Authority=Apple Mac OS Application Signing
+Authority=Apple Worldwide Developer Relations Certification Authority
+Authority=Apple Root CA
+Info.plist entries=22
+TeamIdentifier=PTN9T2S29T
+Sealed Resources version=2 rules=13 files=1
+Internal requirements count=1 size=224

@@ -1,0 +1,21 @@
+Executable=/usr/libexec/uarpassetmanagerd
+Identifier=com.apple.uarpassetmanagerd
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=3988 flags=0x0(none) hashes=114+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=c37096d6e5429d50265ca03f07b17272f8cc60b6
+CandidateCDHashFull sha256=c37096d6e5429d50265ca03f07b17272f8cc60b611fcac4823bac446e4d7fa61
+Hash choices=sha256
+CMSDigest=c37096d6e5429d50265ca03f07b17272f8cc60b611fcac4823bac446e4d7fa61
+CMSDigestType=2
+CDHash=c37096d6e5429d50265ca03f07b17272f8cc60b6
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 7:19:35 AM
+Info.plist entries=14
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=76

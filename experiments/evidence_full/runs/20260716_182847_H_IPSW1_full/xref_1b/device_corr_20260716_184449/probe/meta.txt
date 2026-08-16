@@ -1,0 +1,3 @@
+utc=2026-07-16T16:44:49Z
+label=H_IPSW1b_device_corr
+udid=<YOUR_UDID>

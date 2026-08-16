@@ -1,0 +1,21 @@
+Executable=/usr/libexec/sdfwupdater
+Identifier=com.apple.sdfwupdater
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=590 flags=0x0(none) hashes=13+2 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=cdf7a96a73df561b877cbc3fdcd2e66e9ecddb5e
+CandidateCDHashFull sha256=cdf7a96a73df561b877cbc3fdcd2e66e9ecddb5e714a3f9630649c8f53e0d67b
+Hash choices=sha256
+CMSDigest=cdf7a96a73df561b877cbc3fdcd2e66e9ecddb5e714a3f9630649c8f53e0d67b
+CMSDigestType=2
+CDHash=cdf7a96a73df561b877cbc3fdcd2e66e9ecddb5e
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 4:09:05 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=72

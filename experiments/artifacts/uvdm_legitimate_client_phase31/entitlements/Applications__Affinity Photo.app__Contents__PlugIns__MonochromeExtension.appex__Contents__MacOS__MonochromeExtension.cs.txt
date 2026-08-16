@@ -1,0 +1,23 @@
+Executable=/Applications/Affinity Photo.app/Contents/PlugIns/MonochromeExtension.appex/Contents/MacOS/MonochromeExtension
+Identifier=com.seriflabs.affinityphoto.MonochromeExtension
+Format=bundle with Mach-O universal (x86_64 arm64)
+CodeDirectory v=20500 size=3963 flags=0x10000(runtime) hashes=112+7 location=embedded
+Hash type=sha256 size=32
+CandidateCDHash sha1=6406f23aef86c69484e50837591f782c27c09ce4
+CandidateCDHashFull sha1=6406f23aef86c69484e50837591f782c27c09ce4
+CandidateCDHash sha256=0eb9fd68b7b9b824ae1e99cd5b8703ef020abb32
+CandidateCDHashFull sha256=0eb9fd68b7b9b824ae1e99cd5b8703ef020abb3231d8f392f01c32036e91aead
+Hash choices=sha1,sha256
+CMSDigest=533e9fe6fa0c7fcf878b93dd700d98a70f62c04523ee94e32bcc4ec0802a4bbc
+CMSDigestType=2
+CDHash=0eb9fd68b7b9b824ae1e99cd5b8703ef020abb32
+Signature size=9026
+Authority=Developer ID Application: Serif (Europe) Ltd. (6LVTQB9699)
+Authority=Developer ID Certification Authority
+Authority=Apple Root CA
+Timestamp=2 Nov 2023 at 11:10:37 AM
+Info.plist entries=23
+TeamIdentifier=6LVTQB9699
+Runtime Version=13.0.0
+Sealed Resources version=2 rules=13 files=77
+Internal requirements count=1 size=240

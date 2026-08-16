@@ -1,0 +1,21 @@
+Executable=/System/Library/PrivateFrameworks/WiFiPolicy.framework/XPCServices/ThreeBarsXPCService.xpc/Contents/MacOS/ThreeBarsXPCService
+Identifier=com.apple.wifi.ThreeBarsXPCService
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=635 flags=0x0(none) hashes=13+3 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=9e7111231e48d741a4d2b89a976c9b88d179857b
+CandidateCDHashFull sha256=9e7111231e48d741a4d2b89a976c9b88d179857b59e631d3091b39a7cc8d9c01
+Hash choices=sha256
+CMSDigest=9e7111231e48d741a4d2b89a976c9b88d179857b59e631d3091b39a7cc8d9c01
+CMSDigestType=2
+CDHash=9e7111231e48d741a4d2b89a976c9b88d179857b
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=15 Nov 2025 at 3:29:32 AM
+Info.plist entries=21
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=84

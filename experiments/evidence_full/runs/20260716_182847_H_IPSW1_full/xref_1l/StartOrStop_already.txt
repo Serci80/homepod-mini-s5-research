@@ -1,0 +1,42 @@
+   • Loading symbol cache file...
+0x1aa524bd8:  a8 83 5d f8   ldur	x8, [fp, #-0x28]
+0x1aa524bdc:  29 db 1e f0   adrp	x9, 0x1e808b000
+0x1aa524be0:  29 e9 44 f9   ldr	x9, [x9, #0x9d0] ; _ptr.___stack_chk_guard
+0x1aa524be4:  29 01 40 f9   ldr	x9, [x9]
+0x1aa524be8:  3f 01 08 eb   cmp	x9, x8
+0x1aa524bec:  a1 0c 00 54   b.ne	loc_1aa524d80 ; ⤵ 0x194
+0x1aa524bf0:  fd 7b 46 a9   ldp	fp, lr, [sp, #0x60]
+0x1aa524bf4:  f4 4f 45 a9   ldp	x20, x19, [sp, #0x50]
+0x1aa524bf8:  f6 57 44 a9   ldp	x22, x21, [sp, #0x40]
+0x1aa524bfc:  ff c3 01 91   add	sp, sp, #0x70
+0x1aa524c00:  ff 0f 5f d6   retab
+0x1aa524c04:  c8 f2 42 b9   ldr	w8, [x22, #0x2f0]
+0x1aa524c08:  1f c9 00 71   cmp	w8, #0x32
+0x1aa524c0c:  4c fb ff 54   b.gt	loc_1aa524b74 ; ⤴ -0x98
+0x1aa524c10:  1f 05 00 31   cmn	w8, #0x1
+0x1aa524c14:  80 0a 00 54   b.eq	loc_1aa524d64 ; ⤵ 0x150
+0x1aa524c18:  00 3d 23 f0   adrp	x0, 0x1f0cc7000
+0x1aa524c1c:  00 c0 0b 91   add	x0, x0, #0x2f0 ; _gLogCategory_AirPlayReceiverServer
+0x1aa524c20:  61 05 00 f0   adrp	x1, 0x1aa5d3000
+0x1aa524c24:  21 88 27 91   add	x1, x1, #0x9e2 ; "OSStatus _CreateAndStartAdvertiser(AirPlayReceiverServerRef)"
+0x1aa524c28:  63 05 00 f0   adrp	x3, 0x1aa5d3000
+0x1aa524c2c:  63 7c 28 91   add	x3, x3, #0xa1f ; "Advertising disabled\n"
+0x1aa524c30:  42 06 80 52   mov	w2, #0x32
+0x1aa524c34:  02 40 a0 72   movk	w2, #0x200, lsl #0x10
+0x1aa524c38:  4a 5b 15 95   bl	_LogPrintF_stub
+0x1aa524c3c:  ce ff ff 17   b	loc_1aa524b74 ; ⤴ -0xc8
+0x1aa524c40:  61 05 00 f0   adrp	x1, 0x1aa5d3000
+0x1aa524c44:  21 d4 28 91   add	x1, x1, #0xa35 ; "_CreateAndStartAdvertiser"
+0x1aa524c48:  a2 04 81 52   mov	w2, #0x825
+0x1aa524c4c:  42 00 00 14   b	loc_1aa524d54 ; ⤵ 0x108
+0x1aa524c50:  61 05 00 f0   adrp	x1, 0x1aa5d3000
+0x1aa524c54:  21 d4 28 91   add	x1, x1, #0xa35 ; "_CreateAndStartAdvertiser"
+0x1aa524c58:  e2 05 81 52   mov	w2, #0x82f
+0x1aa524c5c:  3e 00 00 14   b	loc_1aa524d54 ; ⤵ 0xf8
+0x1aa524c60:  61 05 00 f0   adrp	x1, 0x1aa5d3000
+0x1aa524c64:  21 d4 28 91   add	x1, x1, #0xa35 ; "_CreateAndStartAdvertiser"
+0x1aa524c68:  62 06 81 52   mov	w2, #0x833
+0x1aa524c6c:  3a 00 00 14   b	loc_1aa524d54 ; ⤵ 0xe8
+0x1aa524c70:  a1 05 00 90   adrp	x1, 0x1aa5d8000
+0x1aa524c74:  21 78 37 91   add	x1, x1, #0xdde ; "AirTunesDACPClient_Create"
+

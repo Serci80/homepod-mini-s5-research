@@ -1,0 +1,21 @@
+Executable=/usr/libexec/apache2/mod_proxy_ajp.so
+Identifier=com.apple.mod_proxy_ajp
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=1168 flags=0x0(none) hashes=31+2 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=99679c2077391f573df7caee1219abd3452cb89a
+CandidateCDHashFull sha256=99679c2077391f573df7caee1219abd3452cb89af1255e406f442e32cab7efd1
+Hash choices=sha256
+CMSDigest=99679c2077391f573df7caee1219abd3452cb89af1255e406f442e32cab7efd1
+CMSDigestType=2
+CDHash=99679c2077391f573df7caee1219abd3452cb89a
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:13:24 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=72

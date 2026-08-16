@@ -1,0 +1,200 @@
+Failed to get current offset to restore after writing local file record: %s
+AMRestoreModeCopyDeviceInfo
+AMRestoreModeDevice
+<AMRestoreModeDevice %p>
+_AMRestoreModeDeviceConfigureAuthInstall
+Failed to start restore
+Failed to get restore bundle path from options
+AMRecoveryModeDeviceConfigureAuthInstall
+AMRecoveryModeDeviceCopyAuthInstallPreflightOptions
+AMRecoveryModeDeviceRequestAbbreviatedSendSync
+Failed to locate restore SEP firmware
+AMRecoveryModeDevice
+_AMRecoveryModeDeviceFinalize
+<AMRecoveryModeDevice %p>
+BootedOSFDRTrustData
+Failed to create recovery OS variant , no recovery variant in options nor restore variant.
+Failed to set AppleConnect info from restore options: %d
+Failed to set AppleConnect token from restore options: %d
+FDRBootedOSTrustObjectFile
+BootedOSFDRTrustObject
+AMRAuthInstallCopyBootedOSTrustObjectOverride failed
+RecoveryMode
+%s::%s: Failed to create firmware file from restore options
+AMBootedOSResolveSystemRestoreImageOptions
+_AMRestoreModeDeviceResolveSystemRestoreImage: failed to resolve system restore Image
+You can't copy the serial number from a DFU mode device
+Failed to copy authinstall preflight options in DFU mode
+Can't restore DFU device with NULL prepared boot options
+Failed to copy auth install options in DFU mode.
+Can't restore DFU device with NULL boot options
+Can't restore device with NULL restore options
+Failed to restore device in DFU mode.
+Failed to get sep nonce from DFU mode device
+Failed to get ap nonce from DFU mode device
+Failed to get BoardID from DFU mode device
+Failed to get ChipID from DFU mode device
+Failed to copy preflight options during recovery mode restore.
+Can't restore device without flattened options
+Failed to restore device in recovery mode, libusbrestore error:%d
+Can't restore device with NULL flattened options
+AMRestorePerformRestoreModeRestoreWithError failed with error: %d
+Failed to allocate dictionary for last restore failure status
+Failed to copy last restore failure from device, error:%d
+Failed to get BoardID from restore OS device
+Failed to get ChipID from restore OS device
+Failed to get ECID from restore OS device
+Failed to get location ID from restore OS device
+Failed to create restore bundle URL from path
+Can't restore device with NULL function pointer
+Can't restore NULL proxy
+Failed to create restore OS device
+Failed to create RestoreMode device to test mux mode
+Failed to continue the restore
+Failed to start restore on device in state change
+Failed to handle restore complete from disappeared state
+Failed to kickoff restore from queue
+Failed to prepare restore options
+Failed to unzip the restore bundle
+Failed to locate restore bundle on volume
+Failed to alter restore options.
+Failed to prepare HTTP restore bundle
+Can't get AMDeviceRef since device is not in state kAMRestorableDeviceStateBootedOS
+Failed to create CFURL for the restore.plist.
+Failed to read the SystemImage key out of the restore options. It may not have been resolved.
+Failed to resolve the System Restore Image given our proxy and restore options.
+Failed to duplicate the restore args dictionary to resolve the system image path.
+Failed to create URL from restore bundle
+Failed to get path to downloaded restore bundle
+Failed to download restore bundle
+Failed to allocate final restore msg
+Failed to allocate array for pending restores
+Failed to register for libusbrestore device notifications
+DFU mode device disconnected with ECID: 0x%lX
+DFU mode device connected with ECID: 0x%lX
+Failed to create event for restore complete notification
+Failed to allocate dictionary for restore complete status
+BootedOS
+Can't restore with NULL proxy
+Can't restore NULL device
+Can't restore device with NULL proxy
+Failed to allocate dispatch queue for restore operations
+BootedOS device. Asking it for its minimum supported framework version.
+Can't return DFU mode device from NULL restorable
+Can't return DFU device since device is not in DFU mode
+Can't return DFU mode device for NULL restorable
+Failed to create new state machine for restore
+Failed to create mutable restore options
+Failed to create restore info dict
+Can't restore a device that is already busy restoring
+Can't restore device in this state - please reboot into Recovery or DFU
+Can't restore NULL AMRestorableDeviceRef
+Failed to allocate restoreBundlePathLog string
+Failed to allocate restoreBundleBuildVersionLog string
+Failed to allocate restore banner string
+Failed to allocate restore info for state machine
+Failed to allocate default restore options dictionary
+Failed to get restore bundle URL
+Failed to create URL to restore bundle
+Failed to create URL to restore build manifest
+Failed to create URL to restore directory
+Failed to normalize restore bundle URL
+_AMRecoveryModeDeviceCopyAPNonce
+_AMRecoveryModeDeviceCopyAuthInstallPreflightOptions
+_AMRecoveryModeDeviceCopyBoardConfig
+_AMRecoveryModeDeviceCopyEcid
+_AMRecoveryModeDeviceCopyEnvironmentVariableFromDevice
+_AMRecoveryModeDeviceCopyIMEI
+_AMRecoveryModeDeviceCopySEPNonce
+_AMRecoveryModeDeviceCopySerialNumber
+_AMRecoveryModeDeviceCreateWithIOService
+_AMRecoveryModeDeviceGetBoardID
+_AMRecoveryModeDeviceGetChipID
+_AMRecoveryModeDeviceGetECID
+_AMRecoveryModeDeviceGetEffectiveProductionMode
+_AMRecoveryModeDeviceGetEffectiveSecurityMode
+_AMRecoveryModeDeviceGetLocationID
+_AMRecoveryModeDeviceGetProductID
+_AMRecoveryModeDeviceGetProductType
+_AMRecoveryModeDeviceGetProductionMode
+_AMRecoveryModeDeviceGetProgress
+_AMRecoveryModeDeviceGetSecurityDomain
+_AMRecoveryModeDeviceGetSecurityEpoch
+_AMRecoveryModeDeviceGetSecurityMode
+_AMRecoveryModeDeviceGetSupportedImageFormat
+_AMRecoveryModeDeviceGetTypeID
+_AMRecoveryModeDeviceIsBootstrapOnly
+_AMRecoveryModeDeviceReboot
+_AMRecoveryModeDeviceRequestAbbreviatedSendSync
+_AMRecoveryModeDeviceSendBlindCommandToDevice
+_AMRecoveryModeDeviceSendCommandToDevice
+_AMRecoveryModeDeviceSendFileToDevice
+_AMRecoveryModeDeviceSetAutoBoot
+_AMRecoveryModeGetSoftwareBuildVersion
+_AMRestorableDeviceCopyRecoveryModeDevice
+_AMRestorableDeviceCopyRestoreModeDevice
+_AMRestorableDeviceGetRecoveryModeDevice
+_AMRestoreModeCopyDeviceInfo
+_AMRestoreModeDeviceCopyBoardConfig
+_AMRestoreModeDeviceCopyEcid
+_AMRestoreModeDeviceCopyIMEI
+_AMRestoreModeDeviceCopyMarketingPartNumber
+_AMRestoreModeDeviceCopyRestoreLog
+_AMRestoreModeDeviceCopySerialNumber
+_AMRestoreModeDeviceCreate
+_AMRestoreModeDeviceGetDeviceID
+_AMRestoreModeDeviceGetLocationID
+_AMRestoreModeDeviceGetProgress
+_AMRestoreModeDeviceGetTypeID
+_AMRestoreModeDeviceReboot
+_AMRestoreModeGetLastFailureLog
+_AMRestorePerformRecoveryModeRestore
+_AMRestorePerformRestoreModeRestore
+_AMRestorePerformRestoreModeRestoreWithError
+_AMRestoreModeDeviceGetRestoreOSCompleted
+_AMRestoreModeDeviceConnectToPortWithAttempts
+_AMRestoreModeDeviceGetFDRUserInfo
+_AMRestoreModeDeviceSetCheckpointInfo
+_AMRestoreModeDeviceGetCheckpointInfo
+_AMRestoreModeDeviceCopyChipID
+_AMRestoreModeDeviceCopyBoardID
+_AMRestoreModeDeviceGetOperation
+_AMRestoreModeDeviceCopyProductionMode
+_AMRestoreModeDeviceCopySecurityMode
+_AMRestoreModeDeviceCopyEffectiveProductionMode
+_AMRestoreModeDeviceCopyEffectiveSecurityMode
+_AMRestoreModeDeviceCopyImage4Aware
+__AMRestoreModeDeviceProgress
+_AMRestoreModeDeviceResetAuthInstallSettings
+__AMRestoreModeDeviceClassInitialize
+__AMRestoreModeDeviceFinalize
+__AMRestoreModeDeviceCopyFormattingDescription
+__AMRestoreModeDeviceCopyDebugDescription
+__AMRecoveryModeDeviceCreate
+__AMRecoveryModeDeviceClassInitialize
+_AMRecoveryModeDeviceGetImage4Aware
+_AMRecoveryModeDeviceGetOperation
+_AMRecoveryModeDeviceResetAuthInstallSettings
+__AMRecoveryModeDeviceWriteBulk
+__AMRecoveryModeDeviceOpen
+_AMRecoveryModeDeviceConfigureAuthInstall
+__AMRecoveryModeDeviceProgress
+__AMRecoveryModeDeviceFinalize
+__AMRecoveryModeDeviceCopyFormattingDescription
+__AMRecoveryModeDeviceCopyDebugDescription
+_AMRAuthInstallCopyBootedOSTrustObjectOverride
+__AMDeviceProxyCreateBootedOSProxy
+__AMBootedLockdownlessOSDeviceProxyResolveSystemRestoreImage
+__AMResolveSystemRestoreImage
+__AMRemoteServiceDeviceProxyResolveSystemRestoreImage
+__AMDFUDeviceProxyResolveSystemRestoreImage
+__AMRecoveryDeviceProxyResolveSystemRestoreImage
+__AMRestoreOSDeviceProxyResolveSystemRestoreImage
+__AMBootedOSDeviceProxyGetLocationID
+__AMBootedOSDeviceProxyGetECID
+__AMBootedOSDeviceProxyGetChipID
+__AMBootedOSDeviceProxyGetBoardID
+__AMBootedOSDeviceProxyGetEffectiveFusingInfo
+__AMBootedOSDeviceProxyCopyApNonce
+__AMBootedOSDeviceProxyCopySepNonce
+__AMBootedOSDeviceProxyGetImage4Aware

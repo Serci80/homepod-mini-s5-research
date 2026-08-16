@@ -1,0 +1,21 @@
+Executable=/usr/libexec/dspluginhelperd
+Identifier=com.apple.dspluginhelperd
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=4018 flags=0x0(none) hashes=115+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=a939f362975bcf531efd792cc719762c0c5c855d
+CandidateCDHashFull sha256=a939f362975bcf531efd792cc719762c0c5c855d21a3533587593a65cac2f0f1
+Hash choices=sha256
+CMSDigest=a939f362975bcf531efd792cc719762c0c5c855d21a3533587593a65cac2f0f1
+CMSDigestType=2
+CDHash=a939f362975bcf531efd792cc719762c0c5c855d
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 4:44:22 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=76

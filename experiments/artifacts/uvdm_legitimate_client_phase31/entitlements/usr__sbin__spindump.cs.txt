@@ -1,0 +1,21 @@
+Executable=/usr/sbin/spindump
+Identifier=com.apple.spindump
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=13931 flags=0x0(none) hashes=425+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=90547f52d8037e5115a8419a772a0a6da9eee6e2
+CandidateCDHashFull sha256=90547f52d8037e5115a8419a772a0a6da9eee6e2213ac0c22c2d68b1cb446579
+Hash choices=sha256
+CMSDigest=90547f52d8037e5115a8419a772a0a6da9eee6e2213ac0c22c2d68b1cb446579
+CMSDigestType=2
+CDHash=90547f52d8037e5115a8419a772a0a6da9eee6e2
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:05:33 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=68

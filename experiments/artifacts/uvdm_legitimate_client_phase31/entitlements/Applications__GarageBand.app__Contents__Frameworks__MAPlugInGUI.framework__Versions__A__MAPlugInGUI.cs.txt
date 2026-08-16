@@ -1,0 +1,22 @@
+Executable=/Applications/GarageBand.app/Contents/Frameworks/MAPlugInGUI.framework/Versions/A/MAPlugInGUI
+Identifier=com.apple.music.apps.MAPlugInGUI
+Format=bundle with Mach-O universal (x86_64 arm64)
+CodeDirectory v=20500 size=80140 flags=0x10000(runtime) hashes=2497+3 location=embedded
+Hash type=sha256 size=32
+CandidateCDHash sha1=29492991be1c2fabfcf9fc4950f20736424ffdaf
+CandidateCDHashFull sha1=29492991be1c2fabfcf9fc4950f20736424ffdaf
+CandidateCDHash sha256=cf6d03c60890604709bc7bbb2166f3fba6bef61e
+CandidateCDHashFull sha256=cf6d03c60890604709bc7bbb2166f3fba6bef61efe6f70031ba5f7dd60f00d1e
+Hash choices=sha1,sha256
+CMSDigest=5cd92da839c892e5918aae6ec162b10af0c65b85eebb84c820e81331824d844b
+CMSDigestType=2
+CDHash=cf6d03c60890604709bc7bbb2166f3fba6bef61e
+Signature size=4797
+Authority=Apple Mac OS Application Signing
+Authority=Apple Worldwide Developer Relations Certification Authority
+Authority=Apple Root CA
+Info.plist entries=25
+TeamIdentifier=F3LWYJ7GM7
+Runtime Version=15.0.0
+Sealed Resources version=2 rules=13 files=1352
+Internal requirements count=1 size=232

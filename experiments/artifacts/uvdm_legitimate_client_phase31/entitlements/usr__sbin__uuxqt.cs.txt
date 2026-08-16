@@ -1,0 +1,21 @@
+Executable=/usr/sbin/uuxqt
+Identifier=com.apple.uuxqt
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=1160 flags=0x0(none) hashes=31+2 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=a0ace74cb3b8e5ac9f00011ef3a12e2783559114
+CandidateCDHashFull sha256=a0ace74cb3b8e5ac9f00011ef3a12e2783559114856650bb7fed5381b80f0066
+Hash choices=sha256
+CMSDigest=a0ace74cb3b8e5ac9f00011ef3a12e2783559114856650bb7fed5381b80f0066
+CMSDigestType=2
+CDHash=a0ace74cb3b8e5ac9f00011ef3a12e2783559114
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 2:43:27 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=64

@@ -1,0 +1,21 @@
+Executable=/System/Library/PrivateFrameworks/ActionKit.framework/PlugIns/BundledIntentHandler.appex/Contents/MacOS/BundledIntentHandler
+Identifier=com.apple.ActionKit.BundledIntentHandler
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=769 flags=0x0(none) hashes=13+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=97c862475dfe2b824256690c26a8bf7d061994fa
+CandidateCDHashFull sha256=97c862475dfe2b824256690c26a8bf7d061994fac9b1dd6095546885af523bca
+Hash choices=sha256
+CMSDigest=97c862475dfe2b824256690c26a8bf7d061994fac9b1dd6095546885af523bca
+CMSDigestType=2
+CDHash=97c862475dfe2b824256690c26a8bf7d061994fa
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 9:01:56 AM
+Info.plist entries=23
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=88

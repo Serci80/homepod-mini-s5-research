@@ -7,7 +7,7 @@ set -euo pipefail
 PATH="/usr/bin:/bin:/usr/sbin:/sbin:/opt/homebrew/bin:${PATH:-}"
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
 PROBE="$ROOT/tools/service_state_probe.sh"
-UDID="${UDID:<REDACTED_DEVICE_ID>}"
+UDID="${UDID:-}"  # required: export UDID=<YOUR_UDID>
 TS="$(date +%Y%m%d_%H%M%S)"
 RUN="$ROOT/evidence/runs/${TS}_decision_chain_unplug_diff"
 mkdir -p "$RUN"/{logs,lockdown,samples}
@@ -31,7 +31,7 @@ lockdown_snap(){
   # prefer project lockdown sweep if present
   SWEEP=""
   for c in "$ROOT/../LunaPod_Export/tools/lockdown_domain_sweep" \
-           /Users/<USER>/Desktop/LunaPod_Export/tools/lockdown_domain_sweep \
+           "/Users/<USER>/Desktop/LunaPod_Export/tools/lockdown_domain_sweep" \
            "$ROOT/tools/lockdown_domain_sweep"; do
     [[ -x "$c" ]] && SWEEP="$c" && break
   done

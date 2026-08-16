@@ -1,0 +1,21 @@
+Executable=/System/Library/Frameworks/CoreAudio.framework/Versions/A/XPCServices/com.apple.audio.DriverHelper.xpc/Contents/MacOS/com.apple.audio.DriverHelper
+Identifier=com.apple.audio.DriverHelper
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=693 flags=0x0(none) hashes=11+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=2b03e74ac2cee0309c2e6493a79f2451c7310e18
+CandidateCDHashFull sha256=2b03e74ac2cee0309c2e6493a79f2451c7310e18b4e7e99318afd13b453e05db
+Hash choices=sha256
+CMSDigest=2b03e74ac2cee0309c2e6493a79f2451c7310e18b4e7e99318afd13b453e05db
+CMSDigestType=2
+CDHash=2b03e74ac2cee0309c2e6493a79f2451c7310e18
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=18 Nov 2025 at 6:15:11 AM
+Info.plist entries=22
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=76

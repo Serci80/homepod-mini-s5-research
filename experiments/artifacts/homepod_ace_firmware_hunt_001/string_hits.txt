@@ -1,0 +1,108 @@
+=== PRECISE kernelcache hits ===
+26511: %uGVDMs
+44550:/Library/Caches/com.apple.xbs/<UUID_REDACTED>/TemporaryDirectory.hVLAkr/Sources/AppleFSCompression/Compressors/Zlib/compressorKext.c
+44553:/Library/Caches/com.apple.xbs/<UUID_REDACTED>/TemporaryDirectory.hVLAkr/Sources/AppleFSCompression/Common/ChunkCompression.cpp
+51791:%s::%s(0x%x@0x%x): AppleHPMInterfaceType1::setPowerStateHPM(@0x%x) - SSPS executed, status = 0x%x
+51880:%s::%s(0x%x@0x%x): AppleTCControllerType1::setPowerStateHPM(@0x%x) - SSPS executed, status = 0x%x
+51898:hpmDisableAppleUVDMSOP
+51900:hpmDisableAppleUVDMSOPp
+52002:%s::%s(0x%x@0x%x): AppleTCController::setPowerStateHPM(@0x%x) - SSPS executed, status = 0x%x
+52003:%s::%s(0x%x@0x%x): AppleTCController::setPowerStateHPM(@0x%x) - SSPS transition to 0x%x skipped, waiting for USB
+52226:IOPortTransportProtocolAppleUVDM
+52228:handleAppleUVDMEnumUpdated
+52393:%s::%s(0x%x@0x%x): AppleHPMInterface::setPowerStateHPM(@0x%x) - SSPS executed, status = 0x%x
+52394:%s::%s(0x%x@0x%x): AppleHPMInterface::setPowerStateHPM(@0x%x) - SSPS transition to 0x%x skipped, waiting for USB
+52395:%s::%s(0x%x@0x%x): SSPS blocked due to forced usb device role and UFPf
+52588:AppleHPMARMI2C
+52589:site.AppleHPMARMI2C
+52591:usbc,cd3217
+52593:AppleHPMARMI2C::start - i2c retry interval set to: %u ms
+52594:AppleHPMARMI2C::start - Unable to read hpmlog boot-arg
+52595:AppleHPMARMI2C::start - hpmlog boot-arg: 0x%X
+52596:AppleHPMARMI2C::start - hpmI2CRetries boot-arg: %u ms
+52597:AppleHPMARMI2C::start - hpmI2CRetryInterval boot-arg: %u ms
+52599:AppleHPMARMI2C::start - no Rid found, defaulting to 0
+52601:AppleHPMARMI2C::start - hpmI2CNonCompliant boot-arg: %u
+52625:AppleHPMARMSPMI
+52626:site.AppleHPMARMSPMI
+52630:virtual bool AppleHPMARMSPMI::start(IOService *)
+52636:AppleHPMARMSPMI::start - Missing interrupt-type property, doing legacy interrupt handling, no SPMI sleep/wake support
+52637:AppleHPMARMSPMI::start - Missing interrupt property, Check the EDT, AppleHPM will not be fully functional
+52638:AppleHPMARMSPMI::start - interrupt-type and interrupts not equal length, things will not work. No SPMI slee/wake support
+52639:AppleHPMARMSPMI::start - interrupt-type isn't 32-byte aligned no interrupts at all.
+52640:AppleHPMARMSPMI::start - failed to register sleep event int
+52641:AppleHPMARMSPMI::start - failed to register wake event int
+52642:AppleHPMARMSPMI::start - RTPC disabled due to missing events or timers
+52643:AppleHPMARMSPMI::writeIECSReg - 0x%X exceeding max length of 64
+52644:AppleHPMARMSPMI::readIECSReg - 0x%X exceeding max length of 64
+52645:AppleHPMARMSPMI::writeRegs - Transaction aborted due to SPMI Driver sleeping
+52646:AppleHPMARMSPMI::readRegs - WARNING: Actual register length for addr 0x%x is shorter than expected, expected 0x%x, IECS returned 0x%x
+52647:AppleHPMARMSPMI::readRegs - Transaction aborted due to SPMI Driver sleeping
+52653:AppleHPMARMSPMI::sendHPMReset(@0x%x) - Workaround entry found, resetting port
+52654:AppleHPMARMSPMI::sendHPMReset(@0x%x) - Workaround successful, out of ADFU
+52657:AppleHPMARMSPMI::failureRegisterDump - Mode = 0x%x 0x%x 0x%x 0x%x
+52658:AppleHPMARMSPMI::failureRegisterDump - [Reg 0x2d] = 0x%x 0x%x 0x%x 0x%x
+52752:%lldus AppleUSBCController<%p>::setPowerState -  signaling SleepWake Thread (AppleAceSystemIsSleeping) - WillAckLater
+52753:AppleUSBCController<%p>::setPowerState -  signaling SleepWake Thread (AppleAceSystemIsSleeping) - WillAckLater
+52756:%lldus AppleUSBCController<%p>::setPowerState - signaling SleepWake Thread (AppleAceSystemIsWaking) - WillAckLater
+52757:AppleUSBCController<%p>::setPowerState - signaling SleepWake Thread (AppleAceSystemIsWaking) - WillAckLater
+52861:%lldus AppleUSBCController<%p : %p>::setSystemPowerState - AppleAceHWMaxPowerState delay (before transition)
+52862:AppleUSBCController<%p : %p>::setSystemPowerState - AppleAceHWMaxPowerState delay (before transition)
+52865:%lldus AppleUSBCController<%p>::setSystemPowerState - error executing 'SSPS': 0x%X
+52866:AppleUSBCController<%p>::setSystemPowerState - error executing 'SSPS': 0x%X
+52867:%lldus AppleUSBCController<%p : %p>::setSystemPowerState - AppleAceHWShutdownPowerState delay (after transition)
+52868:AppleUSBCController<%p : %p>::setSystemPowerState - AppleAceHWShutdownPowerState delay (after transition)
+52943:%lldus AppleUSBCController<%p> - USB Mode: Forced Disconnected (SPS != AppleAceHWMaxPowerState)
+52944:AppleUSBCController<%p> - USB Mode: Forced Disconnected (SPS != AppleAceHWMaxPowerState)
+75508:AppleUVDMUserClient
+75509:site.AppleUVDMUserClient
+75511:%s::%s - Provider not an AppleUVDMEndpoint
+75517:com.apple.private.AppleUVDMUserClient.access
+75545:AppleUVDMEndpointInterface
+75546:site.AppleUVDMEndpointInterface
+75577:AppleUVDMEndpoint
+75578:site.AppleUVDMEndpoint
+75583:%s::%s - [%s] Provider not IOPortTransportProtocolAppleUVDM
+75589:AppleUVDMUserClient
+75594:AppleUVDM.kext/PlugIns/AppleUVDMLib.plugin
+75624:AppleUVDMAceInterface
+75625:site.AppleUVDMAceInterface
+75629:%s::%s - No AppleUVDM version
+75661:IOPortTransportProtocolAppleUVDM
+75662:site.IOPortTransportProtocolAppleUVDM
+75676:AppleUVDM
+75725:AppleUVDMPDControllerInterface
+75726:site.AppleUVDMPDControllerInterface
+174052:<key>AppleHPMARMSPMIType1</key>
+174057:<string>AppleHPMARMSPMI</string>
+174065:<key>AppleHPMARMSPMIType2</key>
+174070:<string>AppleHPMARMSPMI</string>
+174096:<string>AppleHPMARMI2C</string>
+174107:<string>AppleHPMARMI2C</string>
+174109:<string>usbc,cd3215</string>
+174120:<string>AppleHPMARMI2C</string>
+174122:<string>usbc,cd3217</string>
+174133:<string>AppleHPMARMI2C</string>
+174159:<string>usbc,cd3217</string>
+182369:<string>AppleUVDM</string>
+182374:<string>com.apple.driver.AppleUVDM</string>
+182378:<string>AppleUVDM</string>
+182444:<string>/System/Library/Extensions/AppleUVDM.kext</string>
+182448:<string>AppleUVDM</string>
+182462:<string>AppleUVDMDriver</string>
+182467:<string>com.apple.driver.AppleUVDMDriver</string>
+182471:<string>AppleUVDMDriver</string>
+182502:<key>AppleUVDMDriver</key>
+182505:<string>com.apple.driver.AppleUVDMDriver</string>
+182507:<string>IOPortTransportProtocolAppleUVDM</string>
+182509:<string>com.apple.driver.AppleUVDMDriver</string>
+182522:<key>com.apple.driver.AppleUVDM</key>
+182554:<string>/System/Library/Extensions/AppleUVDMDriver.kext</string>
+182558:<string>AppleUVDMDriver</string>
+
+=== DeviceTree (decoded) ===
+3566:            hpm:
+3569:              hpm-class-type: 0
+3570:              compatible: "usbc,cd3217"
+3574:              usbc-flash-update: 1
+3575:              usbc-fw-personality: "HPM,24"

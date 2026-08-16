@@ -1,0 +1,21 @@
+Executable=/System/Library/Frameworks/VideoToolbox.framework/Versions/A/XPCServices/VTDecoderXPCService.xpc/Contents/MacOS/VTDecoderXPCService
+Identifier=com.apple.coremedia.videodecoder
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=633 flags=0x0(none) hashes=9+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=6d679af0db17919dbc3dff0a7bfe7a36f403b2ee
+CandidateCDHashFull sha256=6d679af0db17919dbc3dff0a7bfe7a36f403b2ee217050820ec143917694835a
+Hash choices=sha256
+CMSDigest=6d679af0db17919dbc3dff0a7bfe7a36f403b2ee217050820ec143917694835a
+CMSDigestType=2
+CDHash=6d679af0db17919dbc3dff0a7bfe7a36f403b2ee
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=15 Nov 2025 at 3:26:30 AM
+Info.plist entries=21
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=80

@@ -1,0 +1,26 @@
+# Framework-Inventar *.shim.remote
+# Log: logs/raw/20260710_151600_shim_remote_all_frameworks.txt
+
+=== MobileDevice ===
+%@.shim.remote
+.shim.remote
+
+=== remotectl ===
+(keine Treffer)
+
+=== remoted ===
+(keine Treffer)
+
+=== Apple-CLI-Suche ===
+# Log: logs/raw/20260710_151600_apple_clients_shim_search.txt
+/usr/bin/devicectl — keine shim.remote Treffer
+/usr/libexec/remotectl — nur: trampoline, rsdtrampoline, Usage-String
+
+=== Sichtbare HomePod RSD-Services (dumpstate-Inventar) ===
+com.apple.mobile.notification_proxy.remote
+com.apple.mobile.insecure_notification_proxy.remote
+com.apple.mobile.insecure_notification_proxy.shim.remote
+
+=== UsesRemoteXPC (Projekt-Inventar docs/homepod_remotectl_inventory.md) ===
+insecure_notification_proxy.remote => true
+insecure_notification_proxy.shim.remote => false

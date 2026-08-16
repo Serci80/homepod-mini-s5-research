@@ -1,0 +1,21 @@
+Executable=/System/Library/Extensions/IOAccelerator2D.plugin/Contents/MacOS/IOAccelerator2D
+Identifier=com.apple.driver.IOAccelerator2D
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=633 flags=0x0(none) hashes=13+3 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=fd9f0de81aa9dbb2cf13c00d0eb2bcd80f1db45b
+CandidateCDHashFull sha256=fd9f0de81aa9dbb2cf13c00d0eb2bcd80f1db45b9b4285985289b4741e016652
+Hash choices=sha256
+CMSDigest=fd9f0de81aa9dbb2cf13c00d0eb2bcd80f1db45b9b4285985289b4741e016652
+CMSDigestType=2
+CDHash=fd9f0de81aa9dbb2cf13c00d0eb2bcd80f1db45b
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 4:10:46 AM
+Info.plist entries=22
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=80

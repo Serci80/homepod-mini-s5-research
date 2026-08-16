@@ -1,0 +1,2 @@
+   • Searching for strings: Wired link set to
+0x1bb3333a5: "Wired link set to %s for renderer %{ptr}."	image=AirPlayReceiverKit

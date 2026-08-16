@@ -1,0 +1,45 @@
+   • Loading symbol cache file...
+0x1d33d1a48:  00 8c 17 91   add	x0, x0, #0x5e3
+0x1d33d1a4c:  fd 7b 41 a9   ldp	fp, lr, [sp, #0x10]
+0x1d33d1a50:  f4 4f c2 a8   ldp	x20, x19, [sp], #0x20
+0x1d33d1a54:  ff 23 03 d5   autibsp
+0x1d33d1a58:  d0 07 1e ca   eor	x16, lr, lr, lsl #0x1
+0x1d33d1a5c:  50 00 f0 b6   tbz	x16, #0x3e, loc_1d33d1a64 ; ⤵ 0x8
+0x1d33d1a60:  20 8e 38 d4   brk	#0xc471
+0x1d33d1a64:  ; loc_1d33d1a64
+0x1d33d1a64:  8f f2 fe 14   b	_notify_post_stub
+
+-[PBSAirPlaySettings _setPassword:]
+0x1d33d1a68:  7f 23 03 d5   pacibsp
+0x1d33d1a6c:  f6 57 bd a9   stp	x22, x21, [sp, #-0x30]!
+0x1d33d1a70:  f4 4f 01 a9   stp	x20, x19, [sp, #0x10]
+0x1d33d1a74:  fd 7b 02 a9   stp	fp, lr, [sp, #0x20]
+0x1d33d1a78:  fd 83 00 91   add	fp, sp, #0x20
+0x1d33d1a7c:  f4 03 02 aa   mov	x20, x2
+0x1d33d1a80:  f3 03 00 aa   mov	x19, x0
+0x1d33d1a84:  f6 62 0a 90   adrp	x22, 0x1e802d000
+0x1d33d1a88:  d5 56 43 f9   ldr	x21, [x22, #0x6a8] ; _ptr.TVSPreferences
+0x1d33d1a8c:  61 f3 fe 94   bl	_objc_retain_x20_stub
+0x1d33d1a90:  e0 03 15 aa   mov	x0, x21
+0x1d33d1a94:  f3 a7 01 94   bl	_objc_msgSend$sharedPineBoardServicesPreferences
+0x1d33d1a98:  fd 03 1d aa   mov	fp, fp
+0x1d33d1a9c:  49 f3 fe 94   bl	_objc_retainAutoreleasedReturnValue_stub
+0x1d33d1aa0:  f5 03 00 aa   mov	x21, x0
+0x1d33d1aa4:  c3 1e 12 f0   adrp	x3, 0x1f77ac000
+0x1d33d1aa8:  63 00 33 91   add	x3, x3, #0xcc0 ; _ptr.__NSCFConstantString
+0x1d33d1aac:  e2 03 14 aa   mov	x2, x20
+0x1d33d1ab0:  24 a5 01 94   bl	_objc_msgSend$setObject:forKey:
+0x1d33d1ab4:  13 f3 fe 94   bl	_objc_release_x21_stub
+0x1d33d1ab8:  c0 56 43 f9   ldr	x0, [x22, #0x6a8]
+0x1d33d1abc:  e9 a7 01 94   bl	_objc_msgSend$sharedPineBoardServicesPreferences
+0x1d33d1ac0:  fd 03 1d aa   mov	fp, fp
+0x1d33d1ac4:  3f f3 fe 94   bl	_objc_retainAutoreleasedReturnValue_stub
+0x1d33d1ac8:  f5 03 00 aa   mov	x21, x0
+0x1d33d1acc:  85 aa 01 94   bl	_objc_msgSend$synchronize
+0x1d33d1ad0:  0c f3 fe 94   bl	_objc_release_x21_stub
+0x1d33d1ad4:  60 0a 40 f9   ldr	x0, [x19, #0x10]
+0x1d33d1ad8:  c3 1e 12 f0   adrp	x3, 0x1f77ac000
+0x1d33d1adc:  63 80 34 91   add	x3, x3, #0xd20 ; _ptr.__NSCFConstantString
+0x1d33d1ae0:  e2 03 14 aa   mov	x2, x20
+0x1d33d1ae4:  17 a5 01 94   bl	_objc_msgSend$setObject:forKey:
+

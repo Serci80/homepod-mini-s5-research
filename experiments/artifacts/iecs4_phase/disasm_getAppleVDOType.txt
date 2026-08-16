@@ -1,0 +1,47 @@
+   • Loaded 593 symbols from cache file: /Users/<USER>/Desktop/HomePod_Recovery_Research/artifacts/kernel_extract/com.apple.driver.AppleUVDMDriver.a2s
+
+IOPortTransportProtocolAppleUVDM::getAppleVDOType(unsigned char):
+0xfffffe000a852150:  5f 24 03 d5   bti	c
+0xfffffe000a852154:  1f 20 00 71   cmp	w0, #0x8
+0xfffffe000a852158:  a8 00 00 54   b.hi	loc_fffffe000a85216c ; ⤵ 0x14
+0xfffffe000a85215c:  a8 ce fe f0   adrp	x8, 0xfffffe0008229000
+0xfffffe000a852160:  08 61 0c 91   add	x8, x8, #0x318
+0xfffffe000a852164:  00 59 60 f8   ldr	x0, [x8, w0, uxtw #0x3]
+0xfffffe000a852168:  aa 9d 9e 17   b	OSString::withCString(char const*)
+0xfffffe000a85216c:  ; loc_fffffe000a85216c
+0xfffffe000a85216c:  60 79 fe 90   adrp	x0, 0xfffffe000777e000
+0xfffffe000a852170:  00 10 28 91   add	x0, x0, #0xa04 ; "Unknown"
+0xfffffe000a852174:  a7 9d 9e 17   b	OSString::withCString(char const*)
+
+IOPortTransportProtocolAppleUVDM::finishStart(IOService*):
+0xfffffe000a852178:  7f 23 03 d5   pacibsp
+0xfffffe000a85217c:  f4 4f be a9   stp	x20, x19, [sp, #-0x20]!
+0xfffffe000a852180:  fd 7b 01 a9   stp	fp, lr, [sp, #0x10]
+0xfffffe000a852184:  fd 43 00 91   add	fp, sp, #0x10
+0xfffffe000a852188:  f3 03 00 aa   mov	x19, x0
+0xfffffe000a85218c:  a8 ce fe b0   adrp	x8, 0xfffffe0008227000
+0xfffffe000a852190:  08 7d 45 f9   ldr	x8, [x8, #0xaf8] ; __got_1355c78
+0xfffffe000a852194:  09 61 23 91   add	x9, x8, #0x8d8
+0xfffffe000a852198:  08 6d 44 f9   ldr	x8, [x8, #0x8d8]
+0xfffffe000a85219c:  f1 03 09 aa   mov	x17, x9
+0xfffffe000a8521a0:  51 42 ec f2   movk	x17, #0x6212, lsl #0x30
+0xfffffe000a8521a4:  11 09 3f d7   blraa	x8, x17
+0xfffffe000a8521a8:  f4 03 00 aa   mov	x20, x0
+0xfffffe000a8521ac:  c0 03 00 34   cbz	w0, loc_fffffe000a852224 ; ⤵ 0x78
+0xfffffe000a8521b0:  70 02 40 f9   ldr	x16, [x19]
+0xfffffe000a8521b4:  f1 03 13 aa   mov	x17, x19
+0xfffffe000a8521b8:  31 b4 f9 f2   movk	x17, #0xcda1, lsl #0x30
+0xfffffe000a8521bc:  30 1a c1 da   autda	x16, x17
+0xfffffe000a8521c0:  08 8e 43 f8   ldr	x8, [x16, #0x38]!
+0xfffffe000a8521c4:  e9 03 10 aa   mov	x9, x16
+0xfffffe000a8521c8:  e0 03 13 aa   mov	x0, x19
+0xfffffe000a8521cc:  f1 03 09 aa   mov	x17, x9
+0xfffffe000a8521d0:  91 ff ff f2   movk	x17, #0xfffc, lsl #0x30
+0xfffffe000a8521d4:  11 09 3f d7   blraa	x8, x17
+0xfffffe000a8521d8:  e8 01 01 d0   adrp	x8, 0xfffffe000c890000
+0xfffffe000a8521dc:  08 61 04 91   add	x8, x8, #0x118 ; IOPortTransportProtocolAppleUVDM::gMetaClass
+0xfffffe000a8521e0:  1f 00 08 eb   cmp	x0, x8
+0xfffffe000a8521e4:  c1 01 00 54   b.ne	loc_fffffe000a85221c ; ⤵ 0x38
+0xfffffe000a8521e8:  70 02 40 f9   ldr	x16, [x19]
+0xfffffe000a8521ec:  f1 03 13 aa   mov	x17, x19
+

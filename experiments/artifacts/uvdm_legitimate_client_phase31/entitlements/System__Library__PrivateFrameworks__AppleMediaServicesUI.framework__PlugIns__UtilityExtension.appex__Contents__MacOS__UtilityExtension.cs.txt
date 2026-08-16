@@ -1,0 +1,21 @@
+Executable=/System/Library/PrivateFrameworks/AppleMediaServicesUI.framework/PlugIns/UtilityExtension.appex/Contents/MacOS/UtilityExtension
+Identifier=com.apple.AppleMediaServicesUI.UtilityExtension
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=3976 flags=0x0(none) hashes=113+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=1d07164348ce8e9e82526d2a9e0a4811a491c9c1
+CandidateCDHashFull sha256=1d07164348ce8e9e82526d2a9e0a4811a491c9c1fb7422ceb5de6b782e6b3621
+Hash choices=sha256
+CMSDigest=1d07164348ce8e9e82526d2a9e0a4811a491c9c1fb7422ceb5de6b782e6b3621
+CMSDigestType=2
+CDHash=1d07164348ce8e9e82526d2a9e0a4811a491c9c1
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=12 Nov 2025 at 6:43:38 AM
+Info.plist entries=21
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=96

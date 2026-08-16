@@ -1,0 +1,21 @@
+Executable=/System/Library/PrivateFrameworks/UniversalAccess.framework/PlugIns/UASettingsShortcuts.appex/Contents/MacOS/UASettingsShortcuts
+Identifier=com.apple.UniversalAccess.UASettingsShortcuts
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=1670 flags=0x0(none) hashes=41+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=9c3c854950ba8e54a171a4e225c093b7d472066c
+CandidateCDHashFull sha256=9c3c854950ba8e54a171a4e225c093b7d472066c996f5d5fdd6aac2255c09452
+Hash choices=sha256
+CMSDigest=9c3c854950ba8e54a171a4e225c093b7d472066c996f5d5fdd6aac2255c09452
+CMSDigestType=2
+CDHash=9c3c854950ba8e54a171a4e225c093b7d472066c
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 8:40:21 AM
+Info.plist entries=21
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=96

@@ -1,0 +1,14 @@
+observe_send	com.apple.mobile.lockdown.host_attached	rc=0
+observe_send	com.apple.mobile.lockdown.host_detached	rc=0
+observe_send	com.apple.mobile.lockdown.device_name_changed	rc=0
+observe_send	com.apple.mobile.lockdown.developer_mode_status	rc=0
+observe_send	com.apple.mobile.lockdown.pair	rc=0
+observe_send	com.apple.mobile.application_installed	rc=0
+observe_send	com.apple.mobile.application_uninstalled	rc=0
+recv_messages	0
+ListAssertions	recv=2
+CreateAssertion_AMDPowerAssertionTypeWirelessSync	recv=2
+CreateAssertion_PreventUserIdleSystemSleep	recv=2
+CreateAssertion_PreventUserIdleDisplaySleep	recv=2
+CreateAssertion_NoIdleSleep	recv=2
+RemoveAssertion	recv=2

@@ -1,0 +1,21 @@
+Executable=/Applications/Adobe Acrobat Reader.app/Contents/Plugins/Multimedia.acroplugin/Contents/MacOS/Multimedia
+Identifier=com.adobe.AcrobatPlugin.Multimedia
+Format=bundle with Mach-O universal (x86_64 arm64)
+CodeDirectory v=20500 size=16686 flags=0x10000(runtime) hashes=514+3 location=embedded
+Hash type=sha256 size=32
+CandidateCDHash sha256=aaa810a96c60b751ad73d7026f54a2d2f5551b06
+CandidateCDHashFull sha256=aaa810a96c60b751ad73d7026f54a2d2f5551b06ca0423d440c2fb2e8190ea8f
+Hash choices=sha256
+CMSDigest=aaa810a96c60b751ad73d7026f54a2d2f5551b06ca0423d440c2fb2e8190ea8f
+CMSDigestType=2
+CDHash=aaa810a96c60b751ad73d7026f54a2d2f5551b06
+Signature size=8990
+Authority=Developer ID Application: Adobe Inc. (JQ525L2MZD)
+Authority=Developer ID Certification Authority
+Authority=Apple Root CA
+Timestamp=22 Jul 2026 at 1:23:01 AM
+Info.plist entries=25
+TeamIdentifier=JQ525L2MZD
+Runtime Version=26.0.0
+Sealed Resources version=2 rules=13 files=50
+Internal requirements count=1 size=180

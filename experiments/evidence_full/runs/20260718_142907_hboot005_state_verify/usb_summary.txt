@@ -1,0 +1,21 @@
+{
+  "count": 1,
+  "devices": [
+    {
+      "idProduct": 4737,
+      "idProduct_hex": "0x1281",
+      "product": "Apple Mobile Device (Recovery Mode)",
+      "serial": "SDOM:01 CPID:8006 CPRV:11 CPFM:03 SCEP:01 BDID:22 ECID:<YOUR_ECID> IBFL:3D SRNM:[<YOUR_SERIAL>]",
+      "bNumConfigurations": 1,
+      "kUSBCurrentConfiguration": 1,
+      "bcdUSB": 512,
+      "bcdDevice": 0,
+      "USBSpeed": 3,
+      "bDeviceClass": 0,
+      "bMaxPacketSize0": 64,
+      "locationID": 17825792,
+      "sessionID": 264913055684
+    }
+  ]
+}
+MAPPED_STATE=Recovery

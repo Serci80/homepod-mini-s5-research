@@ -1,0 +1,21 @@
+Executable=/System/Library/PrivateFrameworks/DeviceToDeviceManager.framework/PlugIns/WiFiAwareD2DPlugin.bundle/Contents/MacOS/WiFiAwareD2DPlugin
+Identifier=com.apple.WiFiAwareD2DPlugin
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=629 flags=0x0(none) hashes=13+3 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=c1e9be2198c1ad8ccfe34eb6393c93c42e447e93
+CandidateCDHashFull sha256=c1e9be2198c1ad8ccfe34eb6393c93c42e447e937d5710ed44c1778d1a65caa8
+Hash choices=sha256
+CMSDigest=c1e9be2198c1ad8ccfe34eb6393c93c42e447e937d5710ed44c1778d1a65caa8
+CMSDigestType=2
+CDHash=c1e9be2198c1ad8ccfe34eb6393c93c42e447e93
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=15 Nov 2025 at 3:40:36 AM
+Info.plist entries=22
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=76

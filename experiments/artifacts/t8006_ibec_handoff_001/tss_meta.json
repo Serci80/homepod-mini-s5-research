@@ -1,0 +1,8 @@
+{
+  "tss_requested": true,
+  "reason": "NONC unchanged since SecureROM/iBSS; still fetching fresh ApImg4Ticket for iBEC digest (ticket is build/component-specific, not reusable as raw iBSS ticket alone)",
+  "nonce_used_ap": "<YOUR_APNONCE>",
+  "nonce_used_sep": "<YOUR_APNONCE>",
+  "duration_s": 0.9658895000000001,
+  "ApImg4Ticket_len": 6511
+}

@@ -1,0 +1,50 @@
+com.apple.airplay
+ENABLED
+com.apple.airplay.prefsChanged
+com.apple.mobileipod-prefsChanged
+Enabled
+root.general.accessibility.autoAdjustSiriVolumeEnabled
+fixUpAutoAdjustSiriVolumeEnabled:
+fixUpAutoAdjustSiriVolumeEnabledSettingFromValue:keyPath:
+root.general.accessibility.vision.voiceOver.enabled
+root.locationServices.enabled
+com.apple.homepodsettings.airplayP2PAccess
+com.apple.homepodsettings.airplayMinUserPrivilege
+com.apple.homepodsettings.airplaySetPassword
+OTAEnabled
+CrossFadeEnabled
+TransitionsEnabled
+-[HPMediaRestrictionsSettingsManager homeKitMediaSettingForKeyPathChanged:updatedValue:]
+-[HPMediaRestrictionsSettingsManager updateSoundCheckEnabled:]
+MusicSoundCheckEnabledSetting
+HPMediaRestrictionsSettingsManager
+tapToAccessEnabled
+VoiceTrigger Enabled
+SuccessfulSyncMembers=
+ failedSyncMembers=
+VoiceOverTouchAudioDuckingEnabled
+SoundAnalysisEnabled
+Assistant Enabled
+lightWhenUsingSiriEnabled
+StartAlertEnabled
+DoorbellChimeEnabled
+announce_enabled
+GroupSessionBoopEnabled
+, Resident Enabled: 
+TemporaryAssistantEnabled
+%@Has VoiceTrigger Migrated %d Is VoiceTrigger Enabled %d
+%@VoiceTrigger Migration Complete. Is VoiceTrigger Enabled %d
+%@Override OptedToHH2 State ENABLED
+%@Updating Siri Sound Alert enabled to %@
+%@Failed to update Voice Over touch enabled %@
+%@speakingRateSetting is nil for HomeAccessorySetting VisionVoiceOverEnabled
+%@Failed to update touchAccommodationsHoldDurationEnabled, %@
+%@Failed to update touchAccommodationsIgnoreRepeatEnabled, %@
+%@Failed to update currentTwoShotEnabled, %@
+%@Failed to update touchAccommodationsEnabled, %@
+%@Failed to update voiceOverAudioDuckingEnabled, %@
+%@Failed to update autoAdjustSiriVolumeEnabled, %@
+%@Crossfade Enabled %{public}@
+%@Updated Transition Enabled value to %d in defaults %@
+%@Setting Location Services Enabled to %d
+%@Finished setting Location Services Enabled to %d

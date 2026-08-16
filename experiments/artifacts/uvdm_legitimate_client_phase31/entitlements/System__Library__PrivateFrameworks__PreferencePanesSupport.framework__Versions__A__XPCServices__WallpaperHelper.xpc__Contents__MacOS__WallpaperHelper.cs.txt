@@ -1,0 +1,21 @@
+Executable=/System/Library/PrivateFrameworks/PreferencePanesSupport.framework/Versions/A/XPCServices/WallpaperHelper.xpc/Contents/MacOS/WallpaperHelper
+Identifier=com.apple.preferencepanessupport.WallpaperHelper
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=649 flags=0x0(none) hashes=13+3 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=a17bb479076779c304ce9cf3e15b5a0154c732e3
+CandidateCDHashFull sha256=a17bb479076779c304ce9cf3e15b5a0154c732e355a26577a5fb3a1fb854e772
+Hash choices=sha256
+CMSDigest=a17bb479076779c304ce9cf3e15b5a0154c732e355a26577a5fb3a1fb854e772
+CMSDigestType=2
+CDHash=a17bb479076779c304ce9cf3e15b5a0154c732e3
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:17:03 AM
+Info.plist entries=21
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=96

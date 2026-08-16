@@ -6,5 +6,5 @@ Timestamp     A/R    Flags  if Domain               Service Type         Instanc
 17:48:57.394  Add        3   1 local.               _raop._tcp.          2225F1E0877F@MacBook Air von <USER>
 17:48:57.394  Add        3  21 local.               _raop._tcp.          2225F1E0877F@MacBook Air von <USER>
 17:48:57.394  Add        3  11 local.               _raop._tcp.          2225F1E0877F@MacBook Air von <USER>
-17:48:57.394  Add        3  11 local.               _raop._tcp.          7EFC324C777A@Wohnzimmer
+17:48:57.394  Add        3  11 local.               _raop._tcp.          7EFC324C777A@<DEVICE_NAME>
 17:48:57.394  Add        2  11 local.               _raop._tcp.          7ABF17C758DC@Samuel

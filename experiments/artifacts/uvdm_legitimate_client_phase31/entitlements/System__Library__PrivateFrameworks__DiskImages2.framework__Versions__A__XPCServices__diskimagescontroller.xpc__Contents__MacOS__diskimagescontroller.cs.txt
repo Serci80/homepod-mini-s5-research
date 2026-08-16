@@ -1,0 +1,21 @@
+Executable=/System/Library/PrivateFrameworks/DiskImages2.framework/Versions/A/XPCServices/diskimagescontroller.xpc/Contents/MacOS/diskimagescontroller
+Identifier=com.apple.diskimagescontroller
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=20855 flags=0x0(none) hashes=641+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=8430e50909965294c1adc6b5192029e7dfbb7825
+CandidateCDHashFull sha256=8430e50909965294c1adc6b5192029e7dfbb78254c96b6ac02ab746549839d58
+Hash choices=sha256
+CMSDigest=8430e50909965294c1adc6b5192029e7dfbb78254c96b6ac02ab746549839d58
+CMSDigestType=2
+CDHash=8430e50909965294c1adc6b5192029e7dfbb7825
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=21 Nov 2025 at 5:45:36 AM
+Info.plist entries=23
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=80

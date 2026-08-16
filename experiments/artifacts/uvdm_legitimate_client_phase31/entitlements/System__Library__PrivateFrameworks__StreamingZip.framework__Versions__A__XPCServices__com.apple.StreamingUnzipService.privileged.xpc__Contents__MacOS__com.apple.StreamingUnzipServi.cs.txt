@@ -1,0 +1,21 @@
+Executable=/System/Library/PrivateFrameworks/StreamingZip.framework/Versions/A/XPCServices/com.apple.StreamingUnzipService.privileged.xpc/Contents/MacOS/com.apple.StreamingUnzipService.privileged
+Identifier=com.apple.StreamingUnzipService.privileged
+Format=bundle with Mach-O universal (x86_64 arm64e arm64)
+CodeDirectory v=20400 size=2275 flags=0x0(none) hashes=60+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=12941b7598c5773ebc8f019f418a0b219737bf37
+CandidateCDHashFull sha256=12941b7598c5773ebc8f019f418a0b219737bf37505ed6237a722cc39e42e1b1
+Hash choices=sha256
+CMSDigest=12941b7598c5773ebc8f019f418a0b219737bf37505ed6237a722cc39e42e1b1
+CMSDigestType=2
+CDHash=12941b7598c5773ebc8f019f418a0b219737bf37
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 4:15:53 AM
+Info.plist entries=21
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=92

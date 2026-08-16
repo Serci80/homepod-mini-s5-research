@@ -1,0 +1,351 @@
+bins 40
+
+FILE /Library/Developer/PrivateFrameworks/CoreDevice.framework/CoreDevice size 12278160
+  ivateFrameworks/MobileDevice.framework/Versions/A/MobileDevice||||||||||||P|||||||||||||m|||||/usr/lib/
+  work/Versions/A/MobileDevice||||||||||||P|||||||||||||m|||||/usr/lib/swift/libswiftUniformTypeIdentifie
+  |r|||Hc||H||||H|enabled||JH|ted|||||H|unsuppor|>H|||||||||H|disabled|(1||||'|H|H|H||H|||Q|H|unknown|H||
+  r|>H|||||||||H|disabled|(1||||'|H|H|H||H|||Q|H|unknown|H|||||||||H|e|[A^]|||||||||||||||||fff.||||||||U
+  ||Hc||H||||H||H|Enabled H|M|H|(|||||||H|M|H|E|H|==|1|H|5N|1|L|m||||(|H||L|m|H||H|||||'|H|||||(|H|||||||
+  r|>H|||||||||H|Disabled|(1||||'|H|H|H||H|||Q|H|||||||||H|Unknown|H|e|[A]A^]|f|-|||||||||||||||fff.|||||
+  ||H|unsuppor]|H|enabled|||H|unknown|H|||||||||]|H|||||||||H|disabled]||||||||||||||||||||||||||UH||SPH|
+  |]|H|||||||||H|disabled]||||||||||||||||||||||||||UH||SPH|||||||||H|||[]|f||||||||UH|||||]||||||||UH||S
+  _]|H|||||||||H|disabledL||H1|H||H1|H||t|L||H||E1|||o&|||t|H||||s&|||||I|||||||||H|enabled|L||H1|I||M1|L
+  ||||I|||||||||H|enabled|L||H1|I||M1|L||t|L||L||H||E1|||n&|||t|H||||s&||||k|||H|unknown|L||H1|L||u|H||||
+  |||D||UH||A|}||H|filled||H|policy||H|E|H|||||||||]||||UH||AWAVAUATSPI||I||H||I|||||||||H|policy||L||H1|
+  H|||[A\A]A^A_]|H|filled||L||H1|L||u|L|||||%|||||L||L||L||E1||||%|A||L|||||%|A|||||D(|||fff.||||||||UH||
+
+FILE /Library/Developer/PrivateFrameworks/CoreDevice.framework/Versions/A/CoreDevice size 12278160
+  ivateFrameworks/MobileDevice.framework/Versions/A/MobileDevice||||||||||||P|||||||||||||m|||||/usr/lib/
+  work/Versions/A/MobileDevice||||||||||||P|||||||||||||m|||||/usr/lib/swift/libswiftUniformTypeIdentifie
+  |r|||Hc||H||||H|enabled||JH|ted|||||H|unsuppor|>H|||||||||H|disabled|(1||||'|H|H|H||H|||Q|H|unknown|H||
+  r|>H|||||||||H|disabled|(1||||'|H|H|H||H|||Q|H|unknown|H|||||||||H|e|[A^]|||||||||||||||||fff.||||||||U
+  ||Hc||H||||H||H|Enabled H|M|H|(|||||||H|M|H|E|H|==|1|H|5N|1|L|m||||(|H||L|m|H||H|||||'|H|||||(|H|||||||
+  r|>H|||||||||H|Disabled|(1||||'|H|H|H||H|||Q|H|||||||||H|Unknown|H|e|[A]A^]|f|-|||||||||||||||fff.|||||
+  ||H|unsuppor]|H|enabled|||H|unknown|H|||||||||]|H|||||||||H|disabled]||||||||||||||||||||||||||UH||SPH|
+  |]|H|||||||||H|disabled]||||||||||||||||||||||||||UH||SPH|||||||||H|||[]|f||||||||UH|||||]||||||||UH||S
+  _]|H|||||||||H|disabledL||H1|H||H1|H||t|L||H||E1|||o&|||t|H||||s&|||||I|||||||||H|enabled|L||H1|I||M1|L
+  ||||I|||||||||H|enabled|L||H1|I||M1|L||t|L||L||H||E1|||n&|||t|H||||s&||||k|||H|unknown|L||H1|L||u|H||||
+  |||D||UH||A|}||H|filled||H|policy||H|E|H|||||||||]||||UH||AWAVAUATSPI||I||H||I|||||||||H|policy||L||H1|
+  H|||[A\A]A^A_]|H|filled||L||H1|L||u|L|||||%|||||L||L||L||E1||||%|A||L|||||%|A|||||D(|||fff.||||||||UH||
+
+FILE /Library/Developer/PrivateFrameworks/CoreDevice.framework/Versions/A/PlugIns/DeviceSpecPlugin.coredeviceplugin/Contents/MacOS/DeviceSpecPlugin size 287568
+  s10CoreDevice17DetailedOperationC6resultxvg|_$s10CoreDevice17DetailedOperationC6resultxvgTu|_$s10CoreDe
+  s10CoreDevice17DetailedOperationC6resultxvgTu|_$s10CoreDevice22CapabilityStaticMemberVMn|_$s10CoreDevic
+  4from04CoreA017DetailedOperationCy10Foundation4UUIDVG0abD010ComponentsO7SchemasO0aB0V_tYaKFTj|_$s23Devi
+  4from04CoreA017DetailedOperationCy10Foundation4UUIDVG0abD010ComponentsO7SchemasO0aB0V_tYaKFTjTu|_$s10Fo
+  AMS2SSbSayAA08ParsableD0_pXpGAaN_pXpSgAA0G13SpecificationVSgtcfC|_$s22ArgumentParserInternal20CommandCo
+  _swift_getTypeByMangledNameInContext2|_swift_getTypeByMangledNameInContextInMetadataState2|_swift_getWi
+  _swift_getTypeByMangledNameInContextInMetadataState2|_swift_getWitnessTable|_swift_initStructMetadata|_
+  ConcreteTypeFromMangledNameV2|___swift_project_value_buffer|___swift_allocate_value_buffer|___swift_pro
+  ConcreteTypeFromMangledNameAbstractV2|___swift_memcpy0_1|___swift_noop_void_return|___swift_memcpy1_1|_
+  rserInternal08ParsableD0AaF0I9Arguments|_symbolic _____Sg 22ArgumentParserInternal17NameSpecificationV|
+  rserInternal08ParsableD0AaD0H9Arguments|_symbolic yt|_symbolic _____y______pXpG s23_ContiguousArrayStor
+  s10CoreDevice17DetailedOperationC6resultxvg|_$s10CoreDevice22HostCapabilityProtocolP10identifierSSvgZTj
+
+FILE /Library/Developer/PrivateFrameworks/CoreDevice.framework/Versions/A/PlugIns/DeviceSpecPlugin.coredeviceplugin/Contents/Frameworks/DeviceSpecClientSupport.framework/DeviceSpecClientSupport size 170624
+  4from04CoreA017DetailedOperationCy10Foundation4UUIDVG0abD010ComponentsO7SchemasO0aB0V_tYaKFT|||||||||||
+
+FILE /Library/Developer/PrivateFrameworks/CoreDevice.framework/Versions/A/PlugIns/DeviceSpecPlugin.coredeviceplugin/Contents/Frameworks/DeviceSpecClientSupport.framework/Versions/A/DeviceSpecClientSupport size 170624
+  4from04CoreA017DetailedOperationCy10Foundation4UUIDVG0abD010ComponentsO7SchemasO0aB0V_tYaKFT|||||||||||
+
+FILE /Library/Developer/PrivateFrameworks/CoreDevice.framework/Versions/A/Resources/bin/CoreDeviceDDIUpdaterService size 230144
+  s not properly entitled, closing connection and ignoring them||||||||||||||||||||||||||||||||||||||||||
+  string>||<key>CFBundleDevelopmentRegion</key>||<string>English</string>||<key>CFBundleIdentifier</key>|
+  g|_$s7Mercury17CodableDispatcherC8dispatch11encodedData7context10completiony07EncodedF4TypeQz_q_yAA15Di
+  j|_$s7Mercury17CodableDispatcherC8register16errorWrapperType7handleryqd_1_m_qd_0_qd___q_tKctSeRd__SERd_
+  ve|_os_log_type_enabled|_$s10CoreDevice0aB18ErrorCodingWrapperV7Mercury14DynamicCodableAAMc|_$s10CoreDe
+  _swift_getTypeByMangledNameInContext2|_swift_getTypeByMangledNameInContextInMetadataState2|_swift_getWi
+  _swift_getTypeByMangledNameInContextInMetadataState2|_swift_getWitnessTable|_swift_initStaticObject|_sw
+  in|_os_log_type_enabled|_swift_allocError|_swift_allocObject|_swift_arrayInitWithCopy|_swift_beginAcces
+  ConcreteTypeFromMangledNameV2|___swift_instantiateConcreteTypeFromMangledNameAbstractV2|___swift_destro
+  ConcreteTypeFromMangledNameAbstractV2|___swift_destroy_boxed_opaque_existential_0|_objectdestroyTm|___c
+  ve|_os_log_type_enabled|_$s10CoreDevice0aB18ErrorCodingWrapperVMa|_$s10CoreDevice15LockedValueTypeC5val
+  ConcreteTypeFromMangledNameAbstractV2|___swift_destroy_boxed_opaque_existential_0|_objectdestroyTm|___s
+
+FILE /Library/Developer/PrivateFrameworks/CoreDevice.framework/Versions/A/Resources/bin/devicectl size 3194736
+  |H|||H|Apps insH|talled:|H||M||AUh||||S|I2||H|| L||||=||H|}|L||L|m|||1||I||H|E|I|D$XL|=||||H|5yb||L||||
+  ||H|||H|App instH|alled:||H||L|M|SjXL|U|AR|||||H|| H|||||||L||L|||?|||I||H|E|I|| L||H|u|1|1||||||L||L|m
+  ||||||L|||s|||H| failed.H||||||||||||||L|m|L|}||Kf||H||H||!|||H|E|L||L||I|||||||I|||||||||M||||||I|||||
+  ||||||L|||||||H| failed.H||||||||||||||L|m|L|}|||a||H||H||Uw||H|E|L||L||I|||||||I|||||||||M||||||I|||||
+  :)||H||User caH|ncelled|H|||||||||I|init(comH||Sj^AR|*|||H|| M|.I|E|H||||||L|||z|||||H||L|||g|||I||H|C|
+  ||p|||H|}||(,||H|celled||L|}|L||L||H||p||||H|||L||L|m||||||L|m|L||L||L|||||,|||||||H|=||||H|5v|||||||||
+  |||H|t|||||||H|' failedH|.||||||||||||H|u|L|}|H|||S||H|||||||||H||L|||Z||I||I|||||||||M|Y|I||||||H|||L|
+  ||||||||||||||InstalledApps|||CommandArguments||||%||||f||||||||||||||||||$||||||||||||||||||||f|||||||
+  es for an app installed on this device and requests for its icon to be generated.||||||||||||Either app
+  this option is disabled, the metadata will be whatever the current state of the DDI services are, witho
+  ervices are not enabled on |||||||||||||||No Developer Disk Image Services information for ||||||||||||
+  y are currently enabled).||||||||||||Current device lock state:||||||/AppleInternal/Library/BuildRoots/
+
+FILE /Library/Developer/PrivateFrameworks/CoreDevice.framework/Versions/A/XPCServices/CoreDeviceService.xpc/Contents/MacOS/CoreDeviceService size 3187296
+  ivateFrameworks/MobileDevice.framework/Versions/A/MobileDevice||||||||||||8|||||||||||||||||||/usr/lib/
+  work/Versions/A/MobileDevice||||||||||||8|||||||||||||||||||/usr/lib/libMobileGestalt.dylib|||||`||||||
+  ||||||||||AMRestorableDeviceEvent|St||u|||||||||||||||||||||||A|||Q|||4|||A|||<|||||||||||P|||u||||||||
+  |||||AssertionFulfilledMessage|Input|||||||||||||||||||||||||||||||||||||||||||||\|||||||||||||||||||||
+  |||||||||||||||DisableDeveloperDiskImageServicesAction|||||||||||||||||||||||||p|||||||||||||||y|||X|||
+  geServiceInfo|||EnableDeveloperDiskImageResult||||||||||||||||||||!|||||||||||||PrepareForDevelopmentOp
+  pmentOptions||||EnableDeveloperDiskImageServicesOptions|||||||||||||||||||||||||||||||||||||||||Timekee
+  gKeys|||||||||||EnableDeveloperDiskImageServicesAction||||||||||||||||||||||||||P|||||||||||||||||||T||
+  ||||||||||||RestorableDeviceRefDeviceRepresentationBrowser||RestorableDeviceRefDeviceRepresentation||||
+  ionBrowser||RestorableDeviceRefDeviceRepresentation|||||||||||||||||||||D|||State|Handlers||||||PB|||||
+  yyc25assertionFulfilledHandlert||||||_pSg||;|||Sg||||||Sg||||||||||||Sg||||||y|_|||_GSg||||||y|O|||||||
+  ||Sb17lastAttemptFailed_SdSg11throttledByt|||#|||||| 0||||||X0|||||||0|||||q|||y|||||G|||||0|||||||0|||
+
+FILE /Library/Developer/PrivateFrameworks/CoreDevice.framework/Versions/A/Frameworks/CoreDeviceInternal.framework/CoreDeviceInternal size 514464
+  ence|||||||||||||TableDefinitionMigration|||||||||K|||#|||||||||||||||K||||||||||||||<v||aK|||#||||||||
+  DIs inside an installed Xcode instance or candidate CoreDevice DDIs.|||||||||||||||/Library/Developer/C
+  DIs inside an installed Xcode instance or candidate CoreDevice DDIs.|||||||||||||||Unable to construct 
+  {public}s)|||||||Failed to access the user provided location for candidate DDIs: %{public}@||||||||||||
+  evice0aB5ErrorV37failedToUpdateHostDeveloperDiskImagesACvgZ|_$s10CoreDevice13SelectedXcodeV28developerD
+  ve|_os_log_type_enabled|_$s10CoreDevice0aB5ErrorVAA01_C0AAMc|_$s10CoreDevice0aB5ErrorVMa|_$s10CoreDevic
+  _swift_getTypeByMangledNameInContext2|_swift_getTypeByMangledNameInContextInMetadataState2|_swift_getWi
+  _swift_getTypeByMangledNameInContextInMetadataState2|_swift_getWitnessTable|_swift_initClassMetadata2|_
+  oningProvider||34TableDefinitionMigrationV||6||||||||||||||||||||Mp||7PSeTb||7TL||7||||||||||||||Mp||8T
+  se|_os_log_type_enabled|_sqlite3_errstr|_swift_allocBox|_swift_allocError|_swift_allocObject|_swift_all
+  ConcreteTypeFromMangledNameV2|___swift_destroy_boxed_opaque_existential_0|___chkstk_darwin|___chkstk_da
+  ConcreteTypeFromMangledNameAbstractV2|___swift_memcpy16_8|___swift_memcpy32_8|___swift_memcpy58_8|___sw
+
+FILE /Library/Developer/PrivateFrameworks/CoreDevice.framework/Versions/A/Frameworks/CoreDeviceInternal.framework/Versions/A/CoreDeviceInternal size 514464
+  ence|||||||||||||TableDefinitionMigration|||||||||K|||#|||||||||||||||K||||||||||||||<v||aK|||#||||||||
+  DIs inside an installed Xcode instance or candidate CoreDevice DDIs.|||||||||||||||/Library/Developer/C
+  DIs inside an installed Xcode instance or candidate CoreDevice DDIs.|||||||||||||||Unable to construct 
+  {public}s)|||||||Failed to access the user provided location for candidate DDIs: %{public}@||||||||||||
+  evice0aB5ErrorV37failedToUpdateHostDeveloperDiskImagesACvgZ|_$s10CoreDevice13SelectedXcodeV28developerD
+  ve|_os_log_type_enabled|_$s10CoreDevice0aB5ErrorVAA01_C0AAMc|_$s10CoreDevice0aB5ErrorVMa|_$s10CoreDevic
+  _swift_getTypeByMangledNameInContext2|_swift_getTypeByMangledNameInContextInMetadataState2|_swift_getWi
+  _swift_getTypeByMangledNameInContextInMetadataState2|_swift_getWitnessTable|_swift_initClassMetadata2|_
+  oningProvider||34TableDefinitionMigrationV||6||||||||||||||||||||Mp||7PSeTb||7TL||7||||||||||||||Mp||8T
+  se|_os_log_type_enabled|_sqlite3_errstr|_swift_allocBox|_swift_allocError|_swift_allocObject|_swift_all
+  ConcreteTypeFromMangledNameV2|___swift_destroy_boxed_opaque_existential_0|___chkstk_darwin|___chkstk_da
+  ConcreteTypeFromMangledNameAbstractV2|___swift_memcpy16_8|___swift_memcpy32_8|___swift_memcpy58_8|___sw
+
+FILE /Library/Developer/PrivateFrameworks/CoreDevice.framework/Versions/A/Frameworks/CoreDeviceInternal.framework/Versions/A/Frameworks/CoreDevice_SQLite.framework/CoreDevice_SQLite size 1403488
+  ||||||||||||AlterTableDefinition||||P|||||||||||||||$E||||||$E|||||||||||||||||||||||||||||||||||||||||
+  tion_v2 callback called with NULL pointer|||unhandled operation code: |v16@?0^v8||||||||||||v36@?0q8^v1
+  ULL pointer|||unhandled operation code: |v16@?0^v8||||||||||||v36@?0q8^v16i24^^v28||||||||||||CoreDevic
+  emaChanger20AlterTableDefinition|operations|name|||CoreDevice_SQLite/SchemaChanger.swift|||||||||||Use 
+  _swift_getTypeByMangledNameInContext2|_swift_getTypeByMangledNameInContextInMetadataState2|_swift_getWi
+  _swift_getTypeByMangledNameInContextInMetadataState2|_swift_getWitnessTable|_swift_initClassMetadata2|_
+  ockySS_yAC20AlterTableDefinitionCXEtKFT||w||||||||||||||j||xq||x||||||||||||||||||||0dropColumnyAESScAE
+  ||||||1||s20AlterTableDefinitionC||t4drop5table8ifExistsySS_SbtKFT||u5||w6rename5table2toySS_SStKFT||x9
+  ConcreteTypeFromMangledNameV2|___swift_instantiateConcreteTypeFromMangledNameAbstractV2|___swift_memcpy
+  ConcreteTypeFromMangledNameAbstractV2|___swift_memcpy8_8|_block_copy_helper|_block_destroy_helper|___sw
+  maChangerC20AlterTableDefinitionC|_symbolic Say_____G 17CoreDevice_SQLite13SchemaChangerC9OperationO|_s
+  emaChanger20AlterTableDefinition|__IVARS__TtCC17CoreDevice_SQLite13SchemaChanger20AlterTableDefinition|
+
+FILE /Library/Developer/PrivateFrameworks/CoreDevice.framework/Versions/A/Frameworks/CoreDeviceInternal.framework/Versions/A/Frameworks/CoreDevice_SQLite.framework/Versions/A/CoreDevice_SQLite size 1403488
+  ||||||||||||AlterTableDefinition||||P|||||||||||||||$E||||||$E|||||||||||||||||||||||||||||||||||||||||
+  tion_v2 callback called with NULL pointer|||unhandled operation code: |v16@?0^v8||||||||||||v36@?0q8^v1
+  ULL pointer|||unhandled operation code: |v16@?0^v8||||||||||||v36@?0q8^v16i24^^v28||||||||||||CoreDevic
+  emaChanger20AlterTableDefinition|operations|name|||CoreDevice_SQLite/SchemaChanger.swift|||||||||||Use 
+  _swift_getTypeByMangledNameInContext2|_swift_getTypeByMangledNameInContextInMetadataState2|_swift_getWi
+  _swift_getTypeByMangledNameInContextInMetadataState2|_swift_getWitnessTable|_swift_initClassMetadata2|_
+  ockySS_yAC20AlterTableDefinitionCXEtKFT||w||||||||||||||j||xq||x||||||||||||||||||||0dropColumnyAESScAE
+  ||||||1||s20AlterTableDefinitionC||t4drop5table8ifExistsySS_SbtKFT||u5||w6rename5table2toySS_SStKFT||x9
+  ConcreteTypeFromMangledNameV2|___swift_instantiateConcreteTypeFromMangledNameAbstractV2|___swift_memcpy
+  ConcreteTypeFromMangledNameAbstractV2|___swift_memcpy8_8|_block_copy_helper|_block_destroy_helper|___sw
+  maChangerC20AlterTableDefinitionC|_symbolic Say_____G 17CoreDevice_SQLite13SchemaChangerC9OperationO|_s
+  emaChanger20AlterTableDefinition|__IVARS__TtCC17CoreDevice_SQLite13SchemaChanger20AlterTableDefinition|
+
+FILE /Library/Developer/PrivateFrameworks/CoreDevice.framework/Versions/A/Frameworks/DTRemoteServices.framework/DTRemoteServices size 1591088
+  |||Va||||E|||E|H|Failed tH|o open |L|}|M|||r_||H||L|||g_||L||||d||H|5||||H|||||||||H||I|2|||||||L|||9_|
+  |||CX||||E|||E|H|Failed tH|o open ||fV||L||H||M|||XV||H||||[||H|5||||H|||||||||H||H|||||||||H|x"|)V||||
+  |H|||||||||||H|' failedH|.|||||||||||||||(|||L|5||||L|sH||C0H||||S||I||H|||O|||H|5p>||H||||||H|| |||||S
+  ns||H|SessionO]|H|FileData|||||H|D|||||||H|SessionI]|H|||||||||H||||||H|||||||||H||]|H|er||||||H|Identi
+  ogramming error.|Failed to create RemoteXPCConnection instance. Remote device is not CONNECTED.|Failed 
+  s not CONNECTED.|Failed to get handle to remote service: %s.|com.apple.dt.remoteservices.rxpchandlerque
+  OS_xpc_object>"8|Failed to get connected socket to service: %s|v16@?0i8i12|An unknown error occurred.|T
+  own response: %s|Failed to create remote connection to service: %s.|Unable to initialize DTRSServiceCli
+  uteArray||||||||||FileData||||||NewFileID|DomainPath||||||||||FileSystemNode||com.apple.coredevice.file
+   ||||||||||||||||Failed to create a directory at the provided path.||||||||||||||Performing a file syst
+  system operation failed.|||||| for reading, openat(2) returned POSIX error code ||||||||||||||DTRemoteS
+  t a data object||Failed to retrieve pointer to session termination stats data||||_readBytes(fromSocket:
+
+FILE /Library/Developer/PrivateFrameworks/CoreDevice.framework/Versions/A/Frameworks/DTRemoteServices.framework/Versions/A/DTRemoteServices size 1591088
+  |||Va||||E|||E|H|Failed tH|o open |L|}|M|||r_||H||L|||g_||L||||d||H|5||||H|||||||||H||I|2|||||||L|||9_|
+  |||CX||||E|||E|H|Failed tH|o open ||fV||L||H||M|||XV||H||||[||H|5||||H|||||||||H||H|||||||||H|x"|)V||||
+  |H|||||||||||H|' failedH|.|||||||||||||||(|||L|5||||L|sH||C0H||||S||I||H|||O|||H|5p>||H||||||H|| |||||S
+  ns||H|SessionO]|H|FileData|||||H|D|||||||H|SessionI]|H|||||||||H||||||H|||||||||H||]|H|er||||||H|Identi
+  ogramming error.|Failed to create RemoteXPCConnection instance. Remote device is not CONNECTED.|Failed 
+  s not CONNECTED.|Failed to get handle to remote service: %s.|com.apple.dt.remoteservices.rxpchandlerque
+  OS_xpc_object>"8|Failed to get connected socket to service: %s|v16@?0i8i12|An unknown error occurred.|T
+  own response: %s|Failed to create remote connection to service: %s.|Unable to initialize DTRSServiceCli
+  uteArray||||||||||FileData||||||NewFileID|DomainPath||||||||||FileSystemNode||com.apple.coredevice.file
+   ||||||||||||||||Failed to create a directory at the provided path.||||||||||||||Performing a file syst
+  system operation failed.|||||| for reading, openat(2) returned POSIX error code ||||||||||||||DTRemoteS
+  t a data object||Failed to retrieve pointer to session termination stats data||||_readBytes(fromSocket:
+
+FILE /Library/Developer/PrivateFrameworks/CoreDevice.framework/Versions/A/Frameworks/CoreDevice_CustomDump.framework/CoreDevice_CustomDump size 672400
+  TransactionState.failed||||||||||||||||SKPaymentTransactionState.purchased|||||||||||||SKPaymentTransac
+  ficationSetting.enabled|||UNNotificationSetting.disabled||UNShowPreviewsSetting.(@unknown default, rawV
+  icationSetting.disabled||UNShowPreviewsSetting.(@unknown default, rawValue: |||||||||||||UNShowPreviews
+  $ss6MirrorV_17unlabeledChildren12displayStyle22ancestorRepresentationABx_q_AB07DisplayE0OSgAB08Ancestor
+  _swift_getTypeByMangledNameInContext2|_swift_getTypeByMangledNameInContextInMetadataState2|_swift_getWi
+  _swift_getTypeByMangledNameInContextInMetadataState2|_swift_getWitnessTable|_swift_initStaticObject|_sw
+  ConcreteTypeFromMangledNameV2|___swift_allocate_boxed_opaque_existential_0|___swift_instantiateConcrete
+  ConcreteTypeFromMangledNameAbstractV2|___chkstk_darwin|___chkstk_darwin_llvm_probe|___swift_destroy_box
+  ConcreteTypeFromMangledNameAbstractV2|___swift_destroy_boxed_opaque_existential_0Tm|___swift_project_bo
+
+FILE /Library/Developer/PrivateFrameworks/CoreDevice.framework/Versions/A/Frameworks/CoreDevice_CustomDump.framework/Versions/A/CoreDevice_CustomDump size 672400
+  TransactionState.failed||||||||||||||||SKPaymentTransactionState.purchased|||||||||||||SKPaymentTransac
+  ficationSetting.enabled|||UNNotificationSetting.disabled||UNShowPreviewsSetting.(@unknown default, rawV
+  icationSetting.disabled||UNShowPreviewsSetting.(@unknown default, rawValue: |||||||||||||UNShowPreviews
+  $ss6MirrorV_17unlabeledChildren12displayStyle22ancestorRepresentationABx_q_AB07DisplayE0OSgAB08Ancestor
+  _swift_getTypeByMangledNameInContext2|_swift_getTypeByMangledNameInContextInMetadataState2|_swift_getWi
+  _swift_getTypeByMangledNameInContextInMetadataState2|_swift_getWitnessTable|_swift_initStaticObject|_sw
+  ConcreteTypeFromMangledNameV2|___swift_allocate_boxed_opaque_existential_0|___swift_instantiateConcrete
+  ConcreteTypeFromMangledNameAbstractV2|___chkstk_darwin|___chkstk_darwin_llvm_probe|___swift_destroy_box
+  ConcreteTypeFromMangledNameAbstractV2|___swift_destroy_boxed_opaque_existential_0Tm|___swift_project_bo
+
+FILE /Library/Developer/PrivateFrameworks/CoreDevice.framework/Versions/A/Frameworks/CoreDeviceClientJSONSupport.framework/CoreDeviceClientJSONSupport size 3133280
+  |||]|H|||||||||H|failed||]||||||||||||||||||||||||||||||UH||||6||?]|`]||UH||AUSH||PA||]|H|E|1||||||H|||
+  |||||H|||||||||H|failed||L|m|L||H|||||||H||||||||_|||H||P[A]]|||||||||||||||||||||||@|UH||SPA||E|H||z||
+  |||||H|||||||||H|failed||H|||||||H||H|||[]|?||||||||||||||||||||||||||UH||AUSH||PA||]|H|E||s|||H||||||H
+  |||||H|||||||||H|failed||L|m|L||H|||(|||H||||||||||||H||P[A]]|f|||||||||||||||||||||||@|UH||H||H|w|H||]
+  |||||H|||||||||H|failed||H||H|P|]|f|||||||||||||||||||||UH||AWAVSH|||H|U|I||L|e|I||H||||~||H||H||L||L||
+  |u,H|||||||||H|disabled]|H|||||||||H|enabled|]|H|||||||||H|unset|||]|fff.||||||||UH||AWAVSPH|||||||||H|
+  ed]|H|||||||||H|enabled|]|H|||||||||H|unset|||]|fff.||||||||UH||AWAVSPH|||||||||H|enabled|||||||H||I|||
+  AVSPH|||||||||H|enabled|||||||H||I||||t||||u|H|disabledI|||||||||||u||GH|unset|||I|||||||||||t/|||u|H|d
+  |I||||t||||u|H|disabledI|||||||||||u||GH|unset|||I|||||||||||t/|||u|H|disabledH|||||||||||H|unset|||H||
+  ||||||t/|||u|H|disabledH|||||||||||H|unset|||H|||||||||H||H1|L||H1|A||H||t|L||H||E1||||||A||L|||W|||H||
+  |u,H|||||||||H|disabled|*H|||||||||H|enabled|||H|||||||||H|unset|||L|m|L||H|||U|||H||||||||.|||H||P[A]]
+  ed|*H|||||||||H|enabled|||H|||||||||H|unset|||L|m|L||H|||U|||H||||||||.|||H||P[A]]||||||||UH||SPA||E|||
+
+FILE /Library/Developer/PrivateFrameworks/CoreDevice.framework/Versions/A/Frameworks/CoreDeviceClientJSONSupport.framework/Versions/A/CoreDeviceClientJSONSupport size 3133280
+  |||]|H|||||||||H|failed||]||||||||||||||||||||||||||||||UH||||6||?]|`]||UH||AUSH||PA||]|H|E|1||||||H|||
+  |||||H|||||||||H|failed||L|m|L||H|||||||H||||||||_|||H||P[A]]|||||||||||||||||||||||@|UH||SPA||E|H||z||
+  |||||H|||||||||H|failed||H|||||||H||H|||[]|?||||||||||||||||||||||||||UH||AUSH||PA||]|H|E||s|||H||||||H
+  |||||H|||||||||H|failed||L|m|L||H|||(|||H||||||||||||H||P[A]]|f|||||||||||||||||||||||@|UH||H||H|w|H||]
+  |||||H|||||||||H|failed||H||H|P|]|f|||||||||||||||||||||UH||AWAVSH|||H|U|I||L|e|I||H||||~||H||H||L||L||
+  |u,H|||||||||H|disabled]|H|||||||||H|enabled|]|H|||||||||H|unset|||]|fff.||||||||UH||AWAVSPH|||||||||H|
+  ed]|H|||||||||H|enabled|]|H|||||||||H|unset|||]|fff.||||||||UH||AWAVSPH|||||||||H|enabled|||||||H||I|||
+  AVSPH|||||||||H|enabled|||||||H||I||||t||||u|H|disabledI|||||||||||u||GH|unset|||I|||||||||||t/|||u|H|d
+  |I||||t||||u|H|disabledI|||||||||||u||GH|unset|||I|||||||||||t/|||u|H|disabledH|||||||||||H|unset|||H||
+  ||||||t/|||u|H|disabledH|||||||||||H|unset|||H|||||||||H||H1|L||H1|A||H||t|L||H||E1||||||A||L|||W|||H||
+  |u,H|||||||||H|disabled|*H|||||||||H|enabled|||H|||||||||H|unset|||L|m|L||H|||U|||H||||||||.|||H||P[A]]
+  ed|*H|||||||||H|enabled|||H|||||||||H|unset|||L|m|L||H|||U|||H||||||||.|||H||P[A]]||||||||UH||SPA||E|||
+
+FILE /Library/Developer/PrivateFrameworks/CoreDevice.framework/Versions/A/Frameworks/CoreDeviceCLISupport.framework/CoreDeviceCLISupport size 1814864
+  ts||||||||||||MultipleDeviceArguments|||||||||CodingKeys||||||@_|||||||||||||||||||d||||||||||`||||||||
+  ||||||||||||||||enableDeveloperDiskImageServices(_:usingDDIPath:forceUpdate:verbose:queue:)|||||The ide
+  ImageDestination failed to finalize at specified location.||||CGImageDestination creation failed at spe
+  ination creation failed at specified location.|||||||CGImage was nil when attempting to write to a dest
+  tJSONSupport18InstalledAppResultP33_83CF49823E161EC7558359A72B5AB3F930_PersistentIdentifierFormatter|@2
+  ||||authorizationFailed|||||||||||||_userSpecifiedColumnTitles||||||_hideDefaultColumns|||||||||||||_hi
+  ice06RemoteB0C33enableDDIServicesReturningMetrics7options12completingOn10completionSo10NSProgressCAA39E
+  0NSProgressCAA39EnableDeveloperDiskImageServicesOptionsV_So17OS_dispatch_queueCSgys6ResultOyAA0mnopV0Vs
+  V30developerModeEnabledIfRequiredACvgZ|_$s10CoreDevice0B12PreparednessV33developerDiskImageServicesEnab
+  iskImageServicesEnabledACvgZ|_$s10CoreDevice0B12PreparednessVMa|_$s10CoreDevice0B12PreparednessVMn|_$s1
+  assO23wirelessPairableDevicesyA2CmFWC|_$s10CoreDevice0B15VisibilityClassO7defaultyA2CmFWC|_$s10CoreDevi
+  operModeStatusO7enabledyACs6UInt64V_tcACmFWC|_$s10CoreDevice19DeveloperModeStatusO7unknownyAcA0aB5Error
+
+FILE /Library/Developer/PrivateFrameworks/CoreDevice.framework/Versions/A/Frameworks/CoreDeviceCLISupport.framework/Versions/A/CoreDeviceCLISupport size 1814864
+  ts||||||||||||MultipleDeviceArguments|||||||||CodingKeys||||||@_|||||||||||||||||||d||||||||||`||||||||
+  ||||||||||||||||enableDeveloperDiskImageServices(_:usingDDIPath:forceUpdate:verbose:queue:)|||||The ide
+  ImageDestination failed to finalize at specified location.||||CGImageDestination creation failed at spe
+  ination creation failed at specified location.|||||||CGImage was nil when attempting to write to a dest
+  tJSONSupport18InstalledAppResultP33_83CF49823E161EC7558359A72B5AB3F930_PersistentIdentifierFormatter|@2
+  ||||authorizationFailed|||||||||||||_userSpecifiedColumnTitles||||||_hideDefaultColumns|||||||||||||_hi
+  ice06RemoteB0C33enableDDIServicesReturningMetrics7options12completingOn10completionSo10NSProgressCAA39E
+  0NSProgressCAA39EnableDeveloperDiskImageServicesOptionsV_So17OS_dispatch_queueCSgys6ResultOyAA0mnopV0Vs
+  V30developerModeEnabledIfRequiredACvgZ|_$s10CoreDevice0B12PreparednessV33developerDiskImageServicesEnab
+  iskImageServicesEnabledACvgZ|_$s10CoreDevice0B12PreparednessVMa|_$s10CoreDevice0B12PreparednessVMn|_$s1
+  assO23wirelessPairableDevicesyA2CmFWC|_$s10CoreDevice0B15VisibilityClassO7defaultyA2CmFWC|_$s10CoreDevi
+  operModeStatusO7enabledyACs6UInt64V_tcACmFWC|_$s10CoreDevice19DeveloperModeStatusO7unknownyAcA0aB5Error
+
+FILE /Library/Developer/PrivateFrameworks/CoreDevice.framework/Versions/A/Frameworks/CoreDeviceClientSupport.framework/CoreDeviceClientSupport size 498160
+  entifier|setRtcpEnabled:|class|videoStreamMode|.cxx_destruct|audioStreamMode|T#,R|dealloc|T@"NSString",
+  dOfClass:|isLTRPEnabled|isMemberOfClass:|isRTCPEnabled|isRTCPTimeOutEnabled|isRTPTimeOutEnabled|isRateA
+  rOfClass:|isRTCPEnabled|isRTCPTimeOutEnabled|isRTPTimeOutEnabled|isRateAdaptationEnabled|jitterBufferMo
+  ed|isRTCPTimeOutEnabled|isRTPTimeOutEnabled|isRateAdaptationEnabled|jitterBufferMode|keyFrameInterval|l
+  led|isRTPTimeOutEnabled|isRateAdaptationEnabled|jitterBufferMode|keyFrameInterval|localAddress|localSSR
+  isRateAdaptationEnabled|jitterBufferMode|keyFrameInterval|localAddress|localSSRC|mainBundle|networkCloc
+  :|setRtcpTimeOutEnabled:|setRtcpTimeOutInterval:|setRxCodecFeatureListString:|setTxCodecFeatureListStri
+  7HDRMode13IsltrpEnabled012JitterBufferJ016KeyFrameInterval9LocalSSRC0g5ClockW011PixelFormat11RTCPEnable
+  ixelFormat11RTCPEnabled010RTCPRemoteT016RTCPSendInterval18RTCPTimeoutEnabled19RTCPTimeoutInterval17RTPT
+  val18RTCPTimeoutEnabled19RTCPTimeoutInterval17RTPTimeoutEnabled18RTPTimeoutInterval12RXMaxBitrate12RXMi
+  rval17RTPTimeoutEnabled18RTPTimeoutInterval12RXMaxBitrate12RXMinBitrate21RateAdaptationEnabled14Recomme
+  21RateAdaptationEnabled14RecommendedMTU10RemoteSSRC24RxCodecFeatureListString09RxPayloadH016SRTCPCipher
+
+FILE /Library/Developer/PrivateFrameworks/CoreDevice.framework/Versions/A/Frameworks/CoreDeviceClientSupport.framework/Versions/A/CoreDeviceClientSupport size 498160
+  entifier|setRtcpEnabled:|class|videoStreamMode|.cxx_destruct|audioStreamMode|T#,R|dealloc|T@"NSString",
+  dOfClass:|isLTRPEnabled|isMemberOfClass:|isRTCPEnabled|isRTCPTimeOutEnabled|isRTPTimeOutEnabled|isRateA
+  rOfClass:|isRTCPEnabled|isRTCPTimeOutEnabled|isRTPTimeOutEnabled|isRateAdaptationEnabled|jitterBufferMo
+  ed|isRTCPTimeOutEnabled|isRTPTimeOutEnabled|isRateAdaptationEnabled|jitterBufferMode|keyFrameInterval|l
+  led|isRTPTimeOutEnabled|isRateAdaptationEnabled|jitterBufferMode|keyFrameInterval|localAddress|localSSR
+  isRateAdaptationEnabled|jitterBufferMode|keyFrameInterval|localAddress|localSSRC|mainBundle|networkCloc
+  :|setRtcpTimeOutEnabled:|setRtcpTimeOutInterval:|setRxCodecFeatureListString:|setTxCodecFeatureListStri
+  7HDRMode13IsltrpEnabled012JitterBufferJ016KeyFrameInterval9LocalSSRC0g5ClockW011PixelFormat11RTCPEnable
+  ixelFormat11RTCPEnabled010RTCPRemoteT016RTCPSendInterval18RTCPTimeoutEnabled19RTCPTimeoutInterval17RTPT
+  val18RTCPTimeoutEnabled19RTCPTimeoutInterval17RTPTimeoutEnabled18RTPTimeoutInterval12RXMaxBitrate12RXMi
+  rval17RTPTimeoutEnabled18RTPTimeoutInterval12RXMaxBitrate12RXMinBitrate21RateAdaptationEnabled14Recomme
+  21RateAdaptationEnabled14RecommendedMTU10RemoteSSRC24RxCodecFeatureListString09RxPayloadH016SRTCPCipher
+
+FILE /Library/Developer/PrivateFrameworks/CoreDevice.framework/Versions/A/Frameworks/CoreDevice_SQLite.framework/CoreDevice_SQLite size 1403488
+  ||||||||||||AlterTableDefinition||||P|||||||||||||||$E||||||$E|||||||||||||||||||||||||||||||||||||||||
+  tion_v2 callback called with NULL pointer|||unhandled operation code: |v16@?0^v8||||||||||||v36@?0q8^v1
+  ULL pointer|||unhandled operation code: |v16@?0^v8||||||||||||v36@?0q8^v16i24^^v28||||||||||||CoreDevic
+  emaChanger20AlterTableDefinition|operations|name|||CoreDevice_SQLite/SchemaChanger.swift|||||||||||Use 
+  _swift_getTypeByMangledNameInContext2|_swift_getTypeByMangledNameInContextInMetadataState2|_swift_getWi
+  _swift_getTypeByMangledNameInContextInMetadataState2|_swift_getWitnessTable|_swift_initClassMetadata2|_
+  ockySS_yAC20AlterTableDefinitionCXEtKFT||w||||||||||||||j||xq||x||||||||||||||||||||0dropColumnyAESScAE
+  ||||||1||s20AlterTableDefinitionC||t4drop5table8ifExistsySS_SbtKFT||u5||w6rename5table2toySS_SStKFT||x9
+  ConcreteTypeFromMangledNameV2|___swift_instantiateConcreteTypeFromMangledNameAbstractV2|___swift_memcpy
+  ConcreteTypeFromMangledNameAbstractV2|___swift_memcpy8_8|_block_copy_helper|_block_destroy_helper|___sw
+  maChangerC20AlterTableDefinitionC|_symbolic Say_____G 17CoreDevice_SQLite13SchemaChangerC9OperationO|_s
+  emaChanger20AlterTableDefinition|__IVARS__TtCC17CoreDevice_SQLite13SchemaChanger20AlterTableDefinition|
+
+FILE /Library/Developer/PrivateFrameworks/CoreDevice.framework/Versions/A/Frameworks/CoreDevice_SQLite.framework/Versions/A/CoreDevice_SQLite size 1403488
+  ||||||||||||AlterTableDefinition||||P|||||||||||||||$E||||||$E|||||||||||||||||||||||||||||||||||||||||
+  tion_v2 callback called with NULL pointer|||unhandled operation code: |v16@?0^v8||||||||||||v36@?0q8^v1
+  ULL pointer|||unhandled operation code: |v16@?0^v8||||||||||||v36@?0q8^v16i24^^v28||||||||||||CoreDevic
+  emaChanger20AlterTableDefinition|operations|name|||CoreDevice_SQLite/SchemaChanger.swift|||||||||||Use 
+  _swift_getTypeByMangledNameInContext2|_swift_getTypeByMangledNameInContextInMetadataState2|_swift_getWi
+  _swift_getTypeByMangledNameInContextInMetadataState2|_swift_getWitnessTable|_swift_initClassMetadata2|_
+  ockySS_yAC20AlterTableDefinitionCXEtKFT||w||||||||||||||j||xq||x||||||||||||||||||||0dropColumnyAESScAE
+  ||||||1||s20AlterTableDefinitionC||t4drop5table8ifExistsySS_SbtKFT||u5||w6rename5table2toySS_SStKFT||x9
+  ConcreteTypeFromMangledNameV2|___swift_instantiateConcreteTypeFromMangledNameAbstractV2|___swift_memcpy
+  ConcreteTypeFromMangledNameAbstractV2|___swift_memcpy8_8|_block_copy_helper|_block_destroy_helper|___sw
+  maChangerC20AlterTableDefinitionC|_symbolic Say_____G 17CoreDevice_SQLite13SchemaChangerC9OperationO|_s
+  emaChanger20AlterTableDefinition|__IVARS__TtCC17CoreDevice_SQLite13SchemaChanger20AlterTableDefinition|
+
+FILE /System/Library/PrivateFrameworks/MobileDevice.framework/MobileDevice size 15249072
+  ||||||||||__dof_MobileDev|__TEXT||||||||||6|||||||6|||||||||||||||||||||||||||__dof_afc|||||||__TEXT|||
+  ivateFrameworks/MobileDevice.framework/Versions/A/MobileDevice||||"|||0||||||||||||||||||||||||||| |||h
+  work/Versions/A/MobileDevice||||"|||0||||||||||||||||||||||||||| |||h_|||2|||J||||||||||||||||||||||x5|
+  |wbiGCId6pM+goEy91EDledQq8Bv8Ke+KaSF5MFh7HcnqywytScVcqxdzcFb7cr1f|Henlk9FLc8tL3GbGk2eHWPfpKya9wXZwvEqcF
+  ||||@(#)PROGRAM:MobileDevice  PROJECT:MobileDevice-1253.40.18.100.1||||||||||||@AMSupportX509DecodeVeri
+  Device  PROJECT:MobileDevice-1253.40.18.100.1||||||||||||@AMSupportX509DecodeVerifyCertIssuer|PKI: cert
+  uer)|decodeAlgId failed|DERParseBitString(sig) failed|numUnused != 0|PKI: cert signature validation wit
+  seBitString(sig) failed|numUnused != 0|PKI: cert signature validation with issuer pubkey failed amstatu
+  th issuer pubkey failed amstatus=%d|PKI: verify cert was issued and signed by issuer (success)|NSMutabl
+  er (success)|NSMutableData|dataWithCapacity:|-[AMSupportURLConnectionDelegate initWithData:Options:]|in
+  SSL validation disabled.  Attempting to continue without authentication.|serverTrust|credentialForTrust
+  trust evaluation failed (OSStatus=%d)|-[AMSupportURLConnectionDelegate connection:didReceiveResponse:]|
+
+FILE /System/Library/PrivateFrameworks/MobileDevice.framework/Versions/A/MobileDevice size 15249072
+  ||||||||||__dof_MobileDev|__TEXT||||||||||6|||||||6|||||||||||||||||||||||||||__dof_afc|||||||__TEXT|||
+  ivateFrameworks/MobileDevice.framework/Versions/A/MobileDevice||||"|||0||||||||||||||||||||||||||| |||h
+  work/Versions/A/MobileDevice||||"|||0||||||||||||||||||||||||||| |||h_|||2|||J||||||||||||||||||||||x5|
+  |wbiGCId6pM+goEy91EDledQq8Bv8Ke+KaSF5MFh7HcnqywytScVcqxdzcFb7cr1f|Henlk9FLc8tL3GbGk2eHWPfpKya9wXZwvEqcF
+  ||||@(#)PROGRAM:MobileDevice  PROJECT:MobileDevice-1253.40.18.100.1||||||||||||@AMSupportX509DecodeVeri
+  Device  PROJECT:MobileDevice-1253.40.18.100.1||||||||||||@AMSupportX509DecodeVerifyCertIssuer|PKI: cert
+  uer)|decodeAlgId failed|DERParseBitString(sig) failed|numUnused != 0|PKI: cert signature validation wit
+  seBitString(sig) failed|numUnused != 0|PKI: cert signature validation with issuer pubkey failed amstatu
+  th issuer pubkey failed amstatus=%d|PKI: verify cert was issued and signed by issuer (success)|NSMutabl
+  er (success)|NSMutableData|dataWithCapacity:|-[AMSupportURLConnectionDelegate initWithData:Options:]|in
+  SSL validation disabled.  Attempting to continue without authentication.|serverTrust|credentialForTrust
+  trust evaluation failed (OSStatus=%d)|-[AMSupportURLConnectionDelegate connection:didReceiveResponse:]|
+
+FILE /System/Library/PrivateFrameworks/MobileDevice.framework/Versions/A/_CodeSignature/CodeResources size 104518
+  |<key>Resources/MobileDeviceUpdater.app/Contents/Info.plist</key>|||<data>|||AmHV3h26aG2V8rEBB2UmvzC+/7
+  |<key>Resources/MobileDeviceUpdater.app/Contents/MacOS/MobileDeviceUpdater</key>|||<data>|||KxJxassK9YE
+  /Contents/MacOS/MobileDeviceUpdater</key>|||<data>|||KxJxassK9YEkPkM1VjYE9L3Z+x0=|||</data>|||<key>Reso
+  |<key>Resources/MobileDeviceUpdater.app/Contents/PkgInfo</key>|||<data>|||n57qDP4tZfLD1rCS43W0B4LQjzE=|
+  |<key>Resources/MobileDeviceUpdater.app/Contents/Resources/Base.lproj/MainMenu.nib</key>|||<dict>||||<k
+  |<key>Resources/MobileDeviceUpdater.app/Contents/Resources/Base.lproj/MobileDeviceUpdateController.nib<
+  rces/Base.lproj/MobileDeviceUpdateController.nib</key>|||<dict>||||<key>hash</key>||||<data>||||KCxPa9/
+  |<key>Resources/MobileDeviceUpdater.app/Contents/Resources/ar.lproj/Localizable.strings</key>|||<dict>|
+  |<key>Resources/MobileDeviceUpdater.app/Contents/Resources/ar.lproj/MainMenu.strings</key>|||<dict>||||
+  |<key>Resources/MobileDeviceUpdater.app/Contents/Resources/ar.lproj/MobileDeviceUpdateController.string
+  ources/ar.lproj/MobileDeviceUpdateController.strings</key>|||<dict>||||<key>hash</key>||||<data>||||iEl
+  |<key>Resources/MobileDeviceUpdater.app/Contents/Resources/ca.lproj/Localizable.strings</key>|||<dict>|

@@ -1,0 +1,21 @@
+Executable=/System/Library/PrivateFrameworks/UIFoundation.framework/Versions/A/XPCServices/nsattributedstringagent.xpc/Contents/MacOS/nsattributedstringagent
+Identifier=com.apple.textkit.nsattributedstringagent
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=770 flags=0x0(none) hashes=13+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=48d0a549abc6ca61ba78b87cba390fc387a95142
+CandidateCDHashFull sha256=48d0a549abc6ca61ba78b87cba390fc387a95142f65c4829d4a9cb827e3f03f1
+Hash choices=sha256
+CMSDigest=48d0a549abc6ca61ba78b87cba390fc387a95142f65c4829d4a9cb827e3f03f1
+CMSDigestType=2
+CDHash=48d0a549abc6ca61ba78b87cba390fc387a95142
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 4:46:22 AM
+Info.plist entries=23
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=92

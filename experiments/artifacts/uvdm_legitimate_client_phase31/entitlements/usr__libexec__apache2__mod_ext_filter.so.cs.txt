@@ -1,0 +1,21 @@
+Executable=/usr/libexec/apache2/mod_ext_filter.so
+Identifier=com.apple.mod_ext_filter
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=753 flags=0x0(none) hashes=18+2 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=4d54fb1863c674c768a276c9d81f9635362f3d29
+CandidateCDHashFull sha256=4d54fb1863c674c768a276c9d81f9635362f3d2999afde075302b023fc05521b
+Hash choices=sha256
+CMSDigest=4d54fb1863c674c768a276c9d81f9635362f3d2999afde075302b023fc05521b
+CMSDigestType=2
+CDHash=4d54fb1863c674c768a276c9d81f9635362f3d29
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:13:24 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=72

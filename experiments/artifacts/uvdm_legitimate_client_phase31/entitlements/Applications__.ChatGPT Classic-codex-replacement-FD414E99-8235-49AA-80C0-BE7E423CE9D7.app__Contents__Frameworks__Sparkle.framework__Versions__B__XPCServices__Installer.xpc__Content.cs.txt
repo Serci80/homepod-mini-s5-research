@@ -1,0 +1,21 @@
+Executable=/Applications/.ChatGPT Classic-codex-replacement-<UUID_REDACTED>.app/Contents/Frameworks/Sparkle.framework/Versions/B/XPCServices/Installer.xpc/Contents/MacOS/Installer
+Identifier=org.sparkle-project.InstallerLauncher
+Format=bundle with Mach-O universal (x86_64 arm64)
+CodeDirectory v=20500 size=1073 flags=0x10000(runtime) hashes=22+7 location=embedded
+Hash type=sha256 size=32
+CandidateCDHash sha256=07f6c97ffd4be9eb21037035c422dbabda49a9c6
+CandidateCDHashFull sha256=07f6c97ffd4be9eb21037035c422dbabda49a9c62a9348b27798d60a9cf33a58
+Hash choices=sha256
+CMSDigest=07f6c97ffd4be9eb21037035c422dbabda49a9c62a9348b27798d60a9cf33a58
+CMSDigestType=2
+CDHash=07f6c97ffd4be9eb21037035c422dbabda49a9c6
+Signature size=9046
+Authority=Developer ID Application: OpenAI OpCo, LLC (2DC432GLL2)
+Authority=Developer ID Certification Authority
+Authority=Apple Root CA
+Timestamp=15 Jul 2026 at 10:11:53 PM
+Info.plist entries=22
+TeamIdentifier=2DC432GLL2
+Runtime Version=15.5.0
+Sealed Resources version=2 rules=13 files=0
+Internal requirements count=1 size=200

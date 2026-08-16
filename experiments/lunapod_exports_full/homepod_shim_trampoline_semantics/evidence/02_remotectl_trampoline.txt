@@ -1,0 +1,45 @@
+# remotectl trampoline — belegte Disassembly
+# Binary: /usr/libexec/remotectl (arm64e)
+# Logs: logs/raw/20260710_151600_lldb_trampoline_complete.txt
+
+## Usage-String
+usage: remotectl trampoline [-2 fd] service_name command args ... [ -- [-2 fd] service_name command args ... ]
+
+## Main dispatch
+remotectl[0x10000202c]: add x1, #0xc5b        ; "trampoline"
+remotectl[0x100002034]: bl strcmp
+remotectl[0x100002038]: cbz w0, 0x100002854   ; trampoline ohne heartbeat-Pfad
+remotectl[0x100002854]: mov x0, x20           ; argc
+remotectl[0x100002858]: mov x1, x19           ; argv
+remotectl[0x10000285c]: bl 0x100003a68        ; handler symbol567
+
+## Handler symbol567 @ 0x100003a68
+remotectl[0x100003aac]: add x1, #0xe54        ; "rsdtrampoline" (os_log subsystem)
+remotectl[0x100003ab8]: bl os_log_create        ; category com.apple.RemoteServiceDiscovery
+remotectl[0x100003bd0]: add x20, #0xe62       ; getopt "2:"
+remotectl[0x100003c88]: ldr x28, [x21]        ; service_name = argv[optind]
+remotectl[0x100003d14]: add x16, #0xca4       ; symbol617 listen callback
+remotectl[0x100003d4c]: mov x0, x28
+remotectl[0x100003d54]: bl remote_service_listen
+remotectl[0x100003db4]: add x3, #0x697        ; "Trampoline started for \"%s\" -> %s"
+remotectl[0x100003bbc]: bl dispatch_main      ; parent wait mode
+
+## Listen callback symbol617 @ 0x100006ca4
+remotectl[0x100006d0c]: ldr w2, [x20, #0x48]  ; -2 fd from block
+remotectl[0x100006d18]: cmn w2, #0x1
+remotectl[0x100006d20]: bl posix_spawn_file_actions_adddup2  ; optional -2 target
+remotectl[0x100006d3c]: mov w2, #0            ; dup2 -> stdin
+remotectl[0x100006d50]: mov w2, #1            ; dup2 -> stdout
+remotectl[0x100006e0c]: bl symbol614          ; posix_spawn helper
+
+## Spawn symbol614 @ 0x1000069c8
+remotectl[0x100006a18]: bl _NSGetExecutablePath  ; spawn same remotectl binary
+remotectl[0x100006a44]: bl posix_spawn_file_actions_addinherit_np
+remotectl[0x100006a5c]: add x0, #0xd71        ; "/dev/null"
+remotectl[0x100006acc]: mov w1, #0x2          ; POSIX_SPAWN_SETPGROUP
+remotectl[0x100006adc]: mov w1, #0x4000
+remotectl[0x100006b18]: bl posix_spawn
+
+## netcat contrast @ 0x1000059e0
+remotectl[0x1000059e0]: bl remote_device_copy_service
+remotectl[0x1000067b4]: bl remote_service_create_connected_socket  ; outbound connect

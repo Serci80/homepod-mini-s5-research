@@ -1,0 +1,21 @@
+Executable=/usr/libexec/apache2/mod_include.so
+Identifier=com.apple.mod_include
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=1006 flags=0x0(none) hashes=26+2 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=e0f2b46b45ee61a75e290c4393c7ae038cf36ea0
+CandidateCDHashFull sha256=e0f2b46b45ee61a75e290c4393c7ae038cf36ea0d7289595d86ee94b363b9d4b
+Hash choices=sha256
+CMSDigest=e0f2b46b45ee61a75e290c4393c7ae038cf36ea0d7289595d86ee94b363b9d4b
+CMSDigestType=2
+CDHash=e0f2b46b45ee61a75e290c4393c7ae038cf36ea0
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:13:26 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=72

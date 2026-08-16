@@ -1,0 +1,21 @@
+Executable=/System/Applications/News.app/Contents/PlugIns/NewsAudioExtension.appex/Contents/MacOS/NewsAudioExtension
+Identifier=com.apple.news.NewsAudioExtension
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=666 flags=0x0(none) hashes=14+3 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=d857d8833fd0fce0c2f9f731fc49bc58f88d7258
+CandidateCDHashFull sha256=d857d8833fd0fce0c2f9f731fc49bc58f88d7258cd07b4fbc7f35cf23dff997f
+Hash choices=sha256
+CMSDigest=d857d8833fd0fce0c2f9f731fc49bc58f88d7258cd07b4fbc7f35cf23dff997f
+CMSDigestType=2
+CDHash=d857d8833fd0fce0c2f9f731fc49bc58f88d7258
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 10:35:33 AM
+Info.plist entries=22
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=84

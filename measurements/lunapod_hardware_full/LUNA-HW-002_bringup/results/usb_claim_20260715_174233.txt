@@ -1,0 +1,17 @@
+==== MUX OWNER ====
+21023:    | |   | | |   +-o Apple USB Multiplexor@0  <class IOUSBHostInterface, id 0x100000f52, registered, matched, active, busy 0 (22 ms), retain 11>
+21036:    | |   | | |   | |   "UsbExclusiveOwner" = "pid 141, usbmuxd"
+21038:    | |   | | |   | |   "kUSBString" = "Apple USB Multiplexor"
+21057:    | |   | | |   +-o NCM Control@1  <class IOUSBHostInterface, id 0x100000f53, registered, matched, active, busy 0 (89 ms), retain 10>
+21070:    | |   | | |   | |   "UsbExclusiveOwner" = "AppleUSBNCMControl"
+21072:    | |   | | |   | |   "kUSBString" = "NCM Control"
+21097:    | |   | | |   +-o NCM Data@2  <class IOUSBHostInterface, id 0x100000f54, registered, matched, active, busy 0 (253 ms), retain 11>
+21111:    | |   | | |   | |   "UsbExclusiveOwner" = "AppleUSBNCMData"
+21113:    | |   | | |   | |   "kUSBString" = "NCM Data"
+21214:    | |   | | |   +-o NCM Control@3  <class IOUSBHostInterface, id 0x100000f55, registered, matched, active, busy 0 (27 ms), retain 9>
+21227:    | |   | | |   | |   "UsbExclusiveOwner" = "AppleUSBNCMControl"
+21229:    | |   | | |   | |   "kUSBString" = "NCM Control"
+21254:    | |   | | |   +-o NCM Data@4  <class IOUSBHostInterface, id 0x100000f56, registered, matched, active, busy 0 (267 ms), retain 11>
+21268:    | |   | | |     |   "UsbExclusiveOwner" = "AppleUSBNCMData"
+21270:    | |   | | |     |   "kUSBString" = "NCM Data"
+NOTE: not stopping usbmuxd (would break pairing); claim blocked by exclusive owner

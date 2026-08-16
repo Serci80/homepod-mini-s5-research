@@ -1,0 +1,21 @@
+Executable=/usr/libexec/apache2/mod_proxy_balancer.so
+Identifier=com.apple.mod_proxy_balancer
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=1045 flags=0x0(none) hashes=27+2 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=90455d7b7d7a2e6c726d4196b5121e36956e42a2
+CandidateCDHashFull sha256=90455d7b7d7a2e6c726d4196b5121e36956e42a214d3e4157b1e3363e80bd20e
+Hash choices=sha256
+CMSDigest=90455d7b7d7a2e6c726d4196b5121e36956e42a214d3e4157b1e3363e80bd20e
+CMSDigestType=2
+CDHash=90455d7b7d7a2e6c726d4196b5121e36956e42a2
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:13:36 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=76

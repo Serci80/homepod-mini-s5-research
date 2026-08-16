@@ -1,0 +1,21 @@
+Executable=/System/Applications/Phone.app/Contents/PlugIns/FaceTimeMacHelper.bundle/Contents/MacOS/FaceTimeMacHelper
+Identifier=com.apple.MacHelper
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=2252 flags=0x0(none) hashes=64+3 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=199dcdb8f7cc0440f8ab286206540a0b70dc7e48
+CandidateCDHashFull sha256=199dcdb8f7cc0440f8ab286206540a0b70dc7e489c84579bdb6cb45c30e5c2a8
+Hash choices=sha256
+CMSDigest=199dcdb8f7cc0440f8ab286206540a0b70dc7e489c84579bdb6cb45c30e5c2a8
+CMSDigestType=2
+CDHash=199dcdb8f7cc0440f8ab286206540a0b70dc7e48
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=14 Nov 2025 at 8:33:37 AM
+Info.plist entries=20
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=68

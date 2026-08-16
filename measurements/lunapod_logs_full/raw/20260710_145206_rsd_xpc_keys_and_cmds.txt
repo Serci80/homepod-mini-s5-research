@@ -1,0 +1,22 @@
+# RSD / remoted XPC keys and cmd values (local evidence only)
+# Source: RSD remoted_conn / device.connection disassembly + remoted/remotectl strings
+
+## cmd (RSD client callsites)
+get_device
+get_unique_device
+get_service
+list_services
+check_service
+
+## XPC dictionary keys (client-side)
+cmd
+name
+result
+service
+device_type
+DeviceName
+DeviceUUID
+DeviceType
+AvailableService
+properties
+endpoint

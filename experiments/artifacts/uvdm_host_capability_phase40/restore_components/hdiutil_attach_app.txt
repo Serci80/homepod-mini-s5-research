@@ -1,0 +1,3 @@
+/dev/disk4          	                               	
+/dev/disk5          	EF57347C-0000-11AA-AA11-0030654	
+/dev/disk5s1        	41504653-0000-11AA-AA11-0030654	/Users/<USER>/Desktop/HomePod_Recovery_Research/artifacts/uvdm_host_capability_phase40/restore_components/cryptex_app_mnt

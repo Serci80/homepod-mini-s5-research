@@ -1,0 +1,21 @@
+Executable=/System/Library/Frameworks/OpenGL.framework/Versions/A/Libraries/libGLVMPlugin.dylib
+Identifier=com.apple.libGLVMPlugin
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=4944 flags=0x0(none) hashes=149+2 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=50bebc2136ed43c8a8fc7b328fc6353f6fca5801
+CandidateCDHashFull sha256=50bebc2136ed43c8a8fc7b328fc6353f6fca58010c261a845e9be98d8060a3fe
+Hash choices=sha256
+CMSDigest=50bebc2136ed43c8a8fc7b328fc6353f6fca58010c261a845e9be98d8060a3fe
+CMSDigestType=2
+CDHash=50bebc2136ed43c8a8fc7b328fc6353f6fca5801
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 6:45:23 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=72

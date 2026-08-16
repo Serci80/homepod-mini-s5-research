@@ -1,0 +1,21 @@
+Executable=/usr/libexec/swtransparencyd
+Identifier=com.apple.swtransparencyd
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=12370 flags=0x0(none) hashes=376+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=a861eac88b0c28effd57114ea2ab12afdd75f07a
+CandidateCDHashFull sha256=a861eac88b0c28effd57114ea2ab12afdd75f07af541584f0e838d95222881c5
+Hash choices=sha256
+CMSDigest=a861eac88b0c28effd57114ea2ab12afdd75f07af541584f0e838d95222881c5
+CMSDigestType=2
+CDHash=a861eac88b0c28effd57114ea2ab12afdd75f07a
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 6:01:21 AM
+Info.plist entries=20
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=76

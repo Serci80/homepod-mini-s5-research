@@ -1,0 +1,21 @@
+Executable=/System/Library/PrivateFrameworks/BookLibraryCore.framework/PlugIns/BooksAskPermissionExtension.appex/Contents/MacOS/BooksAskPermissionExtension
+Identifier=com.apple.ibooks.BookLibraryCore.BooksAskPermissionExtension
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=789 flags=0x0(none) hashes=13+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=1ab2a8323dc6d35f9e0db5c67e21b83c385e6911
+CandidateCDHashFull sha256=1ab2a8323dc6d35f9e0db5c67e21b83c385e6911d403d24572598a4d0936dbb9
+Hash choices=sha256
+CMSDigest=1ab2a8323dc6d35f9e0db5c67e21b83c385e6911d403d24572598a4d0936dbb9
+CMSDigestType=2
+CDHash=1ab2a8323dc6d35f9e0db5c67e21b83c385e6911
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 8:04:21 AM
+Info.plist entries=23
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=108

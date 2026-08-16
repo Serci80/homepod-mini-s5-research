@@ -1,0 +1,21 @@
+Executable=/System/Library/PrivateFrameworks/IMDMessageServices.framework/XPCServices/IMDMessageServicesAgent.xpc/Contents/MacOS/IMDMessageServicesAgent
+Identifier=com.apple.imdmessageservices.IMDMessageServicesAgent
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=1101 flags=0x0(none) hashes=23+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=2dc51a2336319629278b2fa7d7374150cd43ae0a
+CandidateCDHashFull sha256=2dc51a2336319629278b2fa7d7374150cd43ae0adee8f27e32de90a40840e39a
+Hash choices=sha256
+CMSDigest=2dc51a2336319629278b2fa7d7374150cd43ae0adee8f27e32de90a40840e39a
+CMSDigestType=2
+CDHash=2dc51a2336319629278b2fa7d7374150cd43ae0a
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=11 Nov 2025 at 9:35:16 AM
+Info.plist entries=29
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=100

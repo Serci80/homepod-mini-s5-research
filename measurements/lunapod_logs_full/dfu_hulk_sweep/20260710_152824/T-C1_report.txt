@@ -1,0 +1,18 @@
+======== TEST_REPORT T-C1 ========
+title=Manual factory reset
+status=RUN
+hardware_mode=single_usb_c
+time_end=2026-07-10T15:38:31Z
+
+--- Änderungen (CHANGE) ---
+(keine)
+
+--- Alerts ---
+(keine)
+
+--- Endzustand ---
+STATE ts=2026-07-10T15:35:25Z hp=absent absent prod=na speed=na ncm=no ifc=na apple_all=none remotectl_ncm=0
+
+--- Bewertung ---
+Kein messbarer Zustandswechsel in Beobachtungsfenstern
+======== END_REPORT T-C1 ========

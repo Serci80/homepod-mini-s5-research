@@ -1,0 +1,12 @@
+=== add 0x1aa422a30 ===
+   • Address location          dylib=/System/Library/PrivateFrameworks/AirPlayReceiver.framework/AirPlayReceiver section=__TEXT.__text
+0x1aa422a30: ___APReceiverSystemInfoCopyProperty_block_invoke + 2152
+=== add 0x1aa422a50 ===
+   • Address location          dylib=/System/Library/PrivateFrameworks/AirPlayReceiver.framework/AirPlayReceiver section=__TEXT.__text
+0x1aa422a50: ___APReceiverSystemInfoCopyProperty_block_invoke + 2184
+=== add 0x1aa524600 ===
+   • Address location          dylib=/System/Library/PrivateFrameworks/AirPlayReceiver.framework/AirPlayReceiver section=__TEXT.__text
+0x1aa524600: __StartOrStopServersIfNeeded + 48
+=== add 0x1aa529e24 ===
+   • Address location          dylib=/System/Library/PrivateFrameworks/AirPlayReceiver.framework/AirPlayReceiver section=__TEXT.__text
+0x1aa529e24: __AirPlayReceiverServerDebugShow + 92

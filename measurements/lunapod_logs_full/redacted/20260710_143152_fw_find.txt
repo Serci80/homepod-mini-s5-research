@@ -1,0 +1,14 @@
+/System/Library/PrivateFrameworks/RemoteXPC.framework
+/System/Library/PrivateFrameworks/RemoteServiceDiscovery.framework
+total 0
+drwxr-xr-x     5 root  wheel    160 Nov 22  2025 .
+drwxr-xr-x  2145 root  wheel  68640 Nov 22  2025 ..
+lrwxr-xr-x     1 root  wheel     39 Nov 22  2025 RemoteServiceDiscovery -> Versions/Current/RemoteServiceDiscovery
+lrwxr-xr-x     1 root  wheel     26 Nov 22  2025 Resources -> Versions/Current/Resources
+drwxr-xr-x     4 root  wheel    128 Nov 22  2025 Versions
+total 0
+drwxr-xr-x     5 root  wheel    160 Nov 22  2025 .
+drwxr-xr-x  2145 root  wheel  68640 Nov 22  2025 ..
+lrwxr-xr-x     1 root  wheel     26 Nov 22  2025 RemoteXPC -> Versions/Current/RemoteXPC
+lrwxr-xr-x     1 root  wheel     26 Nov 22  2025 Resources -> Versions/Current/Resources
+drwxr-xr-x     4 root  wheel    128 Nov 22  2025 Versions

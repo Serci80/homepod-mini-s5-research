@@ -1,0 +1,26 @@
+PROBE_START	notification_multi_observe
+service	com.apple.mobile.insecure_notification_proxy
+scenario	baseline
+scenario_instruction	Keine Aktion — Kontrolllauf (idle)
+listen_timeout_sec	30
+observe_count	15
+ACTION_REQUIRED	Keine Aktion — Kontrolllauf (idle)
+SecureStart_rc	0
+socket_fd	10
+observe_send	com.apple.mobile.lockdown.host_attached	rc=0
+observe_send	com.apple.mobile.lockdown.host_detached	rc=0
+observe_send	com.apple.mobile.lockdown.device_name_changed	rc=0
+observe_send	com.apple.mobile.lockdown.developer_mode_status	rc=0
+observe_send	com.apple.mobile.lockdown.pair	rc=0
+observe_send	com.apple.mobile.application_installed	rc=0
+observe_send	com.apple.mobile.application_uninstalled	rc=0
+observe_send	com.apple.mobile.lockdown.sync_cancelled	rc=0
+observe_send	com.apple.mobile.lockdown.sync_finished_requesting_full_sync	rc=0
+observe_send	com.apple.mobile.lockdown.sync_lock_request	rc=0
+observe_send	com.apple.mobile.lockdown.wireless_sync_failed	rc=0
+observe_send	com.apple.mobile.lockdown.backup_did_finish	rc=0
+observe_send	com.apple.mobile.lockdown.activation_state	rc=0
+observe_send	com.apple.mobile.data_sync.sync_did_start	rc=0
+observe_send	com.apple.mobile.data_sync.sync_did_finish	rc=0
+recv_messages	0
+PROBE_END	rc=0

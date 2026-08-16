@@ -1,0 +1,4 @@
+0x19f783708: _APEndpointStreamAggregateAudioCreate + 1080
+0x19f794734: _hdpd_Start + 108
+0x19f73b3c8: _manager_registerForNotifications + 120
+0x19f745b48: ___SPEndpointManagerGetShared_block_invoke + 872

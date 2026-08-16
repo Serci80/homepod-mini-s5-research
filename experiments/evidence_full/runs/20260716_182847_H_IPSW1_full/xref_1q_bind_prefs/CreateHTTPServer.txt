@@ -1,0 +1,133 @@
+   • Loading symbol cache file...
+
+__CreateHTTPServerForPort
+0x1aa5254a8:  7f 23 03 d5   pacibsp
+0x1aa5254ac:  ff 83 02 d1   sub	sp, sp, #0xa0
+0x1aa5254b0:  f4 4f 08 a9   stp	x20, x19, [sp, #0x80]
+0x1aa5254b4:  fd 7b 09 a9   stp	fp, lr, [sp, #0x90]
+0x1aa5254b8:  fd 43 02 91   add	fp, sp, #0x90
+0x1aa5254bc:  f4 03 01 aa   mov	x20, x1
+0x1aa5254c0:  f3 03 00 aa   mov	x19, x0
+0x1aa5254c4:  bf 83 1e f8   stur	xzr, [fp, #-0x18]
+0x1aa5254c8:  00 e4 00 6f   movi	v0.2d, #0
+0x1aa5254cc:  e0 83 01 ad   stp	q0, q0, [sp, #0x30]
+0x1aa5254d0:  e0 83 00 ad   stp	q0, q0, [sp, #0x10]
+0x1aa5254d4:  e0 83 02 ad   stp	q0, q0, [sp, #0x50]
+0x1aa5254d8:  ff 3b 00 f9   str	xzr, [sp, #0x70]
+0x1aa5254dc:  e0 07 00 f9   str	x0, [sp, #0x8]
+0x1aa5254e0:  08 26 80 52   mov	w8, #0x130
+0x1aa5254e4:  10 00 00 90   adrp	x16, 0x1aa525000
+0x1aa5254e8:  10 42 18 91   add	x16, x16, #0x610 ; __HandleHTTPConnectionCreated
+0x1aa5254ec:  f0 23 c1 da   paciza	x16
+0x1aa5254f0:  f0 a3 03 a9   stp	x16, x8, [sp, #0x38]
+0x1aa5254f4:  a0 63 00 d1   sub	x0, fp, #0x18
+0x1aa5254f8:  e1 23 00 91   add	x1, sp, #0x8
+0x1aa5254fc:  e1 58 15 95   bl	_HTTPServerCreate_stub
+0x1aa525500:  60 04 00 35   cbnz	w0, loc_1aa52558c ; ⤵ 0x8c
+0x1aa525504:  e8 03 14 4b   neg	w8, w20
+0x1aa525508:  a9 83 5e f8   ldur	x9, [fp, #-0x18]
+0x1aa52550c:  28 ed 00 b9   str	w8, [x9, #0xec]
+0x1aa525510:  08 3d 23 d0   adrp	x8, 0x1f0cc7000
+0x1aa525514:  08 f1 42 b9   ldr	w8, [x8, #0x2f0] ; _gLogCategory_AirPlayReceiverServer
+0x1aa525518:  1f c9 00 71   cmp	w8, #0x32
+0x1aa52551c:  8c 02 00 54   b.gt	loc_1aa52556c ; ⤵ 0x50
+0x1aa525520:  1f 05 00 31   cmn	w8, #0x1
+0x1aa525524:  80 01 00 54   b.eq	loc_1aa525554 ; ⤵ 0x30
+0x1aa525528:  ; loc_1aa525528
+0x1aa525528:  f4 03 00 f9   str	x20, [sp]
+0x1aa52552c:  00 3d 23 d0   adrp	x0, 0x1f0cc7000
+0x1aa525530:  00 c0 0b 91   add	x0, x0, #0x2f0 ; _gLogCategory_AirPlayReceiverServer
+0x1aa525534:  61 05 00 b0   adrp	x1, 0x1aa5d2000
+0x1aa525538:  21 8c 2d 91   add	x1, x1, #0xb63 ; "HTTPServerRef _CreateHTTPServerForPort(AirPlayReceiverServerRef, int)"
+0x1aa52553c:  63 05 00 b0   adrp	x3, 0x1aa5d2000
+0x1aa525540:  63 a4 2e 91   add	x3, x3, #0xba9 ; "Starting HTTP server on port %d\n"
+0x1aa525544:  42 06 80 52   mov	w2, #0x32
+0x1aa525548:  02 40 a0 72   movk	w2, #0x200, lsl #0x10
+0x1aa52554c:  05 59 15 95   bl	_LogPrintF_stub
+0x1aa525550:  07 00 00 14   b	loc_1aa52556c ; ⤵ 0x1c
+0x1aa525554:  ; loc_1aa525554
+0x1aa525554:  00 3d 23 d0   adrp	x0, 0x1f0cc7000
+0x1aa525558:  00 c0 0b 91   add	x0, x0, #0x2f0 ; _gLogCategory_AirPlayReceiverServer
+0x1aa52555c:  41 06 80 52   mov	w1, #0x32
+0x1aa525560:  01 40 a0 72   movk	w1, #0x200, lsl #0x10
+0x1aa525564:  93 5a 15 95   bl	__LogCategory_Initialize_stub
+0x1aa525568:  00 fe ff 35   cbnz	w0, loc_1aa525528 ; ⤴ -0x40
+0x1aa52556c:  ; loc_1aa52556c
+0x1aa52556c:  a0 83 5e f8   ldur	x0, [fp, #-0x18]
+0x1aa525570:  61 26 40 f9   ldr	x1, [x19, #0x48]
+0x1aa525574:  c7 58 15 95   bl	_HTTPServerSetDispatchQueue_stub
+0x1aa525578:  ; loc_1aa525578
+0x1aa525578:  a0 83 5e f8   ldur	x0, [fp, #-0x18]
+0x1aa52557c:  fd 7b 49 a9   ldp	fp, lr, [sp, #0x90]
+0x1aa525580:  f4 4f 48 a9   ldp	x20, x19, [sp, #0x80]
+0x1aa525584:  ff 83 02 91   add	sp, sp, #0xa0
+0x1aa525588:  ff 0f 5f d6   retab
+0x1aa52558c:  ; loc_1aa52558c
+0x1aa52558c:  61 05 00 b0   adrp	x1, 0x1aa5d2000
+0x1aa525590:  21 28 2d 91   add	x1, x1, #0xb4a ; "_CreateHTTPServerForPort"
+0x1aa525594:  82 f9 80 52   mov	w2, #0x7cc
+0x1aa525598:  03 00 80 52   mov	w3, #0
+0x1aa52559c:  d9 50 15 95   bl	_APSLogErrorAt_stub
+0x1aa5255a0:  f6 ff ff 17   b	loc_1aa525578 ; ⤴ -0x28
+
+__HandleDACPStatus
+0x1aa5255a4:  7f 23 03 d5   pacibsp
+0x1aa5255a8:  ff c3 00 d1   sub	sp, sp, #0x30
+0x1aa5255ac:  fd 7b 02 a9   stp	fp, lr, [sp, #0x20]
+0x1aa5255b0:  fd 83 00 91   add	fp, sp, #0x20
+0x1aa5255b4:  e8 03 01 aa   mov	x8, x1
+0x1aa5255b8:  21 0c 40 f9   ldr	x1, [x1, #0x18]
+0x1aa5255bc:  a9 1d 25 d0   adrp	x9, 0x1f48db000
+0x1aa5255c0:  29 01 3d 91   add	x9, x9, #0xf40 ; _ptr.__NSCFConstantString
+0x1aa5255c4:  e9 03 01 a9   stp	x9, x0, [sp, #0x10]
+0x1aa5255c8:  89 05 00 90   adrp	x9, 0x1aa5d5000
+0x1aa5255cc:  29 05 20 91   add	x9, x9, #0x801 ; "{%kO=%i}"
+0x1aa5255d0:  ff 27 00 a9   stp	xzr, x9, [sp]
+0x1aa5255d4:  a4 1d 25 d0   adrp	x4, 0x1f48db000
+0x1aa5255d8:  84 80 3c 91   add	x4, x4, #0xf20 ; _ptr.__NSCFConstantString
+0x1aa5255dc:  d0 f7 ff d0   adrp	x16, 0x1aa41f000
+0x1aa5255e0:  10 e2 30 91   add	x16, x16, #0xc38 ; _AirPlayReceiverServerControl
+0x1aa5255e4:  f0 23 c1 da   paciza	x16
+0x1aa5255e8:  e2 03 10 aa   mov	x2, x16
+0x1aa5255ec:  e0 03 08 aa   mov	x0, x8
+0x1aa5255f0:  03 01 80 52   mov	w3, #0x8
+0x1aa5255f4:  05 00 80 d2   mov	x5, #0
+0x1aa5255f8:  06 00 80 d2   mov	x6, #0
+0x1aa5255fc:  07 00 80 d2   mov	x7, #0
+0x1aa525600:  b4 54 15 95   bl	_CFObjectControlAsyncF_stub
+0x1aa525604:  fd 7b 42 a9   ldp	fp, lr, [sp, #0x20]
+0x1aa525608:  ff c3 00 91   add	sp, sp, #0x30
+0x1aa52560c:  ff 0f 5f d6   retab
+
+__HandleHTTPConnectionCreated
+0x1aa525610:  7f 23 03 d5   pacibsp
+0x1aa525614:  ff c3 03 d1   sub	sp, sp, #0xf0
+0x1aa525618:  f6 57 0c a9   stp	x22, x21, [sp, #0xc0]
+0x1aa52561c:  f4 4f 0d a9   stp	x20, x19, [sp, #0xd0]
+0x1aa525620:  fd 7b 0e a9   stp	fp, lr, [sp, #0xe0]
+0x1aa525624:  fd 83 03 91   add	fp, sp, #0xe0
+0x1aa525628:  f3 03 03 aa   mov	x19, x3
+0x1aa52562c:  f5 03 02 aa   mov	x21, x2
+0x1aa525630:  f4 03 01 aa   mov	x20, x1
+0x1aa525634:  ff 7f 05 a9   stp	xzr, xzr, [sp, #0x50]
+0x1aa525638:  ff 6b 00 b9   str	wzr, [sp, #0x68]
+0x1aa52563c:  ff 33 00 f9   str	xzr, [sp, #0x60]
+0x1aa525640:  ff 7f 03 a9   stp	xzr, xzr, [sp, #0x30]
+0x1aa525644:  ff 4b 00 b9   str	wzr, [sp, #0x48]
+0x1aa525648:  ff 23 00 f9   str	xzr, [sp, #0x40]
+0x1aa52564c:  96 03 80 52   mov	w22, #0x1c
+0x1aa525650:  f6 2f 00 b9   str	w22, [sp, #0x2c]
+0x1aa525654:  20 88 40 b9   ldr	w0, [x1, #0x88]
+0x1aa525658:  e1 43 01 91   add	x1, sp, #0x50
+0x1aa52565c:  e2 b3 00 91   add	x2, sp, #0x2c
+0x1aa525660:  77 7c 01 94   bl	j____getsockname
+0x1aa525664:  f6 2f 00 b9   str	w22, [sp, #0x2c]
+0x1aa525668:  80 8a 40 b9   ldr	w0, [x20, #0x88]
+0x1aa52566c:  e1 c3 00 91   add	x1, sp, #0x30
+0x1aa525670:  e2 b3 00 91   add	x2, sp, #0x2c
+0x1aa525674:  66 7c 01 94   bl	j____getpeername
+0x1aa525678:  08 3d 23 d0   adrp	x8, 0x1f0cc7000
+0x1aa52567c:  08 f1 42 b9   ldr	w8, [x8, #0x2f0] ; "\xff\xff\xff\xff2"
+0x1aa525680:  1f c9 00 71   cmp	w8, #0x32
+0x1aa525684:  ec 02 00 54   b.gt	loc_1aa5256e0 ; ⤵ 0x5c
+

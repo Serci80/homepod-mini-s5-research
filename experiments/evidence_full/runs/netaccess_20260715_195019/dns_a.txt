@@ -1,0 +1,4 @@
+DATE: ---Wed 15 Jul 2026---
+19:50:32.871  ...STARTING...
+Timestamp     A/R  Flags         IF  Hostname                               Address                                      TTL
+19:50:32.872  Add  40000002      11  <DEVICE_NAME>-2.local.                    <PRIVATE_IP>                                4500

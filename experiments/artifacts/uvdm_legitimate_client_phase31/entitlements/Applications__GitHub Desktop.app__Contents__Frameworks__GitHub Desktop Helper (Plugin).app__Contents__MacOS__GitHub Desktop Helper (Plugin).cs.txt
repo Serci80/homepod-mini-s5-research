@@ -1,0 +1,21 @@
+Executable=/Applications/GitHub Desktop.app/Contents/Frameworks/GitHub Desktop Helper (Plugin).app/Contents/MacOS/GitHub Desktop Helper (Plugin)
+Identifier=com.github.GitHubClient.helper
+Format=app bundle with Mach-O thin (arm64)
+CodeDirectory v=20500 size=1962 flags=0x10000(runtime) hashes=50+7 location=embedded
+Hash type=sha256 size=32
+CandidateCDHash sha256=75c4310f4941ff7c884b490eb136411819f8b4a0
+CandidateCDHashFull sha256=75c4310f4941ff7c884b490eb136411819f8b4a016bad6a5f5dc4b9452b32a21
+Hash choices=sha256
+CMSDigest=75c4310f4941ff7c884b490eb136411819f8b4a016bad6a5f5dc4b9452b32a21
+CMSDigestType=2
+CDHash=75c4310f4941ff7c884b490eb136411819f8b4a0
+Signature size=9052
+Authority=Developer ID Application: GitHub (VEKTX9H2N7)
+Authority=Developer ID Certification Authority
+Authority=Apple Root CA
+Timestamp=5 Nov 2025 at 2:51:00 PM
+Info.plist entries=15
+TeamIdentifier=VEKTX9H2N7
+Runtime Version=26.0.0
+Sealed Resources version=2 rules=13 files=0
+Internal requirements count=1 size=192

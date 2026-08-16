@@ -1,0 +1,21 @@
+Executable=/usr/libexec/prng_seedctl
+Identifier=com.apple.prng_seedctl
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=623 flags=0x0(none) hashes=9+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=a422e23dbe8c3f7bf82a19e840948b034db6ff35
+CandidateCDHashFull sha256=a422e23dbe8c3f7bf82a19e840948b034db6ff35004fcd718a129fc1b916e8ba
+Hash choices=sha256
+CMSDigest=a422e23dbe8c3f7bf82a19e840948b034db6ff35004fcd718a129fc1b916e8ba
+CMSDigestType=2
+CDHash=a422e23dbe8c3f7bf82a19e840948b034db6ff35
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 3:07:11 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=72

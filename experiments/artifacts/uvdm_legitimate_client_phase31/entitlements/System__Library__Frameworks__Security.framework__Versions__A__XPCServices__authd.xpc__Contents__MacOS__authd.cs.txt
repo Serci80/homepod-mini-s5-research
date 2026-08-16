@@ -1,0 +1,21 @@
+Executable=/System/Library/Frameworks/Security.framework/Versions/A/XPCServices/authd.xpc/Contents/MacOS/authd
+Identifier=com.apple.authd
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=2856 flags=0x0(none) hashes=79+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=5d9c897c174f16e5629d2e9d212810c19d691787
+CandidateCDHashFull sha256=5d9c897c174f16e5629d2e9d212810c19d6917870505dac974eb780e78b14bb5
+Hash choices=sha256
+CMSDigest=5d9c897c174f16e5629d2e9d212810c19d6917870505dac974eb780e78b14bb5
+CMSDigestType=2
+CDHash=5d9c897c174f16e5629d2e9d212810c19d691787
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 6:02:00 AM
+Info.plist entries=22
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=64

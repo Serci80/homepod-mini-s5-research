@@ -1,0 +1,21 @@
+Executable=/usr/libexec/routined
+Identifier=com.apple.routined
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=747 flags=0x2000(library-validation) hashes=13+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=6d9294565509e0df2cfb10a4aa30ed764b134fed
+CandidateCDHashFull sha256=6d9294565509e0df2cfb10a4aa30ed764b134fed6872b83432f853bbd3f3f797
+Hash choices=sha256
+CMSDigest=6d9294565509e0df2cfb10a4aa30ed764b134fed6872b83432f853bbd3f3f797
+CMSDigestType=2
+CDHash=6d9294565509e0df2cfb10a4aa30ed764b134fed
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 8:34:12 AM
+Info.plist entries=22
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=68

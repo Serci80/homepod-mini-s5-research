@@ -1,0 +1,21 @@
+Executable=/System/Library/PrivateFrameworks/MobileAccessoryUpdater.framework/XPCServices/GenericKextUpdaterService.xpc/Contents/MacOS/GenericKextUpdaterService
+Identifier=com.apple.MobileAccessoryUpdater.GenericKextUpdaterService
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=787 flags=0x0(none) hashes=13+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=d90f51734d42403ee9ef6c97fed45e05f11cb5a0
+CandidateCDHashFull sha256=d90f51734d42403ee9ef6c97fed45e05f11cb5a074c168edb77a771a7681b1a9
+Hash choices=sha256
+CMSDigest=d90f51734d42403ee9ef6c97fed45e05f11cb5a074c168edb77a771a7681b1a9
+CMSDigestType=2
+CDHash=d90f51734d42403ee9ef6c97fed45e05f11cb5a0
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 7:19:38 AM
+Info.plist entries=22
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=108

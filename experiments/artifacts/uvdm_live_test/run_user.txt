@@ -1,0 +1,28 @@
+=== UVDM-RE-002 Live Validation ===
+uid=501 euid=501
+
+--- Protocol[0] Product='HomePod' VID=1452 PID=30464 (0x7700) ---
+  EP Length=44  DataEPs=1  VDOs=3  HomePod=YES
+  [T1] Registry VID/PID HomePod 0x05AC/0x7700: PASS
+  [T2] Protocol EP Length==44: PASS (got 44)
+  [T3] IOServiceOpen(Protocol): 0xe00002c7 ((iokit/common) unsupported function) expect 0xe00002c7 → PASS
+  Endpoint[0] name=DataEP1 ProtocolType='IECS Protocol' ID=4 EPLen=76 UC=AppleUVDMUserClient
+    [T4] IECS Protocol ID==4: PASS
+    [T5] EP Length==76: PASS (got 76)
+    [T6] IOUserClientClass==AppleUVDMUserClient: PASS
+    [T7] IOServiceOpen(Endpoint): 0xe00002c2 ((iokit/common) invalid argument) expect 0xe00002c1 → FAIL
+    [T9] IOCreatePlugInInterfaceForService: 0xe00002be ((iokit/common) resource shortage)
+
+--- Protocol[1] Product='0' VID=-1 PID=-1 (0x0) ---
+  EP Length=512  DataEPs=2  VDOs=9  HomePod=no
+  [T3] IOServiceOpen(Protocol): 0xe00002c7 ((iokit/common) unsupported function) expect 0xe00002c7 → PASS
+  Endpoint[0] name=DataEP1 ProtocolType='' ID=-1 EPLen=-1 UC=AppleUVDMUserClient
+    [T7] IOServiceOpen(Endpoint): 0xe00002c2 ((iokit/common) invalid argument) expect 0xe00002c1 → FAIL
+    [T9] IOCreatePlugInInterfaceForService: 0xe00002be ((iokit/common) resource shortage)
+  Endpoint[1] name=DataEP2 ProtocolType='' ID=-1 EPLen=-1 UC=AppleUVDMUserClient
+    [T7] IOServiceOpen(Endpoint): 0xe00002c2 ((iokit/common) invalid argument) expect 0xe00002c1 → FAIL
+    [T9] IOCreatePlugInInterfaceForService: 0xe00002be ((iokit/common) resource shortage)
+
+=== Summary ===
+HomePod protocol found: YES
+No write selectors invoked. No entitlement bypass attempted.

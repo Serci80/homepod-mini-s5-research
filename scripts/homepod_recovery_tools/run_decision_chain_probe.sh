@@ -16,14 +16,14 @@ PATH="/usr/bin:/bin:/usr/sbin:/sbin:/opt/homebrew/bin:${PATH:-}"
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
 DURATION="${1:-90}"
 INTERVAL="${2:-2}"
-UDID="${UDID:<REDACTED_DEVICE_ID>}"
-AIRPLAY_NAME="${AIRPLAY_NAME:-Wohnzimmer (2)}"
-RAOP_NAME="${RAOP_NAME:-E66BF76214D9@Wohnzimmer (2)}"
-COMPANION_NAME="${COMPANION_NAME:-Wohnzimmer (2)}"
+UDID="${UDID:-}"  # required: export UDID=<YOUR_UDID>
+AIRPLAY_NAME="${AIRPLAY_NAME:-<DEVICE_NAME>}"
+RAOP_NAME="${RAOP_NAME:-E66BF76214D9@<DEVICE_NAME>}"
+COMPANION_NAME="${COMPANION_NAME:-<DEVICE_NAME>}"
 KNOWN_IPS="${KNOWN_IPS:-<PRIVATE_IP>}"
 USB_FAST="${USB_FAST:-1}"
 USB_FAST_MS="${USB_FAST_MS:-200}"
-LUNAPOD="${LUNAPOD:-/Users/<USER>/Desktop/LunaPod_Export}"
+LUNAPOD="${LUNAPOD:-"/Users/<USER>/Desktop/LunaPod_Export}""
 
 RUN_ID="$(date +%Y%m%d_%H%M%S)_decision_chain_probe"
 OUTDIR="${OUTDIR:-$ROOT/evidence/runs/$RUN_ID}"
@@ -162,7 +162,7 @@ while [[ $(date +%s) -lt $END ]]; do
 
   set +e
   xcrun devicectl list devices 2>/dev/null | tee "$SDIR/devicectl.txt" >/dev/null
-  cd_line="$(rg 'Wohnzimmer \(2\)' "$SDIR/devicectl.txt" 2>/dev/null || echo none)"
+  cd_line="$(rg '<DEVICE_NAME> \(2\)' "$SDIR/devicectl.txt" 2>/dev/null || echo none)"
   cd_tok=unknown
   echo "$cd_line" | rg -q 'connected' && cd_tok=connected
   echo "$cd_line" | rg -q 'unavailable' && cd_tok=unavailable
@@ -208,8 +208,8 @@ while [[ $(date +%s) -lt $END ]]; do
   dns_brief L "$RAOP_NAME" "$SDIR/raop_L.txt" 2 "_raop._tcp"
   dns_brief L "$COMPANION_NAME" "$SDIR/companion_L.txt" 2 "_companion-link._tcp"
 
-  ap_b=0; rg -q 'Wohnzimmer \(2\)' "$SDIR/airplay_B.txt" 2>/dev/null && ap_b=1
-  ra_b=0; rg -q 'Wohnzimmer \(2\)|E66BF76214D9' "$SDIR/raop_B.txt" 2>/dev/null && ra_b=1
+  ap_b=0; rg -q '<DEVICE_NAME> \(2\)' "$SDIR/airplay_B.txt" 2>/dev/null && ap_b=1
+  ra_b=0; rg -q '<DEVICE_NAME> \(2\)|E66BF76214D9' "$SDIR/raop_B.txt" 2>/dev/null && ra_b=1
   ap_r=0; rg -q 'can be reached' "$SDIR/airplay_L.txt" 2>/dev/null && ap_r=1
   ra_r=0; rg -q 'can be reached' "$SDIR/raop_L.txt" 2>/dev/null && ra_r=1
   comp_r=0; rg -q 'can be reached' "$SDIR/companion_L.txt" 2>/dev/null && comp_r=1

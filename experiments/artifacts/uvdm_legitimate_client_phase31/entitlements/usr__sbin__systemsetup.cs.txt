@@ -1,0 +1,21 @@
+Executable=/usr/sbin/systemsetup
+Identifier=com.apple.systemsetup
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=1454 flags=0x0(none) hashes=35+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=4c1a20c279fb290f473aecd366c03794db98d1b2
+CandidateCDHashFull sha256=4c1a20c279fb290f473aecd366c03794db98d1b2ad9934768da8214606ab5889
+Hash choices=sha256
+CMSDigest=4c1a20c279fb290f473aecd366c03794db98d1b2ad9934768da8214606ab5889
+CMSDigestType=2
+CDHash=4c1a20c279fb290f473aecd366c03794db98d1b2
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:21:58 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=72

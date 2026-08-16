@@ -1,0 +1,21 @@
+Executable=/System/Library/Frameworks/MediaToolbox.framework/Versions/A/XPCServices/MTPluginFormatReaderZonto.xpc/Contents/MacOS/MTPluginFormatReaderZonto
+Identifier=com.apple.coremedia.pluginformatreader.zonto
+Format=bundle with Mach-O thin (x86_64)
+CodeDirectory v=20400 size=453 flags=0x0(none) hashes=3+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=d1ebbcf6fc058cb249b4367181343c1e9fbf739f
+CandidateCDHashFull sha256=d1ebbcf6fc058cb249b4367181343c1e9fbf739fb5eeee7096c7e6919b72b291
+Hash choices=sha256
+CMSDigest=d1ebbcf6fc058cb249b4367181343c1e9fbf739fb5eeee7096c7e6919b72b291
+CMSDigestType=2
+CDHash=d1ebbcf6fc058cb249b4367181343c1e9fbf739f
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=15 Nov 2025 at 3:38:20 AM
+Info.plist entries=22
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=92

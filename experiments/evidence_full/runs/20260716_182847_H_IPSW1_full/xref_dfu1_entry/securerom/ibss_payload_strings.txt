@@ -1,0 +1,50 @@
+recovery-boot-mode
+boot-device
+device-recovery
+force-seal
+force-upgrade-fail
+recovery-breadcrumbs
+delay-recovery-image
+Entering recovery mode, starting command prompt
+USB_
+recover
+recover-once
+T = 0x0: load image from memory: addr/size
+T = 0x2: load image from 'file path', match all type without type specified
+failed to execute upgrade command from iBoot
+failed to execute upgrade command from new iBEC
+recovery
+recovery-boot-args
+%s no valid state found for %s from %d
+arm-io/usb-complex/usb-device
+force-usb-power
+target_oracle_update_contract_from_cookie
+recover-system
+recover-fallback
+Apple Mobile Device (Recovery Mode)
+Apple Mobile Device (DFU Mode)
+SDOM:%02X CPID:%04X CPRV:%02X CPFM:%02X SCEP:%02X BDID:%02X ECID:%016llX IBFL:%02X
+Network Recovery
+iBoot Recovery
+ausb ctr
+usbphy-frequency
+amp_opt_center_add
+Error! Non-sensical (hi < lo) in calculating center [hi==%d, lo==%d]
+find_center_of_eye
+Memory calibration: find_center_of_eye: Left value (0x%x) is > right value (0x%x) 
+find_wrdq_center_of_eye
+Memory calibration: find_wrdq_center_of_eye: Left value (0x%x) is < right value (0x%x) 
+recovery-reason
+force-research-policy
+battery-force-boot=1
+waiting for power button or unplug (screen %s)
+power button press detected: button wait cancelled
+usb req
+usb vbus
+usb-hi-current
+usb-no-current
+Recovery
+dsid-force-enable
+usb_serial
+Apple USB Serial Interface
+forced log msg

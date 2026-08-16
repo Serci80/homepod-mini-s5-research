@@ -1,0 +1,1 @@
+ping6: nodename nor servname provided, or not known

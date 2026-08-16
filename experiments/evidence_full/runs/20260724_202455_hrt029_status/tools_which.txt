@@ -1,0 +1,2 @@
+idevicerestore not found
+configurator not found

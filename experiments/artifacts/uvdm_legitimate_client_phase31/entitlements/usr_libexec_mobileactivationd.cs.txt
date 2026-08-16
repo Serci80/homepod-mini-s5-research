@@ -1,0 +1,21 @@
+Executable=/usr/libexec/mobileactivationd
+Identifier=com.apple.mobileactivationd
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=8052 flags=0x0(none) hashes=241+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=1ab11243e857f172e747b7deb7e491703c1dc4ae
+CandidateCDHashFull sha256=1ab11243e857f172e747b7deb7e491703c1dc4ae9331b02a9c1647f164e0b5d6
+Hash choices=sha256
+CMSDigest=1ab11243e857f172e747b7deb7e491703c1dc4ae9331b02a9c1647f164e0b5d6
+CMSDigestType=2
+CDHash=1ab11243e857f172e747b7deb7e491703c1dc4ae
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 4:51:35 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=76

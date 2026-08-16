@@ -1,0 +1,3 @@
+   • Searching for strings: EnableAirPlayStatusChanged
+0x1aa5cdcfa: "EnableAirPlayStatusChanged"	image=AirPlayReceiver
+0x0: "__HandleEnableAirPlayStatusChanged"	offset=0x1117e5d5	mapping=sub_cache (.symbols)

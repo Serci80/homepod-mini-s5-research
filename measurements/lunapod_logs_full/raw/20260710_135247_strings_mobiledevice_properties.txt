@@ -1,0 +1,23 @@
+==== MobileDevice property-like PascalCase near lockdown ====
+BoardId
+BuildVersion
+ChipID
+DeviceClass
+DeviceEnclosureColor
+DeviceName
+HardwareModel
+ICCID
+IMEI
+MEID
+MarketingName
+OSVersion
+PasswordProtected
+ProductType
+ProductVersion
+ProductionSOC
+ProtocolVersion
+ReleaseType
+SerialNumber
+UniqueChipID
+UniqueDeviceID
+WiFiAddress

@@ -1,0 +1,8 @@
+{
+  "BatteryCurrentCapacity" => 100
+  "BatteryIsCharging" => false
+  "ExternalChargeCapable" => true
+  "ExternalConnected" => true
+  "GasGaugeCapability" => false
+  "HasBattery" => false
+}

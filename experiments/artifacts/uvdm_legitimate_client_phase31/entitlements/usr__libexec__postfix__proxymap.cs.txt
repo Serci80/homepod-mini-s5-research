@@ -1,0 +1,21 @@
+Executable=/usr/libexec/postfix/proxymap
+Identifier=com.apple.proxymap
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=2443 flags=0x0(none) hashes=71+2 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=3de18c5c538912461ebc38d7bc9cda954afefe40
+CandidateCDHashFull sha256=3de18c5c538912461ebc38d7bc9cda954afefe40582ead4b4b597311863d567f
+Hash choices=sha256
+CMSDigest=3de18c5c538912461ebc38d7bc9cda954afefe40582ead4b4b597311863d567f
+CMSDigestType=2
+CDHash=3de18c5c538912461ebc38d7bc9cda954afefe40
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:10:33 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=68

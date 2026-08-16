@@ -1,0 +1,21 @@
+Executable=/usr/libexec/datastored
+Identifier=com.apple.datastored
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=621 flags=0x0(none) hashes=14+2 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=80c8882bf5a77ef600afe184ef544dcd2afb11a7
+CandidateCDHashFull sha256=80c8882bf5a77ef600afe184ef544dcd2afb11a763512628ec6f88aa9e4289d6
+Hash choices=sha256
+CMSDigest=80c8882bf5a77ef600afe184ef544dcd2afb11a763512628ec6f88aa9e4289d6
+CMSDigestType=2
+CDHash=80c8882bf5a77ef600afe184ef544dcd2afb11a7
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 4:52:53 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=68

@@ -1,0 +1,162 @@
+(lldb) target create "/usr/libexec/remotectl"
+Current executable set to '/usr/libexec/remotectl' (arm64e).
+(lldb) disassemble -a 0x100003eb8 -c 150
+remotectl`___lldb_unnamed_symbol568:
+remotectl[0x100003eb8] <+0>:   pacibsp 
+remotectl[0x100003ebc] <+4>:   stp    x20, x19, [sp, #-0x20]!
+remotectl[0x100003ec0] <+8>:   stp    x29, x30, [sp, #0x10]
+remotectl[0x100003ec4] <+12>:  add    x29, sp, #0x10
+remotectl[0x100003ec8] <+16>:  mov    x1, x0
+remotectl[0x100003ecc] <+20>:  mov    w0, #0x0                  ; =0 
+remotectl[0x100003ed0] <+24>:  mov    x2, #0x0                  ; =0 
+remotectl[0x100003ed4] <+28>:  bl     0x100005244               ; ___lldb_unnamed_symbol592
+remotectl[0x100003ed8] <+32>:  mov    x29, x29
+remotectl[0x100003edc] <+36>:  bl     0x10001d1ac               ; symbol stub for: objc_retainAutoreleasedReturnValue
+remotectl[0x100003ee0] <+40>:  mov    x19, x0
+remotectl[0x100003ee4] <+44>:  bl     0x10001d5ac               ; symbol stub for: remote_device_reset
+remotectl[0x100003ee8] <+48>:  tbz    w0, #0x0, 0x100003f0c     ; <+84>
+remotectl[0x100003eec] <+52>:  mov    x0, x19
+remotectl[0x100003ef0] <+56>:  ldp    x29, x30, [sp, #0x10]
+remotectl[0x100003ef4] <+60>:  ldp    x20, x19, [sp], #0x20
+remotectl[0x100003ef8] <+64>:  autibsp 
+remotectl[0x100003efc] <+68>:  eor    x16, x30, x30, lsl #1
+remotectl[0x100003f00] <+72>:  tbz    x16, #0x3e, 0x100003f08   ; <+80>
+remotectl[0x100003f04] <+76>:  brk    #0xc471
+remotectl[0x100003f08] <+80>:  b      0x10001d17c               ; symbol stub for: objc_release
+remotectl[0x100003f0c] <+84>:  bl     0x10001b894               ; ___lldb_unnamed_symbol902
+
+remotectl`___lldb_unnamed_symbol569:
+remotectl[0x100003f10] <+0>:   pacibsp 
+remotectl[0x100003f14] <+4>:   stp    x20, x19, [sp, #-0x20]!
+remotectl[0x100003f18] <+8>:   stp    x29, x30, [sp, #0x10]
+remotectl[0x100003f1c] <+12>:  add    x29, sp, #0x10
+remotectl[0x100003f20] <+16>:  mov    x20, x1
+remotectl[0x100003f24] <+20>:  mov    x1, x0
+remotectl[0x100003f28] <+24>:  mov    w0, #0x0                  ; =0 
+remotectl[0x100003f2c] <+28>:  mov    x2, #0x0                  ; =0 
+remotectl[0x100003f30] <+32>:  bl     0x100005244               ; ___lldb_unnamed_symbol592
+remotectl[0x100003f34] <+36>:  mov    x29, x29
+remotectl[0x100003f38] <+40>:  bl     0x10001d1ac               ; symbol stub for: objc_retainAutoreleasedReturnValue
+remotectl[0x100003f3c] <+44>:  mov    x19, x0
+remotectl[0x100003f40] <+48>:  mov    x1, x20
+remotectl[0x100003f44] <+52>:  bl     0x10001d5bc               ; symbol stub for: remote_device_set_alias
+remotectl[0x100003f48] <+56>:  tbz    w0, #0x0, 0x100003f6c     ; <+92>
+remotectl[0x100003f4c] <+60>:  mov    x0, x19
+remotectl[0x100003f50] <+64>:  ldp    x29, x30, [sp, #0x10]
+remotectl[0x100003f54] <+68>:  ldp    x20, x19, [sp], #0x20
+remotectl[0x100003f58] <+72>:  autibsp 
+remotectl[0x100003f5c] <+76>:  eor    x16, x30, x30, lsl #1
+remotectl[0x100003f60] <+80>:  tbz    x16, #0x3e, 0x100003f68   ; <+88>
+remotectl[0x100003f64] <+84>:  brk    #0xc471
+remotectl[0x100003f68] <+88>:  b      0x10001d17c               ; symbol stub for: objc_release
+remotectl[0x100003f6c] <+92>:  bl     0x10001b8b4               ; ___lldb_unnamed_symbol903
+
+remotectl`___lldb_unnamed_symbol570:
+remotectl[0x100003f70] <+0>:   pacibsp 
+remotectl[0x100003f74] <+4>:   stp    x20, x19, [sp, #-0x20]!
+remotectl[0x100003f78] <+8>:   stp    x29, x30, [sp, #0x10]
+remotectl[0x100003f7c] <+12>:  add    x29, sp, #0x10
+remotectl[0x100003f80] <+16>:  mov    x1, x0
+remotectl[0x100003f84] <+20>:  mov    w0, #0x0                  ; =0 
+remotectl[0x100003f88] <+24>:  mov    x2, #0x0                  ; =0 
+remotectl[0x100003f8c] <+28>:  bl     0x100005244               ; ___lldb_unnamed_symbol592
+remotectl[0x100003f90] <+32>:  mov    x29, x29
+remotectl[0x100003f94] <+36>:  bl     0x10001d1ac               ; symbol stub for: objc_retainAutoreleasedReturnValue
+remotectl[0x100003f98] <+40>:  mov    x19, x0
+remotectl[0x100003f9c] <+44>:  bl     0x10001d60c               ; symbol stub for: remote_device_timesync
+remotectl[0x100003fa0] <+48>:  tbz    w0, #0x0, 0x100003fc4     ; <+84>
+remotectl[0x100003fa4] <+52>:  mov    x0, x19
+remotectl[0x100003fa8] <+56>:  ldp    x29, x30, [sp, #0x10]
+remotectl[0x100003fac] <+60>:  ldp    x20, x19, [sp], #0x20
+remotectl[0x100003fb0] <+64>:  autibsp 
+remotectl[0x100003fb4] <+68>:  eor    x16, x30, x30, lsl #1
+remotectl[0x100003fb8] <+72>:  tbz    x16, #0x3e, 0x100003fc0   ; <+80>
+remotectl[0x100003fbc] <+76>:  brk    #0xc471
+remotectl[0x100003fc0] <+80>:  b      0x10001d17c               ; symbol stub for: objc_release
+remotectl[0x100003fc4] <+84>:  bl     0x10001b8d4               ; ___lldb_unnamed_symbol904
+
+remotectl`___lldb_unnamed_symbol571:
+remotectl[0x100003fc8] <+0>:   pacibsp 
+remotectl[0x100003fcc] <+4>:   stp    x20, x19, [sp, #-0x20]!
+remotectl[0x100003fd0] <+8>:   stp    x29, x30, [sp, #0x10]
+remotectl[0x100003fd4] <+12>:  add    x29, sp, #0x10
+remotectl[0x100003fd8] <+16>:  mov    x19, x0
+remotectl[0x100003fdc] <+20>:  adrp   x1, 28
+remotectl[0x100003fe0] <+24>:  add    x1, x1, #0xeb6            ; "attach"
+remotectl[0x100003fe4] <+28>:  bl     0x10001d73c               ; symbol stub for: strcmp
+remotectl[0x100003fe8] <+32>:  cbz    w0, 0x100004048           ; <+128>
+remotectl[0x100003fec] <+36>:  adrp   x1, 28
+remotectl[0x100003ff0] <+40>:  add    x1, x1, #0xebd            ; "connect"
+remotectl[0x100003ff4] <+44>:  mov    x0, x19
+remotectl[0x100003ff8] <+48>:  bl     0x10001d73c               ; symbol stub for: strcmp
+remotectl[0x100003ffc] <+52>:  cbz    w0, 0x10000405c           ; <+148>
+remotectl[0x100004000] <+56>:  adrp   x1, 27
+remotectl[0x100004004] <+60>:  add    x1, x1, #0xec5            ; "detach"
+remotectl[0x100004008] <+64>:  mov    x0, x19
+remotectl[0x10000400c] <+68>:  bl     0x10001d73c               ; symbol stub for: strcmp
+remotectl[0x100004010] <+72>:  cbz    w0, 0x10000406c           ; <+164>
+remotectl[0x100004014] <+76>:  adrp   x1, 27
+remotectl[0x100004018] <+80>:  add    x1, x1, #0xecc            ; "suspend"
+remotectl[0x10000401c] <+84>:  mov    x0, x19
+remotectl[0x100004020] <+88>:  bl     0x10001d73c               ; symbol stub for: strcmp
+remotectl[0x100004024] <+92>:  cbz    w0, 0x100004078           ; <+176>
+remotectl[0x100004028] <+96>:  adrp   x1, 27
+remotectl[0x10000402c] <+100>: add    x1, x1, #0xed4            ; "resume"
+remotectl[0x100004030] <+104>: mov    x0, x19
+remotectl[0x100004034] <+108>: bl     0x10001d73c               ; symbol stub for: strcmp
+remotectl[0x100004038] <+112>: cbnz   w0, 0x100004084           ; <+188>
+remotectl[0x10000403c] <+116>: bl     0x10001d3fc               ; symbol stub for: remote_control_resume_loopback
+remotectl[0x100004040] <+120>: tbnz   w0, #0x0, 0x100004050     ; <+136>
+remotectl[0x100004044] <+124>: b      0x100004064               ; <+156>
+remotectl[0x100004048] <+128>: bl     0x10001d36c               ; symbol stub for: remote_control_attach_loopback
+remotectl[0x10000404c] <+132>: tbz    w0, #0x0, 0x100004064     ; <+156>
+remotectl[0x100004050] <+136>: ldp    x29, x30, [sp, #0x10]
+remotectl[0x100004054] <+140>: ldp    x20, x19, [sp], #0x20
+remotectl[0x100004058] <+144>: retab  
+remotectl[0x10000405c] <+148>: bl     0x10001d37c               ; symbol stub for: remote_control_connect_loopback
+remotectl[0x100004060] <+152>: tbnz   w0, #0x0, 0x100004050     ; <+136>
+remotectl[0x100004064] <+156>: mov    w0, #0x1                  ; =1 
+remotectl[0x100004068] <+160>: bl     0x10001ce9c               ; symbol stub for: exit
+remotectl[0x10000406c] <+164>: bl     0x10001d39c               ; symbol stub for: remote_control_detach_loopback
+remotectl[0x100004070] <+168>: tbnz   w0, #0x0, 0x100004050     ; <+136>
+remotectl[0x100004074] <+172>: b      0x100004064               ; <+156>
+remotectl[0x100004078] <+176>: bl     0x10001d40c               ; symbol stub for: remote_control_suspend_loopback
+remotectl[0x10000407c] <+180>: tbnz   w0, #0x0, 0x100004050     ; <+136>
+remotectl[0x100004080] <+184>: b      0x100004064               ; <+156>
+remotectl[0x100004084] <+188>: bl     0x1000028f4               ; ___lldb_unnamed_symbol559
+
+remotectl`___lldb_unnamed_symbol572:
+remotectl[0x100004088] <+0>:   pacibsp 
+remotectl[0x10000408c] <+4>:   stp    x20, x19, [sp, #-0x20]!
+remotectl[0x100004090] <+8>:   stp    x29, x30, [sp, #0x10]
+remotectl[0x100004094] <+12>:  add    x29, sp, #0x10
+remotectl[0x100004098] <+16>:  mov    x19, x1
+remotectl[0x10000409c] <+20>:  mov    x20, x0
+remotectl[0x1000040a0] <+24>:  adrp   x1, 27
+remotectl[0x1000040a4] <+28>:  add    x1, x1, #0xedb            ; "enable"
+remotectl[0x1000040a8] <+32>:  bl     0x10001d73c               ; symbol stub for: strcmp
+remotectl[0x1000040ac] <+36>:  cbz    x19, 0x1000040cc          ; <+68>
+remotectl[0x1000040b0] <+40>:  cbnz   w0, 0x1000040cc           ; <+68>
+remotectl[0x1000040b4] <+44>:  mov    x0, x19
+remotectl[0x1000040b8] <+48>:  bl     0x10001d3cc               ; symbol stub for: remote_control_enable_bonjour
+remotectl[0x1000040bc] <+52>:  tbz    w0, #0x0, 0x1000040f0     ; <+104>
+remotectl[0x1000040c0] <+56>:  ldp    x29, x30, [sp, #0x10]
+remotectl[0x1000040c4] <+60>:  ldp    x20, x19, [sp], #0x20
+remotectl[0x1000040c8] <+64>:  retab  
+remotectl[0x1000040cc] <+68>:  adrp   x1, 27
+remotectl[0x1000040d0] <+72>:  add    x1, x1, #0xee2            ; "enable-loopback"
+remotectl[0x1000040d4] <+76>:  mov    x0, x20
+remotectl[0x1000040d8] <+80>:  bl     0x10001d73c               ; symbol stub for: strcmp
+remotectl[0x1000040dc] <+84>:  cbz    x19, 0x1000040f8          ; <+112>
+remotectl[0x1000040e0] <+88>:  cbnz   w0, 0x1000040f8           ; <+112>
+remotectl[0x1000040e4] <+92>:  mov    x0, x19
+remotectl[0x1000040e8] <+96>:  bl     0x10001d3dc               ; symbol stub for: remote_control_enable_bonjour_loopback
+remotectl[0x1000040ec] <+100>: tbnz   w0, #0x0, 0x1000040c0     ; <+56>
+remotectl[0x1000040f0] <+104>: mov    w0, #0x1                  ; =1 
+remotectl[0x1000040f4] <+108>: bl     0x10001ce9c               ; symbol stub for: exit
+remotectl[0x1000040f8] <+112>: adrp   x1, 27
+remotectl[0x1000040fc] <+116>: add    x1, x1, #0xef2            ; "disable"
+remotectl[0x100004100] <+120>: mov    x0, x20
+remotectl[0x100004104] <+124>: bl     0x10001d73c               ; symbol stub for: strcmp
+remotectl[0x100004108] <+128>: cbnz   x19, 0x10000411c          ; <+148>
+remotectl[0x10000410c] <+132>: cbnz   w0, 0x10000411c           ; <+148>

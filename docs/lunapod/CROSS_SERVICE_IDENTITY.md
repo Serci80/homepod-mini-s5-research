@@ -1,7 +1,7 @@
 # Cross-Service Identity Map (TEST-004)
 
 **Datum:** 2026-07-12  
-**Ziel:** `<PRIVATE_IP>` / `Wohnzimmer-2.local` / `AudioAccessory5,1`  
+**Ziel:** `<PRIVATE_IP>` / `<DEVICE_NAME>-2.local` / `AudioAccessory5,1`  
 **Modus:** passiv · nur `dns-sd -B/-L/-Z/-G` · keine TCP-Verbindungen zu Dienste-Ports · kein MITM · kein Internetzugriff  
 **Fenster:** Pass1 16:33:58–16:34:09 · Pause ~20s · Pass2 16:34:29–16:34:41 (+0200)  
 **Export:** `exports/test004_cross_service_identity/`  
@@ -11,10 +11,10 @@
 
 | SERVICE | INSTANCE | HOST | IP | PORT | TXT BYTES | TTL |
 |---------|----------|------|----|------|-----------|-----|
-| `_companion-link._tcp` | Wohnzimmer (2) | Wohnzimmer-2.local | <PRIVATE_IP> | 49153 | 149 | A=4500; SRV/TXT von dns-sd nicht gemeldet |
-| `_airplay._tcp` | Wohnzimmer (2) | Wohnzimmer-2.local | <PRIVATE_IP> | 7000 | 438 | A=4500 |
-| `_raop._tcp` | E66BF76214D9@Wohnzimmer (2) | Wohnzimmer-2.local | <PRIVATE_IP> | 7000 | 201 | A=4500 |
-| `_hap._tcp` | HomePodSensor 138543 | Wohnzimmer-2.local | <PRIVATE_IP> | 49396 | 76 | A=4500 |
+| `_companion-link._tcp` | <DEVICE_NAME> | <DEVICE_NAME>-2.local | <PRIVATE_IP> | 49153 | 149 | A=4500; SRV/TXT von dns-sd nicht gemeldet |
+| `_airplay._tcp` | <DEVICE_NAME> | <DEVICE_NAME>-2.local | <PRIVATE_IP> | 7000 | 438 | A=4500 |
+| `_raop._tcp` | E66BF76214D9@<DEVICE_NAME> | <DEVICE_NAME>-2.local | <PRIVATE_IP> | 7000 | 201 | A=4500 |
+| `_hap._tcp` | HomePodSensor 138543 | <DEVICE_NAME>-2.local | <PRIVATE_IP> | 49396 | 76 | A=4500 |
 
 **Interface:** 11 / en0 · **SRV priority/weight:** 0 / 0 (alle vier, aus Zone-Dump)
 
@@ -61,7 +61,7 @@
 | osvers | — | 26.5 | ov=26.5 | — | identisch AirPlay↔RAOP | stabil |
 | rpVr | 715.2 | — | — | — | nur Companion | stabil (=TEST-001/003) |
 
-**Hostname/IP:** alle vier Dienste → `Wohnzimmer-2.local` / `<PRIVATE_IP>`.  
+**Hostname/IP:** alle vier Dienste → `<DEVICE_NAME>-2.local` / `<PRIVATE_IP>`.  
 **B520AP:** in diesen vier TXT-Records **nicht** enthalten (nur früher in mDNS-Ankündigungen als `model=B520AP` gesehen). TXT-Ebene: `AudioAccessory5,1` / HAP `HomePod`.
 
 ## C) Pass 1 vs Pass 2

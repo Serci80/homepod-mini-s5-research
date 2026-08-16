@@ -1,0 +1,5 @@
+Browsing for _homekit._tcp.local.
+DATE: ---Fri 24 Jul 2026---
+21:39:52.114  ...STARTING...
+Timestamp     A/R    Flags  if Domain               Service Type         Instance Name
+21:39:52.116  Add        2  11 local.               _homekit._tcp.       <UUID_REDACTED>

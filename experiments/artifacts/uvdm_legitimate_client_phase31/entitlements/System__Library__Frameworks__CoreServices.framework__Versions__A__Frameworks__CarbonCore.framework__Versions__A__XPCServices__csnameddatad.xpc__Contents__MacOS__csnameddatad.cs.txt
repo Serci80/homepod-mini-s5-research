@@ -1,0 +1,21 @@
+Executable=/System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/CarbonCore.framework/Versions/A/XPCServices/csnameddatad.xpc/Contents/MacOS/csnameddatad
+Identifier=com.apple.carboncore.csnameddata
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=793 flags=0x0(none) hashes=18+3 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=ac472bf1f21613369554111d49741d2468c3f413
+CandidateCDHashFull sha256=ac472bf1f21613369554111d49741d2468c3f413acaecdbfdc00dee97639e525
+Hash choices=sha256
+CMSDigest=ac472bf1f21613369554111d49741d2468c3f413acaecdbfdc00dee97639e525
+CMSDigestType=2
+CDHash=ac472bf1f21613369554111d49741d2468c3f413
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 4:12:42 AM
+Info.plist entries=22
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=80

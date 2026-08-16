@@ -1,0 +1,17 @@
+=== CoreDevice AudioAccessory product strings ===
+AudioAccessory1,2
+AudioAccessory99,1
+
+=== MobileDevice weak dylib install name ===
+	/Library/Apple/System/Library/PrivateFrameworks/DeviceInterface.framework/Versions/A/DeviceInterface (compatibility version 0.0.0, current version 0.0.0, weak)
+	/Library/Apple/usr/appleinternal/lib/libMobileRestoreInternalExtensions.dylib (compatibility version 1.0.0, current version 1827.100.17, weak)
+
+=== AMPDevicesAgent does NOT import PutIntoDFU/RebootToRecovery ===
+(no imports — confirmed)
+
+=== callers summary ===
+AMDeviceEnterRecovery          <- AMPDevicesAgent
+AMRestorableDevicePutIntoDFU   <- CoreDevice.framework
+AMRestorableDeviceRebootToRecovery <- no external importer found on this host
+AMRestorableDeviceRestore      <- AMPDevicesAgent (orchestrator)
+AMRestorePerform*Restore       <- AMPDevicesAgent (mode-specific stages)

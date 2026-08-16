@@ -1,0 +1,21 @@
+Executable=/usr/sbin/ioalloccount
+Identifier=com.apple.ioalloccount
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=463 flags=0x0(none) hashes=9+2 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=672b93b7ce8381fe2727cc960419c83eff7081ca
+CandidateCDHashFull sha256=672b93b7ce8381fe2727cc960419c83eff7081caaba4becd8e05176cde03940f
+Hash choices=sha256
+CMSDigest=672b93b7ce8381fe2727cc960419c83eff7081caaba4becd8e05176cde03940f
+CMSDigestType=2
+CDHash=672b93b7ce8381fe2727cc960419c83eff7081ca
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 3:07:03 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=72

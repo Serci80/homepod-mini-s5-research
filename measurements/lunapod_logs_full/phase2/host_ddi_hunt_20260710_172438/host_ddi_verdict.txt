@@ -1,0 +1,15 @@
+check	devicectl	yes
+check	devicectl_manage_ddis	yes
+check	coredevice_binary	yes
+check	coredevice_manage_host_ddis	yes
+check	ddi_root	yes
+check	candidate_ddis	yes
+check	preferredDDI	yes
+check	audioOS_DDI_dir	no
+check	AudioAccessory5_1_files	0
+check	b520ap_files	0
+check	manifest_AudioAccessory5_1	no
+tools_present	yes
+apple_input_AudioAccessory5_1	no
+CONCLUSION_CODE	TOOLS_OK_INPUT_MISSING
+CONCLUSION	Werkzeug vorhanden, Apple-Input für AudioAccessory5,1 fehlt

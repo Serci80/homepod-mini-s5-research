@@ -1,6 +1,0 @@
-DATE: ---Sun 12 Jul 2026---
-14:57:28.215  ...STARTING...
-Timestamp     A/R  Flags         IF  Hostname                               Address                                      TTL
-14:57:28.216  Add  40000003      11  Wohnzimmer.local.                      FE80:0000:0000:0000:140D:4CD4:E108:CFF6%en0  4500
-14:57:28.216  Add  40000003      11  Wohnzimmer.local.                      FDC8:1F49:E6F7:438A:083D:AB3A:0A28:99A1%<0>  4500
-14:57:28.216  Add  40000002      11  Wohnzimmer.local.                      <PRIVATE_IP>                                  4500

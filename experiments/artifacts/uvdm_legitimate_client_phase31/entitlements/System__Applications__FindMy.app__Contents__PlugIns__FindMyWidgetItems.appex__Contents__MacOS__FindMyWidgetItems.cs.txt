@@ -1,0 +1,21 @@
+Executable=/System/Applications/FindMy.app/Contents/PlugIns/FindMyWidgetItems.appex/Contents/MacOS/FindMyWidgetItems
+Identifier=com.apple.findmy.FindMyWidgetItems
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=3483 flags=0x0(none) hashes=98+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=9a2b88a42bcb8ba302cde655279b2e637c5e7af6
+CandidateCDHashFull sha256=9a2b88a42bcb8ba302cde655279b2e637c5e7af649e2fe138a39ca68b73de771
+Hash choices=sha256
+CMSDigest=9a2b88a42bcb8ba302cde655279b2e637c5e7af649e2fe138a39ca68b73de771
+CMSDigestType=2
+CDHash=9a2b88a42bcb8ba302cde655279b2e637c5e7af6
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 10:03:51 AM
+Info.plist entries=21
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=84

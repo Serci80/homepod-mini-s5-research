@@ -4,17 +4,17 @@
 set -euo pipefail
 PATH="/usr/bin:/bin:/usr/sbin:/sbin:/opt/homebrew/bin:${PATH:-}"
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
-UDID="${UDID:<REDACTED_DEVICE_ID>}"
+UDID="${UDID:-}"  # required: export UDID=<YOUR_UDID>
 ENTER=""
 EXITB=""
 for c in \
   "$ROOT/../LunaPod_Export/tools/enter_recovery_once" \
-  /Users/<USER>/Desktop/LunaPod_Export/tools/enter_recovery_once; do
+  "/Users/<USER>/Desktop/LunaPod_Export/tools/enter_recovery_once"; do
   [[ -x "$c" ]] && ENTER="$c" && break
 done
 for c in \
   "$ROOT/../LunaPod_Export/tools/exit_recovery_once" \
-  /Users/<USER>/Desktop/LunaPod_Export/tools/exit_recovery_once; do
+  "/Users/<USER>/Desktop/LunaPod_Export/tools/exit_recovery_once"; do
   [[ -x "$c" ]] && EXITB="$c" && break
 done
 [[ -n "$ENTER" ]] || { echo "enter_recovery_once missing"; exit 1; }

@@ -1,0 +1,21 @@
+Executable=/usr/libexec/findmydevice-user-agent
+Identifier=com.apple.icloud.findmydeviced.findmydevice-user-agent
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=2479 flags=0x0(none) hashes=66+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=fe4626e0ba7ad9dcd911c125dd324fb3c88c5314
+CandidateCDHashFull sha256=fe4626e0ba7ad9dcd911c125dd324fb3c88c531405a33da070bc7b253089e31a
+Hash choices=sha256
+CMSDigest=fe4626e0ba7ad9dcd911c125dd324fb3c88c531405a33da070bc7b253089e31a
+CMSDigestType=2
+CDHash=fe4626e0ba7ad9dcd911c125dd324fb3c88c5314
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 8:03:47 AM
+Info.plist entries=17
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=104

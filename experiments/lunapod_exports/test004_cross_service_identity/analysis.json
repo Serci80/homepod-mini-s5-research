@@ -3,8 +3,8 @@
     {
       "service": "_airplay._tcp",
       "kind": "airplay",
-      "instance": "Wohnzimmer (2)",
-      "host": "Wohnzimmer-2.local",
+      "instance": "<DEVICE_NAME>",
+      "host": "<DEVICE_NAME>-2.local",
       "ip": "<PRIVATE_IP>",
       "port": 7000,
       "interface": "11/en0",
@@ -54,13 +54,13 @@
       },
       "txt_raw": "acl=0 btaddr=<MAC_ADDRESS> deviceid=<MAC_ADDRESS> c=1 fex=AMp/StBrNTwQoS54 features=0x4A7FCA00,0x3C356BD0 flags=0x80404 gid=<UUID>+<UUID> igl=1 gcgl=1 model=AudioAccessory5,1 protovers=1.1 pi=<UUID> psi=<UUID> pk=24d15c8c6ae6a7dcb1e47054041b5fb6d9cd2fdee87ab93fb92dd2b3ba98ac13 srcvers=950.7.1 osvers=26.5 vv=1",
       "txt_bytes": 438,
-      "source": "L_airplay_Wohnzimmer_2_.txt"
+      "source": "L_airplay_<DEVICE_NAME>_2_.txt"
     },
     {
       "service": "_companion-link._tcp",
       "kind": "companion",
-      "instance": "Wohnzimmer (2)",
-      "host": "Wohnzimmer-2.local",
+      "instance": "<DEVICE_NAME>",
+      "host": "<DEVICE_NAME>-2.local",
       "ip": "<PRIVATE_IP>",
       "port": 49153,
       "interface": "11/en0",
@@ -92,13 +92,13 @@
       },
       "txt_raw": "rpMac=2 rpHN=46fd14d221e1 rpFl=0x62792 rpHA=5d6d6b7ced41 rpMd=AudioAccessory5,1 rpVr=715.2 rpAD=d5999d40d219 rpHI=bf9740af4829 rpBA=<MAC_ADDRESS>",
       "txt_bytes": 149,
-      "source": "L_companion_Wohnzimmer_2_.txt"
+      "source": "L_companion_<DEVICE_NAME>_2_.txt"
     },
     {
       "service": "_hap._tcp",
       "kind": "hap",
       "instance": "HomePodSensor 138543",
-      "host": "Wohnzimmer-2.local",
+      "host": "<DEVICE_NAME>-2.local",
       "ip": "<PRIVATE_IP>",
       "port": 49396,
       "interface": "11/en0",
@@ -135,8 +135,8 @@
     {
       "service": "_raop._tcp",
       "kind": "raop",
-      "instance": "E66BF76214D9@Wohnzimmer (2)",
-      "host": "Wohnzimmer-2.local",
+      "instance": "E66BF76214D9@<DEVICE_NAME>",
+      "host": "<DEVICE_NAME>-2.local",
       "ip": "<PRIVATE_IP>",
       "port": 7000,
       "interface": "11/en0",
@@ -176,15 +176,15 @@
       },
       "txt_raw": "cn=0,1,2,3 da=true et=0,3,5 ft=0x4A7FCA00,0x3C356BD0 sf=0x80404 md=0,1,2 am=AudioAccessory5,1 pk=24d15c8c6ae6a7dcb1e47054041b5fb6d9cd2fdee87ab93fb92dd2b3ba98ac13 tp=UDP vn=65537 vs=950.7.1 ov=26.5 vv=1",
       "txt_bytes": 201,
-      "source": "L_raop_E66BF76214D9_Wohnzimmer_2_.txt"
+      "source": "L_raop_E66BF76214D9_<DEVICE_NAME>_2_.txt"
     }
   ],
   "pass2": [
     {
       "service": "_airplay._tcp",
       "kind": "airplay",
-      "instance": "Wohnzimmer (2)",
-      "host": "Wohnzimmer-2.local",
+      "instance": "<DEVICE_NAME>",
+      "host": "<DEVICE_NAME>-2.local",
       "ip": "<PRIVATE_IP>",
       "port": 7000,
       "interface": "11/en0",
@@ -234,13 +234,13 @@
       },
       "txt_raw": "acl=0 btaddr=<MAC_ADDRESS> deviceid=<MAC_ADDRESS> c=1 fex=AMp/StBrNTwQoS54 features=0x4A7FCA00,0x3C356BD0 flags=0x80404 gid=<UUID>+<UUID> igl=1 gcgl=1 model=AudioAccessory5,1 protovers=1.1 pi=<UUID> psi=<UUID> pk=24d15c8c6ae6a7dcb1e47054041b5fb6d9cd2fdee87ab93fb92dd2b3ba98ac13 srcvers=950.7.1 osvers=26.5 vv=1",
       "txt_bytes": 438,
-      "source": "L_airplay_Wohnzimmer_2_.txt"
+      "source": "L_airplay_<DEVICE_NAME>_2_.txt"
     },
     {
       "service": "_companion-link._tcp",
       "kind": "companion",
-      "instance": "Wohnzimmer (2)",
-      "host": "Wohnzimmer-2.local",
+      "instance": "<DEVICE_NAME>",
+      "host": "<DEVICE_NAME>-2.local",
       "ip": "<PRIVATE_IP>",
       "port": 49153,
       "interface": "11/en0",
@@ -272,13 +272,13 @@
       },
       "txt_raw": "rpMac=2 rpHN=46fd14d221e1 rpFl=0x62792 rpHA=5d6d6b7ced41 rpMd=AudioAccessory5,1 rpVr=715.2 rpAD=d5999d40d219 rpHI=bf9740af4829 rpBA=<MAC_ADDRESS>",
       "txt_bytes": 149,
-      "source": "L_companion_Wohnzimmer_2_.txt"
+      "source": "L_companion_<DEVICE_NAME>_2_.txt"
     },
     {
       "service": "_hap._tcp",
       "kind": "hap",
       "instance": "HomePodSensor 138543",
-      "host": "Wohnzimmer-2.local",
+      "host": "<DEVICE_NAME>-2.local",
       "ip": "<PRIVATE_IP>",
       "port": 49396,
       "interface": "11/en0",
@@ -315,8 +315,8 @@
     {
       "service": "_raop._tcp",
       "kind": "raop",
-      "instance": "E66BF76214D9@Wohnzimmer (2)",
-      "host": "Wohnzimmer-2.local",
+      "instance": "E66BF76214D9@<DEVICE_NAME>",
+      "host": "<DEVICE_NAME>-2.local",
       "ip": "<PRIVATE_IP>",
       "port": 7000,
       "interface": "11/en0",
@@ -356,7 +356,7 @@
       },
       "txt_raw": "cn=0,1,2,3 da=true et=0,3,5 ft=0x4A7FCA00,0x3C356BD0 sf=0x80404 md=0,1,2 am=AudioAccessory5,1 pk=24d15c8c6ae6a7dcb1e47054041b5fb6d9cd2fdee87ab93fb92dd2b3ba98ac13 tp=UDP vn=65537 vs=950.7.1 ov=26.5 vv=1",
       "txt_bytes": 201,
-      "source": "L_raop_E66BF76214D9_Wohnzimmer_2_.txt"
+      "source": "L_raop_E66BF76214D9_<DEVICE_NAME>_2_.txt"
     }
   ],
   "matrix": [
@@ -574,8 +574,8 @@
       "new_keys": [],
       "missing_keys": [],
       "changed": {},
-      "host_p1": "Wohnzimmer-2.local",
-      "host_p2": "Wohnzimmer-2.local",
+      "host_p1": "<DEVICE_NAME>-2.local",
+      "host_p2": "<DEVICE_NAME>-2.local",
       "port_p1": 7000,
       "port_p2": 7000,
       "txt_bytes_p1": 201,
@@ -586,8 +586,8 @@
       "new_keys": [],
       "missing_keys": [],
       "changed": {},
-      "host_p1": "Wohnzimmer-2.local",
-      "host_p2": "Wohnzimmer-2.local",
+      "host_p1": "<DEVICE_NAME>-2.local",
+      "host_p2": "<DEVICE_NAME>-2.local",
       "port_p1": 7000,
       "port_p2": 7000,
       "txt_bytes_p1": 438,
@@ -598,8 +598,8 @@
       "new_keys": [],
       "missing_keys": [],
       "changed": {},
-      "host_p1": "Wohnzimmer-2.local",
-      "host_p2": "Wohnzimmer-2.local",
+      "host_p1": "<DEVICE_NAME>-2.local",
+      "host_p2": "<DEVICE_NAME>-2.local",
       "port_p1": 49153,
       "port_p2": 49153,
       "txt_bytes_p1": 149,
@@ -610,8 +610,8 @@
       "new_keys": [],
       "missing_keys": [],
       "changed": {},
-      "host_p1": "Wohnzimmer-2.local",
-      "host_p2": "Wohnzimmer-2.local",
+      "host_p1": "<DEVICE_NAME>-2.local",
+      "host_p2": "<DEVICE_NAME>-2.local",
       "port_p1": 49396,
       "port_p2": 49396,
       "txt_bytes_p1": 76,
@@ -738,10 +738,10 @@
     },
     "same_hostname": true,
     "hosts": {
-      "airplay": "Wohnzimmer-2.local",
-      "companion": "Wohnzimmer-2.local",
-      "hap": "Wohnzimmer-2.local",
-      "raop": "Wohnzimmer-2.local"
+      "airplay": "<DEVICE_NAME>-2.local",
+      "companion": "<DEVICE_NAME>-2.local",
+      "hap": "<DEVICE_NAME>-2.local",
+      "raop": "<DEVICE_NAME>-2.local"
     },
     "same_ip": true,
     "ips": {

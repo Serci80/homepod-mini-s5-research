@@ -1,0 +1,21 @@
+Executable=/usr/sbin/usernoted
+Identifier=com.apple.usernoted
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=15820 flags=0x0(none) hashes=484+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=656698cee6d7e6c2a69b151a2bc2874e8870be4e
+CandidateCDHashFull sha256=656698cee6d7e6c2a69b151a2bc2874e8870be4e50334e8af4809d6fb6c79381
+Hash choices=sha256
+CMSDigest=656698cee6d7e6c2a69b151a2bc2874e8870be4e50334e8af4809d6fb6c79381
+CMSDigestType=2
+CDHash=656698cee6d7e6c2a69b151a2bc2874e8870be4e
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 10:04:20 AM
+Info.plist entries=1
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=68

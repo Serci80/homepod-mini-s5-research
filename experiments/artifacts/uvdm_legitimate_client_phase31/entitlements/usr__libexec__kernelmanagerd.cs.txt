@@ -1,0 +1,22 @@
+Executable=/usr/libexec/kernelmanagerd
+Identifier=com.apple.kernelmanagerd
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20500 size=15961 flags=0x10000(runtime) hashes=488+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=9bad0682339e0e218236629af7e0dfe3dd3bf961
+CandidateCDHashFull sha256=9bad0682339e0e218236629af7e0dfe3dd3bf961f5f106160e8b30308d2acde4
+Hash choices=sha256
+CMSDigest=9bad0682339e0e218236629af7e0dfe3dd3bf961f5f106160e8b30308d2acde4
+CMSDigestType=2
+CDHash=9bad0682339e0e218236629af7e0dfe3dd3bf961
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:42:04 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Runtime Version=26.2.0
+Sealed Resources=none
+Internal requirements count=1 size=72

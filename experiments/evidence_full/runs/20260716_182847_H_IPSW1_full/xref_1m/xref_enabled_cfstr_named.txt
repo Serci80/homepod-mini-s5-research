@@ -1,0 +1,4 @@
+   • Address location          dylib=/System/Library/PrivateFrameworks/AirPlayReceiver.framework/AirPlayReceiver section=__TEXT.__text
+0x1aa51dc28: _sysInfo_updatePrefs + 80
+   • Address location          dylib=/System/Library/PrivateFrameworks/AirPlayReceiver.framework/AirPlayReceiver section=__TEXT.__text
+0x1aa527ac0: _AirPlayReceiverServerCreate + 3540

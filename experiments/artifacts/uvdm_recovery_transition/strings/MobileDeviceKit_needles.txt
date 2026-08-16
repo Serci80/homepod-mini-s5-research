@@ -1,0 +1,32 @@
+@24@0:8^{__AMRestorableBuild=}16
+@24@0:8^{__AMRestorableDevice=}16
+AllowUntetheredRestore
+Boot Recovery Assistant
+KeyRecoveryAssistant
+MDKRestorableDeviceNotifier <%p> could not unregister for restorable device notifications. AMRestorableDeviceUnregisterForNotifications returned false.
+Must have a restore bundle path
+NSRecoverySuggestion
+Recovery Springboard
+RestoreBootArgs
+RestoreBundlePath
+ShouldRestoreSystemImage
+[WARN] %{public}@ AMRestorableDeviceCopyAMDevice returned nil AMDeviceRef for booted restorable device. iBridge device?
+^{__AMRestorableBuild=}
+^{__AMRestorableDevice=}
+com.apple.MobileDevice.MobileRestore
+defaultRestoreOptions
+enterRecoveryAndReturnError:
+localizedRecoverySuggestion
+mobileSync:didFailRestoreWithError:
+mobileSync:didProgressRestore:
+rd=md0 nand-enable-reformat=1 -progress -restore
+restorableDevice:restoreDidFailWithError:
+restorableDevice:restoreDidLogWithType:entry:
+restorableDevice:restoreDidProgress:forOperation:
+restorableDeviceRestoreDidFinishSuccessfully:
+restorableDeviceRestoreWillStart:
+restoreBundleURLForBoardConfig:variantName:error:
+restoreFromIdentifier:appIdentifiers:options:error:
+sourcesForRestoreAndReturnError:
+startRestoreWithOptions:delegate:
+v24@0:8^{__AMRestorableDevice=}16

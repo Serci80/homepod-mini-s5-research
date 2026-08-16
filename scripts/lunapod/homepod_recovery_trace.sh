@@ -53,7 +53,7 @@ redact_public() {
   sed -E \
     -e 's/[0-9]{15,}/[ECID_REDACTED]/g' \
     -e 's/0x[0-9A-Fa-f]{10,}/[ECID_REDACTED]/g' \
-    -e 's/Serial Number[^:]*: [^[:space:]]+/Serial Number: [REDACTED]/g' \
+    -e 's/Serial Number[^:]*: [^[:space:]]+/Serial Number: [<YOUR_SERIAL>]/g' \
     -e 's/kUSBSerialNumberString[^=]*= [^;]+/kUSBSerialNumberString = [REDACTED]/g'
 }
 

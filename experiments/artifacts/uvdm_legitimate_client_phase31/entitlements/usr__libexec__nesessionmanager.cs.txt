@@ -1,0 +1,21 @@
+Executable=/usr/libexec/nesessionmanager
+Identifier=com.apple.nesessionmanager
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=9491 flags=0x0(none) hashes=286+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=bfd48bc9d552508a268fd564947d509a4c53476c
+CandidateCDHashFull sha256=bfd48bc9d552508a268fd564947d509a4c53476c22f0ed18e38654b723fc6c1a
+Hash choices=sha256
+CMSDigest=bfd48bc9d552508a268fd564947d509a4c53476c22f0ed18e38654b723fc6c1a
+CMSDigestType=2
+CDHash=bfd48bc9d552508a268fd564947d509a4c53476c
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:25:10 AM
+Info.plist entries=15
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=76

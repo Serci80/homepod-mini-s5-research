@@ -1,0 +1,21 @@
+Executable=/usr/libexec/companiond
+Identifier=com.apple.companiond
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=5453 flags=0x0(none) hashes=160+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=18921d0ed30e93579d02f1570ecbd401641b559e
+CandidateCDHashFull sha256=18921d0ed30e93579d02f1570ecbd401641b559e01b516d9b004787561a27f03
+Hash choices=sha256
+CMSDigest=18921d0ed30e93579d02f1570ecbd401641b559e01b516d9b004787561a27f03
+CMSDigestType=2
+CDHash=18921d0ed30e93579d02f1570ecbd401641b559e
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 7:58:50 AM
+Info.plist entries=20
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=68

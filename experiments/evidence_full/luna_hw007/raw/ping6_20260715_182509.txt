@@ -1,0 +1,6 @@
+PING6(56=40+8+8 bytes) <PRIVATE_IPV6>n0 --> <PRIVATE_IPV6>n0
+16 bytes from <PRIVATE_IPV6>n0, icmp_seq=0 hlim=64 time=82.796 ms
+
+--- <DEVICE_NAME>-2.local ping6 statistics ---
+1 packets transmitted, 1 packets received, 0.0% packet loss
+round-trip min/avg/max/std-dev = 82.796/82.796/82.796/nan ms

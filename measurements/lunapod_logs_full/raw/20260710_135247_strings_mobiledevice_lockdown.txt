@@ -1,0 +1,70 @@
+==== MobileDevice lockdown services/commands ====
+GetValue
+GetValueCU
+GetValueFromRegistry
+GetValueGizmoUDIDKey
+GetValueKeyKey
+Pair
+PairCU
+PairRecord
+PairRecordData
+PairRecordID
+Paired
+Paired Device '%@' attached.
+Paired Device '%@' detached.
+Paired Device (unselected) '%@' attached.
+Paired Device (unselected) '%@' detached.
+Pairing Stockholm
+Pairing cancelled.
+Pairing completed.
+Pairing failed: %d (%@)
+Pairing over RemoteXPC is only supported for devices discovered via MobileDevice.
+Pairing record for %@ is not a dictionary.
+Pairing record has invalid root certificate data.
+Pairing record has invalid root certificate.
+Pairing record is not automation record.
+Pairing status is missing expected key '%@'.
+PairingDialogResponsePending
+PairingOptions
+PairingProhibitedOverThisConnection
+QueryType
+RemoveValue
+SetValue
+StartService
+StartSession
+StopSession
+Unpair
+Unpairing over RemoteXPC is only supported for devices discovered via MobileDevice.
+com.apple.mobile.lockdown
+com.apple.mobile.lockdown.remote.trusted
+com.apple.mobile.lockdown.remote.untrusted
+com.apple.mobile.lockdown.request_host_buid
+com.apple.mobile.lockdown.request_pair
+==== MobileDevice com.apple.* domains (likely lockdown domains) ====
+com.apple.PurpleReverseProxy.Conn
+com.apple.PurpleReverseProxy.Ctrl
+com.apple.PurpleReverseProxy.EventQueue
+com.apple.PurpleReverseProxy.FDQueue
+com.apple.PurpleReverseProxy.RPSocket
+com.apple.PurpleReverseProxy.transaction
+com.apple.developer
+com.apple.disk_usage
+com.apple.iTunes
+com.apple.mobile.assertion_agent
+com.apple.mobile.file_relay
+com.apple.mobile.heartbeat
+com.apple.mobile.house_arrest
+com.apple.mobile.insecure_notification_proxy
+com.apple.mobile.installation_proxy
+com.apple.mobile.ldwatch
+com.apple.mobile.lockdown
+com.apple.mobile.lockdown.remote.trusted
+com.apple.mobile.lockdown.remote.untrusted
+com.apple.mobile.lockdown.request_host_buid
+com.apple.mobile.lockdown.request_pair
+com.apple.mobile.mobile_image_mounter
+com.apple.mobile.notification_proxy
+com.apple.mobile.ramrod
+com.apple.mobile.restored
+com.apple.mobile.storage_mounter_proxy.bridge
+com.apple.mobile.wireless_lockdown

@@ -1,0 +1,1 @@
+-rw-r--r--@ 1 <USER>  staff   1.4G Jul 11 15:09 /Users/<USER>/Desktop/LunaPod_Export/exports/ipsw_AudioAccessory5,1_23L471/AudioAccessory5,1_26.5_23L471_Restore.ipsw

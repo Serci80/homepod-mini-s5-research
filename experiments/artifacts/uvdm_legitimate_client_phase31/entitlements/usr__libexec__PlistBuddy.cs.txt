@@ -1,0 +1,21 @@
+Executable=/usr/libexec/PlistBuddy
+Identifier=com.apple.PlistBuddy
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=621 flags=0x0(none) hashes=14+2 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=feee20cf0dfa8990e75d47c47a11cd57c484719d
+CandidateCDHashFull sha256=feee20cf0dfa8990e75d47c47a11cd57c484719dd10eab830c495583992b3776
+Hash choices=sha256
+CMSDigest=feee20cf0dfa8990e75d47c47a11cd57c484719dd10eab830c495583992b3776
+CMSDigestType=2
+CDHash=feee20cf0dfa8990e75d47c47a11cd57c484719d
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 2:40:03 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=68

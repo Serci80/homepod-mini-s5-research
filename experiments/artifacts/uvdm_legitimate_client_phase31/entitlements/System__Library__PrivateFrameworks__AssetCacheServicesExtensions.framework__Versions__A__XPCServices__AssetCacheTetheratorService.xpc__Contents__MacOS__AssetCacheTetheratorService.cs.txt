@@ -1,0 +1,21 @@
+Executable=/System/Library/PrivateFrameworks/AssetCacheServicesExtensions.framework/Versions/A/XPCServices/AssetCacheTetheratorService.xpc/Contents/MacOS/AssetCacheTetheratorService
+Identifier=com.apple.AssetCacheTetheratorService
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=1982 flags=0x2000(library-validation) hashes=55+3 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=0ae1f09474f1cd6bb76d4c035570451225353487
+CandidateCDHashFull sha256=0ae1f09474f1cd6bb76d4c035570451225353487424b67648d58a20e3a173ee4
+Hash choices=sha256
+CMSDigest=0ae1f09474f1cd6bb76d4c035570451225353487424b67648d58a20e3a173ee4
+CMSDigestType=2
+CDHash=0ae1f09474f1cd6bb76d4c035570451225353487
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 7:59:28 AM
+Info.plist entries=23
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=88

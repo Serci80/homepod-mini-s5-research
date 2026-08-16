@@ -1,0 +1,21 @@
+Executable=/System/Library/PrivateFrameworks/AuthKitUI.framework/PlugIns/AKFollowUpExtension.appex/Contents/MacOS/AKFollowUpExtension
+Identifier=com.apple.AuthKitUI.AKFollowUpServerUIExtension
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=1416 flags=0x0(none) hashes=33+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=c3aa7530bacb554e0be84d69cebe8951af7dd1b2
+CandidateCDHashFull sha256=c3aa7530bacb554e0be84d69cebe8951af7dd1b203c97245f995124043483423
+Hash choices=sha256
+CMSDigest=c3aa7530bacb554e0be84d69cebe8951af7dd1b203c97245f995124043483423
+CMSDigestType=2
+CDHash=c3aa7530bacb554e0be84d69cebe8951af7dd1b2
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=15 Nov 2025 at 4:00:48 AM
+Info.plist entries=23
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=96

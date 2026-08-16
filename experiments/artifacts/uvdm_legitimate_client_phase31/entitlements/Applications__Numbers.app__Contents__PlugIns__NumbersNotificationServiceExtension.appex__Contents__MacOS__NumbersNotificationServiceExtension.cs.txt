@@ -1,0 +1,21 @@
+Executable=/Applications/Numbers.app/Contents/PlugIns/NumbersNotificationServiceExtension.appex/Contents/MacOS/NumbersNotificationServiceExtension
+Identifier=com.apple.iWork.Numbers.NumbersNotificationServiceExtension
+Format=bundle with Mach-O universal (x86_64 arm64)
+CodeDirectory v=20400 size=991 flags=0x0(none) hashes=19+7 location=embedded
+Hash type=sha256 size=32
+CandidateCDHash sha1=2e47e86b486046e909310bbd07382905969bdb71
+CandidateCDHashFull sha1=2e47e86b486046e909310bbd07382905969bdb71
+CandidateCDHash sha256=4395de15db8eb0d9db8432ef5864f2d1b6c014d3
+CandidateCDHashFull sha256=4395de15db8eb0d9db8432ef5864f2d1b6c014d3441cc49b84b5f54c00cca3d9
+Hash choices=sha1,sha256
+CMSDigest=72f50d4b1d3c6fe219be3443b16607af4df19592047d591610a71de1b665f687
+CMSDigestType=2
+CDHash=4395de15db8eb0d9db8432ef5864f2d1b6c014d3
+Signature size=4797
+Authority=Apple Mac OS Application Signing
+Authority=Apple Worldwide Developer Relations Certification Authority
+Authority=Apple Root CA
+Info.plist entries=21
+TeamIdentifier=74J34U3R6X
+Sealed Resources version=2 rules=13 files=40
+Internal requirements count=1 size=260

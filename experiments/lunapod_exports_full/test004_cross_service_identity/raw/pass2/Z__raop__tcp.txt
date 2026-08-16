@@ -1,0 +1,30 @@
+Browsing for _raop._tcp.local.
+DATE: ---Sun 12 Jul 2026---
+16:34:38.570  ...STARTING...
+
+; To direct clients to browse a different domain, substitute that domain in place of '@'
+lb._dns-sd._udp                                 PTR     @
+
+; In the list of services below, the SRV records will typically reference dot-local Multicast DNS names.
+; When transferring this zone file data to your unicast DNS server, you'll need to replace those dot-local
+; names with the correct fully-qualified (unicast) domain name of the target host offering the service.
+
+_raop._tcp                                      PTR     2225F1E0877F@MacBook\032Air\032von\032Serci._raop._tcp
+2225F1E0877F@MacBook\032Air\032von\032Serci._raop._tcp SRV     0 0 7000 MacBook-Air-von-<USER>-2.local. ; Replace with unicast FQDN of target host
+2225F1E0877F@MacBook\032Air\032von\032Serci._raop._tcp TXT     "cn=0,1,2,3" "da=true" "et=0,3,5" "ft=0x4A7FCFD5,0x38174FDE" "sf=0x204" "md=0,1,2" "am=Mac16,12" "pk=0f4a7892caad0365742b88bc1cb6d22ada34cbd60c32c2748667bb64d1ae8d81" "tp=UDP" "vn=65537" "vs=925.5.1" "vv=0"
+
+_raop._tcp                                      PTR     7EFC324C777A@<DEVICE_NAME>._raop._tcp
+7EFC324C777A@<DEVICE_NAME>._raop._tcp              SRV     0 0 7000 <DEVICE_NAME>.local. ; Replace with unicast FQDN of target host
+7EFC324C777A@<DEVICE_NAME>._raop._tcp              TXT     "cn=0,1,2,3" "da=true" "et=0,3,5" "ft=0x4A7FDFD5,0x3C177FDE" "sf=0x644" "md=0,1,2" "am=AppleTV14,1" "pk=40a4d7b8362294d604f4e2f7a854b33c1c63aee6696b74b2ddc21550ea2fc39f" "tp=UDP" "vn=65537" "vs=980.58.1" "ov=27.0" "vv=1"
+
+_raop._tcp                                      PTR     E66BF76214D9@<DEVICE_NAME>\032(2)._raop._tcp
+E66BF76214D9@<DEVICE_NAME>\032(2)._raop._tcp       SRV     0 0 7000 <DEVICE_NAME>-2.local. ; Replace with unicast FQDN of target host
+E66BF76214D9@<DEVICE_NAME>\032(2)._raop._tcp       TXT     "cn=0,1,2,3" "da=true" "et=0,3,5" "ft=0x4A7FCA00,0x3C356BD0" "sf=0x80404" "md=0,1,2" "am=AudioAccessory5,1" "pk=24d15c8c6ae6a7dcb1e47054041b5fb6d9cd2fdee87ab93fb92dd2b3ba98ac13" "tp=UDP" "vn=65537" "vs=950.7.1" "ov=26.5" "vv=1"
+
+_raop._tcp                                      PTR     2225F1E0877F@MacBook\032Air\032von\032Serci._raop._tcp
+2225F1E0877F@MacBook\032Air\032von\032Serci._raop._tcp SRV     0 0 7000 MacBook-Air-von-<USER>-2.local. ; Replace with unicast FQDN of target host
+2225F1E0877F@MacBook\032Air\032von\032Serci._raop._tcp TXT     "cn=0,1,2,3" "da=true" "et=0,3,5" "ft=0x4A7FCFD5,0x38174FDE" "sf=0x204" "md=0,1,2" "am=Mac16,12" "pk=0f4a7892caad0365742b88bc1cb6d22ada34cbd60c32c2748667bb64d1ae8d81" "tp=UDP" "vn=65537" "vs=925.5.1" "vv=0"
+
+_raop._tcp                                      PTR     7ABF17C758DC@Samuel._raop._tcp
+7ABF17C758DC@Samuel._raop._tcp                  SRV     0 0 7000 Samuel.local. ; Replace with unicast FQDN of target host
+7ABF17C758DC@Samuel._raop._tcp                  TXT     "cn=0,1,2,3" "da=true" "et=0,3,5" "ft=0x4A7FDFD5,0x3C177FDE" "sf=0x244" "md=0,1,2" "am=AppleTV14,1" "pk=181004bb8506b555eeeadca13e97e2d53690a920928046e04e97628278c82557" "tp=UDP" "vn=65537" "vs=950.7.1" "ov=26.5" "vv=1"

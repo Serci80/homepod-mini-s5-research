@@ -1,0 +1,21 @@
+Executable=/Applications/Raspberry Pi Imager.app/Contents/PlugIns/quick/libquicktoolingplugin.dylib
+Identifier=libquicktoolingplugin
+Format=Mach-O universal (x86_64 arm64)
+CodeDirectory v=20500 size=897 flags=0x10000(runtime) hashes=22+2 location=embedded
+Hash type=sha256 size=32
+CandidateCDHash sha256=2b56048261bf6d330cdd277455008a085266ad39
+CandidateCDHashFull sha256=2b56048261bf6d330cdd277455008a085266ad39f32d1a112887f80ecd9b2f50
+Hash choices=sha256
+CMSDigest=2b56048261bf6d330cdd277455008a085266ad39f32d1a112887f80ecd9b2f50
+CMSDigestType=2
+CDHash=2b56048261bf6d330cdd277455008a085266ad39
+Signature size=8998
+Authority=Developer ID Application: Raspberry Pi Trading Ltd (8RDZTRXE62)
+Authority=Developer ID Certification Authority
+Authority=Apple Root CA
+Timestamp=21 Jul 2025 at 12:02:43 PM
+Info.plist=not bound
+TeamIdentifier=8RDZTRXE62
+Runtime Version=14.4.0
+Sealed Resources=none
+Internal requirements count=1 size=184

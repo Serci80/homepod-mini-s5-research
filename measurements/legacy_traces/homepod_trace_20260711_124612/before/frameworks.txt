@@ -1,0 +1,6 @@
+=== MobileDevice / CoreDevice Frameworks ===
+/System/Library/PrivateFrameworks/MobileDevice.framework | mtime=2025-11-22T14:49:28 | size=78
+/Library/Apple/System/Library/PrivateFrameworks/MobileDevice.framework | mtime=2025-11-22T14:49:28 | size=192
+/System/Library/PrivateFrameworks/CoreDevice.framework MISSING
+/Library/Developer/PrivateFrameworks/CoreDevice.framework | mtime=2026-02-07T19:31:56 | size=224
+/Applications/Xcode.app/Contents/Developer/Library/PrivateFrameworks/CoreDevice.framework MISSING

@@ -1,0 +1,21 @@
+Executable=/Applications/iMovie.app/Contents/Frameworks/EDEL.framework/Versions/A/Frameworks/MADSPPlugInPublic.framework/Versions/A/MADSPPlugInPublic
+Identifier=com.apple.music.apps.MADSPPlugInPublic
+Format=bundle with Mach-O universal (x86_64 arm64)
+CodeDirectory v=20400 size=682 flags=0x0(none) hashes=14+3 location=embedded
+Hash type=sha256 size=32
+CandidateCDHash sha1=8d4659abf99177a51ddd681d1905e1456c1d6e09
+CandidateCDHashFull sha1=8d4659abf99177a51ddd681d1905e1456c1d6e09
+CandidateCDHash sha256=aa0b645bdc003348064b993e9b56a8646a34cc89
+CandidateCDHashFull sha256=aa0b645bdc003348064b993e9b56a8646a34cc8949b501e6d6d69fe6418ac581
+Hash choices=sha1,sha256
+CMSDigest=6c726bb58d301f1294521b5803f8b5d8a64ed7ee1c597eaea81284d6d07e421d
+CMSDigestType=2
+CDHash=aa0b645bdc003348064b993e9b56a8646a34cc89
+Signature size=4797
+Authority=Apple Mac OS Application Signing
+Authority=Apple Worldwide Developer Relations Certification Authority
+Authority=Apple Root CA
+Info.plist entries=23
+TeamIdentifier=PTN9T2S29T
+Sealed Resources version=2 rules=13 files=2
+Internal requirements count=1 size=240

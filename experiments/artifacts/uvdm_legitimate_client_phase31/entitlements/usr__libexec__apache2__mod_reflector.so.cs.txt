@@ -1,0 +1,21 @@
+Executable=/usr/libexec/apache2/mod_reflector.so
+Identifier=com.apple.mod_reflector
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=592 flags=0x0(none) hashes=13+2 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=37a0c12e631a16f8aad512ccf5904d6858724128
+CandidateCDHashFull sha256=37a0c12e631a16f8aad512ccf5904d6858724128fa3a49cfdc45db98a5483b1b
+Hash choices=sha256
+CMSDigest=37a0c12e631a16f8aad512ccf5904d6858724128fa3a49cfdc45db98a5483b1b
+CMSDigestType=2
+CDHash=37a0c12e631a16f8aad512ccf5904d6858724128
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:13:30 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=72

@@ -1,0 +1,44 @@
+[2026-07-18T13:45:22Z] Phase 2 start — OUTDIR=/Users/<USER>/Desktop/HomePod_Recovery_Research/evidence/runs/20260718_154224_hunt_1227_exec/phase2b_put_into_dfu_from_recovery UDID=<YOUR_UDID>
+[2026-07-18T13:45:22Z] Build OK
+2026-07-18T13:45:22Z phase2_start present=yes vid=na pid=na class=no_device
+PROBE_START	put_into_dfu_phase2
+TARGET_UDID	<YOUR_UDID>
+MODE	phase2
+ACTIVE_ACTION_GATE	explicit_user_approval_required_before_putintodfu
+TARGET_ECID	<YOUR_ECID>
+TARGET_CPID	0x8006
+TARGET_BDID	0x22
+RESTORABLE_CALLBACK_RAW	#1	event=0(Discovered)	device=0x102ca53e0	flags=0
+AMRestorableDeviceRegisterForNotifications	1
+AMDeviceNotificationSubscribe	0
+VALIDATE	ok	product=AudioAccessory5,1	state=2	ecid=<YOUR_ECID>	chip=0x8006	board=0x22
+RESTORABLE_EVENT	event=Discovered	state=2	product=AudioAccessory5,1	udid=(none)	ecid=<YOUR_ECID>	chip=0x8006	board=0x22
+RESTORABLE_EVENT	skipped_before_enter_recovery
+FATAL	no_bootedos_amdevice
+AMRestorableDeviceUnregisterForNotifications	0x00000001
+PROBE_END	rc=0x00000004	name=unknown
+[2026-07-18T13:45:48Z] API-Prozess beendet rc=1 — beobachte 35s
+2026-07-18T13:45:48Z before_observe present=yes vid=na pid=na class=no_device
+2026-07-18T13:46:23Z after_observe present=yes vid=na pid=na class=no_device
+/Users/<USER>/Desktop/LunaPod_Export/scripts/phase2_put_into_dfu.sh: line 128: 10941 Terminated: 15          ( last_pid=""; while [ ! -f "$stop" ]; do
+    block=$(ioreg_apple_device_block); if [ -n "$block" ]; then
+        pid=$(echo "$block" | awk -F'= ' '/"idProduct"/{gsub(/;/,"",$2); printf "0x%04X", $2+0; exit}');
+    else
+        pid="absent";
+    fi; if [ "$pid" != "$last_pid" ]; then
+        if [ "$last_pid" != "" ]; then
+            usb_poll_once "CHANGE_${last_pid}_TO_${pid}"; run_irecovery_q "after_change_${pid}";
+        else
+            usb_poll_once "INITIAL_${pid}"; run_irecovery_q "initial_${pid}";
+        fi; last_pid="$pid";
+    fi; sleep 1;
+done )
+[2026-07-18T13:46:23Z] Phase 2 abgeschlossen
+phase=2_complete
+put_into_dfu_sent=no
+put_into_dfu_rc=na
+mre_dlsym=na
+usb_class_before_putintodfu=na
+usb_class_after_observe=class=no_device
+verdict=aborted_before_putintodfu
+note=rc_zero_alone_is_not_dfu_proof

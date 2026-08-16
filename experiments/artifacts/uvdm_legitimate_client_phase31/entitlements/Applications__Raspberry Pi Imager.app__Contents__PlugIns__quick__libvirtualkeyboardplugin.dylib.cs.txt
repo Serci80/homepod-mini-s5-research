@@ -1,0 +1,21 @@
+Executable=/Applications/Raspberry Pi Imager.app/Contents/PlugIns/quick/libvirtualkeyboardplugin.dylib
+Identifier=libvirtualkeyboardplugin
+Format=Mach-O universal (x86_64 arm64)
+CodeDirectory v=20500 size=740 flags=0x10000(runtime) hashes=17+2 location=embedded
+Hash type=sha256 size=32
+CandidateCDHash sha256=db46a1332002ef8a6da2e3b19e6c99c19ed80c98
+CandidateCDHashFull sha256=db46a1332002ef8a6da2e3b19e6c99c19ed80c988a83da27d57345491ab95c1f
+Hash choices=sha256
+CMSDigest=db46a1332002ef8a6da2e3b19e6c99c19ed80c988a83da27d57345491ab95c1f
+CMSDigestType=2
+CDHash=db46a1332002ef8a6da2e3b19e6c99c19ed80c98
+Signature size=8998
+Authority=Developer ID Application: Raspberry Pi Trading Ltd (8RDZTRXE62)
+Authority=Developer ID Certification Authority
+Authority=Apple Root CA
+Timestamp=21 Jul 2025 at 12:02:44 PM
+Info.plist=not bound
+TeamIdentifier=8RDZTRXE62
+Runtime Version=14.4.0
+Sealed Resources=none
+Internal requirements count=1 size=184

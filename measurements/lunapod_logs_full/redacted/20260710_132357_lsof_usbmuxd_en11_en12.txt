@@ -1,0 +1,8 @@
+# lsof -nP | grep -Ei usbmuxd|audioaccessoryd|en11|en12
+# Ergebnis ohne erhöhte Rechte:
+audioacce   491 <USER>  txt       REG               1,16    6288272 1152921500312102401 /System/Library/CoreServices/audioaccessoryd
+zsh       17632 <USER>    1w      REG               1,16         89            12991782 /Users/<USER>/Desktop/LunaPod_Export/logs/raw/20260710_132357_lsof_usbmuxd_en11_en12.txt
+grep      17642 <USER>    1w      REG               1,16         89            12991782 /Users/<USER>/Desktop/LunaPod_Export/logs/raw/20260710_132357_lsof_usbmuxd_en11_en12.txt
+# lsof -nP -c usbmuxd:
+# lsof -nP -c audioaccessoryd (Netzwerkzeilen):
+(keine IPv4/IPv6/TCP/UDP/en11/en12-Zeilen)

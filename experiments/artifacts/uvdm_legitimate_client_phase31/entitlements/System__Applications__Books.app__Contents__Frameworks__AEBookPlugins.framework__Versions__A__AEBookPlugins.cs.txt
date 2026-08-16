@@ -1,0 +1,21 @@
+Executable=/System/Applications/Books.app/Contents/Frameworks/AEBookPlugins.framework/Versions/A/AEBookPlugins
+Identifier=com.apple.AEBookPlugins
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=19984 flags=0x0(none) hashes=618+3 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=1e73fbeeb042d3725d9f87fa82c758cef95ccb9e
+CandidateCDHashFull sha256=1e73fbeeb042d3725d9f87fa82c758cef95ccb9eb9f49d2d435d1fc63f933367
+Hash choices=sha256
+CMSDigest=1e73fbeeb042d3725d9f87fa82c758cef95ccb9eb9f49d2d435d1fc63f933367
+CMSDigestType=2
+CDHash=1e73fbeeb042d3725d9f87fa82c758cef95ccb9e
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=11 Nov 2025 at 9:15:32 AM
+Info.plist entries=21
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=72

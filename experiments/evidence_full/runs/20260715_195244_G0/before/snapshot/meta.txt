@@ -1,0 +1,1 @@
+DRY_RUN mock snapshot note=G0 before (often empty USB — ok)

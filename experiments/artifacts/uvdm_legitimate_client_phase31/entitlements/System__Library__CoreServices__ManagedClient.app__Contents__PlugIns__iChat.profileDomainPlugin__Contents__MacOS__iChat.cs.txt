@@ -1,0 +1,21 @@
+Executable=/System/Library/CoreServices/ManagedClient.app/Contents/PlugIns/iChat.profileDomainPlugin/Contents/MacOS/iChat
+Identifier=com.apple.managedclient.profileplugin.iChat
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=1092 flags=0x0(none) hashes=27+3 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=f7f4ba5bc0003a0a7d0233ef78a41a039378237a
+CandidateCDHashFull sha256=f7f4ba5bc0003a0a7d0233ef78a41a039378237a2c07a2e79202c3dec63bea63
+Hash choices=sha256
+CMSDigest=f7f4ba5bc0003a0a7d0233ef78a41a039378237a2c07a2e79202c3dec63bea63
+CMSDigestType=2
+CDHash=f7f4ba5bc0003a0a7d0233ef78a41a039378237a
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 7:53:26 AM
+Info.plist entries=21
+TeamIdentifier=not set
+Sealed Resources version=2 rules=3 files=0
+Internal requirements count=1 size=92

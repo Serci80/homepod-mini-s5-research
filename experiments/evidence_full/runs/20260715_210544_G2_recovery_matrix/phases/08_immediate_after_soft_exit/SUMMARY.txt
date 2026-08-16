@@ -1,0 +1,1 @@
+dry-run probe 08_immediate_after_soft_exit

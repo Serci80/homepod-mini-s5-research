@@ -1,0 +1,21 @@
+Executable=/usr/libexec/tznotify
+Identifier=com.apple.TimeZoneUpdates.tznotify
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=1115 flags=0x0(none) hashes=24+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=3983fad87ced7586810b222bb1339636e9fc8fc5
+CandidateCDHashFull sha256=3983fad87ced7586810b222bb1339636e9fc8fc5ea15c67f94577d20c845e12c
+Hash choices=sha256
+CMSDigest=3983fad87ced7586810b222bb1339636e9fc8fc5ea15c67f94577d20c845e12c
+CMSDigestType=2
+CDHash=3983fad87ced7586810b222bb1339636e9fc8fc5
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:25:27 AM
+Info.plist entries=15
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=84

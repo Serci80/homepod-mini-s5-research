@@ -1,0 +1,21 @@
+Executable=/System/Library/PrivateFrameworks/ConfigurationProfiles.framework/XPCServices/AssetCacheProfilePlugin.xpc/Contents/MacOS/AssetCacheProfilePlugin
+Identifier=com.apple.AssetCacheProfilePlugin
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=1082 flags=0x2000(library-validation) hashes=23+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=57a07207139cabbb46632df2a881352f7fe92b64
+CandidateCDHashFull sha256=57a07207139cabbb46632df2a881352f7fe92b64417505153b6e0d1b362782c0
+Hash choices=sha256
+CMSDigest=57a07207139cabbb46632df2a881352f7fe92b64417505153b6e0d1b362782c0
+CMSDigestType=2
+CDHash=57a07207139cabbb46632df2a881352f7fe92b64
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 7:58:42 AM
+Info.plist entries=22
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=84

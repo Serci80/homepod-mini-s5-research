@@ -1,0 +1,12 @@
+=== FieldService ===
+total 0
+drwxr-xr-x@  2 root  wheel   64 Nov 22  2025 .
+drwxr-xr-x  14 root  wheel  448 Nov 22  2025 ..
+=== FieldServiceDiagnostic ===
+total 0
+drwxr-xr-x@  2 root  wheel   64 Nov 22  2025 .
+drwxr-xr-x  14 root  wheel  448 Nov 22  2025 ..
+=== FieldServiceRepair ===
+total 0
+drwxr-xr-x@  2 root  wheel   64 Nov 22  2025 .
+drwxr-xr-x  14 root  wheel  448 Nov 22  2025 ..

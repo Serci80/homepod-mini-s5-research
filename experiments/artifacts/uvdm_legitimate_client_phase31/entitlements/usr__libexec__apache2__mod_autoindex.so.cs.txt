@@ -1,0 +1,21 @@
+Executable=/usr/libexec/apache2/mod_autoindex.so
+Identifier=com.apple.mod_autoindex
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=880 flags=0x0(none) hashes=22+2 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=7d48562b0a47cd62048dcfcc4f6c85dd85960cc8
+CandidateCDHashFull sha256=7d48562b0a47cd62048dcfcc4f6c85dd85960cc86cba5b54e520da54a7aa5a15
+Hash choices=sha256
+CMSDigest=7d48562b0a47cd62048dcfcc4f6c85dd85960cc86cba5b54e520da54a7aa5a15
+CMSDigestType=2
+CDHash=7d48562b0a47cd62048dcfcc4f6c85dd85960cc8
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:13:24 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=72

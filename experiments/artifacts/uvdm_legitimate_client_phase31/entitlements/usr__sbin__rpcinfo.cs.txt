@@ -1,0 +1,21 @@
+Executable=/usr/sbin/rpcinfo
+Identifier=com.apple.rpcinfo
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=586 flags=0x0(none) hashes=13+2 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=807dce9cf6e0591c6c84755a1afee237febac9c9
+CandidateCDHashFull sha256=807dce9cf6e0591c6c84755a1afee237febac9c9bd7bf453fbe8dc8e7cd3515e
+Hash choices=sha256
+CMSDigest=807dce9cf6e0591c6c84755a1afee237febac9c9bd7bf453fbe8dc8e7cd3515e
+CMSDigestType=2
+CDHash=807dce9cf6e0591c6c84755a1afee237febac9c9
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 2:41:00 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=68

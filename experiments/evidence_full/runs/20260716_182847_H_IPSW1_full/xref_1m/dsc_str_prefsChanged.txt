@@ -1,0 +1,15 @@
+   • Searching for strings: prefsChanged
+0x1bcdc9a87: "com.apple.bulletinboard.prefsChanged"	image=BulletinBoard
+0x1bf2c48f0: "com.apple.bluetooth.prefsChanged"	image=CompanionSetupKit
+0x1c25ab1d1: "-[ENConfigurationStore prefsChanged]_block_invoke"	image=ExposureNotificationDaemon
+0x1c25adf04: "-[ENConfigurationManager prefsChanged]"	image=ExposureNotificationDaemon
+0x1c25c2198: "prefsChanged"	image=ExposureNotificationDaemon
+0x18a359632: "com.apple.mobileipod-prefsChanged"	image=MediaPlayer
+0x18ccfc087: "com.apple.mobileipod-prefsChanged"	image=iTunesCloud
+0x19dfee234: "-[RPFileTransferSession _prefsChanged]"	image=Rapport
+0x19e00848a: "_prefsChanged"	image=Rapport
+0x19f2675f6: "com.apple.airplay.prefsChanged"	image=SoundBoardFramework
+0x19f869c2b: "com.apple.airplay.prefsChanged"	image=AirPlaySender
+0x19f88388a: "com.apple.mobileipod-prefsChanged"	image=AirPlaySender
+0x19fa28526: "_prefsChangedToken"	image=PersistentConnection
+0x21c3f0fc3: "_$s5Nexus11NXConstantsO24prefsChangedNotificaitonSSvgZ"	image=libLLVM.dylib

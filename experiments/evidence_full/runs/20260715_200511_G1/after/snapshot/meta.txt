@@ -1,0 +1,4 @@
+ts_local=2026-07-15 20:07:01 +0200
+ts_utc=2026-07-15T18:07:01Z
+note=G1 after Mac-USB baseline
+host=MacBook Air von <USER>

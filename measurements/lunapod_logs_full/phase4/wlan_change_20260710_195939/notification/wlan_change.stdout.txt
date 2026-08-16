@@ -1,0 +1,7 @@
+PROBE_START	notification_multi_observe
+service	com.apple.mobile.insecure_notification_proxy
+scenario	wlan_change
+scenario_instruction	WLAN am HomePod oder Router ändern
+listen_timeout_sec	120
+observe_count	15
+ACTION_REQUIRED	WLAN am HomePod oder Router ändern

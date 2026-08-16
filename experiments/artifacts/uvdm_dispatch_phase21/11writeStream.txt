@@ -1,0 +1,238 @@
+   • Loaded 456 symbols from cache file: /Users/<USER>/Desktop/HomePod_Recovery_Research/artifacts/kernel_extract/com.apple.driver.AppleUVDM.a2s
+
+AppleUVDMUserClient::writeStream(OSObject*, void*, IOExternalMethodArguments*):
+0xfffffe000a84b788:  7f 23 03 d5   pacibsp
+0xfffffe000a84b78c:  ff 03 02 d1   sub	sp, sp, #0x80
+0xfffffe000a84b790:  fa 67 03 a9   stp	x26, x25, [sp, #0x30]
+0xfffffe000a84b794:  f8 5f 04 a9   stp	x24, x23, [sp, #0x40]
+0xfffffe000a84b798:  f6 57 05 a9   stp	x22, x21, [sp, #0x50]
+0xfffffe000a84b79c:  f4 4f 06 a9   stp	x20, x19, [sp, #0x60]
+0xfffffe000a84b7a0:  fd 7b 07 a9   stp	fp, lr, [sp, #0x70]
+0xfffffe000a84b7a4:  fd c3 01 91   add	fp, sp, #0x70
+0xfffffe000a84b7a8:  f5 03 02 aa   mov	x21, x2
+0xfffffe000a84b7ac:  b3 57 80 52   mov	w19, #0x2bd
+0xfffffe000a84b7b0:  13 00 bc 72   movk	w19, #0xe000, lsl #0x10
+0xfffffe000a84b7b4:  21 02 01 90   adrp	x1, 0xfffffe000c88f000
+0xfffffe000a84b7b8:  21 60 3b 91   add	x1, x1, #0xed8 ; AppleUVDMUserClient::gMetaClass
+0xfffffe000a84b7bc:  16 a0 9d 97   bl	OSMetaClassBase::safeMetaCast(OSMetaClassBase const*, OSMetaClass const*)
+0xfffffe000a84b7c0:  f6 03 00 aa   mov	x22, x0
+0xfffffe000a84b7c4:  02 5f a0 97   bl	IOService::isInactive() const
+0xfffffe000a84b7c8:  a0 00 00 36   tbz	w0, #0, loc_fffffe000a84b7dc ; ⤵ 0x14
+0xfffffe000a84b7cc:  73 72 00 11   add	w19, w19, #0x1c
+0xfffffe000a84b7d0:  80 79 fe d0   adrp	x0, 0xfffffe000777d000
+0xfffffe000a84b7d4:  00 88 0e 91   add	x0, x0, #0x3a2 ; "%s::%s - Not attached\n"
+0xfffffe000a84b7d8:  44 00 00 14   b	loc_fffffe000a84b8e8 ; ⤵ 0x110
+0xfffffe000a84b7dc:  ; loc_fffffe000a84b7dc
+0xfffffe000a84b7dc:  d0 02 40 f9   ldr	x16, [x22]
+0xfffffe000a84b7e0:  f1 03 16 aa   mov	x17, x22
+0xfffffe000a84b7e4:  31 b4 f9 f2   movk	x17, #0xcda1, lsl #0x30
+0xfffffe000a84b7e8:  30 1a c1 da   autda	x16, x17
+0xfffffe000a84b7ec:  11 c2 80 d2   mov	x17, #0x610
+0xfffffe000a84b7f0:  10 02 11 8b   add	x16, x16, x17
+0xfffffe000a84b7f4:  08 02 40 f9   ldr	x8, [x16]
+0xfffffe000a84b7f8:  e9 03 10 aa   mov	x9, x16
+0xfffffe000a84b7fc:  e0 03 16 aa   mov	x0, x22
+0xfffffe000a84b800:  e1 03 16 aa   mov	x1, x22
+0xfffffe000a84b804:  f1 03 09 aa   mov	x17, x9
+0xfffffe000a84b808:  71 9f f9 f2   movk	x17, #0xccfb, lsl #0x30
+0xfffffe000a84b80c:  11 09 3f d7   blraa	x8, x17
+0xfffffe000a84b810:  60 06 00 34   cbz	w0, loc_fffffe000a84b8dc ; ⤵ 0xcc
+0xfffffe000a84b814:  ff bf 00 39   strb	wzr, [sp, #0x2f]
+0xfffffe000a84b818:  a8 12 40 f9   ldr	x8, [x21, #0x20]
+0xfffffe000a84b81c:  14 61 40 a9   ldp	x20, x24, [x8]
+0xfffffe000a84b820:  19 09 40 f9   ldr	x25, [x8, #0x10]
+0xfffffe000a84b824:  28 02 01 90   adrp	x8, 0xfffffe000c88f000
+0xfffffe000a84b828:  08 a1 3c 91   add	x8, x8, #0xf28 ; _gAppleUVDMLogBootArgs
+0xfffffe000a84b82c:  08 01 40 39   ldrb	w8, [x8]
+0xfffffe000a84b830:  88 01 20 36   tbz	w8, #0x4, loc_fffffe000a84b860 ; ⤵ 0x30
+0xfffffe000a84b834:  08 1f 00 12   and	w8, w24, #0xff
+0xfffffe000a84b838:  29 1f 00 12   and	w9, w25, #0xff
+0xfffffe000a84b83c:  8a 79 fe d0   adrp	x10, 0xfffffe000777d000
+0xfffffe000a84b840:  4a a9 11 91   add	x10, x10, #0x46a ; "writeStream"
+0xfffffe000a84b844:  8b 79 fe d0   adrp	x11, 0xfffffe000777d000
+0xfffffe000a84b848:  6b 21 04 91   add	x11, x11, #0x108 ; "AppleUVDMUserClient"
+0xfffffe000a84b84c:  eb 2b 00 a9   stp	x11, x10, [sp]
+0xfffffe000a84b850:  e8 27 01 a9   stp	x8, x9, [sp, #0x10]
+0xfffffe000a84b854:  80 79 fe d0   adrp	x0, 0xfffffe000777d000
+0xfffffe000a84b858:  00 d8 11 91   add	x0, x0, #0x476 ; "%s::%s - inBufLen %u, protoLen %u\n\n"
+0xfffffe000a84b85c:  37 9a 9f 97   bl	_IOLog
+0xfffffe000a84b860:  ; loc_fffffe000a84b860
+0xfffffe000a84b860:  c3 72 40 f9   ldr	x3, [x22, #0xe0]
+0xfffffe000a84b864:  01 1f 40 92   and	x1, x24, #0xff
+0xfffffe000a84b868:  e0 03 14 aa   mov	x0, x20
+0xfffffe000a84b86c:  62 00 80 52   mov	w2, #0x3
+0xfffffe000a84b870:  d2 bf a1 97   bl	IOMemoryDescriptor::withAddressRange(unsigned long long, unsigned long long, unsigned int, task*)
+0xfffffe000a84b874:  60 06 00 b4   cbz	x0, loc_fffffe000a84b940 ; ⤵ 0xcc
+0xfffffe000a84b878:  f4 03 00 aa   mov	x20, x0
+0xfffffe000a84b87c:  10 00 40 f9   ldr	x16, [x0]
+0xfffffe000a84b880:  f1 03 00 aa   mov	x17, x0
+0xfffffe000a84b884:  31 b4 f9 f2   movk	x17, #0xcda1, lsl #0x30
+0xfffffe000a84b888:  30 1a c1 da   autda	x16, x17
+0xfffffe000a84b88c:  11 43 80 d2   mov	x17, #0x218
+0xfffffe000a84b890:  10 02 11 8b   add	x16, x16, x17
+0xfffffe000a84b894:  08 02 40 f9   ldr	x8, [x16]
+0xfffffe000a84b898:  e9 03 10 aa   mov	x9, x16
+0xfffffe000a84b89c:  01 00 80 52   mov	w1, #0
+0xfffffe000a84b8a0:  f1 03 09 aa   mov	x17, x9
+0xfffffe000a84b8a4:  71 b6 fe f2   movk	x17, #0xf5b3, lsl #0x30
+0xfffffe000a84b8a8:  11 09 3f d7   blraa	x8, x17
+0xfffffe000a84b8ac:  a0 05 00 34   cbz	w0, loc_fffffe000a84b960 ; ⤵ 0xb4
+0xfffffe000a84b8b0:  f7 03 00 aa   mov	x23, x0
+0xfffffe000a84b8b4:  88 79 fe d0   adrp	x8, 0xfffffe000777d000
+0xfffffe000a84b8b8:  08 a9 11 91   add	x8, x8, #0x46a ; "writeStream"
+0xfffffe000a84b8bc:  89 79 fe d0   adrp	x9, 0xfffffe000777d000
+0xfffffe000a84b8c0:  29 21 04 91   add	x9, x9, #0x108 ; "AppleUVDMUserClient"
+0xfffffe000a84b8c4:  e9 23 00 a9   stp	x9, x8, [sp]
+0xfffffe000a84b8c8:  80 79 fe d0   adrp	x0, 0xfffffe000777d000
+0xfffffe000a84b8cc:  00 a4 10 91   add	x0, x0, #0x429 ; "%s::%s - Failed\n"
+0xfffffe000a84b8d0:  1a 9a 9f 97   bl	_IOLog
+0xfffffe000a84b8d4:  f3 03 17 aa   mov	x19, x23
+0xfffffe000a84b8d8:  7a 00 00 14   b	loc_fffffe000a84bac0 ; ⤵ 0x1e8
+0xfffffe000a84b8dc:  ; loc_fffffe000a84b8dc
+0xfffffe000a84b8dc:  73 42 00 11   add	w19, w19, #0x10
+0xfffffe000a84b8e0:  80 79 fe d0   adrp	x0, 0xfffffe000777d000
+0xfffffe000a84b8e4:  00 10 0f 91   add	x0, x0, #0x3c4 ; "%s::%s - Not open\n"
+0xfffffe000a84b8e8:  ; loc_fffffe000a84b8e8
+0xfffffe000a84b8e8:  88 79 fe d0   adrp	x8, 0xfffffe000777d000
+0xfffffe000a84b8ec:  08 a9 11 91   add	x8, x8, #0x46a ; "writeStream"
+0xfffffe000a84b8f0:  89 79 fe d0   adrp	x9, 0xfffffe000777d000
+0xfffffe000a84b8f4:  29 21 04 91   add	x9, x9, #0x108 ; "AppleUVDMUserClient"
+0xfffffe000a84b8f8:  e9 23 00 a9   stp	x9, x8, [sp]
+0xfffffe000a84b8fc:  ; loc_fffffe000a84b8fc
+0xfffffe000a84b8fc:  0f 9a 9f 97   bl	_IOLog
+0xfffffe000a84b900:  88 79 fe d0   adrp	x8, 0xfffffe000777d000
+0xfffffe000a84b904:  08 a9 11 91   add	x8, x8, #0x46a ; "writeStream"
+0xfffffe000a84b908:  89 79 fe d0   adrp	x9, 0xfffffe000777d000
+0xfffffe000a84b90c:  29 21 04 91   add	x9, x9, #0x108 ; "AppleUVDMUserClient"
+0xfffffe000a84b910:  e9 23 00 a9   stp	x9, x8, [sp]
+0xfffffe000a84b914:  80 79 fe d0   adrp	x0, 0xfffffe000777d000
+0xfffffe000a84b918:  00 a4 10 91   add	x0, x0, #0x429 ; "%s::%s - Failed\n"
+0xfffffe000a84b91c:  07 9a 9f 97   bl	_IOLog
+0xfffffe000a84b920:  ; loc_fffffe000a84b920
+0xfffffe000a84b920:  e0 03 13 aa   mov	x0, x19
+0xfffffe000a84b924:  fd 7b 47 a9   ldp	fp, lr, [sp, #0x70]
+0xfffffe000a84b928:  f4 4f 46 a9   ldp	x20, x19, [sp, #0x60]
+0xfffffe000a84b92c:  f6 57 45 a9   ldp	x22, x21, [sp, #0x50]
+0xfffffe000a84b930:  f8 5f 44 a9   ldp	x24, x23, [sp, #0x40]
+0xfffffe000a84b934:  fa 67 43 a9   ldp	x26, x25, [sp, #0x30]
+0xfffffe000a84b938:  ff 03 02 91   add	sp, sp, #0x80
+0xfffffe000a84b93c:  ff 0f 5f d6   retab
+0xfffffe000a84b940:  ; loc_fffffe000a84b940
+0xfffffe000a84b940:  88 79 fe d0   adrp	x8, 0xfffffe000777d000
+0xfffffe000a84b944:  08 a9 11 91   add	x8, x8, #0x46a ; "writeStream"
+0xfffffe000a84b948:  89 79 fe d0   adrp	x9, 0xfffffe000777d000
+0xfffffe000a84b94c:  29 21 04 91   add	x9, x9, #0x108 ; "AppleUVDMUserClient"
+0xfffffe000a84b950:  e9 23 00 a9   stp	x9, x8, [sp]
+0xfffffe000a84b954:  80 79 fe d0   adrp	x0, 0xfffffe000777d000
+0xfffffe000a84b958:  00 bc 0f 91   add	x0, x0, #0x3ef ; "%s::%s - Can't create descriptor\n"
+0xfffffe000a84b95c:  e8 ff ff 17   b	loc_fffffe000a84b8fc ; ⤴ -0x60
+0xfffffe000a84b960:  ; loc_fffffe000a84b960
+0xfffffe000a84b960:  00 1f 40 92   and	x0, x24, #0xff
+0xfffffe000a84b964:  88 98 9f 97   bl	_IOMallocData
+0xfffffe000a84b968:  80 06 00 b4   cbz	x0, loc_fffffe000a84ba38 ; ⤵ 0xd0
+0xfffffe000a84b96c:  f7 03 00 aa   mov	x23, x0
+0xfffffe000a84b970:  90 02 40 f9   ldr	x16, [x20]
+0xfffffe000a84b974:  f1 03 14 aa   mov	x17, x20
+0xfffffe000a84b978:  31 b4 f9 f2   movk	x17, #0xcda1, lsl #0x30
+0xfffffe000a84b97c:  30 1a c1 da   autda	x16, x17
+0xfffffe000a84b980:  11 41 80 d2   mov	x17, #0x208
+0xfffffe000a84b984:  10 02 11 8b   add	x16, x16, x17
+0xfffffe000a84b988:  08 02 40 f9   ldr	x8, [x16]
+0xfffffe000a84b98c:  e9 03 10 aa   mov	x9, x16
+0xfffffe000a84b990:  03 1f 40 92   and	x3, x24, #0xff
+0xfffffe000a84b994:  e0 03 14 aa   mov	x0, x20
+0xfffffe000a84b998:  01 00 80 d2   mov	x1, #0
+0xfffffe000a84b99c:  e2 03 17 aa   mov	x2, x23
+0xfffffe000a84b9a0:  f1 03 09 aa   mov	x17, x9
+0xfffffe000a84b9a4:  11 80 ff f2   movk	x17, #0xfc00, lsl #0x30
+0xfffffe000a84b9a8:  11 09 3f d7   blraa	x8, x17
+0xfffffe000a84b9ac:  c0 6e 40 f9   ldr	x0, [x22, #0xd8]
+0xfffffe000a84b9b0:  f1 03 00 aa   mov	x17, x0
+0xfffffe000a84b9b4:  10 00 40 f9   ldr	x16, [x0]
+0xfffffe000a84b9b8:  31 b4 f9 f2   movk	x17, #0xcda1, lsl #0x30
+0xfffffe000a84b9bc:  30 1a c1 da   autda	x16, x17
+0xfffffe000a84b9c0:  f1 03 10 aa   mov	x17, x16
+0xfffffe000a84b9c4:  f1 47 c1 da   xpacd	x17
+0xfffffe000a84b9c8:  1f 02 11 eb   cmp	x16, x17
+0xfffffe000a84b9cc:  40 00 00 54   b.eq	loc_fffffe000a84b9d4 ; ⤵ 0x8
+0xfffffe000a84b9d0:  40 8e 38 d4   brk	#0xc472
+0xfffffe000a84b9d4:  ; loc_fffffe000a84b9d4
+0xfffffe000a84b9d4:  08 62 22 91   add	x8, x16, #0x898
+0xfffffe000a84b9d8:  09 4e 44 f9   ldr	x9, [x16, #0x898]
+0xfffffe000a84b9dc:  02 1f 00 12   and	w2, w24, #0xff
+0xfffffe000a84b9e0:  23 1f 00 12   and	w3, w25, #0xff
+0xfffffe000a84b9e4:  e4 bf 00 91   add	x4, sp, #0x2f
+0xfffffe000a84b9e8:  e1 03 17 aa   mov	x1, x23
+0xfffffe000a84b9ec:  f1 03 08 aa   mov	x17, x8
+0xfffffe000a84b9f0:  b1 6c e4 f2   movk	x17, #0x2365, lsl #0x30
+0xfffffe000a84b9f4:  31 09 3f d7   blraa	x9, x17
+0xfffffe000a84b9f8:  f3 03 00 aa   mov	x19, x0
+0xfffffe000a84b9fc:  c0 03 00 34   cbz	w0, loc_fffffe000a84ba74 ; ⤵ 0x78
+0xfffffe000a84ba00:  40 01 80 52   mov	w0, #0xa
+0xfffffe000a84ba04:  bf 99 9f 97   bl	_IOSleep
+0xfffffe000a84ba08:  e8 bf 40 39   ldrb	w8, [sp, #0x2f]
+0xfffffe000a84ba0c:  a9 26 40 f9   ldr	x9, [x21, #0x48]
+0xfffffe000a84ba10:  28 01 00 f9   str	x8, [x9]
+0xfffffe000a84ba14:  01 1f 40 92   and	x1, x24, #0xff
+0xfffffe000a84ba18:  e0 03 17 aa   mov	x0, x23
+0xfffffe000a84ba1c:  f2 98 9f 97   bl	_IOFreeData
+0xfffffe000a84ba20:  88 79 fe d0   adrp	x8, 0xfffffe000777d000
+0xfffffe000a84ba24:  08 a9 11 91   add	x8, x8, #0x46a ; "writeStream"
+0xfffffe000a84ba28:  89 79 fe d0   adrp	x9, 0xfffffe000777d000
+0xfffffe000a84ba2c:  29 21 04 91   add	x9, x9, #0x108 ; "AppleUVDMUserClient"
+0xfffffe000a84ba30:  e9 23 00 a9   stp	x9, x8, [sp]
+0xfffffe000a84ba34:  0c 00 00 14   b	loc_fffffe000a84ba64 ; ⤵ 0x30
+0xfffffe000a84ba38:  ; loc_fffffe000a84ba38
+0xfffffe000a84ba38:  96 79 fe d0   adrp	x22, 0xfffffe000777d000
+0xfffffe000a84ba3c:  d6 aa 11 91   add	x22, x22, #0x46a ; "writeStream"
+0xfffffe000a84ba40:  97 79 fe d0   adrp	x23, 0xfffffe000777d000
+0xfffffe000a84ba44:  f7 22 04 91   add	x23, x23, #0x108 ; "AppleUVDMUserClient"
+0xfffffe000a84ba48:  f7 5b 00 a9   stp	x23, x22, [sp]
+0xfffffe000a84ba4c:  80 79 fe d0   adrp	x0, 0xfffffe000777d000
+0xfffffe000a84ba50:  00 bc 0f 91   add	x0, x0, #0x3ef ; "%s::%s - Can't create descriptor\n"
+0xfffffe000a84ba54:  b9 99 9f 97   bl	_IOLog
+0xfffffe000a84ba58:  a8 26 40 f9   ldr	x8, [x21, #0x48]
+0xfffffe000a84ba5c:  1f 01 00 f9   str	xzr, [x8]
+0xfffffe000a84ba60:  f7 5b 00 a9   stp	x23, x22, [sp]
+0xfffffe000a84ba64:  ; loc_fffffe000a84ba64
+0xfffffe000a84ba64:  80 79 fe d0   adrp	x0, 0xfffffe000777d000
+0xfffffe000a84ba68:  00 a4 10 91   add	x0, x0, #0x429 ; "%s::%s - Failed\n"
+0xfffffe000a84ba6c:  b3 99 9f 97   bl	_IOLog
+0xfffffe000a84ba70:  07 00 00 14   b	loc_fffffe000a84ba8c ; ⤵ 0x1c
+0xfffffe000a84ba74:  ; loc_fffffe000a84ba74
+0xfffffe000a84ba74:  e8 bf 40 39   ldrb	w8, [sp, #0x2f]
+0xfffffe000a84ba78:  a9 26 40 f9   ldr	x9, [x21, #0x48]
+0xfffffe000a84ba7c:  28 01 00 f9   str	x8, [x9]
+0xfffffe000a84ba80:  01 1f 40 92   and	x1, x24, #0xff
+0xfffffe000a84ba84:  e0 03 17 aa   mov	x0, x23
+0xfffffe000a84ba88:  d7 98 9f 97   bl	_IOFreeData
+0xfffffe000a84ba8c:  ; loc_fffffe000a84ba8c
+0xfffffe000a84ba8c:  90 02 40 f9   ldr	x16, [x20]
+0xfffffe000a84ba90:  f1 03 14 aa   mov	x17, x20
+0xfffffe000a84ba94:  31 b4 f9 f2   movk	x17, #0xcda1, lsl #0x30
+0xfffffe000a84ba98:  30 1a c1 da   autda	x16, x17
+0xfffffe000a84ba9c:  11 44 80 d2   mov	x17, #0x220
+0xfffffe000a84baa0:  10 02 11 8b   add	x16, x16, x17
+0xfffffe000a84baa4:  08 02 40 f9   ldr	x8, [x16]
+0xfffffe000a84baa8:  e9 03 10 aa   mov	x9, x16
+0xfffffe000a84baac:  e0 03 14 aa   mov	x0, x20
+0xfffffe000a84bab0:  01 00 80 52   mov	w1, #0
+0xfffffe000a84bab4:  f1 03 09 aa   mov	x17, x9
+0xfffffe000a84bab8:  b1 50 f2 f2   movk	x17, #0x9285, lsl #0x30
+0xfffffe000a84babc:  11 09 3f d7   blraa	x8, x17
+0xfffffe000a84bac0:  ; loc_fffffe000a84bac0
+0xfffffe000a84bac0:  90 02 40 f9   ldr	x16, [x20]
+0xfffffe000a84bac4:  f1 03 14 aa   mov	x17, x20
+0xfffffe000a84bac8:  31 b4 f9 f2   movk	x17, #0xcda1, lsl #0x30
+0xfffffe000a84bacc:  30 1a c1 da   autda	x16, x17
+0xfffffe000a84bad0:  08 8e 42 f8   ldr	x8, [x16, #0x28]!
+0xfffffe000a84bad4:  e9 03 10 aa   mov	x9, x16
+0xfffffe000a84bad8:  e0 03 14 aa   mov	x0, x20
+0xfffffe000a84badc:  f1 03 09 aa   mov	x17, x9
+0xfffffe000a84bae0:  f1 50 e7 f2   movk	x17, #0x3a87, lsl #0x30
+0xfffffe000a84bae4:  11 09 3f d7   blraa	x8, x17
+0xfffffe000a84bae8:  e8 bf 40 39   ldrb	w8, [sp, #0x2f]
+0xfffffe000a84baec:  1f 01 00 71   cmp	w8, #0
+0xfffffe000a84baf0:  73 02 9f 1a   csel	w19, w19, wzr, eq
+0xfffffe000a84baf4:  8b ff ff 17   b	loc_fffffe000a84b920 ; ⤴ -0x1d4
+

@@ -1,0 +1,55 @@
+   • Loading symbol cache file...
+0x1aa419100:  a0 86 19 95   bl	_CFStringCreateWithCString_stub
+0x1aa419104:  fb 03 00 aa   mov	x27, x0
+0x1aa419108:  d2 81 19 95   bl	_APSIsDirectLinkInterface_stub
+0x1aa41910c:  a0 07 00 34   cbz	w0, loc_1aa419200 ; ⤵ 0xf4
+0x1aa419110:  68 45 23 d0   adrp	x8, 0x1f0cc7000
+0x1aa419114:  08 01 46 b9   ldr	w8, [x8, #0x600] ; _gLogCategory_APReceiverRequestProcessorAirPlay
+0x1aa419118:  1f c9 00 71   cmp	w8, #0x32
+0x1aa41911c:  cc 03 00 54   b.gt	loc_1aa419194 ; ⤵ 0x78
+0x1aa419120:  1f 05 00 31   cmn	w8, #0x1
+0x1aa419124:  c0 02 00 54   b.eq	loc_1aa41917c ; ⤵ 0x58
+0x1aa419128:  ; loc_1aa419128
+0x1aa419128:  e8 33 41 f9   ldr	x8, [sp, #0x260]
+0x1aa41912c:  e8 6f 00 a9   stp	x8, x27, [sp]
+0x1aa419130:  60 45 23 d0   adrp	x0, 0x1f0cc7000
+0x1aa419134:  00 00 18 91   add	x0, x0, #0x600 ; _gLogCategory_APReceiverRequestProcessorAirPlay
+0x1aa419138:  01 0e 00 b0   adrp	x1, 0x1aa5da000
+0x1aa41913c:  21 78 23 91   add	x1, x1, #0x8de ; "OSStatus APReceiverRequestProcessorAirPlayCreate(CFAllocatorRef, HTTPConnectionRef, AirPlayReceiverServerRef, APReceiverUIControllerRef, dispatch_queue_t, NetTransportType, uint64_t, sockaddr_ip, APRe"...
+0x1aa419140:  03 0e 00 b0   adrp	x3, 0x1aa5da000
+0x1aa419144:  63 80 27 91   add	x3, x3, #0x9e0 ; "%{ptr}: direct wired link on %@\n"
+0x1aa419148:  42 06 80 52   mov	w2, #0x32
+0x1aa41914c:  02 40 a0 72   movk	w2, #0x200, lsl #0x10
+0x1aa419150:  04 8a 19 95   bl	_LogPrintF_stub
+0x1aa419154:  10 00 00 14   b	loc_1aa419194 ; ⤵ 0x40
+0x1aa419158:  a8 df 1e 90   adrp	x8, 0x1e800d000
+0x1aa41915c:  08 5d 46 f9   ldr	x8, [x8, #0xcb8] ; _ptr._kCFAllocatorDefault
+0x1aa419160:  00 01 40 f9   ldr	x0, [x8]
+0x1aa419164:  c1 32 02 91   add	x1, x22, #0x8c
+0x1aa419168:  02 20 80 52   mov	w2, #0x100
+0x1aa41916c:  02 00 a1 72   movk	w2, #0x800, lsl #0x10
+0x1aa419170:  84 86 19 95   bl	_CFStringCreateWithCString_stub
+0x1aa419174:  fb 03 00 aa   mov	x27, x0
+0x1aa419178:  60 00 00 14   b	loc_1aa4192f8 ; ⤵ 0x180
+0x1aa41917c:  ; loc_1aa41917c
+0x1aa41917c:  60 45 23 d0   adrp	x0, 0x1f0cc7000
+0x1aa419180:  00 00 18 91   add	x0, x0, #0x600 ; _gLogCategory_APReceiverRequestProcessorAirPlay
+0x1aa419184:  41 06 80 52   mov	w1, #0x32
+0x1aa419188:  01 40 a0 72   movk	w1, #0x200, lsl #0x10
+0x1aa41918c:  89 8b 19 95   bl	__LogCategory_Initialize_stub
+0x1aa419190:  c0 fc ff 35   cbnz	w0, loc_1aa419128 ; ⤴ -0x68
+0x1aa419194:  ; loc_1aa419194
+0x1aa419194:  e0 03 1a aa   mov	x0, x26
+0x1aa419198:  0a 87 19 95   bl	_CMBaseObjectGetVTable_stub
+0x1aa41919c:  10 8c 40 f8   ldr	x16, [x0, #0x8]!
+0x1aa4191a0:  f1 03 00 aa   mov	x17, x0
+0x1aa4191a4:  31 22 f7 f2   movk	x17, #0xb911, lsl #0x30
+0x1aa4191a8:  30 1a c1 da   autda	x16, x17
+0x1aa4191ac:  09 8e 43 f8   ldr	x9, [x16, #0x38]!
+0x1aa4191b0:  89 02 00 b4   cbz	x9, loc_1aa419200 ; ⤵ 0x50
+0x1aa4191b4:  e8 03 10 aa   mov	x8, x16
+0x1aa4191b8:  88 e4 e4 f2   movk	x8, #0x2724, lsl #0x30
+0x1aa4191bc:  f0 03 09 aa   mov	x16, x9
+0x1aa4191c0:  f1 03 08 aa   mov	x17, x8
+0x1aa4191c4:  30 12 c1 da   autia	x16, x17
+

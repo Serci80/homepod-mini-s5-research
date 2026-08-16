@@ -1,0 +1,60 @@
+10956:m_pullup
+113474:soft-disconnect-interval
+16141:%s: m_pullup failed hlen %d
+16144:%s: m_pullup failed hlen %d
+16148:%s: m_pullup failed hlen %d
+16159:%s: ARP %s size %lu mbuf_pullup fail
+16167:%s: IP %s size %lu mbuf_pullup fail
+16182:%s: IP %s size %lu mbuf_pullup fail
+16184:%s: failed to pullup icmp6 header
+16185:%s: failed to pullup icmp6 + payload
+16214:%s: m_pullup %d failed
+16239:%s: mbuf_pullup(%lu) failed %d
+16288:%s: m_pullup failed
+16297:%s: %s.%dbrhf_arp_pullup_failed
+16381:%s: %s: m_pullup VLAN header failed
+16382:%s: %s: needed to m_pullup VLAN header
+176635:<key>AppleS5L8960XUSBPhy</key>
+176640:<string>AppleS5L8960XUSBPhy</string>
+181119:<key>AppleT8006USBPhy</key>
+181124:<string>AppleT8006USBPhy</string>
+181359:<key>AppleT8011USBPhy</key>
+181364:<string>AppleT8011USBPhy</string>
+18394:IPv4 AH input: can't pullup;dropping the packet for simplicity
+18400:IPv4 AH input: can't pullup
+18472:IPv4 ESP input: can't pullup in esp4_input
+18485:IPv4 ESP input: can't pullup in esp4_input
+18492:IPv4 ESP input: can't pullup UDP header in esp4_input
+18615:IPv4 output: can't pullup UDP header
+30286:usbphyclk
+30287:usbphy-frequency
+44221:AppleUSBPhy
+44222:site.AppleUSBPhy
+44224:AppleUSBPhy-debug
+44241:AppleUSBPhyServiceClient
+44242:site.AppleUSBPhyServiceClient
+44244:"Unable to initialize AppleUSBPhyServiceNotifier members" @%s:%d
+44245:AppleUSBPhy.cpp
+44247:kAppleUSBPhyServiceEnabledAndClocked
+44248:kAppleUSBPhyServiceEnabledAndNotClocked
+44249:kAppleUSBPhyServiceDisabledAndClocked
+44250:kAppleUSBPhyServiceDisabledAndNotClocked
+44251:kAppleUSBPhyServiceSuspended
+44252:AppleUSBPhyServiceClient[%p]::%s: 
+44254:AppleUSBPhyServiceClient[%p]::%s: initialized AppleUSBPhyServiceClient %p for phy %p
+44256:AppleUSBPhyServiceClient[%p]::%s: port %d of phy %p requesting a service level of %s
+44258:AppleUSBPhyServiceClient[%p]::%s: enable: calling enableDeviceClock(%p, 0x%08x)
+44259:AppleUSBPhyServiceClient[%p]::%s: enable: calling enablyPhyPower(%p, 0x%08x)
+44260:AppleUSBPhyServiceClient[%p]::%s: calling clearPortReset(%p, %d)
+44261:AppleUSBPhyServiceClient[%p]::%s: calling assertPortReset(%p, %d)
+44262:AppleUSBPhyServiceClient[%p]::%s: disable: calling enablePhyPower(%p, 0)
+44263:AppleUSBPhyServiceClient[%p]::%s: disable: calling enableDeviceClock(%p, 0)
+44264:AppleUSBPhyServiceClient[%p]::%s: port %d of phy %p is now %s
+44265:AppleUSBPhyServiceClient[%p]::%s: calling setOTGConnectionSpeed(%p, %d)
+63893:AppleS5L8960XUSBPhy
+63894:site.AppleS5L8960XUSBPhy
+63896:AppleS5L8960XUSBPhy-debug
+74139:AppleT8006USBPhy
+74140:site.AppleT8006USBPhy
+74142:AppleT8006USBPhy-debug
+74267:AppleT8011USBPhy

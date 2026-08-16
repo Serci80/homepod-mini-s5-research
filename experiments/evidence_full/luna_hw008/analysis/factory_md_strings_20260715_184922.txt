@@ -1,0 +1,40 @@
+%d MB for APFS padding + %d MB for Restore Log + %d MB for Baseband FW + %d MB for Calibration Data + %d MB for SEP FW + 5 MB of wiggle room.
+Ap,DisplayVendorCalibration
+Ap,FactoryPrereleaseGlobalTrust
+BasebandCalibrationKeyID
+BasebandEnableCalibration
+BasebandEnableFactoryDebug
+BasebandFactoryActivationKeyID
+BbCalibrationEnable
+BbCalibrationManifestKeyHash
+BbFactoryActivationManifestKeyHash
+BbFactoryDebugEnable
+Calibration Key Hash found, setting to %@
+Checking for uncollected factory logs on device....
+Creating factory restore marker
+DATA[ *kitchenmountedactual dialectmainly _blank'installexpertsif(typeIt also&copy; ">Termsborn inOptionseasterntalkingconcerngained ongoingjustifycriticsfactoryits ownassaultinvitedlastinghis ownhref="/" rel="developconcertdiagramdollarsclusterphp?id=alcohol);})();using a><span>vesselsrevivalAddressamateurandroidallegedillnesswalkingcentersqualifymatchesunifiedextinctDefensedied in
+Device has uncollected factory logs, aborting restore...
+Factory
+Factory - FA
+Factory - SA
+Factory - Software Download
+FactoryDiskImage
+FactoryPostflight revision: 
+RequestFactoryPrereleaseGlobalTrust
+SE,FactoryMode
+SkipFactoryPreflightPersonalization
+The device has uncollected factory logs
+UseFactoryService
+_AMAuthInstallBundleSetBasebandFactoryDebugEnable
+baseband fusing is being attempted but the Factory Debug entitlement was not requested. Please enable Factory Debug to fuse.
+bb.monet.ticket.calibration
+bb.monet.ticket.calibration.public
+bootability bundle and dmg are missing, skipping for factory variant
+calibration key hash not found
+calibration key status not found
+calibration key status=%d
+com.apple.streaming_zip_conduit_factory
+factory_postflight
+factoryfa
+factorysa
+failed to add calibration enable to DER file

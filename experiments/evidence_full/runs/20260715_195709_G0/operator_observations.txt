@@ -1,0 +1,5 @@
+LED_before=weiß
+airplay_sichtbar=j
+normal_reaktion=j
+extra=nein
+LED_after=weiß

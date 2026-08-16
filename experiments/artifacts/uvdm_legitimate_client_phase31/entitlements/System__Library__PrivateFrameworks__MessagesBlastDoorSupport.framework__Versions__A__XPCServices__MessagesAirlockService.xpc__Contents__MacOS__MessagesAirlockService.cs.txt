@@ -1,0 +1,21 @@
+Executable=/System/Library/PrivateFrameworks/MessagesBlastDoorSupport.framework/Versions/A/XPCServices/MessagesAirlockService.xpc/Contents/MacOS/MessagesAirlockService
+Identifier=com.apple.MessagesAirlockService
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=2969 flags=0x0(none) hashes=82+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=3e33078d1257e9f49dfd2aeeecd99cf98b46a54f
+CandidateCDHashFull sha256=3e33078d1257e9f49dfd2aeeecd99cf98b46a54f841db1c339ec47cbd4168b53
+Hash choices=sha256
+CMSDigest=3e33078d1257e9f49dfd2aeeecd99cf98b46a54f841db1c339ec47cbd4168b53
+CMSDigestType=2
+CDHash=3e33078d1257e9f49dfd2aeeecd99cf98b46a54f
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=11 Nov 2025 at 9:05:40 AM
+Info.plist entries=22
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=80

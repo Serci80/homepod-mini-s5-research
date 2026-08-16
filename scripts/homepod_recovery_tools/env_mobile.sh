@@ -28,7 +28,7 @@ fi
 
 if [ ! -f "$VENV/bin/activate" ]; then
   echo "error: venv not found at $VENV" >&2
-  echo "expected: /Users/<USER>/Desktop/HomePod_Recovery_Research/.venv_mobile" >&2
+  echo "expected: "/Users/<USER>/Desktop/HomePod_Recovery_Research/.venv_mobile"" >&2
   unset _ENV_MOBILE_SRC _ENV_MOBILE_DIR
   return 1 2>/dev/null || exit 1
 fi

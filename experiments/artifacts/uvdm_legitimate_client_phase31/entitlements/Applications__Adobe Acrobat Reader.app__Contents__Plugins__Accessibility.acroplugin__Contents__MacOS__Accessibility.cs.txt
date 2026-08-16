@@ -1,0 +1,21 @@
+Executable=/Applications/Adobe Acrobat Reader.app/Contents/Plugins/Accessibility.acroplugin/Contents/MacOS/Accessibility
+Identifier=com.adobe.AcrobatPlugin.Accessibility
+Format=bundle with Mach-O universal (x86_64 arm64)
+CodeDirectory v=20500 size=4433 flags=0x10000(runtime) hashes=131+3 location=embedded
+Hash type=sha256 size=32
+CandidateCDHash sha256=6727bb8d3caec94751c6485c20a69eab8d92c724
+CandidateCDHashFull sha256=6727bb8d3caec94751c6485c20a69eab8d92c7246f585f4c03f39a859869ac1c
+Hash choices=sha256
+CMSDigest=6727bb8d3caec94751c6485c20a69eab8d92c7246f585f4c03f39a859869ac1c
+CMSDigestType=2
+CDHash=6727bb8d3caec94751c6485c20a69eab8d92c724
+Signature size=8991
+Authority=Developer ID Application: Adobe Inc. (JQ525L2MZD)
+Authority=Developer ID Certification Authority
+Authority=Apple Root CA
+Timestamp=22 Jul 2026 at 1:24:08 AM
+Info.plist entries=25
+TeamIdentifier=JQ525L2MZD
+Runtime Version=26.0.0
+Sealed Resources version=2 rules=13 files=34
+Internal requirements count=1 size=180

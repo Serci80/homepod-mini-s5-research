@@ -1,0 +1,129 @@
+   • Loaded 2747 symbols from cache file: /Users/<USER>/Desktop/HomePod_Recovery_Research/artifacts/kernel_extract/com.apple.driver.AppleHPM.a2s
+0xfffffe0009e1c350:  e8 00 28 37   tbnz	w8, #0x5, loc_fffffe0009e1c36c ; ⤵ 0x1c
+0xfffffe0009e1c354:  48 02 40 37   tbnz	w8, #0x8, loc_fffffe0009e1c39c ; ⤵ 0x48
+0xfffffe0009e1c358:  ; loc_fffffe0009e1c358
+0xfffffe0009e1c358:  68 07 80 36   tbz	w8, #0x10, loc_fffffe0009e1c444 ; ⤵ 0xec
+0xfffffe0009e1c35c:  08 03 08 37   tbnz	w8, #0x1, loc_fffffe0009e1c3bc ; ⤵ 0x60
+0xfffffe0009e1c360:  68 b5 fe f0   adrp	x8, 0xfffffe00074cb000
+0xfffffe0009e1c364:  00 3d 42 fd   ldr	d0, [x8, #0x478] ; "\t\n\v\f"
+0xfffffe0009e1c368:  17 00 00 14   b	loc_fffffe0009e1c3c4 ; ⤵ 0x5c
+0xfffffe0009e1c36c:  ; loc_fffffe0009e1c36c
+0xfffffe0009e1c36c:  09 01 1f 72   ands	w9, w8, #0x2
+0xfffffe0009e1c370:  ea 17 9f 1a   cset	w10, eq
+0xfffffe0009e1c374:  ca e2 08 39   strb	w10, [x22, #0x238]
+0xfffffe0009e1c378:  0a 05 01 13   sbfx	w10, w8, #0x1, #0x1
+0xfffffe0009e1c37c:  2b 01 1f 52   eor	w11, w9, #0x2
+0xfffffe0009e1c380:  4a 05 00 12   and	w10, w10, #0x3
+0xfffffe0009e1c384:  cb e6 08 39   strb	w11, [x22, #0x239]
+0xfffffe0009e1c388:  ca ea 08 39   strb	w10, [x22, #0x23a]
+0xfffffe0009e1c38c:  29 79 1f 53   lsl	w9, w9, #0x1
+0xfffffe0009e1c390:  c9 ee 08 39   strb	w9, [x22, #0x23b]
+0xfffffe0009e1c394:  df 7a 04 79   strh	wzr, [x22, #0x23c]
+0xfffffe0009e1c398:  08 fe 47 36   tbz	w8, #0x8, loc_fffffe0009e1c358 ; ⤴ -0x40
+0xfffffe0009e1c39c:  ; loc_fffffe0009e1c39c
+0xfffffe0009e1c39c:  c8 01 58 37   tbnz	w8, #0xb, loc_fffffe0009e1c3d4 ; ⤵ 0x38
+0xfffffe0009e1c3a0:  08 2c 08 37   tbnz	w8, #0x1, loc_fffffe0009e1c920 ; ⤵ 0x580
+0xfffffe0009e1c3a4:  68 2e 28 37   tbnz	w8, #0x5, loc_fffffe0009e1c970 ; ⤵ 0x5cc
+0xfffffe0009e1c3a8:  69 b5 fe f0   adrp	x9, 0xfffffe00074cb000
+0xfffffe0009e1c3ac:  20 2d 42 fd   ldr	d0, [x9, #0x458]
+0xfffffe0009e1c3b0:  60 3a 12 bd   str	s0, [x19, #0x1238]
+0xfffffe0009e1c3b4:  29 40 80 52   mov	w9, #0x201
+0xfffffe0009e1c3b8:  75 01 00 14   b	loc_fffffe0009e1c98c ; ⤵ 0x5d4
+0xfffffe0009e1c3bc:  ; loc_fffffe0009e1c3bc
+0xfffffe0009e1c3bc:  68 b5 fe f0   adrp	x8, 0xfffffe00074cb000
+0xfffffe0009e1c3c0:  00 39 42 fd   ldr	d0, [x8, #0x470] ; "\v\f\t\n"
+0xfffffe0009e1c3c4:  ; loc_fffffe0009e1c3c4
+0xfffffe0009e1c3c4:  60 3a 12 bd   str	s0, [x19, #0x1238]
+0xfffffe0009e1c3c8:  68 80 80 52   mov	w8, #0x403
+0xfffffe0009e1c3cc:  c8 7a 04 79   strh	w8, [x22, #0x23c]
+0xfffffe0009e1c3d0:  1d 00 00 14   b	loc_fffffe0009e1c444 ; ⤵ 0x74
+0xfffffe0009e1c3d4:  ; loc_fffffe0009e1c3d4
+0xfffffe0009e1c3d4:  20 4b 01 b0   adrp	x0, 0xfffffe000c781000
+0xfffffe0009e1c3d8:  00 e0 0c 91   add	x0, x0, #0x338 ; AppleHPMInterface::gMetaClass
+0xfffffe0009e1c3dc:  6c 60 c6 97   bl	OSMetaClass::getClassName() const
+0xfffffe0009e1c3e0:  f4 03 00 aa   mov	x20, x0
+0xfffffe0009e1c3e4:  60 42 48 f9   ldr	x0, [x19, #0x1080]
+0xfffffe0009e1c3e8:  a0 2a 00 b4   cbz	x0, loc_fffffe0009e1c93c ; ⤵ 0x554
+0xfffffe0009e1c3ec:  10 00 40 f9   ldr	x16, [x0]
+0xfffffe0009e1c3f0:  f1 03 00 aa   mov	x17, x0
+0xfffffe0009e1c3f4:  31 b4 f9 f2   movk	x17, #0xcda1, lsl #0x30
+0xfffffe0009e1c3f8:  30 1a c1 da   autda	x16, x17
+0xfffffe0009e1c3fc:  11 19 81 d2   mov	x17, #0x8c8
+0xfffffe0009e1c400:  10 02 11 8b   add	x16, x16, x17
+0xfffffe0009e1c404:  08 02 40 f9   ldr	x8, [x16]
+0xfffffe0009e1c408:  e9 03 10 aa   mov	x9, x16
+0xfffffe0009e1c40c:  f1 03 09 aa   mov	x17, x9
+0xfffffe0009e1c410:  91 bb ff f2   movk	x17, #0xfddc, lsl #0x30
+0xfffffe0009e1c414:  11 09 3f d7   blraa	x8, x17
+0xfffffe0009e1c418:  4a 01 00 14   b	loc_fffffe0009e1c940 ; ⤵ 0x528
+0xfffffe0009e1c41c:  e0 1f 80 52   mov	w0, #0xff
+0xfffffe0009e1c420:  c8 c2 45 39   ldrb	w8, [x22, #0x170]
+0xfffffe0009e1c424:  e8 a3 01 a9   stp	x8, x8, [sp, #0x18]
+0xfffffe0009e1c428:  e9 b4 fe f0   adrp	x9, 0xfffffe00074bb000
+0xfffffe0009e1c42c:  29 51 2b 91   add	x9, x9, #0xad4 ; "setPinConfiguration"
+0xfffffe0009e1c430:  e9 83 00 a9   stp	x9, x0, [sp, #0x8]
+0xfffffe0009e1c434:  f4 03 00 f9   str	x20, [sp]
+0xfffffe0009e1c438:  00 b5 fe d0   adrp	x0, 0xfffffe00074be000
+0xfffffe0009e1c43c:  00 90 37 91   add	x0, x0, #0xde4 ; "%s::%s(0x%x@0x%x): AppleHPMInterface::setPinConfiguration(@0x%x) - No pin config set, no data connection\n\n"
+0xfffffe0009e1c440:  3e 57 c8 97   bl	_IOLog
+0xfffffe0009e1c444:  ; loc_fffffe0009e1c444
+0xfffffe0009e1c444:  70 02 40 f9   ldr	x16, [x19]
+0xfffffe0009e1c448:  f1 03 13 aa   mov	x17, x19
+0xfffffe0009e1c44c:  31 b4 f9 f2   movk	x17, #0xcda1, lsl #0x30
+0xfffffe0009e1c450:  30 1a c1 da   autda	x16, x17
+0xfffffe0009e1c454:  11 61 80 d2   mov	x17, #0x308
+0xfffffe0009e1c458:  10 02 11 8b   add	x16, x16, x17
+0xfffffe0009e1c45c:  08 02 40 f9   ldr	x8, [x16]
+0xfffffe0009e1c460:  e9 03 10 aa   mov	x9, x16
+0xfffffe0009e1c464:  e1 b4 fe f0   adrp	x1, 0xfffffe00074bb000
+0xfffffe0009e1c468:  21 78 1e 91   add	x1, x1, #0x79e ; "Pin Configuration"
+0xfffffe0009e1c46c:  e0 03 13 aa   mov	x0, x19
+0xfffffe0009e1c470:  f1 03 09 aa   mov	x17, x9
+0xfffffe0009e1c474:  11 44 eb f2   movk	x17, #0x5a20, lsl #0x30
+0xfffffe0009e1c478:  11 09 3f d7   blraa	x8, x17
+0xfffffe0009e1c47c:  00 21 00 b4   cbz	x0, loc_fffffe0009e1c89c ; ⤵ 0x420
+0xfffffe0009e1c480:  f5 03 00 aa   mov	x21, x0
+0xfffffe0009e1c484:  01 00 80 52   mov	w1, #0
+0xfffffe0009e1c488:  6e 95 c6 97   bl	OSDictionary::withDictionary(OSDictionary const*, unsigned int)
+0xfffffe0009e1c48c:  f4 03 00 aa   mov	x20, x0
+0xfffffe0009e1c490:  b0 02 40 f9   ldr	x16, [x21]
+0xfffffe0009e1c494:  f1 03 15 aa   mov	x17, x21
+0xfffffe0009e1c498:  31 b4 f9 f2   movk	x17, #0xcda1, lsl #0x30
+0xfffffe0009e1c49c:  30 1a c1 da   autda	x16, x17
+0xfffffe0009e1c4a0:  08 8e 42 f8   ldr	x8, [x16, #0x28]!
+0xfffffe0009e1c4a4:  e9 03 10 aa   mov	x9, x16
+0xfffffe0009e1c4a8:  e0 03 15 aa   mov	x0, x21
+0xfffffe0009e1c4ac:  f1 03 09 aa   mov	x17, x9
+0xfffffe0009e1c4b0:  f1 50 e7 f2   movk	x17, #0x3a87, lsl #0x30
+0xfffffe0009e1c4b4:  11 09 3f d7   blraa	x8, x17
+0xfffffe0009e1c4b8:  34 1f 00 b4   cbz	x20, loc_fffffe0009e1c89c ; ⤵ 0x3e4
+0xfffffe0009e1c4bc:  c0 e2 48 39   ldrb	w0, [x22, #0x238]
+0xfffffe0009e1c4c0:  01 01 80 52   mov	w1, #0x8
+0xfffffe0009e1c4c4:  c4 53 c7 97   bl	OSNumber::withNumber(unsigned long long, unsigned int)
+0xfffffe0009e1c4c8:  00 04 00 b4   cbz	x0, loc_fffffe0009e1c548 ; ⤵ 0x80
+0xfffffe0009e1c4cc:  f5 03 00 aa   mov	x21, x0
+0xfffffe0009e1c4d0:  90 02 40 f9   ldr	x16, [x20]
+0xfffffe0009e1c4d4:  f1 03 14 aa   mov	x17, x20
+0xfffffe0009e1c4d8:  31 b4 f9 f2   movk	x17, #0xcda1, lsl #0x30
+0xfffffe0009e1c4dc:  30 1a c1 da   autda	x16, x17
+0xfffffe0009e1c4e0:  11 40 80 d2   mov	x17, #0x200
+0xfffffe0009e1c4e4:  10 02 11 8b   add	x16, x16, x17
+0xfffffe0009e1c4e8:  08 02 40 f9   ldr	x8, [x16]
+0xfffffe0009e1c4ec:  e9 03 10 aa   mov	x9, x16
+0xfffffe0009e1c4f0:  e1 b4 fe f0   adrp	x1, 0xfffffe00074bb000
+0xfffffe0009e1c4f4:  21 10 1e 91   add	x1, x1, #0x784 ; "tx1"
+0xfffffe0009e1c4f8:  e0 03 14 aa   mov	x0, x20
+0xfffffe0009e1c4fc:  e2 03 15 aa   mov	x2, x21
+0xfffffe0009e1c500:  f1 03 09 aa   mov	x17, x9
+0xfffffe0009e1c504:  71 64 f8 f2   movk	x17, #0xc323, lsl #0x30
+0xfffffe0009e1c508:  11 09 3f d7   blraa	x8, x17
+0xfffffe0009e1c50c:  f1 03 15 aa   mov	x17, x21
+0xfffffe0009e1c510:  b0 02 40 f9   ldr	x16, [x21]
+0xfffffe0009e1c514:  31 b4 f9 f2   movk	x17, #0xcda1, lsl #0x30
+0xfffffe0009e1c518:  30 1a c1 da   autda	x16, x17
+0xfffffe0009e1c51c:  f1 03 10 aa   mov	x17, x16
+0xfffffe0009e1c520:  f1 47 c1 da   xpacd	x17
+0xfffffe0009e1c524:  1f 02 11 eb   cmp	x16, x17
+0xfffffe0009e1c528:  40 00 00 54   b.eq	loc_fffffe0009e1c530 ; ⤵ 0x8
+0xfffffe0009e1c52c:  40 8e 38 d4   brk	#0xc472
+

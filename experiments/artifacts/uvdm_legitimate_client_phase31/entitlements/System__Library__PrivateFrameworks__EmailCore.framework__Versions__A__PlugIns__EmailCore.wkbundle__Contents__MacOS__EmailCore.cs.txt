@@ -1,0 +1,21 @@
+Executable=/System/Library/PrivateFrameworks/EmailCore.framework/Versions/A/PlugIns/EmailCore.wkbundle/Contents/MacOS/EmailCore
+Identifier=com.apple.EmailCore.webProcessBundle
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=637 flags=0x0(none) hashes=13+3 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=484da2af0cd3f6cb9fd64acb7b7fd3a74591e849
+CandidateCDHashFull sha256=484da2af0cd3f6cb9fd64acb7b7fd3a74591e849c4e51dc304bb7a2efb9d5239
+Hash choices=sha256
+CMSDigest=484da2af0cd3f6cb9fd64acb7b7fd3a74591e849c4e51dc304bb7a2efb9d5239
+CMSDigestType=2
+CDHash=484da2af0cd3f6cb9fd64acb7b7fd3a74591e849
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=20 Nov 2025 at 6:32:18 AM
+Info.plist entries=21
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=84

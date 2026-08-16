@@ -1,0 +1,40 @@
+431:0000000100001b78	add	x0, x0, #0xd5d ; literal pool for: "com.apple.remoted.service"
+812:000000010000216c	add	x0, x0, #0xdeb ; literal pool for: "com.apple.remoted.control"
+814:0000000100002174	bl	0x10004b948 ; symbol stub for: _xpc_connection_create_mach_service
+2596:0000000100003d4c	add	x0, x0, #0xf61 ; literal pool for: "com.apple.remoted.coredevice"
+2598:0000000100003d54	bl	0x10004b948 ; symbol stub for: _xpc_connection_create_mach_service
+2707:0000000100003f08	bl	0x10004b9f8 ; symbol stub for: _xpc_copy_entitlement_for_token
+11761:000000010000cc80	add	x0, x0, #0x503 ; literal pool for: "com.apple.remoted"
+11782:000000010000ccd4	add	x0, x0, #0xd5d ; literal pool for: "com.apple.remoted.service"
+11889:000000010000ce80	add	x0, x0, #0xd5d ; literal pool for: "com.apple.remoted.service"
+21922:0000000100016b44	add	x0, x0, #0x286 ; literal pool for: "com.apple.remoted.compute-platform"
+22480:00000001000173fc	add	x0, x0, #0x286 ; literal pool for: "com.apple.remoted.compute-platform"
+24714:00000001000196e4	add	x0, x0, #0x286 ; literal pool for: "com.apple.remoted.compute-platform"
+25803:000000010001a7e8	add	x0, x0, #0x286 ; literal pool for: "com.apple.remoted.compute-platform"
+25805:000000010001a7f0	bl	0x10004b948 ; symbol stub for: _xpc_connection_create_mach_service
+25900:000000010001a96c	bl	0x10004b9f8 ; symbol stub for: _xpc_copy_entitlement_for_token
+28182:000000010001cd14	add	x0, x0, #0x503 ; literal pool for: "com.apple.remoted"
+28186:000000010001cd24	add	x0, x0, #0x503 ; literal pool for: "com.apple.remoted"
+29114:000000010001dba4	add	x0, x0, #0x548 ; literal pool for: "com.apple.remoted.identity"
+37551:0000000100025f78	add	x20, x20, #0x75a ; literal pool for: "com.apple.remoted.watchdog"
+39154:0000000100027884	add	x0, x0, #0x807 ; literal pool for: "com.apple.remoted.timesync"
+39189:0000000100027910	add	x0, x0, #0x503 ; literal pool for: "com.apple.remoted"
+39193:0000000100027920	add	x0, x0, #0x503 ; literal pool for: "com.apple.remoted"
+39650:0000000100028044	add	x0, x0, #0x907 ; literal pool for: "com.apple.private.RemoteServiceDiscovery.device-admin"
+39652:000000010002804c	bl	0x10004b9f8 ; symbol stub for: _xpc_copy_entitlement_for_token
+39659:0000000100028068	bl	0x10004b9f8 ; symbol stub for: _xpc_copy_entitlement_for_token
+39682:00000001000280c4	bl	0x10004b9f8 ; symbol stub for: _xpc_copy_entitlement_for_token
+40076:00000001000286ec	bl	0x10004b9f8 ; symbol stub for: _xpc_copy_entitlement_for_token
+40088:000000010002871c	bl	0x10004b9f8 ; symbol stub for: _xpc_copy_entitlement_for_token
+40874:0000000100029364	add	x0, x0, #0x907 ; literal pool for: "com.apple.private.RemoteServiceDiscovery.device-admin"
+40876:000000010002936c	bl	0x10004b9f8 ; symbol stub for: _xpc_copy_entitlement_for_token
+41692:000000010002a02c	add	x0, x0, #0x503 ; literal pool for: "com.apple.remoted"
+41694:000000010002a034	bl	0x10004b948 ; symbol stub for: _xpc_connection_create_mach_service
+42358:000000010002aa94	add	x0, x0, #0x907 ; literal pool for: "com.apple.private.RemoteServiceDiscovery.device-admin"
+42360:000000010002aa9c	bl	0x10004b9f8 ; symbol stub for: _xpc_copy_entitlement_for_token
+42367:000000010002aab8	bl	0x10004b9f8 ; symbol stub for: _xpc_copy_entitlement_for_token
+42379:000000010002aae8	add	x1, x1, #0x99b ; literal pool for: "forbidden-remote-device-admin"
+43269:000000010002b8d0	add	x0, x0, #0x907 ; literal pool for: "com.apple.private.RemoteServiceDiscovery.device-admin"
+43271:000000010002b8d8	bl	0x10004b9f8 ; symbol stub for: _xpc_copy_entitlement_for_token
+43410:000000010002bb04	add	x0, x0, #0x907 ; literal pool for: "com.apple.private.RemoteServiceDiscovery.device-admin"
+43412:000000010002bb0c	bl	0x10004b9f8 ; symbol stub for: _xpc_copy_entitlement_for_token

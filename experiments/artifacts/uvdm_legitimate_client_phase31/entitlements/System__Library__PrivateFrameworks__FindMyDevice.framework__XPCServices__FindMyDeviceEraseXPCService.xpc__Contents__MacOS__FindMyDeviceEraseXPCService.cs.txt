@@ -1,0 +1,21 @@
+Executable=/System/Library/PrivateFrameworks/FindMyDevice.framework/XPCServices/FindMyDeviceEraseXPCService.xpc/Contents/MacOS/FindMyDeviceEraseXPCService
+Identifier=com.apple.icloud.FindMyDevice.FindMyDeviceEraseXPCService
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=1106 flags=0x0(none) hashes=23+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=0c22f5743fb62af025b5ebc80c35d0fc66fc3fce
+CandidateCDHashFull sha256=0c22f5743fb62af025b5ebc80c35d0fc66fc3fceec63648f0f917c280b1b417f
+Hash choices=sha256
+CMSDigest=0c22f5743fb62af025b5ebc80c35d0fc66fc3fceec63648f0f917c280b1b417f
+CMSDigestType=2
+CDHash=0c22f5743fb62af025b5ebc80c35d0fc66fc3fce
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 8:03:48 AM
+Info.plist entries=21
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=108

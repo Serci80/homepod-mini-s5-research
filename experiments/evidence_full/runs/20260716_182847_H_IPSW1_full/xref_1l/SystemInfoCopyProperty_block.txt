@@ -1,0 +1,170 @@
+   • Loading symbol cache file...
+
+___APReceiverSystemInfoCopyProperty_block_invoke
+0x1aa4221c8:  7f 23 03 d5   pacibsp
+0x1aa4221cc:  fa 67 bb a9   stp	x26, x25, [sp, #-0x50]!
+0x1aa4221d0:  f8 5f 01 a9   stp	x24, x23, [sp, #0x10]
+0x1aa4221d4:  f6 57 02 a9   stp	x22, x21, [sp, #0x20]
+0x1aa4221d8:  f4 4f 03 a9   stp	x20, x19, [sp, #0x30]
+0x1aa4221dc:  fd 7b 04 a9   stp	fp, lr, [sp, #0x40]
+0x1aa4221e0:  fd 03 01 91   add	fp, sp, #0x40
+0x1aa4221e4:  ff 83 10 d1   sub	sp, sp, #0x420
+0x1aa4221e8:  f3 03 00 aa   mov	x19, x0
+0x1aa4221ec:  48 e3 1e b0   adrp	x8, 0x1e808b000
+0x1aa4221f0:  08 e9 44 f9   ldr	x8, [x8, #0x9d0] ; _ptr.___stack_chk_guard
+0x1aa4221f4:  08 01 40 f9   ldr	x8, [x8]
+0x1aa4221f8:  a8 83 1b f8   stur	x8, [fp, #-0x48]
+0x1aa4221fc:  15 d8 43 a9   ldp	x21, x22, [x0, #0x38]
+0x1aa422200:  08 d0 42 a9   ldp	x8, x20, [x0, #0x28]
+0x1aa422204:  17 05 40 f9   ldr	x23, [x8, #0x8]
+0x1aa422208:  ff 13 00 b9   str	wzr, [sp, #0x10]
+0x1aa42220c:  38 45 23 b0   adrp	x24, 0x1f0cc7000
+0x1aa422210:  08 b3 44 b9   ldr	w8, [x24, #0x4b0] ; _gLogCategory_APReceiverSystemInfo
+0x1aa422214:  1f 79 00 71   cmp	w8, #0x1e
+0x1aa422218:  8c 02 00 54   b.gt	loc_1aa422268 ; ⤵ 0x50
+0x1aa42221c:  1f 05 00 31   cmn	w8, #0x1
+0x1aa422220:  80 01 00 54   b.eq	loc_1aa422250 ; ⤵ 0x30
+0x1aa422224:  ; loc_1aa422224
+0x1aa422224:  f4 57 00 a9   stp	x20, x21, [sp]
+0x1aa422228:  20 45 23 b0   adrp	x0, 0x1f0cc7000
+0x1aa42222c:  00 c0 12 91   add	x0, x0, #0x4b0 ; _gLogCategory_APReceiverSystemInfo
+0x1aa422230:  61 0d 00 90   adrp	x1, 0x1aa5ce000
+0x1aa422234:  21 dc 2b 91   add	x1, x1, #0xaf7 ; "OSStatus sysInfo_copyPropertyInternal(APReceiverSystemInfoRef, CFStringRef, CFTypeRef, CFAllocatorRef, void *)"
+0x1aa422238:  a3 0d 00 d0   adrp	x3, 0x1aa5d8000
+0x1aa42223c:  63 18 10 91   add	x3, x3, #0x406 ; "%{ptr} copy propertyKey: '%@'\n"
+0x1aa422240:  c2 03 80 52   mov	w2, #0x1e
+0x1aa422244:  02 40 a0 72   movk	w2, #0x200, lsl #0x10
+0x1aa422248:  c6 65 19 95   bl	_LogPrintF_stub
+0x1aa42224c:  07 00 00 14   b	loc_1aa422268 ; ⤵ 0x1c
+0x1aa422250:  ; loc_1aa422250
+0x1aa422250:  20 45 23 b0   adrp	x0, 0x1f0cc7000
+0x1aa422254:  00 c0 12 91   add	x0, x0, #0x4b0 ; _gLogCategory_APReceiverSystemInfo
+0x1aa422258:  c1 03 80 52   mov	w1, #0x1e
+0x1aa42225c:  01 40 a0 72   movk	w1, #0x200, lsl #0x10
+0x1aa422260:  54 67 19 95   bl	__LogCategory_Initialize_stub
+0x1aa422264:  00 fe ff 35   cbnz	w0, loc_1aa422224 ; ⤴ -0x40
+0x1aa422268:  ; loc_1aa422268
+0x1aa422268:  c1 25 25 d0   adrp	x1, 0x1f48dc000
+0x1aa42226c:  21 80 21 91   add	x1, x1, #0x860 ; _ptr.__NSCFConstantString
+0x1aa422270:  e0 03 15 aa   mov	x0, x21
+0x1aa422274:  47 61 19 95   bl	_CFEqual_stub
+0x1aa422278:  e0 00 00 34   cbz	w0, loc_1aa422294 ; ⤵ 0x1c
+0x1aa42227c:  f5 d4 9c 52   mov	w21, #0xe6a7
+0x1aa422280:  d5 ff bf 72   movk	w21, #0xfffe, lsl #0x10
+0x1aa422284:  88 82 40 f9   ldr	x8, [x20, #0x100]
+0x1aa422288:  68 02 00 b4   cbz	x8, loc_1aa4222d4 ; ⤵ 0x4c
+0x1aa42228c:  08 24 80 52   mov	w8, #0x120
+0x1aa422290:  14 00 00 14   b	loc_1aa4222e0 ; ⤵ 0x50
+0x1aa422294:  ; loc_1aa422294
+0x1aa422294:  c1 25 25 d0   adrp	x1, 0x1f48dc000
+0x1aa422298:  21 00 22 91   add	x1, x1, #0x880 ; _ptr.__NSCFConstantString
+0x1aa42229c:  e0 03 15 aa   mov	x0, x21
+0x1aa4222a0:  3c 61 19 95   bl	_CFEqual_stub
+0x1aa4222a4:  40 02 00 34   cbz	w0, loc_1aa4222ec ; ⤵ 0x48
+0x1aa4222a8:  80 4a 40 f9   ldr	x0, [x20, #0x90]
+0x1aa4222ac:  00 06 00 b5   cbnz	x0, loc_1aa42236c ; ⤵ 0xc0
+0x1aa4222b0:  61 0d 00 90   adrp	x1, 0x1aa5ce000
+0x1aa4222b4:  21 98 2d 91   add	x1, x1, #0xb66 ; "sysInfo_copyPropertyInternal"
+0x1aa4222b8:  22 8b 80 52   mov	w2, #0x459
+0x1aa4222bc:  03 00 80 52   mov	w3, #0
+0x1aa4222c0:  90 5d 19 95   bl	_APSLogErrorAt_stub
+0x1aa4222c4:  e8 d4 9c 52   mov	w8, #0xe6a7
+0x1aa4222c8:  c8 ff bf 72   movk	w8, #0xfffe, lsl #0x10
+0x1aa4222cc:  15 09 00 11   add	w21, w8, #0x2
+0x1aa4222d0:  2b 00 00 14   b	loc_1aa42237c ; ⤵ 0xac
+0x1aa4222d4:  ; loc_1aa4222d4
+0x1aa4222d4:  88 5a 40 f9   ldr	x8, [x20, #0xb0]
+0x1aa4222d8:  28 05 00 b4   cbz	x8, loc_1aa42237c ; ⤵ 0xa4
+0x1aa4222dc:  08 1a 80 52   mov	w8, #0xd0
+0x1aa4222e0:  ; loc_1aa4222e0
+0x1aa4222e0:  80 6a 68 f8   ldr	x0, [x20, x8]
+0x1aa4222e4:  40 04 00 b5   cbnz	x0, loc_1aa42236c ; ⤵ 0x88
+0x1aa4222e8:  25 00 00 14   b	loc_1aa42237c ; ⤵ 0x94
+0x1aa4222ec:  ; loc_1aa4222ec
+0x1aa4222ec:  c1 25 25 d0   adrp	x1, 0x1f48dc000
+0x1aa4222f0:  21 00 23 91   add	x1, x1, #0x8c0 ; _ptr.__NSCFConstantString
+0x1aa4222f4:  e0 03 15 aa   mov	x0, x21
+0x1aa4222f8:  26 61 19 95   bl	_CFEqual_stub
+0x1aa4222fc:  20 01 00 34   cbz	w0, loc_1aa422320 ; ⤵ 0x24
+0x1aa422300:  48 df 1e f0   adrp	x8, 0x1e800d000
+0x1aa422304:  08 89 46 f9   ldr	x8, [x8, #0xd10] ; _ptr._kCFBooleanTrue
+0x1aa422308:  89 66 42 39   ldrb	w9, [x20, #0x99]
+0x1aa42230c:  ; loc_1aa42230c
+0x1aa42230c:  4a df 1e f0   adrp	x10, 0x1e800d000
+0x1aa422310:  4a 7d 46 f9   ldr	x10, [x10, #0xcf8] ; _ptr._kCFBooleanFalse
+0x1aa422314:  3f 01 00 71   cmp	w9, #0
+0x1aa422318:  48 01 88 9a   csel	x8, x10, x8, eq
+0x1aa42231c:  13 00 00 14   b	loc_1aa422368 ; ⤵ 0x4c
+0x1aa422320:  ; loc_1aa422320
+0x1aa422320:  c1 25 25 d0   adrp	x1, 0x1f48dc000
+0x1aa422324:  21 80 22 91   add	x1, x1, #0x8a0 ; _ptr.__NSCFConstantString
+0x1aa422328:  e0 03 15 aa   mov	x0, x21
+0x1aa42232c:  19 61 19 95   bl	_CFEqual_stub
+0x1aa422330:  60 04 00 34   cbz	w0, loc_1aa4223bc ; ⤵ 0x8c
+0x1aa422334:  88 62 42 39   ldrb	w8, [x20, #0x98]
+0x1aa422338:  89 e6 44 39   ldrb	w9, [x20, #0x139]
+0x1aa42233c:  a9 00 00 34   cbz	w9, loc_1aa422350 ; ⤵ 0x14
+0x1aa422340:  89 7a 41 f9   ldr	x9, [x20, #0x2f0]
+0x1aa422344:  3f 01 00 f1   cmp	x9, #0
+0x1aa422348:  e9 07 9f 1a   cset	w9, ne
+0x1aa42234c:  08 01 09 2a   orr	w8, w8, w9
+0x1aa422350:  ; loc_1aa422350
+0x1aa422350:  49 df 1e f0   adrp	x9, 0x1e800d000
+0x1aa422354:  29 89 46 f9   ldr	x9, [x9, #0xd10] ; _ptr._kCFBooleanTrue
+0x1aa422358:  4a df 1e f0   adrp	x10, 0x1e800d000
+0x1aa42235c:  4a 7d 46 f9   ldr	x10, [x10, #0xcf8] ; _ptr._kCFBooleanFalse
+0x1aa422360:  1f 01 00 71   cmp	w8, #0
+0x1aa422364:  48 01 89 9a   csel	x8, x10, x9, eq
+0x1aa422368:  ; loc_1aa422368
+0x1aa422368:  00 01 40 f9   ldr	x0, [x8]
+0x1aa42236c:  ; loc_1aa42236c
+0x1aa42236c:  b9 61 19 95   bl	_CFRetain_stub
+0x1aa422370:  f4 03 00 aa   mov	x20, x0
+0x1aa422374:  15 00 80 52   mov	w21, #0
+0x1aa422378:  f4 0e 00 f9   str	x20, [x23, #0x18]
+0x1aa42237c:  ; loc_1aa42237c
+0x1aa42237c:  68 12 40 f9   ldr	x8, [x19, #0x20]
+0x1aa422380:  08 05 40 f9   ldr	x8, [x8, #0x8]
+0x1aa422384:  15 19 00 b9   str	w21, [x8, #0x18]
+0x1aa422388:  a8 83 5b f8   ldur	x8, [fp, #-0x48]
+0x1aa42238c:  49 e3 1e b0   adrp	x9, 0x1e808b000
+0x1aa422390:  29 e9 44 f9   ldr	x9, [x9, #0x9d0] ; _ptr.___stack_chk_guard
+0x1aa422394:  29 01 40 f9   ldr	x9, [x9]
+0x1aa422398:  3f 01 08 eb   cmp	x9, x8
+0x1aa42239c:  61 0f 00 54   b.ne	loc_1aa422588 ; ⤵ 0x1ec
+0x1aa4223a0:  ff 83 10 91   add	sp, sp, #0x420
+0x1aa4223a4:  fd 7b 44 a9   ldp	fp, lr, [sp, #0x40]
+0x1aa4223a8:  f4 4f 43 a9   ldp	x20, x19, [sp, #0x30]
+0x1aa4223ac:  f6 57 42 a9   ldp	x22, x21, [sp, #0x20]
+0x1aa4223b0:  f8 5f 41 a9   ldp	x24, x23, [sp, #0x10]
+0x1aa4223b4:  fa 67 c5 a8   ldp	x26, x25, [sp], #0x50
+0x1aa4223b8:  ff 0f 5f d6   retab
+0x1aa4223bc:  ; loc_1aa4223bc
+0x1aa4223bc:  c1 25 25 d0   adrp	x1, 0x1f48dc000
+0x1aa4223c0:  21 80 23 91   add	x1, x1, #0x8e0 ; _ptr.__NSCFConstantString
+0x1aa4223c4:  e0 03 15 aa   mov	x0, x21
+0x1aa4223c8:  f2 60 19 95   bl	_CFEqual_stub
+0x1aa4223cc:  a0 00 00 34   cbz	w0, loc_1aa4223e0 ; ⤵ 0x14
+0x1aa4223d0:  48 df 1e f0   adrp	x8, 0x1e800d000
+0x1aa4223d4:  08 89 46 f9   ldr	x8, [x8, #0xd10] ; _ptr._kCFBooleanTrue
+0x1aa4223d8:  89 c6 44 39   ldrb	w9, [x20, #0x131]
+0x1aa4223dc:  cc ff ff 17   b	loc_1aa42230c ; ⤴ -0xd0
+0x1aa4223e0:  ; loc_1aa4223e0
+0x1aa4223e0:  c1 25 25 d0   adrp	x1, 0x1f48dc000
+0x1aa4223e4:  21 00 24 91   add	x1, x1, #0x900 ; _ptr.__NSCFConstantString
+0x1aa4223e8:  e0 03 15 aa   mov	x0, x21
+0x1aa4223ec:  e9 60 19 95   bl	_CFEqual_stub
+0x1aa4223f0:  a0 00 00 34   cbz	w0, loc_1aa422404 ; ⤵ 0x14
+0x1aa4223f4:  48 df 1e f0   adrp	x8, 0x1e800d000
+0x1aa4223f8:  08 89 46 f9   ldr	x8, [x8, #0xd10] ; _ptr._kCFBooleanTrue
+0x1aa4223fc:  89 86 43 39   ldrb	w9, [x20, #0xe1]
+0x1aa422400:  c3 ff ff 17   b	loc_1aa42230c ; ⤴ -0xf4
+0x1aa422404:  ; loc_1aa422404
+0x1aa422404:  c1 25 25 d0   adrp	x1, 0x1f48dc000
+0x1aa422408:  21 80 24 91   add	x1, x1, #0x920 ; _ptr.__NSCFConstantString
+0x1aa42240c:  e0 03 15 aa   mov	x0, x21
+0x1aa422410:  e0 60 19 95   bl	_CFEqual_stub
+0x1aa422414:  a0 00 00 34   cbz	w0, loc_1aa422428 ; ⤵ 0x14
+0x1aa422418:  48 df 1e f0   adrp	x8, 0x1e800d000
+0x1aa42241c:  08 89 46 f9   ldr	x8, [x8, #0xd10] ; _ptr._kCFBooleanTrue
+

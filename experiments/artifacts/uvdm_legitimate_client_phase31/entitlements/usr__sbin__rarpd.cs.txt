@@ -1,0 +1,21 @@
+Executable=/usr/sbin/rarpd
+Identifier=com.apple.rarpd
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=744 flags=0x0(none) hashes=13+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=71e91a922cc321c2dc7acf355e41dce5afdcfe1e
+CandidateCDHashFull sha256=71e91a922cc321c2dc7acf355e41dce5afdcfe1e3d4d87ae7a1bd4c2f568f1e9
+Hash choices=sha256
+CMSDigest=71e91a922cc321c2dc7acf355e41dce5afdcfe1e3d4d87ae7a1bd4c2f568f1e9
+CMSDigestType=2
+CDHash=71e91a922cc321c2dc7acf355e41dce5afdcfe1e
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 2:43:24 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=64

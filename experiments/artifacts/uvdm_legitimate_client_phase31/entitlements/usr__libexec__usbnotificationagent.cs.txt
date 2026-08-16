@@ -1,0 +1,21 @@
+Executable=/usr/libexec/usbnotificationagent
+Identifier=com.apple.usbnotificationagent
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=1207 flags=0x0(none) hashes=27+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=4f8faad91c595f0f1c565a5fae932c497072404c
+CandidateCDHashFull sha256=4f8faad91c595f0f1c565a5fae932c497072404c922950687f8a0db8427cbcbe
+Hash choices=sha256
+CMSDigest=4f8faad91c595f0f1c565a5fae932c497072404c922950687f8a0db8427cbcbe
+CMSDigestType=2
+CDHash=4f8faad91c595f0f1c565a5fae932c497072404c
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:08:09 AM
+Info.plist entries=14
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=80

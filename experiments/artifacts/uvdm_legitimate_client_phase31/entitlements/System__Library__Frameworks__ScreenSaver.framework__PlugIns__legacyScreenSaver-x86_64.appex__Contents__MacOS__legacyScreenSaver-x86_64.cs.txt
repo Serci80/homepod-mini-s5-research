@@ -1,0 +1,21 @@
+Executable=/System/Library/Frameworks/ScreenSaver.framework/PlugIns/legacyScreenSaver-x86_64.appex/Contents/MacOS/legacyScreenSaver-x86_64
+Identifier=com.apple.ScreenSaver.Engine.legacyScreenSaver.x86-64
+Format=bundle with Mach-O thin (x86_64)
+CodeDirectory v=20400 size=654 flags=0x0(none) hashes=9+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=4e9d8817bd7e168bdf87c2f64b80d83b5c83ea14
+CandidateCDHashFull sha256=4e9d8817bd7e168bdf87c2f64b80d83b5c83ea14c917d45ba67b782b7e9e907b
+Hash choices=sha256
+CMSDigest=4e9d8817bd7e168bdf87c2f64b80d83b5c83ea14c917d45ba67b782b7e9e907b
+CMSDigestType=2
+CDHash=4e9d8817bd7e168bdf87c2f64b80d83b5c83ea14
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 7:31:32 AM
+Info.plist entries=27
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=104

@@ -1,0 +1,16 @@
+113631:GoOffAndOnBus
+113632:%s@%s: %s::%s: received kIOUSBDeviceCommandGoOffAndOnBus from "%s"
+113633:ForceOffBusEnable
+113635:ForceOffBusDisable
+113637:%s@%s: %s::%s: ignoring kIOUSBDeviceCommandForceOffBusDisable from "%s" as we are already off bus
+113793:%s@%s: %s::%s: received kIOUSBDeviceCommandGoOffAndOnBus from "%s"
+113796:%s@%s: %s::%s: ignoring kIOUSBDeviceCommandForceOffBusDisable from "%s" as we are already off bus
+113928:%s@%s: %s::%s: going on bus
+113943:%s@%s: %s::%s: device not on bus yet, reporting FS
+113976:%s@%s: %s::%s: Not on bus 
+114115:%s@%s: %s::%s: going on bus
+114128:%s@%s: %s::%s: device not on bus yet, reporting FS
+114156:%s@%s: %s::%s: Not on bus 
+162138:"found a reserved, non-busy jhash object" @%s:%d
+51683:AppleHPMLDCM::getHPMCommsBus - failed to get communication bus service, no messages will be sent
+9465:Waiting on busy page was interrupted

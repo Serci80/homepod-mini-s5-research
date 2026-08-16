@@ -1,0 +1,21 @@
+Executable=/usr/libexec/postfix/qmqp-source
+Identifier=com.apple.qmqp-source
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=1006 flags=0x0(none) hashes=26+2 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=0195fd43ba101ed534e7ec04b18d65faeb6a1eb6
+CandidateCDHashFull sha256=0195fd43ba101ed534e7ec04b18d65faeb6a1eb6c5066baceb8ee654e0cb0a4d
+Hash choices=sha256
+CMSDigest=0195fd43ba101ed534e7ec04b18d65faeb6a1eb6c5066baceb8ee654e0cb0a4d
+CMSDigestType=2
+CDHash=0195fd43ba101ed534e7ec04b18d65faeb6a1eb6
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:10:36 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=72

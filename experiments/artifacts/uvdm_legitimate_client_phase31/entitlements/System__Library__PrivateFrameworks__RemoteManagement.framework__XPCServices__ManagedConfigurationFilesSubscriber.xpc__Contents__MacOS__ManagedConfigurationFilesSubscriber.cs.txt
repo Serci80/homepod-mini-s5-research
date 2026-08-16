@@ -1,0 +1,21 @@
+Executable=/System/Library/PrivateFrameworks/RemoteManagement.framework/XPCServices/ManagedConfigurationFilesSubscriber.xpc/Contents/MacOS/ManagedConfigurationFilesSubscriber
+Identifier=com.apple.remotemanagement.ManagedConfigurationFilesSubscriber
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=1815 flags=0x0(none) hashes=45+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=5d38e7a4cdfca1aab96c575d388da73e0589bb32
+CandidateCDHashFull sha256=5d38e7a4cdfca1aab96c575d388da73e0589bb3232a09d2b1f500bb85b2b9c20
+Hash choices=sha256
+CMSDigest=5d38e7a4cdfca1aab96c575d388da73e0589bb3232a09d2b1f500bb85b2b9c20
+CMSDigestType=2
+CDHash=5d38e7a4cdfca1aab96c575d388da73e0589bb32
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=12 Nov 2025 at 8:02:49 AM
+Info.plist entries=22
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=112

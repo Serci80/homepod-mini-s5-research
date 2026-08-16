@@ -1,0 +1,3 @@
+HTTP/1.1 470 Connection Authorization Required
+Content-Length: 0
+

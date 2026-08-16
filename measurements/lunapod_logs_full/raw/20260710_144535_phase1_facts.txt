@@ -1,0 +1,25 @@
+Belegte Syntax:
+  usage: remotectl netcat (type|name|uuid|trait) service
+  optional getopt "F" only (fd-pass); nicht in usage-Zeile, aber in Disassembly/getopt "F" und SSH-ProxyCommand-String
+  Geräteauswahl: type|name|uuid|trait — Name "ncm-1" ist belegt (list/dumpstate)
+  Service-Auswahl: zweites Positionsargument = Service-Name
+
+Transport:
+  netcat: remote_device resolve -> copy_service -> remote_service_create_connected_socket
+  danach Relay 0x100006810(stdin_fd=0, stdout_fd=1, sock) via kevent read/write
+  => netcat öffnet Transport-Socket und reicht stdin/stdout byteweise durch (kein RemoteXPC-create im netcat-Pfad)
+  -F-Pfad: sendmsg fd-pass statt Relay; String "Services that encrypt socket data are unsupported with -F"
+
+stdin:
+  Relay liest von fd 0 und schreibt auf Socket (und umgekehrt Socket->fd 1)
+  => stdin-Daten werden unmittelbar an den Dienst gesendet
+  /dev/null als stdin: keine Nutzdaten-Bytes
+
+Timeout in remotectl netcat:
+  usage zeigt KEIN -t für netcat
+  nur browse: [-t timeout]
+  => Laufzeitbegrenzung nur extern (Prozess-Timeout), nicht als remotectl-netcat-Flag belegt
+
+Beenden:
+  Relay bei EV_EOF (kevent filter flags negativ/high bit): close kq, sock, stdin/stdout-FDs, return
+  Prozessende (Signal/Timeout) beendet ebenfalls

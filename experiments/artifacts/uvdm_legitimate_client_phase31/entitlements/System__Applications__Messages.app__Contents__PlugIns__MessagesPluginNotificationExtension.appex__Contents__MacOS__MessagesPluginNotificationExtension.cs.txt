@@ -1,0 +1,21 @@
+Executable=/System/Applications/Messages.app/Contents/PlugIns/MessagesPluginNotificationExtension.appex/Contents/MacOS/MessagesPluginNotificationExtension
+Identifier=com.apple.MobileSMS.MessagesPluginNotificationExtension
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=1136 flags=0x0(none) hashes=24+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=86e175277e442f76bd8d18117bfde63d052bf067
+CandidateCDHashFull sha256=86e175277e442f76bd8d18117bfde63d052bf067f8792791e7222c5da46c9dc5
+Hash choices=sha256
+CMSDigest=86e175277e442f76bd8d18117bfde63d052bf067f8792791e7222c5da46c9dc5
+CMSDigestType=2
+CDHash=86e175277e442f76bd8d18117bfde63d052bf067
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=11 Nov 2025 at 10:13:18 AM
+Info.plist entries=23
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=104

@@ -1,0 +1,50 @@
+ts=2026-07-15T17:47:09Z
+=== no_usb_check head ===
+=== USB HomePod present? ===
+NO_SPUSB_HOMEPOD
+=== NCM en12/en13 ===
+ifconfig: interface en12 does not exist
+ifconfig: interface en13 does not exist
+=== destinectl ===
+Name             Hostname                        Identifier                             State         Model                           
+--------------   -----------------------------   ------------------------------------   -----------   --------------------------------
+Focus-RS         Focus-RS.coredevice.local       <UUID_REDACTED>   unavailable   iPhone 16 Pro (iPhone17,1)      
+<DEVICE_NAME>   <DEVICE_NAME>-2.coredevice.local   <UUID_REDACTED>   connecting    HomePod mini (AudioAccessory5,1)
+=== remotectl ===
+=== AirPlay browse ===
+19:46:24.341  Add        3  11 local.               _airplay._tcp.       <DEVICE_NAME>
+19:46:24.341  Add        3   1 local.               _airplay._tcp.       MacBook Air von <USER>
+19:46:24.341  Add        3  11 local.               _airplay._tcp.       MacBook Air von <USER>
+19:46:24.341  Add        2  11 local.               _airplay._tcp.       Samuel
+=== RAOP browse ===
+19:46:32.349  Add        3  11 local.               _raop._tcp.          7EFC324C777A@<DEVICE_NAME>
+19:46:32.349  Add        3   1 local.               _raop._tcp.          2225F1E0877F@MacBook Air von <USER>
+19:46:32.349  Add        3  11 local.               _raop._tcp.          2225F1E0877F@MacBook Air von <USER>
+19:46:32.349  Add        2  11 local.               _raop._tcp.          7ABF17C758DC@Samuel
+19:46:34.780  Add        2  11 local.               _raop._tcp.          E66BF76214D9@<DEVICE_NAME>
+=== AirPlay resolve WZ2 ===
+Lookup <DEVICE_NAME>._airplay._tcp.local.
+DATE: ---Wed 15 Jul 2026---
+19:46:56.382  ...STARTING...
+19:46:56.383  <DEVICE_NAME>\032(2)._airplay._tcp.local. can be reached at <DEVICE_NAME>-2.local.:7000 (interface 11)
+ acl=0 btaddr=<MAC_REDACTED> deviceid=<MAC_REDACTED> c=1 fex=AMp/StBrNTwQoS54 features=0x4A7FCA00,0x3C356BD0 flags=0x80404 gid=<UUID_REDACTED>+<UUID_REDACTED> igl=1 gcgl=1 model=AudioAccessory5,1 protovers=1.1 pi=<UUID_REDACTED> psi=<UUID_REDACTED> pk=24d15c8c6ae6a7dcb1e47054041b5fb6d9cd2fdee87ab93fb92dd2b3ba98ac13 srcvers=950.7.1 osvers=26.5 vv=1
+=== HAP browse ===
+19:46:40.360  Add        2  11 local.               _hap._tcp.           HomePodSensor 138543
+=== HAP resolve ===
+Lookup HomePodSensor 138543._hap._tcp.local.
+DATE: ---Wed 15 Jul 2026---
+19:47:01.391  ...STARTING...
+19:47:01.391  HomePodSensor\032138543._hap._tcp.local. can be reached at <DEVICE_NAME>-2.local.:60826 (interface 11)
+ c#=2 ff=2 id=<MAC_REDACTED> md=HomePod pv=1.1 s#=25 sf=0 ci=10 sh=apeO7Q==
+=== Companion browse ===
+19:46:48.371  Add        3  11 local.               _companion-link._tcp. <DEVICE_NAME>
+19:46:48.371  Add        3   1 local.               _companion-link._tcp. MacBook Air von <USER>
+19:46:48.371  Add        3  11 local.               _companion-link._tcp. MacBook Air von <USER>
+19:46:48.371  Add        3  11 local.               _companion-link._tcp. <DEVICE_NAME>
+19:46:48.371  Add        2  11 local.               _companion-link._tcp. Samuel
+=== Companion resolve WZ2 ===
+Lookup <DEVICE_NAME>._companion-link._tcp.local.
+DATE: ---Wed 15 Jul 2026---
+19:47:05.403  ...STARTING...
+19:47:05.403  <DEVICE_NAME>\032(2)._companion-link._tcp.local. can be reached at <DEVICE_NAME>-2.local.:49153 (interface 11)
+ rpMac=2 rpHN=039e677087a5 rpFl=0x62792 rpHA=f231b8e13510 rpMd=AudioAccessory5,1 rpVr=715.2 rpAD=ed5d83a48e08 rpHI=9b03ec653ac0 rpBA=<MAC_REDACTED>

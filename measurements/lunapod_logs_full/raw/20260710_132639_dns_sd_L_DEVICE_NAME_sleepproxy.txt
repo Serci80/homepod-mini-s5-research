@@ -1,0 +1,6 @@
+Lookup 70-35-60-63.1 <DEVICE_NAME>._sleep-proxy._udp.local.
+DATE: ---Fri 10 Jul 2026---
+13:31:05.287  ...STARTING...
+13:31:05.288  70-35-60-63\.1\032<DEVICE_NAME>._sleep-proxy._udp.local. can be reached at <DEVICE_NAME>.local.:50383 (interface 11) Flags: 1
+13:31:05.288  70-35-60-63\.1\032<DEVICE_NAME>._sleep-proxy._udp.local. can be reached at <DEVICE_NAME>.local.:50383 (interface 11) Flags: 1
+13:31:05.288  70-35-60-63\.1\032<DEVICE_NAME>._sleep-proxy._udp.local. can be reached at <DEVICE_NAME>.local.:50383 (interface 11)

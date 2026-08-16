@@ -1,0 +1,21 @@
+Executable=/usr/libexec/postfix/scache
+Identifier=com.apple.scache
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=2441 flags=0x0(none) hashes=71+2 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=41ce61a31b7c40b9ab851afda4c74f6e93137425
+CandidateCDHashFull sha256=41ce61a31b7c40b9ab851afda4c74f6e931374250ecd5a15fd4bcb05087a7d04
+Hash choices=sha256
+CMSDigest=41ce61a31b7c40b9ab851afda4c74f6e931374250ecd5a15fd4bcb05087a7d04
+CMSDigestType=2
+CDHash=41ce61a31b7c40b9ab851afda4c74f6e93137425
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:10:32 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=64

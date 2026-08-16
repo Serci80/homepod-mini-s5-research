@@ -1,0 +1,21 @@
+Executable=/usr/sbin/setkey
+Identifier=com.apple.setkey
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=1001 flags=0x0(none) hashes=26+2 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=0d2227fca5fa2198f8c975b197689972666eaf24
+CandidateCDHashFull sha256=0d2227fca5fa2198f8c975b197689972666eaf246158489001018e298d7d1317
+Hash choices=sha256
+CMSDigest=0d2227fca5fa2198f8c975b197689972666eaf246158489001018e298d7d1317
+CMSDigestType=2
+CDHash=0d2227fca5fa2198f8c975b197689972666eaf24
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 4:50:38 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=64

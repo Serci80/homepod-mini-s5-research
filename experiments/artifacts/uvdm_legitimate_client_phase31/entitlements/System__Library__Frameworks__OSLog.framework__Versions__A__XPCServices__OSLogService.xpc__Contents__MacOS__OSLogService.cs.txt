@@ -1,0 +1,21 @@
+Executable=/System/Library/Frameworks/OSLog.framework/Versions/A/XPCServices/OSLogService.xpc/Contents/MacOS/OSLogService
+Identifier=com.apple.OSLogService
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=783 flags=0x0(none) hashes=14+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=46468e74aede7ce8044ab492a6e322b3de910174
+CandidateCDHashFull sha256=46468e74aede7ce8044ab492a6e322b3de9101747f045d9f73ff5131d3bd8dcc
+Hash choices=sha256
+CMSDigest=46468e74aede7ce8044ab492a6e322b3de9101747f045d9f73ff5131d3bd8dcc
+CMSDigestType=2
+CDHash=46468e74aede7ce8044ab492a6e322b3de910174
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 4:08:16 AM
+Info.plist entries=21
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=72

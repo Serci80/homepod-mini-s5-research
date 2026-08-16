@@ -1,0 +1,21 @@
+Executable=/System/Library/Frameworks/Security.framework/Versions/A/XPCServices/XPCTimeStampingService.xpc/Contents/MacOS/XPCTimeStampingService
+Identifier=com.apple.security.XPCTimeStampingService
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=674 flags=0x0(none) hashes=14+3 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=43a2325a03e7dc99cc9da5c035908af554c45a80
+CandidateCDHashFull sha256=43a2325a03e7dc99cc9da5c035908af554c45a8051d3cd6c7d68dddb14e119ac
+Hash choices=sha256
+CMSDigest=43a2325a03e7dc99cc9da5c035908af554c45a8051d3cd6c7d68dddb14e119ac
+CMSDigestType=2
+CDHash=43a2325a03e7dc99cc9da5c035908af554c45a80
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 7:35:40 AM
+Info.plist entries=28
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=92

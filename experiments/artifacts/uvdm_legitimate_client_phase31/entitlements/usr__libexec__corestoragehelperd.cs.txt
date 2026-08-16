@@ -1,0 +1,21 @@
+Executable=/usr/libexec/corestoragehelperd
+Identifier=com.apple.corestoragehelperd
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=661 flags=0x0(none) hashes=10+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=16d06f11db45e0fb6b2e35abc2abb797ff95271e
+CandidateCDHashFull sha256=16d06f11db45e0fb6b2e35abc2abb797ff95271e192d62cf1df03852dab44fff
+Hash choices=sha256
+CMSDigest=16d06f11db45e0fb6b2e35abc2abb797ff95271e192d62cf1df03852dab44fff
+CMSDigestType=2
+CDHash=16d06f11db45e0fb6b2e35abc2abb797ff95271e
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 4:49:44 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=76

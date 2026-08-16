@@ -1,0 +1,21 @@
+Executable=/usr/libexec/thermalmonitord
+Identifier=com.apple.thermalmonitord
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=5234 flags=0x0(none) hashes=153+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=7e146363aa314efed011259e1fe86761fe63856b
+CandidateCDHashFull sha256=7e146363aa314efed011259e1fe86761fe63856ba52da3f3caf11e719b23ee60
+Hash choices=sha256
+CMSDigest=7e146363aa314efed011259e1fe86761fe63856ba52da3f3caf11e719b23ee60
+CMSDigestType=2
+CDHash=7e146363aa314efed011259e1fe86761fe63856b
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 4:13:42 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=76

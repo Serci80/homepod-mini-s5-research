@@ -1,0 +1,21 @@
+Executable=/usr/libexec/scsid
+Identifier=com.apple.scsid
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=456 flags=0x0(none) hashes=9+2 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=d2aa050ebe3b9ea05d33ee0bf0bda76305aa9831
+CandidateCDHashFull sha256=d2aa050ebe3b9ea05d33ee0bf0bda76305aa98310bb3cd068f664384e0df2345
+Hash choices=sha256
+CMSDigest=d2aa050ebe3b9ea05d33ee0bf0bda76305aa98310bb3cd068f664384e0df2345
+CMSDigestType=2
+CDHash=d2aa050ebe3b9ea05d33ee0bf0bda76305aa9831
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 3:07:21 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=64

@@ -1,0 +1,15 @@
+Controller:
+
+      Model Identifier: Mac16,12
+      Firmware Version: iBoot-13822.61.10
+      Boot UUID: <UUID_REDACTED>
+      Boot Policy:  
+        Secure Boot: Volle Sicherheit
+        System Integrity Protection: Aktiv
+        Signed System Volume: Aktiv
+        Kernel CTRR: Aktiv
+        Boot Arguments Filtering: Aktiv
+        Allow All Kernel Extensions: Nein
+        User Approved Privileged MDM Operations: Nein
+        DEP Approved Privileged MDM Operations: Nein
+

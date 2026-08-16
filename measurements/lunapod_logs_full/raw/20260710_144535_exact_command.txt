@@ -1,0 +1,1 @@
+/usr/libexec/remotectl netcat ncm-1 com.apple.mobile.insecure_notification_proxy.remote

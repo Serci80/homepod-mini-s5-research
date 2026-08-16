@@ -1,0 +1,87 @@
+B24@?0Q8@"NSObject<OS_xpc_object>"16
+B24@?0r*8@"NSObject<OS_xpc_object>"16
+Browse for uuid: %s
+Connection cancelled, waiting for invalid error...
+Connection disconnected
+Could not set gid: 
+Could not set uid: 
+DISCONNECT
+DisableFileReflection
+Encrypted RemoteXPC: %s
+Failed disabling RSD network backend: %@
+Failed returning foreground to remotectl at %d: %@
+Failed to create file to signal parent
+Failed to recv bytes from tunnel: %@. Disconnecting...
+Failed to set sudo process to foreground: %@
+Failed to shutdown after failed read: %@
+File Transfer Complete!
+File Transfer Failed
+FileAttributeKey
+In state %s, rejecting new connection
+JSONObjectWithData:options:error:
+NNSFileAttributeKey
+No such property "%s" on %s%s%s
+OS Build: %s (%s)%s
+Rejecting invalid input message
+Reply: %s
+SSH tunnel privileged helper waited longer than TCPPacketTunnelServer's timeout (%ld) for a connection.
+SSH tunnel privileged server disconnected. Exiting...
+Sending %s to %s.
+Sending Message: %s
+UUID: %s
+Unable to connect to %s/%s
+Unable to create file transfer object
+Unable to find device with %@
+Unable to find service "%s"
+Unable to find service %s/%s
+Unable to open output file
+Unable to read plist
+Unable to render as XPC message
+Unable to serialize version
+Unable to write output file
+UserKnownHostsFile /dev/null
+Utun in state %s at deinit, not disconnected.
+allocation failed: obj = %s, size = %lu, error = %s
+assertion failure: "local_services != ((void*)0) && xpc_get_type(local_services) == (&_xpc_type_dictionary)" -> %llu
+assertion failure: "posix_spawn_file_actions_adddup2(&filact, null_fd, 0)" -> %llu
+assertion failure: "posix_spawn_file_actions_adddup2(&filact, null_fd, 1)" -> %llu
+assertion failure: "posix_spawn_file_actions_adddup2(&filact, null_fd, 2)" -> %llu
+assertion failure: "posix_spawn_file_actions_adddup2(&filact, sock, 0)" -> %llu
+assertion failure: "posix_spawn_file_actions_adddup2(&filact, sock, 1)" -> %llu
+assertion failure: "posix_spawn_file_actions_adddup2(&filact, sock, passfd)" -> %llu
+assertion failure: "posix_spawn_file_actions_addinherit_np(&filact, fds_to_inherit[i])" -> %llu
+assertion failure: "posix_spawn_file_actions_init(&filact)" -> %llu
+assertion failure: "services != ((void*)0) && xpc_get_type(services) == (&_xpc_type_array)" -> %llu
+cancel
+com.apple.internal.bridgexpc.echo
+com.apple.internal.xpc.remote.echo
+com.apple.xpc.remoted
+createFileAtPath:contents:attributes:
+d:t:s
+dataWithJSONObject:options:error:
+disconnect
+disconnected
+echo-file
+failed to create the cookie file
+failed to open cookie file
+failed to open or create %s/config file
+failed to write RSD ssh config to %s/config file
+file
+fileExistsAtPath:
+get-property
+remotectl ssh-tunnel failed: 
+remotectl ssh-tunnel failed: %@
+remotectl ssh-tunnel-callback failed: 
+remotectl ssh-tunnel-callback failed: %@
+remotectl ssh-tunnel-privileged failed: 
+remotectl ssh-tunnel-privileged failed: %@
+timeout
+usage: remotectl browse [-d (type|name|uuid)] [-t timeout]
+usage: remotectl compute ((listen interface_name)|(browse interface_name)|(disconnect name|uuid|trait)|(tls [required|optional])
+usage: remotectl convert-bridge-version plist-in-path bin-out-path
+usage: remotectl echo [-v service_version] [-d (type|name|uuid|trait)]
+usage: remotectl echo-file (type|name|uuid|trait) path
+usage: remotectl get-property [-t type] (name|uuid|trait) [service] property
+usage: remotectl network ((enable interface_name)|disable|(connect address)|(disconnect name|uuid|trait))
+v16@?0@"NSObject<OS_xpc_object>"8
+v:d:

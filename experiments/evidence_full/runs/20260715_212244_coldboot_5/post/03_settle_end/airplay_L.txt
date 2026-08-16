@@ -1,0 +1,5 @@
+Lookup <DEVICE_NAME>._airplay._tcp.local.
+DATE: ---Wed 15 Jul 2026---
+21:27:31.792  ...STARTING...
+21:27:31.793  <DEVICE_NAME>\032(2)._airplay._tcp.local. can be reached at <DEVICE_NAME>-2.local.:7000 (interface 11)
+ acl=0 btaddr=<MAC_REDACTED> deviceid=<MAC_REDACTED> c=1 fex=AMp/StBrNTwQoS54 features=0x4A7FCA00,0x3C356BD0 flags=0x180404 gid=<UUID_REDACTED>+<UUID_REDACTED> igl=1 gcgl=1 model=AudioAccessory5,1 protovers=1.1 pi=<UUID_REDACTED> psi=<UUID_REDACTED> pk=24d15c8c6ae6a7dcb1e47054041b5fb6d9cd2fdee87ab93fb92dd2b3ba98ac13 srcvers=950.7.1 osvers=26.5 vv=1

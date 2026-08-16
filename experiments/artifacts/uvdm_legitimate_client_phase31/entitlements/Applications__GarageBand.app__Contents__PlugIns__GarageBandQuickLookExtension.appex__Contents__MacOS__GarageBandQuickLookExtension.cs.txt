@@ -1,0 +1,22 @@
+Executable=/Applications/GarageBand.app/Contents/PlugIns/GarageBandQuickLookExtension.appex/Contents/MacOS/GarageBandQuickLookExtension
+Identifier=com.apple.garageband10.GarageBandQuickLookExtension
+Format=bundle with Mach-O universal (x86_64 arm64)
+CodeDirectory v=20500 size=799 flags=0x10000(runtime) hashes=13+7 location=embedded
+Hash type=sha256 size=32
+CandidateCDHash sha1=3a43328c7b7193dee72359eb9aea76d804201bf4
+CandidateCDHashFull sha1=3a43328c7b7193dee72359eb9aea76d804201bf4
+CandidateCDHash sha256=8171c8402a146e352e7ca21315cba981772773a3
+CandidateCDHashFull sha256=8171c8402a146e352e7ca21315cba981772773a35ccdbfda3260af3d8bb52fc3
+Hash choices=sha1,sha256
+CMSDigest=b349993ad771b2c47442931d141467cdd3463b031bc080c16ba457dabf94a19b
+CMSDigestType=2
+CDHash=8171c8402a146e352e7ca21315cba981772773a3
+Signature size=4797
+Authority=Apple Mac OS Application Signing
+Authority=Apple Worldwide Developer Relations Certification Authority
+Authority=Apple Root CA
+Info.plist entries=22
+TeamIdentifier=F3LWYJ7GM7
+Runtime Version=15.0.0
+Sealed Resources version=2 rules=13 files=1
+Internal requirements count=1 size=252

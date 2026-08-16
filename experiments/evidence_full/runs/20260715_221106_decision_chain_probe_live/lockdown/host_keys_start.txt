@@ -1,0 +1,3 @@
+  "HostAttached" => true
+  "TrustedHostAttached" => true
+  "ExternalConnected" => true

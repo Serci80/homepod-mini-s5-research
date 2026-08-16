@@ -1,0 +1,21 @@
+Executable=/System/Library/Frameworks/IOKit.framework/Versions/A/XPCServices/ioserviceauthorized.xpc/Contents/MacOS/ioserviceauthorized
+Identifier=com.apple.iokit.ioserviceauthorized
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=636 flags=0x0(none) hashes=9+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=24af8513eca0142479fe21f61acde6a94776f3fc
+CandidateCDHashFull sha256=24af8513eca0142479fe21f61acde6a94776f3fca1134f584219b8bc9e65ec71
+Hash choices=sha256
+CMSDigest=24af8513eca0142479fe21f61acde6a94776f3fca1134f584219b8bc9e65ec71
+CMSDigestType=2
+CDHash=24af8513eca0142479fe21f61acde6a94776f3fc
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 4:09:36 AM
+Info.plist entries=22
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=84

@@ -1,0 +1,8 @@
+=== IOUSB tree ===
++-o Root  <class IORegistryEntry, id 0x100000100, retain 30>
+  +-o AppleT8132USBXHCI@00000000  <class AppleT8132USBXHCI, id 0x1000003d5, registered, matched, active, busy 0 (7 ms), retain 36>
+  +-o AppleT8132USBXHCI@01000000  <class AppleT8132USBXHCI, id 0x1000003bc, registered, matched, active, busy 0 (8 ms), retain 36>
+=== IOUSBHostDevice count ===
+0
+=== IOUSBHostInterface count ===
+0

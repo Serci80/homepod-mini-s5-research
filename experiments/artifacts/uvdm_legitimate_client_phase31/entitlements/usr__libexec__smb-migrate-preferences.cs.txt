@@ -1,0 +1,21 @@
+Executable=/usr/libexec/smb-migrate-preferences
+Identifier=com.apple.smb-migrate-preferences
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=762 flags=0x0(none) hashes=18+2 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=5c514dadb26209d71a070e608ea5fb2920740ed4
+CandidateCDHashFull sha256=5c514dadb26209d71a070e608ea5fb2920740ed40310b60be2ae6db4aa36d9cd
+Hash choices=sha256
+CMSDigest=5c514dadb26209d71a070e608ea5fb2920740ed40310b60be2ae6db4aa36d9cd
+CMSDigestType=2
+CDHash=5c514dadb26209d71a070e608ea5fb2920740ed4
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 4:48:33 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=84

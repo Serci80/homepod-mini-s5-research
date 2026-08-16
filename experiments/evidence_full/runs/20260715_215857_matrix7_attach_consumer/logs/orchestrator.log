@@ -1,0 +1,6 @@
+[2026-07-15T19:58:57Z] baseline
+[2026-07-15T19:59:18Z] WAIT Power-only + Consumer AirPlay bereit → echo READY > /Users/<USER>/Desktop/HomePod_Recovery_Research/evidence/runs/CUE_7_POWER_READY.txt
+[2026-07-15T20:03:20Z] GOT READY /Users/<USER>/Desktop/HomePod_Recovery_Research/evidence/runs/CUE_7_POWER_READY.txt
+[2026-07-15T20:03:41Z] WAIT Mac während Consumer attached → echo READY > /Users/<USER>/Desktop/HomePod_Recovery_Research/evidence/runs/CUE_7_MAC_ATTACHED.txt
+[2026-07-15T20:05:32Z] GOT READY /Users/<USER>/Desktop/HomePod_Recovery_Research/evidence/runs/CUE_7_MAC_ATTACHED.txt
+[2026-07-15T20:09:57Z] DONE /Users/<USER>/Desktop/HomePod_Recovery_Research/evidence/runs/20260715_215857_matrix7_attach_consumer

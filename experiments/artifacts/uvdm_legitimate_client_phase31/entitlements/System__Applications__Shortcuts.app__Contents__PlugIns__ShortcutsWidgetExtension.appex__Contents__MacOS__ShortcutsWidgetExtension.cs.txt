@@ -1,0 +1,21 @@
+Executable=/System/Applications/Shortcuts.app/Contents/PlugIns/ShortcutsWidgetExtension.appex/Contents/MacOS/ShortcutsWidgetExtension
+Identifier=com.apple.shortcuts.ShortcutsWidget
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=3132 flags=0x0(none) hashes=87+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=a490c7b285b0699e129d3392c8a40d83de471f20
+CandidateCDHashFull sha256=a490c7b285b0699e129d3392c8a40d83de471f201e4f222fb290ceefba037a63
+Hash choices=sha256
+CMSDigest=a490c7b285b0699e129d3392c8a40d83de471f201e4f222fb290ceefba037a63
+CMSDigestType=2
+CDHash=a490c7b285b0699e129d3392c8a40d83de471f20
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 9:31:49 AM
+Info.plist entries=22
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=84

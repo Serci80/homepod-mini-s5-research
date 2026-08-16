@@ -1,0 +1,1 @@
+Lookup <DEVICE_NAME>._companion-link._tcp.local.

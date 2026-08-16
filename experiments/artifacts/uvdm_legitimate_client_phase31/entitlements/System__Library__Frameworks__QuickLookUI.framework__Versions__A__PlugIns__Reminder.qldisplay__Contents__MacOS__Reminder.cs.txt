@@ -1,0 +1,21 @@
+Executable=/System/Library/Frameworks/QuickLookUI.framework/Versions/A/PlugIns/Reminder.qldisplay/Contents/MacOS/Reminder
+Identifier=com.apple.qldisplay.Reminder
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=629 flags=0x0(none) hashes=13+3 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=674f72f33e510043db120bff0e71b0f01f32be30
+CandidateCDHashFull sha256=674f72f33e510043db120bff0e71b0f01f32be305c04253f638cc8da8b2e1c90
+Hash choices=sha256
+CMSDigest=674f72f33e510043db120bff0e71b0f01f32be305c04253f638cc8da8b2e1c90
+CMSDigestType=2
+CDHash=674f72f33e510043db120bff0e71b0f01f32be30
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 8:14:32 AM
+Info.plist entries=22
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=76

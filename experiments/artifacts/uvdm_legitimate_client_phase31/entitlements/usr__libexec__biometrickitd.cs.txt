@@ -1,0 +1,21 @@
+Executable=/usr/libexec/biometrickitd
+Identifier=com.apple.biometrickitd
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=11216 flags=0x0(none) hashes=340+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=efa32c79b714afaee29e1a208ae284a352f4f1c2
+CandidateCDHashFull sha256=efa32c79b714afaee29e1a208ae284a352f4f1c214bd6762ec82991b1cd1028d
+Hash choices=sha256
+CMSDigest=efa32c79b714afaee29e1a208ae284a352f4f1c214bd6762ec82991b1cd1028d
+CMSDigestType=2
+CDHash=efa32c79b714afaee29e1a208ae284a352f4f1c2
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=19 Nov 2025 at 6:28:24 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=72

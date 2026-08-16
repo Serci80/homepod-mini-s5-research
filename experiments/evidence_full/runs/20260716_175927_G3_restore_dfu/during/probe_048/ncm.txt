@@ -1,0 +1,23 @@
+=== ifconfig en12/en13 (historical NCM) ===
+en12: flags=8863<UP,BROADCAST,SMART,RUNNING,SIMPLEX,MULTICAST> mtu 16000
+	options=404<VLAN_MTU,CHANNEL_IO>
+	ether <MAC_REDACTED>
+	inet6 <PRIVATE_IPV6>n12 prefixlen 64 scopeid 0x14 
+	nd6 options=201<PERFORMNUD,DAD>
+	media: autoselect
+	status: active
+ifconfig: interface en13 does not exist
+=== ifconfig | rg AppleUSB/NCM-ish ===
+96:en12: flags=8863<UP,BROADCAST,SMART,RUNNING,SIMPLEX,MULTICAST> mtu 16000
+99:	inet6 <PRIVATE_IPV6>n12 prefixlen 64 scopeid 0x14 
+=== ioreg NCM interfaces ===
+88:  +-o NCM Control@1  <class IOUSBHostInterface, id 0x10000110e, registered, matched, active, busy 0 (15 ms), retain 9>
+101:  | |   "UsbExclusiveOwner" = "AppleUSBNCMControl"
+103:  | |   "kUSBString" = "NCM Control"
+113:  | +-o AppleUSBNCMControl  <class AppleUSBNCMControl, id 0x100001111, registered, matched, active, busy 0 (1 ms), retain 6>
+118:  |       "IOClass" = "AppleUSBNCMControl"
+128:  +-o NCM Data@2  <class IOUSBHostInterface, id 0x10000110f, registered, matched, active, busy 0 (230 ms), retain 11>
+142:    |   "UsbExclusiveOwner" = "AppleUSBNCMData"
+144:    |   "kUSBString" = "NCM Data"
+154:    +-o AppleUSBNCMData  <class AppleUSBNCMData, id 0x100001112, registered, matched, active, busy 0 (15 ms), retain 11>
+190:      |   "IOClass" = "AppleUSBNCMData"

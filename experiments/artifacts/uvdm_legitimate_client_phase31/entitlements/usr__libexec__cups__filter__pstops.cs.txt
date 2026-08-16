@@ -1,0 +1,21 @@
+Executable=/usr/libexec/cups/filter/pstops
+Identifier=com.apple.pstops
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=873 flags=0x0(none) hashes=22+2 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=bb48b53a6731cdceba76b465bc91cd3e5114dea3
+CandidateCDHashFull sha256=bb48b53a6731cdceba76b465bc91cd3e5114dea3b50942504dfe862b8262c7c1
+Hash choices=sha256
+CMSDigest=bb48b53a6731cdceba76b465bc91cd3e5114dea3b50942504dfe862b8262c7c1
+CMSDigestType=2
+CDHash=bb48b53a6731cdceba76b465bc91cd3e5114dea3
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 4:57:23 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=64

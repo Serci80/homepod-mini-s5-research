@@ -1,0 +1,21 @@
+Executable=/usr/libexec/findmydeviced
+Identifier=com.apple.icloud.findmydeviced
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=9239 flags=0x0(none) hashes=278+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=655255f554af042157a94abf687c033fe26b4400
+CandidateCDHashFull sha256=655255f554af042157a94abf687c033fe26b440078b9ce5f116ab50e06993a29
+Hash choices=sha256
+CMSDigest=655255f554af042157a94abf687c033fe26b440078b9ce5f116ab50e06993a29
+CMSDigestType=2
+CDHash=655255f554af042157a94abf687c033fe26b4400
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 8:03:47 AM
+Info.plist entries=17
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=80

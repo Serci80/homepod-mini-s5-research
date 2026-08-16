@@ -1,0 +1,21 @@
+   • Loading symbol cache file...
+   • Searching for xrefs (use -V for more progess output)
+   ⨯ failed to parse objc data for image libobjc.A.dylib: failed to parse objc protocols for image libobjc.A.dylib: failed to get protocol references for image /usr/lib/libobjc.A.dylib: failed to read protocol_t at ptr: 0x2000006d000060 (converted 0x1ed000060); failed to read instance method vmaddr: failed to read methods at vmaddr 0x180089278: ObjC relative method selectors require the shared cache's selector base, which is unavailable in a standalone dylib (method list 0x180089278)
+   • XREFS                     dylib=/System/Library/PrivateFrameworks/AirPlayReceiver.framework/AirPlayReceiver sym=_AirPlayReceiverServerControl xrefs=17
+0x1aa515634: -[AirPlayReceiverPlatform _handleAVAudioSessionServicesReset:] + 164
+0x1aa517d0c: -[AirPlayReceiverPlatform _updateVolume:andMute:becauseVolumeChanged:] + 360
+0x1aa51860c: ___AirPlayReceiverServerPlatformInitialize_block_invoke_5 + 156
+0x1aa519ed8: __HandleReceiverUINotification + 356
+0x1aa524580: __HandleSimulateUserStop + 44
+0x1aa57047c: __AirPlayReceiverSession_Terminate + 260
+0x1aa5807b8: ___sessionManager_handleSenderSessionStateChangeNotification_block_invoke + 468
+0x1aa4e4c84: -[AirPlayReceiverMediaRemoteHelper handleActiveSessionWillBeHijacked:] + 140
+0x1aa515918: -[AirPlayReceiverPlatform _handleAVAudioSessionInterruption:] + 544
+0x1aa518544: ___AirPlayReceiverServerPlatformInitialize_block_invoke_4 + 40
+0x1aa542484: _APValeriaHelperReceiverStart + 256
+0x1aa41fc08: ___62-[AirPlayReceiverPlatform _handleNowPlayingAppStartedPlaying:]_block_invoke + 176
+0x1aa5255e0: __HandleDACPStatus + 60
+0x1aa53e280: _aprmrc_handleClientDeath + 220
+0x1aa5428c4: _APValeriaHelperReceiverStop + 92
+0x1aa51558c: -[AirPlayReceiverPlatform _handleAVAudioSessionServicesLost:] + 164
+0x1aa52b190: ___AirPlayReceiverServerUpdateStatus_block_invoke + 528

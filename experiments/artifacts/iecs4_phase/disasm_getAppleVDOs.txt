@@ -1,0 +1,128 @@
+   • Loaded 593 symbols from cache file: /Users/<USER>/Desktop/HomePod_Recovery_Research/artifacts/kernel_extract/com.apple.driver.AppleUVDMDriver.a2s
+
+AppleUVDMAceInterface::getAppleVDOs(unsigned char, OSDictionary*):
+0xfffffe000a84f018:  7f 23 03 d5   pacibsp
+0xfffffe000a84f01c:  ff 83 02 d1   sub	sp, sp, #0xa0
+0xfffffe000a84f020:  fc 6f 04 a9   stp	x28, x27, [sp, #0x40]
+0xfffffe000a84f024:  fa 67 05 a9   stp	x26, x25, [sp, #0x50]
+0xfffffe000a84f028:  f8 5f 06 a9   stp	x24, x23, [sp, #0x60]
+0xfffffe000a84f02c:  f6 57 07 a9   stp	x22, x21, [sp, #0x70]
+0xfffffe000a84f030:  f4 4f 08 a9   stp	x20, x19, [sp, #0x80]
+0xfffffe000a84f034:  fd 7b 09 a9   stp	fp, lr, [sp, #0x90]
+0xfffffe000a84f038:  fd 43 02 91   add	fp, sp, #0x90
+0xfffffe000a84f03c:  f3 03 02 aa   mov	x19, x2
+0xfffffe000a84f040:  f4 03 01 aa   mov	x20, x1
+0xfffffe000a84f044:  f5 03 00 aa   mov	x21, x0
+0xfffffe000a84f048:  00 08 80 52   mov	w0, #0x40
+0xfffffe000a84f04c:  ce 8a 9f 97   bl	_IOMallocData
+0xfffffe000a84f050:  73 02 00 b4   cbz	x19, loc_fffffe000a84f09c ; ⤵ 0x4c
+0xfffffe000a84f054:  f6 03 00 aa   mov	x22, x0
+0xfffffe000a84f058:  20 02 00 b4   cbz	x0, loc_fffffe000a84f09c ; ⤵ 0x44
+0xfffffe000a84f05c:  a0 0e 40 f9   ldr	x0, [x21, #0x18]
+0xfffffe000a84f060:  10 00 40 f9   ldr	x16, [x0]
+0xfffffe000a84f064:  f1 03 00 aa   mov	x17, x0
+0xfffffe000a84f068:  31 b4 f9 f2   movk	x17, #0xcda1, lsl #0x30
+0xfffffe000a84f06c:  30 1a c1 da   autda	x16, x17
+0xfffffe000a84f070:  11 43 81 d2   mov	x17, #0xa18
+0xfffffe000a84f074:  10 02 11 8b   add	x16, x16, x17
+0xfffffe000a84f078:  08 02 40 f9   ldr	x8, [x16]
+0xfffffe000a84f07c:  e9 03 10 aa   mov	x9, x16
+0xfffffe000a84f080:  61 09 80 52   mov	w1, #0x4b
+0xfffffe000a84f084:  e2 03 16 aa   mov	x2, x22
+0xfffffe000a84f088:  03 08 80 52   mov	w3, #0x40
+0xfffffe000a84f08c:  f1 03 09 aa   mov	x17, x9
+0xfffffe000a84f090:  31 97 eb f2   movk	x17, #0x5cb9, lsl #0x30
+0xfffffe000a84f094:  11 09 3f d7   blraa	x8, x17
+0xfffffe000a84f098:  80 02 00 34   cbz	w0, loc_fffffe000a84f0e8 ; ⤵ 0x50
+0xfffffe000a84f09c:  ; loc_fffffe000a84f09c
+0xfffffe000a84f09c:  93 57 80 52   mov	w19, #0x2bc
+0xfffffe000a84f0a0:  13 00 bc 72   movk	w19, #0xe000, lsl #0x10
+0xfffffe000a84f0a4:  68 79 fe f0   adrp	x8, 0xfffffe000777e000
+0xfffffe000a84f0a8:  08 31 0d 91   add	x8, x8, #0x34c ; "getAppleVDOs"
+0xfffffe000a84f0ac:  69 79 fe f0   adrp	x9, 0xfffffe000777e000
+0xfffffe000a84f0b0:  29 1d 00 91   add	x9, x9, #0x7 ; "AppleUVDMAceInterface"
+0xfffffe000a84f0b4:  e9 23 00 a9   stp	x9, x8, [sp]
+0xfffffe000a84f0b8:  60 79 fe f0   adrp	x0, 0xfffffe000777e000
+0xfffffe000a84f0bc:  00 bc 10 91   add	x0, x0, #0x42f ; "%s::%s - Failed to fetch the number of VDOs\n"
+0xfffffe000a84f0c0:  1e 8c 9f 97   bl	_IOLog
+0xfffffe000a84f0c4:  e0 03 13 aa   mov	x0, x19
+0xfffffe000a84f0c8:  fd 7b 49 a9   ldp	fp, lr, [sp, #0x90]
+0xfffffe000a84f0cc:  f4 4f 48 a9   ldp	x20, x19, [sp, #0x80]
+0xfffffe000a84f0d0:  f6 57 47 a9   ldp	x22, x21, [sp, #0x70]
+0xfffffe000a84f0d4:  f8 5f 46 a9   ldp	x24, x23, [sp, #0x60]
+0xfffffe000a84f0d8:  fa 67 45 a9   ldp	x26, x25, [sp, #0x50]
+0xfffffe000a84f0dc:  fc 6f 44 a9   ldp	x28, x27, [sp, #0x40]
+0xfffffe000a84f0e0:  ff 83 02 91   add	sp, sp, #0xa0
+0xfffffe000a84f0e4:  ff 0f 5f d6   retab
+0xfffffe000a84f0e8:  ; loc_fffffe000a84f0e8
+0xfffffe000a84f0e8:  ff 7f 00 79   strh	wzr, [sp, #0x3e]
+0xfffffe000a84f0ec:  d8 4e 34 8b   add	x24, x22, w20, uxtw #0x3
+0xfffffe000a84f0f0:  16 1b 40 39   ldrb	w22, [x24, #0x6]
+0xfffffe000a84f0f4:  e0 03 16 aa   mov	x0, x22
+0xfffffe000a84f0f8:  01 01 80 52   mov	w1, #0x8
+0xfffffe000a84f0fc:  b6 88 9e 97   bl	OSNumber::withNumber(unsigned long long, unsigned int)
+0xfffffe000a84f100:  20 05 00 b4   cbz	x0, loc_fffffe000a84f1a4 ; ⤵ 0xa4
+0xfffffe000a84f104:  f7 03 00 aa   mov	x23, x0
+0xfffffe000a84f108:  70 02 40 f9   ldr	x16, [x19]
+0xfffffe000a84f10c:  f1 03 13 aa   mov	x17, x19
+0xfffffe000a84f110:  31 b4 f9 f2   movk	x17, #0xcda1, lsl #0x30
+0xfffffe000a84f114:  30 1a c1 da   autda	x16, x17
+0xfffffe000a84f118:  11 40 80 d2   mov	x17, #0x200
+0xfffffe000a84f11c:  10 02 11 8b   add	x16, x16, x17
+0xfffffe000a84f120:  08 02 40 f9   ldr	x8, [x16]
+0xfffffe000a84f124:  e9 03 10 aa   mov	x9, x16
+0xfffffe000a84f128:  61 79 fe f0   adrp	x1, 0xfffffe000777e000
+0xfffffe000a84f12c:  21 90 0c 91   add	x1, x1, #0x324 ; "Number of VDOs"
+0xfffffe000a84f130:  e0 03 13 aa   mov	x0, x19
+0xfffffe000a84f134:  e2 03 17 aa   mov	x2, x23
+0xfffffe000a84f138:  f1 03 09 aa   mov	x17, x9
+0xfffffe000a84f13c:  71 64 f8 f2   movk	x17, #0xc323, lsl #0x30
+0xfffffe000a84f140:  11 09 3f d7   blraa	x8, x17
+0xfffffe000a84f144:  c8 ce fe 90   adrp	x8, 0xfffffe0008227000
+0xfffffe000a84f148:  08 91 45 f9   ldr	x8, [x8, #0xb20] ; __got_588bf28
+0xfffffe000a84f14c:  08 01 40 39   ldrb	w8, [x8]
+0xfffffe000a84f150:  68 01 08 36   tbz	w8, #0x1, loc_fffffe000a84f17c ; ⤵ 0x2c
+0xfffffe000a84f154:  e8 03 16 aa   mov	x8, x22
+0xfffffe000a84f158:  69 79 fe f0   adrp	x9, 0xfffffe000777e000
+0xfffffe000a84f15c:  29 31 0d 91   add	x9, x9, #0x34c ; "getAppleVDOs"
+0xfffffe000a84f160:  6a 79 fe f0   adrp	x10, 0xfffffe000777e000
+0xfffffe000a84f164:  4a 1d 00 91   add	x10, x10, #0x7 ; "AppleUVDMAceInterface"
+0xfffffe000a84f168:  e9 a3 00 a9   stp	x9, x8, [sp, #0x8]
+0xfffffe000a84f16c:  ea 03 00 f9   str	x10, [sp]
+0xfffffe000a84f170:  60 79 fe f0   adrp	x0, 0xfffffe000777e000
+0xfffffe000a84f174:  00 cc 0c 91   add	x0, x0, #0x333 ; "%s::%s - VDO count: %u\n\n"
+0xfffffe000a84f178:  f0 8b 9f 97   bl	_IOLog
+0xfffffe000a84f17c:  ; loc_fffffe000a84f17c
+0xfffffe000a84f17c:  f0 02 40 f9   ldr	x16, [x23]
+0xfffffe000a84f180:  f1 03 17 aa   mov	x17, x23
+0xfffffe000a84f184:  31 b4 f9 f2   movk	x17, #0xcda1, lsl #0x30
+0xfffffe000a84f188:  30 1a c1 da   autda	x16, x17
+0xfffffe000a84f18c:  08 8e 42 f8   ldr	x8, [x16, #0x28]!
+0xfffffe000a84f190:  e9 03 10 aa   mov	x9, x16
+0xfffffe000a84f194:  e0 03 17 aa   mov	x0, x23
+0xfffffe000a84f198:  f1 03 09 aa   mov	x17, x9
+0xfffffe000a84f19c:  f1 50 e7 f2   movk	x17, #0x3a87, lsl #0x30
+0xfffffe000a84f1a0:  11 09 3f d7   blraa	x8, x17
+0xfffffe000a84f1a4:  ; loc_fffffe000a84f1a4
+0xfffffe000a84f1a4:  08 43 40 38   ldurb	w8, [x24, #0x4]
+0xfffffe000a84f1a8:  09 53 40 38   ldurb	w9, [x24, #0x5]
+0xfffffe000a84f1ac:  00 21 09 aa   orr	x0, x8, x9, lsl #0x8
+0xfffffe000a84f1b0:  01 02 80 52   mov	w1, #0x10
+0xfffffe000a84f1b4:  88 88 9e 97   bl	OSNumber::withNumber(unsigned long long, unsigned int)
+0xfffffe000a84f1b8:  00 04 00 b4   cbz	x0, loc_fffffe000a84f238 ; ⤵ 0x80
+0xfffffe000a84f1bc:  f7 03 00 aa   mov	x23, x0
+0xfffffe000a84f1c0:  70 02 40 f9   ldr	x16, [x19]
+0xfffffe000a84f1c4:  f1 03 13 aa   mov	x17, x19
+0xfffffe000a84f1c8:  31 b4 f9 f2   movk	x17, #0xcda1, lsl #0x30
+0xfffffe000a84f1cc:  30 1a c1 da   autda	x16, x17
+0xfffffe000a84f1d0:  11 40 80 d2   mov	x17, #0x200
+0xfffffe000a84f1d4:  10 02 11 8b   add	x16, x16, x17
+0xfffffe000a84f1d8:  08 02 40 f9   ldr	x8, [x16]
+0xfffffe000a84f1dc:  e9 03 10 aa   mov	x9, x16
+0xfffffe000a84f1e0:  61 79 fe f0   adrp	x1, 0xfffffe000777e000
+0xfffffe000a84f1e4:  21 64 0d 91   add	x1, x1, #0x359 ; "EP Length"
+0xfffffe000a84f1e8:  e0 03 13 aa   mov	x0, x19
+0xfffffe000a84f1ec:  e2 03 17 aa   mov	x2, x23
+0xfffffe000a84f1f0:  f1 03 09 aa   mov	x17, x9
+0xfffffe000a84f1f4:  71 64 f8 f2   movk	x17, #0xc323, lsl #0x30
+

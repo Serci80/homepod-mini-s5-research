@@ -1,0 +1,4 @@
+2026-07-11T19:25:09Z	event=phase2_start	present=yes	vid=0x05AC	pid=0x1281	product=Apple Mobile Device (Recovery Mode)	class=recovery_0x1281
+2026-07-11T19:25:09Z	event=INITIAL_0x1281	present=yes	vid=0x05AC	pid=0x1281	product=Apple Mobile Device (Recovery Mode)	class=recovery_0x1281
+2026-07-11T19:25:09Z	event=before_observe	present=yes	vid=0x05AC	pid=0x1281	product=Apple Mobile Device (Recovery Mode)	class=recovery_0x1281
+2026-07-11T19:27:09Z	event=after_observe	present=yes	vid=0x05AC	pid=0x1281	product=Apple Mobile Device (Recovery Mode)	class=recovery_0x1281

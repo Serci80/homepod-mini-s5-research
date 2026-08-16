@@ -1,0 +1,21 @@
+Executable=/usr/libexec/AdvancedCommandsMigrator
+Identifier=com.apple.AdvancedCommandsMigrator
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=763 flags=0x0(none) hashes=13+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=9b5ffb1b68bcde7759c63acc4642d39a35188c80
+CandidateCDHashFull sha256=9b5ffb1b68bcde7759c63acc4642d39a35188c80eafe322376abfd5f5ec397f7
+Hash choices=sha256
+CMSDigest=9b5ffb1b68bcde7759c63acc4642d39a35188c80eafe322376abfd5f5ec397f7
+CMSDigestType=2
+CDHash=9b5ffb1b68bcde7759c63acc4642d39a35188c80
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:31:58 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=84

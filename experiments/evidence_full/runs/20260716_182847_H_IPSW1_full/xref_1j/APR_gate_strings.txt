@@ -1,0 +1,80 @@
+ %-*s: soloSourceNearby=%s, enforceSoloAdvertising=%s
+ advertising=%s
+ allowFullBonjourAdvertisingOverAWDL=%s
+ allowOpenFullNANAdvertising=%s
+ allowOpenPartialNANAdvertising=%s
+ allowPartialBonjourAdvertisingOverAWDL=%s
+ allowSecurePartialNANAdvertising=%s
+### Add pairing public key to advertiser info failed: %#m
+### Enqueue frame to SBufConsumer sink %{ptr} failed, error: %#m
+### Failed to create advertisment array due to err: %#m
+### There is no AirPlay pairing identity to advertise...
+### There is no system pairing identity to advertise...
+### Unverified RTSP request denied: %.*s %.*s
+### [%{ptr}] BTLE advertiser [%{ptr}] activation failed: %@
+%@ Audio for SBufConsumer set up
+%@ Audio for SBufConsumer started
+%@ Audio for SBufConsumer stopped
+%@ Audio for SBufConsumer torn down
+%{ptr}: direct wired link on %@
++-+ AirPlay Advertiser state +-+
++[APAdvertiserBTLEManager stringForBTLEMode:]
++[APAdvertiserBTLEManager stringForBTLEState:]
+, bonjour=%s._%s._%s.
+-[APAdvertiserBTLEManager createBTLEAdvertiser]
+-[APAdvertiserBTLEManager createBTLEDiscoverer]
+-[APAdvertiserBTLEManager handleFoundDevice:]
+-[APAdvertiserBTLEManager handleLostDevice:withGoodbye:]
+-[APAdvertiserBTLEManager handleP2PSoloQueryTimerCancelled]
+-[APAdvertiserBTLEManager initWithEventContext:]
+-[APAdvertiserBTLEManager initWithEventContext:]_block_invoke_2
+-[APAdvertiserBTLEManager removeExpiredDevices]
+-[APAdvertiserBTLEManager removeLostDeviceWithIdentifier:]
+-[APAdvertiserBTLEManager setAccessControlType:]
+-[APAdvertiserBTLEManager setBTLEMode:]
+-[APAdvertiserBTLEManager setIsP2PAllowed:]
+-[APAdvertiserBTLEManager setProperty:withValue:]
+-[APAdvertiserBTLEManager setReceiverPort:]
+-[APAdvertiserBTLEManager setupEventHandlerState]
+-[APAdvertiserBTLEManager shouldScanForSourceWithScreenOff]
+-[APAdvertiserBTLEManager startAdvertising]
+-[APAdvertiserBTLEManager startAdvertising]_block_invoke
+-[APAdvertiserBTLEManager startAdvertising]_block_invoke_2
+-[APAdvertiserBTLEManager startMonitoringForNetworkChanges]
+-[APAdvertiserBTLEManager startMonitoringForNetworkChanges]_block_invoke
+-[APAdvertiserBTLEManager startMonitoringForNetworkChanges]_block_invoke_2
+-[APAdvertiserBTLEManager startMonitoringForNetworkChanges]_block_invoke_3
+-[APAdvertiserBTLEManager startP2PSoloQueryTimer]
+-[APAdvertiserBTLEManager startScanning]
+-[APAdvertiserBTLEManager startScanning]_block_invoke
+-[APAdvertiserBTLEManager start]
+-[APAdvertiserBTLEManager stopAdvertisingWithSeed:]
+-[APAdvertiserBTLEManager stopScanningWithSeed:]
+-[APAdvertiserBTLEManager stop]
+-[APAdvertiserBTLEManager updateLostLegacyDeviceTimer]
+-[APAdvertiserBTLEManager updatePreferences]
+-[APAdvertiserBTLEManager updateSupportsSoloAndForceReadFromPrefs:]
+-[APAdvertiserBTLEManager update]
+<APReceiverScreenSinkSBufConsumer %p %s>
+@"CBAdvertiser"
+@32@0:8^{OpaqueAPReceiverSystemInfo={__CFRuntimeBase=QAQ}@iiiiiii^{OpaqueAPAdvertiserInfo}C^{__CFDictionary}C^{__CFBoolean}[6C][16C]^{__CFString}CCC^{__CFString}^{__CFString}CC^{__CFString}CCC^{__CFString}C^{__CFString}^{__CFString}^{__CFString}^{__CFString}CCC^{__CFDictionary}qi^{__CFString}^{__CFString}C^{__CFString}^{__CFString}^{__CFString}CCCCCCCCCCCCii@[64c]*CCC^{__CFString}iCC[8c]Q^{__CFString}^{__CFString}[8c]C[64c]@Cii@^{__CFString}{CGSize=dd}{CGSize=dd}{CGSize=dd}^{__CFString}^{__CFString}^{__CFString}^{__CFString}iiCCCCCIf^{__CFNumber}^{__CFNumber}CC^{__CFData}@^{OpaqueAPSPowerAssertion}C^v^{__CFDictionary}^{__CFData}^{__CFDictionary}@^{OpaqueAPConnectivityHelper}@}16@24
+APAdvertiser
+APAdvertiserBTLEManager
+APAdvertiserBTLEManagerCreate
+APAdvertiserBTLEManagerEventQueue
+APAdvertiserBTLEManagerInternalQueue
+APAdvertiserCopyNANWifiStats
+APAdvertiserCopyNANWifiStats_block_invoke_2
+APAdvertiserCopyProperty
+APAdvertiserCreate
+APAdvertiserCreate_block_invoke
+APAdvertiserFlushBonjourRecords_block_invoke
+APAdvertiserInfo
+APAdvertiserInfoCopy
+APAdvertiserInfoCopyAirPlayDataWithNANServiceType
+APAdvertiserInfoCopyAirPlayP2PDataWithNANServiceType
+APAdvertiserInfoCopyClusterCompatibleAirPlayData
+APAdvertiserInfoCopyProperty
+APAdvertiserInfoCopyRAOPData
+APAdvertiserInfoCreate
+APAdvertiserInfoCreateAPSFeaturesFromTXTRecordEx

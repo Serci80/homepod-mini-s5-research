@@ -1,0 +1,21 @@
+Executable=/System/Library/PrivateFrameworks/NotesUI.framework/Versions/A/XPCServices/com.apple.Notes.HTMLConverter.xpc/Contents/MacOS/com.apple.Notes.HTMLConverter
+Identifier=com.apple.Notes.HTMLConverter
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=758 flags=0x0(none) hashes=13+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=f87505c5c30b6ca29fd165b9a529ae9c88ed4210
+CandidateCDHashFull sha256=f87505c5c30b6ca29fd165b9a529ae9c88ed4210c1c7a7a4af94ba7c1b7bcde1
+Hash choices=sha256
+CMSDigest=f87505c5c30b6ca29fd165b9a529ae9c88ed4210c1c7a7a4af94ba7c1b7bcde1
+CMSDigestType=2
+CDHash=f87505c5c30b6ca29fd165b9a529ae9c88ed4210
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=12 Nov 2025 at 6:46:06 AM
+Info.plist entries=22
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=80

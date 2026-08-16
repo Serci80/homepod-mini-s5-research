@@ -1,0 +1,2 @@
+=== TimeSync HasWired ===
+718:HasWiredEthernetLinkActive

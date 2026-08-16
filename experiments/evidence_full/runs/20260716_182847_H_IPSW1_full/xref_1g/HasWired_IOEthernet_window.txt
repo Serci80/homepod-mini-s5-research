@@ -1,0 +1,142 @@
+=====
+GrandmasterChangesCounter
+ASPath
+NULL == eventPayload
+NULL == eventName
+ifName != NULL
+userClient != NULL
+daemonClient != NULL
+fSyncClients != nullptr
+fSyncClientsLock != nullptr
+index < SYNC_ARRAY_SIZE
+CoreAudioReanchors
+updateNtpAnchorOffset
+IOTimeSyncLocalClockPort
+site.IOTimeSyncLocalClockPort
+/Library/Caches/com.apple.xbs/<UUID_REDACTED>/TemporaryDirectory.S53Xb3/Sources/TimeSync_kext/IOgPTPPlugin/IOTimeSyncLocalClockPort.cpp
+fStartStopLock != nullptr
+NULL == fTranslationService
+timesync_priority1
+timesync_priority2
+timesync-preferred-gm
+  %s(%s): Removing general notifier %p for local clock port %p free
+NULL == fGeneralNotifier
+  %s(%s): Created general notifier %p for local clock port %p
+  %s(%s): Removing general notifier %p for local clock port %p start cleanup
+  %s(%s): Removing general notifier %p for local clock port %p stop
+IOPMPowerSource
+NULL == matchDict
+NULL == powerSource
+BatteryPowered
+ExternalPowerConnected
+HasWiredEthernetLinkActive
+HasEthernetHardwareTimestamping
+HasWiFiHardwareTimestamping
+IOTimeSyncFDEtEPort
+site.IOTimeSyncFDEtEPort
+NULL == fSyncTimeLine
+/Library/Caches/com.apple.xbs/<UUID_REDACTED>/TemporaryDirectory.S53Xb3/Sources/TimeSync_kext/IOgPTPPlugin/IOTimeSyncFDEtEPort.cpp
+NULL == fLFSyncTimeLine
+NULL == fSyncProcessingLock
+NULL == fDelayTimeoutTimer
+timesync_log_lucky_filter_ete
+enabled
+disabled
+timesync_lucky_filter
+timesync_lucky_filter_random_parameters
+timesync_lucky_filter_window_size
+timesync_lucky_filter_per_cent
+timesync_lucky_filter_ceiling_method
+timesync_delay_limit
+IOTimeSyncUnicastUDPv6PtPPort
+site.IOTimeSyncUnicastUDPv6PtPPort
+1211111212221212112112112222222222221221111122222222221211222211222112222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222212222222212212222222222222222222222222222222222222222222222212122222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222221222222222222222222222222222222
+%s[%s]_%02x%02x:%02x%02x:%02x%02x:%02x%02x:%02x%02x:%02x%02x:%02x%02x:%02x%02x_%u
+/Library/Caches/com.apple.xbs/<UUID_REDACTED>/TemporaryDirectory.S53Xb3/Sources/TimeSync_kext/IOgPTPPlugin/IOTimeSyncUnicastUDPv6PtPPort.cpp
+fProvider->myIPv6AddressForAddress(fDestinationIPAddress, sourceIPAddress) != 0
+IOTimeSyncUserFilteredServiceDaemonClient
+site.IOTimeSyncUserFilteredServiceDaemonClient
+121111121222121211122111
+NULL == fIOTimeSyncUserFilteredService
+/Library/Caches/com.apple.xbs/<UUID_REDACTED>/TemporaryDirectory.S53Xb3/Sources/TimeSync_kext/IOgPTPPlugin/IOTimeSyncUserFilteredServiceDaemonClient.cpp
+IOTimeSyncDomainDaemonClient
+site.IOTimeSyncDomainDaemonClient
+12111112122212121112211111111111111111111
+/Library/Caches/com.apple.xbs/<UUID_REDACTED>/TemporaryDirectory.S53Xb3/Sources/TimeSync_kext/IOgPTPPlugin/IOTimeSyncDomainDaemonClient.cpp
+NULL == timeSyncDomain
+RefCount
+MACAddress
+IFName
+IPAddress
+result
+!refCountObj
+NULL == entry
+IOTimeSyncTimeOfDayAnchorPort
+site.IOTimeSyncTimeOfDayAnchorPort
+1211111212221212112112112222222222221221111221222222222212222
+MachTimeOffset
+NtpAnchorOffsetNsec
+LocalClockSourceFromNTP
+IOTimeSyncgPTPManager
+site.IOTimeSyncgPTPManager
+121111121222121211111111111111111211211211111112222222222222112112111112122222111112112112222
+NULL == fStartStopLock
+/Library/Caches/com.apple.xbs/<UUID_REDACTED>/TemporaryDirectory.S53Xb3/Sources/TimeSync_kext/IOgPTPPlugin/IOTimeSyncgPTPManager.cpp
+NULL == fInterfaceControllerAdapterReferenceCountsLock
+NULL == fInterfaceInterfaceAdapterReferenceCountsLock
+NULL == fInterfacePortManagerReferenceCountsLock
+NULL == fDomainsLock
+NULL == fInterfaceControllerAdapterReferenceCounts
+NULL == fControllerControllerAdapterReferenceCounts
+NULL == fInterfaceControllerAdapters
+NULL == fControllerControllerAdapters
+NULL == fInterfaceInterfaceAdapterReferenceCounts
+NULL == fInterfaceInterfaceAdapters
+NULL == fInterfacePortManagerReferenceCounts
+NULL == fInterfacePortManagers
+NULL == fDomains
+fTSNBSDInterfaces != nullptr
+NULL == fUsedUDPPortNumbers
+NULL == fUDPPortNumbersLock
+NULL == fUsedUDPP2PPortNumbers
+NULL == fUDPP2PPortNumbersLock
+NULL == fUsedLinkLayerPortNumbers
+NULL == fLinkLayerPortNumbersLock
+NULL == fUDPSocketLock
+NULL == fTemperatureTimer
+NULL == fUTCOffsetsLock
+timesync_softdma
+timesync_support_copresence_domain
+timesync_test_interface
+timesync
+matchingDictionary != nullptr
+oscillator-type
+frequency-tolerance-lower
+frequency-tolerance-upper
+frequency-stability-lower
+frequency-stability-upper
+NULL == fClockManager
+TemperatureSensorName
+IOHIDEventService
+NULL == matching
+Product
+NULL == matchingService
+NULL == fTemperatureEventSource
+SystemDomainIdentifier
+IOEthernetInterface
+NULL == fInterfaceTerminatedNotifier
+IOEthernetController
+NULL == fControllerTerminatedNotifier
+TSNInterface
+NULL == fTSNInterfaceMatchedNotifier
+IO80211Controller
+WantsgPTPServices
+addControllerAdapterForController
+WantsTimeSync
+TimeSyncRequired
+removeControllerAdapterForController
+addControllerAdapterForInterface
+IOSkywalkLegacyEthernetInterface
+IOSkywalkLegacyEthernet
+removeControllerAdapterForInterface
+ifName != nullptr

@@ -1,0 +1,18 @@
+======== TEST_REPORT T-S1 ========
+title=Cold-boot USB enumeration
+status=RUN
+hardware_mode=single_usb_c
+time_end=2026-07-10T15:41:48Z
+
+--- Änderungen (CHANGE) ---
+(keine)
+
+--- Alerts ---
+(keine)
+
+--- Endzustand ---
+STATE ts=2026-07-10T15:40:17Z hp=absent absent prod=na speed=na ncm=no ifc=na apple_all=none remotectl_ncm=0
+
+--- Bewertung ---
+Kein messbarer Zustandswechsel in Beobachtungsfenstern
+======== END_REPORT T-S1 ========

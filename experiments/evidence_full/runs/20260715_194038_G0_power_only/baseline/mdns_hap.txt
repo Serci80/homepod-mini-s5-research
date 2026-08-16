@@ -1,0 +1,7 @@
+Browsing for _hap._tcp.local.
+DATE: ---Wed 15 Jul 2026---
+19:40:59.841  ...STARTING...
+Timestamp     A/R    Flags  if Domain               Service Type         Instance Name
+19:40:59.843  Add        3  20 local.               _hap._tcp.           HomePodSensor 138543
+19:40:59.843  Add        3  21 local.               _hap._tcp.           HomePodSensor 138543
+19:40:59.843  Add        2  11 local.               _hap._tcp.           HomePodSensor 138543

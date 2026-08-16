@@ -1,0 +1,21 @@
+Executable=/usr/libexec/cups/filter/cgbannertopdf
+Identifier=com.apple.cgbannertopdf
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=752 flags=0x0(none) hashes=18+2 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=4867dabc41f8120e44abd2091a00f066e62a0b62
+CandidateCDHashFull sha256=4867dabc41f8120e44abd2091a00f066e62a0b6266e94a371a0049f11c750047
+Hash choices=sha256
+CMSDigest=4867dabc41f8120e44abd2091a00f066e62a0b6266e94a371a0049f11c750047
+CMSDigestType=2
+CDHash=4867dabc41f8120e44abd2091a00f066e62a0b62
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:18:02 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=72

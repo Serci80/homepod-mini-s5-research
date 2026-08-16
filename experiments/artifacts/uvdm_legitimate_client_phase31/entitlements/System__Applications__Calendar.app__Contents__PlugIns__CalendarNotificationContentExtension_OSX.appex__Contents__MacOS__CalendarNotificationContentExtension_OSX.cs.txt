@@ -1,0 +1,21 @@
+Executable=/System/Applications/Calendar.app/Contents/PlugIns/CalendarNotificationContentExtension_OSX.appex/Contents/MacOS/CalendarNotificationContentExtension_OSX
+Identifier=com.apple.iCal.CalendarNotificationContentExtention-OSX
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=912 flags=0x0(none) hashes=17+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=9d1000fb816c01de57c220cc7c5368f0c49f6ebe
+CandidateCDHashFull sha256=9d1000fb816c01de57c220cc7c5368f0c49f6ebee7afd0c3ba9e92a10bda0475
+Hash choices=sha256
+CMSDigest=9d1000fb816c01de57c220cc7c5368f0c49f6ebee7afd0c3ba9e92a10bda0475
+CMSDigestType=2
+CDHash=9d1000fb816c01de57c220cc7c5368f0c49f6ebe
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 9:20:12 AM
+Info.plist entries=22
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=104

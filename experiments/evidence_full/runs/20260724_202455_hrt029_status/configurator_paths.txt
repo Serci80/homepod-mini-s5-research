@@ -1,0 +1,1 @@
+ls: /Applications/Apple Configurator.app: No such file or directory

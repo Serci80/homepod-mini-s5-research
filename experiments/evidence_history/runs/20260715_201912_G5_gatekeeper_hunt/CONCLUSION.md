@@ -20,9 +20,9 @@ Höchster Erkenntnisgewinn: prüfen, ob **HostAttached** der Gatekeeper ist, und
 | USB | `0x12B0`, Sink **500** | BEWIESEN |
 | HostAttached / TrustedHostAttached | **true** | BEWIESEN |
 | ExternalConnected | **true** | BEWIESEN |
-| `dns-sd -L Wohnzimmer (2) _airplay` | **erreichbar**, `model=AudioAccessory5,1`, **flags=`0x180404`** | BEWIESEN |
-| `dns-sd -L …@Wohnzimmer (2) _raop` | **erreichbar**, `sf=0x180404`, `am=AudioAccessory5,1` | BEWIESEN |
-| Browse `_airplay` 12s | **kein** Eintrag `Wohnzimmer (2)` (nur AppleTV/Mac/Samuel) | BEWIESEN |
+| `dns-sd -L <DEVICE_NAME> _airplay` | **erreichbar**, `model=AudioAccessory5,1`, **flags=`0x180404`** | BEWIESEN |
+| `dns-sd -L …@<DEVICE_NAME> _raop` | **erreichbar**, `sf=0x180404`, `am=AudioAccessory5,1` | BEWIESEN |
+| Browse `_airplay` 12s | **kein** Eintrag `<DEVICE_NAME>` (nur AppleTV/Mac/Samuel) | BEWIESEN |
 
 ---
 
@@ -75,7 +75,7 @@ Differenz flags: `0x180404 − 0x80404 = 0x100000` (zusätzliches Bit unter Mac-
 **G5b – Timing-Korrelation (non-destruktiv):**  
 Mac-USB ab → 90s Power-only (AirPlay Browse+Resolve+flags) → Mac an → alle 10s Resolve/Browse/flags für 2 Min.  
 
-Erwartet: Moment des Flag-Wechsels `0x80404→0x180404` und ob Browse jemals `Wohnzimmer (2)` zeigt.  
+Erwartet: Moment des Flag-Wechsels `0x80404→0x180404` und ob Browse jemals `<DEVICE_NAME>` zeigt.  
 
 **Recovery/Restore:** derzeit **kein** Erkenntnisgewinn für Gatekeeper → aufgeschoben.
 

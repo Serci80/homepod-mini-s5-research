@@ -1,0 +1,132 @@
+   • Loading symbol cache file...
+
+_AirPlayReceiverServerControl
+0x1aa41fc38:  7f 23 03 d5   pacibsp
+0x1aa41fc3c:  ff 43 02 d1   sub	sp, sp, #0x90
+0x1aa41fc40:  f8 5f 05 a9   stp	x24, x23, [sp, #0x50]
+0x1aa41fc44:  f6 57 06 a9   stp	x22, x21, [sp, #0x60]
+0x1aa41fc48:  f4 4f 07 a9   stp	x20, x19, [sp, #0x70]
+0x1aa41fc4c:  fd 7b 08 a9   stp	fp, lr, [sp, #0x80]
+0x1aa41fc50:  fd 03 02 91   add	fp, sp, #0x80
+0x1aa41fc54:  f8 03 05 aa   mov	x24, x5
+0x1aa41fc58:  f4 03 04 aa   mov	x20, x4
+0x1aa41fc5c:  f5 03 03 aa   mov	x21, x3
+0x1aa41fc60:  f6 03 02 aa   mov	x22, x2
+0x1aa41fc64:  f7 03 01 aa   mov	x23, x1
+0x1aa41fc68:  f3 03 00 aa   mov	x19, x0
+0x1aa41fc6c:  e1 25 25 90   adrp	x1, 0x1f48db000
+0x1aa41fc70:  21 80 38 91   add	x1, x1, #0xe20 ; _ptr.__NSCFConstantString
+0x1aa41fc74:  e0 03 02 aa   mov	x0, x2
+0x1aa41fc78:  c6 6a 19 95   bl	_CFEqual_stub
+0x1aa41fc7c:  40 03 00 34   cbz	w0, loc_1aa41fce4 ; ⤵ 0x68
+0x1aa41fc80:  68 f2 41 39   ldrb	w8, [x19, #0x7c]
+0x1aa41fc84:  c8 02 00 34   cbz	w8, loc_1aa41fcdc ; ⤵ 0x58
+0x1aa41fc88:  e2 65 85 d2   mov	x2, #0x2b2f
+0x1aa41fc8c:  62 5f bf f2   movk	x2, #0xfafb, lsl #0x10
+0x1aa41fc90:  02 08 c0 f2   movk	x2, #0x40, lsl #0x20
+0x1aa41fc94:  c2 00 e0 f2   movk	x2, #0x6, lsl #0x30
+0x1aa41fc98:  20 00 80 52   mov	w0, #0x1
+0x1aa41fc9c:  01 02 80 52   mov	w1, #0x10
+0x1aa41fca0:  c8 71 19 95   bl	_malloc_type_calloc_stub
+0x1aa41fca4:  c0 1a 00 b4   cbz	x0, loc_1aa41fffc ; ⤵ 0x358
+0x1aa41fca8:  f5 03 00 aa   mov	x21, x0
+0x1aa41fcac:  13 50 00 a9   stp	x19, x20, [x0]
+0x1aa41fcb0:  e0 03 13 aa   mov	x0, x19
+0x1aa41fcb4:  67 6b 19 95   bl	_CFRetain_stub
+0x1aa41fcb8:  e0 03 14 aa   mov	x0, x20
+0x1aa41fcbc:  65 6b 19 95   bl	_CFRetain_stub
+0x1aa41fcc0:  60 26 40 f9   ldr	x0, [x19, #0x48]
+0x1aa41fcc4:  10 00 00 b0   adrp	x16, 0x1aa420000
+0x1aa41fcc8:  10 32 13 91   add	x16, x16, #0x4cc ; __HandleVolumeUpdate
+0x1aa41fccc:  f0 23 c1 da   paciza	x16
+0x1aa41fcd0:  e2 03 10 aa   mov	x2, x16
+0x1aa41fcd4:  e1 03 15 aa   mov	x1, x21
+0x1aa41fcd8:  59 92 05 94   bl	j__dispatch_async_f
+0x1aa41fcdc:  ; loc_1aa41fcdc
+0x1aa41fcdc:  14 00 80 52   mov	w20, #0
+0x1aa41fce0:  4b 00 00 14   b	loc_1aa41fe0c ; ⤵ 0x12c
+0x1aa41fce4:  ; loc_1aa41fce4
+0x1aa41fce4:  e1 25 25 f0   adrp	x1, 0x1f48de000
+0x1aa41fce8:  21 00 0d 91   add	x1, x1, #0x340
+0x1aa41fcec:  e0 03 16 aa   mov	x0, x22
+0x1aa41fcf0:  a8 6a 19 95   bl	j__CFEqual
+0x1aa41fcf4:  40 02 00 34   cbz	w0, loc_1aa41fd3c ; ⤵ 0x48
+0x1aa41fcf8:  48 45 23 90   adrp	x8, 0x1f0cc7000
+0x1aa41fcfc:  08 f1 42 b9   ldr	w8, [x8, #0x2f0] ; "\xff\xff\xff\xff2"
+0x1aa41fd00:  1f 51 00 71   cmp	w8, #0x14
+0x1aa41fd04:  6c 07 00 54   b.gt	loc_1aa41fdf0 ; ⤵ 0xec
+0x1aa41fd08:  54 06 80 52   mov	w20, #0x32
+0x1aa41fd0c:  14 40 a0 72   movk	w20, #0x200, lsl #0x10
+0x1aa41fd10:  1f 05 00 31   cmn	w8, #0x1
+0x1aa41fd14:  40 06 00 54   b.eq	loc_1aa41fddc ; ⤵ 0xc8
+0x1aa41fd18:  ; loc_1aa41fd18
+0x1aa41fd18:  82 7a 00 51   sub	w2, w20, #0x1e
+0x1aa41fd1c:  40 45 23 90   adrp	x0, 0x1f0cc7000
+0x1aa41fd20:  00 c0 0b 91   add	x0, x0, #0x2f0 ; "\xff\xff\xff\xff2"
+0x1aa41fd24:  81 0d 00 d0   adrp	x1, 0x1aa5d1000
+0x1aa41fd28:  21 80 1a 91   add	x1, x1, #0x6a0 ; "OSStatus AirPlayReceiverServerControl(CFTypeRef, uint32_t, CFStringRef, CFTypeRef, CFDictionaryRef, CFDictionaryRef *)"
+0x1aa41fd2c:  83 0d 00 d0   adrp	x3, 0x1aa5d1000
+0x1aa41fd30:  63 5c 1c 91   add	x3, x3, #0x717 ; "Clearing PIN\n"
+0x1aa41fd34:  0b 6f 19 95   bl	j__LogPrintF
+0x1aa41fd38:  2e 00 00 14   b	loc_1aa41fdf0 ; ⤵ 0xb8
+0x1aa41fd3c:  ; loc_1aa41fd3c
+0x1aa41fd3c:  e1 25 25 90   adrp	x1, 0x1f48db000
+0x1aa41fd40:  21 00 3a 91   add	x1, x1, #0xe80
+0x1aa41fd44:  e0 03 16 aa   mov	x0, x22
+0x1aa41fd48:  92 6a 19 95   bl	j__CFEqual
+0x1aa41fd4c:  60 02 00 34   cbz	w0, loc_1aa41fd98 ; ⤵ 0x4c
+0x1aa41fd50:  68 f6 41 39   ldrb	w8, [x19, #0x7d]
+0x1aa41fd54:  48 fc ff 34   cbz	w8, loc_1aa41fcdc ; ⤴ -0x78
+0x1aa41fd58:  48 45 23 90   adrp	x8, 0x1f0cc7000
+0x1aa41fd5c:  08 f1 42 b9   ldr	w8, [x8, #0x2f0] ; "\xff\xff\xff\xff2"
+0x1aa41fd60:  1f c9 00 71   cmp	w8, #0x32
+0x1aa41fd64:  cc 08 00 54   b.gt	loc_1aa41fe7c ; ⤵ 0x118
+0x1aa41fd68:  1f 05 00 31   cmn	w8, #0x1
+0x1aa41fd6c:  c0 07 00 54   b.eq	loc_1aa41fe64 ; ⤵ 0xf8
+0x1aa41fd70:  40 45 23 90   adrp	x0, 0x1f0cc7000
+0x1aa41fd74:  00 c0 0b 91   add	x0, x0, #0x2f0 ; "\xff\xff\xff\xff2"
+0x1aa41fd78:  81 0d 00 d0   adrp	x1, 0x1aa5d1000
+0x1aa41fd7c:  21 80 1a 91   add	x1, x1, #0x6a0 ; "OSStatus AirPlayReceiverServerControl(CFTypeRef, uint32_t, CFStringRef, CFTypeRef, CFDictionaryRef, CFDictionaryRef *)"
+0x1aa41fd80:  83 0d 00 d0   adrp	x3, 0x1aa5d1000
+0x1aa41fd84:  63 94 1c 91   add	x3, x3, #0x725 ; "Prefs changed\n"
+0x1aa41fd88:  42 06 80 52   mov	w2, #0x32
+0x1aa41fd8c:  02 40 a0 72   movk	w2, #0x200, lsl #0x10
+0x1aa41fd90:  f4 6e 19 95   bl	j__LogPrintF
+0x1aa41fd94:  3a 00 00 14   b	loc_1aa41fe7c ; ⤵ 0xe8
+0x1aa41fd98:  ; loc_1aa41fd98
+0x1aa41fd98:  e1 25 25 f0   adrp	x1, 0x1f48de000
+0x1aa41fd9c:  21 80 0d 91   add	x1, x1, #0x360
+0x1aa41fda0:  e0 03 16 aa   mov	x0, x22
+0x1aa41fda4:  7b 6a 19 95   bl	j__CFEqual
+0x1aa41fda8:  00 04 00 34   cbz	w0, loc_1aa41fe28 ; ⤵ 0x80
+0x1aa41fdac:  28 00 80 52   mov	w8, #0x1
+0x1aa41fdb0:  68 f6 01 39   strb	w8, [x19, #0x7d]
+0x1aa41fdb4:  bf 67 19 95   bl	j__APSSettingsSynchronize
+0x1aa41fdb8:  e1 25 25 90   adrp	x1, 0x1f48db000
+0x1aa41fdbc:  21 80 3d 91   add	x1, x1, #0xf60
+0x1aa41fdc0:  e0 03 13 aa   mov	x0, x19
+0x1aa41fdc4:  02 00 80 d2   mov	x2, #0
+0x1aa41fdc8:  03 00 80 d2   mov	x3, #0
+0x1aa41fdcc:  dc e3 03 94   bl	0x1aa518d3c
+0x1aa41fdd0:  e0 03 13 aa   mov	x0, x19
+0x1aa41fdd4:  ff 11 04 94   bl	0x1aa5245d0
+0x1aa41fdd8:  c1 ff ff 17   b	loc_1aa41fcdc ; ⤴ -0xfc
+0x1aa41fddc:  ; loc_1aa41fddc
+0x1aa41fddc:  81 7a 00 51   sub	w1, w20, #0x1e
+0x1aa41fde0:  40 45 23 90   adrp	x0, 0x1f0cc7000
+0x1aa41fde4:  00 c0 0b 91   add	x0, x0, #0x2f0 ; "\xff\xff\xff\xff2"
+0x1aa41fde8:  72 70 19 95   bl	j___LogCategory_Initialize
+0x1aa41fdec:  60 f9 ff 35   cbnz	w0, loc_1aa41fd18 ; ⤴ -0xd4
+0x1aa41fdf0:  ; loc_1aa41fdf0
+0x1aa41fdf0:  60 4e 40 f9   ldr	x0, [x19, #0x98]
+0x1aa41fdf4:  e2 25 25 b0   adrp	x2, 0x1f48dc000
+0x1aa41fdf8:  42 00 33 91   add	x2, x2, #0xcc0
+0x1aa41fdfc:  04 00 80 d2   mov	x4, #0
+0x1aa41fe00:  1f 0e 00 94   bl	0x1aa42367c
+0x1aa41fe04:  f4 03 00 aa   mov	x20, x0
+0x1aa41fe08:  a0 12 00 35   cbnz	w0, loc_1aa42005c ; ⤵ 0x254
+0x1aa41fe0c:  ; loc_1aa41fe0c
+0x1aa41fe0c:  e0 03 14 aa   mov	x0, x20
+0x1aa41fe10:  fd 7b 48 a9   ldp	fp, lr, [sp, #0x80]
+0x1aa41fe14:  f4 4f 47 a9   ldp	x20, x19, [sp, #0x70]
+

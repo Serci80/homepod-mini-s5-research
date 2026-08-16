@@ -1,0 +1,21 @@
+Executable=/usr/libexec/apache2/mod_hfs_apple.so
+Identifier=com.apple.mod_hfs_apple
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=592 flags=0x0(none) hashes=13+2 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=e37a7fe4375803d709d0bcf8084e7bbfc02078c7
+CandidateCDHashFull sha256=e37a7fe4375803d709d0bcf8084e7bbfc02078c757bb5a7c4c8ff32096caa340
+Hash choices=sha256
+CMSDigest=e37a7fe4375803d709d0bcf8084e7bbfc02078c757bb5a7c4c8ff32096caa340
+CMSDigestType=2
+CDHash=e37a7fe4375803d709d0bcf8084e7bbfc02078c7
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 2:40:20 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=72

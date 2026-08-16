@@ -1,0 +1,21 @@
+Executable=/Applications/Adobe Acrobat Reader.app/Contents/Plugins/eBook.acroplugin/Contents/MacOS/eBook
+Identifier=com.adobe.AcrobatPlugin.eBook
+Format=bundle with Mach-O universal (x86_64 arm64)
+CodeDirectory v=20500 size=905 flags=0x10000(runtime) hashes=21+3 location=embedded
+Hash type=sha256 size=32
+CandidateCDHash sha256=74f049cce0aa066189ba9190b6e4cbd5eb187f98
+CandidateCDHashFull sha256=74f049cce0aa066189ba9190b6e4cbd5eb187f98cc2afd743daeadbfba177921
+Hash choices=sha256
+CMSDigest=74f049cce0aa066189ba9190b6e4cbd5eb187f98cc2afd743daeadbfba177921
+CMSDigestType=2
+CDHash=74f049cce0aa066189ba9190b6e4cbd5eb187f98
+Signature size=8990
+Authority=Developer ID Application: Adobe Inc. (JQ525L2MZD)
+Authority=Developer ID Certification Authority
+Authority=Apple Root CA
+Timestamp=22 Jul 2026 at 1:22:21 AM
+Info.plist entries=25
+TeamIdentifier=JQ525L2MZD
+Runtime Version=26.0.0
+Sealed Resources version=2 rules=13 files=22
+Internal requirements count=1 size=180

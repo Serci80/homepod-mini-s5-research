@@ -1,0 +1,21 @@
+Executable=/Applications/Adobe Acrobat Reader.app/Contents/Plugins/Search.acroplugin/Contents/MacOS/Search
+Identifier=com.adobe.AcrobatPlugin.Search
+Format=bundle with Mach-O universal (x86_64 arm64)
+CodeDirectory v=20500 size=4298 flags=0x10000(runtime) hashes=127+3 location=embedded
+Hash type=sha256 size=32
+CandidateCDHash sha256=409c1dfb23f6fde3474486d1fd98f87919760e0a
+CandidateCDHashFull sha256=409c1dfb23f6fde3474486d1fd98f87919760e0ac8311f65890c760655f245be
+Hash choices=sha256
+CMSDigest=409c1dfb23f6fde3474486d1fd98f87919760e0ac8311f65890c760655f245be
+CMSDigestType=2
+CDHash=409c1dfb23f6fde3474486d1fd98f87919760e0a
+Signature size=8990
+Authority=Developer ID Application: Adobe Inc. (JQ525L2MZD)
+Authority=Developer ID Certification Authority
+Authority=Apple Root CA
+Timestamp=22 Jul 2026 at 1:22:39 AM
+Info.plist entries=25
+TeamIdentifier=JQ525L2MZD
+Runtime Version=26.0.0
+Sealed Resources version=2 rules=13 files=26
+Internal requirements count=1 size=180

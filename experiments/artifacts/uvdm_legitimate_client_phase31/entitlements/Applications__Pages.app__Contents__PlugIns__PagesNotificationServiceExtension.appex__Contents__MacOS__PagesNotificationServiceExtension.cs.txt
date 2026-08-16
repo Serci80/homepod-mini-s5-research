@@ -1,0 +1,21 @@
+Executable=/Applications/Pages.app/Contents/PlugIns/PagesNotificationServiceExtension.appex/Contents/MacOS/PagesNotificationServiceExtension
+Identifier=com.apple.iWork.Pages.PagesNotificationServiceExtension
+Format=bundle with Mach-O universal (x86_64 arm64)
+CodeDirectory v=20400 size=987 flags=0x0(none) hashes=19+7 location=embedded
+Hash type=sha256 size=32
+CandidateCDHash sha1=49e53425def7d61d0ec92d4e16563ccfb26b34b8
+CandidateCDHashFull sha1=49e53425def7d61d0ec92d4e16563ccfb26b34b8
+CandidateCDHash sha256=9d43a3923202f54311223dd0f546e26c414daa4b
+CandidateCDHashFull sha256=9d43a3923202f54311223dd0f546e26c414daa4b8c2013d0cc536160391dc003
+Hash choices=sha1,sha256
+CMSDigest=875e6d0d4b0556ede289b8039e8a7d1e64ea11a743b7d49602db216ac3be1fe1
+CMSDigestType=2
+CDHash=9d43a3923202f54311223dd0f546e26c414daa4b
+Signature size=4797
+Authority=Apple Mac OS Application Signing
+Authority=Apple Worldwide Developer Relations Certification Authority
+Authority=Apple Root CA
+Info.plist entries=21
+TeamIdentifier=74J34U3R6X
+Sealed Resources version=2 rules=13 files=40
+Internal requirements count=1 size=256

@@ -1,0 +1,1 @@
+Mac ab, nur Netzteil, AirPlay ok → echo READY > /Users/<USER>/Desktop/HomePod_Recovery_Research/evidence/runs/CUE_G3_POST_POWER.txt

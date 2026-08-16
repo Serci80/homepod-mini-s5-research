@@ -1,0 +1,17 @@
+PROBE_START
+TARGET_PRODUCT_TYPE	AudioAccessory5,1
+TARGET_UDID	<YOUR_UDID>
+SOURCE	Lockdown GetValue via MobileDevice
+SUBSCRIBE_WITH_OPTIONS	err=0
+SELECTED_UDID	<YOUR_UDID>
+INTERFACE_TYPE	1
+AMDeviceIsPaired	1
+AMDeviceConnect	0
+AMDeviceStartSession	0
+SESSION_BUILT	yes
+PAIRING_ACCEPTED	ja
+KEY	ProductType	FAIL	type=-	value=-	api=AMDeviceCopyValueWithError	amd_err=0x7507d170	detail=-
+UNEXPECTED	ProductType_query_failed	rc=1963446640
+AMDeviceStopSession	0
+AMDeviceDisconnect	0
+PROBE_END	unexpected=yes

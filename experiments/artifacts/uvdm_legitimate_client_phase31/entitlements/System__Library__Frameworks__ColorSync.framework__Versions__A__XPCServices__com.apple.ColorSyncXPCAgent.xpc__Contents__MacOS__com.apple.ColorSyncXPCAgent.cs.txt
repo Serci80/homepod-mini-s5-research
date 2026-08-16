@@ -1,0 +1,21 @@
+Executable=/System/Library/Frameworks/ColorSync.framework/Versions/A/XPCServices/com.apple.ColorSyncXPCAgent.xpc/Contents/MacOS/com.apple.ColorSyncXPCAgent
+Identifier=com.apple.ColorSyncXPCAgent
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=532 flags=0x0(none) hashes=10+3 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=9f58e2df42b0a93a4b5317f8d6f2840888235e92
+CandidateCDHashFull sha256=9f58e2df42b0a93a4b5317f8d6f2840888235e92d7a67dc5ffa16592ad66a879
+Hash choices=sha256
+CMSDigest=9f58e2df42b0a93a4b5317f8d6f2840888235e92d7a67dc5ffa16592ad66a879
+CMSDigestType=2
+CDHash=9f58e2df42b0a93a4b5317f8d6f2840888235e92
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=11 Nov 2025 at 8:13:30 AM
+Info.plist entries=21
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=76

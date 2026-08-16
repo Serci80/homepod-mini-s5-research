@@ -1,0 +1,70 @@
+=== defaults domains AMP/Finder/iTunes/MobileDevice ===
+ com.apple.AMPDevicesAgent
+ com.apple.AMPLibraryAgent
+ com.apple.AppleMediaServices
+ com.apple.AppleMediaServices.notbackedup
+ com.apple.MobileDeviceCrashCopy
+ com.apple.PairedDevices
+ com.apple.amp.mediasharingd
+ com.apple.finder
+ com.apple.iTunes
+ com.apple.itunescloud
+ com.apple.itunescloud.daemon
+ com.apple.itunescloudd
+ com.apple.itunesstored
+=== iOSDevicesExcludedFromSidebar / related ===
+{
+    MobileDeviceSoftwareUpdateQueue =     {
+    };
+    debugAssertCategoriesEnabled = 0;
+    debugAssertCategoriesVersion = 3;
+    persistentUserID = "-3924069063528237378";
+    updateLevel = 52;
+    userMaxConcurrentDownloads = 3;
+}
+2026-07-18 12:22:49.667 defaults[1586:36387] 
+Domain com.apple.amp.devicesui does not exist
+            ContainerShowSidebar = 1;
+            ShowSidebar = 1;
+    "FK_AppCentricShowSidebar" = 1;
+    "FK_SidebarWidth" = 219;
+    "FK_SidebarWidth2" = 149;
+            name = "homepod_trace_20260711_124203";
+            name = "homepod_install_trace_20260711_143512";
+            name = "HomePod_Recovery_Research";
+            name = "HomePod_Audio_Research_Working";
+    FXSidebarUpgradedToSixteen = 1;
+    FXSidebarUpgradedToTenFourteen = 1;
+    FXSidebarUpgradedToTenTen = 1;
+            ContainerShowSidebar = 1;
+            ShowSidebar = 1;
+            ContainerShowSidebar = 1;
+            ShowSidebar = 1;
+            ContainerShowSidebar = 1;
+            ShowSidebar = 1;
+            ContainerShowSidebar = 1;
+            ShowSidebar = 1;
+    ShowSidebar = 1;
+    SidebarDevicesSectionDisclosedState = 1;
+    SidebarShowingSignedIntoiCloud = 0;
+    SidebarShowingiCloudDesktop = 0;
+    SidebarTagsSctionDisclosedState = 0;
+    SidebarWidth = 170;
+    SidebarWidth2 = 157;
+            ContainerShowSidebar = 1;
+            ShowSidebar = 1;
+            ContainerShowSidebar = 1;
+            ShowSidebar = 1;
+    iOSDevicesExcludedFromSidebar =     (
+{
+    MobileDeviceSoftwareUpdateQueue =     {
+    };
+    debugAssertCategoriesEnabled = 0;
+    debugAssertCategoriesVersion = 3;
+    persistentUserID = "-3924069063528237378";
+    updateLevel = 52;
+    userMaxConcurrentDownloads = 3;
+}
+/Users/<USER>/Library/Preferences/com.apple.AMPDevicesAgent.plist
+/Users/<USER>/Library/Preferences/com.apple.AMPLibraryAgent.plist
+/Users/<USER>/Library/Preferences/com.apple.MobileDeviceCrashCopy.plist

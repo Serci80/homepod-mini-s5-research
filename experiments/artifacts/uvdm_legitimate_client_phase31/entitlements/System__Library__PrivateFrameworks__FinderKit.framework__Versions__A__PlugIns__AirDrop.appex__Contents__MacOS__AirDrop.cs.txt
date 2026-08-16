@@ -1,0 +1,21 @@
+Executable=/System/Library/PrivateFrameworks/FinderKit.framework/Versions/A/PlugIns/AirDrop.appex/Contents/MacOS/AirDrop
+Identifier=com.apple.share.AirDrop.send
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=917 flags=0x0(none) hashes=18+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=f8d8575dc06febe4e7867e959230ce156917a160
+CandidateCDHashFull sha256=f8d8575dc06febe4e7867e959230ce156917a160492b2c127b0f2b84b68ed705
+Hash choices=sha256
+CMSDigest=f8d8575dc06febe4e7867e959230ce156917a160492b2c127b0f2b84b68ed705
+CMSDigestType=2
+CDHash=f8d8575dc06febe4e7867e959230ce156917a160
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 8:01:39 AM
+Info.plist entries=24
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=76

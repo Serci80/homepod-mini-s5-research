@@ -1,0 +1,21 @@
+Executable=/usr/libexec/MTLAssetUpgraderD
+Identifier=com.apple.MTLAssetUpgraderD
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=2132 flags=0x0(none) hashes=56+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=a9574bb67fcef8a36ca7ecaf3af5543eeb74eb13
+CandidateCDHashFull sha256=a9574bb67fcef8a36ca7ecaf3af5543eeb74eb13a4c4325bfc2ba33ae4b3c38c
+Hash choices=sha256
+CMSDigest=a9574bb67fcef8a36ca7ecaf3af5543eeb74eb13a4c4325bfc2ba33ae4b3c38c
+CMSDigestType=2
+CDHash=a9574bb67fcef8a36ca7ecaf3af5543eeb74eb13
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 4:44:18 AM
+Info.plist entries=13
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=76

@@ -1,0 +1,21 @@
+Executable=/System/Library/PrivateFrameworks/StorageManagement.framework/PlugIns/GarageBandStorageExtension.appex/Contents/MacOS/GarageBandStorageExtension
+Identifier=com.apple.STMExtension.GarageBand
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=922 flags=0x0(none) hashes=18+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=a3a465f9ee7431867ffc0a753ca311ac67ec9f11
+CandidateCDHashFull sha256=a3a465f9ee7431867ffc0a753ca311ac67ec9f119c14976bfea39248c2781570
+Hash choices=sha256
+CMSDigest=a3a465f9ee7431867ffc0a753ca311ac67ec9f119c14976bfea39248c2781570
+CMSDigestType=2
+CDHash=a3a465f9ee7431867ffc0a753ca311ac67ec9f11
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:17:11 AM
+Info.plist entries=26
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=84

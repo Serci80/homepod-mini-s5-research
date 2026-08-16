@@ -1,0 +1,21 @@
+Executable=/System/Library/PrivateFrameworks/AppSSOKerberos.framework/PlugIns/KerberosExtension.appex/Contents/MacOS/KerberosExtension
+Identifier=com.apple.AppSSOKerberos.KerberosExtension
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=2115 flags=0x2000(library-validation) hashes=55+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=f6c04f433756c3c434219f24d71393f3e694c407
+CandidateCDHashFull sha256=f6c04f433756c3c434219f24d71393f3e694c4078a0c2d69aa486ead2449c134
+Hash choices=sha256
+CMSDigest=f6c04f433756c3c434219f24d71393f3e694c4078a0c2d69aa486ead2449c134
+CMSDigestType=2
+CDHash=f6c04f433756c3c434219f24d71393f3e694c407
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 6:09:17 AM
+Info.plist entries=23
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=92

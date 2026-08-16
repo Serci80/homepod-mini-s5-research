@@ -1,0 +1,21 @@
+Executable=/usr/libexec/sharingd
+Identifier=com.apple.sharingd
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=73611 flags=0x0(none) hashes=2290+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=b31e530b029bbad287f4181b525b6e2de336dc04
+CandidateCDHashFull sha256=b31e530b029bbad287f4181b525b6e2de336dc044d191a5d5a875537ebea0dc1
+Hash choices=sha256
+CMSDigest=b31e530b029bbad287f4181b525b6e2de336dc044d191a5d5a875537ebea0dc1
+CMSDigestType=2
+CDHash=b31e530b029bbad287f4181b525b6e2de336dc04
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=11 Nov 2025 at 8:59:27 AM
+Info.plist entries=24
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=68

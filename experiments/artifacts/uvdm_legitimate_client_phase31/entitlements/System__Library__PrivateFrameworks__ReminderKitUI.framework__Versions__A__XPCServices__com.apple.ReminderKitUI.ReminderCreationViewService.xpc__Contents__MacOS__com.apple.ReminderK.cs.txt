@@ -1,0 +1,21 @@
+Executable=/System/Library/PrivateFrameworks/ReminderKitUI.framework/Versions/A/XPCServices/com.apple.ReminderKitUI.ReminderCreationViewService.xpc/Contents/MacOS/com.apple.ReminderKitUI.ReminderCreationViewService
+Identifier=com.apple.ReminderKitUI.ReminderCreationViewService
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=2028 flags=0x0(none) hashes=52+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=30c00228add775ab5c8ee3888c632912d5104222
+CandidateCDHashFull sha256=30c00228add775ab5c8ee3888c632912d5104222475f2e00c83546820a3b4d0f
+Hash choices=sha256
+CMSDigest=30c00228add775ab5c8ee3888c632912d5104222475f2e00c83546820a3b4d0f
+CMSDigestType=2
+CDHash=30c00228add775ab5c8ee3888c632912d5104222
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 9:10:34 AM
+Info.plist entries=25
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=100

@@ -1,0 +1,21 @@
+Executable=/System/Library/PrivateFrameworks/TelephonyBlastDoorSupport.framework/XPCServices/TelephonyBlastDoorService.xpc/Contents/MacOS/TelephonyBlastDoorService
+Identifier=com.apple.TelephonyBlastDoorService
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=796 flags=0x0(none) hashes=14+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=31150ddb3c976f161205e67caaf44e2d862fac93
+CandidateCDHashFull sha256=31150ddb3c976f161205e67caaf44e2d862fac93ce867343346855b2875dca29
+Hash choices=sha256
+CMSDigest=31150ddb3c976f161205e67caaf44e2d862fac93ce867343346855b2875dca29
+CMSDigestType=2
+CDHash=31150ddb3c976f161205e67caaf44e2d862fac93
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=11 Nov 2025 at 9:05:39 AM
+Info.plist entries=18
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=84

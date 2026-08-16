@@ -1,0 +1,5 @@
+clang -o tools/property_inventory_probe tools/property_inventory_probe.c \
+  /System/Library/PrivateFrameworks/MobileDevice.framework/Versions/A/MobileDevice \
+  -framework CoreFoundation
+
+./tools/run_property_inventory_once.sh

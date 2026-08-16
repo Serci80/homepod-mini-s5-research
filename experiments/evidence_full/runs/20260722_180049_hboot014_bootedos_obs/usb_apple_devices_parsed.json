@@ -1,0 +1,31 @@
+[
+  {
+    "idProduct_hex": "0x12B0",
+    "product_name": "HomePod",
+    "serial": "00008006<YOUR_ECID>",
+    "fields": {
+      "idVendor": "1452",
+      "idProduct": "4784",
+      "bcdDevice": "1281",
+      "bcdUSB": "528",
+      "bDeviceClass": "0",
+      "bDeviceSubClass": "0",
+      "bDeviceProtocol": "0",
+      "bMaxPacketSize0": "64",
+      "bNumConfigurations": "1",
+      "locationID": "17825792",
+      "UsbPowerSinkAllocation": "500",
+      "kUSBCurrentConfiguration": "1",
+      "kUSBProductString": "HomePod",
+      "USB Product Name": "HomePod",
+      "USB Vendor Name": "Apple Inc.",
+      "USB Serial Number": "<YOUR_SERIAL>",
+      "kUSBAddress": "1",
+      "IOCFPlugInTypes": "{\"<UUID_REDACTED>\"=\"IOUSBHostFamily.kext/Contents/PlugIns/IOUSBLib.bundle\"}"
+    },
+    "interfaces_parsed": [],
+    "endpoints_parsed": [],
+    "child_nodes_sample": [],
+    "block_chars": 1667
+  }
+]

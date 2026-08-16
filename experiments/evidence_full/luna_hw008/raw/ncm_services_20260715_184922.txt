@@ -1,0 +1,4 @@
+HAP_OK scope=21 port=54164
+HAP_OK scope=20 port=54164
+COMPANION_OK scope=21 port=49153
+COMPANION_OK scope=20 port=49153

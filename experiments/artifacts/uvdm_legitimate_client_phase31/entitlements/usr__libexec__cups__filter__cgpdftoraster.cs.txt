@@ -1,0 +1,21 @@
+Executable=/usr/libexec/cups/filter/cgpdftoraster
+Identifier=com.apple.cgpdftoraster
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=4848 flags=0x0(none) hashes=146+2 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=2f2bb1ec91362b5c5bd88aea8d81368089958f90
+CandidateCDHashFull sha256=2f2bb1ec91362b5c5bd88aea8d81368089958f908abc6902a75136a5c89bb920
+Hash choices=sha256
+CMSDigest=2f2bb1ec91362b5c5bd88aea8d81368089958f908abc6902a75136a5c89bb920
+CMSDigestType=2
+CDHash=2f2bb1ec91362b5c5bd88aea8d81368089958f90
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:19:10 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=72

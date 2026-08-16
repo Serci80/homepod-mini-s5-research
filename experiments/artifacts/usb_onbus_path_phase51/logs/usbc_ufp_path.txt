@@ -1,0 +1,104 @@
+100493:%s::%s(): Handling Attach/Detach/AccessoryDetected/ConfigChange/USBConnectChange notification... (m_mgrPrimaryPortID: %d)
+184132:<string>IOAccessoryUSBPowerSourceDetect</string>
+184134:<string>IOAccessoryUSBPowerSourceDetect</string>
+184140:<key>IOAccessoryUSBModeType</key>
+184144:<key>IOAccessoryUSBModeType</key>
+184169:<string>IOAccessoryUSBConnectShim</string>
+184171:<string>IOAccessoryUSBConnectShim</string>
+52035:%s::%s(0x%x@0x%x): AppleTCController::usbDataMonitor(@0x%x) - No orientation function
+52036:usbDataMonitor
+52038:%s::%s(0x%x@0x%x): AppleTCController::usbDataMonitor(@0x%x) - No data monitor function
+52039:%s::%s(0x%x@0x%x): AppleTCController::usbDataDetect(@0x%x) - No orientation function
+52040:usbDataDetect
+52041:%s::%s(0x%x@0x%x): AppleTCController::usbDataDetect(@0x%x) - No data monitor function
+52042:%s::%s(0x%x@0x%x): AppleTCController::usbDataConnect(@0x%x) - No orientation function
+52043:usbDataConnect
+52045:%s::%s(0x%x@0x%x): AppleTCController::usbDataConnect(@0x%x) - No data connect function
+52421:%s::%s(0x%x@0x%x): AppleHPMInterface::usbDataMonitor(@0x%x) - No orientation function
+52422:%s::%s(0x%x@0x%x): AppleHPMInterface::usbDataMonitor(@0x%x) - No data monitor function
+52423:%s::%s(0x%x@0x%x): AppleHPMInterface::usbDataDetect(@0x%x) - No orientation function
+52424:%s::%s(0x%x@0x%x): AppleHPMInterface::usbDataDetect(@0x%x) - No data monitor function
+52425:%s::%s(0x%x@0x%x): AppleHPMInterface::usbDataConnect(@0x%x) - No orientation function
+52426:%s::%s(0x%x@0x%x): AppleHPMInterface::usbDataConnect(@0x%x) - No data connect function
+52791:%lldus updatedUSB: %s,  updatedDP: %s.  requesting reprobe
+52792:updatedUSB: %s,  updatedDP: %s.  requesting reprobe
+52839:%lldus **** AppleUSBCController<%p : %p>::interruptAction(%p, %d) -     ** requesting reprobe ** (REPROBE!)
+52840:**** AppleUSBCController<%p : %p>::interruptAction(%p, %d) -     ** requesting reprobe ** (REPROBE!)
+52861:%lldus AppleUSBCController<%p : %p>::setSystemPowerState - AppleAceHWMaxPowerState delay (before transition)
+52862:AppleUSBCController<%p : %p>::setSystemPowerState - AppleAceHWMaxPowerState delay (before transition)
+52941:%lldus AppleUSBCController<%p> - USB Mode: Forced Disconnected (Not yet operating)
+52942:AppleUSBCController<%p> - USB Mode: Forced Disconnected (Not yet operating)
+52943:%lldus AppleUSBCController<%p> - USB Mode: Forced Disconnected (SPS != AppleAceHWMaxPowerState)
+52944:AppleUSBCController<%p> - USB Mode: Forced Disconnected (SPS != AppleAceHWMaxPowerState)
+52945:%lldus AppleUSBCController<%p> - USB Mode: UFP (connected to host)
+52946:AppleUSBCController<%p> - USB Mode: UFP (connected to host)
+52947:%lldus AppleUSBCController<%p> - USB Mode: DFP (connected to device)
+52948:AppleUSBCController<%p> - USB Mode: DFP (connected to device)
+52949:%lldus AppleUSBCController<%p> - USB Mode: Disabled
+52950:AppleUSBCController<%p> - USB Mode: Disabled
+52955:%lldus **** AppleUSBCController<%p : %p>::handleAccessoryUSBMode - Reporting usbMode = %u
+52956:**** AppleUSBCController<%p : %p>::handleAccessoryUSBMode - Reporting usbMode = %u
+53029:%lldus AppleUSBCController<%p> - No connection type specified.  Assuming USB as UFP until told otherwise
+53030:AppleUSBCController<%p> - No connection type specified.  Assuming USB as UFP until told otherwise
+53031:%lldus AppleUSBCController<%p> - No connection type specified.  Assuming USB as DFP until told otherwise
+53032:AppleUSBCController<%p> - No connection type specified.  Assuming USB as DFP until told otherwise
+53050:%lldus AppleUSBCController<%p> - USB Mode: Ace is a USB Host
+53051:AppleUSBCController<%p> - USB Mode: Ace is a USB Host
+53053:%lldus AppleUSBCController<%p> - USB Mode: Ace is a USB Device
+53054:AppleUSBCController<%p> - USB Mode: Ace is a USB Device
+53055:%lldus AppleUSBCController<%p> - USB Mode: No USB Link
+53056:AppleUSBCController<%p> - USB Mode: No USB Link
+53112:%lldus AppleUSBCController::configureUSBRemoteWakeup: kIOAccessoryUSBRemoteWakeupOff
+53113:AppleUSBCController::configureUSBRemoteWakeup: kIOAccessoryUSBRemoteWakeupOff
+53124:%lldus AppleUSBCController::configureUSBRemoteWakeup: requesting reprobe
+53125:AppleUSBCController::configureUSBRemoteWakeup: requesting reprobe
+53228:%lldus AppleUSBCController<%p>::usbDataMonitor - error writing kAceRegisterData1 (status: 0x%X)
+53229:AppleUSBCController<%p>::usbDataMonitor - error writing kAceRegisterData1 (status: 0x%X)
+53230:%lldus AppleUSBCController<%p>::usbDataMonitor - error executing 'USBd'
+53231:AppleUSBCController<%p>::usbDataMonitor - error executing 'USBd'
+53232:%lldus AppleUSBCController<%p>::usbDataMonitor - error setting orientation: 0x%X
+53233:AppleUSBCController<%p>::usbDataMonitor - error setting orientation: 0x%X
+53234:%lldus AppleUSBCController<%p>::usbDataMonitor - _usbDataMonitorFunction->monitorData returned: 0x%X
+53235:AppleUSBCController<%p>::usbDataMonitor - _usbDataMonitorFunction->monitorData returned: 0x%X
+53236:%lldus AppleUSBCController<%p>::usbDataMonitor - not (yet) supported on this hardware (non-Ace1)
+53237:AppleUSBCController<%p>::usbDataMonitor - not (yet) supported on this hardware (non-Ace1)
+53238:%lldus AppleUSBCController<%p>::usbDataMonitor - error writing kAceRegisterData1 (aceStatus: 0x%X)
+53239:AppleUSBCController<%p>::usbDataMonitor - error writing kAceRegisterData1 (aceStatus: 0x%X)
+53240:%lldus AppleUSBCController<%p>::usbDataDetect - error writing kAceRegisterData1 (status: 0x%X)
+53241:AppleUSBCController<%p>::usbDataDetect - error writing kAceRegisterData1 (status: 0x%X)
+53242:%lldus AppleUSBCController<%p>::usbDataDetect - error setting orientation: 0x%X
+53243:AppleUSBCController<%p>::usbDataDetect - error setting orientation: 0x%X
+53244:%lldus AppleUSBCController<%p>::usbDataDetect - error writing kAceRegisterData1 (aceStatus: 0x%X)
+53245:AppleUSBCController<%p>::usbDataDetect - error writing kAceRegisterData1 (aceStatus: 0x%X)
+53246:%lldus AppleUSBCController<%p>::usbDataDetect - error executing 'USBd'
+53247:AppleUSBCController<%p>::usbDataDetect - error executing 'USBd'
+53248:%lldus AppleUSBCController<%p>::usbDataConnect - start.  type = %s, connected = %s
+53249:AppleUSBCController<%p>::usbDataConnect - start.  type = %s, connected = %s
+53252:%lldus AppleUSBCController<%p>::usbDataDetect - attempting to set orientation: 0x%X
+53253:AppleUSBCController<%p>::usbDataDetect - attempting to set orientation: 0x%X
+53254:%lldus AppleUSBCController<%p>::usbDataConnect - end.  status = 0x%X
+53255:AppleUSBCController<%p>::usbDataConnect - end.  status = 0x%X
+53289:%lldus AppleUSBCController::PowerStateThreadEntry: requesting reprobe
+53290:AppleUSBCController::PowerStateThreadEntry: requesting reprobe
+67619:kIOAccessoryManagerMessageUSBConnectChange %d -> %d
+98036:IOAccessoryUSBPowerSourceDetect
+98037:site.IOAccessoryUSBPowerSourceDetect
+98174:IOAccessoryUSBPower
+98179:IOAccessoryUSBCurrentLimit
+98180:IOAccessoryUSBCurrentLimitBase
+98181:IOAccessoryUSBCurrentLimitBaseSetting
+98182:IOAccessoryUSBCurrentLimitOffset
+98183:IOAccessoryUSBCurrentLimitMaximum
+98188:IOAccessoryUSBConnectType
+98189:IOAccessoryUSBConnectTypePublished
+98190:IOAccessoryUSBModeType
+98191:IOAccessoryUSBSuperSpeedActive
+98198:IOAccessoryUSBActive
+98218:IOAccessoryUSBConnectShim
+98250:IOAccessoryUSBChargingVoltage
+98257:IOAccessoryUSBConnectString
+98909:IOAccessoryUSBTypeCCurrentDetect
+98910:site.IOAccessoryUSBTypeCCurrentDetect
+98912:IOAccessoryUSBTypeCCurrentDetect::start: super::start failed
+99322:IOAccessoryUSBConnectShimEnableACSleepKey
+99323:site.IOAccessoryUSBConnectShim

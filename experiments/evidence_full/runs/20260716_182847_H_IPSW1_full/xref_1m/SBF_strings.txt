@@ -1,0 +1,60 @@
+ChannelDemoController
+TouchEnabled
+enhanceDialogueEnabled
+enableDaemon
+Could not launch ChannelDemoCap: %@
+Found %s in obliteration or oblit-begins. Enabling demo mode.
+%@automaticSoftwareUpdateEnabled %d error %@
+%@HPKronoApp: needsFade: fadeMode: %lu ending at %@
+%@Setting AirPlaySettings restricted to people on the same network
+%@Submitting CA Metric for Require password enabled : %d
+%@Triggering Smart Play since activity is idle and retail demo profile is enabled
+%@CLTM Mode %lu visualization = %d isEnabled = %d event.numberOfTaps = %ld
+%@Volume touch not enabled, dim icon
+%@%s: setting wifiEnabled %d
+%@PressAndHoldForSiriEnabled %d
+%@SiriUIEnabled %d
+%@LED drawSurface for %@, Siri event type: %ld, Siri UI enabled: %d, _sessionState : %@
+%@Telling IOKit that idle sleep is now enabled.
+%@Would have filtered out this call if the DropInFilterTUCalls UserDefault was enabled.
+%@Received signal for reboot with options %@. Enabled Boot Spinner %@
+%@Profile identifier matches for retail demo ? %d
+%@Setting Store Demo Mode (defaults write %@ %@ %d)
+%@StoreDemoMode Status..%d
+%@Factory reset force crash enabled. Exiting SoundBoard!
+%@Factory reset force crash enabled. Reboot loop protector threshold exceeded.
+%@Timed out retrieving isAutomaticSoftwareUpdateEnabled from HomePodSettings
+%@controls not enabled
+%@Accelerometer is enabled
+%@Running setup already completed initialization siriEnabled = %d
+ChannelDemoController
+com.apple.ChannelDemoCap
+com.apple.SoundBoardFramework.ChannelDemoController
+com.apple.channeldemocontroller.queue
+com.apple.HomePodCannedDemo
+ChannelDemoMPNList.plist
+Drop In Begin Siri Announcement Enabled = 
+Drop In Ended Siri Announcement Enabled = 
+TVOSUpdateEnabled
+EnableDaemon
+isHomeAutoSUEnabled
+-[SBAppleRetailModeManager _restoreToRetailStoreDemoMode]
+homeTheaterEnabled
+ENABLED
+Enabled
+Serial output enabled
+Serial input enabled
+controlsEnabled
+-[SBNetworkManager setWifiEnabled:]
+enabled
+com.apple.demo-settings
+StoreDemoMode
+-[SBSoundBoard activityManager:requestsSubsystem:enabled:]
+-[SBSoundBoard setWifiEnabled:]
+com.apple.airplay.prefsChanged
+com.apple.Sharing.prefsChanged
+playback_influcences_enabled
+siri_light_enabled
+siri_chime_enabled
+voice_over_enabled
+touch_accomodations_enabled

@@ -1,0 +1,21 @@
+Executable=/usr/libexec/cups/command/ippevepcl
+Identifier=com.apple.ippevepcl
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=460 flags=0x0(none) hashes=9+2 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=b0f3632d462fb4837bc3dd2ef7015a657bf0796a
+CandidateCDHashFull sha256=b0f3632d462fb4837bc3dd2ef7015a657bf0796a105e2e3574214b45d5bd513c
+Hash choices=sha256
+CMSDigest=b0f3632d462fb4837bc3dd2ef7015a657bf0796a105e2e3574214b45d5bd513c
+CMSDigestType=2
+CDHash=b0f3632d462fb4837bc3dd2ef7015a657bf0796a
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 4:57:20 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=68

@@ -1,0 +1,21 @@
+Executable=/usr/libexec/fskit_agent
+Identifier=com.apple.fskit_agent
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=910 flags=0x0(none) hashes=18+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=cd90d7feb8ee45dd558a11cd435d9c98d73a1a17
+CandidateCDHashFull sha256=cd90d7feb8ee45dd558a11cd435d9c98d73a1a176141185749a9a802cf89454d
+Hash choices=sha256
+CMSDigest=cd90d7feb8ee45dd558a11cd435d9c98d73a1a176141185749a9a802cf89454d
+CMSDigestType=2
+CDHash=cd90d7feb8ee45dd558a11cd435d9c98d73a1a17
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=19 Nov 2025 at 6:38:54 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=72

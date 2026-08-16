@@ -1,0 +1,21 @@
+Executable=/usr/sbin/rotatelogs
+Identifier=com.apple.rotatelogs
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=461 flags=0x0(none) hashes=9+2 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=52c8bc2d0781712f25cf03e0537b73a2aa8f46ba
+CandidateCDHashFull sha256=52c8bc2d0781712f25cf03e0537b73a2aa8f46bad7d8e1ca044d24b3a9a5aa9b
+Hash choices=sha256
+CMSDigest=52c8bc2d0781712f25cf03e0537b73a2aa8f46bad7d8e1ca044d24b3a9a5aa9b
+CMSDigestType=2
+CDHash=52c8bc2d0781712f25cf03e0537b73a2aa8f46ba
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:13:22 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=68

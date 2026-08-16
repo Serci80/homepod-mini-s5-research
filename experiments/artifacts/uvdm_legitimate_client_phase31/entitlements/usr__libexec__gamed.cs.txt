@@ -1,0 +1,21 @@
+Executable=/usr/libexec/gamed
+Identifier=com.apple.gamed
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=44168 flags=0x0(none) hashes=1370+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=874df97b827fd314e42af5b1768ca9e9ec71aa06
+CandidateCDHashFull sha256=874df97b827fd314e42af5b1768ca9e9ec71aa06fce313c2b7c9e9a6d4f5f153
+Hash choices=sha256
+CMSDigest=874df97b827fd314e42af5b1768ca9e9ec71aa06fce313c2b7c9e9a6d4f5f153
+CMSDigestType=2
+CDHash=874df97b827fd314e42af5b1768ca9e9ec71aa06
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 8:58:33 AM
+Info.plist entries=19
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=64

@@ -1,0 +1,21 @@
+Executable=/Applications/iMovie.app/Contents/Frameworks/Flexo.framework/Versions/A/XPCServices/FCPAEHelper.xpc/Contents/MacOS/FCPAEHelper
+Identifier=com.apple.flexo.FCPAEHelper
+Format=bundle with Mach-O universal (x86_64 arm64)
+CodeDirectory v=20400 size=767 flags=0x0(none) hashes=13+7 location=embedded
+Hash type=sha256 size=32
+CandidateCDHash sha1=697f3d1b3166e8d77c6bc5d173dba8fab61426bf
+CandidateCDHashFull sha1=697f3d1b3166e8d77c6bc5d173dba8fab61426bf
+CandidateCDHash sha256=c0a0ce7e49e7e732639428c84f8c6feea4e1510d
+CandidateCDHashFull sha256=c0a0ce7e49e7e732639428c84f8c6feea4e1510d83b7d178af105a113d16524f
+Hash choices=sha1,sha256
+CMSDigest=ac53f5ee497d552fd103e4242f348b2be9e875b4b4550568203014efad38702b
+CMSDigestType=2
+CDHash=c0a0ce7e49e7e732639428c84f8c6feea4e1510d
+Signature size=4797
+Authority=Apple Mac OS Application Signing
+Authority=Apple Worldwide Developer Relations Certification Authority
+Authority=Apple Root CA
+Info.plist entries=25
+TeamIdentifier=PTN9T2S29T
+Sealed Resources version=2 rules=13 files=32
+Internal requirements count=1 size=228

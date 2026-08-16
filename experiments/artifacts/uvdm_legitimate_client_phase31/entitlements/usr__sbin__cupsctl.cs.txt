@@ -1,0 +1,21 @@
+Executable=/usr/sbin/cupsctl
+Identifier=com.apple.cupsctl
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=458 flags=0x0(none) hashes=9+2 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=b13b627076caa6a673dc31821b3fe02459a5664e
+CandidateCDHashFull sha256=b13b627076caa6a673dc31821b3fe02459a5664e5156dbff0216622ac61249be
+Hash choices=sha256
+CMSDigest=b13b627076caa6a673dc31821b3fe02459a5664e5156dbff0216622ac61249be
+CMSDigestType=2
+CDHash=b13b627076caa6a673dc31821b3fe02459a5664e
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 4:57:24 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=68

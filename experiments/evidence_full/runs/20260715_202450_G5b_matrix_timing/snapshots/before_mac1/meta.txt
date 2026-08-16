@@ -1,0 +1,4 @@
+ts_local=2026-07-15 20:24:50 +0200
+ts_utc=2026-07-15T18:24:50Z
+note=G5b before mac phase1
+host=MacBook Air von <USER>

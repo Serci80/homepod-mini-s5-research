@@ -1,0 +1,21 @@
+Executable=/usr/sbin/pdisk
+Identifier=com.apple.pdisk
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=840 flags=0x0(none) hashes=21+2 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=cebda8b29ece4617616ba0ddd2a88bf21190a56d
+CandidateCDHashFull sha256=cebda8b29ece4617616ba0ddd2a88bf21190a56d2d46bf5b88e25a49c6d06923
+Hash choices=sha256
+CMSDigest=cebda8b29ece4617616ba0ddd2a88bf21190a56d2d46bf5b88e25a49c6d06923
+CMSDigestType=2
+CDHash=cebda8b29ece4617616ba0ddd2a88bf21190a56d
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 3:07:16 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=64

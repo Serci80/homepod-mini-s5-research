@@ -1,0 +1,43 @@
+(device->recoveryPhase == RawIPodDevice::kRebooting) && (device->recoverySubState == RawIPodDevice::kWaitingForPostOperationAppearance)
+(device->recoveryPhase == RawIPodDevice::kSendingDFUFirmware) && (device->recoverySubState == RawIPodDevice::kWaitingForOperationCompletion)
+(isRetry == false && (mState == kRestoringWaitingForDownload || mState == kUpdatingWaitingForDownload || mState == kDownloadOnlyWaitingForDownload)) || (isRetry && (mState == kRestoringWaitingForController || mState == kUpdatingWaitingForController))
+(mState == kDownloadOnlyWaitingForDownload) || (mState == kUpdatingWaitingForDownload) || (mState == kRestoringWaitingForDownload)
+(mState == kRestoringWaitingForDFUToSecondDFURestore) || (mState == kRestoringWaitingForSecondDFUToRecoveryModeRestore) || (mState == kRestoringWaitingForRecoveryToSecondRecoveryModeRestore) || (mState == kRestoringWaitingForSecondRecoveryToRestoreModeRestore) || (mState == kRestoringWaitingForRestoreModeRestore)
+(mState == kRestoringWaitingForQueue) || (mState == kUpdatingWaitingForQueue) || (mState == kDownloadOnlyWaitingForQueue)
+(mState == kUpdating) || (mState == kRestoringWaitingForRecoveryModeAppearance) || (mState == kRestoringWaitingForMobileRestoreRestore)
+(mState == kUpdatingWaitingForDownload) || (mState == kRestoringWaitingForDownload) || (mState == kUpdatingWaitingForController) || (mState == kRestoringWaitingForController)
+**ERROR**: Invalid state for RegisterWithLibrary! state:%d
+**ERROR**: Invalid state for StartFetchingDomainInfo! state:%d
+**ERROR**: Invalid state for StartLoadingDatabaseItems! state:%d
+**ERROR**: Invalid state for handling completion of getting domain info! state:%d
+**ERROR**: WaitForLockedCompletionTimedMicros() wait timed out and shutdown is signaled! ccp:%{public}s state:%d
+74IsUpdateRestoreActionDelegateWaitingForPromptToUnlockDeviceUserFlowFunctor
+BootedOS
+Duplicate BootedOS appearance!
+NSt3__110__function6__funcI74IsUpdateRestoreActionDelegateWaitingForPromptToUnlockDeviceUserFlowFunctorNS_9allocatorIS2_EEFbP40IIPodSoftwareUpdateRestoreActionDelegateEEE
+Not fetching changes from library as the library state is not loaded. state:%d push-revision: %u.
+RestoreOS
+kRestoringPreparingForReboot
+kRestoringWaitingForDFUToSecondDFURestore
+kRestoringWaitingForMobileRestoreCommitStashBag
+kRestoringWaitingForMobileRestoreRestore
+kRestoringWaitingForPostRebootDFUOrRecoveryModeAppearance
+kRestoringWaitingForRecoveryModeAppearance
+kRestoringWaitingForRecoveryToSecondRecoveryModeRestore
+kRestoringWaitingForRestoreModeAppearance
+kRestoringWaitingForRestoreModeRestore
+kRestoringWaitingForSecondDFUAppearance
+kRestoringWaitingForSecondDFUToRecoveryModeRestore
+kRestoringWaitingForSecondRecoveryModeAppearance
+kRestoringWaitingForSecondRecoveryToRestoreModeRestore
+mNextState == kRestoring || mNextState == kRestoringWaitingForDownload
+mRestorableBootedOSDevicesArray != nullptr
+mState != kRestoring
+mState == kRestoringWaitingForDownload || mState == kUpdatingWaitingForDownload || mState == kDownloadOnlyWaitingForDownload
+mState == kRestoringWaitingForMobileRestoreCommitStashBag
+objectIDForBootedOSDevice:
+objectIDForDevice:onlyBootedOSMode:onlySetupComplete:
+processRequestBlockOnMainThread:forDevice:onlyBootedOSMode:waitForDevice:withTimeoutBlock:
+scData->IsWaitingForCompletion() == true
+state == kRestoring || state == kRestoringWaitingForDownload
+utilities> SetApplicationRunState() is not advancing the run state (state: %u

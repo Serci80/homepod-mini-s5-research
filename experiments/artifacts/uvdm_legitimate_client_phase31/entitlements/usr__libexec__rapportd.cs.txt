@@ -1,0 +1,21 @@
+Executable=/usr/libexec/rapportd
+Identifier=com.apple.rapportd
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=17227 flags=0x0(none) hashes=528+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=9b18a20ec65b16a589bd20cccd8615c1b743d948
+CandidateCDHashFull sha256=9b18a20ec65b16a589bd20cccd8615c1b743d948f8ad729acd075dd726565e57
+Hash choices=sha256
+CMSDigest=9b18a20ec65b16a589bd20cccd8615c1b743d948f8ad729acd075dd726565e57
+CMSDigestType=2
+CDHash=9b18a20ec65b16a589bd20cccd8615c1b743d948
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=13 Nov 2025 at 6:47:48 AM
+Info.plist entries=21
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=68

@@ -1,0 +1,21 @@
+Executable=/Applications/iMovie.app/Contents/Frameworks/EDEL.framework/Versions/A/Frameworks/MAResourcesPlugInsShared.framework/Versions/A/MAResourcesPlugInsShared
+Identifier=com.apple.music.apps.MAResourcesPlugInsShared
+Format=bundle with Mach-O universal (x86_64 arm64)
+CodeDirectory v=20400 size=657 flags=0x0(none) hashes=13+3 location=embedded
+Hash type=sha256 size=32
+CandidateCDHash sha1=e3c80b06de34247aa0bdf085f49e61c9c4c15c47
+CandidateCDHashFull sha1=e3c80b06de34247aa0bdf085f49e61c9c4c15c47
+CandidateCDHash sha256=d8eb3090720d44bce2666cd11ecb5854e8aab3af
+CandidateCDHashFull sha256=d8eb3090720d44bce2666cd11ecb5854e8aab3afaa1452287d905d80f7b52e37
+Hash choices=sha1,sha256
+CMSDigest=7200f59fc3dec8e89e61b58882369f731914e56e98fb5457e91b031e49e676cb
+CMSDigestType=2
+CDHash=d8eb3090720d44bce2666cd11ecb5854e8aab3af
+Signature size=4797
+Authority=Apple Mac OS Application Signing
+Authority=Apple Worldwide Developer Relations Certification Authority
+Authority=Apple Root CA
+Info.plist entries=25
+TeamIdentifier=PTN9T2S29T
+Sealed Resources version=2 rules=13 files=12
+Internal requirements count=1 size=248

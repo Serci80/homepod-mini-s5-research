@@ -1,0 +1,21 @@
+Executable=/usr/libexec/textcontextd
+Identifier=com.apple.textcontextd
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=1103 flags=0x0(none) hashes=24+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=491fbbb8be57182afe5beeaec372a6944f2a2d4d
+CandidateCDHashFull sha256=491fbbb8be57182afe5beeaec372a6944f2a2d4dc35f65240f69978637a61ed6
+Hash choices=sha256
+CMSDigest=491fbbb8be57182afe5beeaec372a6944f2a2d4dc35f65240f69978637a61ed6
+CMSDigestType=2
+CDHash=491fbbb8be57182afe5beeaec372a6944f2a2d4d
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 8:25:44 AM
+Info.plist entries=13
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=72

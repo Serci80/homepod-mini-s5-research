@@ -116,7 +116,7 @@ Quelle: `docs/KNOWLEDGE_INDEX.md`, `docs/MATRIX_CONTINUATION.md`.
 | UDID | `<REDACTED_DEVICE_ID>` | ✓ |
 | USB Serial | `<REDACTED_DEVICE_ID>` | ✓ (ioreg 2026-07-22) |
 | ECID | `<REDACTED_DEVICE_ID>` | ✓ (irecovery historisch) |
-| SRNM | `H0KFT14GPQ1H` | ✓ |
+| SRNM | `<YOUR_SERIAL>` | ✓ |
 | CoreDevice UUID | `<UUID>` | ✓ |
 
 Quellen: `config/homepod_local.json`, `docs/IDENTITY_GRAPH.md`, `docs/H-BOOT-005_STATE_VERIFY.md`, `logs/hboot013_cmd_20260722_163946/`.

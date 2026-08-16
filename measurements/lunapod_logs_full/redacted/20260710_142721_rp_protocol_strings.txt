@@ -1,0 +1,80 @@
+ does not support outgoing tunnel connections
+$s19RemotePairingDevice15TunnelInterfaceP
+$s19RemotePairingDevice16TunnelConnectionP
+$s19RemotePairingDevice17AnyTunnelEndpointP
+$s19RemotePairingDevice21TunnelListenerCreatorP
+$s19RemotePairingDevice27StreamBasedTunnelConnectionP
+%{public}s Received unexpected response to tunnel listener creation request: %s
+%{public}s/%s: Cancelling tunnel connection as it is no longer viable
+%{public}s/%s: Group tunnel connection cancelled
+%{public}s/%s: Group tunnel connection failed, error: %s
+%{public}s/%s: Group tunnel connection setup
+%{public}s/%s: Group tunnel connection waiting, error: %s
+%{public}s/%s: Tunnel MTU datagaram = %ld
+%{public}s/%s: Tunnel connection cancelled
+%{public}s/%s: Tunnel connection established
+%{public}s/%s: Tunnel connection failed, error: %{public}s
+%{public}s/%s: Tunnel connection path interface name: %s
+%{public}s/%s: Tunnel connection path is nil
+%{public}s/%s: Tunnel connection preparing
+%{public}s/%s: Tunnel connection setup
+%{public}s/%s: Tunnel connection waiting, error: %{public}s
+%{public}s/%s: Tunnel datagram stream initial send completed with error %s
+%{public}s/%s: Tunnel stream (datagram=%{bool}d) connection cancelled
+%{public}s/%s: Tunnel stream (datagram=%{bool}d) connection established
+%{public}s/%s: Tunnel stream (datagram=%{bool}d) connection failed, error: %s
+%{public}s/%s: Tunnel stream (datagram=%{bool}d) connection setup
+%{public}s/%s: Tunnel stream (datagram=%{bool}d) connection waiting, error: %s
+%{public}s/%s: Tunnel stream setting keepalive on
+%{public}s/%s: Tunnel stream trying to receive packets on a nil datagram stream
+%{public}s/%s: Tunnel stream trying to send packets on a nil datagram stream
+%{public}s: Cancelling TunnelEndpoint
+%{public}s: Cancelling TunnelEndpoint due to error %{public}s
+%{public}s: Completing unpause with tunnel connection %s
+%{public}s: Migrating tunnel connection from %s to new connection %s because priority %ld is higher than %ld
+%{public}s: No more connections in connection pool. Cannot migrate. Cancelling tunnel
+%{public}s: No more connections in connection pool. Cannot migrate. Scheduling tunnel cancellation for %f seconds
+%{public}s: Not pushing metadata update event to host as it does not have a wire protocol version to support it
+%{public}s: the client tunnel MTU = %{public}s is less than the minimum supported MTU = %{public}s
+%{public}s: the client tunnel MTU = %{public}s is more than the maximum supported MTU = %{public}s
+%{public}s: the server tunnel MTU = %{public}s is less than the minimum supported MTU = %{public}s
+%{public}s: the server tunnel MTU = %{public}s is more than the maximum supported MTU = %{public}s
+An error occurred managing the tunnel to the device.
+AnyTunnelEndpoint
+Bug in Identifier<TunnelConnectionIdentifierCategory>: alphabet is empty
+Client unable to receive tunnel handshake response.
+Client unable to send tunnel handshake request.
+ControlChannelConnectionWireProtocolVersion
+Discovered RSD device running RemotePairing OS service but service version it too old to be supported
+Failed to create tunnel TLS identity
+HumanReadableProductVersionString
+IP packet has wrong version
+Invalid response to tunnel listener creation request
+MobileDeviceMinimumVersion
+No tunnel connection configured in state 
+No tunnel connection configured on server in state 
+No tunnel connection priority configured on client
+QUICTunnelConnection
+RankedTunnelConnection
+Received unexpected tunnel message: 
+RemotePairingDevice.ControlChannelConnectionWireProtocolVersion
+RemotePairingDevice/TunnelConnection.swift
+RemotePairingDevice/TunnelConnectionWrappers.swift
+RemotePairingDevice/TunnelEndpoint.swift
+RemotePairingDevice/TunnelInterface.swift
+RemotePairingDeviceTunnelServiceConnection
+RemoteUnlockDeviceKeyForTunnelRequest
+RemoteUnlockDeviceKeyForTunnelResponse
+Server unable to receive tunnel handshake response.
+Server unable to send tunnel handshake response.
+SocketTunnelConnection
+SocketTunnelConnection (
+StartTunnelResponse
+StreamBasedTunnelConnection
+SupplementalBuildVersion
+T@"_TtC19RemotePairingDevice43ControlChannelConnectionWireProtocolVersion",N,&
+TCPTunnelConnection
+The Tunnel MTU is less than the minimum supported MTU.
+The Tunnel MTU is more than the maximum supported MTU.
+The device does not support the wire protocol version implemented by this host (host version is 
+This host does not support the wire protocol version implemented by the device (device version is 

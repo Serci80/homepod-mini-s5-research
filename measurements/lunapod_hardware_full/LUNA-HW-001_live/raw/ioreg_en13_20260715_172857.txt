@@ -1,0 +1,44 @@
++-o en13  <class IOEthernetInterface, id 0x100000f63, registered, matched, active, busy 0 (24 ms), retain 11>
+  | {
+  |   "IOLocation" = ""
+  |   "IORequiredPacketFilters" = {"IONetworkFilterGroup"=19,"IOEthernetWakeOnLANFilterGroup"=0}
+  |   "IOLinkActiveCount" = 1
+  |   "BSD Name" = "en13"
+  |   "IOMaxTransferUnit" = 1500
+  |   "IOInterfaceType" = 6
+  |   "IOInterfaceFlags" = 34915
+  |   "IOMediaAddressLength" = 6
+  |   "IOInterfaceState" = 3
+  |   "IOGeneralInterest" = "IOCommand is not serializable"
+  |   "IOMediaHeaderLength" = 14
+  |   "IOActivePacketFilters" = {"IONetworkFilterGroup"=19,"IOEthernetWakeOnLANFilterGroup"=0}
+  |   "IOInterfaceExtraFlags" = 1073744065
+  |   "IOPrimaryInterface" = No
+  |   "IOControllerEnabled" = Yes
+  |   "IOInterfaceUnit" = 13
+  |   "IOInterfaceNamePrefix" = "en"
+  |   "IOBuiltin" = No
+  |   "IONetworkData" = {"IONetworkStatsKey"={"Size"=20,"Data"=<a701000000000000760000000000000000000000>,"Access Types"=9},"IOEthernetStatsKey"={"Size"=216,"Data"=<000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000>,"Access Types"=9}}
+  | }
+  | 
+  +-o IONetworkStack  <class IONetworkStack, id 0x10000075b, registered, matched, active, busy 0 (0 ms), retain 24>
+    | {
+    |   "IOProbeScore" = 0
+    |   "CFBundleIdentifier" = "com.apple.iokit.IONetworkingFamily"
+    |   "IOMatchCategory" = "IONetworkStack"
+    |   "IOClass" = "IONetworkStack"
+    |   "IOPersonalityPublisher" = "com.apple.iokit.IONetworkingFamily"
+    |   "IOProviderClass" = "IOResources"
+    |   "CFBundleIdentifierKernel" = "com.apple.iokit.IONetworkingFamily"
+    |   "IOMatchedAtBoot" = Yes
+    |   "IOUserClientClass" = "IONetworkStackUserClient"
+    |   "IOResourceMatch" = "IOBSD"
+    | }
+    | 
+    +-o IONetworkStackUserClient  <class IONetworkStackUserClient, id 0x100000abb, !registered, !matched, active, busy 0, retain 5>
+        {
+          "IOUserClientCreator" = "pid 108, configd"
+          "IOUserClientDefaultLocking" = Yes
+        }
+        
+

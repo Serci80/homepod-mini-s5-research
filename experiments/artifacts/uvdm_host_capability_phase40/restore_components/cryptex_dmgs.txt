@@ -1,0 +1,2 @@
+-rw-r--r--  1 root  wheel    50M Dec 21  2025 /System/Volumes/Preboot/<UUID_REDACTED>/cryptex1/current/app.dmg
+-rw-r--r--  1 root  wheel   6.2G Dec 21  2025 /System/Volumes/Preboot/<UUID_REDACTED>/cryptex1/current/os.dmg

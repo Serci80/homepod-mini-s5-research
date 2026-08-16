@@ -1,0 +1,21 @@
+Executable=/usr/libexec/nehelper
+Identifier=com.apple.nehelper
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=2571 flags=0x0(none) hashes=70+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=1c2208209f25ba29d6cd887f0a19d61520cab5aa
+CandidateCDHashFull sha256=1c2208209f25ba29d6cd887f0a19d61520cab5aa5527be5fc0322f24a0d16b27
+Hash choices=sha256
+CMSDigest=1c2208209f25ba29d6cd887f0a19d61520cab5aa5527be5fc0322f24a0d16b27
+CMSDigestType=2
+CDHash=1c2208209f25ba29d6cd887f0a19d61520cab5aa
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:17:58 AM
+Info.plist entries=15
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=68

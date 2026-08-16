@@ -1,0 +1,18 @@
+TEST-003 Companion Deep Inventory — DONE
+window_local: 2026-07-12 16:26:59 – 16:27:55 (+0200) (~56s)
+method: dns-sd -B/-L/-Z/-G read-only; no connect/pair/auth/MITM
+docs: docs/COMPANION_INVENTORY.md
+
+services_found: 4
+  <DEVICE_NAME>  -> <PRIVATE_IP>:49153  AudioAccessory5,1  [HomePod]
+  <DEVICE_NAME>      -> <PRIVATE_IP>:49156     AppleTV14,1
+  Samuel          -> <PRIVATE_IP>:49153    AppleTV14,1
+  MacBook Air…    -> :49585               local Mac
+
+intra_test_stable: yes (pass1==pass2 companion + airplay gid/btaddr)
+reboot_compared: no
+
+vs_TEST001_companion:
+  new_keys: (none)
+  vanished_keys: (none)
+  changed: rpHN rpHA rpAD rpHI rpBA

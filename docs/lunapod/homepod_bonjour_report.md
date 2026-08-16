@@ -1,34 +1,34 @@
-# HomePod Bonjour-Bericht — manuela.local (USB-NCM)
+# HomePod Bonjour-Bericht — <DEVICE_NAME>.local (USB-NCM)
 
 **Datum:** 2026-07-10 13:26:39–13:32:20 (UTC+2)  
 **Projekt:** LunaPod_Export  
 **Diagnoseart:** passiv / normale Bonjour-Dienstabfragen (`dns-sd`) sowie lokale Nachbar-/Resolverdaten  
 **Zeitstempel der Logs:** `20260710_132639`
 
-Bekannte Ausgangsdaten: Interface `en11`, lokal `169.254.154.125`, Peer `169.254.117.139`, Hostname `manuela.local`.
+Bekannte Ausgangsdaten: Interface `en11`, lokal `<PRIVATE_IP>`, Peer `<PRIVATE_IP>`, Hostname `<DEVICE_NAME>.local`.
 
 ---
 
 ## 1. Interface-Zuordnung
 
-Aus `dns-sd -G v4v6 manuela.local` (Adress-Suffixe `%en11` / `%en12` / `%en0`):
+Aus `dns-sd -G v4v6 <DEVICE_NAME>.local` (Adress-Suffixe `%en11` / `%en12` / `%en0`):
 
 | dns-sd IF | Interface | Beleg |
 |-----------|-----------|-------|
-| 21 | en11 | IPv6 mit `%en11`; IPv4 `169.254.117.139` |
+| 21 | en11 | IPv6 mit `%en11`; IPv4 `<PRIVATE_IP>` |
 | 22 | en12 | IPv6 mit `%en12`; IPv4 `No Such Record` |
 | 11 | en0 | IPv6 mit `%en0`; IPv4 `<PRIVATE_IP>` |
 
 ---
 
-## 2. Hostname-Auflösung (`dns-sd -G v4v6 manuela.local`)
+## 2. Hostname-Auflösung (`dns-sd -G v4v6 <DEVICE_NAME>.local`)
 
 | Hostname | IF | Adresse | TTL / Hinweis |
 |----------|----|---------|---------------|
-| `<REDACTED_NAME>.local.` | 21 (en11) | `169.254.117.139` | 4500 |
+| `<REDACTED_NAME>.local.` | 21 (en11) | `<PRIVATE_IP>` | 4500 |
 | `<REDACTED_NAME>.local.` | 21 (en11) | IPv6 Link-Local `[REDACTED-IPV6-LL]%en11` | 4500 |
 | `<REDACTED_NAME>.local.` | 22 (en12) | IPv6 Link-Local `[REDACTED-IPV6-LL]%en12` | 4500 |
-| `manuela.local.` | 22 (en12) | `0.0.0.0` | No Such Record |
+| `<DEVICE_NAME>.local.` | 22 (en12) | `0.0.0.0` | No Such Record |
 | `<REDACTED_NAME>.local.` | 11 (en0) | `<PRIVATE_IP>` | 4500 |
 | `<REDACTED_NAME>.local.` | 11 (en0) | IPv6 Link-Local / ULA (geschwärzt) | 4500 |
 
@@ -38,8 +38,8 @@ Aus `dns-sd -G v4v6 manuela.local` (Adress-Suffixe `%en11` / `%en12` / `%en0`):
 
 | Befehl | Ergebnis |
 |--------|----------|
-| `arp -n 169.254.117.139` | Peer auf `en11`, MAC `[REDACTED-MAC]` |
-| `route -n get 169.254.117.139` | `interface: en11`, `mtu: 1500`, Flags `<UP,HOST,DONE,LLINFO,STATIC,b016,WASCLONED>` |
+| `arp -n <PRIVATE_IP>` | Peer auf `en11`, MAC `[REDACTED-MAC]` |
+| `route -n get <PRIVATE_IP>` | `interface: en11`, `mtu: 1500`, Flags `<UP,HOST,DONE,LLINFO,STATIC,b016,WASCLONED>` |
 
 ---
 
@@ -184,7 +184,7 @@ Hinweis: `dns-sd -L` meldete bei den meisten Diensten **interface 11** (en0), ob
 
 ```bash
 dns-sd -B _services._dns-sd._udp local.          # max. 15 s
-dns-sd -G v4v6 manuela.local                     # max. 15 s
+dns-sd -G v4v6 <DEVICE_NAME>.local                     # max. 15 s
 dns-sd -B _airplay._tcp local.                   # max. 15 s
 dns-sd -B _raop._tcp local.                      # max. 15 s
 dns-sd -B _companion-link._tcp local.            # max. 15 s
@@ -204,8 +204,8 @@ dns-sd -L <REDACTED_NAME> _meshcop._udp local.
 dns-sd -L <REDACTED_NAME> _srpl-tls._tcp local.
 dns-sd -L d6bf49526df9f15d _trel._udp local.
 scutil --dns
-arp -n 169.254.117.139
-route -n get 169.254.117.139
+arp -n <PRIVATE_IP>
+route -n get <PRIVATE_IP>
 ```
 
 ---

@@ -1,0 +1,21 @@
+Executable=/System/Library/PrivateFrameworks/AppStoreDaemon.framework/Versions/A/XPCServices/com.apple.AppStoreDaemon.StorePrivilegedTaskService.xpc/Contents/MacOS/com.apple.AppStoreDaemon.StorePrivilegedTaskService
+Identifier=com.apple.AppStoreDaemon.StorePrivilegedTaskService
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=940 flags=0x0(none) hashes=18+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=bb00c812c8735de2441f084f4b0d8ce3105e0e96
+CandidateCDHashFull sha256=bb00c812c8735de2441f084f4b0d8ce3105e0e96d4c859d9e051260d20ae10eb
+Hash choices=sha256
+CMSDigest=bb00c812c8735de2441f084f4b0d8ce3105e0e96d4c859d9e051260d20ae10eb
+CMSDigestType=2
+CDHash=bb00c812c8735de2441f084f4b0d8ce3105e0e96
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 8:23:07 AM
+Info.plist entries=21
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=100

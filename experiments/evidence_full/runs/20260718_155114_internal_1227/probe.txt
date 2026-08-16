@@ -1,0 +1,4 @@
+PROBE_START	internal_dfu_probe
+MRE_PRESENT	no
+MREPutIntoDFU	NULL
+MREAstrisCreateConnection	NULL

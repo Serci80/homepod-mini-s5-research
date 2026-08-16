@@ -1,0 +1,11 @@
+# Kaltboot Matrix #6
+SCHRITTE #6 Kaltboot Mac:
+1. ALLE Stromquellen trennen (Mac-USB UND Netzteil).
+2. Mindestens 20 Sekunden warten.
+3. NUR Mac-USB stecken — KEIN separates Netzteil.
+4. Warten bis Pod bootet / USB erscheint.
+5. Danach Enter / READY.
+
+Wenn bereit, entweder:
+  - Enter in diesem Terminal, ODER
+  - echo READY > /Users/<USER>/Desktop/HomePod_Recovery_Research/evidence/runs/COLD_CUE_6.txt

@@ -1,0 +1,78 @@
+SWEEP_START stamp=20260710_144816
+BASELINE_PID=0x12b0
+
+======== TEST T00: Baseline Normal USB (no action) ========
+MANUAL=none
+TIME 2026-07-10T14:48:16Z
+RESULT tid=T00 final_pid=0x12b0 ncm=1 changes=0
+
+======== TEST T-A1: Apple 108389 power cycle: unplug power 10s, replug ========
+MANUAL=Unplug HomePod mini power (wall/USB-C) 10 seconds, replug; do NOT touch Restore in Finder
+TIME 2026-07-10T14:48:53Z
+OPERATOR_ACTION: Unplug HomePod mini power (wall/USB-C) 10 seconds, replug; do NOT touch Restore in Finder
+AUTOMATED=1: skipping operator window (no physical action by agent)
+RESULT tid=T-A1 final_pid=0x12b0 ncm=1 changes=0
+
+======== TEST T-A2: Apple 101607 white-flash fix: unplug 15s, replug ========
+MANUAL=Unplug power 15 seconds, replug
+TIME 2026-07-10T14:49:30Z
+OPERATOR_ACTION: Unplug power 15 seconds, replug
+AUTOMATED=1: skipping operator window (no physical action by agent)
+RESULT tid=T-A2 final_pid=0x12b0 ncm=1 changes=0
+
+======== TEST T-A3: USB-C data disconnect 10s reconnect (Mac side) ========
+MANUAL=Disconnect USB-C from Mac 10 seconds, reconnect to same Mac port
+TIME 2026-07-10T14:50:07Z
+OPERATOR_ACTION: Disconnect USB-C from Mac 10 seconds, reconnect to same Mac port
+AUTOMATED=1: skipping operator window (no physical action by agent)
+RESULT tid=T-A3 final_pid=0x12b0 ncm=1 changes=0
+
+======== TEST T-B1: Restore path observe: USB-C to Mac, wait (no Restore click) ========
+MANUAL=Ensure USB-C connected to Mac only; orange LED if present; do NOT click Restore
+TIME 2026-07-10T14:50:43Z
+OPERATOR_ACTION: Ensure USB-C connected to Mac only; orange LED if present; do NOT click Restore
+AUTOMATED=1: skipping operator window (no physical action by agent)
+RESULT tid=T-B1 final_pid=0x12b0 ncm=1 changes=0
+
+======== TEST T-B2: USB-C connect after boot: power on then plug USB-C within 5s ========
+MANUAL=Power-cycle device, when white spin starts plug USB-C to Mac within 5s
+TIME 2026-07-10T14:51:20Z
+OPERATOR_ACTION: Power-cycle device, when white spin starts plug USB-C to Mac within 5s
+AUTOMATED=1: skipping operator window (no physical action by agent)
+RESULT tid=T-B2 final_pid=0x12b0 ncm=1 changes=0
+
+======== TEST T-C1: Manual factory reset touch sequence ========
+MANUAL=Unplug 10s; replug; wait 10s; touch-hold top until red; hold through 3 beeps
+TIME 2026-07-10T14:51:57Z
+OPERATOR_ACTION: Unplug 10s; replug; wait 10s; touch-hold top until red; hold through 3 beeps
+AUTOMATED=1: skipping operator window (no physical action by agent)
+RESULT tid=T-C1 final_pid=0x12b0 ncm=1 changes=0
+
+======== TEST T-C2: Touch-hold only (device already powered) ========
+MANUAL=Touch and hold top until red spinning light; through 3 beeps if announced
+TIME 2026-07-10T14:52:34Z
+OPERATOR_ACTION: Touch and hold top until red spinning light; through 3 beeps if announced
+AUTOMATED=1: skipping operator window (no physical action by agent)
+RESULT tid=T-C2 final_pid=0x12b0 ncm=1 changes=0
+
+======== TEST T-D1: USB-C attach while holding touch surface ========
+MANUAL=Hold finger on top; connect USB-C to Mac; keep hold 15s
+TIME 2026-07-10T14:53:11Z
+OPERATOR_ACTION: Hold finger on top; connect USB-C to Mac; keep hold 15s
+AUTOMATED=1: skipping operator window (no physical action by agent)
+RESULT tid=T-D1 final_pid=0x12b0 ncm=1 changes=0
+
+======== TEST T-D2: USB-C detach during red reset spinner ========
+MANUAL=Start manual reset until red spinner; disconnect USB-C mid-sequence; wait 10s; reconnect
+TIME 2026-07-10T14:53:48Z
+OPERATOR_ACTION: Start manual reset until red spinner; disconnect USB-C mid-sequence; wait 10s; reconnect
+AUTOMATED=1: skipping operator window (no physical action by agent)
+RESULT tid=T-D2 final_pid=0x12b0 ncm=1 changes=0
+
+======== TEST T-E1: Post-reset USB observe (after T-C1 if performed) ========
+MANUAL=none
+TIME 2026-07-10T14:54:25Z
+RESULT tid=T-E1 final_pid=0x12b0 ncm=1 changes=0
+
+SWEEP_END new_pid_detected=0
+LOGDIR=/Users/<USER>/Desktop/LunaPod_Export/logs/dfu_hulk_sweep/20260710_144816

@@ -1,0 +1,40 @@
+AMBootedModeDevice
+<Booted Device %p>
+<AMBootedModeDevice %p>
+AMRestoreModeCopyDeviceInfo
+AMRestoreErrorDomain
+AMRestoreModeDevice
+<AMRestoreModeDevice %p>
+AMRestoreDeviceIsBootstrapOnly
+AMDFUModeDeviceCopyAuthInstallPreflightOptions
+AMDFUModeDeviceRequestAbbreviatedSendSync
+AMDFUModeDevice
+<DFU Device %p>
+<AMDFUModeDevice %p>
+AMRecoveryModeDeviceConfigureAuthInstall
+AMRecoveryModeDeviceCopyAuthInstallPreflightOptions
+AMRecoveryModeDeviceRequestAbbreviatedSendSync
+AMRecoveryModeDevice
+<Recovery Mode Device %p>
+<AMRecoveryModeDevice %p>
+AMRestoreUpdaterSetInfo
+AMRestoreUpdaterPersonalize
+AMRestoreUpdaterSetInfo failed for %@: return=%d, error=%@
+AMBootedOSResolveSystemRestoreImageOptions
+AMRestorePerformRestoreModeRestoreWithError failed with error: %d
+AMRestoreModeDeviceCreate
+AMRamrodModeDeviceCreate
+AMRestoreModeDeviceReboot
+AMRestoreMuxed.cpp
+AMRestore.c
+AMPortDFUModeDeviceGetChipID
+AMPortDFUModeDeviceGetImage4Aware
+AMPortDFUModeDeviceGetBoardID
+AMPortDFUModeDeviceCopyAPNonce
+AMPortDFUModeDeviceCopyAuthInstallPreflightOptions
+AMPortDFUModeDevice
+<Port DFU device %p>
+AMRestorePerformRestoreModeRestoreWithError failed with error: %ld
+AMBootedOSResolveTrustCacheOptions
+AMRestoreMDPrivilegedUSBSupportProtocol
+<Recovery

@@ -42,7 +42,7 @@ Details: `docs/installation_proxy_validation_chain.md`
 | `reboot` | ✅ 5 Events |
 | `usb_reconnect` | ✅ Transport ✔, 0 Relay-Events |
 | `wlan_change` | ⏳ `./tools/run_wlan_change_scenario.sh` (120 s) |
-| `home_app` | ✅ 0 Events (Wohnzimmer); Lockdown stabil |
+| `home_app` | ✅ 0 Events (<DEVICE_NAME>); Lockdown stabil |
 | `developer_mode` | ⏳ falls sichtbar |
 
 ```bash

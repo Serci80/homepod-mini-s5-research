@@ -1,0 +1,21 @@
+Executable=/usr/sbin/vpnd
+Identifier=com.apple.vpnd
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=1255 flags=0x0(none) hashes=34+2 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=f105dabb5a8833c53b03ef847dc6f77756bfc3c2
+CandidateCDHashFull sha256=f105dabb5a8833c53b03ef847dc6f77756bfc3c2b122288afe1e3ee746dee6a7
+Hash choices=sha256
+CMSDigest=f105dabb5a8833c53b03ef847dc6f77756bfc3c2b122288afe1e3ee746dee6a7
+CMSDigestType=2
+CDHash=f105dabb5a8833c53b03ef847dc6f77756bfc3c2
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=19 Nov 2025 at 6:31:57 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=64

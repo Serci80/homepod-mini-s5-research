@@ -1,0 +1,42 @@
+   • Loading symbol cache file...
+0x1aa528280:  f1 03 08 aa   mov	x17, x8
+0x1aa528284:  31 5c ed f2   movk	x17, #0x6ae1, lsl #0x30
+0x1aa528288:  30 0a c1 da   pacda	x16, x17
+0x1aa52828c:  d0 82 00 f9   str	x16, [x22, #0x100]
+0x1aa528290:  c8 86 00 fd   str	d8, [x22, #0x108]
+0x1aa528294:  08 41 00 91   add	x8, x8, #0x10
+0x1aa528298:  49 51 1f b0   adrp	x9, 0x1e8f51000
+0x1aa52829c:  29 c1 19 91   add	x9, x9, #0x670 ; ___block_descriptor_41_e8_v12?0i8l
+0x1aa5282a0:  b0 ff ff f0   adrp	x16, 0x1aa51f000
+0x1aa5282a4:  10 92 25 91   add	x16, x16, #0x964 ; ___sysInfo_registerForNotificationsAsNeeded_block_invoke_4
+0x1aa5282a8:  10 01 c1 da   pacia	x16, x8
+0x1aa5282ac:  d0 26 11 a9   stp	x16, x9, [x22, #0x110]
+0x1aa5282b0:  d9 92 00 f9   str	x25, [x22, #0x120]
+0x1aa5282b4:  b5 83 16 38   sturb	w21, [fp, #-0x98]
+0x1aa5282b8:  20 05 00 d0   adrp	x0, 0x1aa5ce000
+0x1aa5282bc:  00 54 1b 91   add	x0, x0, #0x6d5 ; "com.apple.airplay.prefsChanged"
+0x1aa5282c0:  a3 03 03 d1   sub	x3, fp, #0xc0
+0x1aa5282c4:  e1 03 1b aa   mov	x1, x27
+0x1aa5282c8:  72 50 15 95   bl	_notify_register_dispatch_stub
+0x1aa5282cc:  22 0b 40 f9   ldr	x2, [x25, #0x10]
+0x1aa5282d0:  e8 83 03 91   add	x8, sp, #0xe0
+0x1aa5282d4:  10 db 1e f0   adrp	x16, 0x1e808b000
+0x1aa5282d8:  10 d6 44 f9   ldr	x16, [x16, #0x9a8] ; _ptr.__NSStackBlock__
+0x1aa5282dc:  f1 03 08 aa   mov	x17, x8
+0x1aa5282e0:  31 5c ed f2   movk	x17, #0x6ae1, lsl #0x30
+0x1aa5282e4:  30 0a c1 da   pacda	x16, x17
+0x1aa5282e8:  f0 73 00 f9   str	x16, [sp, #0xe0]
+0x1aa5282ec:  e8 77 00 fd   str	d8, [sp, #0xe8]
+0x1aa5282f0:  08 41 00 91   add	x8, x8, #0x10
+0x1aa5282f4:  b0 ff ff f0   adrp	x16, 0x1aa51f000
+0x1aa5282f8:  10 e2 27 91   add	x16, x16, #0x9f8 ; ___sysInfo_registerForNotificationsAsNeeded_block_invoke_5
+0x1aa5282fc:  10 01 c1 da   pacia	x16, x8
+0x1aa528300:  f0 63 0f a9   stp	x16, x24, [sp, #0xf0]
+0x1aa528304:  f9 83 00 f9   str	x25, [sp, #0x100]
+0x1aa528308:  20 05 00 d0   adrp	x0, 0x1aa5ce000
+0x1aa52830c:  00 4c 1d 91   add	x0, x0, #0x753 ; "com.apple.airplay.psgInfoChanged"
+0x1aa528310:  41 53 00 91   add	x1, x26, #0x14
+0x1aa528314:  e3 83 03 91   add	x3, sp, #0xe0
+0x1aa528318:  5e 50 15 95   bl	_notify_register_dispatch_stub
+0x1aa52831c:  7d 4d 15 95   bl	_IsAppleTV_stub
+

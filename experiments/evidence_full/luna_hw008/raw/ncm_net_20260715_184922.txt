@@ -1,0 +1,67 @@
+=== ifconfig en12/en13/utun ===
+en12: flags=8863<UP,BROADCAST,SMART,RUNNING,SIMPLEX,MULTICAST> mtu 1500
+	options=404<VLAN_MTU,CHANNEL_IO>
+	ether <MAC_REDACTED>
+	inet6 <PRIVATE_IPV6>n12 prefixlen 64 scopeid 0x14 
+	nd6 options=201<PERFORMNUD,DAD>
+	media: autoselect
+	status: active
+---
+en13: flags=8863<UP,BROADCAST,SMART,RUNNING,SIMPLEX,MULTICAST> mtu 1500
+	options=404<VLAN_MTU,CHANNEL_IO>
+	ether <MAC_REDACTED>
+	inet6 <PRIVATE_IPV6>n13 prefixlen 64 secured scopeid 0x15 
+	inet <PRIVATE_IP> netmask 0xffff0000 broadcast <PRIVATE_IP>
+	nd6 options=201<PERFORMNUD,DAD>
+	media: autoselect (100baseTX <full-duplex>)
+	status: active
+---
+85:utun0: flags=8051<UP,POINTOPOINT,RUNNING,MULTICAST> mtu 1320
+87:utun1: flags=8051<UP,POINTOPOINT,RUNNING,MULTICAST> mtu 1500
+90:utun2: flags=8051<UP,POINTOPOINT,RUNNING,MULTICAST> mtu 1380
+93:utun3: flags=8051<UP,POINTOPOINT,RUNNING,MULTICAST> mtu 2000
+96:utun4: flags=8051<UP,POINTOPOINT,RUNNING,MULTICAST> mtu 1000
+99:en12: flags=8863<UP,BROADCAST,SMART,RUNNING,SIMPLEX,MULTICAST> mtu 1500
+106:en13: flags=8863<UP,BROADCAST,SMART,RUNNING,SIMPLEX,MULTICAST> mtu 1500
+114:utun5: flags=8051<UP,POINTOPOINT,RUNNING,MULTICAST> mtu 16000
+=== netstat USB-ish ===
+default                                 <PRIVATE_IPV6>utun1                            UGcIg               utun1       
+default                                 <PRIVATE_IPV6>utun2                            UGcIg               utun2       
+default                                 <PRIVATE_IPV6>utun3                            UGcIg               utun3       
+default                                 <PRIVATE_IPV6>utun4                            UGcIg               utun4       
+default                                 <PRIVATE_IPV6>                        UGcIg               utun5       
+<PRIVATE_IPV6>/64                     <PRIVATE_IPV6>utun5         Uc                  utun5       
+<PRIVATE_IPV6>                       link#22                                 UHL                   lo0       
+<PRIVATE_IPV6>/64                     <PRIVATE_IPV6>n0           UGc                   en0       
+<PRIVATE_IPV6>lo0/64                           <PRIVATE_IPV6>lo0                             UcI                   lo0       
+<PRIVATE_IPV6>lo0                             link#1                                  UHLI                  lo0       
+<PRIVATE_IPV6>n0/64                           link#11                                 UCI                   en0       
+<PRIVATE_IPV6>n0                f2:8:3:e7:40:d7                         UHLWI                 en0       
+<PRIVATE_IPV6>n0            56:4d:7:63:99:38                        UHLWI                 en0       
+<PRIVATE_IPV6>n0            <MAC_REDACTED>                       UHLI                  lo0       
+<PRIVATE_IPV6>n0           <MAC_REDACTED>                       UHLWIi                en0       
+<PRIVATE_IPV6>n0           <MAC_REDACTED>                       UHLWI                 en0       
+<PRIVATE_IPV6>n0            <MAC_REDACTED>                       UHLWI                 en0       
+<PRIVATE_IPV6>n0           <MAC_REDACTED>                       UHLWI                 en0       
+<PRIVATE_IPV6>wdl0/64                         link#13                                 UCI                 awdl0       
+<PRIVATE_IPV6>wdl0         <MAC_REDACTED>                       UHLI                  lo0       
+<PRIVATE_IPV6>llw0          <MAC_REDACTED>                       UHLI                  lo0       
+<PRIVATE_IPV6>utun1/64                         <PRIVATE_IPV6>utun1         UcI                 utun1       
+<PRIVATE_IPV6>utun1         link#16                                 UHLI                  lo0       
+<PRIVATE_IPV6>utun2/64                         <PRIVATE_IPV6>utun2         UcI                 utun2       
+<PRIVATE_IPV6>utun2         link#17                                 UHLI                  lo0       
+<PRIVATE_IPV6>utun3/64                         <PRIVATE_IPV6>utun3         UcI                 utun3       
+<PRIVATE_IPV6>utun3         link#18                                 UHLI                  lo0       
+<PRIVATE_IPV6>utun4/64                         <PRIVATE_IPV6>utun4           UcI                 utun4       
+<PRIVATE_IPV6>utun4           link#19                                 UHLI                  lo0       
+<PRIVATE_IPV6>n12/64                          link#20                                 UCI                  en12       
+<PRIVATE_IPV6>n12          <MAC_REDACTED>                       UHLI                  lo0       
+<PRIVATE_IPV6>n12          <MAC_REDACTED>                       UHLWIi               en12       
+<PRIVATE_IPV6>n13/64                          link#21                                 UCI                  en13       
+<PRIVATE_IPV6>n13          <MAC_REDACTED>                       UHLI                  lo0       
+<PRIVATE_IPV6>n13          <MAC_REDACTED>                       UHLWIi               en13       
+<PRIVATE_IPV6>utun5/64                         <PRIVATE_IPV6>utun5         UcI                 utun5       
+<PRIVATE_IPV6>utun5         link#22                                 UHLI                  lo0       
+ff00::/8                                <PRIVATE_IPV6>utun1         UmCI                utun1       
+ff00::/8                                <PRIVATE_IPV6>utun2         UmCI                utun2       
+ff00::/8                                <PRIVATE_IPV6>utun3         UmCI                utun3       

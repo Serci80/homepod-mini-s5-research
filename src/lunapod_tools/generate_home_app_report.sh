@@ -48,7 +48,7 @@ global_diff() {
   echo ""
   echo "## Aktion (User-bestätigt)"
   echo ""
-  echo "Raum auf **Wohnzimmer** geändert während 90 s Monitor-Fenster."
+  echo "Raum auf **<DEVICE_NAME>** geändert während 90 s Monitor-Fenster."
   echo ""
   echo "## Ergebnis"
   echo ""
@@ -71,7 +71,7 @@ global_diff() {
   echo ""
   echo "## Interpretation"
   echo ""
-  echo "Home-App-Raumänderung (Wohnzimmer) erreicht **keinen** der 15 USB-\`notification_proxy\`-Observe-Namen und ändert **keine** Lockdown-Domain sichtbar (inkl. \`mobile.home\` / \`mobile.homekit\` — beide leer)."
+  echo "Home-App-Raumänderung (<DEVICE_NAME>) erreicht **keinen** der 15 USB-\`notification_proxy\`-Observe-Namen und ändert **keine** Lockdown-Domain sichtbar (inkl. \`mobile.home\` / \`mobile.homekit\` — beide leer)."
   echo "Home-Konfiguration läuft über HomeKit/iCloud, nicht über den klassischen Lockdown-Notification-Kanal."
   echo ""
   echo "## Events (Log-Auszug)"
@@ -88,13 +88,13 @@ if ! grep -q '## home_app (2026' "$SCEN" 2>/dev/null; then
 
 ---
 
-## home_app (2026-07-10, Wohnzimmer)
+## home_app (2026-07-10, <DEVICE_NAME>)
 
 Siehe \`docs/home_app_report.md\` — Log: \`$LOGDIR\`
 
 | Prüfpunkt | Ergebnis |
 |-----------|----------|
-| User-Aktion | Raum → Wohnzimmer |
+| User-Aktion | Raum → <DEVICE_NAME> |
 | Notification Events | **$relay_events** |
 | Lockdown | stabil |
 | instproxy | $inst_status |

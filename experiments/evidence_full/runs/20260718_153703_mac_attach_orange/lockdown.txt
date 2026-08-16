@@ -1,0 +1,1 @@
+2026-07-18 15:37:03 MacBook-Air-von-<USER>-2.local pymobiledevice3.__main__[85275] ERROR Device is not connected

@@ -1,0 +1,21 @@
+Executable=/usr/sbin/traceroute
+Identifier=com.apple.traceroute
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=909 flags=0x0(none) hashes=18+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=1f858ca7f91246c2d9611cbfe3d2822ca3118260
+CandidateCDHashFull sha256=1f858ca7f91246c2d9611cbfe3d2822ca3118260e2553705857ea01ba5f4e222
+Hash choices=sha256
+CMSDigest=1f858ca7f91246c2d9611cbfe3d2822ca3118260e2553705857ea01ba5f4e222
+CMSDigestType=2
+CDHash=1f858ca7f91246c2d9611cbfe3d2822ca3118260
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 2:43:24 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=68

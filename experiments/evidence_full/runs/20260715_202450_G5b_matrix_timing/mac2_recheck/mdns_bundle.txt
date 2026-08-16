@@ -1,0 +1,95 @@
+=== MAC2 mDNS recheck 2026-07-15T18:54:58Z ===
+
+--- browse _airplay._tcp (8s) ---
+Browsing for _airplay._tcp.local.
+DATE: ---Wed 15 Jul 2026---
+20:54:58.522  ...STARTING...
+Timestamp     A/R    Flags  if Domain               Service Type         Instance Name
+20:54:58.522  Add        3  11 local.               _airplay._tcp.       <DEVICE_NAME>
+20:54:58.522  Add        3  20 local.               _airplay._tcp.       MacBook Air von <USER>
+20:54:58.522  Add        3   1 local.               _airplay._tcp.       MacBook Air von <USER>
+20:54:58.522  Add        3  11 local.               _airplay._tcp.       MacBook Air von <USER>
+20:54:58.522  Add        3  21 local.               _airplay._tcp.       MacBook Air von <USER>
+20:54:58.522  Add        2  11 local.               _airplay._tcp.       Samuel
+(killed after 8s)
+
+--- resolve <DEVICE_NAME> _airplay._tcp (6s) ---
+Lookup <DEVICE_NAME>._airplay._tcp.local.
+DATE: ---Wed 15 Jul 2026---
+20:55:06.529  ...STARTING...
+20:55:06.531  <DEVICE_NAME>\032(2)._airplay._tcp.local. can be reached at <DEVICE_NAME>-2.local.:7000 (interface 11)
+ acl=0 btaddr=<MAC_REDACTED> deviceid=<MAC_REDACTED> c=1 fex=AMp/StBrNTwQoS54 features=0x4A7FCA00,0x3C356BD0 flags=0x180404 gid=<UUID_REDACTED>+<UUID_REDACTED> igl=1 gcgl=1 model=AudioAccessory5,1 protovers=1.1 pi=<UUID_REDACTED> psi=<UUID_REDACTED> pk=24d15c8c6ae6a7dcb1e47054041b5fb6d9cd2fdee87ab93fb92dd2b3ba98ac13 srcvers=950.7.1 osvers=26.5 vv=1
+(killed after 6s)
+
+--- browse _raop._tcp (8s) ---
+Browsing for _raop._tcp.local.
+DATE: ---Wed 15 Jul 2026---
+20:55:12.536  ...STARTING...
+Timestamp     A/R    Flags  if Domain               Service Type         Instance Name
+20:55:12.538  Add        3  11 local.               _raop._tcp.          7EFC324C777A@<DEVICE_NAME>
+20:55:12.538  Add        3  20 local.               _raop._tcp.          2225F1E0877F@MacBook Air von <USER>
+20:55:12.538  Add        3   1 local.               _raop._tcp.          2225F1E0877F@MacBook Air von <USER>
+20:55:12.538  Add        3  11 local.               _raop._tcp.          2225F1E0877F@MacBook Air von <USER>
+20:55:12.538  Add        3  21 local.               _raop._tcp.          2225F1E0877F@MacBook Air von <USER>
+20:55:12.538  Add        2  11 local.               _raop._tcp.          7ABF17C758DC@Samuel
+(killed after 8s)
+
+--- resolve RAOP E66BF76214D9@<DEVICE_NAME> (6s) ---
+Lookup E66BF76214D9@<DEVICE_NAME>._raop._tcp.local.
+DATE: ---Wed 15 Jul 2026---
+20:55:20.542  ...STARTING...
+20:55:20.544  E66BF76214D9@<DEVICE_NAME>\032(2)._raop._tcp.local. can be reached at <DEVICE_NAME>-2.local.:7000 (interface 11)
+ cn=0,1,2,3 da=true et=0,3,5 ft=0x4A7FCA00,0x3C356BD0 sf=0x180404 md=0,1,2 am=AudioAccessory5,1 pk=24d15c8c6ae6a7dcb1e47054041b5fb6d9cd2fdee87ab93fb92dd2b3ba98ac13 tp=UDP vn=65537 vs=950.7.1 ov=26.5 vv=1
+(killed after 6s)
+
+--- browse _companion-link._tcp (8s) ---
+Browsing for _companion-link._tcp.local.
+DATE: ---Wed 15 Jul 2026---
+20:55:26.547  ...STARTING...
+Timestamp     A/R    Flags  if Domain               Service Type         Instance Name
+20:55:26.549  Add        3  11 local.               _companion-link._tcp. <DEVICE_NAME>
+20:55:26.549  Add        3  20 local.               _companion-link._tcp. MacBook Air von <USER>
+20:55:26.549  Add        3   1 local.               _companion-link._tcp. MacBook Air von <USER>
+20:55:26.549  Add        3  21 local.               _companion-link._tcp. MacBook Air von <USER>
+20:55:26.549  Add        3  20 local.               _companion-link._tcp. <DEVICE_NAME>
+20:55:26.549  Add        3  21 local.               _companion-link._tcp. <DEVICE_NAME>
+20:55:26.549  Add        3  11 local.               _companion-link._tcp. <DEVICE_NAME>
+20:55:26.549  Add        3  11 local.               _companion-link._tcp. MacBook Air von <USER>
+20:55:26.549  Add        2  11 local.               _companion-link._tcp. Samuel
+(killed after 8s)
+
+--- resolve companion-link <DEVICE_NAME> (6s) ---
+Lookup <DEVICE_NAME>._companion-link._tcp.local.
+DATE: ---Wed 15 Jul 2026---
+20:55:34.555  ...STARTING...
+20:55:34.557  <DEVICE_NAME>\032(2)._companion-link._tcp.local. can be reached at <DEVICE_NAME>-2.local.:49153 (interface 11) Flags: 1
+ rpMac=2 rpHN=1804479abdd4 rpFl=0x62792 rpHA=b6b5c2fd1b2e rpMd=AudioAccessory5,1 rpVr=715.2 rpAD=2fb174e29826 rpHI=0488c22b0a38 rpBA=<MAC_REDACTED>
+20:55:34.557  <DEVICE_NAME>\032(2)._companion-link._tcp.local. can be reached at <DEVICE_NAME>-2.local.:49153 (interface 11) Flags: 1
+ rpMac=2 rpHN=1804479abdd4 rpFl=0x62792 rpHA=b6b5c2fd1b2e rpMd=AudioAccessory5,1 rpVr=715.2 rpAD=2fb174e29826 rpHI=0488c22b0a38 rpBA=<MAC_REDACTED>
+20:55:34.557  <DEVICE_NAME>\032(2)._companion-link._tcp.local. can be reached at <DEVICE_NAME>-2.local.:49153 (interface 11)
+ rpMac=2 rpHN=1804479abdd4 rpFl=0x62792 rpHA=b6b5c2fd1b2e rpMd=AudioAccessory5,1 rpVr=715.2 rpAD=2fb174e29826 rpHI=0488c22b0a38 rpBA=<MAC_REDACTED>
+(killed after 6s)
+
+--- browse _hap._tcp (8s) ---
+Browsing for _hap._tcp.local.
+DATE: ---Wed 15 Jul 2026---
+20:55:40.560  ...STARTING...
+Timestamp     A/R    Flags  if Domain               Service Type         Instance Name
+20:55:40.561  Add        3  20 local.               _hap._tcp.           HomePodSensor 138543
+20:55:40.561  Add        3  21 local.               _hap._tcp.           HomePodSensor 138543
+20:55:40.561  Add        2  11 local.               _hap._tcp.           HomePodSensor 138543
+(killed after 8s)
+
+--- resolve HAP HomePodSensor 138543 (6s) ---
+Lookup HomePodSensor 138543._hap._tcp.local.
+DATE: ---Wed 15 Jul 2026---
+20:55:48.566  ...STARTING...
+20:55:48.568  HomePodSensor\032138543._hap._tcp.local. can be reached at <DEVICE_NAME>-2.local.:65266 (interface 11) Flags: 1
+ c#=2 ff=2 id=<MAC_REDACTED> md=HomePod pv=1.1 s#=31 sf=0 ci=10 sh=apeO7Q==
+20:55:48.568  HomePodSensor\032138543._hap._tcp.local. can be reached at <DEVICE_NAME>-2.local.:65266 (interface 11) Flags: 1
+ c#=2 ff=2 id=<MAC_REDACTED> md=HomePod pv=1.1 s#=31 sf=0 ci=10 sh=apeO7Q==
+20:55:48.568  HomePodSensor\032138543._hap._tcp.local. can be reached at <DEVICE_NAME>-2.local.:65266 (interface 11)
+ c#=2 ff=2 id=<MAC_REDACTED> md=HomePod pv=1.1 s#=31 sf=0 ci=10 sh=apeO7Q==
+(killed after 6s)
+
+=== END mDNS ===

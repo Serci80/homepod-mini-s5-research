@@ -4,18 +4,18 @@ Browsing for _airplay._tcp.local.
 DATE: ---Sun 12 Jul 2026---
 14:54:36.500  ...STARTING...
 Timestamp     A/R    Flags  if Domain               Service Type         Instance Name
-14:54:36.500  Add        3  11 local.               _airplay._tcp.       Wohnzimmer (2)
+14:54:36.500  Add        3  11 local.               _airplay._tcp.       <DEVICE_NAME>
 14:54:36.500  Add        3   1 local.               _airplay._tcp.       MacBook Air von <USER>
-14:54:36.500  Add        3  11 local.               _airplay._tcp.       Wohnzimmer
+14:54:36.500  Add        3  11 local.               _airplay._tcp.       <DEVICE_NAME>
 14:54:36.500  Add        3  11 local.               _airplay._tcp.       MacBook Air von <USER>
 14:54:36.500  Add        2  11 local.               _airplay._tcp.       Samuel
 Browsing for _airplay._tcp.local.
 DATE: ---Sun 12 Jul 2026---
 14:54:36.500  ...STARTING...
 Timestamp     A/R    Flags  if Domain               Service Type         Instance Name
-14:54:36.500  Add        3  11 local.               _airplay._tcp.       Wohnzimmer (2)
+14:54:36.500  Add        3  11 local.               _airplay._tcp.       <DEVICE_NAME>
 14:54:36.500  Add        3   1 local.               _airplay._tcp.       MacBook Air von <USER>
-14:54:36.500  Add        3  11 local.               _airplay._tcp.       Wohnzimmer
+14:54:36.500  Add        3  11 local.               _airplay._tcp.       <DEVICE_NAME>
 14:54:36.500  Add        3  11 local.               _airplay._tcp.       MacBook Air von <USER>
 14:54:36.500  Add        2  11 local.               _airplay._tcp.       Samuel
 --- _raop._tcp ---
@@ -23,17 +23,17 @@ Browsing for _raop._tcp.local.
 DATE: ---Sun 12 Jul 2026---
 14:54:48.513  ...STARTING...
 Timestamp     A/R    Flags  if Domain               Service Type         Instance Name
-14:54:48.514  Add        3  11 local.               _raop._tcp.          7EFC324C777A@Wohnzimmer
+14:54:48.514  Add        3  11 local.               _raop._tcp.          7EFC324C777A@<DEVICE_NAME>
 14:54:48.514  Add        3  11 local.               _raop._tcp.          2225F1E0877F@MacBook Air von <USER>
-14:54:48.514  Add        3  11 local.               _raop._tcp.          E66BF76214D9@Wohnzimmer (2)
+14:54:48.514  Add        3  11 local.               _raop._tcp.          E66BF76214D9@<DEVICE_NAME>
 14:54:48.514  Add        2  11 local.               _raop._tcp.          7ABF17C758DC@Samuel
 Browsing for _raop._tcp.local.
 DATE: ---Sun 12 Jul 2026---
 14:54:48.513  ...STARTING...
 Timestamp     A/R    Flags  if Domain               Service Type         Instance Name
-14:54:48.514  Add        3  11 local.               _raop._tcp.          7EFC324C777A@Wohnzimmer
+14:54:48.514  Add        3  11 local.               _raop._tcp.          7EFC324C777A@<DEVICE_NAME>
 14:54:48.514  Add        3  11 local.               _raop._tcp.          2225F1E0877F@MacBook Air von <USER>
-14:54:48.514  Add        3  11 local.               _raop._tcp.          E66BF76214D9@Wohnzimmer (2)
+14:54:48.514  Add        3  11 local.               _raop._tcp.          E66BF76214D9@<DEVICE_NAME>
 14:54:48.514  Add        2  11 local.               _raop._tcp.          7ABF17C758DC@Samuel
 14:54:48.643  Add        2   1 local.               _raop._tcp.          2225F1E0877F@MacBook Air von <USER>
 14:54:48.643  Add        2   1 local.               _raop._tcp.          2225F1E0877F@MacBook Air von <USER>

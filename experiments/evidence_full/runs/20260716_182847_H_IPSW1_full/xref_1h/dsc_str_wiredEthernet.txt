@@ -1,0 +1,8 @@
+   • Searching for strings: wiredEthernet
+0x20044a0cd: "13wiredEthernetyA2EmFWC"	image=libobjc.A.dylib
+0x2004554a0: "Ő3wiredEthernetyA2CmFWC"	image=libobjc.A.dylib
+0x2028c6e9f: "13wiredEthernetyA2CmFWC"	image=libobjc.A.dylib
+0x20b011d1e: "_$s7Network11NWInterfaceV13InterfaceTypeO13wiredEthernetyA2EmFWC"	image=libobjc.A.dylib
+0x1cc1aea1b: "wiredEthernet"	image=JetEngine
+0x21ba96aef: "_$s7Network11NWInterfaceV13InterfaceTypeO13wiredEthernetyA2EmFWC"	image=libLLVM.dylib
+0x182f4353d: "wiredEthernet"	image=Network

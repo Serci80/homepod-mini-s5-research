@@ -1,0 +1,28 @@
+# UVDM UUID Map — BELEGT unless marked otherwise
+# Sources: Info.plist, live ioreg, AppleUVDMLib disassembly (queryInterfaceStatic / Factory / ctor)
+
+Plug-in Type UUID (IOCFPlugInTypes / CFPlugInTypes):
+  <UUID_REDACTED>
+  BELEGT: Endpoint IOCFPlugInTypes; Info.plist CFPlugInTypes; Factory CFEqual bytes @0x124c; Kernel string
+
+Factory UUID (CFPlugInFactories):
+  <UUID_REDACTED>
+  → AppleUVDMLibFactory
+  BELEGT: Info.plist; ctor CFUUIDGetConstantUUIDWithBytes @0x13a0; CFPlugInAddInstanceForFactory
+
+IUnknown UUID (QueryInterface):
+  00000000-0000-0000-C000-000000000046
+  BELEGT: first CFEqual path in queryInterfaceStatic @0x730–0x76c (classic COM IUnknown)
+
+kIOCFPlugInInterfaceID:
+  <UUID_REDACTED>
+  BELEGT: second CFEqual path @0x774–0x7c0; returns IOCFPlugIn vtable side
+
+AppleUVDMLib Interface UUID:
+  <UUID_REDACTED>
+  BELEGT: third CFEqual path @0x800–0x84c; returns sAppleUVDMLibVTable side
+  NOTE: not present in dyld_shared_cache string search (ipsw dyld str) on this Mac
+
+Mach-O LC_UUID (AppleUVDMLib binary):
+  <UUID_REDACTED>
+  BELEGT: otool -l LC_UUID

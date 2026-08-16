@@ -1,0 +1,21 @@
+Executable=/usr/sbin/fdisk
+Identifier=com.apple.fdisk
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=712 flags=0x0(none) hashes=17+2 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=44d9ce2fec733bba0e562c650f491dd9cf7bdc91
+CandidateCDHashFull sha256=44d9ce2fec733bba0e562c650f491dd9cf7bdc91e5b597a1cafe76c17e299e45
+Hash choices=sha256
+CMSDigest=44d9ce2fec733bba0e562c650f491dd9cf7bdc91e5b597a1cafe76c17e299e45
+CMSDigestType=2
+CDHash=44d9ce2fec733bba0e562c650f491dd9cf7bdc91
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:29:07 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=64

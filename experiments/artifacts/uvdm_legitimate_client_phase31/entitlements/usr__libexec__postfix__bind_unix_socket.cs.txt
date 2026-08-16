@@ -1,0 +1,21 @@
+Executable=/usr/libexec/postfix/bind_unix_socket
+Identifier=com.apple.bind_unix_socket
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=467 flags=0x0(none) hashes=9+2 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=eabe994a56d91c270dcb244b46ce7f5d4b0b1f8f
+CandidateCDHashFull sha256=eabe994a56d91c270dcb244b46ce7f5d4b0b1f8fde5a237bad351f8bc1cada4e
+Hash choices=sha256
+CMSDigest=eabe994a56d91c270dcb244b46ce7f5d4b0b1f8fde5a237bad351f8bc1cada4e
+CMSDigestType=2
+CDHash=eabe994a56d91c270dcb244b46ce7f5d4b0b1f8f
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:10:37 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=76

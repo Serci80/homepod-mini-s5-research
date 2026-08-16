@@ -1,0 +1,21 @@
+Executable=/usr/sbin/graphicssession
+Identifier=com.apple.graphicssession
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=466 flags=0x0(none) hashes=9+2 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=2eedbb9f9a4dee9df5c22967cd57b10b982d8bb2
+CandidateCDHashFull sha256=2eedbb9f9a4dee9df5c22967cd57b10b982d8bb2eccc2016447e0ca895dac9cf
+Hash choices=sha256
+CMSDigest=2eedbb9f9a4dee9df5c22967cd57b10b982d8bb2eccc2016447e0ca895dac9cf
+CMSDigestType=2
+CDHash=2eedbb9f9a4dee9df5c22967cd57b10b982d8bb2
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:18:35 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=76

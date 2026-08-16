@@ -1,0 +1,21 @@
+Executable=/System/Library/CoreServices/UAUPlugins/UAULoginItemsAndTALUpdater.bundle/Contents/MacOS/UAULoginItemsAndTALUpdater
+Identifier=com.apple.UAULoginItemsAndTALUpdater
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=637 flags=0x0(none) hashes=13+3 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=3d6b5dedb28d86ca8966a6bbac695519c6c81783
+CandidateCDHashFull sha256=3d6b5dedb28d86ca8966a6bbac695519c6c81783f5933b5a564c641924e0a0d8
+Hash choices=sha256
+CMSDigest=3d6b5dedb28d86ca8966a6bbac695519c6c81783f5933b5a564c641924e0a0d8
+CMSDigestType=2
+CDHash=3d6b5dedb28d86ca8966a6bbac695519c6c81783
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 8:10:16 AM
+Info.plist entries=22
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=84

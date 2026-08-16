@@ -1,0 +1,21 @@
+Executable=/System/Library/PrivateFrameworks/PrintingPrivate.framework/Versions/A/Plugins/PrintingCocoaPDEs.bundle/Contents/XPCServices/com.apple.RemotePDEService.xpc/Contents/MacOS/com.apple.RemotePDEService
+Identifier=com.apple.RemotePDEService
+Format=bundle with Mach-O thin (x86_64)
+CodeDirectory v=20400 size=787 flags=0x0(none) hashes=14+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=a411807c1e5cb8820cf6c69e6dc2c3c563fe9231
+CandidateCDHashFull sha256=a411807c1e5cb8820cf6c69e6dc2c3c563fe9231ff95e83a4fc99642aae71a0c
+Hash choices=sha256
+CMSDigest=a411807c1e5cb8820cf6c69e6dc2c3c563fe9231ff95e83a4fc99642aae71a0c
+CMSDigestType=2
+CDHash=a411807c1e5cb8820cf6c69e6dc2c3c563fe9231
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:06:38 AM
+Info.plist entries=24
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=76

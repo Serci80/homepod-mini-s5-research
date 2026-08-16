@@ -1,0 +1,21 @@
+Executable=/usr/libexec/findmybeaconingd
+Identifier=com.apple.findmy.findmybeaconingd
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=2074 flags=0x0(none) hashes=54+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=90cb34e003146595f1a295644dca6b0612ab30dd
+CandidateCDHashFull sha256=90cb34e003146595f1a295644dca6b0612ab30dd9e670529485910ba50177f21
+Hash choices=sha256
+CMSDigest=90cb34e003146595f1a295644dca6b0612ab30dd9e670529485910ba50177f21
+CMSDigestType=2
+CDHash=90cb34e003146595f1a295644dca6b0612ab30dd
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:18:11 AM
+Info.plist entries=16
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=84

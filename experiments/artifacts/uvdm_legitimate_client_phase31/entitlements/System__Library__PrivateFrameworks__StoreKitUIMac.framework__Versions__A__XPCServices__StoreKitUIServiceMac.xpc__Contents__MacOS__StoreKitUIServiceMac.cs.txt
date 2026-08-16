@@ -1,0 +1,21 @@
+Executable=/System/Library/PrivateFrameworks/StoreKitUIMac.framework/Versions/A/XPCServices/StoreKitUIServiceMac.xpc/Contents/MacOS/StoreKitUIServiceMac
+Identifier=com.apple.StoreKit.UIService
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=2997 flags=0x0(none) hashes=83+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=d426b885a326d16c5c6da9753349eddd06c27f93
+CandidateCDHashFull sha256=d426b885a326d16c5c6da9753349eddd06c27f939ccb289c6591228542367579
+Hash choices=sha256
+CMSDigest=d426b885a326d16c5c6da9753349eddd06c27f939ccb289c6591228542367579
+CMSDigestType=2
+CDHash=d426b885a326d16c5c6da9753349eddd06c27f93
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 8:09:33 AM
+Info.plist entries=23
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=76

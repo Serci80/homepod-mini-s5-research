@@ -1,0 +1,21 @@
+Executable=/System/Library/Frameworks/CoreMediaIO.framework/Versions/A/Resources/VDC.plugin/Contents/Resources/VDCAssistant
+Identifier=com.apple.VDCAssistant
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=6831 flags=0x0(none) hashes=203+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=1ea41a30f1cb675cf1bf19acfd7855fc3228058b
+CandidateCDHashFull sha256=1ea41a30f1cb675cf1bf19acfd7855fc3228058bdf72711a247bf8f685ee86c8
+Hash choices=sha256
+CMSDigest=1ea41a30f1cb675cf1bf19acfd7855fc3228058bdf72711a247bf8f685ee86c8
+CMSDigestType=2
+CDHash=1ea41a30f1cb675cf1bf19acfd7855fc3228058b
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=19 Nov 2025 at 6:28:57 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=72

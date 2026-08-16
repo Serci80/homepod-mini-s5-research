@@ -1,0 +1,21 @@
+Executable=/usr/sbin/wfsctl
+Identifier=com.apple.wfsctl
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=873 flags=0x0(none) hashes=22+2 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=f8d3990a4508c27ac35e836ec0302bf9708f8585
+CandidateCDHashFull sha256=f8d3990a4508c27ac35e836ec0302bf9708f85853cd1fca2e1cbf06f51d09937
+Hash choices=sha256
+CMSDigest=f8d3990a4508c27ac35e836ec0302bf9708f85853cd1fca2e1cbf06f51d09937
+CMSDigestType=2
+CDHash=f8d3990a4508c27ac35e836ec0302bf9708f8585
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 4:11:59 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=64

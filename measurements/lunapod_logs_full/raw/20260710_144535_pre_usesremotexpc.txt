@@ -1,0 +1,2 @@
+true
+GETPROP_EXIT:0

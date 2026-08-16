@@ -1,0 +1,87 @@
+   • Loading symbol cache file...
+
+-[PBSAirPlaySettings setAccessType:]
+0x1d33d0ea8:  7f 23 03 d5   pacibsp
+0x1d33d0eac:  ff 03 01 d1   sub	sp, sp, #0x40
+0x1d33d0eb0:  f6 57 01 a9   stp	x22, x21, [sp, #0x10]
+0x1d33d0eb4:  f4 4f 02 a9   stp	x20, x19, [sp, #0x20]
+0x1d33d0eb8:  fd 7b 03 a9   stp	fp, lr, [sp, #0x30]
+0x1d33d0ebc:  fd c3 00 91   add	fp, sp, #0x30
+0x1d33d0ec0:  f4 03 02 aa   mov	x20, x2
+0x1d33d0ec4:  f3 03 00 aa   mov	x19, x0
+0x1d33d0ec8:  f6 62 0a b0   adrp	x22, 0x1e802d000
+0x1d33d0ecc:  c0 56 43 f9   ldr	x0, [x22, #0x6a8] ; _ptr.TVSPreferences
+0x1d33d0ed0:  e4 aa 01 94   bl	_objc_msgSend$sharedPineBoardServicesPreferences
+0x1d33d0ed4:  fd 03 1d aa   mov	fp, fp
+0x1d33d0ed8:  3a f6 fe 94   bl	_objc_retainAutoreleasedReturnValue_stub
+0x1d33d0edc:  f5 03 00 aa   mov	x21, x0
+0x1d33d0ee0:  e3 1e 12 90   adrp	x3, 0x1f77ac000
+0x1d33d0ee4:  63 00 32 91   add	x3, x3, #0xc80 ; _ptr.__NSCFConstantString
+0x1d33d0ee8:  e2 03 14 aa   mov	x2, x20
+0x1d33d0eec:  85 a6 01 94   bl	_objc_msgSend$setInteger:forKey:
+0x1d33d0ef0:  04 f6 fe 94   bl	_objc_release_x21_stub
+0x1d33d0ef4:  c0 56 43 f9   ldr	x0, [x22, #0x6a8]
+0x1d33d0ef8:  da aa 01 94   bl	_objc_msgSend$sharedPineBoardServicesPreferences
+0x1d33d0efc:  fd 03 1d aa   mov	fp, fp
+0x1d33d0f00:  30 f6 fe 94   bl	_objc_retainAutoreleasedReturnValue_stub
+0x1d33d0f04:  f5 03 00 aa   mov	x21, x0
+0x1d33d0f08:  76 ad 01 94   bl	_objc_msgSend$synchronize
+0x1d33d0f0c:  fd f5 fe 94   bl	_objc_release_x21_stub
+0x1d33d0f10:  e0 03 13 aa   mov	x0, x19
+0x1d33d0f14:  e2 03 14 aa   mov	x2, x20
+0x1d33d0f18:  42 87 01 94   bl	_objc_msgSend$_validSecurityTypeForAccessType:
+0x1d33d0f1c:  f5 03 00 aa   mov	x21, x0
+0x1d33d0f20:  e0 03 13 aa   mov	x0, x19
+0x1d33d0f24:  07 85 01 94   bl	_objc_msgSend$_password
+0x1d33d0f28:  fd 03 1d aa   mov	fp, fp
+0x1d33d0f2c:  25 f6 fe 94   bl	_objc_retainAutoreleasedReturnValue_stub
+0x1d33d0f30:  e0 07 00 f9   str	x0, [sp, #0x8]
+0x1d33d0f34:  e0 03 13 aa   mov	x0, x19
+0x1d33d0f38:  32 86 01 94   bl	_objc_msgSend$_securityType
+0x1d33d0f3c:  1f 00 15 eb   cmp	x0, x21
+0x1d33d0f40:  a1 03 00 54   b.ne	loc_1d33d0fb4 ; ⤵ 0x74
+0x1d33d0f44:  75 0e 40 f9   ldr	x21, [x19, #0x18]
+0x1d33d0f48:  28 62 0a f0   adrp	x8, 0x1e8017000
+0x1d33d0f4c:  00 65 47 f9   ldr	x0, [x8, #0xec8] ; _ptr.NSNumber
+0x1d33d0f50:  e2 03 14 aa   mov	x2, x20
+0x1d33d0f54:  53 9e 01 94   bl	_objc_msgSend$numberWithUnsignedInteger:
+0x1d33d0f58:  fd 03 1d aa   mov	fp, fp
+0x1d33d0f5c:  19 f6 fe 94   bl	_objc_retainAutoreleasedReturnValue_stub
+0x1d33d0f60:  f4 03 00 aa   mov	x20, x0
+0x1d33d0f64:  e0 03 15 aa   mov	x0, x21
+0x1d33d0f68:  e2 03 14 aa   mov	x2, x20
+0x1d33d0f6c:  7d 9e 01 94   bl	_objc_msgSend$objectForKey:
+0x1d33d0f70:  fd 03 1d aa   mov	fp, fp
+0x1d33d0f74:  13 f6 fe 94   bl	_objc_retainAutoreleasedReturnValue_stub
+0x1d33d0f78:  f5 03 00 aa   mov	x21, x0
+0x1d33d0f7c:  62 1f 12 f0   adrp	x2, 0x1f77bf000
+0x1d33d0f80:  42 80 2c 91   add	x2, x2, #0xb20 ; _ptr.NSConstantIntegerNumber
+0x1d33d0f84:  df 8e 01 94   bl	_objc_msgSend$containsObject:
+0x1d33d0f88:  e0 01 00 34   cbz	w0, loc_1d33d0fc4 ; ⤵ 0x3c
+0x1d33d0f8c:  e0 07 40 f9   ldr	x0, [sp, #0x8]
+0x1d33d0f90:  54 9c 01 94   bl	_objc_msgSend$length
+0x1d33d0f94:  f6 03 00 aa   mov	x22, x0
+0x1d33d0f98:  da f5 fe 94   bl	_objc_release_x21_stub
+0x1d33d0f9c:  d5 f5 fe 94   bl	_objc_release_x20_stub
+0x1d33d0fa0:  76 01 00 b4   cbz	x22, loc_1d33d0fcc ; ⤵ 0x2c
+0x1d33d0fa4:  e0 03 13 aa   mov	x0, x19
+0x1d33d0fa8:  e2 07 40 f9   ldr	x2, [sp, #0x8]
+0x1d33d0fac:  3d 86 01 94   bl	_objc_msgSend$_setPassword:
+0x1d33d0fb0:  07 00 00 14   b	loc_1d33d0fcc ; ⤵ 0x1c
+0x1d33d0fb4:  ; loc_1d33d0fb4
+0x1d33d0fb4:  e0 03 13 aa   mov	x0, x19
+0x1d33d0fb8:  e2 03 15 aa   mov	x2, x21
+0x1d33d0fbc:  49 86 01 94   bl	_objc_msgSend$_setSecurityType:
+0x1d33d0fc0:  03 00 00 14   b	loc_1d33d0fcc ; ⤵ 0xc
+0x1d33d0fc4:  ; loc_1d33d0fc4
+0x1d33d0fc4:  cf f5 fe 94   bl	_objc_release_x21_stub
+0x1d33d0fc8:  ca f5 fe 94   bl	_objc_release_x20_stub
+0x1d33d0fcc:  ; loc_1d33d0fcc
+0x1d33d0fcc:  e0 03 13 aa   mov	x0, x19
+0x1d33d0fd0:  e4 87 01 94   bl	_objc_msgSend$_writeAirPlayAccessSettings
+0x1d33d0fd4:  e0 07 40 f9   ldr	x0, [sp, #0x8]
+0x1d33d0fd8:  fd 7b 43 a9   ldp	fp, lr, [sp, #0x30]
+0x1d33d0fdc:  f4 4f 42 a9   ldp	x20, x19, [sp, #0x20]
+0x1d33d0fe0:  f6 57 41 a9   ldp	x22, x21, [sp, #0x10]
+0x1d33d0fe4:  ff 03 01 91   add	sp, sp, #0x40
+

@@ -1,0 +1,25 @@
+PROBE_START
+TARGET_PRODUCT_TYPE	AudioAccessory5,1
+TARGET_UDID	<YOUR_UDID>
+SOURCE	Lockdown GetValue via MobileDevice
+SUBSCRIBE_WITH_OPTIONS	err=0
+SELECTED_UDID	<YOUR_UDID>
+INTERFACE_TYPE	1
+AMDeviceIsPaired	1
+AMDeviceConnect	0
+AMDeviceStartSession	0
+SESSION_BUILT	yes
+PAIRING_ACCEPTED	ja
+KEY	ProductType	OK	type=CFString	value=AudioAccessory5,1	api=AMDeviceCopyValue	err_code=0
+KEY	ProductVersion	OK	type=CFString	value=26.5	api=AMDeviceCopyValue	err_code=0
+KEY	BuildVersion	OK	type=CFString	value=23L471	api=AMDeviceCopyValue	err_code=0
+KEY	DeviceClass	OK	type=CFString	value=AudioAccessory	api=AMDeviceCopyValue	err_code=0
+KEY	HardwareModel	OK	type=CFString	value=B520AP	api=AMDeviceCopyValue	err_code=0
+KEY	BoardId	OK	type=CFNumber	value=34	api=AMDeviceCopyValue	err_code=0
+KEY	ChipID	OK	type=CFNumber	value=32774	api=AMDeviceCopyValue	err_code=0
+KEY	PasswordProtected	OK	type=CFBoolean	value=false	api=AMDeviceCopyValue	err_code=0
+KEY	DeviceName	OK	type=CFString	value=<DEVICE_NAME>	api=AMDeviceCopyValue	err_code=0
+KEY	ProtocolVersion	OK	type=CFString	value=2	api=AMDeviceCopyValue	err_code=0
+AMDeviceStopSession	0
+AMDeviceDisconnect	0
+PROBE_END	unexpected=no

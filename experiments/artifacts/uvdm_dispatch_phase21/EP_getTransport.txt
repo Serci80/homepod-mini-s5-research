@@ -1,0 +1,48 @@
+   • Loaded 593 symbols from cache file: /Users/<USER>/Desktop/HomePod_Recovery_Research/artifacts/kernel_extract/com.apple.driver.AppleUVDMDriver.a2s
+
+AppleUVDMEndpoint::getTransportParameters(AppleUVDMTransportParameters*):
+0xfffffe000a84db20:  5f 24 03 d5   bti	c
+0xfffffe000a84db24:  00 58 40 f9   ldr	x0, [x0, #0xb0]
+0xfffffe000a84db28:  10 00 40 f9   ldr	x16, [x0]
+0xfffffe000a84db2c:  f1 03 00 aa   mov	x17, x0
+0xfffffe000a84db30:  31 b4 f9 f2   movk	x17, #0xcda1, lsl #0x30
+0xfffffe000a84db34:  30 1a c1 da   autda	x16, x17
+0xfffffe000a84db38:  11 2c 80 d2   mov	x17, #0x160
+0xfffffe000a84db3c:  10 02 11 8b   add	x16, x16, x17
+0xfffffe000a84db40:  08 02 40 f9   ldr	x8, [x16]
+0xfffffe000a84db44:  e2 03 10 aa   mov	x2, x16
+0xfffffe000a84db48:  f0 03 08 aa   mov	x16, x8
+0xfffffe000a84db4c:  f1 03 02 aa   mov	x17, x2
+0xfffffe000a84db50:  31 44 ec f2   movk	x17, #0x6221, lsl #0x30
+0xfffffe000a84db54:  11 0a 1f d7   braa	x16, x17
+
+AppleUVDMEndpoint::lockBus(unsigned long long):
+0xfffffe000a84db58:  5f 24 03 d5   bti	c
+0xfffffe000a84db5c:  00 58 40 f9   ldr	x0, [x0, #0xb0]
+0xfffffe000a84db60:  10 00 40 f9   ldr	x16, [x0]
+0xfffffe000a84db64:  f1 03 00 aa   mov	x17, x0
+0xfffffe000a84db68:  31 b4 f9 f2   movk	x17, #0xcda1, lsl #0x30
+0xfffffe000a84db6c:  30 1a c1 da   autda	x16, x17
+0xfffffe000a84db70:  11 33 80 d2   mov	x17, #0x198
+0xfffffe000a84db74:  10 02 11 8b   add	x16, x16, x17
+0xfffffe000a84db78:  08 02 40 f9   ldr	x8, [x16]
+0xfffffe000a84db7c:  e2 03 10 aa   mov	x2, x16
+0xfffffe000a84db80:  f0 03 08 aa   mov	x16, x8
+0xfffffe000a84db84:  f1 03 02 aa   mov	x17, x2
+0xfffffe000a84db88:  f1 6e fc f2   movk	x17, #0xe377, lsl #0x30
+0xfffffe000a84db8c:  11 0a 1f d7   braa	x16, x17
+
+AppleUVDMEndpoint::unlockBus():
+0xfffffe000a84db90:  5f 24 03 d5   bti	c
+0xfffffe000a84db94:  00 58 40 f9   ldr	x0, [x0, #0xb0]
+0xfffffe000a84db98:  10 00 40 f9   ldr	x16, [x0]
+0xfffffe000a84db9c:  f1 03 00 aa   mov	x17, x0
+0xfffffe000a84dba0:  31 b4 f9 f2   movk	x17, #0xcda1, lsl #0x30
+0xfffffe000a84dba4:  30 1a c1 da   autda	x16, x17
+0xfffffe000a84dba8:  11 34 80 d2   mov	x17, #0x1a0
+0xfffffe000a84dbac:  10 02 11 8b   add	x16, x16, x17
+0xfffffe000a84dbb0:  08 02 40 f9   ldr	x8, [x16]
+0xfffffe000a84dbb4:  e1 03 10 aa   mov	x1, x16
+0xfffffe000a84dbb8:  f0 03 08 aa   mov	x16, x8
+0xfffffe000a84dbbc:  f1 03 01 aa   mov	x17, x1
+

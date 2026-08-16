@@ -1,0 +1,21 @@
+Executable=/System/Library/CoreServices/UAUPlugins/Terminal User Account Updater.bundle/Contents/MacOS/Terminal User Account Updater
+Identifier=com.apple.Terminal.user-account-updater
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=640 flags=0x0(none) hashes=13+3 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=70c9248583929faf979c40b046e905fbbbe1e4d3
+CandidateCDHashFull sha256=70c9248583929faf979c40b046e905fbbbe1e4d39a6fc57e88abc1bbf5b568b5
+Hash choices=sha256
+CMSDigest=70c9248583929faf979c40b046e905fbbbe1e4d39a6fc57e88abc1bbf5b568b5
+CMSDigestType=2
+CDHash=70c9248583929faf979c40b046e905fbbbe1e4d3
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:26:13 AM
+Info.plist entries=21
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=88

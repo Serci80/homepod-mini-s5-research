@@ -1,0 +1,21 @@
+Executable=/System/Library/CoreServices/ManagedClient.app/Contents/PlugIns/Mail.profileDomainPlugin/Contents/MacOS/Mail
+Identifier=com.apple.managedclient.profileplugin.mail
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=1219 flags=0x0(none) hashes=31+3 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=e6fc6cb2c17f078b02d680e2de890bdd5aa617e8
+CandidateCDHashFull sha256=e6fc6cb2c17f078b02d680e2de890bdd5aa617e8c518a30302c0fa12bd19944f
+Hash choices=sha256
+CMSDigest=e6fc6cb2c17f078b02d680e2de890bdd5aa617e8c518a30302c0fa12bd19944f
+CMSDigestType=2
+CDHash=e6fc6cb2c17f078b02d680e2de890bdd5aa617e8
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 7:53:27 AM
+Info.plist entries=21
+TeamIdentifier=not set
+Sealed Resources version=2 rules=3 files=0
+Internal requirements count=1 size=92

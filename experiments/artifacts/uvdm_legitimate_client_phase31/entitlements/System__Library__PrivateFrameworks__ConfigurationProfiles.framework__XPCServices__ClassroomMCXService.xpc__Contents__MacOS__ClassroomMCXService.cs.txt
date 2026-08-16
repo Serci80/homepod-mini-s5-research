@@ -1,0 +1,21 @@
+Executable=/System/Library/PrivateFrameworks/ConfigurationProfiles.framework/XPCServices/ClassroomMCXService.xpc/Contents/MacOS/ClassroomMCXService
+Identifier=com.apple.ClassroomKit.ClassroomMCXService
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=931 flags=0x2000(library-validation) hashes=18+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=ff742ff50d0b15ce9613acd58269f075f8462443
+CandidateCDHashFull sha256=ff742ff50d0b15ce9613acd58269f075f8462443ec402fc09a9248c8d10648fb
+Hash choices=sha256
+CMSDigest=ff742ff50d0b15ce9613acd58269f075f8462443ec402fc09a9248c8d10648fb
+CMSDigestType=2
+CDHash=ff742ff50d0b15ce9613acd58269f075f8462443
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 8:09:17 AM
+Info.plist entries=23
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=92

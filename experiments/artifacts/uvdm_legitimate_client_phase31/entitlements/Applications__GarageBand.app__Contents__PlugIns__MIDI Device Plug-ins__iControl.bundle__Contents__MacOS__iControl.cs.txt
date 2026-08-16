@@ -1,0 +1,22 @@
+Executable=/Applications/GarageBand.app/Contents/PlugIns/MIDI Device Plug-ins/iControl.bundle/Contents/MacOS/iControl
+Identifier=com.apple.music.apps.midi.device.plugin.iControl
+Format=bundle with Mach-O universal (x86_64 arm64)
+CodeDirectory v=20500 size=668 flags=0x10000(runtime) hashes=13+3 location=embedded
+Hash type=sha256 size=32
+CandidateCDHash sha1=7b0c14cde20f0b47e4f9ad98ebe83708dd83f58e
+CandidateCDHashFull sha1=7b0c14cde20f0b47e4f9ad98ebe83708dd83f58e
+CandidateCDHash sha256=a8a2693d5b329f04972b0fbeecabc19d496c008e
+CandidateCDHashFull sha256=a8a2693d5b329f04972b0fbeecabc19d496c008e3d80e048bbca7da68107da2c
+Hash choices=sha1,sha256
+CMSDigest=2bb1ec3f95df3d8c6b89b8af4ef46f6aad279acfa50f180809a7126e1990798a
+CMSDigestType=2
+CDHash=a8a2693d5b329f04972b0fbeecabc19d496c008e
+Signature size=4797
+Authority=Apple Mac OS Application Signing
+Authority=Apple Worldwide Developer Relations Certification Authority
+Authority=Apple Root CA
+Info.plist entries=23
+TeamIdentifier=F3LWYJ7GM7
+Runtime Version=15.0.0
+Sealed Resources version=2 rules=13 files=2
+Internal requirements count=1 size=248

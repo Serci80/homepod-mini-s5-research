@@ -1,0 +1,21 @@
+Executable=/usr/libexec/AssetCacheAgent/AssetCacheAgent
+Identifier=com.apple.AssetCache.agent
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=915 flags=0x0(none) hashes=18+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=19746fefbef97ced0cdc82f597f8906821f5307f
+CandidateCDHashFull sha256=19746fefbef97ced0cdc82f597f8906821f5307ff45462322bd7fbbddeb491e8
+Hash choices=sha256
+CMSDigest=19746fefbef97ced0cdc82f597f8906821f5307ff45462322bd7fbbddeb491e8
+CMSDigestType=2
+CDHash=19746fefbef97ced0cdc82f597f8906821f5307f
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 7:58:42 AM
+Info.plist entries=19
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=76

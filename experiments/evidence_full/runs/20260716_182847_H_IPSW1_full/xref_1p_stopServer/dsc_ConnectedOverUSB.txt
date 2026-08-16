@@ -1,0 +1,26 @@
+   • Searching for strings: ConnectedOverUSB
+0x19f87ed7e: "IsConnectedOverUSB"	image=AirPlaySender
+0x1fd6df2cb: "isConnectedOverUSB"	image=libobjc.A.dylib
+0x1fd6e07b4: "setIsConnectedOverUSB:"	image=libobjc.A.dylib
+0x21c166393: "_APTransportDeviceIsConnectedOverUSB"	image=libLLVM.dylib
+0x201ff0946: "�"ConnectedOverUSB"	image=libobjc.A.dylib
+0x201ff1a56: "ConnectedOverUSB"	image=libobjc.A.dylib
+0x20952d746: "_kAPEndpointDescriptionProperty_IsConnectedOverUSB"	image=libobjc.A.dylib
+0x209530eec: "_kAPEndpointSharedContextParsingAudioEngineOption_IsConnectedOverUSB"	image=libobjc.A.dylib
+0x209e20c38: "_APTransportDeviceIsConnectedOverUSB"	image=libobjc.A.dylib
+0x209e21ee1: "_kAPBrowserEventInfoKey_IsConnectedOverUSB"	image=libobjc.A.dylib
+0x0: "-[CBClassicPeer isConnectedOverUSB]"	offset=0xb2cd885	mapping=sub_cache (.symbols)
+0x0: "_objc_msgSend$isConnectedOverUSB"	offset=0xb2fac4b	mapping=sub_cache (.symbols)
+0x0: "_objc_msgSend$setIsConnectedOverUSB:"	offset=0xb2fe3b2	mapping=sub_cache (.symbols)
+0x0: "_OBJC_IVAR_$_CBClassicPeer._isConnectedOverUSB"	offset=0xb304bdb	mapping=sub_cache (.symbols)
+0x0: "_airPlayDescription_copyIsConnectedOverUSB"	offset=0xeadc192	mapping=sub_cache (.symbols)
+0x1b97bb487: "IsConnectedOverUSB"	image=APTransport
+0x1aa5b8fb4: "ConnectedOverUSB"	image=AirPlayReceiver
+0x192b0d46e: "ConnectedOverUSB"	image=CoreBluetooth
+0x192b0e861: "ConnectedOverUSB"	image=CoreBluetooth
+0x192b0f216: "ConnectedOverUSB"	image=CoreBluetooth
+0x192b12240: "kCBMsgArgIsConnectedOverUSB"	image=CoreBluetooth
+0x192b2c49d: "TB,N,V_isConnectedOverUSB"	image=CoreBluetooth
+0x192b31fc2: "_isConnectedOverUSB"	image=CoreBluetooth
+0x192b382b7: "isConnectedOverUSB"	image=CoreBluetooth
+0x192b3d1ee: "setIsConnectedOverUSB:"	image=CoreBluetooth

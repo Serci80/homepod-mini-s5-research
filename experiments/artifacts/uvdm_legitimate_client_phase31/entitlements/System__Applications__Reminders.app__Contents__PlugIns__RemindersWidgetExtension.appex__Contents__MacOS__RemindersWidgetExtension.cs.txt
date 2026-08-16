@@ -1,0 +1,21 @@
+Executable=/System/Applications/Reminders.app/Contents/PlugIns/RemindersWidgetExtension.appex/Contents/MacOS/RemindersWidgetExtension
+Identifier=com.apple.reminders.WidgetExtension
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=5884 flags=0x0(none) hashes=173+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=731ca0fdab5912336f807f15ab50ff3f1eb7b193
+CandidateCDHashFull sha256=731ca0fdab5912336f807f15ab50ff3f1eb7b1933e70457d608c236bc8a30e3f
+Hash choices=sha256
+CMSDigest=731ca0fdab5912336f807f15ab50ff3f1eb7b1933e70457d608c236bc8a30e3f
+CMSDigestType=2
+CDHash=731ca0fdab5912336f807f15ab50ff3f1eb7b193
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 9:10:34 AM
+Info.plist entries=25
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=84

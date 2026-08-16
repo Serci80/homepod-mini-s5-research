@@ -1,0 +1,25 @@
+source_vector	alternate_xcode	no	no_extra_xcode_with_input
+source_vector	xcode_beta	no
+source_vector	extra_paths_ddi_relevant	no
+source_vector	other_mac	unverified_local
+source_vector	manifest_tuple_0x22_0x8006	no
+source_vector	manifest_product_AudioAccessory5_1	no
+source_vector	candidate_ddi_apple_on_host	no
+check	devicectl	yes
+check	devicectl_manage_ddis	yes
+check	coredevice_manage_host_ddis	yes
+check	audioOS_DDI_dir	no
+check	host_AudioAccessory5_1_files	0
+check	host_manifest_tuple_0x22_0x8006	no
+check	host_manifest_product_match	no
+source_vector_summary	alternate_xcode=no xcode_beta=no extra_paths_ddi=no tuple_manifest=no product_manifest=no
+tools_present	yes
+apple_input_AudioAccessory5_1_on_host	no
+CONCLUSION_CODE	TOOLS_OK_INPUT_MISSING
+CONCLUSION	Werkzeug vorhanden, Apple-Input für AudioAccessory5,1 fehlt auf diesem Host
+HUNT_NEXT	Extern prüfen (dieselbe Hunt auf Zielsystem):
+HUNT_NEXT	  1) Xcode-Beta / neuere Xcode-Version
+HUNT_NEXT	  2) Anderer Mac mit DeveloperDiskImages / CandidateDDIs
+HUNT_NEXT	  3) Echtes Apple-Candidate-DDI (--source-dir für manage ddis update)
+HUNT_NEXT	  4) BuildManifest mit ApBoardID=0x22 + ApChipID=0x8006 oder AudioAccessory5,1
+HUNT_NEXT	Lokal bereits negativ: alternate_xcode=no xcode_beta=no extra_paths_ddi=no manifest_tuple=no

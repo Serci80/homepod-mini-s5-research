@@ -1,0 +1,5 @@
+Lookup <DEVICE_NAME>._companion-link._tcp.local.
+DATE: ---Sun 12 Jul 2026---
+16:27:29.526  ...STARTING...
+16:27:29.527  <DEVICE_NAME>._companion-link._tcp.local. can be reached at <DEVICE_NAME>.local.:49156 (interface 11)
+ rpMac=2 rpHN=5455473364e8 rpFl=0x36782 rpHA=589f9b97a416 rpMd=AppleTV14,1 rpVr=715.2 rpAD=f33c6c37bda7 rpHI=9fb3dcdde591 rpBA=<MAC_REDACTED> rpMRtID=<UUID_REDACTED>

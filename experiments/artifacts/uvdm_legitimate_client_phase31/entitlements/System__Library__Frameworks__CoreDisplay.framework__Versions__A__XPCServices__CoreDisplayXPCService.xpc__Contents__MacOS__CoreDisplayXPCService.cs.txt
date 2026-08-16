@@ -1,0 +1,21 @@
+Executable=/System/Library/Frameworks/CoreDisplay.framework/Versions/A/XPCServices/CoreDisplayXPCService.xpc/Contents/MacOS/CoreDisplayXPCService
+Identifier=com.apple.CoreDisplay.XPCService
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=505 flags=0x0(none) hashes=9+3 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=872e1ef2bd4eae8d25d285e54edca59a48d99de3
+CandidateCDHashFull sha256=872e1ef2bd4eae8d25d285e54edca59a48d99de334dc0bf52c65fc06ec23a065
+Hash choices=sha256
+CMSDigest=872e1ef2bd4eae8d25d285e54edca59a48d99de334dc0bf52c65fc06ec23a065
+CMSDigestType=2
+CDHash=872e1ef2bd4eae8d25d285e54edca59a48d99de3
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 4:15:15 AM
+Info.plist entries=22
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=80

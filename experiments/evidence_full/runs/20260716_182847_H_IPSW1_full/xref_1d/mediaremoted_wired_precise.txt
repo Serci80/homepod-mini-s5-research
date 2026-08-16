@@ -1,0 +1,5 @@
+1914:T@"MRDNetworkMonitor",R,N,V_networkMonitor
+6990:isUsingWiredEthernet
+13104:MRDNetworkMonitor
+13162:@"MRDNetworkMonitor"
+14287:NetworkMonitor

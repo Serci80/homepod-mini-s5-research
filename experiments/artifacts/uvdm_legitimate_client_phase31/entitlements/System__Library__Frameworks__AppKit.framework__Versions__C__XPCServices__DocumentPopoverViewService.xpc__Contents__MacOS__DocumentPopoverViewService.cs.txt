@@ -1,0 +1,21 @@
+Executable=/System/Library/Frameworks/AppKit.framework/Versions/C/XPCServices/DocumentPopoverViewService.xpc/Contents/MacOS/DocumentPopoverViewService
+Identifier=com.apple.appkit.xpc.documentPopoverViewService
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=1352 flags=0x0(none) hashes=31+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=3fcbe6731bf371686a3ebf598fecaf9b703a07a5
+CandidateCDHashFull sha256=3fcbe6731bf371686a3ebf598fecaf9b703a07a5e95e3e83935d29a1b6e351d4
+Hash choices=sha256
+CMSDigest=3fcbe6731bf371686a3ebf598fecaf9b703a07a5e95e3e83935d29a1b6e351d4
+CMSDigestType=2
+CDHash=3fcbe6731bf371686a3ebf598fecaf9b703a07a5
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=18 Nov 2025 at 6:11:19 AM
+Info.plist entries=25
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=96

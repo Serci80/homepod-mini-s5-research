@@ -1,0 +1,4 @@
+ts_local=2026-07-15 21:08:12 +0200
+ts_utc=2026-07-15T19:08:12Z
+note=before EnterRecovery
+host=MacBook Air von <USER>

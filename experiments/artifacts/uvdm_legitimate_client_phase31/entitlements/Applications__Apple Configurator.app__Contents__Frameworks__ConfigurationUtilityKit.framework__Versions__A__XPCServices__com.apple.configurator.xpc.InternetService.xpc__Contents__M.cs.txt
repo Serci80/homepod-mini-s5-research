@@ -1,0 +1,19 @@
+Executable=/Applications/Apple Configurator.app/Contents/Frameworks/ConfigurationUtilityKit.framework/Versions/A/XPCServices/com.apple.configurator.xpc.InternetService.xpc/Contents/MacOS/com.apple.configurator.xpc.InternetService
+Identifier=com.apple.configurator.xpc.InternetService
+Format=bundle with Mach-O universal (x86_64 arm64)
+CodeDirectory v=20400 size=750 flags=0x2000(library-validation) hashes=12+7 location=embedded
+Hash type=sha256 size=32
+CandidateCDHash sha256=70cc171172886d8a69cff7d1af97256c803660f9
+CandidateCDHashFull sha256=70cc171172886d8a69cff7d1af97256c803660f95f6f1e5f4cf25fad313df208
+Hash choices=sha256
+CMSDigest=70cc171172886d8a69cff7d1af97256c803660f95f6f1e5f4cf25fad313df208
+CMSDigestType=2
+CDHash=70cc171172886d8a69cff7d1af97256c803660f9
+Signature size=4710
+Authority=Apple Mac OS Application Signing
+Authority=Apple Worldwide Developer Relations Certification Authority
+Authority=Apple Root CA
+Info.plist entries=24
+TeamIdentifier=4WXS7A4F54
+Sealed Resources version=2 rules=13 files=10
+Internal requirements count=1 size=244

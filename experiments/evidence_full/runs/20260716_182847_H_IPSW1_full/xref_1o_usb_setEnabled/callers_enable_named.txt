@@ -1,0 +1,11 @@
+=== enableAirPlay_stub ===
+   • Address location          dylib=/System/Library/PrivateFrameworks/SoundBoardFramework.framework/SoundBoardFramework section=__TEXT.__text
+0x19f1f6b5c: -[SBSoundBoard activityManager:requestsSubsystem:enabled:] + 384
+=== _enableAirplay_stub ===
+   • Address location          dylib=/System/Library/PrivateFrameworks/SoundBoardFramework.framework/SoundBoardFramework section=__TEXT.__text
+0x19f1fc1c0: __handleSetupSuccessNotification + 236
+   • Address location          dylib=/System/Library/PrivateFrameworks/SoundBoardFramework.framework/SoundBoardFramework section=__TEXT.__text
+0x19f1fca44: -[SBSetupController launchSetupIfNeeded] + 280
+   • Address location          dylib=/System/Library/PrivateFrameworks/SoundBoardFramework.framework/SoundBoardFramework section=__TEXT.__text
+0x19f1fcb18: -[SBSetupController launchSetupIfNeeded] + 492
+=== _enableAirplay_IMP ===

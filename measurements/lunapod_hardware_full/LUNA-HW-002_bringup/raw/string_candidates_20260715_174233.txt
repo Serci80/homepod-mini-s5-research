@@ -1,0 +1,20 @@
+bins 4
+
+FILE /System/Library/PrivateFrameworks/HomeKitDaemon.framework/Support/homed
+  led
+
+FILE /System/Library/PrivateFrameworks/MediaRemote.framework/Support/mediaremoted
+  homePod
+  pdM
+  led
+  leD
+  homepod
+  PCM
+  pcM
+  HomePod
+  Homepod
+  LED
+  pCM
+
+FILE /System/Library/PrivateFrameworks/MediaRemote.framework/Support/mediaremoteagent
+  led

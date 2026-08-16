@@ -1,0 +1,7 @@
+Browsing for _srpl-tls._tcp.local.
+DATE: ---Fri 10 Jul 2026---
+13:29:42.912  ...STARTING...
+Timestamp     A/R    Flags  if Domain               Service Type         Instance Name
+13:29:42.913  Add        3  22 local.               _srpl-tls._tcp.      <DEVICE_NAME>
+13:29:42.913  Add        3  21 local.               _srpl-tls._tcp.      <DEVICE_NAME>
+13:29:42.913  Add        2  11 local.               _srpl-tls._tcp.      <DEVICE_NAME>

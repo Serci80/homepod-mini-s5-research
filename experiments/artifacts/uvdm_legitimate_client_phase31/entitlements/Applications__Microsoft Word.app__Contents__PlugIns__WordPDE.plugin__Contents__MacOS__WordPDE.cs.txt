@@ -1,0 +1,20 @@
+Executable=/Applications/Microsoft Word.app/Contents/PlugIns/WordPDE.plugin/Contents/MacOS/WordPDE
+Identifier=com.microsoft.WordPDE
+Format=bundle with Mach-O universal (x86_64 arm64)
+CodeDirectory v=20400 size=1433 flags=0x0(none) hashes=38+3 location=embedded
+Hash type=sha256 size=32
+CandidateCDHash sha256=6404ddb6e481855db1f13fc17845994640626c4b
+CandidateCDHashFull sha256=6404ddb6e481855db1f13fc17845994640626c4b1d607a5c8f3f4cbb8bee2280
+Hash choices=sha256
+CMSDigest=6404ddb6e481855db1f13fc17845994640626c4b1d607a5c8f3f4cbb8bee2280
+CMSDigestType=2
+CDHash=6404ddb6e481855db1f13fc17845994640626c4b
+Signature size=9013
+Authority=Developer ID Application: Microsoft Corporation (UBF8T346G9)
+Authority=Developer ID Certification Authority
+Authority=Apple Root CA
+Timestamp=27 Jul 2026 at 9:33:38 AM
+Info.plist entries=20
+TeamIdentifier=UBF8T346G9
+Sealed Resources version=2 rules=13 files=184
+Internal requirements count=1 size=184

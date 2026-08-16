@@ -1,0 +1,21 @@
+Executable=/Applications/iMovie.app/Contents/Frameworks/Flexo.framework/Versions/A/XPCServices/OOPDebayerService.xpc/Contents/MacOS/OOPDebayerService
+Identifier=com.apple.videoapps.OOPDebayerService
+Format=bundle with Mach-O universal (x86_64 arm64)
+CodeDirectory v=20400 size=841 flags=0x0(none) hashes=15+7 location=embedded
+Hash type=sha256 size=32
+CandidateCDHash sha1=4139d0875602e5b3a9ab8d4212088a0c53911395
+CandidateCDHashFull sha1=4139d0875602e5b3a9ab8d4212088a0c53911395
+CandidateCDHash sha256=b869eb409ed8a1ea9615d8fd02740600c297bb69
+CandidateCDHashFull sha256=b869eb409ed8a1ea9615d8fd02740600c297bb6903d9cadaa6a71fcf63bc11ab
+Hash choices=sha1,sha256
+CMSDigest=e285f7e697d9a1e8e6e498983362824bb32d28a8387efa8702741271b59a0744
+CMSDigestType=2
+CDHash=b869eb409ed8a1ea9615d8fd02740600c297bb69
+Signature size=4797
+Authority=Apple Mac OS Application Signing
+Authority=Apple Worldwide Developer Relations Certification Authority
+Authority=Apple Root CA
+Info.plist entries=23
+TeamIdentifier=PTN9T2S29T
+Sealed Resources version=2 rules=13 files=32
+Internal requirements count=1 size=240

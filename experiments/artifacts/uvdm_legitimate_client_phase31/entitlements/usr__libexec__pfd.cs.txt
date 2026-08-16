@@ -1,0 +1,21 @@
+Executable=/usr/libexec/pfd
+Identifier=com.apple.pfd
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=902 flags=0x0(none) hashes=23+2 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=c367fa7044af3157cae4a47044d41fad6800658e
+CandidateCDHashFull sha256=c367fa7044af3157cae4a47044d41fad6800658ea3052aef2edd864a319c0956
+Hash choices=sha256
+CMSDigest=c367fa7044af3157cae4a47044d41fad6800658ea3052aef2edd864a319c0956
+CMSDigestType=2
+CDHash=c367fa7044af3157cae4a47044d41fad6800658e
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 4:11:07 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=64

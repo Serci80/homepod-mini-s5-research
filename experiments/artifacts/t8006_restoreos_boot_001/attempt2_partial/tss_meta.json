@@ -1,0 +1,7 @@
+{
+  "tss_requested": true,
+  "nonce_used_ap": "<YOUR_APNONCE>",
+  "nonce_used_sep": "<YOUR_APNONCE>",
+  "duration_s": 0.88373225,
+  "ApImg4Ticket_len": 6511
+}

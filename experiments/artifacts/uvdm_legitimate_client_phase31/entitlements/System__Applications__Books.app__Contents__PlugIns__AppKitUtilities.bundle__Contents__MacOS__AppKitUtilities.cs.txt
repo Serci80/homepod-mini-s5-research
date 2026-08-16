@@ -1,0 +1,21 @@
+Executable=/System/Applications/Books.app/Contents/PlugIns/AppKitUtilities.bundle/Contents/MacOS/AppKitUtilities
+Identifier=com.apple.AppKitUtilities
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=2258 flags=0x2000(library-validation) hashes=64+3 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=2a64b7a000a42ec21a0164d89255fbb5be19c439
+CandidateCDHashFull sha256=2a64b7a000a42ec21a0164d89255fbb5be19c43981f964196a39ad92eef442ec
+Hash choices=sha256
+CMSDigest=2a64b7a000a42ec21a0164d89255fbb5be19c43981f964196a39ad92eef442ec
+CMSDigestType=2
+CDHash=2a64b7a000a42ec21a0164d89255fbb5be19c439
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=11 Nov 2025 at 9:15:31 AM
+Info.plist entries=21
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=76

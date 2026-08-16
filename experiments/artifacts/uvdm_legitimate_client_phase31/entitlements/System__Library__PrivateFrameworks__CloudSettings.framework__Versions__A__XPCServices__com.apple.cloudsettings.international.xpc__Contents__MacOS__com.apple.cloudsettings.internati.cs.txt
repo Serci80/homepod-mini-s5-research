@@ -1,0 +1,21 @@
+Executable=/System/Library/PrivateFrameworks/CloudSettings.framework/Versions/A/XPCServices/com.apple.cloudsettings.international.xpc/Contents/MacOS/com.apple.cloudsettings.international
+Identifier=com.apple.cloudsettings.international
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=798 flags=0x0(none) hashes=14+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=65b3be85ebec82a3443babb0c4097c1a050e32e7
+CandidateCDHashFull sha256=65b3be85ebec82a3443babb0c4097c1a050e32e70d387195509b33539f4b1dd7
+Hash choices=sha256
+CMSDigest=65b3be85ebec82a3443babb0c4097c1a050e32e70d387195509b33539f4b1dd7
+CMSDigestType=2
+CDHash=65b3be85ebec82a3443babb0c4097c1a050e32e7
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 8:47:17 AM
+Info.plist entries=22
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=88

@@ -1,0 +1,21 @@
+Executable=/usr/libexec/sportsd
+Identifier=com.apple.sportsd
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=6154 flags=0x0(none) hashes=182+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=16d17b25dc00d6110575c9e19a7eca29d734c551
+CandidateCDHashFull sha256=16d17b25dc00d6110575c9e19a7eca29d734c55126f1b38fb5e8967de4cb29c7
+Hash choices=sha256
+CMSDigest=16d17b25dc00d6110575c9e19a7eca29d734c55126f1b38fb5e8967de4cb29c7
+CMSDigestType=2
+CDHash=16d17b25dc00d6110575c9e19a7eca29d734c551
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:49:56 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=68

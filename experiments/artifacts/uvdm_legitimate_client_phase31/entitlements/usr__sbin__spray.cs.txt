@@ -1,0 +1,21 @@
+Executable=/usr/sbin/spray
+Identifier=com.apple.spray
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=584 flags=0x0(none) hashes=13+2 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=52728f960a3362012be9508cf899c411f5e3be57
+CandidateCDHashFull sha256=52728f960a3362012be9508cf899c411f5e3be57a33a9b8d202d5ea47d28a8f8
+Hash choices=sha256
+CMSDigest=52728f960a3362012be9508cf899c411f5e3be57a33a9b8d202d5ea47d28a8f8
+CMSDigestType=2
+CDHash=52728f960a3362012be9508cf899c411f5e3be57
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 2:43:24 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=64

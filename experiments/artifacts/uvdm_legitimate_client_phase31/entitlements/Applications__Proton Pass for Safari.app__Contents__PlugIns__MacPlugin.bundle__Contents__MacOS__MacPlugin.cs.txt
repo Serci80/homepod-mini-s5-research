@@ -1,0 +1,22 @@
+Executable=/Applications/Proton Pass for Safari.app/Contents/PlugIns/MacPlugin.bundle/Contents/MacOS/MacPlugin
+Identifier=me.proton.pass.catalyst.mac-plugin
+Format=bundle with Mach-O universal (x86_64 arm64)
+CodeDirectory v=20500 size=654 flags=0x10000(runtime) hashes=13+3 location=embedded
+Hash type=sha256 size=32
+CandidateCDHash sha1=41481fdbc80fbf0c184421b363bfb2ca256bfd7f
+CandidateCDHashFull sha1=41481fdbc80fbf0c184421b363bfb2ca256bfd7f
+CandidateCDHash sha256=7ecff4df33330f044985e67b777743fd6ec212da
+CandidateCDHashFull sha256=7ecff4df33330f044985e67b777743fd6ec212daf2e388a3aa315917f32c95ca
+Hash choices=sha1,sha256
+CMSDigest=530031d267f11d5f76cf2d1039c8fc172d9e91259845d674c10ecfb954a238e0
+CMSDigestType=2
+CDHash=7ecff4df33330f044985e67b777743fd6ec212da
+Signature size=4797
+Authority=Apple Mac OS Application Signing
+Authority=Apple Worldwide Developer Relations Certification Authority
+Authority=Apple Root CA
+Info.plist entries=19
+TeamIdentifier=2SB5Z68H26
+Runtime Version=26.0.0
+Sealed Resources version=2 rules=13 files=0
+Internal requirements count=1 size=236

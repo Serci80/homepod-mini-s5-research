@@ -1,0 +1,1929 @@
+AirPlayReceiverKit
+com.apple.airplay
+Title = %@
+Album = %@
+Artist = %@
+Artwork = %@
+ArtworkMIMEType = %@
+TotalTrackCount = %lu
+TrackNumber = %lu
+Album
+Artist
+ArtworkData
+ArtworkMIMEType
+Title
+TotalTrackCount
+TrackNumber
+type
+response
+kind
+messageID
+domain
+code
+v8@?0
+FPSSecureStop
+com.apple.APRKMediaPlayer.contentKeySessionQueue
+-[APRKContentKeyHelper init]
+Creating with secure stop URL: %@
+Created content key helper %@
+-[APRKContentKeyHelper registerAVURLAsset:]
+Registering asset %@ with content key helper %@
+-[APRKContentKeyHelper unregisterAVURLAsset:]
+Unregistering asset %@ from content key helper %@
+-[APRKContentKeyHelper forgetAllActiveContentKeyRequests]
+Forgetting all active content key requests for helper %@
+-[APRKContentKeyHelper processUnhandledURLResponseWithDictionary:error:]
+Tried to process nil unhandled URL response.
+Handling content key request with ID: %@
+-[APRKContentKeyHelper processStreamingKeyRequestWithDictionary:withCompletionBlock:]
+Streaming Key Request is nil.
+Cannot find contentKeyRequest with ID = %@ in current list of managed requests, bailing out!
+CSKRO_RemoteContext
+About to call makeStreamingContentKeyRequestDataForApp
+-[APRKContentKeyHelper processStreamingKeyRequestWithDictionary:withCompletionBlock:]_block_invoke
+Error after calling makeStreamingContentKeyRequestDataForApp: %@
+v24@?0@"NSData"8@"NSError"16
+-[APRKContentKeyHelper contentKeySessionDidGenerateExpiredSessionReport:]
+contentKeySessionDidGenerateExpiredSessionReport was called, but no appID available.
+Secure stop generated with reports: %@
+record
+HTTP/1.1
+com.apple.APRKMediaPlayer.resourceLoaderQueue
+Accept-Encoding
+gzip
+User-Agent
+AppleCoreMedia/1.0.0.%.*s (Apple TV; U; CPU OS 12_0 like Mac OS X; en_us)
+950.7.1
+-[APRKResourceLoaderHelper init]
+Created resource loader helper %@
+-[APRKResourceLoaderHelper registerAVURLAsset:]
+Registering asset %@ with resource loader helper %@
+-[APRKResourceLoaderHelper unregisterAVURLAsset:]
+Unregistering asset %@ from resource loader helper %@
+-[APRKResourceLoaderHelper forgetAllActiveResourceLoadingRequests]
+Forgetting all active resource loading requests for helper %@
+-[APRKResourceLoaderHelper processUnhandledURLResponseWithDictionary:error:]
+Handling resource loading request with ID: %@
+Location
+-[APRKResourceLoaderHelper resourceLoader:shouldWaitForLoadingOfRequestedResource:]
+Get custom URL request ID = %@, URL: '%@', new AirPlay request ID = %@
+-[APRKResourceLoaderHelper resourceLoader:shouldWaitForResponseToAuthenticationChallenge:]
+%s called - this is still not implemented.
+-[APRKResourceLoaderHelper resourceLoader:didCancelAuthenticationChallenge:]
+com.apple.APRKMediaPlayer.messageQueue
+v16@?0i8B12
+CoordinatedAirPlayVideo
+-[APRKMediaPlayer invalidate]
+Invalidating player %@
+-[APRKMediaPlayer processMessageWithIDAndDictionaryAsync:messageSessionID:]
+_playerSessionID != messageSessionID, ignoring. Dictionary was: %@
+-[APRKMediaPlayer processMessageWithIDAndDictionarySync:messageSessionID:]_block_invoke
+[VideoV2: Receiver -> Sender (%@) - SYNC] %@
+-[APRKMediaPlayer _processMessageWithDictionaryInternal:]
+[VideoV2: Sender -> Receiver (%@)] %@
+Message dictionary did not include type, ignoring. Dictionary was: %@
+unhandledURL
+playbackInfo
+setProperty
+property
+insertPlayQueueItem
+removePlayQueueItem
+setRate
+seek
+streamingKey
+stop
+authorizeItem
+playbackCoordinationMedium
+uuid
+item
+playbackState
+isWaitingToSetRateFromSenderAfterSeek
+-[APRKMediaPlayer _currentPlaybackInfoDictionary]
+GetPlaybackInfo for %s item %@, Duration: %f, Position: %f, PlaybackState: %@, isWaitingToSetRateFromSenderAfterSeek: %s
+interstitial
+primary
+true
+false
+Sender requested playbackInfo while AVPlayer on Receiver side did not have a current playerItem.
+error
+tlsPSKClientIdentity
+tlsPSK
+-[APRKMediaPlayer _ensureFairPlayHelper]
+Could not create FairPlay helper.
+-[APRKMediaPlayer _updateAudioSessionMode:]
+Setting to default audioMode.
+Updating audioMode from %@ to %@
+audioMode
+Posting audioMode notification with payload %@
+updateAudioMode
+AudioSession mode was already set to %@
+externalMetadata
+-[APRKMediaPlayer _setExternalMetadata:forItem:]
+Setting external metadata %@
+-[APRKMediaPlayer _insertPlayQueueItemWithDictionary:]
+[APV Protocol: Sender -> Receiver (insertPlayQueueItem)] messageDict = %@
+IsTLSEnabled
+Got TLS info response and generated SSL properties dictionary = %@
+Play-Info
+Failed to process FP Info with error: %#m
+Failed to process FP Info
+fpSessionID
+Play-Info data is nil, so not adding it to AVAsset creation options. AVF will used cached Play-Info data to play this item.
+No AVAsset alternative configuration options were specified.
+SupportsIntegratedTimeline
+Player will insert play queue item with UUID %@
+insert play queue item, unable to create item with dictionary = %@ options = %@
+Start-Date
+Start-Position
+itemAfter
+UUID of afterItem is nil.
+metadata
+timeToPauseBuffering
+timeToPausePlayback
+snapTimeToPausePlayback
+setTranslatesPlayerInterstitialEvents:
+translatesPlayerInterstitialEvents
+integratedTimeline seekDelegate set for item %@
+integratedTimeline is disabled for item UUID %@
+-[APRKMediaPlayer _removePlayQueueItemWithDictionary:]
+[APV Protocol: Sender -> Receiver (removePlayQueueItem)] messageDict = %@
+Player will attempt to remove play queue item with UUID %@
+Tried to remove play queue item with UUID = %@, but item is not in the queue. Ignoring removePlayQueueItem message.
+-[APRKMediaPlayer _setRateWithDictionary:]
+[APV Protocol: Sender -> Receiver (setRate)] messageDict = %@
+rate
+networkClockTime
+_setRateWithDictionary, networkClockTimeDict: %@
+APSNetworkClock failed to convert network time to up ticks
+Receiver network clock is not initialized
+-[APRKMediaPlayer _setRateWithDictionary:]_block_invoke
+Set rate on player %@ for media time = %f and host time = %f for item %@, rate = %f
+time
+hostTime
+options
+Cannot calculate a new position for media time = %f and host time = %f for item %@, just apply the rate = %f
+Set rate %f on player: %@
+-[APRKMediaPlayer _addPendingSeekID:withMessage:forItem:ignoreSeekCompletion:]
+Cannot add pending seekID for item %@, UUID %@
+ignoreSeekCompletion
+message
+-[APRKMediaPlayer _seekWithDictionary:]
+[APV Protocol: Sender -> Receiver (seek)] messageDict = %@
+-[APRKMediaPlayer _seekWithDictionary:]_block_invoke_2
+Pausing playback because of _disableAutoResumeAfterSeek.
+Sender seek to time is invalid(%d) or indefinite(%d) for item %@
+Sender seek to time is %f for item %@
+-[APRKMediaPlayer _seekWithDictionary:]_block_invoke_6
+notification
+name
+-[APRKMediaPlayer _setPropertyWithDictionary:]
+requestDictionary is nil, doing nothing.
+propertyToSet is nil, doing nothing.
+Handling set for property: %@
+value
+currentItemMetadata
+Ignoring skippableState set property - no relevant interstitialEventController
+Setting %s player skippableState: %d skippableLabel: %@
+Ignoring skippableState set property - payload eventID doesn't match the current eventID { %@ != %@ }
+trackID
+Ignoring EnableTrack set property.
+SelectedMediaArray property set to %@.
+TimeToPauseBuffering property set to %f.
+TimeToPausePlayback property set to %f.
+PlaybackRestrictions property set to %ld
+keyspace
+locale
+timestamp
+-[APRKMediaPlayer _getPropertyWithDictionary:]
+propertyToGet is nil, doing nothing.
+Handling get for property: %@
+playbackErrorLog
+playbackAccessLog
+systemLanguageCode
+No item specified for getting property %@, ignoring.
+Ignoring EnableTrack get property and returning default value.
+Sender requested selectedMediaArray while mediaSelection is still loading at the receiver.
+timedMetadataArray
+[APV Protocol: Sender -> Receiver (getProperty)] Handling get for property: %@ with value: %@
+none
+-[APRKMediaPlayer _processStreamingKeyWithDictionary:]
+[APV Protocol: Sender -> Receiver] messageDict = %@
+-[APRKMediaPlayer _processUnhandledURLWithDictionary:]
+Error processing unhandledURL response: %@
+-[APRKMediaPlayer _stopWithDictionary:]
+[APV Protocol: Sender -> Receiver (stop)] messageDict = %@
+info
+-[APRKMediaPlayer _processAuthorizeItemWithDictionary:]
+AuthorizeItem Dictionary = %@
+Failed to authorize item.
+Failed to handle %s message.
+-[APRKMediaPlayer _processPlaybackCoordinationMediumWithDictionary:]
+name is nil, doing nothing.
+state is nil, doing nothing.
+Incoming PlaybackCoordinationMedium from sender, name: %@, state = %@
+Invalid PlaybackCoordinationMedium message.
+NULL PlaybackCoordinator
+-[APRKMediaPlayer _sendUpstreamMessageWithDictionary:]
+dict is nil, refusing to send message.
+-[APRKMediaPlayer _sendUpstreamMessageWithDictionary:]_block_invoke
+[VideoV2: Receiver -> Sender (%@) - ASYNC] %@
+-[APRKMediaPlayer _sendUpstreamErrorMessageWithError:]
+Using this method requires the error object not to be nil. Refusing to send message.
+-[APRKMediaPlayer _sendUpstreamPlaybackStateMessageWithPlaybackStateString:stoppedBecauseInterrupted:]
+%s - Item is no longer in the queue, ignoring
+params
+interrupted
+-[APRKMediaPlayer _attemptToSetSelectedMediaArray:]
+Attempted to set selectedMediaArray but array is nil. Bailing out.
+Attempted to set selectedMediaArray but item was not ready to play, postponing.
+Selecting MediaPresentationLanguage %@
+Selecting MediaPresentationSetting %@
+Setting option = %@ for group = %@
+availableMediaCharacteristicsWithMediaSelectionOptions
+-[APRKMediaPlayer selectedMediaArrayForItem:]
+currentMediaSelection is still loading, returning empty selectedMediaArray.
+-[APRKMediaPlayer _pausePlayerIfNeededForState:]_block_invoke
+%@://%@:%@%@
+-[APRKMediaPlayer _fixedIPContentLocationFromURLString:error:]
+%s - Error = %@
+%s - Content location for video playback = %@
+-[APRKMediaPlayer _registerNotificationHandlersForPlayer]_block_invoke
+Registering for notifications for player %@
+timeControlStatus
+status
+-[APRKMediaPlayer _unregisterNotificationHandlersForPlayer]_block_invoke
+Unregistering for notifications for player %@
+-[APRKMediaPlayer _registerNotificationHandlersAndInsertPlayerItem:afterItem:]_block_invoke
+Adding player item %@ and registering for its notifications
+APRKMediaPlayer %@ is invalidated while inserting the item %@, doing nothing.
+timedMetadata
+playbackBufferEmpty
+playbackBufferFull
+playbackLikelyToKeepUp
+loadedTimeRanges
+seekableTimeRanges
+startPosition seek time is invalid(%d) or indefinite(%d) for item %@
+-[APRKMediaPlayer _unregisterNotificationHandlersAndRemovePlayerItem:]_block_invoke
+Unregistering notifications and removing player item %@
+Player item %@ was already removed and unregistered
+-[APRKMediaPlayer _handleTimeJumpedNotification:]
+%s - Item which generated this notification is no longer in the queue, ignoring
+Handling %@ notification for item: %@ player: %@
+-[APRKMediaPlayer _handleCurrentItemChangedNotification:]
+itemBefore
+itemCurrent
+reason
+-[APRKMediaPlayer _handleCurrentItemPlayedToEndNotification:]
+Handling %@ notification for %s item: %@ player: %@
+-[APRKMediaPlayer _handleCurrentItemFailedToPlayToEndNotification:]
+-[APRKMediaPlayer _handleCurrentItemPlaybackStalledNotification:]
+Handling %@ notification for item %@ - player : %@
+stallCountChanged
+-[APRKMediaPlayer _handleCurrentPlayerItemReachedTimeToPauseBufferingNotification:]
+loadedTimeRangesChanged
+-[APRKMediaPlayer _handleCurrentPlayerItemReachedTimeToPausePlaybackNotification:]
+-[APRKMediaPlayer _handleCurrentPlayerItemReachedTimeToPausePlaybackNotification:]_block_invoke
+Payload from handling %@ notification: %@
+-[APRKMediaPlayer _handleSeekDidCompleteNotification:]
+AVPlayerItemSeekIDKey
+Integrated timeline seekID %d has been confirmed as %s
+completed
+cancelled
+-[APRKMediaPlayer _handleSeekDidCompleteNotification:]_block_invoke
+Ignoring seek completion for seekID %d
+-[APRKMediaPlayer _handleSeekDidCompleteNotification:]_block_invoke_2
+didSeek
+-[APRKMediaPlayer _handleCurrentPlayerItemMediaSelectionDidChangeNotification:]
+-[APRKMediaPlayer _handleCurrentPlayerItemNewAccessLogEntryNotification:]
+-[APRKMediaPlayer _handleCurrentEventSkippedNotification:]
+%s - Event which generated this notification is no longer playing, ignoring
+Handling %@ notification for event %@: player: %@
+-[APRKMediaPlayer observeValueForKeyPath:ofObject:change:context:]_block_invoke
+Observer called after APRKMediaPlayer %@ is stopped, doing nothing.
+Handling KVO notification with keyPath: %@ currentItem:%@ player: %@
+Player status = %i
+APRKMediaPlayerObservationContextPlayerRate: oldRate:%.2f, newRate:%.2f, _isInTrickPlay = %d _lastNonZeroRate=%.2f isInterstitalPlayer = %s
+TrickPlay starts with newRate = %.2f
+TrickPlay finishes, back to rate = %.2f
+-[APRKMediaPlayer observeValueForKeyPath:ofObject:change:context:]_block_invoke_2
+Pausing playback because of _disableAutoResumeAfterSeek after TrickPlay.
+Send didSeek after TrickPlay %@
+rateChanged
+Sent rate changed notif dict: %@
+%s - Player status is ReadyToPlay, run pending SetRateAndAnchor(%@)
+Handling KVO notification with keyPath: %@ item: %@ player: %@
+seekableTimeRangesChanged
+request
+-[APRKMediaPlayer localParticipantUUIDForPlaybackCoordinator:]
+PlaybackCoordinationMedium: localParticipantUUIDForPlaybackCoordinator, return localParticipantID = %@
+-[APRKMediaPlayer playbackCoordinator:broadcastLocalParticipantStateDictionary:]
+PlaybackCoordinationMedium: broadcastLocalParticipantStateDictionary, participantState = %@
+-[APRKMediaPlayer playbackCoordinator:broadcastTransportControlStateDictionary:forItemWithIdentifier:]
+PlaybackCoordinationMedium: broadcastTransportControlStateDictionary, transportControlState = %@
+-[APRKMediaPlayer playbackCoordinator:reloadTransportControlStateForItemWithIdentifier:completionHandler:]
+PlaybackCoordinationMedium: reloadTransportControlStateForItemWithIdentifier coordinator = %p, identifier = %@
+-[APRKMediaPlayer integratedTimeline:didRequestSeekToTime:seekID:toleranceBefore:toleranceAfter:]
+%s - seek delegate called while no item is currently being played, stopping
+Integrated timeline seek %d delegate on player %@ with data: {%s%@%s%@%s%@ }
+ time: 
+ toleranceBefore:
+ toleranceAfter:
+FVDFrameUserData
+bounds
+-[APRKStreamRenderer stop]_block_invoke
+Stop was already called on renderer %{ptr}, but renderer is already stopping. Will do nothing.
+Stop was called on renderer %{ptr}.
+v16@?0^{OpaqueAPReceiverUIController=}8
+-[APRKStreamRenderer startRecordingWithOutputURL:]
+Starting recording for renderer %{ptr} with output file %@.
+-[APRKStreamRenderer stopRecording]
+Stopping recording for renderer %{ptr}.
+-[APRKStreamRenderer makeNowPlayingRenderer]
+Renderer %{ptr} was asked to be the now playing renderer.
+-[APRKStreamRenderer updateDisplayInfo]
+Requesting sender to update display information
+-[APRKStreamRenderer setIsMirroringVideoStreamPaused:]_block_invoke
+Exiting mirroring video stream pause, requesting keyframe.
+Mirroring video stream got %spaused for renderer %{ptr}.
+-[APRKStreamRenderer setIsMirroringAudioStreamPaused:]_block_invoke
+Mirroring audio stream got %spaused.
+-[APRKStreamRenderer setSampleBufferDelegate:]
+Mirroring sample buffers will be forwarded to sample buffer delegate %{ptr}
+-[APRKStreamRenderer postVideoV1EventWithType:params:]
+Error while trying to post Video V1 event. type must not be nil.
+Posting video V1 event with type=%s params=%@
+-[APRKStreamRenderer setVideoV1Delegate:withDelegateQueue:]
+Cannot set Video V1 delegate. Delegate object and queue must not be nil.
+Setting video V1 delegate to object %@ with delegateQueue=%@
+-[APRKStreamRenderer setIsWiredLink:]
+Wired link set to %s for renderer %{ptr}.
+-[APRKStreamRenderer setIsP2PWiFi:]
+P2P WiFi set to %s for renderer %{ptr}.
+-[APRKStreamRenderer setCanRecord:]
+canRecord set to %s for renderer %{ptr}
+-[APRKStreamRenderer setIsProtectedMirroring:]
+Protected mirroring set to %s for renderer %{ptr}.
+-[APRKStreamRenderer initWithUniqueID:clientName:UIController:useCALayerForMirroring:]
+Creating new renderer with uniqueID=%@, clientName=%@, uiController=%{ptr}, useCALayerForMirroring=%@
+com.apple.APRKStreamRenderer.rendererVideoBufferQueue
+com.apple.APRKStreamRenderer.rendererAudioBufferQueue
+com.apple.APRKStreamRenderer.rendererStateUpdateQueue
+Unable to create _backingUIControllerWeakRef %{ptr}
+APRKStreamRendererMirroringLayer
+APRKHUDLayer
+-[APRKStreamRenderer processShowPasscodePromptRequest:]_block_invoke
+Calling shouldShowPasscodePromptWithString on delegate %{ptr} for renderer %{ptr}
+Prompted passcode is %@. (This is being logged only when running on an internal build.)
+-[APRKStreamRenderer processHidePasscodePromptRequest]_block_invoke
+Calling shouldHidePasscodePromptForRenderer on delegate %{ptr} for renderer %{ptr}
+-[APRKStreamRenderer processStartScreenPresentationWithSessionID:]_block_invoke
+Renderer %{ptr}: Starting screen presentation session %i 
+-[APRKStreamRenderer processStartScreenPresentationWithSessionID:]_block_invoke_2
+Creating FigVideoQueue for renderer %{ptr}
+-[APRKStreamRenderer processStartScreenPresentationWithSessionID:]_block_invoke_3
+_ensureFigVideoQueue failed for renderer %{ptr} with error: %d
+Skipping creation of FigVideoQueue for renderer %{ptr}
+-[APRKStreamRenderer processStopScreenPresentationWithSessionID:]
+Renderer %{ptr}: Stopping screen presentation session %i 
+-[APRKStreamRenderer processStartVideoPlaybackRequestWithWithSessionID:version:]_block_invoke
+Renderer %{ptr}: Stopping video playback session %i as it is getting hijacked by session %i
+-[APRKStreamRenderer processStartVideoPlaybackRequestWithWithSessionID:version:]_block_invoke_2
+Renderer %{ptr}: Starting video playback session %i with protocol version %lu
+-[APRKStreamRenderer processStopVideoPlaybackRequestWithSessionID:]_block_invoke
+Renderer %{ptr}: Request to stop video playback session %i which is not current active video session. Ignoring.
+Renderer %{ptr}: Stopping video playback session %i
+-[APRKStreamRenderer processStartAudioSessionRequestWithSessionID:isScreenAudio:]_block_invoke
+Renderer %{ptr}: Starting audio session %i, isScreenAudio = %i 
+Handling screen audio session while latency optimization is active. Refraining from creating SBAR-related objects.
+-[APRKStreamRenderer processStopAudioSessionRequestWithSessionID:]_block_invoke
+Renderer %{ptr}: Stopping audio session %i 
+v12@?0B8
+-[APRKStreamRenderer processStopAudioSessionRequestWithSessionID:]_block_invoke_3
+Removed audio renderer: %s
+-[APRKStreamRenderer processVideoSampleBuffer:]_block_invoke
+Renderer is waiting on a key frame, the received one is not. Ignoring it for video mirroring.
+Failed to enqueue video frame: %#m
+-[APRKStreamRenderer processAudioSampleBuffer:]_block_invoke
+Failed to enqueue audio sample buffer: %#m
+-[APRKStreamRenderer _registerForFigVideoQueueNotifications]_block_invoke
+Received FigVideoQueue server died notification
+v16@?0@"NSNotification"8
+-[APRKStreamRenderer _ensureFigVideoQueue]
+Failed to create video queue with error: %#m
+-[APRKStreamRenderer _enqueueVideoFrameForRendering:]
+Error enqueueing video frame. This error is not recoverable. Sending user stop to terminate the session
+-[APRKStreamRenderer _enqueueSampleBufferForRecording:isAudioSBuf:]
+Video size changed from %d x %d to %d x %d, will start new recording
+Starting recording
+Failed to enqueue sample buffer for the recorder: %#m
+-[APRKStreamRenderer _performStartRecordingWithOutputURL:]
+Requesting KeyFrame
+-[APRKStreamRenderer _performStartRecordingWithOutputURL:]_block_invoke_2
+Key frame was never received
+-[APRKStreamRenderer _performStopRecording]
+No recording session was started, nothing to stop.
+-[APRKStreamRenderer _cleanupPreviousRecordingIfExisting]
+Error while cleaning up previous recording: %@
+-[APRKStreamRenderer _updateStreamingMode]_block_invoke
+didChangeStreamRendererModeTo current counts - video %d, screen %d, audio %d
+-[APRKStreamRenderer _updateStreamingMode]_block_invoke_2
+Calling didChangeStreamRendererModeTo on delegate %{ptr} with mode %i for renderer %{ptr}
+-[APRKStreamRenderer _performUIControllerActionWithBlock:]
+UIController is NULL! %@ 
+Unable to retrieve _backingUIController because it went away. %@ 
+-[APRKStreamRenderer observeValueForKeyPath:ofObject:change:context:]_block_invoke_2
+Calling didUpdateMetadata on delegate %{ptr} for renderer %{ptr}
+-[APRKStreamRenderer processSenderUIEvent:]_block_invoke
+Calling handleSenderUIEvent on delegate %{ptr} for renderer %{ptr}
+void _HandleClearScreen(CMNotificationCenterRef, const void *, CFStringRef, const void *, CFTypeRef)
+Received clearScreen notification
+kNetworkReachabilityChangedNotification
+-[APRKPlayerItem initWithDictionary:resourceLoaderHelper:contentKeyHelper:options:]
+Cannot create backing AVURLAsset because contentLocation was nil at creation time. Returning nil.
+allowedCommonMediaClientDataKeys for asset %llu
+setAirPlayedContent:
+airPlayedContent
+-[APRKPlayerItem _loadMetadataKeysAndValuesAsync]_block_invoke_2
+metadata not loaded yet for item %@
+mdta/com.apple.hls.title
+mdta/com.apple.hls.episode-title
+mdta/com.apple.hls.description
+mdta/com.apple.hls.rating-tag
+mdta/com.apple.hls.genre
+No metadata found for item %@
+-[APRKPlayerItem setTextStyleRulesUsingArray:]
+Adding text style rule: %@
+Unable to create AVTextStyleRule from text markup attributes dictionary %@
+v24@?0@"AVAssetTrack"8@"NSError"16
+-[APRKPlayerItem enabledStateForTrackWithID:]
+Loading Track %d timed out for item %@
+APRKAlternateBonjourBrowsingDisabled
+APRKAlternateBonjourBrowsingEnabled
+com.apple.aprk.awdlactivator
+-[AWDLActivator init]_block_invoke
+AWDL activation reached max duration
+-[AWDLActivator startWithMaxDuration:]_block_invoke
+Starting AWDL activation using BonjourBrowser
+APRKAWDLBrowser
+_airplay._tcp.
+local.
+Start AWDL activation failed, error: %d
++[APRKStreamRenderingManager sharedInstance]_block_invoke
+Changing AirPlayReceiverKit log level to 'trace'
+AirPlayReceiverKit:level=trace
++[APRKStreamRenderingManager setAdvertisingAccessMode:withError:]
+setAdvertisingAccessMode is currently not supported on this platform
++[APRKStreamRenderingManager getAdvertisingAccessMode]
+getAdvertisingAccessMode is currently not supported on this platform
++[APRKStreamRenderingManager setListeningForAlternateBonjourBrowsing:]
+setListeningForAlternateBonjourBrowsing is currently not supported on this platform
++[APRKStreamRenderingManager listeningForAlternateBonjourBrowsing]
+listeningForAlternateBonjourBrowsing is currently not supported on this platform
+com.apple.aprkstreamrenderingmanager.isolationqueue
+com.apple.aprkstreamrenderingmanager.permissionqueue
+disableUserPermissionRequest
+-[APRKStreamRenderingManager init]
+User permission request disabled!
+aprkUseUniqueClientName
+-[APRKStreamRenderingManager stopReceiverServer]
+Stopping receiver server...
+stopAssistedModeAdvertising
+stopServer
+Receiver server stopped successfully.
+Failed to stop receiver server with error: %#m
+Called stopReceiverServer but receiver server was never started. Doing nothing.
+v32@?0@8Q16^B24
+-[APRKStreamRenderingManager setServerProperty:forKey:]
+Server property %@ is set to %@
+-[APRKStreamRenderingManager setPreemptionPolicy:]
+Preemption policy is now set to %d
+denyInterruptions
+-[APRKStreamRenderingManager setUseCALayerForMirroring:]
+Newly created renderers will %s a CALayer for mirroring.
+not use
+-[APRKStreamRenderingManager setOptimizeAudioRenderingLatency:]
+Audio rendering optimization %s.
+enabled
+disabled
+disableAudioRenderingByAPRK
+-[APRKStreamRenderingManager setEnableMixingMediaAudio:]
+Mirroring Renderer objects will have their audio session marked as %@mixable
+-[APRKStreamRenderingManager setCustomDisplaySizeMax:]
+Requesting new display size of %d x %d. Newly created renderers will use a custom display size max of %d x %d
+displaySizeMax
+-[APRKStreamRenderingManager setDisplayHDRMode:]
+Newly created renderers will use a display HDR mode %@
+System Default
+displayHDRMode
+disableHomeKitHelper
+-[APRKStreamRenderingManager setUsesHomeKitIntegration:]
+HomeKit integration for receiver server disabled, defaults override
+HomeKit integration for receiver server is %s.
+screenDemoMode
+forwardFrameUserData
+supportsSenderUIEvents
+-[APRKStreamRenderingManager forcePINRefresh]
+Forcing PIN refresh
+clearPIN
+-[APRKStreamRenderingManager isAirPlayReceiverSupported]_block_invoke
+isAirPlayReceiverSupported: %s
+-[APRKStreamRenderingManager setAltAdvertisingEnabled:]
+setAltAdvertisingEnabled is currently not supported on this platform
+-[APRKStreamRenderingManager altAdvertisingEnabled]
+altAdvertisingEnabled is currently not supported on this platform
+-[APRKStreamRenderingManager setAssistedModeEnabled:]
+Assisted Mode is %s
+-[APRKStreamRenderingManager assistedInfoForAWDL]
+Creating assisted info for AWDL
+awdl0
+Error getting assisted info for AWDL: %#m
+-[APRKStreamRenderingManager assistedInfoForIPAddress:]
+Creating assisted info for IP address '%@'
+deviceInfo
+listeningPort
+NetworkPort
+AuthString
+NetworkAddress
+%awdl
+IsP2P
+Error serializing dictionary to binary plist: %@
+Error getting assisted info for IP address '%@': %#m
+-[APRKStreamRenderingManager assistedInfoForDiscovery]
+Getting assisted info for Discovery
+AssistedOverAWDL
+AssistedModeAdvertisingTimeout
+startAssistedModeAdvertising
+Error getting assisted info for Discovery
+-[APRKStreamRenderingManager assistedInfoForMode:options:]
+Options required for IP mode
+IPAddress
+IP option required for IP mode
+Unknown assisted mode: %d
+forcePermissionDialog
+%@-%d
+-[APRKStreamRenderingManager ensureUniqueClientName:]
+Client name '%@' is not unique, changing display client name to '%@'
+-[APRKStreamRenderingManager createStreamRendererWithUniqueID:clientName:UIController:]_block_invoke
+Created stream renderer %{ptr} with UUID: %@ and UIController %{ptr}
+-[APRKStreamRenderingManager createStreamRendererWithUniqueID:clientName:UIController:]_block_invoke_2
+Calling didStartStreamingWithRenderer on delegate %{ptr} with renderer %{ptr}
+-[APRKStreamRenderingManager removeRendererWithUniqueID:]_block_invoke
+Removed renderer %{ptr} with uniqueID %@
+-[APRKStreamRenderingManager removeRendererWithUniqueID:]_block_invoke_2
+Calling didStopStreamingWithRenderer on delegate %{ptr} with renderer %{ptr}
+-[APRKStreamRenderingManager setShouldForwardLayers:]
+Layer forwarding for newly created renderers is %@
+-[APRKStreamRenderingManager processShowGlobalPasscodePromptRequest:withClientName:]_block_invoke
+Calling shouldShowGlobalPasscodeWithString on delegate %{ptr} and clientName %@
+-[APRKStreamRenderingManager processHideGlobalPasscodePromptRequest]_block_invoke
+Calling shouldHideGlobalPasscode on delegate %{ptr}
+-[APRKStreamRenderingManager isAllowedToProceedForClientWithName:clientID:]_block_invoke_2
+Asking delegate %{ptr} for permission to proceed for client "%@"
+-[APRKStreamRenderingManager isAllowedToProceedForClientWithName:clientID:]
+Delegate %{ptr} reply timed out for client "%@"
+-[APRKStreamRenderingManager isAllowedToProceedForClientWithName:clientID:]_block_invoke_3
+Asking delegate %{ptr} to cancel permission request
+Client "%@" is %@allowed to proceed
+not 
+-[APRKStreamRenderingManager _startReceiverServerWithSupportedModesMask:]
+Receiver server was already started, doing nothing.
+Starting receiver server...
+Disabling mirroring mode.
+Disabling audio playback mode.
+Disabling video playback mode.
+Client app set maxNumberOfConcurrentSessions to %lu
+Client app did not set maxNumberOfConcurrentSessions, will use platform defaults.
+Failed to create receiver server with error: %#m
+startServer
+Failed to start receiver server with error: %#m
+Receiver server started successfully.
+usePTPClock
+displayWidthOverride
+displayHeightOverride
+-[APRKStreamRenderingManager _customDisplaySizeFromPrefsWithDefault:]
+Will use custom display size %d x %d from prefs
+displayWidthMaxOverride
+displayHeightMaxOverride
+-[APRKStreamRenderingManager _customDisplaySizeMaxFromPrefsWithDefault:]
+Will use custom display size max %d x %d from prefs
+displayHDRModeOverride
+-[APRKStreamRenderingManager _customDisplayHDRModeFromPrefsWithDefault:]
+Invalid HDR mode value, defaulting to system setting
+Using HDR Mode %@
+-[APRKStreamRenderingManager _initPermittedClients]_block_invoke
+Clearing permitted clients cache
+-[APRKStreamRenderingManager _isPermittedClient:]_block_invoke
+'%@' is%@ in permitted clients cache
+ not
+-[APRKStreamRenderingManager _addPermittedClient:]_block_invoke
+Adding '%@' to permitted clients cache
+playPassword
+-[APRKStreamRenderingManager _setRandomPassword]
+Setting password as '%@'
+Error setting password property: %#m
+-[APRKStreamRecorder startRecordingAtURL:]
+Failed to create recorder: %#m
+-[APRKStreamRecorder _recordSampleBuffer:toTrackWithID:]
+Failed to enqueue sample buffer for recording: %#m
+SBufConsumerCreate
+com.apple.AirPlayReceiver.sbufconsumer
+SBufConsumerRef SBufConsumerCreate(CFDictionaryRef)
+Failed to create sbufConsumer for AirPlay receiver: %#m
+Created sbufConsumer for AirPlay receiver
+void sbufConsumer_finalize(CMBaseObjectRef)
+Finalizing SBufConsumer
+<SBufConsumer %p>
+OSStatus sbufConsumer_connect(SBufConsumerRef)
+SBufConsumer connecting
+sbufConsumer_connect_block_invoke
+SBufConsumer failed to connect: %#m
+SBufConsumer connected successfully
+OSStatus sbufConsumer_disconnect(SBufConsumerRef)
+SBufConsumer disconnecting
+SBufConsumer disconnected
+sbufConsumer_enqueueVideoFrame_block_invoke
+sbufConsumer_enqueueAudioSample_block_invoke
+UIControllerCreate
+UIControllerRef UIControllerCreate(CFDictionaryRef)
+Failed to create UI controller: %#m
+Created UI controller: %{ptr}
+UIControllerPostVideoV1Event
+user
+userStop
+stopAudio
+OSStatus UIControllerPostVideoV1Event(APReceiverUIControllerRef, const char *, CFDictionaryRef)
+Skipping event '%s'; receiverUIController %{ptr}
+sessionID
+Posting event '%s' for sessionID %d; receiverUIController %{ptr}
+ended
+loading
+paused
+playing
+stopped
+failedURLRequest
+metaDataChanged
+currentItemChanged
+itemPlayedToEnd
+itemRemoved
+dateRange
+fpsSecureStopGenerated
+void UIControllerSetVideoV1Delegate(APReceiverUIControllerRef, __strong id<AirPlayReceiverUIDelegate>, __strong dispatch_queue_t)
+Setting video v1 delegate as %{ptr} on queue %@
+void UIControllerSendUpstreamMessage(APReceiverUIControllerRef, CFDictionaryRef)
+Video playback is already stopped, doing nothing.
+videoRenderingCallback is NULL, doing nothing as no video playback is currently happening.
+messageDict is nil, doing nothing.
+### %{ptr} Unable to delegate request %@ (Receiver session invalidated) 
+Error while sending upstream message.
+CFDictionaryRef UIControllerCopyTLSInfo(APReceiverUIControllerRef)
+### %{ptr} Unable to delegate request copyTLSInfoCallback.
+void uiController_finalize(CMBaseObjectRef)
+Finalizing UI controller: %{ptr}
+<UIController %p>
+uiController_copyProperty
+v16@?0^{opaqueCMSampleBuffer=}8
+FigVideoQueueStats
+OSStatus uiController_copyProperty(CMBaseObjectRef, CFStringRef, CFAllocatorRef, void *)_block_invoke_4
+FVQ performance: %@
+DoNotUseForAudioRendering
+i24@?0^{__CFString=}8^v16
+uiController_setProperty
+elapsedTime
+duration
+OSStatus uiController_showPIN(UIControllerRef, const char *, uint64_t, const char *)
+Showing PIN for UI controller: %{ptr}
+OSStatus uiController_hidePIN(UIControllerRef)
+Hiding PIN for UI controller: %{ptr}
+OSStatus uiController_showMessage(UIControllerRef, int32_t, CFStringRef)
+Level: %d, Message: %@
+OSStatus uiController_startScreenPresentation(UIControllerRef, CFDictionaryRef, CFDictionaryRef *)
+Starting screen presentation
+UIController %{ptr} will forward layer %{ptr} of APRKStreamRenderer %{ptr}
+OSStatus uiController_stopScreenPresentation(UIControllerRef, CFDictionaryRef)
+Stopping screen presentation
+OSStatus uiController_startVideoPlayback(APReceiverUIControllerRef, APReceiverUIControllerVideoPlaybackCallback, APReceiverUIControllerCopyTLSInfoCallback, CFTypeRef, CFDictionaryRef)
+Starting APv2 playback
+uiController_startVideoPlayback
+OSStatus uiController_stopVideoPlayback(APReceiverUIControllerRef, CFDictionaryRef)
+Stopping video playback
+X-Apple-StreamID
+OSStatus uiController_controlVideoPlayback(APReceiverUIControllerRef, CFDictionaryRef, CFDictionaryRef *)
+Incoming message does not contain sessionID
+Unable to deserialize incoming data into NSDictionary
+EnsureMatchingStreamRenderer
+uiController_startVideoPlaybackV1
+deviceID
+OSStatus uiController_startVideoPlaybackV1(APReceiverUIControllerRef, APReceiverUIControllerVideoPlaybackV1Callback, const void *, CFDictionaryRef, CFDictionaryRef *)
+Stopped video session %u, device 0x%llx
+Content-Location
+cookies
+Set cookies for URL '%@':
+### Set cookies failed for URL %@: %#m
+mediaKindOverride
+audioOnly
+music
+AudioMode from input parameters: %@
+default
+moviePlayback
+movie
+tvshow
+Starting video%s:%s%1@
+ (music mode)
+<<no params>>
+{%kO=%O}
+startingVideo
+Input params before airplayUIStartVideo call: %@
+Output params after airplayUIStartVideo call: %@
+Started video session %u, device 0x%llx
+allowP2P
+startPlayingOverP2P
+stopPlayingOverP2P
+### Start video failed: %#m
+uiController_setCookies
+OSStatus uiController_stopVideoPlaybackV1(APReceiverUIControllerRef, CFDictionaryRef)
+Stopping video:%s%1@
+Ignoring stop video with stale session ID %u, device 0x%llux (current session ID %u, device 0x%llx)
+stoppingVideo
+Input params before airplayUIStopVideo call: %@
+uiController_stopVideoPlaybackV1
+OSStatus uiController_controlVideoPlaybackV1(APReceiverUIControllerRef, CFStringRef, CFDictionaryRef, CFTypeRef *)
+Input params before airplayUIPerform call: %@
+uiController_controlVideoPlaybackV1
+Output params after airplayUIPerform call: %@
+uiController_copyPropertyForQualifier
+OSStatus uiController_setPropertyWithQualifier(APReceiverUIControllerRef, CFStringRef, CFTypeRef, CFTypeRef)
+Updating audioMode on SetRate(1) to %@
+uiController_setPropertyWithQualifier
+Updating audioMode to %@, because sender set it
+OSStatus uiController_startAudioSession(APReceiverUIControllerRef, CFDictionaryRef)
+Starting %saudio session
+screen mirroring 
+OSStatus uiController_stopAudioSession(APReceiverUIControllerRef, CFDictionaryRef)
+Stopping audio session
+Boolean uiController_isAllowedToProceed(UIControllerRef, const char *, CFStringRef)
+Asking if allowed to proceed for UI controller: %{ptr}
+OSStatus uiController_handleSenderUIEventsChannelIncomingMessage(APReceiverUIControllerRef, CFDataRef)
+Handling asyncronous data channel incoming message
+uiController_handleErrorEventV1
+category
+video
+uiController_handleStateEventV1
+state
+uiController_handleFailedURLRequestV1
+unhandledURLRequest
+uiController_handleMetaDataEventV1
+uiController_handlePlaylistEventV1
+uiController_handleDateRangeEventV1
+dateRangeArray
+void uiController_handleDateRangeEventV1(APReceiverUIControllerRef, const char *, CFMutableDictionaryRef)_block_invoke
+### [group propertyList] returned NULL for group %{ptr}
+v16@?0r^v8
+void uiController_handleDateRangeEventV1(APReceiverUIControllerRef, const char *, CFMutableDictionaryRef)
+### kMediaControlKey_DateRangeArray key is required
+FPSSecureStopGenerated
+uiController_handleOtherEventV1
+APRKMetadata
+APRKUtilities
+APRKContentKeyHelper
+AVContentKeySessionDelegate
+NSObject
+APRKResourceLoaderHelper
+AVAssetResourceLoaderDelegate
+APRKMediaPlayer
+APRKResourceLoaderHelperDelegate
+APRKContentKeyHelperDelegate
+AVPlayerItemMetadataCollectorPushDelegate
+AVPlaybackCoordinationMediumDelegate
+AVPlayerPlaybackCoordinatorDelegate
+AVPlayerItemIntegratedTimelineSeekDelegate
+45Q4
+APRKStreamRenderer
+APRKMediaPlayerMessagingDelegate
+APRKReachability
+APRKPlayerItem
+AWDLActivator
+APRKStreamRenderingManager
+APRKStreamRecorder
+TQ,N,V_concurrentPlaybackPolicy
+CMTimeRangeValue
+_artist
+HUDLayer
+_completeIntegratedTimelineSeek
+T@"<APRKContentKeyHelperDelegate>",W,N,V_delegate
+_displayHDRMode
+T@"<APRKResourceLoaderHelperDelegate>",W,N,V_delegate
+_handleCurrentPlayerItemReachedTimeToPausePlaybackNotification:
+T@"<APRKStreamRenderingManagerDelegate>",W,N,V_delegate
+_loadMetadataKeysAndValuesAsync
+T@"AVPlayerItem",R,N
+_passwordString
+T@"NSDate",&,N,V_startDate
+_renderersArray
+T@"NSString",C,N,V_UUIDString
+actionAtItemEnd
+T@"NSString",R,C,N,V_album
+allKeys
+T@"NSString",R,C,N,V_artworkDataInBase64
+base64EncodedStringWithOptions:
+T@"NSString",R,C,N,V_managedClientName
+containsString:
+T@"NSUUID",R,C,N,V_uniqueID
+dealloc
+TB,N,V_autoRotateLayerFollowingClientRotation
+extraAttributes
+TB,N,V_isAudioOnly
+isProxy
+TB,N,V_supportRemoteControl
+mirroringVolume
+TB,R,N,V_expectsSecureStop
+playerSessionID
+TQ,N,V_maxNumberOfConcurrentSessions
+removeObserver:
+TQ,R
+requestWithURL:
+TQ,R,N,V_supportedModesMask
+setDefaultRate:
+Tq,N,V_actionAtItemEnd
+setInitialDate:
+Tq,R,N,V_trackNumber
+setIsWiredLink:
+T{CGSize=dd},R,N
+totalTrackCount
+URLWithString:
+.cxx_destruct
+CMTimeValue
+_cachedMetadata
+T#,R
+_demoDeviceInfo
+T@"<APRKMediaPlayerMessagingDelegate>",W,N
+_enqueueVideoFrameForRendering:
+T@"<APRKStreamRendererDelegate>",W,N,V_delegate
+_isolationQueue
+T@"APRKMetadata",&,N,V_currentItemMetadata
+_mirroringLayer
+T@"AVQueuePlayer",R,N
+_player
+T@"NSString",?,R,C
+_server
+T@"NSString",R,C
+activeRenderers
+T@"NSString",R,C,N,V_artist
+artworkMIMEType
+T@"NSString",R,C,N,V_artworkMIMEType
+containsObject:
+T@"NSString",R,C,N,V_title
+contentKeyHelper:wantsToPerformContentKeyRequestWithDictionary:
+TB,N
+demoModeEnabled
+TB,N,V_forwardsFPSSecureStopData
+forcePINRefresh
+TB,N,V_isMirroringAudioStreamPaused
+TB,R,N
+numberWithBool:
+TB,R,N,V_isInterstitialPlayer
+release
+TQ,N,V_preemptionPolicy
+request
+TQ,R,N,V_streamRendererMode
+setContentType:
+Ti,R,N,V_playerSessionID
+setEnabledState:forTrackWithID:
+Tq,R,N,V_totalTrackCount
+setIsAudioOnly:
+T{?=qiIq},N,V_startPosition
+setRenewalDate:
+URLByAppendingPathComponent:
+videoQueuePerformanceDictionary
+UTF8String
+UUID
+UUIDFromItemDictionary:
+UUIDOnlyDictionaryRepresentation
+UUIDString
+_SSLPropertiesforTLSInfo:
+_UUIDString
+_actionAtItemEnd
+_activeContentKeyRequests
+_activeResourceLoadingRequests
+_addPendingSeekID:withMessage:forItem:ignoreSeekCompletion:
+_addPermittedClient:
+_airPlayReceiverUIDelegate
+_airPlayVideoVersionSupport
+_album
+_altAdvertisingEnabled
+_appIDData
+_artworkDataInBase64
+_artworkMIMEType
+_assetWriter
+_assistedModeEnabled
+_attemptToSetSelectedMediaArray:
+_audioRenderer
+_audioSessionCount
+_audioSessionMode
+_audioTrackID
+_autoRotateLayerFollowingClientRotation
+_awdlActivator
+_backingUIControllerWeakRef
+_browser
+_cachedSSLProperties
+_cachedSelectedMediaArray
+_cachedSetRateAndAnchor
+_cachedTimeToPausePlayback
+_canRecord
+_cleanupInternalPlayer
+_cleanupPreviousRecordingIfExisting
+_concurrentPlaybackPolicy
+_contentKeyHelper
+_contentKeySession
+_contentKeySessionQueue
+_contentLocation
+_currentInterstitialEventID
+_currentItemMetadata
+_currentItemUUID
+_currentPlaybackInfoDictionary
+_currentRecordingURL
+_currentTransform
+_currentVideoPlaybackVersion
+_currentVideoSessionID
+_customDisplayHDRModeFromPrefsWithDefault:
+_customDisplaySize
+_customDisplaySizeFromPrefsWithDefault:
+_customDisplaySizeMax
+_customDisplaySizeMaxFromPrefsWithDefault:
+_debugLayer
+_deferLayerRendering
+_delegate
+_delegateQueue
+_disableAutoResumeAfterSeek
+_enableMixingMediaAudio
+_enqueueSampleBufferForRecording:isAudioSBuf:
+_ensembleInfo
+_ensureFairPlayHelper
+_ensureFigVideoQueue
+_ensureInternalPlayerFor:
+_ensureInterstitialPlayerFor:
+_expectsSecureStop
+_figPlaybackStateStringFrom:
+_figVideoQueue
+_figVideoQueueNotifObserver
+_fixedIPContentLocationFromURLString:error:
+_forcePermissionDialog
+_formatDesc
+_forwardsFPSSecureStopData
+_fpHelper
+_frontPlayerItem
+_getHDRModeString:
+_getPropertyWithDictionary:
+_handleCurrentEventSkippedNotification:
+_handleCurrentItemChangedNotification:
+_handleCurrentItemFailedToPlayToEndNotification:
+_handleCurrentItemPlaybackStalledNotification:
+_handleCurrentItemPlayedToEndNotification:
+_handleCurrentPlayerItemMediaSelectionDidChangeNotification:
+_handleCurrentPlayerItemNewAccessLogEntryNotification:
+_handleCurrentPlayerItemReachedTimeToPauseBufferingNotification:
+_handleSeekDidCompleteNotification:
+_handleTimeJumpedNotification:
+_headersDictionary
+_initPermittedClients
+_initializeTransform
+_insertPlayQueueItemWithDictionary:
+_internalPlaybackState
+_interstitialEventControllerForInterstitialPlayer
+_interstitialEventControllerForPrimaryPlayer
+_interstitialEvents
+_interstitialPlayer
+_isAudioActive
+_isAudioOnly
+_isFirstSetRateReceived
+_isInTrickPlay
+_isInterestedInDateRange
+_isInterstitialPlayer
+_isInvalidated
+_isMirroringAudioStreamPaused
+_isMirroringVideoStreamPaused
+_isP2PWiFiSession
+_isPermittedClient:
+_isProtectedMirroring
+_isRotatedTransform:
+_isScreenCleared
+_isStopping
+_isWaitingToSetRateFromSenderAfterSeek
+_isWiredLink
+_lastNonZeroRate
+_lastPTS
+_lastReportedDateRanges
+_lastVideoSampleBufferSize
+_localParticipantID
+_managedClientName
+_maxNumberOfConcurrentSessions
+_messageQueue
+_messagingDelegate
+_mirroringNeedsKeyFrame
+_noteCurrentRemoteInterstitialEvent:
+_noteRemoteInterstitialEvents:forItem:
+_optimizeAudioRenderingLatency
+_outOfBandAlternateTracks
+_pausePlayerIfNeededForState:
+_pendingIntegratedTimelineSeekID
+_pendingIntegratedTimelineSeekIDMap
+_pendingSenderSeekMessages
+_performContentKeyRequest:isRenewalRequest:
+_performStartRecordingWithOutputURL:
+_performStopRecording
+_performUIControllerActionWithBlock:
+_permissionEnabled
+_permissionGrantPeriod
+_permissionGrantTimer
+_permissionTimeout
+_permittedClients
+_permittedClientsQueue
+_playbackCoordinator
+_playerItemForUUID:
+_playerSessionID
+_preemptionPolicy
+_presentationVideoSize
+_previousItemUUID
+_primaryMediaCharacteristic
+_processAuthorizeItemWithDictionary:
+_processMessageWithDictionaryInternal:
+_processPlaybackCoordinationMediumWithDictionary:
+_processPlaybackInfoRequestWithDictionary:
+_processStreamingKeyWithDictionary:
+_processUnhandledURLWithDictionary:
+_queue
+_rateBeforeTrickPlay
+_reachabilityRef
+_receiverNetworkClock
+_receiverSupportsMirroring
+_recordSampleBuffer:toTrackWithID:
+_recorder
+_recorderKeyFrameTimer
+_recorderNeedsKeyFrame
+_recordingStartTime
+_registerForFigVideoQueueNotifications
+_registerNotificationHandlersAndInsertPlayerItem:afterItem:
+_registerNotificationHandlersForPlayer
+_removePendingSeekID:forItem:
+_removePlayQueueItemWithDictionary:
+_rendererAudioBufferQueue
+_rendererForUniqueIDInternal:
+_rendererStateUpdateQueue
+_rendererVideoBufferQueue
+_requestIDCnt
+_resourceLoaderHelper
+_resourceLoaderQueue
+_sampleBufferDelegate
+_sampleBufferRepresentsKeyFrame:
+_screenSessionCount
+_seekRequestMessageForSeekID:forItem:
+_seekWithDictionary:
+_sendUpstreamErrorMessageWithError:
+_sendUpstreamMessageWithDictionary:
+_sendUpstreamPlaybackStateMessageWithPlaybackStateString:stoppedBecauseInterrupted:
+_serializeTimeRanges:
+_serverProperties
+_sessionReceiverAddr
+_setExternalMetadata:forItem:
+_setInterstitialPlayer:
+_setPTPClockEnabled:
+_setPropertyWithDictionary:
+_setRandomPassword
+_setRateWithDictionary:
+_shouldFlip:
+_shouldForwardLayers
+_shouldIgnoreSeekCompletionForSeekID:forItem:
+_shouldRecordFrames
+_sourceRect
+_stallCount
+_startDate
+_startPosition
+_startReceiverServerWithSupportedModesMask:
+_startTime
+_stopInternal
+_stopWithDictionary:
+_streamRendererMode
+_supportRemoteControl
+_supportedModesMask
+_synchronizer
+_timedMetadataFromAVTimedMetadata:
+_timer
+_title
+_totalTrackCount
+_trackNumber
+_transform
+_translateMetadataKeyToMetadataIdentifier:
+_uniqueID
+_unregisterForFigVideoQueueNotifications
+_unregisterNotificationHandlersAndRemovePlayerItem:
+_unregisterNotificationHandlersForPlayer
+_updateAudioSessionMode:
+_updatePlaybackStateWithState:stoppedBecauseInterrupted:shouldSendUpstreamMessage:
+_updateStreamingMode
+_useCALayerForMirroring
+_useUniqueClientName
+_usesHomeKitIntegration
+_videoSessionCount
+_videoTrackID
+absoluteString
+accessLog
+accessLogArray
+activeRenderersCount
+addContentKeyRecipient:
+addDateRangeCollectorToItem:
+addEntriesFromDictionary:
+addMediaDataCollector:
+addObject:
+addObjectsFromArray:
+addObserver:forKeyPath:options:context:
+addObserver:selector:name:object:
+addObserverForName:object:queue:usingBlock:
+addRenderer:
+airPlayVideoVersionSupport
+airplayUIGetProperty:qualifier:error:
+airplayUIPerform:inputParams:outputParams:
+airplayUISetProperty:qualifier:value:
+airplayUIStartVideo:outputParams:
+airplayUIStopVideo:
+airplayUIUpdateAudioMetaData:
+airplayUIUpdateAudioProgress:duration:
+album
+allClientNames
+allKeysForObject:
+allRenderers
+altAdvertisingEnabled
+array
+arrayWithObject:
+artist
+artworkDataInBase64
+asset
+assetTrack
+assistedInfoForAWDL
+assistedInfoForDiscovery
+assistedInfoForIPAddress:
+assistedInfoForMode:options:
+assistedModeEnabled
+audioSessionCount
+autoRotateLayerFollowingClientRotation
+autorelease
+autoupdatingCurrentLocale
+availableLanguages
+availableMediaCharacteristicsWithMediaSelectionOptions
+backingAVQueuePlayer
+backingMediaPlayer
+baseDictionaryForResponseToRequestWithDictionary:
+baseDictionaryForUpstreamMessageWithType:
+begin
+boolValue
+cStringUsingEncoding:
+canRecord
+class
+code
+commit
+concurrentPlaybackPolicy
+conformsToProtocol:
+connectionRequired
+contentInformationRequest
+contentKeyHelper:didGenerateSecureStopRecordPayload:
+contentKeyResponseWithFairPlayStreamingKeyResponseData:renewalDate:
+contentKeySession:contentKeyRequest:didFailWithError:
+contentKeySession:contentKeyRequestDidSucceed:
+contentKeySession:didProvideContentKeyRequest:
+contentKeySession:didProvideContentKeyRequests:forInitializationData:
+contentKeySession:didProvidePersistableContentKeyRequest:
+contentKeySession:didProvideRenewingContentKeyRequest:
+contentKeySession:didUpdatePersistableContentKey:forContentKeyIdentifier:
+contentKeySession:externalProtectionStatusDidChangeForContentKey:
+contentKeySession:shouldRetryContentKeyRequest:reason:
+contentKeySessionContentProtectionSessionIdentifierDidChange:
+contentKeySessionDidGenerateExpiredSessionReport:
+contentKeySessionWithKeySystem:storageDirectoryAtURL:
+copy
+count
+countByEnumeratingWithState:objects:count:
+createStreamRendererWithUniqueID:clientName:UIController:
+currentDate
+currentEstimatedDate
+currentEvent
+currentItem
+currentItemMetadata
+currentMediaSelection
+currentReachabilityStatus
+currentTime
+currentVideoPlaybackVersion
+currentVideoSessionID
+customMediaSelectionScheme
+dataRequest
+dataWithBytes:length:
+dataWithPropertyList:format:options:error:
+debugDescription
+defaultCenter
+defaultManager
+delegate
+delegateQueue
+demoDeviceInfo
+description
+dictionary
+dictionaryForError:
+dictionaryWithDictionary:
+dictionaryWithObjects:forKeys:count:
+dictionaryWithObjectsAndKeys:
+didChangeStreamRendererModeTo:forRenderer:
+didChangeValueForKey:
+didStartStreamingWithRenderer:
+didStopStreamingWithRenderer:
+didUpdateMetadata:forRenderer:
+disableAVKitIntegratedTimeline
+displayHDRMode
+domain
+doubleValue
+duration
+enableMixingMediaAudio
+enabledStateForTrackWithID:
+enqueueSampleBuffer:
+ensembleInfo
+ensureUniqueClientName:
+enumerateObjectsUsingBlock:
+errorLog
+errorLogArray
+errorWithDomain:code:userInfo:
+expectsSecureStop
+extendedLanguageTag
+externalMetadata
+fileExistsAtPath:isDirectory:
+finalizeRecording
+finishLoading
+finishLoadingWithError:
+firstObject
+floatValue
+forgetAllActiveContentKeyRequests
+forgetAllActiveResourceLoadingRequests
+forwardsFPSSecureStopData
+frame
+getAdvertisingAccessMode
+handleNewParticipantStateDictionary:
+handleNewTransportControlStateDictionary:
+handleSenderUIEvent:forRenderer:
+hasMediaCharacteristic:
+hash
+host
+identifier
+init
+initWithArray:
+initWithAsset:
+initWithCapacity:
+initWithDictionary:
+initWithDictionary:resourceLoaderHelper:contentKeyHelper:options:
+initWithDomain:code:userInfo:
+initWithIdentifiers:classifyingLabels:
+initWithP2PWiFiSupport:isInterstitialPlayer:playerSessionID:
+initWithSpecifiedName:
+initWithURL:options:
+initWithURL:statusCode:HTTPVersion:headerFields:
+initWithUniqueID:clientName:UIController:useCALayerForMirroring:
+insertItem:afterItem:
+intValue
+integerValue
+integratedTimeline
+integratedTimeline:didRequestSeekToTime:seekID:toleranceBefore:toleranceAfter:
+integratedTimeline:willSeekToTime:currentTime:
+interstitialEventControllerWithPrimaryPlayer:
+invalidate
+isActive
+isAirPlayReceiverSupported
+isAllowedToProceedForClientWithName:clientID:
+isAudioOnly
+isEnabled
+isEqual:
+isEqualToString:
+isHandlingContentKeyRequestWithURLString:
+isInterstitialPlayer
+isKindOfClass:
+isMemberOfClass:
+isMirroringAudioStreamPaused
+isMirroringVideoStreamPaused
+isP2PWiFi
+isPaused
+isPlaybackBufferEmpty
+isPlaybackBufferFull
+isPlaybackLikelyToKeepUp
+isProtectedMirroring
+isReadyForMoreMediaData
+isRecording
+isWiredLink
+items
+keySpace
+layer
+length
+listeningForAlternateBonjourBrowsing
+loadTrackWithTrackID:completionHandler:
+loadValuesAsynchronouslyForKeys:completionHandler:
+loadedTimeRanges
+localParticipantUUIDForPlaybackCoordinator:
+locale
+localeIdentifier
+longValue
+makeNowPlayingRenderer
+makeSeekID
+makeStreamingContentKeyRequestDataForApp:contentIdentifier:options:completionHandler:
+managedClientName
+maxNumberOfConcurrentSessions
+mediaCharacteristic
+mediaCharacteristicsOfPreferredCustomMediaSelectionSchemes
+mediaDataCollectors
+mediaPlayer
+mediaPlayer:didGenerateFPSSecureStopRecordPayload:
+mediaPlayer:wantsToPostNotification:withPayload:
+mediaPlayer:wantsToSendUpstreamMessageWithDictionary:
+mediaPlayerNeedsTLSInfo:
+mediaSelectionGroupForMediaCharacteristic:
+mediaSelectionGroupForPropertyList:mediaSelectionOption:
+messagingDelegate
+metadata
+metadataCollector:didCollectDateRangeMetadataGroups:indexesOfNewGroups:indexesOfModifiedGroups:
+metadataItemsFromArray:filteredByIdentifier:
+mirroringLayer
+mutableCopy
+name
+naturalSize
+networkStatusForFlags:
+noteSeekID:didFinish:
+numberWithDouble:
+numberWithFloat:
+numberWithInt:
+numberWithInteger:
+numberWithLongLong:
+numberWithUnsignedInteger:
+object
+objectForKey:
+objectForKeyedSubscript:
+observeValueForKeyPath:ofObject:change:context:
+optimizeAudioRenderingLatency
+outOfBandAlternateTracks
+path
+pause
+pendingExpiredSessionReportsWithAppIdentifier:storageDirectoryAtURL:
+performSelector:
+performSelector:withObject:
+performSelector:withObject:withObject:
+permissionTimeout
+playbackAccessLog
+playbackCoordinator
+playbackCoordinator:broadcastLocalParticipantStateDictionary:
+playbackCoordinator:broadcastTransportControlStateDictionary:forItemWithIdentifier:
+playbackCoordinator:identifierForPlayerItem:
+playbackCoordinator:interstitialTimeRangesForPlayerItem:
+playbackCoordinator:reloadTransportControlStateForItemWithIdentifier:completionHandler:
+playbackErrorLog
+player
+port
+postNotificationName:object:
+postVideoV1EventWithType:params:
+preemptionPolicy
+processAudioSampleBuffer:
+processContentKeyResponse:
+processHideGlobalPasscodePromptRequest
+processHidePasscodePromptRequest
+processMessageWithIDAndDictionaryAsync:messageSessionID:
+processMessageWithIDAndDictionarySync:messageSessionID:
+processSenderUIEvent:
+processShowGlobalPasscodePromptRequest:withClientName:
+processShowPasscodePromptRequest:
+processStartAudioSessionRequestWithSessionID:isScreenAudio:
+processStartScreenPresentationWithSessionID:
+processStartVideoPlaybackRequestWithWithSessionID:version:
+processStopAudioSessionRequestWithSessionID:
+processStopScreenPresentationWithSessionID:
+processStopVideoPlaybackRequestWithSessionID:
+processStreamingKeyRequestWithDictionary:withCompletionBlock:
+processTLSInfoDictionary:
+processUnhandledURLResponseWithDictionary:error:
+processVideoSampleBuffer:
+propertyList
+propertyListWithData:options:format:error:
+rate
+reachabilityForInternetConnection
+reachabilityWithAddress:
+reachabilityWithHostName:
+recordAudioSampleBuffer:
+recordVideoSampleBuffer:
+recordingSessionDidFailForRenderer:
+registerAVURLAsset:
+removeAllObjects
+removeContentKeyRecipient:
+removeItem:
+removeItemAtPath:error:
+removeObject:
+removeObjectForKey:
+removeObjectsForKeys:
+removeObjectsInArray:
+removeObserver:forKeyPath:
+removeObserver:forKeyPath:context:
+removeObserver:name:object:
+removePendingExpiredSessionReports:withAppIdentifier:storageDirectoryAtURL:
+removeRenderer:atTime:completionHandler:
+removeRendererWithUniqueID:
+renderer:didOutputAudioSampleBuffer:
+renderer:didOutputVideoSampleBuffer:
+rendererForUniqueID:
+resourceLoader
+resourceLoader:didCancelAuthenticationChallenge:
+resourceLoader:didCancelLoadingRequest:
+resourceLoader:shouldWaitForLoadingOfRequestedResource:
+resourceLoader:shouldWaitForRenewalOfRequestedResource:
+resourceLoader:shouldWaitForResponseToAuthenticationChallenge:
+resourceLoaderHelper:wantsToPerformUnhandledURLRequestWithDictionary:forRequestID:
+respondWithData:
+respondsToSelector:
+retain
+retainCount
+sampleBufferDelegate
+scheme
+screenSessionCount
+secureStopURL
+seekToDate:completionHandler:
+seekToTime:toleranceBefore:toleranceAfter:seekID:
+seekableTimeRanges
+selectMediaOption:inMediaSelectionGroup:
+selectMediaPresentationLanguage:forMediaSelectionGroup:
+selectMediaPresentationSetting:forMediaSelectionGroup:
+selectedMediaArray
+selectedMediaArrayForItem:
+selectedMediaOptionInMediaSelectionGroup:
+selectors
+self
+serializableRepresentation
+serverPropertyForKey:
+setActionAtItemEnd:
+setAdvertisingAccessMode:withError:
+setAllowedCommonMediaClientDataKeys:
+setAllowsExternalPlayback:
+setAltAdvertisingEnabled:
+setAssistedModeEnabled:
+setAutoRotateLayerFollowingClientRotation:
+setAutomaticallyHandlesInterstitialEvents:
+setCanRecord:
+setCompleteIntegratedTimelineSeekBlock:
+setConcurrentPlaybackPolicy:
+setCoordinationMediumDelegate:
+setCurrentInterstitialEventID:
+setCurrentItemMetadata:
+setCurrentRemoteEventSkippableState:withLabel:
+setCustomDisplaySizeMax:
+setDeferLayerRendering:
+setDelegate:
+setDelegate:queue:
+setDelegateQueue:
+setDemoDeviceInfo:
+setDemoModeEnabled:
+setDisableActions:
+setDisplayHDRMode:
+setEnableMixingMediaAudio:
+setEnabled:
+setEnsembleInfo:
+setExtendedLanguageTag:
+setExternalMetadata:
+setForcePermissionDialog:
+setForwardFrameUserData:
+setForwardPlaybackEndTime:
+setForwardsFPSSecureStopData:
+setIdentifier:
+setInterstitialEventControllerForInterstitialPlayer:
+setIsMirroringAudioStreamPaused:
+setIsMirroringVideoStreamPaused:
+setIsP2PWiFi:
+setIsPaused:
+setIsProtectedMirroring:
+setListeningForAlternateBonjourBrowsing:
+setLoggingIdentifier:
+setMaxNumberOfConcurrentSessions:
+setMediaCharacteristicsOfPreferredCustomMediaSelectionSchemes:
+setMessagingDelegate:
+setMirroringVolume:
+setMuted:
+setName:
+setObject:forKey:
+setObject:forKeyedSubscript:
+setOptimizeAudioRenderingLatency:
+setPendingIntegratedTimelineSeekID:
+setPermissionTimeout:
+setPreemptionPolicy:
+setPreferCoordinatedPlaybackBehavior:
+setRate:
+setRate:time:
+setRate:time:atHostTime:options:
+setReceiverNetworkClock:
+setRedirect:
+setResponse:
+setRestrictions:
+setReversePlaybackEndTime:
+setSampleBufferDelegate:
+setSeekDelegate:
+setServerProperty:forKey:
+setSessionReceiverAddress:
+setShouldForwardLayers:
+setSnapTimeToPausePlayback:
+setStartDate:
+setStartPosition:
+setSupportRemoteControl:
+setSupportsSenderUIEvents:
+setTextStyleRules:
+setTextStyleRulesUsingArray:
+setTimeToPauseBuffering:
+setTimeToPausePlayback:
+setTransform:
+setUUIDString:
+setUseCALayerForMirroring:
+setUsesHomeKitIntegration:
+setValue:
+setValue:forKey:
+setVideoV1Delegate:withDelegateQueue:
+setVolume:
+settings
+sharedInstance
+shouldAskPermissionWithRequestID:forClientWithName:withCompletionBlock:
+shouldCancelPermissionRequestWithRequestID:
+shouldDelegateToInterstitialPlayerForMessageAndID:sessionID:
+<SECRET_REDACTED>
+shouldHideGlobalPasscode
+shouldHidePasscodePromptForRenderer:
+shouldShowGlobalPasscodeWithString:withClientName:
+shouldShowPasscodePromptWithString:forRenderer:
+startDate
+startNotifier
+startPosition
+startReceiverServer
+startReceiverServerWithSupportedRenderingModes:
+startRecordingAtURL:
+startRecordingWithOutputURL:
+startWithMaxDuration:
+status
+statusOfValueForKey:error:
+stop
+stopNotifier
+stopReceiverServer
+stopRecording
+stopWithCompletionBlock:
+streamRendererMode
+stringValue
+stringWithFormat:
+stringWithUTF8String:
+superclass
+supportRemoteControl
+supportedModesMask
+supportsSenderUIEvents
+systemSupportsWiFiUDM
+temporaryDirectory
+textStyleRuleWithTextMarkupAttributes:
+time
+timeControlStatus
+timeIntervalSinceReferenceDate
+timeToPausePlayback
+timedMetadata
+title
+trackNumber
+trackWithTrackID:
+tracks
+tracksWithMediaType:
+uniqueID
+unregisterAVURLAsset:
+updateDisplayInfo
+updateMedatataWithDictionary:
+useCALayerForMirroring
+userInfo
+usesHomeKitIntegration
+value
+valueForKey:
+valueWithCMTime:
+videoFrameSize
+videoLayerOrientationDidChangeTo:forRenderer:
+videoLayerSizeDidChangeTo:forRenderer:
+videoSessionCount
+videoStreamIsCleared:forRenderer:
+volume
+willChangeValueForKey:
+zone
+@24@0:8@16
+@16@0:8
+v24@0:8@16
+q16@0:8
+v16@0:8
+@"NSString"
+B24@0:8@16
+#16@0:8
+@24@0:8:16
+@32@0:8:16@24
+@40@0:8:16@24@32
+B16@0:8
+B24@0:8#16
+B24@0:8:16
+Vv16@0:8
+Q16@0:8
+^{_NSZone=}16@0:8
+B24@0:8@"Protocol"16
+@"NSString"16@0:8
+v32@0:8@16@24
+v40@0:8@16@24@32
+B40@0:8@16@24@32
+v32@0:8@"AVContentKeySession"16@"AVContentKeyRequest"24
+v32@0:8@"AVContentKeySession"16@"AVPersistableContentKeyRequest"24
+v40@0:8@"AVContentKeySession"16@"NSData"24@32
+v40@0:8@"AVContentKeySession"16@"AVContentKeyRequest"24@"NSError"32
+B40@0:8@"AVContentKeySession"16@"AVContentKeyRequest"24@"NSString"32
+v24@0:8@"AVContentKeySession"16
+v32@0:8@"AVContentKeySession"16@"AVContentKey"24
+v40@0:8@"AVContentKeySession"16@"NSArray"24@"NSData"32
+v32@0:8@16^@24
+v32@0:8@16@?24
+v28@0:8@16B24
+v20@0:8B16
+@"NSObject<OS_dispatch_queue>"
+@"AVContentKeySession"
+@"NSMutableDictionary"
+@"NSData"
+@"<APRKContentKeyHelperDelegate>"
+B32@0:8@16@24
+B32@0:8@"AVAssetResourceLoader"16@"AVAssetResourceLoadingRequest"24
+B32@0:8@"AVAssetResourceLoader"16@"AVAssetResourceRenewalRequest"24
+v32@0:8@"AVAssetResourceLoader"16@"AVAssetResourceLoadingRequest"24
+B32@0:8@"AVAssetResourceLoader"16@"NSURLAuthenticationChallenge"24
+v32@0:8@"AVAssetResourceLoader"16@"NSURLAuthenticationChallenge"24
+@"NSDictionary"
+@"<APRKResourceLoaderHelperDelegate>"
+v40@0:8@"APRKResourceLoaderHelper"16@"NSDictionary"24@"NSNumber"32
+v32@0:8@"APRKContentKeyHelper"16@"NSDictionary"24
+v48@0:8@16@24@32@40
+v48@0:8@"AVPlayerItemMetadataCollector"16@"NSArray"24@"NSIndexSet"32@"NSIndexSet"40
+v40@0:8@16@24@?32
+@"NSUUID"24@0:8@"AVPlaybackCoordinator"16
+v32@0:8@"AVPlaybackCoordinator"16@"NSDictionary"24
+v40@0:8@"AVPlaybackCoordinator"16@"NSDictionary"24@"NSString"32
+v40@0:8@"AVPlaybackCoordinator"16@"NSString"24@?<v@?>32
+@32@0:8@16@24
+@"NSString"32@0:8@"AVPlayerPlaybackCoordinator"16@"AVPlayerItem"24
+@"NSArray"32@0:8@"AVPlayerPlaybackCoordinator"16@"AVPlayerItem"24
+v100@0:8@16{?=qiIq}24i48{?=qiIq}52{?=qiIq}76
+v72@0:8@16{?=qiIq}24{?=qiIq}48
+v100@0:8@"AVPlayerItemIntegratedTimeline"16{?=qiIq}24i48{?=qiIq}52{?=qiIq}76
+v72@0:8@"AVPlayerItemIntegratedTimeline"16{?=qiIq}24{?=qiIq}48
+@28@0:8B16B20i24
+v24@0:8@?16
+v24@0:8^{OpaqueAPSNetworkAddress=}16
+v20@0:8i16
+v24@0:8^{OpaqueAPSNetworkClock=}16
+B28@0:8@16i24
+v28@0:8@16i24
+@28@0:8@16i24
+v40@0:8i16@20@28B36
+v28@0:8i16@20
+B28@0:8i16@20
+@28@0:8i16@20
+v24@0:8q16
+@24@0:8q16
+v32@0:8q16B24B28
+@32@0:8@16^@24
+v48@0:8@16@24@32^v40
+i16@0:8
+@"AVQueuePlayer"
+@"<APRKMediaPlayerMessagingDelegate>"
+@"NSArray"
+{?="value"q"timescale"i"flags"I"epoch"q}
+@"APRKResourceLoaderHelper"
+@"APRKContentKeyHelper"
+@"AVPlayerPlaybackCoordinator"
+@"NSUUID"
+^{OpaqueAPReceiverFairPlayHelper=}
+^{OpaqueAPSNetworkAddress=}
+^{OpaqueAPSNetworkClock=}
+@"APRKMediaPlayer"
+@"AVPlayerInterstitialEventController"
+@"APRKMetadata"
+v32@0:8@"APRKMediaPlayer"16@"NSDictionary"24
+v24@0:8@"APRKMediaPlayer"16
+v40@0:8@"APRKMediaPlayer"16@"NSString"24@32
+{CGSize=dd}16@0:8
+v20@0:8f16
+f16@0:8
+v32@0:8r*16^{__CFDictionary=}24
+@44@0:8@16@24^{OpaqueAPReceiverUIController=}32B40
+I16@0:8
+v20@0:8I16
+B20@0:8I16
+v28@0:8I16Q20
+v24@0:8I16B20
+B24@0:8^{opaqueCMSampleBuffer=}16
+s16@0:8
+i24@0:8^{opaqueCMSampleBuffer=}16
+i28@0:8^{opaqueCMSampleBuffer=}16B24
+B24@0:8Q16
+^{OpaqueFigCFWeakReferenceHolder=}
+@"AVSampleBufferRenderSynchronizer"
+@"AVSampleBufferAudioRenderer"
+@"CALayer"
+@"APRKStreamRecorder"
+@"<NSObject>"
+^{OpaqueFigVideoQueue=}
+{CGSize="width"d"height"d}
+{?="width"i"height"i}
+{CGRect="origin"{CGPoint="x"d"y"d}"size"{CGSize="width"d"height"d}}
+^{opaqueCMFormatDescription=}
+@"NSObject<OS_dispatch_source>"
+@"NSURL"
+@"<AirPlayReceiverUIDelegate>"
+@"<APRKStreamRendererSampleBufferDelegate>"
+@"<APRKStreamRendererDelegate>"
+@24@0:8r^{sockaddr=CC[14c]}16
+q20@0:8I16
+^{__SCNetworkReachability=}
+@48@0:8@16@24@32@40
+B20@0:8i16
+v24@0:8B16i20
+{?=qiIq}16@0:8
+v40@0:8{?=qiIq}16
+@"NSDate"
+^{BonjourBrowser=}
+B32@0:8Q16^@24
+i24@0:8Q16
+v32@0:8^v16^{__CFString=}24
+^v24@0:8^{__CFString=}16
+v24@0:8Q16
+v32@0:8{CGSize=dd}16
+@32@0:8Q16@24
+@40@0:8@16@24^{OpaqueAPReceiverUIController=}32
+^{__CFString=}24@0:8Q16
+{CGSize=dd}32@0:8{CGSize=dd}16
+Q24@0:8Q16
+^{AirPlayReceiverServerPrivate=}
+@"NSMutableArray"
+@"AWDLActivator"
+@"<APRKStreamRenderingManagerDelegate>"
+i24@0:8@16
+i28@0:8^{opaqueCMSampleBuffer=}16i24
+^{OpaqueFigAssetWriter=}
+HNpq
+PPpq
+8Opq
+ Npq
+pH]h
+xH]h
+hH]h
+M>3;
+n@3;
+h/su
+M>3;
+ Npq
+HNpq
+8Opq
+PPpq
+`3`|
+`JR|
+`P3|
+AwA|
+`hK|
+`c.}
+Vp3|
+`Q.}
+`E=|
+r-B|
+`(5|
+i2J}
+`jJ|
+`r<|
+`Y3|
+`m;|
+`Go|
+`PQ|
+`_L|
+`7W|
+`x$}
+`?S|
+`^p|
+6/j}
+`C$}
+K8j}
+S9j}
+^?j}
+- i}
+tJj}
+1Rj}
+D!a|
+BTj}
+(Vj}
+`8F|
+`D5|
+ekj}
+`8|
+2HP}
+aOP}
+9"6|
+266|
+AS|
+=$j}
+HNpq
+8Opq
+ t9i
+X}1;
+ t9i
+ t9i
+ t9i
+ t9i
+ t9i
+ t9i
+ t9i
+ t9i
+DC2;
+C2;8
+8D2;
+`E2;x%
+hE2;P
+LG2;
+<H2;
+I2;
+]2;8
+lh2;
+h2;4
+<l2;
+`m2;L
+S!3;
+^!3;
+j!3;
+.$3;
+@%3;
+c63;
+GG3;
+0H3;
+EH3;
+2I3;
+vJ3;
+[O3;
+JQ3;
+LR3;
+.13;
+/13;
+(T3;
+gU3;
+'X3;
+6X3;
+<X3;
+3Y3;
++Z3;
+;R3;
+CR3;
+}`3;
++b3;
+;c3;
+Sc3;
+We3;
+!v3;
++v3;
+Vv3;
+^v3;
+lv3;
+rv3;
+Uw3;
+^w3;
+rw3;
+$}3;
+-}3;
+S}3;
+Pk3;
+3k3;
+2;@/
+09su
+2;@
+2;@
+ =su
+2;@
+8?su
+@Asu
+2;@
+@Asu
+8Hsu
+2;@
+8Hsu
+`Osu
+2;@o
+2;@/
+2;@o
+2;@/
+2;@/
+2;@o
+2;@/
+2;@/
+ ;su
+pNpq
+P>su
+8@su
+`Opq
+XPsu
+PHsu
+XQsu
+PYsu
+(Ppq
+ Zsu
+h;su
+P<su
+h<su
+0Asu
+H.su
+XSsu
+PTsu

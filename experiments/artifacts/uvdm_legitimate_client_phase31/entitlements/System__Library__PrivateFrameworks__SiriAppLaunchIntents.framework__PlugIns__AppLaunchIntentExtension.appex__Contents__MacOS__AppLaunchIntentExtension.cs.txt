@@ -1,0 +1,21 @@
+Executable=/System/Library/PrivateFrameworks/SiriAppLaunchIntents.framework/PlugIns/AppLaunchIntentExtension.appex/Contents/MacOS/AppLaunchIntentExtension
+Identifier=com.apple.siri.SiriAppLaunchIntents.AppLaunchIntentExtension
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=821 flags=0x0(none) hashes=14+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=c9984175ec9864f012fa34672b8b2bc4eb804835
+CandidateCDHashFull sha256=c9984175ec9864f012fa34672b8b2bc4eb8048352c1fcdda0df9388132b221f8
+Hash choices=sha256
+CMSDigest=c9984175ec9864f012fa34672b8b2bc4eb8048352c1fcdda0df9388132b221f8
+CMSDigestType=2
+CDHash=c9984175ec9864f012fa34672b8b2bc4eb804835
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 8:50:47 AM
+Info.plist entries=21
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=108

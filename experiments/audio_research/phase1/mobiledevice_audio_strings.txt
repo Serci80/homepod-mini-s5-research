@@ -1,0 +1,9 @@
+# MobileDevice audio-related strings
+3157f2 AudioAccessory1,2
+315840 AudioAccessory1,1
+315cd8 AudioAccessory5,1
+3176ab AudioAccessory6,1
+317e60 AudioAccessory99,1
+317e8f AudioAccessory99,2
+3e5e8e AudioAccessory
+3eb0f5 com.apple.ScreenCapture

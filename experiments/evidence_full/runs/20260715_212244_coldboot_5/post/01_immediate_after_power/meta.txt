@@ -1,0 +1,3 @@
+utc=2026-07-15T19:25:14Z
+label=01_immediate_after_power
+udid=<YOUR_UDID>

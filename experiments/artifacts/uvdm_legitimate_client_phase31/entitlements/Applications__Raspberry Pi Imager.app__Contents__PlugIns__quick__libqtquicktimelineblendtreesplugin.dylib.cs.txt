@@ -1,0 +1,21 @@
+Executable=/Applications/Raspberry Pi Imager.app/Contents/PlugIns/quick/libqtquicktimelineblendtreesplugin.dylib
+Identifier=libqtquicktimelineblendtreesplugin
+Format=Mach-O universal (x86_64 arm64)
+CodeDirectory v=20500 size=750 flags=0x10000(runtime) hashes=17+2 location=embedded
+Hash type=sha256 size=32
+CandidateCDHash sha256=f3939480e25c0e3952b36c796d310459f11b52d7
+CandidateCDHashFull sha256=f3939480e25c0e3952b36c796d310459f11b52d7f6b07a04e41391466705af93
+Hash choices=sha256
+CMSDigest=f3939480e25c0e3952b36c796d310459f11b52d7f6b07a04e41391466705af93
+CMSDigestType=2
+CDHash=f3939480e25c0e3952b36c796d310459f11b52d7
+Signature size=8999
+Authority=Developer ID Application: Raspberry Pi Trading Ltd (8RDZTRXE62)
+Authority=Developer ID Certification Authority
+Authority=Apple Root CA
+Timestamp=21 Jul 2025 at 12:02:59 PM
+Info.plist=not bound
+TeamIdentifier=8RDZTRXE62
+Runtime Version=14.4.0
+Sealed Resources=none
+Internal requirements count=1 size=196

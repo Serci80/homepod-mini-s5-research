@@ -1,0 +1,21 @@
+Executable=/usr/sbin/htcacheclean
+Identifier=com.apple.htcacheclean
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=751 flags=0x0(none) hashes=18+2 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=a43a786ad193039aaca221612254886ad866c903
+CandidateCDHashFull sha256=a43a786ad193039aaca221612254886ad866c903a0a5445965673c3f9462e286
+Hash choices=sha256
+CMSDigest=a43a786ad193039aaca221612254886ad866c903a0a5445965673c3f9462e286
+CMSDigestType=2
+CDHash=a43a786ad193039aaca221612254886ad866c903
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:13:42 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=72

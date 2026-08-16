@@ -1,0 +1,16 @@
+======== TEST_REPORT T-A1 ========
+title=Power cycle 10s
+time_end=2026-07-10T15:12:49Z
+
+--- Änderungen (CHANGE) ---
+CHANGE ts=2026-07-10T15:12:31Z hp=present vid=0x05ac pid=0x12b0 prod=HomePod speed=na ncm=yes ifc=na apple_all=apple_dev vid=0x05ac pid=0x12b0 name=HomePod; remotectl_ncm=1 irecovery_ok=no irecovery_m=ERROR: Unable to connect to device  irecovery_q=ERROR: Unable to connect to device 
+
+--- Alerts ---
+ALERT DEVICE_APPEAR ts=2026-07-10T15:12:31Z hp=present vid=0x05ac pid=0x12b0 prod=HomePod speed=na ncm=yes ifc=na apple_all=apple_dev vid=0x05ac pid=0x12b0 name=HomePod; remotectl_ncm=1 irecovery_ok=no irecovery_m=ERROR: Unable to connect to device  irecovery_q=ERROR: Unable to connect to device 
+
+--- Endzustand ---
+STATE ts=2026-07-10T15:11:07Z hp=absent absent prod=na speed=na ncm=no ifc=na apple_all=none remotectl_ncm=0
+
+--- Bewertung ---
+Auffällig: relevanter Zustandswechsel — Snapshots in /Users/<USER>/Desktop/LunaPod_Export/logs/dfu_hulk_sweep/20260710_150829/snapshots
+======== END_REPORT T-A1 ========

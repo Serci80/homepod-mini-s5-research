@@ -1,0 +1,2 @@
+   • Searching for strings: kLockdownHostAttached
+0x21e9ab2f7: "_kLockdownHostAttachedKey"	image=libLLVM.dylib

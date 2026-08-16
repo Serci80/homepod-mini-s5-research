@@ -1,0 +1,4 @@
+FAIL ('<PRIVATE_IPV6>', 7000, 0, 11) ConnectionRefusedError [Errno 61] Connection refused
+FAIL ('<PRIVATE_IPV6>', 7000, 0, 20) ConnectionRefusedError [Errno 61] Connection refused
+FAIL ('<PRIVATE_IPV6>', 7000, 0, 21) ConnectionRefusedError [Errno 61] Connection refused
+FAIL ('<PRIVATE_IP>', 7000) ConnectionRefusedError [Errno 61] Connection refused

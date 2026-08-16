@@ -1,0 +1,21 @@
+Executable=/Applications/Adobe Acrobat Reader.app/Contents/Plugins/SendMail.acroplugin/Contents/MacOS/SendMail
+Identifier=com.adobe.AcrobatPlugin.SendMail
+Format=bundle with Mach-O universal (x86_64 arm64)
+CodeDirectory v=20500 size=3852 flags=0x10000(runtime) hashes=113+3 location=embedded
+Hash type=sha256 size=32
+CandidateCDHash sha256=d57ff68f2a61f886fe4ac17df75026d2b5366cec
+CandidateCDHashFull sha256=d57ff68f2a61f886fe4ac17df75026d2b5366cecd81c344097cc227f7e63a1c9
+Hash choices=sha256
+CMSDigest=d57ff68f2a61f886fe4ac17df75026d2b5366cecd81c344097cc227f7e63a1c9
+CMSDigestType=2
+CDHash=d57ff68f2a61f886fe4ac17df75026d2b5366cec
+Signature size=8989
+Authority=Developer ID Application: Adobe Inc. (JQ525L2MZD)
+Authority=Developer ID Certification Authority
+Authority=Apple Root CA
+Timestamp=22 Jul 2026 at 1:22:37 AM
+Info.plist entries=25
+TeamIdentifier=JQ525L2MZD
+Runtime Version=26.0.0
+Sealed Resources version=2 rules=13 files=35
+Internal requirements count=1 size=180

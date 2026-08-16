@@ -1,0 +1,11 @@
+        0x0000963C  _remote_device_browse_present
+        0x00009BB0  _remote_device_browse_present_matching
+        0x00009238  _remote_device_copy_device_with_name
+        0x00006394  _remote_device_copy_product_type
+        0x00002568  _remote_device_copy_service
+        0x00005D6C  _remote_device_copy_service_names
+        0x000060C4  _remote_device_get_name
+        0x000021AC  _remote_device_set_connected_callback
+        0x000099C0  _remote_device_start_browsing
+        0x00004CC4  _remote_service_copy_property
+        0x000053C4  _remote_service_create_connected_socket

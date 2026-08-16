@@ -1,0 +1,21 @@
+Executable=/System/Library/PrivateFrameworks/ASOctaneSupport.framework/Versions/A/XPCServices/ASOctaneSupportXPCService.xpc/Contents/MacOS/ASOctaneSupportXPCService
+Identifier=com.apple.ASOctaneSupportXPCService
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=24604 flags=0x0(none) hashes=758+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=fbca53e78eaf76ace9a636d52649ee4be851e82a
+CandidateCDHashFull sha256=fbca53e78eaf76ace9a636d52649ee4be851e82a719ebdfd2526a3108d2ffdaf
+Hash choices=sha256
+CMSDigest=fbca53e78eaf76ace9a636d52649ee4be851e82a719ebdfd2526a3108d2ffdaf
+CMSDigestType=2
+CDHash=fbca53e78eaf76ace9a636d52649ee4be851e82a
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 8:13:20 AM
+Info.plist entries=21
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=84

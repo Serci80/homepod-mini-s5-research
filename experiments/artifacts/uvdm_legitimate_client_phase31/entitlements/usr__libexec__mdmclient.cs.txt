@@ -1,0 +1,21 @@
+Executable=/usr/libexec/mdmclient
+Identifier=com.apple.mdmclient
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=18124 flags=0x2000(library-validation) hashes=556+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=e99e042f29ee904399272e66aba6d423574d5999
+CandidateCDHashFull sha256=e99e042f29ee904399272e66aba6d423574d5999171c684bf640cf21eff49a3c
+Hash choices=sha256
+CMSDigest=e99e042f29ee904399272e66aba6d423574d5999171c684bf640cf21eff49a3c
+CMSDigestType=2
+CDHash=e99e042f29ee904399272e66aba6d423574d5999
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 8:24:23 AM
+Info.plist entries=20
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=68

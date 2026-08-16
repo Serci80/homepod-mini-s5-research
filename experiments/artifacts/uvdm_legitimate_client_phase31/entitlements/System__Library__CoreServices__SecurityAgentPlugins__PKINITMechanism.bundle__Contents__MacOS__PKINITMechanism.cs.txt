@@ -1,0 +1,21 @@
+Executable=/System/Library/CoreServices/SecurityAgentPlugins/PKINITMechanism.bundle/Contents/MacOS/PKINITMechanism
+Identifier=com.apple.PKINITMechanism
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=626 flags=0x0(none) hashes=13+3 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=377bba286e81080ecba21987bb27e19c6653d42d
+CandidateCDHashFull sha256=377bba286e81080ecba21987bb27e19c6653d42d982487572d1917b1d627573c
+Hash choices=sha256
+CMSDigest=377bba286e81080ecba21987bb27e19c6653d42d982487572d1917b1d627573c
+CMSDigestType=2
+CDHash=377bba286e81080ecba21987bb27e19c6653d42d
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:05:36 AM
+Info.plist entries=20
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=76

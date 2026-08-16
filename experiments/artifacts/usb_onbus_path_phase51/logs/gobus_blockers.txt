@@ -1,0 +1,20 @@
+113927:goOnBus
+113930:%s@%s: %s::%s: going away from bus
+113941:%s@%s: %s::%s: cable not connected
+113956:%s@%s: %s::%s: device is in disconnected state
+114117:%s@%s: %s::%s: going away from bus
+114127:%s@%s: %s::%s: cable not connected
+114135:%s@%s: %s::%s: device is in disconnected state
+114143:%s@%s: %s::%s: device is in disconnected state
+114158:%s@%s: %s::%s: device is in disconnected state
+51976:%s::%s(0x%x@0x%x): AppleTCController::setCurrentModeFlags(@0x%x) - ***Mode changed to UFPf, boot-arg likely, fRestore = 0x%x***
+52003:%s::%s(0x%x@0x%x): AppleTCController::setPowerStateHPM(@0x%x) - SSPS transition to 0x%x skipped, waiting for USB
+52382:%s::%s(0x%x@0x%x): AppleHPMInterface::setCurrentModeFlags(@0x%x) - ***Mode changed to UFPf, boot-arg likely, fRestore = 0x%x***
+52394:%s::%s(0x%x@0x%x): AppleHPMInterface::setPowerStateHPM(@0x%x) - SSPS transition to 0x%x skipped, waiting for USB
+52395:%s::%s(0x%x@0x%x): SSPS blocked due to forced usb device role and UFPf
+53050:%lldus AppleUSBCController<%p> - USB Mode: Ace is a USB Host
+53051:AppleUSBCController<%p> - USB Mode: Ace is a USB Host
+53053:%lldus AppleUSBCController<%p> - USB Mode: Ace is a USB Device
+53054:AppleUSBCController<%p> - USB Mode: Ace is a USB Device
+53055:%lldus AppleUSBCController<%p> - USB Mode: No USB Link
+53056:AppleUSBCController<%p> - USB Mode: No USB Link

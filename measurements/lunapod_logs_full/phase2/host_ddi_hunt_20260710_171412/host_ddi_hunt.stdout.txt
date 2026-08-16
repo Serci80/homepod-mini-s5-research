@@ -1,0 +1,991 @@
+HUNT_START	host_ddi_asset_hunt
+ts_utc	2026-07-10T17:14:12Z
+target_product_type	AudioAccessory5,1
+target_chip_dec	32774
+target_chip_hex	0x8006
+target_board_dec	34
+target_board_hex	0x22
+xcode	Xcode 26.1.1 Build version 17B100 
+
+SECTION	preferredDDI
+preferredDDI	Host CoreDevice version: 477.39
+preferredDDI	The DDI used for the iOS platform:
+preferredDDI	• hostDDI: file:///Library/Developer/DeveloperDiskImages/iOS_DDI/
+preferredDDI	▿ ddiMetadata:
+preferredDDI	    • buildUpdate: 17B100
+preferredDDI	    • contentIsCompatible: true
+preferredDDI	    • coreDeviceVersionChecksIncludeDevelopmentRevision: true
+preferredDDI	    • developmentRevision: 0
+preferredDDI	    • enforcingCoreDeviceVersionChecks: true
+preferredDDI	    • platform: iOS
+preferredDDI	    ▿ projectMetadata:
+preferredDDI	        • Citrine-1400
+preferredDDI	        • CoreDevice-477.39
+preferredDDI	        • DTDeveloperDiskImageSupport-14.0.0
+preferredDDI	        • DTOCMock-23002
+preferredDDI	        • GPUToolsDevice_DDI-311.2
+preferredDDI	        • JetsamProperties-2648.0.21
+preferredDDI	        • LiveExecutionResultsLogger-20100
+preferredDDI	        • Mercury-65
+preferredDDI	        • Playgrounds-11
+preferredDDI	        • XCTest-24419
+preferredDDI	    • isUsable: true
+preferredDDI	    • variant: external
+preferredDDI	WARNING: No DDI was found for the macOS platform.
+preferredDDI	The DDI used for the tvOS platform:
+preferredDDI	• hostDDI: file:///Library/Developer/DeveloperDiskImages/tvOS_DDI/
+preferredDDI	▿ ddiMetadata:
+preferredDDI	    • buildUpdate: 17B100
+preferredDDI	    • contentIsCompatible: true
+preferredDDI	    • coreDeviceVersionChecksIncludeDevelopmentRevision: true
+preferredDDI	    • developmentRevision: 0
+preferredDDI	    • enforcingCoreDeviceVersionChecks: true
+preferredDDI	    • platform: tvOS
+preferredDDI	    ▿ projectMetadata:
+preferredDDI	        • Citrine-1400
+preferredDDI	        • CoreDevice-477.39
+preferredDDI	        • DTDeveloperDiskImageSupport-14.0.0
+preferredDDI	        • DTOCMock-23002
+preferredDDI	        • GPUToolsDevice_DDI-311.2
+preferredDDI	        • JetsamProperties-2648.0.21
+preferredDDI	        • LiveExecutionResultsLogger-20100
+preferredDDI	        • Mercury-65
+preferredDDI	        • Playgrounds-11
+preferredDDI	        • XCTest-24419
+preferredDDI	    • isUsable: true
+preferredDDI	    • variant: external
+preferredDDI	The DDI used for the watchOS platform:
+preferredDDI	• hostDDI: file:///Library/Developer/DeveloperDiskImages/watchOS_DDI/
+preferredDDI	▿ ddiMetadata:
+preferredDDI	    • buildUpdate: 17B100
+preferredDDI	    • contentIsCompatible: true
+preferredDDI	    • coreDeviceVersionChecksIncludeDevelopmentRevision: true
+preferredDDI	    • developmentRevision: 0
+preferredDDI	    • enforcingCoreDeviceVersionChecks: true
+preferredDDI	    • platform: watchOS
+preferredDDI	    ▿ projectMetadata:
+preferredDDI	        • Citrine-1400
+preferredDDI	        • CoreDevice-477.39
+preferredDDI	        • DTDeveloperDiskImageSupport-14.0.0
+preferredDDI	        • DTOCMock-23002
+preferredDDI	        • GPUToolsDevice_DDI-311.2
+preferredDDI	        • JetsamProperties-2648.0.21
+preferredDDI	        • LiveExecutionResultsLogger-20100
+preferredDDI	        • Mercury-65
+preferredDDI	        • Playgrounds-11
+preferredDDI	        • XCTest-24419
+preferredDDI	    • isUsable: true
+preferredDDI	    • variant: external
+preferredDDI	The DDI used for the visionOS platform:
+preferredDDI	• hostDDI: file:///Library/Developer/DeveloperDiskImages/xrOS_DDI/
+preferredDDI	▿ ddiMetadata:
+preferredDDI	    • buildUpdate: 17B100
+preferredDDI	    • contentIsCompatible: true
+preferredDDI	    • coreDeviceVersionChecksIncludeDevelopmentRevision: true
+preferredDDI	    • developmentRevision: 0
+preferredDDI	    • enforcingCoreDeviceVersionChecks: true
+preferredDDI	    • platform: xrOS
+preferredDDI	    ▿ projectMetadata:
+preferredDDI	        • Citrine-1400
+preferredDDI	        • CoreDevice-477.39
+preferredDDI	        • DTDeveloperDiskImageSupport-14.0.0
+preferredDDI	        • DTOCMock-23002
+preferredDDI	        • GPUToolsDevice_DDI-311.2
+preferredDDI	        • JetsamProperties-2648.0.21
+preferredDDI	        • LiveExecutionResultsLogger-20100
+preferredDDI	        • Mercury-65
+preferredDDI	        • Playgrounds-11
+preferredDDI	        • XCTest-24419
+preferredDDI	    • isUsable: true
+preferredDDI	    • variant: external
+
+SECTION	developer_disk_image_dirs
+ddi_dir	total 0
+ddi_dir	drwxr-xr-x  6 root  wheel  192 Feb  7 19:32 .
+ddi_dir	drwxr-xr-x  8 root  wheel  256 Feb  7 19:32 ..
+ddi_dir	drwxr-xr-x  4 root  wheel  128 Nov  7  2025 iOS_DDI
+ddi_dir	drwxr-xr-x  4 root  wheel  128 Nov  7  2025 tvOS_DDI
+ddi_dir	drwxr-xr-x  4 root  wheel  128 Nov  7  2025 watchOS_DDI
+ddi_dir	drwxr-xr-x  4 root  wheel  128 Nov  7  2025 xrOS_DDI
+candidate	total 151176
+candidate	drwxr-xr-x  10 root  wheel       320 Feb  7 19:31 .
+candidate	drwxr-xr-x   3 root  wheel        96 Feb  7 19:31 ..
+candidate	drwxr-xr-x   3 root  wheel        96 Nov  7  2025 iOS
+candidate	-rw-r--r--   1 root  wheel  20612491 Jan  1  1970 iOS_DDI.dmg
+candidate	drwxr-xr-x   3 root  wheel        96 Nov  7  2025 tvOS
+candidate	-rw-r--r--   1 root  wheel  20466542 Jan  1  1970 tvOS_DDI.dmg
+candidate	drwxr-xr-x   3 root  wheel        96 Nov  7  2025 watchOS
+candidate	-rw-r--r--   1 root  wheel  19117134 Jan  1  1970 watchOS_DDI.dmg
+candidate	drwxr-xr-x   3 root  wheel        96 Nov  7  2025 xrOS
+candidate	-rw-r--r--   1 root  wheel  17197264 Jan  1  1970 xrOS_DDI.dmg
+
+SECTION	xcode_platforms
+platform	AppleTVOS.platform
+platform	AppleTVSimulator.platform
+platform	DriverKit.platform
+platform	MacOSX.platform
+platform	WatchOS.platform
+platform	WatchSimulator.platform
+platform	XROS.platform
+platform	XRSimulator.platform
+platform	iPhoneOS.platform
+platform	iPhoneSimulator.platform
+
+SECTION	ddi_buildmanifest_identities
+MANIFEST_BEGIN	iOS_DDI
+        "Ap,ProductType" => "iPhone9,3"
+        "Ap,SDKPlatform" => "deprecated"
+        "ApBoardID" => "0x0C"
+        "ApChipID" => "0x8010"
+        "Ap,ProductType" => "iPhone9,1"
+        "Ap,SDKPlatform" => "deprecated"
+        "ApBoardID" => "0x08"
+        "ApChipID" => "0x8010"
+        "Ap,ProductType" => "iPhone9,4"
+        "Ap,SDKPlatform" => "deprecated"
+        "ApBoardID" => "0x0E"
+        "ApChipID" => "0x8010"
+        "Ap,ProductType" => "iPhone9,2"
+        "Ap,SDKPlatform" => "deprecated"
+        "ApBoardID" => "0x0A"
+        "ApChipID" => "0x8010"
+        "Ap,ProductType" => "iPhone14,4"
+        "Ap,SDKPlatform" => "iphoneos"
+        "ApBoardID" => "0x08"
+        "ApChipID" => "0x8110"
+        "Ap,ProductType" => "iPhone14,5"
+        "Ap,SDKPlatform" => "iphoneos"
+        "ApBoardID" => "0x0A"
+        "ApChipID" => "0x8110"
+        "Ap,ProductType" => "iPhone10,4"
+        "Ap,SDKPlatform" => "deprecated"
+        "ApBoardID" => "0x0A"
+        "ApChipID" => "0x8015"
+        "Ap,ProductType" => "iPhone10,1"
+        "Ap,SDKPlatform" => "deprecated"
+        "ApBoardID" => "0x02"
+        "ApChipID" => "0x8015"
+        "Ap,ProductType" => "iPhone10,5"
+        "Ap,SDKPlatform" => "deprecated"
+        "ApBoardID" => "0x0C"
+        "ApChipID" => "0x8015"
+        "Ap,ProductType" => "iPhone10,2"
+        "Ap,SDKPlatform" => "deprecated"
+        "ApBoardID" => "0x04"
+        "ApChipID" => "0x8015"
+        "Ap,ProductType" => "iPhone10,6"
+        "Ap,SDKPlatform" => "deprecated"
+        "ApBoardID" => "0x0E"
+        "ApChipID" => "0x8015"
+        "Ap,ProductType" => "iPhone10,3"
+        "Ap,SDKPlatform" => "deprecated"
+        "ApBoardID" => "0x06"
+        "ApChipID" => "0x8015"
+        "Ap,ProductType" => "iPhone18,4"
+        "Ap,SDKPlatform" => "iphoneos"
+        "ApBoardID" => "0x0A"
+        "ApChipID" => "0x8150"
+        "Ap,ProductType" => "iPhone14,7"
+        "Ap,SDKPlatform" => "iphoneos"
+        "ApBoardID" => "0x18"
+        "ApChipID" => "0x8110"
+        "Ap,ProductType" => "iPhone14,8"
+        "Ap,SDKPlatform" => "iphoneos"
+        "ApBoardID" => "0x1A"
+        "ApChipID" => "0x8110"
+        "Ap,ProductType" => "iPhone11,2"
+        "Ap,SDKPlatform" => "deprecated"
+        "ApBoardID" => "0x0E"
+        "ApChipID" => "0x8020"
+        "Ap,ProductType" => "iPhone11,4"
+        "Ap,SDKPlatform" => "deprecated"
+        "ApBoardID" => "0x0A"
+        "ApChipID" => "0x8020"
+        "Ap,ProductType" => "iPhone11,6"
+        "Ap,SDKPlatform" => "deprecated"
+        "ApBoardID" => "0x1A"
+        "ApChipID" => "0x8020"
+        "Ap,ProductType" => "iPhone15,4"
+        "Ap,SDKPlatform" => "iphoneos"
+        "ApBoardID" => "0x08"
+        "ApChipID" => "0x8120"
+        "Ap,ProductType" => "iPhone15,5"
+        "Ap,SDKPlatform" => "iphoneos"
+        "ApBoardID" => "0x0A"
+        "ApChipID" => "0x8120"
+        "Ap,ProductType" => "iPhone12,3"
+        "Ap,SDKPlatform" => "iphoneos"
+        "ApBoardID" => "0x06"
+        "ApChipID" => "0x8030"
+        "Ap,ProductType" => "iPhone12,5"
+        "Ap,SDKPlatform" => "iphoneos"
+        "ApBoardID" => "0x02"
+        "ApChipID" => "0x8030"
+        "Ap,ProductType" => "iPhone17,3"
+        "Ap,SDKPlatform" => "iphoneos"
+        "ApBoardID" => "0x08"
+        "ApChipID" => "0x8140"
+        "Ap,ProductType" => "iPhone17,4"
+        "Ap,SDKPlatform" => "iphoneos"
+        "ApBoardID" => "0x0A"
+        "ApChipID" => "0x8140"
+        "Ap,ProductType" => "iPhone14,6"
+        "Ap,SDKPlatform" => "iphoneos"
+        "ApBoardID" => "0x10"
+        "ApChipID" => "0x8110"
+        "Ap,ProductType" => "iPhone13,1"
+        "Ap,SDKPlatform" => "iphoneos"
+        "ApBoardID" => "0x0A"
+        "ApChipID" => "0x8101"
+        "Ap,ProductType" => "iPhone13,2"
+        "Ap,SDKPlatform" => "iphoneos"
+        "ApBoardID" => "0x0C"
+        "ApChipID" => "0x8101"
+        "Ap,ProductType" => "iPhone13,3"
+        "Ap,SDKPlatform" => "iphoneos"
+        "ApBoardID" => "0x0E"
+        "ApChipID" => "0x8101"
+        "Ap,ProductType" => "iPhone13,4"
+        "Ap,SDKPlatform" => "iphoneos"
+        "ApBoardID" => "0x08"
+        "ApChipID" => "0x8101"
+        "Ap,ProductType" => "iPhone14,2"
+        "Ap,SDKPlatform" => "iphoneos"
+        "ApBoardID" => "0x0C"
+        "ApChipID" => "0x8110"
+        "Ap,ProductType" => "iPhone14,3"
+        "Ap,SDKPlatform" => "iphoneos"
+        "ApBoardID" => "0x0E"
+        "ApChipID" => "0x8110"
+        "Ap,ProductType" => "iPhone15,2"
+        "Ap,SDKPlatform" => "iphoneos"
+        "ApBoardID" => "0x0C"
+        "ApChipID" => "0x8120"
+        "Ap,ProductType" => "iPhone15,3"
+        "Ap,SDKPlatform" => "iphoneos"
+        "ApBoardID" => "0x0E"
+        "ApChipID" => "0x8120"
+        "Ap,ProductType" => "iPhone12,8"
+        "Ap,SDKPlatform" => "iphoneos"
+        "ApBoardID" => "0x10"
+        "ApChipID" => "0x8030"
+        "Ap,ProductType" => "iPhone16,1"
+        "Ap,SDKPlatform" => "iphoneos"
+        "ApBoardID" => "0x04"
+        "ApChipID" => "0x8130"
+        "Ap,ProductType" => "iPhone16,2"
+        "Ap,SDKPlatform" => "iphoneos"
+        "ApBoardID" => "0x06"
+        "ApChipID" => "0x8130"
+        "Ap,ProductType" => "iPhone17,1"
+        "Ap,SDKPlatform" => "iphoneos"
+        "ApBoardID" => "0x0C"
+        "ApChipID" => "0x8140"
+        "Ap,ProductType" => "iPhone17,2"
+        "Ap,SDKPlatform" => "iphoneos"
+        "ApBoardID" => "0x0E"
+        "ApChipID" => "0x8140"
+        "Ap,ProductType" => "iPad7,1"
+        "Ap,SDKPlatform" => "deprecated"
+        "ApBoardID" => "0x0C"
+        "ApChipID" => "0x8011"
+        "Ap,ProductType" => "iPad7,2"
+        "Ap,SDKPlatform" => "deprecated"
+        "ApBoardID" => "0x0E"
+        "ApChipID" => "0x8011"
+        "Ap,ProductType" => "ComputeModule13,1"
+        "Ap,SDKPlatform" => "iphoneos"
+        "ApBoardID" => "0x24"
+        "ApChipID" => "0x8103"
+        "Ap,ProductType" => "ComputeModule13,3"
+        "Ap,SDKPlatform" => "iphoneos"
+        "ApBoardID" => "0x04"
+        "ApChipID" => "0x8103"
+        "Ap,ProductType" => "iPad6,3"
+        "Ap,SDKPlatform" => "deprecated"
+        "ApBoardID" => "0x08"
+        "ApChipID" => "0x8001"
+        "Ap,ProductType" => "iPad6,4"
+        "Ap,SDKPlatform" => "deprecated"
+        "ApBoardID" => "0x0A"
+        "ApChipID" => "0x8001"
+        "Ap,ProductType" => "iPad11,6"
+        "Ap,SDKPlatform" => "iphoneos"
+        "ApBoardID" => "0x24"
+        "ApChipID" => "0x8020"
+        "Ap,ProductType" => "iPad7,11"
+        "Ap,SDKPlatform" => "deprecated"
+        "ApBoardID" => "0x1C"
+        "ApChipID" => "0x8010"
+        "Ap,ProductType" => "iPad11,7"
+        "Ap,SDKPlatform" => "iphoneos"
+        "ApBoardID" => "0x26"
+        "ApChipID" => "0x8020"
+        "Ap,ProductType" => "iPad7,12"
+        "Ap,SDKPlatform" => "deprecated"
+        "ApBoardID" => "0x1E"
+        "ApChipID" => "0x8010"
+        "Ap,ProductType" => "iPad12,1"
+        "Ap,SDKPlatform" => "iphoneos"
+        "ApBoardID" => "0x18"
+        "ApChipID" => "0x8030"
+        "Ap,ProductType" => "iPad12,2"
+        "Ap,SDKPlatform" => "iphoneos"
+        "ApBoardID" => "0x1A"
+        "ApChipID" => "0x8030"
+        "Ap,ProductType" => "iPad7,3"
+        "Ap,SDKPlatform" => "deprecated"
+        "ApBoardID" => "0x04"
+        "ApChipID" => "0x8011"
+        "Ap,ProductType" => "iPad7,4"
+        "Ap,SDKPlatform" => "deprecated"
+        "ApBoardID" => "0x06"
+        "ApChipID" => "0x8011"
+        "Ap,ProductType" => "iPad11,1"
+        "Ap,SDKPlatform" => "iphoneos"
+        "ApBoardID" => "0x14"
+        "ApChipID" => "0x8020"
+        "Ap,ProductType" => "iPad11,2"
+        "Ap,SDKPlatform" => "iphoneos"
+        "ApBoardID" => "0x16"
+        "ApChipID" => "0x8020"
+        "Ap,ProductType" => "iPad11,3"
+        "Ap,SDKPlatform" => "iphoneos"
+        "ApBoardID" => "0x1C"
+        "ApChipID" => "0x8020"
+        "Ap,ProductType" => "iPad11,4"
+        "Ap,SDKPlatform" => "iphoneos"
+        "ApBoardID" => "0x1E"
+        "ApChipID" => "0x8020"
+        "Ap,ProductType" => "ComputeModule13,5"
+        "Ap,SDKPlatform" => "iphoneos"
+        "ApBoardID" => "0x2C"
+        "ApChipID" => "0x8103"
+        "Ap,ProductType" => "ComputeModule14,1"
+        "Ap,SDKPlatform" => "macosx"
+        "ApBoardID" => "0x06"
+        "ApChipID" => "0x6022"
+        "Ap,ProductType" => "iPad13,18"
+        "Ap,SDKPlatform" => "iphoneos"
+        "ApBoardID" => "0x14"
+        "ApChipID" => "0x8101"
+        "Ap,ProductType" => "iPad13,19"
+        "Ap,SDKPlatform" => "iphoneos"
+        "ApBoardID" => "0x16"
+        "ApChipID" => "0x8101"
+        "Ap,ProductType" => "iPad13,1"
+        "Ap,SDKPlatform" => "iphoneos"
+        "ApBoardID" => "0x04"
+        "ApChipID" => "0x8101"
+        "Ap,ProductType" => "iPad13,2"
+        "Ap,SDKPlatform" => "iphoneos"
+        "ApBoardID" => "0x06"
+        "ApChipID" => "0x8101"
+        "Ap,ProductType" => "iPad14,1"
+        "Ap,SDKPlatform" => "iphoneos"
+        "ApBoardID" => "0x04"
+        "ApChipID" => "0x8110"
+        "Ap,ProductType" => "iPad14,2"
+        "Ap,SDKPlatform" => "iphoneos"
+        "ApBoardID" => "0x06"
+        "ApChipID" => "0x8110"
+        "Ap,ProductType" => "iPad8,1"
+        "Ap,SDKPlatform" => "iphoneos"
+        "ApBoardID" => "0x0C"
+        "ApChipID" => "0x8027"
+        "Ap,ProductType" => "iPad8,2"
+        "Ap,SDKPlatform" => "iphoneos"
+        "ApBoardID" => "0x1C"
+        "ApChipID" => "0x8027"
+        "Ap,ProductType" => "iPad8,3"
+        "Ap,SDKPlatform" => "iphoneos"
+        "ApBoardID" => "0x0E"
+        "ApChipID" => "0x8027"
+        "Ap,ProductType" => "iPad8,4"
+        "Ap,SDKPlatform" => "iphoneos"
+        "ApBoardID" => "0x1E"
+        "ApChipID" => "0x8027"
+        "Ap,ProductType" => "iPad8,5"
+        "Ap,SDKPlatform" => "iphoneos"
+        "ApBoardID" => "0x08"
+        "ApChipID" => "0x8027"
+        "Ap,ProductType" => "iPad8,6"
+        "Ap,SDKPlatform" => "iphoneos"
+        "ApBoardID" => "0x18"
+        "ApChipID" => "0x8027"
+        "Ap,ProductType" => "iPad8,7"
+        "Ap,SDKPlatform" => "iphoneos"
+        "ApBoardID" => "0x0A"
+        "ApChipID" => "0x8027"
+        "Ap,ProductType" => "iPad8,8"
+        "Ap,SDKPlatform" => "iphoneos"
+        "ApBoardID" => "0x1A"
+        "ApChipID" => "0x8027"
+        "Ap,ProductType" => "iPad13,16"
+        "Ap,SDKPlatform" => "iphoneos"
+        "ApBoardID" => "0x10"
+        "ApChipID" => "0x8103"
+        "Ap,ProductType" => "iPad13,17"
+        "Ap,SDKPlatform" => "iphoneos"
+        "ApBoardID" => "0x12"
+        "ApChipID" => "0x8103"
+        "Ap,ProductType" => "iPad16,1"
+        "Ap,SDKPlatform" => "iphoneos"
+        "ApBoardID" => "0x08"
+        "ApChipID" => "0x8130"
+        "Ap,ProductType" => "iPad16,2"
+        "Ap,SDKPlatform" => "iphoneos"
+        "ApBoardID" => "0x0A"
+        "ApChipID" => "0x8130"
+        "Ap,ProductType" => "iPad8,9"
+        "Ap,SDKPlatform" => "iphoneos"
+        "ApBoardID" => "0x3C"
+        "ApChipID" => "0x8027"
+        "Ap,ProductType" => "iPad8,10"
+        "Ap,SDKPlatform" => "iphoneos"
+        "ApBoardID" => "0x3E"
+        "ApChipID" => "0x8027"
+        "Ap,ProductType" => "iPad8,11"
+        "Ap,SDKPlatform" => "iphoneos"
+        "ApBoardID" => "0x38"
+        "ApChipID" => "0x8027"
+        "Ap,ProductType" => "iPad8,12"
+        "Ap,SDKPlatform" => "iphoneos"
+        "ApBoardID" => "0x3A"
+        "ApChipID" => "0x8027"
+        "Ap,ProductType" => "Mac14,14"
+        "Ap,SDKPlatform" => "macosx"
+        "ApBoardID" => "0x0A"
+        "ApChipID" => "0x6022"
+        "Ap,ProductType" => "iPad15,7"
+        "Ap,SDKPlatform" => "iphoneos"
+        "ApBoardID" => "0x10"
+        "ApChipID" => "0x8120"
+        "Ap,ProductType" => "iPad15,8"
+        "Ap,SDKPlatform" => "iphoneos"
+        "ApBoardID" => "0x12"
+        "ApChipID" => "0x8120"
+        "Ap,ProductType" => "iPad14,8"
+        "Ap,SDKPlatform" => "iphoneos"
+        "ApBoardID" => "0x10"
+        "ApChipID" => "0x8112"
+        "Ap,ProductType" => "iPad14,9"
+        "Ap,SDKPlatform" => "iphoneos"
+        "ApBoardID" => "0x12"
+        "ApChipID" => "0x8112"
+        "Ap,ProductType" => "iPad13,4"
+        "Ap,SDKPlatform" => "iphoneos"
+        "ApBoardID" => "0x08"
+        "ApChipID" => "0x8103"
+        "Ap,ProductType" => "iPad13,5"
+        "Ap,SDKPlatform" => "iphoneos"
+        "ApBoardID" => "0x0A"
+        "ApChipID" => "0x8103"
+        "Ap,ProductType" => "iPad13,6"
+        "Ap,SDKPlatform" => "iphoneos"
+        "ApBoardID" => "0x0C"
+        "ApChipID" => "0x8103"
+        "UniqueBuildID" => {length = 20, bytes = 0x22554662e95767a288e8cc2d6e2fc13c57ea8a47}
+        "Ap,ProductType" => "iPad13,7"
+        "Ap,SDKPlatform" => "iphoneos"
+        "ApBoardID" => "0x0E"
+        "ApChipID" => "0x8103"
+        "Ap,ProductType" => "iPad13,8"
+        "Ap,SDKPlatform" => "iphoneos"
+        "ApBoardID" => "0x18"
+        "ApChipID" => "0x8103"
+        "Ap,ProductType" => "iPad13,9"
+        "Ap,SDKPlatform" => "iphoneos"
+        "ApBoardID" => "0x1A"
+        "ApChipID" => "0x8103"
+        "Ap,ProductType" => "iPad13,10"
+        "Ap,SDKPlatform" => "iphoneos"
+        "ApBoardID" => "0x1C"
+        "ApChipID" => "0x8103"
+        "Ap,ProductType" => "iPad13,11"
+        "Ap,SDKPlatform" => "iphoneos"
+        "ApBoardID" => "0x1E"
+        "ApChipID" => "0x8103"
+        "Ap,ProductType" => "iPad14,10"
+        "Ap,SDKPlatform" => "iphoneos"
+        "ApBoardID" => "0x14"
+        "ApChipID" => "0x8112"
+        "Ap,ProductType" => "iPad14,11"
+        "Ap,SDKPlatform" => "iphoneos"
+        "ApBoardID" => "0x16"
+        "ApChipID" => "0x8112"
+        "Ap,ProductType" => "iPad15,3"
+        "Ap,SDKPlatform" => "iphoneos"
+        "ApBoardID" => "0x08"
+        "ApChipID" => "0x8122"
+        "Ap,ProductType" => "iPad15,4"
+        "Ap,SDKPlatform" => "iphoneos"
+        "ApBoardID" => "0x0A"
+        "ApChipID" => "0x8122"
+        "Ap,ProductType" => "iPad14,3"
+        "Ap,SDKPlatform" => "iphoneos"
+        "ApBoardID" => "0x08"
+        "ApChipID" => "0x8112"
+        "Ap,ProductType" => "iPad14,4"
+        "Ap,SDKPlatform" => "iphoneos"
+        "ApBoardID" => "0x0A"
+        "ApChipID" => "0x8112"
+        "Ap,ProductType" => "iPad14,5"
+        "Ap,SDKPlatform" => "iphoneos"
+        "ApBoardID" => "0x0C"
+        "ApChipID" => "0x8112"
+        "Ap,ProductType" => "iPad14,6"
+        "Ap,SDKPlatform" => "iphoneos"
+        "ApBoardID" => "0x0E"
+        "ApChipID" => "0x8112"
+        "Ap,ProductType" => "iPad15,5"
+        "Ap,SDKPlatform" => "iphoneos"
+        "ApBoardID" => "0x0C"
+        "ApChipID" => "0x8122"
+        "Ap,ProductType" => "iPad15,6"
+        "Ap,SDKPlatform" => "iphoneos"
+        "ApBoardID" => "0x0E"
+        "ApChipID" => "0x8122"
+        "Ap,ProductType" => "iPad16,3"
+        "Ap,SDKPlatform" => "iphoneos"
+        "ApBoardID" => "0x08"
+        "ApChipID" => "0x8132"
+        "Ap,ProductType" => "iPad16,4"
+        "Ap,SDKPlatform" => "iphoneos"
+        "ApBoardID" => "0x0A"
+        "ApChipID" => "0x8132"
+        "Ap,ProductType" => "iPad7,5"
+        "Ap,SDKPlatform" => "deprecated"
+        "ApBoardID" => "0x18"
+        "ApChipID" => "0x8010"
+        "Ap,ProductType" => "iPad6,11"
+        "Ap,SDKPlatform" => "deprecated"
+        "ApBoardID" => "0x10"
+        "ApChipID" => "0x8000"
+        "Ap,ProductType" => "iPad6,11"
+        "Ap,SDKPlatform" => "deprecated"
+        "ApBoardID" => "0x10"
+        "ApChipID" => "0x8003"
+        "Ap,ProductType" => "iPad16,5"
+        "Ap,SDKPlatform" => "iphoneos"
+        "ApBoardID" => "0x0C"
+        "ApChipID" => "0x8132"
+        "Ap,ProductType" => "iPad16,6"
+        "Ap,SDKPlatform" => "iphoneos"
+        "ApBoardID" => "0x0E"
+        "ApChipID" => "0x8132"
+        "Ap,ProductType" => "iPad7,6"
+        "Ap,SDKPlatform" => "deprecated"
+        "ApBoardID" => "0x1A"
+        "ApChipID" => "0x8010"
+        "Ap,ProductType" => "iPad6,12"
+        "Ap,SDKPlatform" => "deprecated"
+        "ApBoardID" => "0x12"
+        "ApChipID" => "0x8000"
+        "Ap,ProductType" => "iPad6,12"
+        "Ap,SDKPlatform" => "deprecated"
+        "ApBoardID" => "0x12"
+        "ApChipID" => "0x8003"
+        "Ap,ProductType" => "iPad17,1"
+        "Ap,SDKPlatform" => "iphoneos"
+        "ApBoardID" => "0x08"
+        "ApChipID" => "0x8142"
+        "Ap,ProductType" => "iPad17,2"
+        "Ap,SDKPlatform" => "iphoneos"
+        "ApBoardID" => "0x0A"
+        "ApChipID" => "0x8142"
+        "Ap,ProductType" => "iPad5,3"
+        "Ap,SDKPlatform" => "deprecated"
+        "ApBoardID" => "0x06"
+        "ApChipID" => "0x7001"
+        "Ap,ProductType" => "iPad17,3"
+        "Ap,SDKPlatform" => "iphoneos"
+        "ApBoardID" => "0x0C"
+        "ApChipID" => "0x8142"
+        "Ap,ProductType" => "iPad17,4"
+        "Ap,SDKPlatform" => "iphoneos"
+        "ApBoardID" => "0x0E"
+        "ApChipID" => "0x8142"
+        "Ap,ProductType" => "iPad5,4"
+        "Ap,SDKPlatform" => "deprecated"
+        "ApBoardID" => "0x02"
+        "ApChipID" => "0x7001"
+        "Ap,ProductType" => "iPad5,1"
+        "Ap,SDKPlatform" => "deprecated"
+        "ApBoardID" => "0x08"
+        "ApChipID" => "0x7000"
+        "Ap,ProductType" => "iPad5,2"
+        "Ap,SDKPlatform" => "deprecated"
+        "ApBoardID" => "0x0A"
+        "ApChipID" => "0x7000"
+        "Ap,ProductType" => "iPad6,7"
+        "Ap,SDKPlatform" => "deprecated"
+        "ApBoardID" => "0x10"
+        "ApChipID" => "0x8001"
+        "Ap,ProductType" => "iPad6,8"
+        "Ap,SDKPlatform" => "deprecated"
+        "ApBoardID" => "0x12"
+        "ApChipID" => "0x8001"
+        "Ap,ProductType" => "iPhone12,1"
+        "Ap,SDKPlatform" => "iphoneos"
+        "ApBoardID" => "0x04"
+        "ApChipID" => "0x8030"
+        "Ap,ProductType" => "iPod9,1"
+        "Ap,SDKPlatform" => "deprecated"
+        "ApBoardID" => "0x16"
+        "ApChipID" => "0x8010"
+        "Ap,ProductType" => "iPhone8,2"
+        "Ap,SDKPlatform" => "deprecated"
+        "ApBoardID" => "0x06"
+        "ApChipID" => "0x8000"
+        "Ap,ProductType" => "iPhone8,2"
+        "Ap,SDKPlatform" => "deprecated"
+        "ApBoardID" => "0x06"
+        "ApChipID" => "0x8003"
+        "Ap,ProductType" => "iPhone8,4"
+        "Ap,SDKPlatform" => "deprecated"
+        "ApBoardID" => "0x02"
+        "ApChipID" => "0x8003"
+        "Ap,ProductType" => "iPhone8,4"
+        "Ap,SDKPlatform" => "deprecated"
+        "ApBoardID" => "0x02"
+        "ApChipID" => "0x8000"
+        "Ap,ProductType" => "iPhone8,1"
+        "Ap,SDKPlatform" => "deprecated"
+        "ApBoardID" => "0x04"
+        "ApChipID" => "0x8000"
+        "Ap,ProductType" => "iPhone8,1"
+        "Ap,SDKPlatform" => "deprecated"
+        "ApBoardID" => "0x04"
+        "ApChipID" => "0x8003"
+        "Ap,ProductType" => "iPhone11,8"
+        "Ap,SDKPlatform" => "deprecated"
+        "ApBoardID" => "0x0C"
+        "ApChipID" => "0x8020"
+        "Ap,ProductType" => "iPhone18,1"
+        "Ap,SDKPlatform" => "iphoneos"
+        "ApBoardID" => "0x0C"
+        "ApChipID" => "0x8150"
+        "Ap,ProductType" => "iPhone18,2"
+        "Ap,SDKPlatform" => "iphoneos"
+        "ApBoardID" => "0x0E"
+        "ApChipID" => "0x8150"
+        "Ap,ProductType" => "iPhone18,3"
+        "Ap,SDKPlatform" => "iphoneos"
+        "ApBoardID" => "0x08"
+        "ApChipID" => "0x8150"
+        "Ap,ProductType" => "iPhone17,5"
+        "Ap,SDKPlatform" => "iphoneos"
+        "ApBoardID" => "0x04"
+        "ApChipID" => "0x8140"
+        "Ap,ProductType" => "ComputeModule14,2"
+        "Ap,SDKPlatform" => "iphoneos"
+        "ApBoardID" => "0x90"
+        "ApChipID" => "0xFE01"
+        "Ap,SDKPlatform" => "none"
+MANIFEST_END	iOS_DDI
+MANIFEST_BEGIN	tvOS_DDI
+        "Ap,ProductType" => "AppleTV6,2"
+        "Ap,SDKPlatform" => "appletvos"
+        "ApBoardID" => "0x02"
+        "ApChipID" => "0x8011"
+        "Ap,ProductType" => "AppleTV14,1"
+        "Ap,SDKPlatform" => "appletvos"
+        "ApBoardID" => "0x02"
+        "ApChipID" => "0x8110"
+        "Ap,ProductType" => "AppleTV11,1"
+        "Ap,SDKPlatform" => "appletvos"
+        "ApBoardID" => "0x08"
+        "ApChipID" => "0x8020"
+        "Ap,ProductType" => "AppleTV5,3"
+        "Ap,SDKPlatform" => "appletvos"
+        "ApBoardID" => "0x34"
+        "ApChipID" => "0x7000"
+        "UniqueBuildID" => {length = 20, bytes = 0x3474faeaa2d248ffadae44edfe5a7394fc163b7}
+        "Ap,SDKPlatform" => "none"
+MANIFEST_END	tvOS_DDI
+MANIFEST_BEGIN	watchOS_DDI
+        "Ap,ProductType" => "Watch3,2"
+        "Ap,SDKPlatform" => "deprecated"
+        "ApBoardID" => "0x1E"
+        "ApChipID" => "0x8004"
+        "Ap,ProductType" => "Watch3,1"
+        "Ap,SDKPlatform" => "deprecated"
+        "ApBoardID" => "0x1C"
+        "ApChipID" => "0x8004"
+        "Ap,ProductType" => "Watch3,4"
+        "Ap,SDKPlatform" => "deprecated"
+        "ApBoardID" => "0x1A"
+        "ApChipID" => "0x8004"
+        "Ap,ProductType" => "Watch3,3"
+        "Ap,SDKPlatform" => "deprecated"
+        "ApBoardID" => "0x18"
+        "ApChipID" => "0x8004"
+        "Ap,ProductType" => "Watch4,2"
+        "Ap,SDKPlatform" => "deprecated"
+        "ApBoardID" => "0x0A"
+        "ApChipID" => "0x8006"
+        "Ap,ProductType" => "Watch4,1"
+        "Ap,SDKPlatform" => "deprecated"
+        "ApBoardID" => "0x08"
+        "ApChipID" => "0x8006"
+        "Ap,ProductType" => "Watch5,10"
+        "Ap,SDKPlatform" => "deprecated"
+        "ApBoardID" => "0x2A"
+        "ApChipID" => "0x8006"
+        "Ap,ProductType" => "Watch5,9"
+        "Ap,SDKPlatform" => "deprecated"
+        "ApBoardID" => "0x28"
+        "ApChipID" => "0x8006"
+        "Ap,ProductType" => "Watch4,4"
+        "Ap,SDKPlatform" => "deprecated"
+        "ApBoardID" => "0x0E"
+        "ApChipID" => "0x8006"
+        "Ap,ProductType" => "Watch4,3"
+        "Ap,SDKPlatform" => "deprecated"
+        "ApBoardID" => "0x0C"
+        "ApChipID" => "0x8006"
+        "UniqueBuildID" => {length = 20, bytes = 0x22ef5578df9a3435e4a173e1dbffe67fbe7672f7}
+        "Ap,ProductType" => "Watch5,12"
+        "Ap,SDKPlatform" => "deprecated"
+        "ApBoardID" => "0x2E"
+        "ApChipID" => "0x8006"
+        "Ap,ProductType" => "Watch5,11"
+        "Ap,SDKPlatform" => "deprecated"
+        "ApBoardID" => "0x2C"
+        "ApChipID" => "0x8006"
+        "Ap,ProductType" => "Watch6,11"
+        "Ap,SDKPlatform" => "watchos"
+        "ApBoardID" => "0x2A"
+        "ApChipID" => "0x8301"
+        "Ap,ProductType" => "Watch6,10"
+        "Ap,SDKPlatform" => "watchos"
+        "ApBoardID" => "0x28"
+        "ApChipID" => "0x8301"
+        "Ap,ProductType" => "Watch5,2"
+        "Ap,SDKPlatform" => "deprecated"
+        "ApBoardID" => "0x12"
+        "ApChipID" => "0x8006"
+        "Ap,ProductType" => "Watch5,1"
+        "Ap,SDKPlatform" => "deprecated"
+        "ApBoardID" => "0x10"
+        "ApChipID" => "0x8006"
+        "Ap,ProductType" => "Watch5,4"
+        "Ap,SDKPlatform" => "deprecated"
+        "ApBoardID" => "0x16"
+        "ApChipID" => "0x8006"
+        "Ap,ProductType" => "Watch5,3"
+        "Ap,SDKPlatform" => "deprecated"
+        "ApBoardID" => "0x14"
+        "ApChipID" => "0x8006"
+        "Ap,ProductType" => "Watch6,13"
+        "Ap,SDKPlatform" => "watchos"
+        "ApBoardID" => "0x2E"
+        "ApChipID" => "0x8301"
+        "Ap,ProductType" => "Watch6,12"
+        "Ap,SDKPlatform" => "watchos"
+        "ApBoardID" => "0x2C"
+        "ApChipID" => "0x8301"
+        "Ap,ProductType" => "Watch6,2"
+        "Ap,SDKPlatform" => "watchos"
+        "ApBoardID" => "0x0A"
+        "ApChipID" => "0x8301"
+        "Ap,ProductType" => "Watch6,1"
+        "Ap,SDKPlatform" => "watchos"
+        "ApBoardID" => "0x08"
+        "ApChipID" => "0x8301"
+        "Ap,ProductType" => "Watch6,4"
+        "Ap,SDKPlatform" => "watchos"
+        "ApBoardID" => "0x0E"
+        "ApChipID" => "0x8301"
+        "Ap,ProductType" => "Watch6,3"
+        "Ap,SDKPlatform" => "watchos"
+        "ApBoardID" => "0x0C"
+        "ApChipID" => "0x8301"
+        "Ap,ProductType" => "Watch6,7"
+        "Ap,SDKPlatform" => "watchos"
+        "ApBoardID" => "0x12"
+        "ApChipID" => "0x8301"
+        "Ap,ProductType" => "Watch6,6"
+        "Ap,SDKPlatform" => "watchos"
+        "ApBoardID" => "0x10"
+        "ApChipID" => "0x8301"
+        "Ap,ProductType" => "Watch6,9"
+        "Ap,SDKPlatform" => "watchos"
+        "ApBoardID" => "0x16"
+        "ApChipID" => "0x8301"
+        "Ap,ProductType" => "Watch6,8"
+        "Ap,SDKPlatform" => "watchos"
+        "ApBoardID" => "0x14"
+        "ApChipID" => "0x8301"
+        "Ap,ProductType" => "Watch6,15"
+        "Ap,SDKPlatform" => "watchos"
+        "ApBoardID" => "0x32"
+        "ApChipID" => "0x8301"
+        "Ap,ProductType" => "Watch6,14"
+        "Ap,SDKPlatform" => "watchos"
+        "ApBoardID" => "0x30"
+        "ApChipID" => "0x8301"
+        "Ap,ProductType" => "Watch6,17"
+        "Ap,SDKPlatform" => "watchos"
+        "ApBoardID" => "0x36"
+        "ApChipID" => "0x8301"
+        "Ap,ProductType" => "Watch6,16"
+        "Ap,SDKPlatform" => "watchos"
+        "ApBoardID" => "0x34"
+        "ApChipID" => "0x8301"
+        "Ap,ProductType" => "Watch6,18"
+        "Ap,SDKPlatform" => "watchos"
+        "ApBoardID" => "0x26"
+        "ApChipID" => "0x8301"
+        "Ap,ProductType" => "Watch7,2"
+        "Ap,SDKPlatform" => "watchos"
+        "ApBoardID" => "0x0A"
+        "ApChipID" => "0x8310"
+        "Ap,ProductType" => "Watch7,1"
+        "Ap,SDKPlatform" => "watchos"
+        "ApBoardID" => "0x08"
+        "ApChipID" => "0x8310"
+        "Ap,ProductType" => "Watch7,4"
+        "Ap,SDKPlatform" => "watchos"
+        "ApBoardID" => "0x0E"
+        "ApChipID" => "0x8310"
+        "Ap,ProductType" => "Watch7,3"
+        "Ap,SDKPlatform" => "watchos"
+        "ApBoardID" => "0x0C"
+        "ApChipID" => "0x8310"
+        "Ap,ProductType" => "Watch7,5"
+        "Ap,SDKPlatform" => "watchos"
+        "ApBoardID" => "0x02"
+        "ApChipID" => "0x8310"
+        "Ap,ProductType" => "Watch7,9"
+        "Ap,SDKPlatform" => "watchos"
+        "ApBoardID" => "0x12"
+        "ApChipID" => "0x8310"
+        "Ap,ProductType" => "Watch7,8"
+        "Ap,SDKPlatform" => "watchos"
+        "ApBoardID" => "0x10"
+        "ApChipID" => "0x8310"
+        "Ap,ProductType" => "Watch7,11"
+        "Ap,SDKPlatform" => "watchos"
+        "ApBoardID" => "0x16"
+        "ApChipID" => "0x8310"
+        "Ap,ProductType" => "Watch7,10"
+        "Ap,SDKPlatform" => "watchos"
+        "ApBoardID" => "0x14"
+        "ApChipID" => "0x8310"
+        "Ap,ProductType" => "Watch7,18"
+        "Ap,SDKPlatform" => "watchos"
+        "ApBoardID" => "0x1A"
+        "ApChipID" => "0x8310"
+        "Ap,ProductType" => "Watch7,17"
+        "Ap,SDKPlatform" => "watchos"
+        "ApBoardID" => "0x18"
+        "ApChipID" => "0x8310"
+        "Ap,ProductType" => "Watch7,20"
+        "Ap,SDKPlatform" => "watchos"
+        "ApBoardID" => "0x1E"
+        "ApChipID" => "0x8310"
+        "Ap,ProductType" => "Watch7,19"
+        "Ap,SDKPlatform" => "watchos"
+        "ApBoardID" => "0x1C"
+        "ApChipID" => "0x8310"
+        "Ap,ProductType" => "Watch7,12"
+        "Ap,SDKPlatform" => "watchos"
+        "ApBoardID" => "0x22"
+        "ApChipID" => "0x8310"
+        "Ap,ProductType" => "Watch7,14"
+        "Ap,SDKPlatform" => "watchos"
+        "ApBoardID" => "0x2A"
+        "ApChipID" => "0x8310"
+        "Ap,ProductType" => "Watch7,13"
+        "Ap,SDKPlatform" => "watchos"
+        "ApBoardID" => "0x28"
+        "ApChipID" => "0x8310"
+        "Ap,ProductType" => "Watch7,16"
+        "Ap,SDKPlatform" => "watchos"
+        "ApBoardID" => "0x2E"
+        "ApChipID" => "0x8310"
+        "Ap,ProductType" => "Watch7,15"
+        "Ap,SDKPlatform" => "watchos"
+        "ApBoardID" => "0x2C"
+        "ApChipID" => "0x8310"
+MANIFEST_END	watchOS_DDI
+MANIFEST_BEGIN	xrOS_DDI
+        "Ap,ProductType" => "RealityDevice17,1"
+        "Ap,SDKPlatform" => "xros"
+        "ApBoardID" => "0x42"
+        "ApChipID" => "0x8142"
+        "Ap,ProductType" => "RealityDevice14,1"
+        "Ap,SDKPlatform" => "xros"
+        "ApBoardID" => "0x42"
+        "ApChipID" => "0x8112"
+        "Ap,SDKPlatform" => "xros"
+MANIFEST_END	xrOS_DDI
+
+SECTION	string_hits
+pattern	AudioAccessory5	hits_in_ddi_trees=0
+pattern	AudioAccessory5,1	hits_in_ddi_trees=0
+pattern	audioOS_DDI	hits_in_ddi_trees=0
+pattern	audioOS	hits_in_ddi_trees=0
+pattern	B520AP	hits_in_ddi_trees=0
+pattern	b520ap	hits_in_ddi_trees=0
+pattern	t8006	hits_in_ddi_trees=1
+
+SECTION	chip_0x8006_in_ddi
+chip_hit	/Library/Developer/DeveloperDiskImages/watchOS_DDI/Restore/BuildManifest.plist:863:			<string>0x8006</string>
+chip_hit	/Library/Developer/DeveloperDiskImages/watchOS_DDI/Restore/BuildManifest.plist:1068:			<string>0x8006</string>
+chip_hit	/Library/Developer/DeveloperDiskImages/watchOS_DDI/Restore/BuildManifest.plist:1273:			<string>0x8006</string>
+chip_hit	/Library/Developer/DeveloperDiskImages/watchOS_DDI/Restore/BuildManifest.plist:1478:			<string>0x8006</string>
+chip_hit	/Library/Developer/DeveloperDiskImages/watchOS_DDI/Restore/BuildManifest.plist:1683:			<string>0x8006</string>
+chip_hit	/Library/Developer/DeveloperDiskImages/watchOS_DDI/Restore/BuildManifest.plist:1903:			<string>0x8006</string>
+chip_hit	/Library/Developer/DeveloperDiskImages/watchOS_DDI/Restore/BuildManifest.plist:2123:			<string>0x8006</string>
+chip_hit	/Library/Developer/DeveloperDiskImages/watchOS_DDI/Restore/BuildManifest.plist:2343:			<string>0x8006</string>
+chip_hit	/Library/Developer/DeveloperDiskImages/watchOS_DDI/Restore/BuildManifest.plist:2977:			<string>0x8006</string>
+chip_hit	/Library/Developer/DeveloperDiskImages/watchOS_DDI/Restore/BuildManifest.plist:3182:			<string>0x8006</string>
+chip_hit	/Library/Developer/DeveloperDiskImages/watchOS_DDI/Restore/BuildManifest.plist:3387:			<string>0x8006</string>
+chip_hit	/Library/Developer/DeveloperDiskImages/watchOS_DDI/Restore/BuildManifest.plist:3607:			<string>0x8006</string>
+chip_hit	/Library/Developer/DeveloperDiskImages/watchOS_DDI/Restore/Restore.plist:69:			<integer>32774</integer>
+chip_hit	/Library/Developer/DeveloperDiskImages/watchOS_DDI/Restore/Restore.plist:71:			<string>t8006</string>
+chip_hit	/Library/Developer/DeveloperDiskImages/watchOS_DDI/Restore/Restore.plist:83:			<integer>32774</integer>
+chip_hit	/Library/Developer/DeveloperDiskImages/watchOS_DDI/Restore/Restore.plist:85:			<string>t8006</string>
+chip_hit	/Library/Developer/DeveloperDiskImages/watchOS_DDI/Restore/Restore.plist:97:			<integer>32774</integer>
+chip_hit	/Library/Developer/DeveloperDiskImages/watchOS_DDI/Restore/Restore.plist:99:			<string>t8006</string>
+chip_hit	/Library/Developer/DeveloperDiskImages/watchOS_DDI/Restore/Restore.plist:111:			<integer>32774</integer>
+chip_hit	/Library/Developer/DeveloperDiskImages/watchOS_DDI/Restore/Restore.plist:113:			<string>t8006</string>
+chip_hit	/Library/Developer/DeveloperDiskImages/watchOS_DDI/Restore/Restore.plist:125:			<integer>32774</integer>
+chip_hit	/Library/Developer/DeveloperDiskImages/watchOS_DDI/Restore/Restore.plist:127:			<string>t8006</string>
+chip_hit	/Library/Developer/DeveloperDiskImages/watchOS_DDI/Restore/Restore.plist:139:			<integer>32774</integer>
+chip_hit	/Library/Developer/DeveloperDiskImages/watchOS_DDI/Restore/Restore.plist:141:			<string>t8006</string>
+chip_hit	/Library/Developer/DeveloperDiskImages/watchOS_DDI/Restore/Restore.plist:153:			<integer>32774</integer>
+chip_hit	/Library/Developer/DeveloperDiskImages/watchOS_DDI/Restore/Restore.plist:155:			<string>t8006</string>
+chip_hit	/Library/Developer/DeveloperDiskImages/watchOS_DDI/Restore/Restore.plist:167:			<integer>32774</integer>
+chip_hit	/Library/Developer/DeveloperDiskImages/watchOS_DDI/Restore/Restore.plist:169:			<string>t8006</string>
+chip_hit	/Library/Developer/DeveloperDiskImages/watchOS_DDI/Restore/Restore.plist:209:			<integer>32774</integer>
+chip_hit	/Library/Developer/DeveloperDiskImages/watchOS_DDI/Restore/Restore.plist:211:			<string>t8006</string>
+chip_hit	/Library/Developer/DeveloperDiskImages/watchOS_DDI/Restore/Restore.plist:223:			<integer>32774</integer>
+chip_hit	/Library/Developer/DeveloperDiskImages/watchOS_DDI/Restore/Restore.plist:225:			<string>t8006</string>
+chip_hit	/Library/Developer/DeveloperDiskImages/watchOS_DDI/Restore/Restore.plist:237:			<integer>32774</integer>
+chip_hit	/Library/Developer/DeveloperDiskImages/watchOS_DDI/Restore/Restore.plist:239:			<string>t8006</string>
+chip_hit	/Library/Developer/DeveloperDiskImages/watchOS_DDI/Restore/Restore.plist:251:			<integer>32774</integer>
+chip_hit	/Library/Developer/DeveloperDiskImages/watchOS_DDI/Restore/Restore.plist:253:			<string>t8006</string>
+
+SECTION	board_identity_trap
+note	HomePod BoardId=34 decimal = 0x22 hex (irecovery: b520ap 0x22 0x8006)
+note	tvOS_DDI AppleTV5,3 has ApBoardID=0x34 HEX (=52 dec) + ApChipID=0x7000 — NOT HomePod
+note	watchOS_DDI has ApChipID=0x8006 for Watch4+ but Watch board IDs (8,10,...) not 34
+
+SECTION	mobiledevice_product_types
+md_product	AudioAccessory
+md_product	AudioAccessory1,1
+md_product	AudioAccessory1,2
+md_product	AudioAccessory5,1
+md_product	AudioAccessory6,1
+md_product	AudioAccessory99,1
+md_product	AudioAccessory99,2
+
+SECTION	coredevice_audio_strings
+coredevice	AudioAccessory1,2
+coredevice	AudioAccessory99,1
+
+HUNT_END	rc=0

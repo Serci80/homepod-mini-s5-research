@@ -1,0 +1,99 @@
++-o AppleUVDM  <class IOPortTransportProtocolAppleUVDM, id 0x100001391, registered, matched, active, busy 0 (3 ms), retain 10>
+  | {
+  |   "IOClass" = "IOPortTransportProtocolAppleUVDM"
+  |   "ParentPortType" = 2
+  |   "ProtocolName" = "AppleUVDM"
+  |   "ParentTransportTypeDescription" = "Port-USB-C@1/CC"
+  |   "ParentBuiltInPortType" = 2
+  |   "IOPersonalityPublisher" = "com.apple.driver.AppleUVDMDriver"
+  |   "IOMatchedAtBoot" = Yes
+  |   "Number of Data EPs" = 1
+  |   "IOPowerManagement" = {"DevicePowerState"=1,"CurrentPowerState"=1,"CapabilityFlags"=32768,"MaxPowerState"=1}
+  |   "IOProviderClass" = "IOPortTransportComponentCC"
+  |   "Manufacturer" = "Apple Inc."
+  |   "Product" = "HomePod"
+  |   "ParentPortTypeDescription" = "USB-C"
+  |   "IOProbeScore" = 0
+  |   "ParentComponentName" = "SOP"
+  |   "ParentPortNumber" = 1
+  |   "Serial Number" = "<YOUR_SERIAL>"
+  |   "ParentBuiltInPortNumber" = 1
+  |   "Metadata" = {}
+  |   "CFBundleIdentifierKernel" = "com.apple.driver.AppleUVDMDriver"
+  |   "IOMatchCategory" = "IODefaultMatchCategory"
+  |   "CFBundleIdentifier" = "com.apple.driver.AppleUVDMDriver"
+  |   "Description" = "Port-USB-C@1/CC/SOP/AppleUVDM"
+  |   "ParentBuiltInPortTypeDescription" = "USB-C"
+  |   "Vendor ID" = 1452
+  |   "Number of VDOs" = 3
+  |   "ParentComponentDescription" = "Port-USB-C@1/CC/SOP"
+  |   "EP Length" = 44
+  |   "Product ID" = 30464
+  |   "ParentTransportType" = 1
+  | }
+  | 
+  +-o DataEP1  <class AppleUVDMEndpoint, id 0x100001393, registered, matched, active, busy 0 (1 ms), retain 5>
+      {
+        "Number of VDOs" = 0
+        "IOCFPlugInTypes" = {"<UUID_REDACTED>"="AppleUVDM.kext/Contents/PlugIns/AppleUVDMLib.plugin"}
+        "SOPType" = "SOP"
+        "EP Length" = 76
+        "IOUserClientClass" = "AppleUVDMUserClient"
+        "Protocol Type" = "IECS Protocol"
+        "Protocol ID" = 4
+      }
+      
+
++-o AppleUVDM  <class IOPortTransportProtocolAppleUVDM, id 0x100001149, registered, matched, active, busy 0 (3 ms), retain 12>
+  | {
+  |   "IOMatchedAtBoot" = Yes
+  |   "Number of Data EPs" = 2
+  |   "ParentBuiltInPortNumber" = 2
+  |   "ParentComponentName" = "SOP"
+  |   "Product" = "0"
+  |   "Serial Number" = "<YOUR_SERIAL>"
+  |   "EP Length" = 512
+  |   "Model" = "0x700F"
+  |   "ProtocolName" = "AppleUVDM"
+  |   "Number of VDOs" = 9
+  |   "User String" = "20W USB-C Power Adapter"
+  |   "ParentPortType" = 2
+  |   "Manufacturer" = "0x05AC"
+  |   "IOPersonalityPublisher" = "com.apple.driver.AppleUVDMDriver"
+  |   "IOPowerManagement" = {"DevicePowerState"=1,"CurrentPowerState"=1,"CapabilityFlags"=32768,"MaxPowerState"=1}
+  |   "ParentPortNumber" = 2
+  |   "ParentBuiltInPortTypeDescription" = "USB-C"
+  |   "Metadata" = {}
+  |   "ParentTransportType" = 1
+  |   "ParentBuiltInPortType" = 2
+  |   "Description" = "Port-USB-C@2/CC/SOP/AppleUVDM"
+  |   "CFBundleIdentifier" = "com.apple.driver.AppleUVDMDriver"
+  |   "ParentComponentDescription" = "Port-USB-C@2/CC/SOP"
+  |   "IOProviderClass" = "IOPortTransportComponentCC"
+  |   "Unknown" = "194cf380000b2b07"
+  |   "IOClass" = "IOPortTransportProtocolAppleUVDM"
+  |   "CFBundleIdentifierKernel" = "com.apple.driver.AppleUVDMDriver"
+  |   "Vendor" = "Apple Inc."
+  |   "Hardware Version" = "1.0"
+  |   "ParentTransportTypeDescription" = "Port-USB-C@2/CC"
+  |   "Firmware Version" = "01050068"
+  |   "IOMatchCategory" = "IODefaultMatchCategory"
+  |   "IOProbeScore" = 0
+  |   "ParentPortTypeDescription" = "USB-C"
+  | }
+  | 
+  +-o DataEP1  <class AppleUVDMEndpoint, id 0x10000114b, registered, matched, active, busy 0 (1 ms), retain 5>
+  |   {
+  |     "IOCFPlugInTypes" = {"<UUID_REDACTED>"="AppleUVDM.kext/Contents/PlugIns/AppleUVDMLib.plugin"}
+  |     "IOUserClientClass" = "AppleUVDMUserClient"
+  |     "SOPType" = "SOP"
+  |   }
+  |   
+  +-o DataEP2  <class AppleUVDMEndpoint, id 0x10000114c, registered, matched, active, busy 0 (0 ms), retain 5>
+      {
+        "IOCFPlugInTypes" = {"<UUID_REDACTED>"="AppleUVDM.kext/Contents/PlugIns/AppleUVDMLib.plugin"}
+        "IOUserClientClass" = "AppleUVDMUserClient"
+        "SOPType" = "SOP"
+      }
+      
+

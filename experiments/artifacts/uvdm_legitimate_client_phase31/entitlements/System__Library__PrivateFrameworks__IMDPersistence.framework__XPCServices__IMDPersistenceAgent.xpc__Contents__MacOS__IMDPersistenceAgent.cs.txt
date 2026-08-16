@@ -1,0 +1,21 @@
+Executable=/System/Library/PrivateFrameworks/IMDPersistence.framework/XPCServices/IMDPersistenceAgent.xpc/Contents/MacOS/IMDPersistenceAgent
+Identifier=com.apple.imdpersistence.IMDPersistenceAgent
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=773 flags=0x0(none) hashes=13+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=2c491cd909453fbb1d05bcdfbf99461d1ae247fd
+CandidateCDHashFull sha256=2c491cd909453fbb1d05bcdfbf99461d1ae247fd8b6bd7b171c68ef89c840eea
+Hash choices=sha256
+CMSDigest=2c491cd909453fbb1d05bcdfbf99461d1ae247fd8b6bd7b171c68ef89c840eea
+CMSDigestType=2
+CDHash=2c491cd909453fbb1d05bcdfbf99461d1ae247fd
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=11 Nov 2025 at 9:35:15 AM
+Info.plist entries=29
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=92

@@ -1,0 +1,23 @@
+(lldb) target create "/System/Library/PrivateFrameworks/MobileDevice.framework/Versions/A/MobileDevice"
+Current executable set to '/System/Library/PrivateFrameworks/MobileDevice.framework/Versions/A/MobileDevice' (arm64e).
+(lldb) image lookup -r -n StartService
+5 matches found in /System/Library/PrivateFrameworks/MobileDevice.framework/Versions/A/MobileDevice:
+        Address: MobileDevice[0x00000000001253ec] (MobileDevice.__TEXT.__text + 1194732)
+        Summary: MobileDevice`__MDRemoteServiceStartService_block_invoke_2
+        Address: MobileDevice[0x0000000000125430] (MobileDevice.__TEXT.__text + 1194800)
+        Summary: MobileDevice`__MDRemoteServiceStartService_block_invoke
+        Address: MobileDevice[0x00000000001190f4] (MobileDevice.__TEXT.__text + 1144820)
+        Summary: MobileDevice`AMDeviceSecureStartService
+        Address: MobileDevice[0x0000000000121c08] (MobileDevice.__TEXT.__text + 1180424)
+        Summary: MobileDevice`AMDeviceStartService
+        Address: MobileDevice[0x0000000000121c14] (MobileDevice.__TEXT.__text + 1180436)
+        Summary: MobileDevice`AMDeviceStartServiceWithOptions
+(lldb) image lookup -r -n ObserveNotification
+3 matches found in /System/Library/PrivateFrameworks/MobileDevice.framework/Versions/A/MobileDevice:
+        Address: MobileDevice[0x000000000013d42c] (MobileDevice.__TEXT.__text + 1293100)
+        Summary: MobileDevice`AMDObserveNotification
+        Address: MobileDevice[0x000000000015bbc8] (MobileDevice.__TEXT.__text + 1417928)
+        Summary: MobileDevice`AMDRemoteObserveNotification
+        Address: MobileDevice[0x000000000013d47c] (MobileDevice.__TEXT.__text + 1293180)
+        Summary: MobileDevice`AMDSecureObserveNotification
+(lldb) image lookup -r -n notification_proxy

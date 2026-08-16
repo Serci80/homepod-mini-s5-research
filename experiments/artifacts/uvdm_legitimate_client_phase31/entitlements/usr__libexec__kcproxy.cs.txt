@@ -1,0 +1,21 @@
+Executable=/usr/libexec/kcproxy
+Identifier=com.apple.kcproxy
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=778 flags=0x2000(library-validation) hashes=19+2 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=0c51168ea70a2b3dbcdaa8bf7acdb04b98f60761
+CandidateCDHashFull sha256=0c51168ea70a2b3dbcdaa8bf7acdb04b98f60761830d3d5e342203cc4173a2a7
+Hash choices=sha256
+CMSDigest=0c51168ea70a2b3dbcdaa8bf7acdb04b98f60761830d3d5e342203cc4173a2a7
+CMSDigestType=2
+CDHash=0c51168ea70a2b3dbcdaa8bf7acdb04b98f60761
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:26:46 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=68

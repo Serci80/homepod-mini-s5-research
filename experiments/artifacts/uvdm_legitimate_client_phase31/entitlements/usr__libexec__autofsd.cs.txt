@@ -1,0 +1,21 @@
+Executable=/usr/libexec/autofsd
+Identifier=com.apple.autofsd
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=586 flags=0x0(none) hashes=13+2 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=6dea960e14e4816f72c30aec0dfa787fdc01b393
+CandidateCDHashFull sha256=6dea960e14e4816f72c30aec0dfa787fdc01b393705b1b810d7478b6f10320b6
+Hash choices=sha256
+CMSDigest=6dea960e14e4816f72c30aec0dfa787fdc01b393705b1b810d7478b6f10320b6
+CMSDigestType=2
+CDHash=6dea960e14e4816f72c30aec0dfa787fdc01b393
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=19 Nov 2025 at 6:03:32 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=68

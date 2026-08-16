@@ -1,0 +1,42 @@
+GetValue
+GetValueCU
+GetValueFromRegistry
+GetValueGizmoUDIDKey
+GetValueKeyKey
+Pair
+PairCU
+PairRecord
+PairRecordData
+PairRecordID
+Paired
+Paired Device '%@' attached.
+Paired Device '%@' detached.
+Paired Device (unselected) '%@' attached.
+Paired Device (unselected) '%@' detached.
+Pairing Stockholm
+Pairing cancelled.
+Pairing completed.
+Pairing failed: %d (%@)
+Pairing over RemoteXPC is only supported for devices discovered via MobileDevice.
+Pairing record for %@ is not a dictionary.
+Pairing record has invalid root certificate data.
+Pairing record has invalid root certificate.
+Pairing record is not automation record.
+Pairing status is missing expected key '%@'.
+PairingDialogResponsePending
+PairingOptions
+PairingProhibitedOverThisConnection
+QueryType
+StartService
+com.apple.mobile.lockdown
+com.apple.mobile.lockdown.remote.trusted
+com.apple.mobile.lockdown.remote.untrusted
+com.apple.mobile.lockdown.request_host_buid
+com.apple.mobile.lockdown.request_pair
+getValueWithDomain:key:
+pairAllowingHostSideInteraction:withOptions:targetQueue:outcomeHandler:
+paired
+pairedAutoInstallOverride
+pairedAutoInstallOverride is not supported when targeting a device running macOS
+startService:forUUID:type:withReply:
+startService:forUUID:withReply:

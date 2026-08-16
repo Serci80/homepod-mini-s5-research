@@ -1,0 +1,81 @@
+# T-A1_replugged.watch.txt
+WATCH_START label=T-A1_replugged duration_s=30 interval_s=0.2
+STATE ts=2026-07-10T15:30:23Z hp=absent absent prod=na speed=na ncm=no ifc=na apple_all=none remotectl_ncm=0
+0 irecovery_ok=no irecovery_m=ERROR: Unable to connect to device  irecovery_q=ERROR: Unable to connect to device 
+CHANGE ts=2026-07-10T15:30:47Z hp=absent absent prod=na speed=na ncm=no ifc=na apple_all=apple_dev vid=0x05ac pid=0x12b0 name=HomePod; remotectl_ncm=0
+0 irecovery_ok=no irecovery_m=ERROR: Unable to connect to device  irecovery_q=ERROR: Unable to connect to device 
+ALERT APPLE_USB_CHANGE ts=2026-07-10T15:30:47Z hp=absent absent prod=na speed=na ncm=no ifc=na apple_all=apple_dev vid=0x05ac pid=0x12b0 name=HomePod; remotectl_ncm=0
+0 irecovery_ok=no irecovery_m=ERROR: Unable to connect to device  irecovery_q=ERROR: Unable to connect to device 
+SNAPSHOT_SAVED /Users/<USER>/Desktop/LunaPod_Export/logs/dfu_hulk_sweep/20260710_152824/snapshots/T-A1_replugged_apple_usb_change_20260710T153047Z.txt
+WATCH_END
+
+# T-A1_unplugged.watch.txt
+WATCH_START label=T-A1_unplugged duration_s=15 interval_s=0.2
+STATE ts=2026-07-10T15:29:49Z hp=absent absent prod=na speed=na ncm=no ifc=na apple_all=none remotectl_ncm=0
+0 irecovery_ok=no irecovery_m=ERROR: Unable to connect to device  irecovery_q=ERROR: Unable to connect to device 
+WATCH_END
+
+# T-A2_replugged.watch.txt
+WATCH_START label=T-A2_replugged duration_s=30 interval_s=0.2
+STATE ts=2026-07-10T15:33:09Z hp=absent absent prod=na speed=na ncm=no ifc=na apple_all=none remotectl_ncm=0
+0 irecovery_ok=no irecovery_m=ERROR: Unable to connect to device  irecovery_q=ERROR: Unable to connect to device 
+CHANGE ts=2026-07-10T15:33:33Z hp=absent absent prod=na speed=na ncm=no ifc=na apple_all=apple_dev vid=0x05ac pid=0x12b0 name=HomePod; remotectl_ncm=0
+0 irecovery_ok=no irecovery_m=ERROR: Unable to connect to device  irecovery_q=ERROR: Unable to connect to device 
+ALERT APPLE_USB_CHANGE ts=2026-07-10T15:33:33Z hp=absent absent prod=na speed=na ncm=no ifc=na apple_all=apple_dev vid=0x05ac pid=0x12b0 name=HomePod; remotectl_ncm=0
+0 irecovery_ok=no irecovery_m=ERROR: Unable to connect to device  irecovery_q=ERROR: Unable to connect to device 
+SNAPSHOT_SAVED /Users/<USER>/Desktop/LunaPod_Export/logs/dfu_hulk_sweep/20260710_152824/snapshots/T-A2_replugged_apple_usb_change_20260710T153333Z.txt
+WATCH_END
+
+# T-A2_unplugged.watch.txt
+WATCH_START label=T-A2_unplugged duration_s=20 interval_s=0.2
+STATE ts=2026-07-10T15:31:27Z hp=absent absent prod=na speed=na ncm=no ifc=na apple_all=none remotectl_ncm=0
+0 irecovery_ok=no irecovery_m=ERROR: Unable to connect to device  irecovery_q=ERROR: Unable to connect to device 
+WATCH_END
+
+# T-B1_restore_observe.watch.txt
+WATCH_START label=T-B1_restore_observe duration_s=45 interval_s=0.2
+STATE ts=2026-07-10T15:34:28Z hp=present vid=0x05ac pid=0x12b0 prod=HomePod speed=na ncm=yes ifc=na apple_all=apple_dev vid=0x05ac pid=0x12b0 name=HomePod; remotectl_ncm=1 irecovery_ok=no irecovery_m=ERROR: Unable to connect to device  irecovery_q=ERROR: Unable to connect to device 
+WATCH_END
+
+# T-C1_replug_wait.watch.txt
+WATCH_START label=T-C1_replug_wait duration_s=15 interval_s=0.2
+STATE ts=2026-07-10T15:36:34Z hp=present vid=0x05ac pid=0x12b0 prod=HomePod speed=na ncm=yes ifc=na apple_all=apple_dev vid=0x05ac pid=0x12b0 name=HomePod; remotectl_ncm=1 irecovery_ok=no irecovery_m=ERROR: Unable to connect to device  irecovery_q=ERROR: Unable to connect to device 
+WATCH_END
+
+# T-C1_touch_reset.watch.txt
+WATCH_START label=T-C1_touch_reset duration_s=60 interval_s=0.2
+STATE ts=2026-07-10T15:37:41Z hp=present vid=0x05ac pid=0x12b0 prod=HomePod speed=na ncm=yes ifc=na apple_all=apple_dev vid=0x05ac pid=0x12b0 name=HomePod; remotectl_ncm=1 irecovery_ok=no irecovery_m=ERROR: Unable to connect to device  irecovery_q=ERROR: Unable to connect to device 
+WATCH_END
+
+# T-C1_unplug.watch.txt
+WATCH_START label=T-C1_unplug duration_s=12 interval_s=0.2
+STATE ts=2026-07-10T15:35:25Z hp=absent absent prod=na speed=na ncm=no ifc=na apple_all=none remotectl_ncm=0
+0 irecovery_ok=no irecovery_m=ERROR: Unable to connect to device  irecovery_q=ERROR: Unable to connect to device 
+WATCH_END
+
+# T-C2_touch_hold.watch.txt
+WATCH_START label=T-C2_touch_hold duration_s=60 interval_s=0.2
+STATE ts=2026-07-10T15:38:53Z hp=present vid=0x05ac pid=0x12b0 prod=HomePod speed=na ncm=yes ifc=na apple_all=apple_dev vid=0x05ac pid=0x12b0 name=HomePod; remotectl_ncm=1 irecovery_ok=no irecovery_m=ERROR: Unable to connect to device  irecovery_q=ERROR: Unable to connect to device 
+WATCH_END
+
+# T-E1_post.watch.txt
+WATCH_START label=T-E1_post duration_s=30 interval_s=0.2
+STATE ts=2026-07-10T15:42:08Z hp=present vid=0x05ac pid=0x12b0 prod=HomePod speed=na ncm=yes ifc=na apple_all=apple_dev vid=0x05ac pid=0x12b0 name=HomePod; remotectl_ncm=1 irecovery_ok=no irecovery_m=ERROR: Unable to connect to device  irecovery_q=ERROR: Unable to connect to device 
+WATCH_END
+
+# T-S1_cold_boot.watch.txt
+WATCH_START label=T-S1_cold_boot duration_s=45 interval_s=0.2
+STATE ts=2026-07-10T15:41:11Z hp=present vid=0x05ac pid=0x12b0 prod=HomePod speed=na ncm=yes ifc=na apple_all=apple_dev vid=0x05ac pid=0x12b0 name=HomePod; remotectl_ncm=1 irecovery_ok=no irecovery_m=ERROR: Unable to connect to device  irecovery_q=ERROR: Unable to connect to device 
+WATCH_END
+
+# T-S1_off.watch.txt
+WATCH_START label=T-S1_off duration_s=8 interval_s=0.2
+STATE ts=2026-07-10T15:40:17Z hp=absent absent prod=na speed=na ncm=no ifc=na apple_all=none remotectl_ncm=0
+0 irecovery_ok=no irecovery_m=ERROR: Unable to connect to device  irecovery_q=ERROR: Unable to connect to device 
+WATCH_END
+
+# T00_baseline.watch.txt
+WATCH_START label=T00_baseline duration_s=30 interval_s=0.2
+STATE ts=2026-07-10T15:28:52Z hp=present vid=0x05ac pid=0x12b0 prod=HomePod speed=na ncm=yes ifc=na apple_all=apple_dev vid=0x05ac pid=0x12b0 name=HomePod; remotectl_ncm=1 irecovery_ok=no irecovery_m=ERROR: Unable to connect to device  irecovery_q=ERROR: Unable to connect to device 
+WATCH_END
+

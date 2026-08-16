@@ -1,0 +1,46 @@
+   • Loaded 3114 symbols from cache file: /Users/<USER>/Desktop/HomePod_Recovery_Research/artifacts/bus_provider_phase/kexts/com.apple.driver.AppleARMPlatform.a2s
+
+AppleARMSPMIController::executeLoggedSPMICommand(AppleARMSPMICommand*):
+0xfffffe0009334e7c:  7f 23 03 d5   pacibsp
+0xfffffe0009334e80:  f6 57 bd a9   stp	x22, x21, [sp, #-0x30]!
+0xfffffe0009334e84:  f4 4f 01 a9   stp	x20, x19, [sp, #0x10]
+0xfffffe0009334e88:  fd 7b 02 a9   stp	fp, lr, [sp, #0x20]
+0xfffffe0009334e8c:  fd 83 00 91   add	fp, sp, #0x20
+0xfffffe0009334e90:  f3 03 01 aa   mov	x19, x1
+0xfffffe0009334e94:  f4 03 00 aa   mov	x20, x0
+0xfffffe0009334e98:  18 00 00 94   bl	AppleARMSPMIController::logNewSPMICommand(AppleARMSPMICommand*)
+0xfffffe0009334e9c:  90 02 40 f9   ldr	x16, [x20]
+0xfffffe0009334ea0:  f1 03 14 aa   mov	x17, x20
+0xfffffe0009334ea4:  31 b4 f9 f2   movk	x17, #0xcda1, lsl #0x30
+0xfffffe0009334ea8:  30 1a c1 da   autda	x16, x17
+0xfffffe0009334eac:  11 2d 81 d2   mov	x17, #0x968
+0xfffffe0009334eb0:  10 02 11 8b   add	x16, x16, x17
+0xfffffe0009334eb4:  08 02 40 f9   ldr	x8, [x16]
+0xfffffe0009334eb8:  e9 03 10 aa   mov	x9, x16
+0xfffffe0009334ebc:  e0 03 14 aa   mov	x0, x20
+0xfffffe0009334ec0:  e1 03 13 aa   mov	x1, x19
+0xfffffe0009334ec4:  f1 03 09 aa   mov	x17, x9
+0xfffffe0009334ec8:  d1 45 f7 f2   movk	x17, #0xba2e, lsl #0x30
+0xfffffe0009334ecc:  11 09 3f d7   blraa	x8, x17
+0xfffffe0009334ed0:  f5 03 00 aa   mov	x21, x0
+0xfffffe0009334ed4:  e0 03 14 aa   mov	x0, x20
+0xfffffe0009334ed8:  e1 03 13 aa   mov	x1, x19
+0xfffffe0009334edc:  e2 03 15 aa   mov	x2, x21
+0xfffffe0009334ee0:  fd 00 00 94   bl	AppleARMSPMIController::logFinishSPMICommand(AppleARMSPMICommand*, int)
+0xfffffe0009334ee4:  e0 03 15 aa   mov	x0, x21
+0xfffffe0009334ee8:  fd 7b 42 a9   ldp	fp, lr, [sp, #0x20]
+0xfffffe0009334eec:  f4 4f 41 a9   ldp	x20, x19, [sp, #0x10]
+0xfffffe0009334ef0:  f6 57 c3 a8   ldp	x22, x21, [sp], #0x30
+0xfffffe0009334ef4:  ff 0f 5f d6   retab
+
+AppleARMSPMIController::logNewSPMICommand(AppleARMSPMICommand*):
+0xfffffe0009334ef8:  7f 23 03 d5   pacibsp
+0xfffffe0009334efc:  ff 03 04 d1   sub	sp, sp, #0x100
+0xfffffe0009334f00:  fc 6f 0a a9   stp	x28, x27, [sp, #0xa0]
+0xfffffe0009334f04:  fa 67 0b a9   stp	x26, x25, [sp, #0xb0]
+0xfffffe0009334f08:  f8 5f 0c a9   stp	x24, x23, [sp, #0xc0]
+0xfffffe0009334f0c:  f6 57 0d a9   stp	x22, x21, [sp, #0xd0]
+0xfffffe0009334f10:  f4 4f 0e a9   stp	x20, x19, [sp, #0xe0]
+0xfffffe0009334f14:  fd 7b 0f a9   stp	fp, lr, [sp, #0xf0]
+0xfffffe0009334f18:  fd c3 03 91   add	fp, sp, #0xf0
+

@@ -8,12 +8,12 @@
 
 | Instance | if | Hostname (SRV) | IP | Port | A-TTL | SRV/TXT-TTL |
 |----------|-----|----------------|----|------|-------|-------------|
-| Wohnzimmer (2) | 11 / en0 | Wohnzimmer-2.local. | <PRIVATE_IP> | 49153 | 4500 | nicht von dns-sd gemeldet |
-| Wohnzimmer | 11 / en0 | Wohnzimmer.local. | <PRIVATE_IP> | 49156 | 4500 | nicht gemeldet |
+| <DEVICE_NAME> | 11 / en0 | <DEVICE_NAME>-2.local. | <PRIVATE_IP> | 49153 | 4500 | nicht von dns-sd gemeldet |
+| <DEVICE_NAME> | 11 / en0 | <DEVICE_NAME>.local. | <PRIVATE_IP> | 49156 | 4500 | nicht gemeldet |
 | Samuel | 11 / en0 | Samuel.local. | <PRIVATE_IP> | 49153 | 4500 | nicht gemeldet |
 | MacBook Air von <USER> | 1, 11 | MacBook-Air-von-<USER>-2.local. | (lokal) | 49585 | — | nicht gemeldet |
 
-## 2. HomePod mini — TXT vollständig (Wohnzimmer (2))
+## 2. HomePod mini — TXT vollständig (<DEVICE_NAME>)
 
 **Reihenfolge (dns-sd -L / -Z identisch):**  
 `rpMac` → `rpHN` → `rpFl` → `rpHA` → `rpMd` → `rpVr` → `rpAD` → `rpHI` → `rpBA`
@@ -37,7 +37,7 @@
 
 ## 3. Andere Companion-TXT (Roh)
 
-**Wohnzimmer (AppleTV14,1):**  
+**<DEVICE_NAME> (AppleTV14,1):**  
 `rpMac=2 rpHN=5455473364e8 rpFl=0x36782 rpHA=589f9b97a416 rpMd=AppleTV14,1 rpVr=715.2 rpAD=f33c6c37bda7 rpHI=9fb3dcdde591 rpBA=<MAC_ADDRESS> rpMRtID=<UUID>`
 
 **Samuel (AppleTV14,1):**  
@@ -53,8 +53,8 @@ Quelle Companion: `_companion-link` · Quelle `gid`/`btaddr`: `_airplay` (nicht 
 
 | KEY | ~14:58 | TEST-001 ~15:58 | TEST-003 pass1 | TEST-003 pass2 |
 |-----|--------|-----------------|----------------|----------------|
-| Name | Wohnzimmer (2) | Wohnzimmer (2) | Wohnzimmer (2) | Wohnzimmer (2) |
-| SRV-Host | Wohnzimmer-F434F0779F9A.local | Wohnzimmer-2.local | Wohnzimmer-2.local | Wohnzimmer-2.local |
+| Name | <DEVICE_NAME> | <DEVICE_NAME> | <DEVICE_NAME> | <DEVICE_NAME> |
+| SRV-Host | <DEVICE_NAME>-F434F0779F9A.local | <DEVICE_NAME>-2.local | <DEVICE_NAME>-2.local | <DEVICE_NAME>-2.local |
 | Port | 49153 | 49153 | 49153 | 49153 |
 | rpBA | <MAC_ADDRESS> | <MAC_ADDRESS> | <MAC_ADDRESS> | <MAC_ADDRESS> |
 | rpHN | 60df2ed8a7b3 | 2afd0511998d | 46fd14d221e1 | 46fd14d221e1 |
@@ -71,7 +71,7 @@ Quelle Companion: `_companion-link` · Quelle `gid`/`btaddr`: `_airplay` (nicht 
 ## 5. Änderungen (Keys)
 
 **vs TEST-001 (Companion):** neue Keys: keine · verschwunden: keine · geändert: `rpHN`, `rpHA`, `rpAD`, `rpHI`, `rpBA`  
-**vs ~14:58:** zusätzlich SRV-Hostname `Wohnzimmer-F434…` → `Wohnzimmer-2` · gleiche Key-Menge · gleiche geänderten Keys  
+**vs ~14:58:** zusätzlich SRV-Hostname `<DEVICE_NAME>-F434…` → `<DEVICE_NAME>-2` · gleiche Key-Menge · gleiche geänderten Keys  
 **Innerhalb TEST-003 (~15 s zwischen Pass1/Pass2):** Companion TXT identisch · AirPlay `gid`/`btaddr` identisch  
 **Nach Neustart:** nicht gemessen
 
@@ -79,8 +79,8 @@ Quelle Companion: `_companion-link` · Quelle `gid`/`btaddr`: `_airplay` (nicht 
 
 | KEY | Wert | Stabil | Dynamisch | Bemerkung |
 |-----|------|--------|-----------|-----------|
-| Name | Wohnzimmer (2) | ja | — | unverändert über Snapshots |
-| Hostname (SRV) | Wohnzimmer-2.local | teilw. | ja | früher F434…-Alias |
+| Name | <DEVICE_NAME> | ja | — | unverändert über Snapshots |
+| Hostname (SRV) | <DEVICE_NAME>-2.local | teilw. | ja | früher F434…-Alias |
 | IP | <PRIVATE_IP> | ja | — | |
 | Port | 49153 | ja | — | |
 | Interface | 11 / en0 | ja | — | Browse nur if 11 |
@@ -102,4 +102,4 @@ Quelle Companion: `_companion-link` · Quelle `gid`/`btaddr`: `_airplay` (nicht 
 
 ## 7. Rohdateien
 
-`browse_pass1.txt` · `zone_pass1.txt` · `L_pass1_*.txt` · `L_pass2_Wohnzimmer_2.txt` · `L_airplay_*` · `G_*.txt` · `inventory.json` · `meta.txt`
+`browse_pass1.txt` · `zone_pass1.txt` · `L_pass1_*.txt` · `L_pass2_<DEVICE_NAME>_2.txt` · `L_airplay_*` · `G_*.txt` · `inventory.json` · `meta.txt`

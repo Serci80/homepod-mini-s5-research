@@ -1,0 +1,60 @@
+   • Loading symbol cache file...
+
+___52-[HPAInsufficientPower performInitialSystemRequests]_block_invoke
+0x19f0befc0:  7f 23 03 d5   pacibsp
+0x19f0befc4:  ff c3 00 d1   sub	sp, sp, #0x30
+0x19f0befc8:  f4 4f 01 a9   stp	x20, x19, [sp, #0x10]
+0x19f0befcc:  fd 7b 02 a9   stp	fp, lr, [sp, #0x20]
+0x19f0befd0:  fd 83 00 91   add	fp, sp, #0x20
+0x19f0befd4:  00 80 00 91   add	x0, x0, #0x20
+0x19f0befd8:  c6 42 b7 94   bl	_objc_loadWeakRetained_stub
+0x19f0befdc:  e0 07 00 f9   str	x0, [sp, #0x8]
+0x19f0befe0:  c8 7d 07 94   bl	_objc_msgSend$_checkInsufficientPower
+0x19f0befe4:  f3 03 00 aa   mov	x19, x0
+0x19f0befe8:  e0 07 40 f9   ldr	x0, [sp, #0x8]
+0x19f0befec:  85 9f 07 94   bl	_objc_msgSend$insufficientPower
+0x19f0beff0:  7f 02 00 6b   cmp	w19, w0
+0x19f0beff4:  20 01 00 54   b.eq	loc_19f0bf018 ; ⤵ 0x24
+0x19f0beff8:  e0 07 40 f9   ldr	x0, [sp, #0x8]
+0x19f0beffc:  e2 03 13 aa   mov	x2, x19
+0x19f0bf000:  e8 b4 07 94   bl	_objc_msgSend$setInsufficientPower:
+0x19f0bf004:  e0 07 40 f9   ldr	x0, [sp, #0x8]
+0x19f0bf008:  7e 9f 07 94   bl	_objc_msgSend$insufficientPower
+0x19f0bf00c:  e2 03 00 aa   mov	x2, x0
+0x19f0bf010:  e0 07 40 f9   ldr	x0, [sp, #0x8]
+0x19f0bf014:  3b 80 07 94   bl	_objc_msgSend$_handleInsufficientPower:
+0x19f0bf018:  ; loc_19f0bf018
+0x19f0bf018:  e0 07 40 f9   ldr	x0, [sp, #0x8]
+0x19f0bf01c:  fd 7b 42 a9   ldp	fp, lr, [sp, #0x20]
+0x19f0bf020:  f4 4f 41 a9   ldp	x20, x19, [sp, #0x10]
+0x19f0bf024:  ff c3 00 91   add	sp, sp, #0x30
+0x19f0bf028:  ff 23 03 d5   autibsp
+0x19f0bf02c:  d0 07 1e ca   eor	x16, lr, lr, lsl #0x1
+0x19f0bf030:  50 00 f0 b6   tbz	x16, #0x3e, loc_19f0bf038 ; ⤵ 0x8
+0x19f0bf034:  20 8e 38 d4   brk	#0xc471
+0x19f0bf038:  ; loc_19f0bf038
+0x19f0bf038:  ce 42 b7 14   b	_objc_release_x0_stub
+
+-[HPAInsufficientPower _checkInsufficientPower]
+0x19f0bf03c:  88 de 24 b0   adrp	x8, 0x1e8c90000
+0x19f0bf040:  00 ed 43 f9   ldr	x0, [x8, #0x7d8] ; "0\x9f\xb5p"
+0x19f0bf044:  77 9f 07 14   b	_objc_msgSend$insufficientPowerToBoot
+
++[SBUtils(InsufficientPower) insufficientPowerToBoot]
+0x19f0bf048:  7f 23 03 d5   pacibsp
+0x19f0bf04c:  ff 03 07 d1   sub	sp, sp, #0x1c0
+0x19f0bf050:  fc 6f 17 a9   stp	x28, x27, [sp, #0x170]
+0x19f0bf054:  f8 5f 18 a9   stp	x24, x23, [sp, #0x180]
+0x19f0bf058:  f6 57 19 a9   stp	x22, x21, [sp, #0x190]
+0x19f0bf05c:  f4 4f 1a a9   stp	x20, x19, [sp, #0x1a0]
+0x19f0bf060:  fd 7b 1b a9   stp	fp, lr, [sp, #0x1b0]
+0x19f0bf064:  fd c3 06 91   add	fp, sp, #0x1b0
+0x19f0bf068:  68 7e 24 90   adrp	x8, 0x1e808b000
+0x19f0bf06c:  08 e9 44 f9   ldr	x8, [x8, #0x9d0] ; _ptr.___stack_chk_guard
+0x19f0bf070:  08 01 40 f9   ldr	x8, [x8]
+0x19f0bf074:  a8 83 1b f8   stur	x8, [fp, #-0x48]
+0x19f0bf078:  93 de 24 b0   adrp	x19, 0x1e8c90000
+0x19f0bf07c:  60 ee 43 f9   ldr	x0, [x19, #0x7d8] ; "0\x9f\xb5p"
+0x19f0bf080:  70 9a 07 94   bl	_objc_msgSend$hasInternalPowerAdapter
+0x19f0bf084:  80 0a 00 37   tbnz	w0, #0, loc_19f0bf1d4 ; ⤵ 0x150
+

@@ -1,0 +1,21 @@
+Executable=/usr/libexec/corecaptured
+Identifier=com.apple.corecaptured
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=623 flags=0x0(none) hashes=9+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=efca03677be89e7f5401b411ec661d4b0b52a08b
+CandidateCDHashFull sha256=efca03677be89e7f5401b411ec661d4b0b52a08b02d7b10c269893532fcfa7c6
+Hash choices=sha256
+CMSDigest=efca03677be89e7f5401b411ec661d4b0b52a08b02d7b10c269893532fcfa7c6
+CMSDigestType=2
+CDHash=efca03677be89e7f5401b411ec661d4b0b52a08b
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=15 Nov 2025 at 3:21:00 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=72

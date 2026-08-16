@@ -1,0 +1,30 @@
+==== CoreDevice lockdown/tunnel/pair ====
+Bug in client of CoreDevice: Pairing challenge was answered or cancelled more than once
+ClientSidePairingSession
+DeviceSupportsLockdown
+Entered pairing PIN for %s: %{sensitive}s
+HIDRemoteXPCService
+Notifying client for pairing challenge
+Pairing attempt completed with error %{public}s
+Pairing in Progress
+PairingChallenge
+PairingChallenge was destroyed without being completed or cancelled. Automatically cancelling pairing challenge.
+PairingOutcome
+PairingState
+Received event in response to pairing attempt: %{public}s
+Received pairing challenge but have no configured challenge handler from client. Cancelling pairing attampt
+_TtC10CoreDevice16PairingChallenge
+_TtC10CoreDevice19HIDRemoteXPCService
+_TtC10CoreDeviceP33_D2A7825259E0DA35E2C40436AD93D19B24ClientSidePairingSession
+com.apple.amfi.lockdown
+com.apple.dt.coredevice.remotedevice.default.pairingq
+enter(pairingPin:targetQueue:completionHandler:)
+getOrCreateRemoteXPCConnection(toDeviceIdentifiedBy:forFeatureIdentifiedBy:)
+getOrCreateRemoteXPCConnection(toDeviceIdentifiedBy:forFeatureIdentifiedBy:completion:)
+manualPairing
+pairingEvent
+pairingInProgress
+pairingSession
+pairingState
+remoteXPCVersionFlags
+tunnelGracePeriodWithNoActiveAssertionsRemotePairingDevice

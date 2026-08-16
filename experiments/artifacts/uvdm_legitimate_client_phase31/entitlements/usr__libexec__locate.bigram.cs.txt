@@ -1,0 +1,21 @@
+Executable=/usr/libexec/locate.bigram
+Identifier=com.apple.locate
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=585 flags=0x0(none) hashes=13+2 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=e758f309e696dc28a328f423c3a012864d31002c
+CandidateCDHashFull sha256=e758f309e696dc28a328f423c3a012864d31002c9c92011f233203530973a7ba
+Hash choices=sha256
+CMSDigest=e758f309e696dc28a328f423c3a012864d31002c9c92011f233203530973a7ba
+CMSDigestType=2
+CDHash=e758f309e696dc28a328f423c3a012864d31002c
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 2:58:44 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=64

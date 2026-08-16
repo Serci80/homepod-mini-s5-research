@@ -1,0 +1,21 @@
+Executable=/usr/libexec/transparencyStaticKey
+Identifier=com.apple.transparencyStaticKey
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=6392 flags=0x0(none) hashes=189+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=e3017c96cbd4093563aaf617adbdfe8d6b6e85c7
+CandidateCDHashFull sha256=e3017c96cbd4093563aaf617adbdfe8d6b6e85c7831051a44b876c69736dd112
+Hash choices=sha256
+CMSDigest=e3017c96cbd4093563aaf617adbdfe8d6b6e85c7831051a44b876c69736dd112
+CMSDigestType=2
+CDHash=e3017c96cbd4093563aaf617adbdfe8d6b6e85c7
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 6:01:21 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=80

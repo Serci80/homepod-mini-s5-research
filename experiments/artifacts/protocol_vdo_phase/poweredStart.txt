@@ -1,0 +1,198 @@
+   • Loaded 593 symbols from cache file: /Users/<USER>/Desktop/HomePod_Recovery_Research/artifacts/kernel_extract/com.apple.driver.AppleUVDMDriver.a2s
+
+IOPortTransportProtocolAppleUVDM::poweredStart():
+0xfffffe000a852d14:  7f 23 03 d5   pacibsp
+0xfffffe000a852d18:  ff 83 02 d1   sub	sp, sp, #0xa0
+0xfffffe000a852d1c:  f8 5f 06 a9   stp	x24, x23, [sp, #0x60]
+0xfffffe000a852d20:  f6 57 07 a9   stp	x22, x21, [sp, #0x70]
+0xfffffe000a852d24:  f4 4f 08 a9   stp	x20, x19, [sp, #0x80]
+0xfffffe000a852d28:  fd 7b 09 a9   stp	fp, lr, [sp, #0x90]
+0xfffffe000a852d2c:  fd 43 02 91   add	fp, sp, #0x90
+0xfffffe000a852d30:  f3 03 00 aa   mov	x19, x0
+0xfffffe000a852d34:  bf 83 1c f8   stur	xzr, [fp, #-0x38]
+0xfffffe000a852d38:  bf 43 1c b8   stur	wzr, [fp, #-0x3c]
+0xfffffe000a852d3c:  a0 e3 00 d1   sub	x0, fp, #0x38
+0xfffffe000a852d40:  a1 f3 00 d1   sub	x1, fp, #0x3c
+0xfffffe000a852d44:  af 2c 81 97   bl	_clock_get_calendar_microtime
+0xfffffe000a852d48:  60 82 40 f9   ldr	x0, [x19, #0x100]
+0xfffffe000a852d4c:  f1 03 00 aa   mov	x17, x0
+0xfffffe000a852d50:  10 00 40 f9   ldr	x16, [x0]
+0xfffffe000a852d54:  31 b4 f9 f2   movk	x17, #0xcda1, lsl #0x30
+0xfffffe000a852d58:  30 1a c1 da   autda	x16, x17
+0xfffffe000a852d5c:  f1 03 10 aa   mov	x17, x16
+0xfffffe000a852d60:  f1 47 c1 da   xpacd	x17
+0xfffffe000a852d64:  1f 02 11 eb   cmp	x16, x17
+0xfffffe000a852d68:  40 00 00 54   b.eq	loc_fffffe000a852d70 ; ⤵ 0x8
+0xfffffe000a852d6c:  40 8e 38 d4   brk	#0xc472
+0xfffffe000a852d70:  ; loc_fffffe000a852d70
+0xfffffe000a852d70:  08 e2 04 91   add	x8, x16, #0x138
+0xfffffe000a852d74:  09 9e 40 f9   ldr	x9, [x16, #0x138]
+0xfffffe000a852d78:  f1 03 08 aa   mov	x17, x8
+0xfffffe000a852d7c:  71 54 e5 f2   movk	x17, #0x2aa3, lsl #0x30
+0xfffffe000a852d80:  31 09 3f d7   blraa	x9, x17
+0xfffffe000a852d84:  75 79 fe 90   adrp	x21, 0xfffffe000777e000
+0xfffffe000a852d88:  b5 42 36 91   add	x21, x21, #0xd90 ; "poweredStart"
+0xfffffe000a852d8c:  76 79 fe 90   adrp	x22, 0xfffffe000777e000
+0xfffffe000a852d90:  d6 42 13 91   add	x22, x22, #0x4d0 ; "IOPortTransportProtocolAppleUVDM"
+0xfffffe000a852d94:  00 0b 00 36   tbz	w0, #0, loc_fffffe000a852ef4 ; ⤵ 0x160
+0xfffffe000a852d98:  60 82 40 f9   ldr	x0, [x19, #0x100]
+0xfffffe000a852d9c:  10 00 40 f9   ldr	x16, [x0]
+0xfffffe000a852da0:  f1 03 00 aa   mov	x17, x0
+0xfffffe000a852da4:  31 b4 f9 f2   movk	x17, #0xcda1, lsl #0x30
+0xfffffe000a852da8:  30 1a c1 da   autda	x16, x17
+0xfffffe000a852dac:  11 32 80 d2   mov	x17, #0x190
+0xfffffe000a852db0:  10 02 11 8b   add	x16, x16, x17
+0xfffffe000a852db4:  08 02 40 f9   ldr	x8, [x16]
+0xfffffe000a852db8:  e9 03 10 aa   mov	x9, x16
+0xfffffe000a852dbc:  f1 03 09 aa   mov	x17, x9
+0xfffffe000a852dc0:  91 21 e1 f2   movk	x17, #0x90c, lsl #0x30
+0xfffffe000a852dc4:  11 09 3f d7   blraa	x8, x17
+0xfffffe000a852dc8:  60 82 40 f9   ldr	x0, [x19, #0x100]
+0xfffffe000a852dcc:  f1 03 00 aa   mov	x17, x0
+0xfffffe000a852dd0:  10 00 40 f9   ldr	x16, [x0]
+0xfffffe000a852dd4:  31 b4 f9 f2   movk	x17, #0xcda1, lsl #0x30
+0xfffffe000a852dd8:  30 1a c1 da   autda	x16, x17
+0xfffffe000a852ddc:  f1 03 10 aa   mov	x17, x16
+0xfffffe000a852de0:  f1 47 c1 da   xpacd	x17
+0xfffffe000a852de4:  1f 02 11 eb   cmp	x16, x17
+0xfffffe000a852de8:  40 00 00 54   b.eq	loc_fffffe000a852df0 ; ⤵ 0x8
+0xfffffe000a852dec:  40 8e 38 d4   brk	#0xc472
+0xfffffe000a852df0:  ; loc_fffffe000a852df0
+0xfffffe000a852df0:  08 62 06 91   add	x8, x16, #0x198
+0xfffffe000a852df4:  09 ce 40 f9   ldr	x9, [x16, #0x198]
+0xfffffe000a852df8:  41 00 80 52   mov	w1, #0x2
+0xfffffe000a852dfc:  f1 03 08 aa   mov	x17, x8
+0xfffffe000a852e00:  f1 6e fc f2   movk	x17, #0xe377, lsl #0x30
+0xfffffe000a852e04:  31 09 3f d7   blraa	x9, x17
+0xfffffe000a852e08:  20 08 00 34   cbz	w0, loc_fffffe000a852f0c ; ⤵ 0x104
+0xfffffe000a852e0c:  80 00 80 52   mov	w0, #0x4
+0xfffffe000a852e10:  6b ba 9d 97   bl	OSDictionary::withCapacity(unsigned int)
+0xfffffe000a852e14:  60 7a 00 f9   str	x0, [x19, #0xf0]
+0xfffffe000a852e18:  c0 09 00 b4   cbz	x0, loc_fffffe000a852f50 ; ⤵ 0x138
+0xfffffe000a852e1c:  70 02 40 f9   ldr	x16, [x19]
+0xfffffe000a852e20:  f1 03 13 aa   mov	x17, x19
+0xfffffe000a852e24:  31 b4 f9 f2   movk	x17, #0xcda1, lsl #0x30
+0xfffffe000a852e28:  30 1a c1 da   autda	x16, x17
+0xfffffe000a852e2c:  11 62 80 d2   mov	x17, #0x310
+0xfffffe000a852e30:  10 02 11 8b   add	x16, x16, x17
+0xfffffe000a852e34:  08 02 40 f9   ldr	x8, [x16]
+0xfffffe000a852e38:  e9 03 10 aa   mov	x9, x16
+0xfffffe000a852e3c:  e0 03 13 aa   mov	x0, x19
+0xfffffe000a852e40:  f1 03 09 aa   mov	x17, x9
+0xfffffe000a852e44:  51 0c ea f2   movk	x17, #0x5062, lsl #0x30
+0xfffffe000a852e48:  11 09 3f d7   blraa	x8, x17
+0xfffffe000a852e4c:  f4 03 00 aa   mov	x20, x0
+0xfffffe000a852e50:  70 02 40 f9   ldr	x16, [x19]
+0xfffffe000a852e54:  f1 03 13 aa   mov	x17, x19
+0xfffffe000a852e58:  31 b4 f9 f2   movk	x17, #0xcda1, lsl #0x30
+0xfffffe000a852e5c:  30 1a c1 da   autda	x16, x17
+0xfffffe000a852e60:  11 64 80 d2   mov	x17, #0x320
+0xfffffe000a852e64:  10 02 11 8b   add	x16, x16, x17
+0xfffffe000a852e68:  08 02 40 f9   ldr	x8, [x16]
+0xfffffe000a852e6c:  e9 03 10 aa   mov	x9, x16
+0xfffffe000a852e70:  e0 03 13 aa   mov	x0, x19
+0xfffffe000a852e74:  e1 03 14 aa   mov	x1, x20
+0xfffffe000a852e78:  f1 03 09 aa   mov	x17, x9
+0xfffffe000a852e7c:  b1 90 ef f2   movk	x17, #0x7c85, lsl #0x30
+0xfffffe000a852e80:  11 09 3f d7   blraa	x8, x17
+0xfffffe000a852e84:  74 01 00 b4   cbz	x20, loc_fffffe000a852eb0 ; ⤵ 0x2c
+0xfffffe000a852e88:  90 02 40 f9   ldr	x16, [x20]
+0xfffffe000a852e8c:  f1 03 14 aa   mov	x17, x20
+0xfffffe000a852e90:  31 b4 f9 f2   movk	x17, #0xcda1, lsl #0x30
+0xfffffe000a852e94:  30 1a c1 da   autda	x16, x17
+0xfffffe000a852e98:  08 8e 42 f8   ldr	x8, [x16, #0x28]!
+0xfffffe000a852e9c:  e9 03 10 aa   mov	x9, x16
+0xfffffe000a852ea0:  e0 03 14 aa   mov	x0, x20
+0xfffffe000a852ea4:  f1 03 09 aa   mov	x17, x9
+0xfffffe000a852ea8:  f1 50 e7 f2   movk	x17, #0x3a87, lsl #0x30
+0xfffffe000a852eac:  11 09 3f d7   blraa	x8, x17
+0xfffffe000a852eb0:  ; loc_fffffe000a852eb0
+0xfffffe000a852eb0:  61 76 40 f9   ldr	x1, [x19, #0xe8]
+0xfffffe000a852eb4:  70 02 40 f9   ldr	x16, [x19]
+0xfffffe000a852eb8:  f1 03 13 aa   mov	x17, x19
+0xfffffe000a852ebc:  31 b4 f9 f2   movk	x17, #0xcda1, lsl #0x30
+0xfffffe000a852ec0:  30 1a c1 da   autda	x16, x17
+0xfffffe000a852ec4:  11 19 81 d2   mov	x17, #0x8c8
+0xfffffe000a852ec8:  10 02 11 8b   add	x16, x16, x17
+0xfffffe000a852ecc:  08 02 40 f9   ldr	x8, [x16]
+0xfffffe000a852ed0:  e9 03 10 aa   mov	x9, x16
+0xfffffe000a852ed4:  e0 03 13 aa   mov	x0, x19
+0xfffffe000a852ed8:  f1 03 09 aa   mov	x17, x9
+0xfffffe000a852edc:  51 42 ec f2   movk	x17, #0x6212, lsl #0x30
+0xfffffe000a852ee0:  11 09 3f d7   blraa	x8, x17
+0xfffffe000a852ee4:  80 05 00 36   tbz	w0, #0, loc_fffffe000a852f94 ; ⤵ 0xb0
+0xfffffe000a852ee8:  14 00 80 52   mov	w20, #0
+0xfffffe000a852eec:  37 00 80 52   mov	w23, #0x1
+0xfffffe000a852ef0:  45 00 00 14   b	loc_fffffe000a853004 ; ⤵ 0x114
+0xfffffe000a852ef4:  ; loc_fffffe000a852ef4
+0xfffffe000a852ef4:  e0 03 13 aa   mov	x0, x19
+0xfffffe000a852ef8:  85 42 1c 94   bl	IOPortFamily::getDescription() const
+0xfffffe000a852efc:  40 01 00 b4   cbz	x0, loc_fffffe000a852f24 ; ⤵ 0x28
+0xfffffe000a852f00:  e0 03 13 aa   mov	x0, x19
+0xfffffe000a852f04:  82 42 1c 94   bl	IOPortFamily::getDescription() const
+0xfffffe000a852f08:  09 00 00 14   b	loc_fffffe000a852f2c ; ⤵ 0x24
+0xfffffe000a852f0c:  ; loc_fffffe000a852f0c
+0xfffffe000a852f0c:  e0 03 13 aa   mov	x0, x19
+0xfffffe000a852f10:  7f 42 1c 94   bl	IOPortFamily::getDescription() const
+0xfffffe000a852f14:  a0 02 00 b4   cbz	x0, loc_fffffe000a852f68 ; ⤵ 0x54
+0xfffffe000a852f18:  e0 03 13 aa   mov	x0, x19
+0xfffffe000a852f1c:  7c 42 1c 94   bl	IOPortFamily::getDescription() const
+0xfffffe000a852f20:  14 00 00 14   b	loc_fffffe000a852f70 ; ⤵ 0x50
+0xfffffe000a852f24:  ; loc_fffffe000a852f24
+0xfffffe000a852f24:  40 79 fe f0   adrp	x0, 0xfffffe000777d000
+0xfffffe000a852f28:  00 d4 2f 91   add	x0, x0, #0xbf5 ; data_fffffe000777dbf5 (__TEXT.__cstring)
+0xfffffe000a852f2c:  ; loc_fffffe000a852f2c
+0xfffffe000a852f2c:  f5 83 00 a9   stp	x21, x0, [sp, #0x8]
+0xfffffe000a852f30:  f6 03 00 f9   str	x22, [sp]
+0xfffffe000a852f34:  60 79 fe 90   adrp	x0, 0xfffffe000777e000
+0xfffffe000a852f38:  00 ac 35 91   add	x0, x0, #0xd6b ; "%s::%s - [%s] AUVDM mode not active\n"
+0xfffffe000a852f3c:  7f 7c 9f 97   bl	_IOLog
+0xfffffe000a852f40:  88 57 80 52   mov	w8, #0x2bc
+0xfffffe000a852f44:  08 00 bc 72   movk	w8, #0xe000, lsl #0x10
+0xfffffe000a852f48:  14 2d 00 11   add	w20, w8, #0xb
+0xfffffe000a852f4c:  3f 00 00 14   b	loc_fffffe000a853048 ; ⤵ 0xfc
+0xfffffe000a852f50:  ; loc_fffffe000a852f50
+0xfffffe000a852f50:  e0 03 13 aa   mov	x0, x19
+0xfffffe000a852f54:  6e 42 1c 94   bl	IOPortFamily::getDescription() const
+0xfffffe000a852f58:  a0 02 00 b4   cbz	x0, loc_fffffe000a852fac ; ⤵ 0x54
+0xfffffe000a852f5c:  e0 03 13 aa   mov	x0, x19
+0xfffffe000a852f60:  6b 42 1c 94   bl	IOPortFamily::getDescription() const
+0xfffffe000a852f64:  14 00 00 14   b	loc_fffffe000a852fb4 ; ⤵ 0x50
+0xfffffe000a852f68:  ; loc_fffffe000a852f68
+0xfffffe000a852f68:  40 79 fe f0   adrp	x0, 0xfffffe000777d000
+0xfffffe000a852f6c:  00 d4 2f 91   add	x0, x0, #0xbf5 ; data_fffffe000777dbf5 (__TEXT.__cstring)
+0xfffffe000a852f70:  ; loc_fffffe000a852f70
+0xfffffe000a852f70:  f5 83 00 a9   stp	x21, x0, [sp, #0x8]
+0xfffffe000a852f74:  f6 03 00 f9   str	x22, [sp]
+0xfffffe000a852f78:  60 79 fe 90   adrp	x0, 0xfffffe000777e000
+0xfffffe000a852f7c:  00 08 37 91   add	x0, x0, #0xdc2 ; "%s::%s - [%s] Failed to lock for the entire sequence\n\n"
+0xfffffe000a852f80:  6e 7c 9f 97   bl	_IOLog
+0xfffffe000a852f84:  88 57 80 52   mov	w8, #0x2bc
+0xfffffe000a852f88:  08 00 bc 72   movk	w8, #0xe000, lsl #0x10
+0xfffffe000a852f8c:  14 41 00 11   add	w20, w8, #0x10
+0xfffffe000a852f90:  2e 00 00 14   b	loc_fffffe000a853048 ; ⤵ 0xb8
+0xfffffe000a852f94:  ; loc_fffffe000a852f94
+0xfffffe000a852f94:  e0 03 13 aa   mov	x0, x19
+0xfffffe000a852f98:  5d 42 1c 94   bl	IOPortFamily::getDescription() const
+0xfffffe000a852f9c:  00 02 00 b4   cbz	x0, loc_fffffe000a852fdc ; ⤵ 0x40
+0xfffffe000a852fa0:  e0 03 13 aa   mov	x0, x19
+0xfffffe000a852fa4:  5a 42 1c 94   bl	IOPortFamily::getDescription() const
+0xfffffe000a852fa8:  0f 00 00 14   b	loc_fffffe000a852fe4 ; ⤵ 0x3c
+0xfffffe000a852fac:  ; loc_fffffe000a852fac
+0xfffffe000a852fac:  40 79 fe f0   adrp	x0, 0xfffffe000777d000
+0xfffffe000a852fb0:  00 d4 2f 91   add	x0, x0, #0xbf5 ; data_fffffe000777dbf5 (__TEXT.__cstring)
+0xfffffe000a852fb4:  ; loc_fffffe000a852fb4
+0xfffffe000a852fb4:  f5 83 00 a9   stp	x21, x0, [sp, #0x8]
+0xfffffe000a852fb8:  f6 03 00 f9   str	x22, [sp]
+0xfffffe000a852fbc:  40 79 fe f0   adrp	x0, 0xfffffe000777d000
+0xfffffe000a852fc0:  00 d8 2f 91   add	x0, x0, #0xbf6 ; "%s::%s - [%s] Failed to alloc metadata\n"
+0xfffffe000a852fc4:  5d 7c 9f 97   bl	_IOLog
+0xfffffe000a852fc8:  17 00 80 52   mov	w23, #0
+0xfffffe000a852fcc:  88 57 80 52   mov	w8, #0x2bc
+0xfffffe000a852fd0:  08 00 bc 72   movk	w8, #0xe000, lsl #0x10
+0xfffffe000a852fd4:  14 01 00 32   orr	w20, w8, #0x1
+0xfffffe000a852fd8:  0b 00 00 14   b	loc_fffffe000a853004 ; ⤵ 0x2c
+0xfffffe000a852fdc:  ; loc_fffffe000a852fdc
+0xfffffe000a852fdc:  40 79 fe f0   adrp	x0, 0xfffffe000777d000
+0xfffffe000a852fe0:  00 d4 2f 91   add	x0, x0, #0xbf5 ; data_fffffe000777dbf5 (__TEXT.__cstring)
+

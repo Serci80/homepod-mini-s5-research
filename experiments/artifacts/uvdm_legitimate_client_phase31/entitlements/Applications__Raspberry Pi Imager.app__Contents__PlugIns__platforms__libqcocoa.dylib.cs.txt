@@ -1,0 +1,21 @@
+Executable=/Applications/Raspberry Pi Imager.app/Contents/PlugIns/platforms/libqcocoa.dylib
+Identifier=libqcocoa
+Format=Mach-O universal (x86_64 arm64)
+CodeDirectory v=20500 size=7445 flags=0x10000(runtime) hashes=227+2 location=embedded
+Hash type=sha256 size=32
+CandidateCDHash sha256=925e10bacf52f4cbd99581120f459d8eec340a55
+CandidateCDHashFull sha256=925e10bacf52f4cbd99581120f459d8eec340a55a252b2edf7a84dac07321625
+Hash choices=sha256
+CMSDigest=925e10bacf52f4cbd99581120f459d8eec340a55a252b2edf7a84dac07321625
+CMSDigestType=2
+CDHash=925e10bacf52f4cbd99581120f459d8eec340a55
+Signature size=8998
+Authority=Developer ID Application: Raspberry Pi Trading Ltd (8RDZTRXE62)
+Authority=Developer ID Certification Authority
+Authority=Apple Root CA
+Timestamp=21 Jul 2025 at 12:02:40 PM
+Info.plist=not bound
+TeamIdentifier=8RDZTRXE62
+Runtime Version=15.0.0
+Sealed Resources=none
+Internal requirements count=1 size=172

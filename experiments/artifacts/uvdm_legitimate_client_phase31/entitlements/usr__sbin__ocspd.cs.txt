@@ -1,0 +1,21 @@
+Executable=/usr/sbin/ocspd
+Identifier=com.apple.ocspd
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=616 flags=0x0(none) hashes=14+2 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=3dea3f259ad939a0ce2a61f7ae48617105d14769
+CandidateCDHashFull sha256=3dea3f259ad939a0ce2a61f7ae48617105d14769c35e0eebc625d0a1c308d1ed
+Hash choices=sha256
+CMSDigest=3dea3f259ad939a0ce2a61f7ae48617105d14769c35e0eebc625d0a1c308d1ed
+CMSDigestType=2
+CDHash=3dea3f259ad939a0ce2a61f7ae48617105d14769
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 4:43:55 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=64

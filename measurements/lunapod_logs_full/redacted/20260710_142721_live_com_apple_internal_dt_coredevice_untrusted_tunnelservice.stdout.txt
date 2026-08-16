@@ -1,0 +1,22 @@
+PROBE_START	service_key_test
+mode	receive_only
+timeout_sec	3
+SUBSCRIBE	0
+AMDeviceIsPaired	1
+AMDeviceConnect	0
+AMDeviceStartSession	0
+ProductType	AudioAccessory5,1
+SERVICE_BEGIN	com.apple.internal.dt.coredevice.untrusted.tunnelservice
+api	AMDeviceStartService
+StartService_rc	-402653181
+StartService_ok	no
+fd	-1
+SecureStartService_rc	-402653181
+SecureStartService_ok	no
+port_or_conn	none
+closed_clean	n/a
+next_harmless_query	nicht ermittelt (StartService fehlgeschlagen)
+SERVICE_END	com.apple.internal.dt.coredevice.untrusted.tunnelservice
+AMDeviceStopSession	0
+AMDeviceDisconnect	0
+PROBE_END	rc=-402653181

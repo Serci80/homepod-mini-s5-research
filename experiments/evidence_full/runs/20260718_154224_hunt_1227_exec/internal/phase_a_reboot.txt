@@ -1,0 +1,11 @@
+Usage: pymobiledevice3 [OPTIONS] COMMAND [ARGS]...
+Try 'pymobiledevice3 -h' for help.
+╭─ Error ──────────────────────────────────────────────────────────────────────╮
+│ No such command 'reboot'                                                     │
+│ Did you mean:                                                                │
+│     remote pair                                                              │
+│     remote browse                                                            │
+│     remote tunneld                                                           │
+│     remote service                                                           │
+│     provision list                                                           │
+╰──────────────────────────────────────────────────────────────────────────────╯

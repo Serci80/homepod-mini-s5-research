@@ -1,0 +1,21 @@
+Executable=/usr/libexec/frauddefensed
+Identifier=com.apple.frauddefensed
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=6896 flags=0x0(none) hashes=205+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=548ca336ec8fed6db339944b78632ab72d244908
+CandidateCDHashFull sha256=548ca336ec8fed6db339944b78632ab72d244908f1adc5725b649e81414277a3
+Hash choices=sha256
+CMSDigest=548ca336ec8fed6db339944b78632ab72d244908f1adc5725b649e81414277a3
+CMSDigestType=2
+CDHash=548ca336ec8fed6db339944b78632ab72d244908
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:35:49 AM
+Info.plist entries=13
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=72

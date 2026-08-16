@@ -1,0 +1,21 @@
+Executable=/usr/libexec/apache2/mod_cache_disk.so
+Identifier=com.apple.mod_cache_disk
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=881 flags=0x0(none) hashes=22+2 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=e8912407555325d38f645a1229a91db00dfd5a0f
+CandidateCDHashFull sha256=e8912407555325d38f645a1229a91db00dfd5a0fb3a9028ca69f861c6ff169f8
+Hash choices=sha256
+CMSDigest=e8912407555325d38f645a1229a91db00dfd5a0fb3a9028ca69f861c6ff169f8
+CMSDigestType=2
+CDHash=e8912407555325d38f645a1229a91db00dfd5a0f
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:13:38 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=72

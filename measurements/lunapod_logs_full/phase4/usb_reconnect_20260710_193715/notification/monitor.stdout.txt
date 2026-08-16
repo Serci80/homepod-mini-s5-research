@@ -1,0 +1,74 @@
+PROBE_START	usb_reconnect_monitor
+scenario	usb_reconnect
+wait_reconnect_sec	120
+listen_post_sec	45
+observe_count	15
+ACTION_REQUIRED	USB-Kabel jetzt trennen, warten, wieder verbinden
+TRANSPORT_EVENT	phase=1	type=usb_initial_present	timestamp=2026-07-10T19:37:26Z	detail=ADNCI_MSG_CONNECTED
+AMDeviceConnect	phase=1	rc=0
+AMDeviceStartSession	phase=1	rc=0
+NOTIF_SERVICE_START	phase=1	SecureStart=0
+NOTIF_SOCKET_FD	phase=1	fd=9
+observe_send	phase=1	name=com.apple.mobile.lockdown.host_attached	rc=0
+observe_send	phase=1	name=com.apple.mobile.lockdown.host_detached	rc=0
+observe_send	phase=1	name=com.apple.mobile.lockdown.device_name_changed	rc=0
+observe_send	phase=1	name=com.apple.mobile.lockdown.developer_mode_status	rc=0
+observe_send	phase=1	name=com.apple.mobile.lockdown.pair	rc=0
+observe_send	phase=1	name=com.apple.mobile.application_installed	rc=0
+observe_send	phase=1	name=com.apple.mobile.application_uninstalled	rc=0
+observe_send	phase=1	name=com.apple.mobile.lockdown.sync_cancelled	rc=0
+observe_send	phase=1	name=com.apple.mobile.lockdown.sync_finished_requesting_full_sync	rc=0
+observe_send	phase=1	name=com.apple.mobile.lockdown.sync_lock_request	rc=0
+observe_send	phase=1	name=com.apple.mobile.lockdown.wireless_sync_failed	rc=0
+observe_send	phase=1	name=com.apple.mobile.lockdown.backup_did_finish	rc=0
+observe_send	phase=1	name=com.apple.mobile.lockdown.activation_state	rc=0
+observe_send	phase=1	name=com.apple.mobile.data_sync.sync_did_start	rc=0
+observe_send	phase=1	name=com.apple.mobile.data_sync.sync_did_finish	rc=0
+PHASE_BEGIN	1	pre_disconnect
+TRANSPORT_EVENT	phase=1	type=notification_socket_lost	timestamp=2026-07-10T19:38:17Z	detail=recv_error
+PHASE_END	1
+PHASE_BEGIN	2	wait_reconnect
+TRANSPORT_EVENT	phase=1	type=usb_reconnected	timestamp=2026-07-10T19:38:32Z	detail=ADNCI_MSG_CONNECTED
+PHASE_END	2
+AMDeviceConnect	phase=2	rc=0
+AMDeviceStartSession	phase=2	rc=0
+NOTIF_SERVICE_START	phase=2	SecureStart=0
+NOTIF_SOCKET_FD	phase=2	fd=10
+observe_send	phase=2	name=com.apple.mobile.lockdown.host_attached	rc=0
+observe_send	phase=2	name=com.apple.mobile.lockdown.host_detached	rc=0
+observe_send	phase=2	name=com.apple.mobile.lockdown.device_name_changed	rc=0
+observe_send	phase=2	name=com.apple.mobile.lockdown.developer_mode_status	rc=0
+observe_send	phase=2	name=com.apple.mobile.lockdown.pair	rc=0
+observe_send	phase=2	name=com.apple.mobile.application_installed	rc=0
+observe_send	phase=2	name=com.apple.mobile.application_uninstalled	rc=0
+observe_send	phase=2	name=com.apple.mobile.lockdown.sync_cancelled	rc=0
+observe_send	phase=2	name=com.apple.mobile.lockdown.sync_finished_requesting_full_sync	rc=0
+observe_send	phase=2	name=com.apple.mobile.lockdown.sync_lock_request	rc=0
+observe_send	phase=2	name=com.apple.mobile.lockdown.wireless_sync_failed	rc=0
+observe_send	phase=2	name=com.apple.mobile.lockdown.backup_did_finish	rc=0
+observe_send	phase=2	name=com.apple.mobile.lockdown.activation_state	rc=0
+observe_send	phase=2	name=com.apple.mobile.data_sync.sync_did_start	rc=0
+observe_send	phase=2	name=com.apple.mobile.data_sync.sync_did_finish	rc=0
+PHASE_BEGIN	3	post_reconnect_listen
+PHASE_END	3
+SUMMARY_transport_events	3
+SUMMARY_relay_events	0
+SUMMARY_disconnect_logged	yes
+SUMMARY_reconnect_logged	yes
+SUMMARY_observed_count	0
+SUMMARY_not_observed	com.apple.mobile.lockdown.host_attached
+SUMMARY_not_observed	com.apple.mobile.lockdown.host_detached
+SUMMARY_not_observed	com.apple.mobile.lockdown.device_name_changed
+SUMMARY_not_observed	com.apple.mobile.lockdown.developer_mode_status
+SUMMARY_not_observed	com.apple.mobile.lockdown.pair
+SUMMARY_not_observed	com.apple.mobile.application_installed
+SUMMARY_not_observed	com.apple.mobile.application_uninstalled
+SUMMARY_not_observed	com.apple.mobile.lockdown.sync_cancelled
+SUMMARY_not_observed	com.apple.mobile.lockdown.sync_finished_requesting_full_sync
+SUMMARY_not_observed	com.apple.mobile.lockdown.sync_lock_request
+SUMMARY_not_observed	com.apple.mobile.lockdown.wireless_sync_failed
+SUMMARY_not_observed	com.apple.mobile.lockdown.backup_did_finish
+SUMMARY_not_observed	com.apple.mobile.lockdown.activation_state
+SUMMARY_not_observed	com.apple.mobile.data_sync.sync_did_start
+SUMMARY_not_observed	com.apple.mobile.data_sync.sync_did_finish
+PROBE_END	rc=0

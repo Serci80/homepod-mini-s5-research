@@ -1,0 +1,26 @@
+==== /usr/libexec/remotectl (no args) ====
+usage: remotectl list
+usage: remotectl show [-t type] (name|uuid|trait)
+usage: remotectl get-property [-t type] (name|uuid|trait) [service] property
+usage: remotectl dumpstate
+usage: remotectl dump-local-ports
+usage: remotectl browse [-d (type|name|uuid)] [-t timeout]
+usage: remotectl echo [-v service_version] [-d (type|name|uuid|trait)]
+usage: remotectl echo-file (type|name|uuid|trait) path
+usage: remotectl eos-echo
+usage: remotectl netcat (type|name|uuid|trait) service
+usage: remotectl relay [-b address] [-p port] [-s] (type|name|uuid|trait) service
+usage: remotectl convert-bridge-version plist-in-path bin-out-path
+usage: remotectl heartbeat (type|name|uuid|trait)
+usage: remotectl trampoline [-2 fd] service_name command args ... [ -- [-2 fd] service_name command args ... ]
+usage: remotectl reset (type|name|uuid|trait)
+usage: remotectl alias (type|name|uuid|trait) alias
+usage: remotectl synctime (type|name|uuid|trait)
+usage: remotectl identity (show|create|delete)
+
+Device Types:
+
+loopback, eos, bridge, host, bridge-external, host-external, 
+bonjour-peer, ncm-device, ncm-host, coredevice-device, display-device, display-host, 
+coredevice-host, network-peer, compute-controller, compute-node, virtualmachine, virtualmachine-host
+EXIT:64

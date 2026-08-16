@@ -1,0 +1,21 @@
+Executable=/Applications/Keynote.app/Contents/PlugIns/KeynoteNotificationServiceExtension.appex/Contents/MacOS/KeynoteNotificationServiceExtension
+Identifier=com.apple.iWork.Keynote.KeynoteNotificationServiceExtension
+Format=bundle with Mach-O universal (x86_64 arm64)
+CodeDirectory v=20400 size=991 flags=0x0(none) hashes=19+7 location=embedded
+Hash type=sha256 size=32
+CandidateCDHash sha1=fe97ad78b8bb526ddf941a438508c321473562ae
+CandidateCDHashFull sha1=fe97ad78b8bb526ddf941a438508c321473562ae
+CandidateCDHash sha256=9a90281fc2d9df8e30b7acd60e0f99dda7ba2f7a
+CandidateCDHashFull sha256=9a90281fc2d9df8e30b7acd60e0f99dda7ba2f7acfd671e33bff002e77fda962
+Hash choices=sha1,sha256
+CMSDigest=a29183765c39eb812f4f7b1af017e83af79e3f28afee8abd4af6073405ec01b3
+CMSDigestType=2
+CDHash=9a90281fc2d9df8e30b7acd60e0f99dda7ba2f7a
+Signature size=4797
+Authority=Apple Mac OS Application Signing
+Authority=Apple Worldwide Developer Relations Certification Authority
+Authority=Apple Root CA
+Info.plist entries=21
+TeamIdentifier=74J34U3R6X
+Sealed Resources version=2 rules=13 files=40
+Internal requirements count=1 size=260

@@ -1,0 +1,21 @@
+Executable=/System/Library/Frameworks/QuickLookUI.framework/Versions/A/PlugIns/Contact.qldisplay/Contents/MacOS/Contact
+Identifier=com.apple.qldisplay.Contact
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=788 flags=0x0(none) hashes=18+3 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=fdf31a5cebc18795a6c26266a9cc0118774ccecb
+CandidateCDHashFull sha256=fdf31a5cebc18795a6c26266a9cc0118774ccecb29bed83ccfd3ddd05e7bd785
+Hash choices=sha256
+CMSDigest=fdf31a5cebc18795a6c26266a9cc0118774ccecb29bed83ccfd3ddd05e7bd785
+CMSDigestType=2
+CDHash=fdf31a5cebc18795a6c26266a9cc0118774ccecb
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 8:14:34 AM
+Info.plist entries=22
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=76

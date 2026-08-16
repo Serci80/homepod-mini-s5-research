@@ -1,0 +1,21 @@
+Executable=/usr/libexec/eligibilityd
+Identifier=com.apple.eligibilityd
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=4623 flags=0x0(none) hashes=134+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=70566db83f1a0d18c13e5462b36c83f0007a839e
+CandidateCDHashFull sha256=70566db83f1a0d18c13e5462b36c83f0007a839efb48c689bc3d3af6dd05d2f6
+Hash choices=sha256
+CMSDigest=70566db83f1a0d18c13e5462b36c83f0007a839efb48c689bc3d3af6dd05d2f6
+CMSDigestType=2
+CDHash=70566db83f1a0d18c13e5462b36c83f0007a839e
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 4:15:18 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=72

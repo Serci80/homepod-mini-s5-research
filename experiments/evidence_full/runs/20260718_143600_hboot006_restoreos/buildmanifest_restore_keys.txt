@@ -1,0 +1,39 @@
+ProductVersion 26.5
+ProductBuildVersion 23L471
+--- Identity b520ap Erase Customer Erase Install (IPSW)
+  Manifest keys sample: ['ACIBT', 'ACIWIFI', 'ANE', 'AOP', 'Ap,SystemVolumeCanonicalMetadata', 'DeviceTree', 'GFX', 'KernelCache', 'LLB', 'OS', 'RTP', 'Rap,RTKitOS', 'Rap,SoftwareBinaryDsp1', 'RestoreDeviceTree', 'RestoreKernelCache', 'RestoreRTP', 'RestoreRamDisk', 'RestoreSEP', 'RestoreTrustCache', 'SEP', 'SIO', 'StaticTrustCache', 'SystemVolume', 'ftap', 'ftsp', 'iBEC', 'iBSS', 'iBoot', 'rfta', 'rfts']
+  DeviceTree: Path=Firmware/all_flash/DeviceTree.b520ap.im4p
+  KernelCache: Path=kernelcache.release.b520
+  LLB: Path=Firmware/all_flash/LLB.b520.RELEASE.im4p
+  RestoreDeviceTree: Path=Firmware/all_flash/DeviceTree.b520ap.im4p
+  RestoreKernelCache: Path=kernelcache.release.b520
+  RestoreRTP: Path=Firmware/rtpfw.im4p
+  RestoreRamDisk: Path=094-56310-084.dmg
+  RestoreSEP: Path=Firmware/all_flash/sep-firmware.b520.RELEASE.im4p
+  RestoreTrustCache: Path=Firmware/094-56310-084.dmg.trustcache
+  SEP: Path=Firmware/all_flash/sep-firmware.b520.RELEASE.im4p
+  iBEC: Path=Firmware/dfu/iBEC.b520.RELEASE.im4p
+  iBSS: Path=Firmware/dfu/iBSS.b520.RELEASE.im4p
+--- Identity b520ap Update Customer Upgrade Install (IPSW)
+  Manifest keys sample: ['ACIBT', 'ACIWIFI', 'ANE', 'AOP', 'Ap,SystemVolumeCanonicalMetadata', 'DeviceTree', 'GFX', 'KernelCache', 'LLB', 'OS', 'RTP', 'Rap,RTKitOS', 'Rap,SoftwareBinaryDsp1', 'RestoreDeviceTree', 'RestoreKernelCache', 'RestoreRTP', 'RestoreRamDisk', 'RestoreSEP', 'RestoreTrustCache', 'SEP', 'SIO', 'StaticTrustCache', 'SystemVolume', 'ftap', 'ftsp', 'iBEC', 'iBSS', 'iBoot', 'rfta', 'rfts']
+  DeviceTree: Path=Firmware/all_flash/DeviceTree.b520ap.im4p
+  KernelCache: Path=kernelcache.release.b520
+  LLB: Path=Firmware/all_flash/LLB.b520.RELEASE.im4p
+  RestoreDeviceTree: Path=Firmware/all_flash/DeviceTree.b520ap.im4p
+  RestoreKernelCache: Path=kernelcache.release.b520
+  RestoreRTP: Path=Firmware/rtpfw.im4p
+  RestoreRamDisk: Path=094-55401-084.dmg
+  RestoreSEP: Path=Firmware/all_flash/sep-firmware.b520.RELEASE.im4p
+  RestoreTrustCache: Path=Firmware/094-55401-084.dmg.trustcache
+  SEP: Path=Firmware/all_flash/sep-firmware.b520.RELEASE.im4p
+  iBEC: Path=Firmware/dfu/iBEC.b520.RELEASE.im4p
+  iBSS: Path=Firmware/dfu/iBSS.b520.RELEASE.im4p
+--- Identity b520ap Erase Recovery Customer Install
+  Manifest keys sample: ['ACIBT', 'ACIWIFI', 'AOP', 'Ap,SystemVolumeCanonicalMetadata', 'DeviceTree', 'GFX', 'KernelCache', 'OS', 'RestoreKernelCache', 'RestoreRamDisk', 'RestoreTrustCache', 'SIO', 'StaticTrustCache', 'SystemVolume', 'iBEC', 'iBSS']
+  DeviceTree: Path=Firmware/all_flash/DeviceTree.b520ap.im4p
+  KernelCache: Path=kernelcache.release.b520
+  RestoreKernelCache: Path=kernelcache.release.b520
+  RestoreRamDisk: Path=094-56310-084.dmg
+  RestoreTrustCache: Path=Firmware/094-56310-084.dmg.trustcache
+  iBEC: Path=Firmware/dfu/iBEC.b520.RELEASE.im4p
+  iBSS: Path=Firmware/dfu/iBSS.b520.RELEASE.im4p

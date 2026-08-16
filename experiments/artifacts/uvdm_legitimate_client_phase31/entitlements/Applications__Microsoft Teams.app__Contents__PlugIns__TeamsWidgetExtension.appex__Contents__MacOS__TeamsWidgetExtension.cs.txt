@@ -1,0 +1,23 @@
+Executable=/Applications/Microsoft Teams.app/Contents/PlugIns/TeamsWidgetExtension.appex/Contents/MacOS/TeamsWidgetExtension
+Identifier=com.microsoft.teams2.widgetextension
+Format=bundle with Mach-O universal (x86_64 arm64)
+CodeDirectory v=20500 size=1104 flags=0x10000(runtime) hashes=22+8 location=embedded
+Hash type=sha256 size=32
+CandidateCDHash sha256=0db1759e75a8d92f08d457cf39087c50e8026791
+CandidateCDHashFull sha256=0db1759e75a8d92f08d457cf39087c50e8026791091c7bb45d98b6352128876d
+Hash choices=sha256
+CMSDigest=0db1759e75a8d92f08d457cf39087c50e8026791091c7bb45d98b6352128876d
+CMSDigestType=2
+Launch Constraints:
+	Has Self Launch Constraints
+CDHash=0db1759e75a8d92f08d457cf39087c50e8026791
+Signature size=9012
+Authority=Developer ID Application: Microsoft Corporation (UBF8T346G9)
+Authority=Developer ID Certification Authority
+Authority=Apple Root CA
+Timestamp=15 Apr 2026 at 7:09:50 AM
+Info.plist entries=21
+TeamIdentifier=UBF8T346G9
+Runtime Version=26.2.0
+Sealed Resources version=2 rules=13 files=55
+Internal requirements count=1 size=196

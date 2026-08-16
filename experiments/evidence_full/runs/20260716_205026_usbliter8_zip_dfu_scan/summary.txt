@@ -1,0 +1,75 @@
+usbliter8.zip static DFU usability scan — public summary
+=======================================================
+
+NOTE:
+Foreign upstream source was removed from this public archive.
+See EXTRACT_INVENTORY.json for path/size/SHA-256 of the historically
+scanned tree, THIRD_PARTY.md / patches/usbliter8-homepod-changes.patch
+for reproducible rebuild, and CONCLUSION.md for findings.
+
+Analytical findings retained:
+
+- Target match requires USB idVendor==0x05AC and idProduct==0x1227.
+- BootedOS 0x12B0 and Recovery 0x1281 are rejected by device_identify.
+- PortDFU 0xF014 is not matched by this zip tree.
+- Dedicated t8006 paths/resources were present in the scanned tree:
+  resources/descriptors_t8006.h
+  resources/shellcode_t8006.h
+  resources/handler_t8006.h
+  t8020_t8006_shellcode/targets/t8006/offsets.h
+  usb_req_handler/targets/t8006/offsets.h
+- Observed SecureROM offset family in analysis notes: 0x1801....
+- Entry into SecureROM DFU is a prerequisite; the zip does not create
+  consumer coldboot/soft entry by itself.
+
+DFU-related references observed in the scan log:
+usbliter8/main.c:195:    usb_bus_wait_for_device();
+usbliter8/exploit.c:77:struct dev_identify_ctx {
+usbliter8/exploit.c:83:int device_identify_internal(bus_t *b, void *_ctx) {
+usbliter8/exploit.c:89:    struct dev_identify_ctx *ctx = _ctx;
+usbliter8/exploit.c:104:    if (dev_desc.idVendor != 0x5AC || dev_desc.idProduct != 0x1227) {
+usbliter8/exploit.c:105:        INFO("VID:0x%04X PID:0x%04X is not an Apple DFU device", dev_desc.idVendor, dev_desc.idProduct);
+usbliter8/exploit.c:152:    INFO("got Apple DFU device:");
+usbliter8/exploit.c:167:int device_identify(uint16_t *cpid, bool *pwnd) {
+usbliter8/exploit.c:168:    struct dev_identify_ctx ctx = {0};
+usbliter8/exploit.c:170:    int ret = usb_bus_execute(device_identify_internal, &ctx, DEFAULT_USB_TIMEOUT);
+usbliter8/exploit.c:183:static uint32_t t8020_t8006_overwrite[0xC00 / 4] = { 0 };
+usbliter8/exploit.c:186:static uint32_t t8020_t8006_shellcode[0x400 / 4] = { 0 };
+usbliter8/exploit.c:262:        hs = pio_usb_bus_wait_handshake(pp);
+usbliter8/exploit.c:319:// ======================== T8020 & T8006 stuff ========================
+usbliter8/exploit.c:321:// This is common for both T8020 & T8006
+usbliter8/exploit.c:324:struct t8020_t8006_config {
+usbliter8/exploit.c:332:    void (*create_overwrite)(struct t8020_t8006_config *);
+usbliter8/exploit.c:333:    void (*create_shellcode)(struct t8020_t8006_config *);
+usbliter8/exploit.c:340:void t8020_create_overwrite(struct t8020_t8006_config *config) {
+usbliter8/exploit.c:344:    SET64(t8020_t8006_overwrite, ov_start, 0x19c028b18, 0x10000FC30);
+usbliter8/exploit.c:347:    SET64(t8020_t8006_overwrite, ov_start, 0x19c028b58, 0x19C028D00);   // X19
+usbliter8/exploit.c:348:    SET64(t8020_t8006_overwrite, ov_start, 0x19c028b68, 0x100007510);   // next LR - load W8
+usbliter8/exploit.c:349:    SET64(t8020_t8006_overwrite, ov_start, 0x19c028d00, 0x19C018400);   // set X19 value for store
+usbliter8/exploit.c:352:    SET64(t8020_t8006_overwrite, ov_start, 0x19c028b78, 0x239100b14);   // X19 - write addr for next step
+usbliter8/exploit.c:353:    SET64(t8020_t8006_overwrite, ov_start, 0x19c028b88, 0x100007358);   // next LR - store W8 to X19
+usbliter8/exploit.c:356:    SET64(t8020_t8006_overwrite, ov_start, 0x19c028ba8, 0x10000e2bc);   // next LR - load W0
+usbliter8/exploit.c:357:    SET64(t8020_t8006_overwrite, ov_start, 0x19c028b90, 0x19c028d00);   // X20 - delay addr - 8
+usbliter8/exploit.c:358:    SET32(t8020_t8006_overwrite, ov_start, 0x19c028d08, TASK_SLEEP_US); // set delay value
+usbliter8/exploit.c:361:    SET64(t8020_t8006_overwrite, ov_start, 0x19c028bd8, 0x100003948);    // next LR - BLR X19
+usbliter8/exploit.c:362:    SET64(t8020_t8006_overwrite, ov_start, 0x19c028bc8, 0x100009880);    // X19 - task_sleep()
+usbliter8/exploit.c:365:    SET64(t8020_t8006_overwrite, ov_start, 0x19c028c28, 0x1000088B0);    // next LR - escalate to EL1
+usbliter8/exploit.c:366:    SET64(t8020_t8006_overwrite, ov_start, 0x19c028c00, 0x19C034000);    // X22
+usbliter8/exploit.c:367:    SET64(t8020_t8006_overwrite, ov_start, 0x19c028bf8, 0x19C034000);    // X23
+usbliter8/exploit.c:368:    SET64(t8020_t8006_overwrite, ov_start, 0x19c028bf0, 0x100000200);    // X24 - lol
+usbliter8/exploit.c:371:    SETMANY(t8020_t8006_overwrite, ov_start, 0x19c029400, ov_descriptors_t8020, sizeof(ov_descriptors_t8020));
+usbliter8/exploit.c:374:void t8020_create_shellcode(struct t8020_t8006_config *config) {
+usbliter8/exploit.c:378:    SETMANY(t8020_t8006_shellcode, shc_start, shc_base, shellcode_t8020, sizeof(shellcode_t8020));
+usbliter8/exploit.c:381:    SET32(t8020_t8006_shellcode, shc_start, shc_base + sizeof(shellcode_t8020) - 0x10, aligned);
+usbliter8/exploit.c:382:    SETMANY(t8020_t8006_shellcode, shc_start, shc_base + sizeof(shellcode_t8020), handler_t8020, sizeof(handler_t8020));
+usbliter8/exploit.c:385:struct t8020_t8006_config t8020_config = {
+usbliter8/exploit.c:401:#include "resources/descriptors_t8006.h"
+usbliter8/exploit.c:402:#include "resources/shellcode_t8006.h"
+usbliter8/exploit.c:403:#include "resources/handler_t8006.h"
+usbliter8/exploit.c:405:void t8006_create_overwrite(struct t8020_t8006_config *config) {
+usbliter8/exploit.c:409:    SET64(t8020_t8006_overwrite, ov_start, 0x1801d8b18, 0x10000FBB8);
+usbliter8/exploit.c:412:    SET64(t8020_t8006_overwrite, ov_start, 0x1801d8b58, 0x1801d8d00);   // X19
+usbliter8/exploit.c:413:    SET64(t8020_t8006_overwrite, ov_start, 0x1801d8b68, 0x100008048);   // next LR - load W8
+usbliter8/exploit.c:414:    SET64(t8020_t8006_overwrite, ov_start, 0x1801d8d00, 0x1801C8400);   // set X19 value for store
+usbliter8/exploit.c:417:    SET64(t8020_t8006_overwrite, ov_start, 0x1801d8b78, 0x230100B14);   // X19 - write addr for next step
+usbliter8/exploit.c:418:    SET64(t8020_t8006_overwrite, ov_start, 0x1801d8b88, 0x10000771C);   // next LR - store W8 to X19

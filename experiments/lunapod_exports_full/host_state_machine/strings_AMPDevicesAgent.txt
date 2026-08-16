@@ -1,0 +1,181 @@
+NSt3__110__function6__funcIZN15CRawIPodHandler46PromptRecoveryModeUpdateOrRestoreDelayedActionEjE3$_0NS_9allocatorIS3_EEFvR13AskUserParamsEEE
+NSt3__110__function6__funcIZZN15CRawIPodHandler46PromptRecoveryModeUpdateOrRestoreDelayedActionEjENK3$_0clER13AskUserParamsEUlNS_10shared_ptrI8JRDialogEEsE_NS_9allocatorIS9_EEFvS8_sEEE
+ZZN15CRawIPodHandler46PromptRecoveryModeUpdateOrRestoreDelayedActionEjENK3$_0clER13AskUserParamsEUlNSt3__110shared_ptrI8JRDialogEEsE_
+ZN15CRawIPodHandler46PromptRecoveryModeUpdateOrRestoreDelayedActionEjE3$_0
+NSt3__110__function6__funcIZN15CRawIPodHandler46PromptRecoveryModeUpdateOrRestoreDelayedActionEjE3$_1NS_9allocatorIS3_EEFNS_10shared_ptrI12ProgressInfoEEvEEE
+ZN15CRawIPodHandler46PromptRecoveryModeUpdateOrRestoreDelayedActionEjE3$_1
+NSt3__110__function6__funcIZN15CRawIPodHandler46PromptRecoveryModeUpdateOrRestoreDelayedActionEjE3$_2NS_9allocatorIS3_EEFNS_10shared_ptrI12ProgressInfoEEvEEE
+ZN15CRawIPodHandler46PromptRecoveryModeUpdateOrRestoreDelayedActionEjE3$_2
+objectIDForBootedOSDevice:
+objectIDForDevice:onlyBootedOSMode:onlySetupComplete:
+processRequestBlockOnMainThread:forDevice:onlyBootedOSMode:waitForDevice:withTimeoutBlock:
+setRecoveryModeTitle:
+kRestoringWaitingForDFUToSecondDFURestore
+kRestoringWaitingForSecondDFUAppearance
+kRestoringWaitingForSecondDFUToRecoveryModeRestore
+kRestoringWaitingForRecoveryModeAppearance
+kRestoringWaitingForRecoveryToSecondRecoveryModeRestore
+kRestoringWaitingForSecondRecoveryModeAppearance
+kRestoringWaitingForSecondRecoveryToRestoreModeRestore
+kRestoringWaitingForRestoreModeAppearance
+kRestoringWaitingForRestoreModeRestore
+kRestoringPreparingForReboot
+kRestoringWaitingForPostRebootDFUOrRecoveryModeAppearance
+kRestoringWaitingForMobileRestoreRestore
+kRestoringWaitingForMobileRestoreCommitStashBag
+AMPDevicesAgent: Using MobileRestore state machine
+AMRestorableDeviceSetLogFileURL(mRestorableDeviceRef, logFileCFURL, ((CFStringRef) __builtin___CFStringMakeConstantString ("" "HostLogType" "")))
+AMPDevicesAgent: Using iTunes state machine
+AMPDevicesAgent: Ignoring device with ECID %llu; waiting for ECID %llu
+mState == kRestoringWaitingForMobileRestoreCommitStashBag
+(mState == kRestoringWaitingForDFUToSecondDFURestore) || (mState == kRestoringWaitingForSecondDFUToRecoveryModeRestore) || (mState == kRestoringWaitingForRecoveryToSecondRecoveryModeRestore) || (mState == kRestoringWaitingForSecondRecoveryToRestoreModeRestore) || (mState == kRestoringWaitingForRestoreModeRestore)
+error != kAMRestoreNoError || thisController->mOptionsDictionary != nullptr
+restorableDeviceState != kAMRestorableDeviceStateUnknown
+(mState == kUpdating) || (mState == kRestoringWaitingForRecoveryModeAppearance) || (mState == kRestoringWaitingForMobileRestoreRestore)
+AMPDevicesAgent: Entering recovery mode, device %p
+::AMRecoveryModeDeviceSetAutoBoot(mRecoveryDeviceRef, false) == kAMRestoreNoError
+::AMRecoveryModeDeviceReboot(mRecoveryDeviceRef) == kAMRestoreNoError
+AMPDevicesAgent: Waiting for post-restore appearance
+::AMRecoveryModeDeviceSetAutoBoot(recoveryDeviceRef, true) == kAMRestoreNoError
+::AMRecoveryModeDeviceReboot(recoveryDeviceRef) == kAMRestoreNoError
+SupportedProductTypeIDs
+productTypeIDsDictionary != nullptr
+productTypeIDsArray != nullptr
+productTypeIDNumber != nullptr
+((mobileDeviceDFUProductTypeID != 0) && (mobileDeviceRecoveryProductTypeID == 0)) || ((mobileDeviceDFUProductTypeID == 0) && (mobileDeviceRecoveryProductTypeID != 0))
+MobileDeviceReverseDFUProductTypeIDs
+JRCFTypeGetUInt32(value, &dfuOneProductTypeID)
+deviceUpdaterFamilyInfo.mobileDeviceRecoveryProductTypeID == 0
+(deviceUpdaterFamilyInfo.mobileDeviceDFUProductTypeID != 0) || (deviceUpdaterFamilyInfo.mobileDeviceRecoveryProductTypeID != 0)
+(deviceSoftwareType == kDeviceSoftwareTypeCarrierInfo) || (deviceUpdaterFamilyInfo.mobileDeviceDFUProductTypeID != 0)
+productTypeIDString != nullptr
+outRecoveryProductTypeID != nullptr
+recoveryProductTypeIDsDictionary != nullptr
+sAFCVolumeRestoreModeAppearanceCallback == nullptr
+sAFCVolumeRestoreModeAppearanceCallback == callback
+AudioAccessory
+restoring; waiting for queue
+updating; waiting for queue
+download only; waiting for queue
+restoring; waiting for download
+updating; waiting for download
+download only; waiting for download
+restoring; waiting for controller
+updating; waiting for controller
+waiting for prompt to unlock device user flow
+(mState == kRestoringWaitingForQueue) || (mState == kUpdatingWaitingForQueue) || (mState == kDownloadOnlyWaitingForQueue)
+(mState == kDownloadOnlyWaitingForDownload) || (mState == kUpdatingWaitingForDownload) || (mState == kRestoringWaitingForDownload)
+mState != kRestoring
+mNextState == kRestoring || mNextState == kRestoringWaitingForDownload
+state == kRestoring || state == kRestoringWaitingForDownload
+(isRetry == false && (mState == kRestoringWaitingForDownload || mState == kUpdatingWaitingForDownload || mState == kDownloadOnlyWaitingForDownload)) || (isRetry && (mState == kRestoringWaitingForController || mState == kUpdatingWaitingForController))
+mState == kRestoringWaitingForDownload || mState == kUpdatingWaitingForDownload || mState == kDownloadOnlyWaitingForDownload
+(mState == kUpdatingWaitingForDownload) || (mState == kRestoringWaitingForDownload) || (mState == kUpdatingWaitingForController) || (mState == kRestoringWaitingForController)
+Device Class
+AMRestorableDeviceCopyRestoreModeDevice
+AMDeviceEnterRecovery failed (0x%08X)
+recoveryProductTypeID != 0
+mAMRestorableClientID != kMobileDeviceAMRestorableInvalidClientID
+::AMRestorableDeviceUnregisterForNotifications( mAMRestorableClientID )
+mRestorableBootedOSDevicesArray != nullptr
+deviceEvent == kAMRestorableDeviceEventDiscovered || deviceEvent == kAMRestorableDeviceEventDisappeared
+handler.mAMRestorableClientID != kMobileDeviceAMRestorableInvalidClientID
+productTypeID != 0
+BootedOS
+AMRestorableDeviceEnableExtraDFUDevices(deviceInfoDictionaryArray)
+(UInt32)(device->deviceInfo.versionInfo.dfuProductTypeID != 0) + (UInt32)(device->deviceInfo.versionInfo.recoveryProductTypeID != 0) == 1
+Request %{public}s(%d) was cancelled while waiting for privacy acknowledgement.
+restore> waiting for SyncAllowed from AirTraffic
+airtraffic> waiting for ReadyForSync for device %{public}@
+airtraffic> got Ping for device %{public}@ waiting for ReadyForSync
+airtraffic> timed out waiting for ReadyForSync for device %{public}@
+airtraffic> sync canceled waiting for ReadyForSync for device %{public}@
+airtraffic> waiting for AssetManifest or SyncFinished for device %{public}@, current state is %{public}s
+airtraffic> got Ping for device %{public}@ waiting for AssetManifest or SyncFinished
+airtraffic> timed out waiting for AssetManifest or SyncFinished for device %{public}@
+airtraffic> sync canceled waiting for AssetManifest or SyncFinished for device %{public}@
+airtraffic> timed out waiting for metadata sync to complete for device %{public}@
+airtraffic> sync canceled waiting for metadata sync to complete for device %{public}@
+waiting for %d seconds for device %p to unlock
+ignoring kAMDeviceAttached retry for device class "%{public}@"
+ignoring kAMDeviceAttached action for unknown device class "%{public}@"
+framework connection timed out waiting for device
+perf> waiting for track "%{public}s" to finish transcoding
+waiting for library to load
+sync> waiting for sync fiber
+sync> waiting for speech generation
+sync> waiting for AirTraffic sync operations fiber
+sync> waiting for AirTraffic asset copy fiber
+sync> waiting for device to be retained
+sync> done waiting for device to be retained
+sync> waiting for device to be retained on same fiber!
+sync> timed out waiting for com.apple.itunes.lock_sync lock
+sync> start waiting for com.apple.itunes.lock_sync lock
+sync> end waiting for com.apple.itunes.lock_sync lock
+backup> found backup with device class "%{public}@"
+timed out waiting for iPod to unmount!
+activation> timed out waiting for activation info for device %{public}@
+support> timed out waiting for device %{public}@ to %{public}s
+support> ignoring unknown device class for device %{public}@ (%p)
+unknown device class "%{public}@"
+unknown family ID; using MobileRestore
+Failed to register for MobileRestore notifications!
+Failed to unregister with MobileRestore!
+%{public}s of ECID 0x%016llX product type ID 0x%x %{public}s mode; %{public}susing MobileRestore
+Duplicate BootedOS appearance!
+Waiting for completion of outstanding Library Change commands... Queue size:%d ActiveCmd type:%s
+client connection timed out waiting for device %{public}@
+device %{public}@ not in booted OS mode (%d)
+unsupported device class
+_AMDFUModeDeviceCopyAuthInstallPreflightOptions
+_AMDFUModeDeviceGetECID
+_AMDFUModeDeviceGetLocationID
+_AMDFUModeDeviceGetProductID
+_AMDFUModeDeviceGetProductType
+_AMDFUModeDeviceGetSecurityEpoch
+_AMDFUModeDeviceRequestAbbreviatedSendSync
+_AMDeviceEnterRecovery
+_AMRecoveryModeDeviceCopyAuthInstallPreflightOptions
+_AMRecoveryModeDeviceCopyIMEI
+_AMRecoveryModeDeviceCopySerialNumber
+_AMRecoveryModeDeviceGetECID
+_AMRecoveryModeDeviceGetLocationID
+_AMRecoveryModeDeviceGetProductType
+_AMRecoveryModeDeviceGetSecurityEpoch
+_AMRecoveryModeDeviceReboot
+_AMRecoveryModeDeviceRequestAbbreviatedSendSync
+_AMRecoveryModeDeviceSetAutoBoot
+_AMRestorableCommitStashBagWithManifest
+_AMRestorableDeviceCopyAMDevice
+_AMRestorableDeviceCopyDFUModeDevice
+_AMRestorableDeviceCopyDefaultRestoreOptions
+_AMRestorableDeviceCopyProductString
+_AMRestorableDeviceCopyRecoveryModeDevice
+_AMRestorableDeviceCopySerialNumber
+_AMRestorableDeviceEnableExtraDFUDevices
+_AMRestorableDeviceGetBoardID
+_AMRestorableDeviceGetChipID
+_AMRestorableDeviceGetECID
+_AMRestorableDeviceGetProductType
+_AMRestorableDeviceGetState
+_AMRestorableDeviceRegisterForNotifications
+_AMRestorableDeviceRegisterForNotificationsForDevices
+_AMRestorableDeviceRestore
+_AMRestorableDeviceSetLogFileURL
+_AMRestorableDeviceTriggerUpdateForBoardAndChipIDWithPrompt
+_AMRestorableDeviceUnregisterForNotifications
+_AMRestorableGetCheckpointData
+_AMRestorableGetIdentifyingErrorCode
+_AMRestorableSetLogLevel
+_AMRestoreCreateDefaultOptions
+_AMRestoreDisableFileLogging
+_AMRestoreEnableExtraDFUDevices
+_AMRestoreEnableFileLogging
+_AMRestoreModeDeviceCopyEcid
+_AMRestoreModeDeviceCreate
+_AMRestoreModeGetLastFailureLog
+_AMRestorePerformDFURestore
+_AMRestorePerformRecoveryModeRestore
+_AMRestorePerformRestoreModeRestore
+_AMRestoreRegisterForDeviceNotifications
+_AMRestoreSetLogLevel

@@ -1,0 +1,21 @@
+Executable=/usr/libexec/hidd
+Identifier=com.apple.hidd
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=615 flags=0x0(none) hashes=9+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=2c468c05237ea74a1e165f0bb154f37477950e13
+CandidateCDHashFull sha256=2c468c05237ea74a1e165f0bb154f37477950e13664311d955d87ac8e5e08312
+Hash choices=sha256
+CMSDigest=2c468c05237ea74a1e165f0bb154f37477950e13664311d955d87ac8e5e08312
+CMSDigestType=2
+CDHash=2c468c05237ea74a1e165f0bb154f37477950e13
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 4:21:10 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=64

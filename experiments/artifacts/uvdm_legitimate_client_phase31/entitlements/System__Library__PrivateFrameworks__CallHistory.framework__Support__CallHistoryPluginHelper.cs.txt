@@ -1,0 +1,21 @@
+Executable=/System/Library/PrivateFrameworks/CallHistory.framework/Support/CallHistoryPluginHelper
+Identifier=com.apple.CallHistoryPluginHelper
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=762 flags=0x0(none) hashes=13+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=49fd83b59f012a04a6554f86a23ede5464158ed6
+CandidateCDHashFull sha256=49fd83b59f012a04a6554f86a23ede5464158ed6882e243a3a34915500810146
+Hash choices=sha256
+CMSDigest=49fd83b59f012a04a6554f86a23ede5464158ed6882e243a3a34915500810146
+CMSDigestType=2
+CDHash=49fd83b59f012a04a6554f86a23ede5464158ed6
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=14 Nov 2025 at 7:10:38 AM
+Info.plist entries=16
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=84

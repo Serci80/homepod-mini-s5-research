@@ -1,0 +1,60 @@
+%@ %@ not found in RemotePairing KVS; falling back to lockdown remote service.
+%s:%d %s invalid USBMuxListenerRef %p
+%s:%d USBMuxIntNewSocket failed.
+%s:%d USBMuxRecvWithTimeout failed
+%s:%d USBMuxSendWithTimeout failed sending body of %d bytes: %d
+%s:%d USBMuxSendWithTimeout failed sending header of %d bytes: %d
+/index.phparrival of-jssdk'));managed toincompletecasualtiescompletionChristiansSeptember arithmeticproceduresmight haveProductionit appearsPhilosophyfriendshipleading togiving thetoward theguaranteeddocumentedcolor:#000video gamecommissionreflectingchange theassociatedsans-serifonkeypress; padding:He was theunderlyingtypically , and the srcElementsuccessivesince the should be networkingaccountinguse of thelower thanshows that</span>
+/var/db/lockdown/
+27AMRestoreMuxedDeviceChannel
+27AMRestoreMuxedDeviceMessage
+29AMRestoreMuxedInternalChannel
+29AMRestoreMuxedInternalMessage
+33AMRestoreMuxedDeviceRamrodChannel
+33AMRestoreMuxedDeviceRamrodMessage
+@24@0:8^{_AMDeviceNotificationContext={__CFRuntimeBase=QAQ}i^{__CFArray}^{USBMuxListener}^{__CFRunLoopSource}{_opaque_pthread_mutex_t=q[56c]}^vBBBBBBB^?^v}16
+@32@0:8^{_AMDeviceNotificationContext={__CFRuntimeBase=QAQ}i^{__CFArray}^{USBMuxListener}^{__CFRunLoopSource}{_opaque_pthread_mutex_t=q[56c]}^vBBBBBBB^?^v}16^i24
+A recoverable network failure occurred
+AMRestoreMuxed.cpp
+ASRServerHandleConnection failure is possibly-recoverable network error
+An unrecoverable network failure occurred, device may be activation locked
+Attempted to install a Beta profile over lockdown connection.
+AudioAccessory
+AudioAccessory1,1
+AudioAccessory1,2
+AudioAccessory5,1
+AudioAccessory6,1
+AudioAccessory99,1
+AudioAccessory99,2
+Authenticated, attaching network paired device.
+Can't copy lockdown value from NULL device
+Connecting to lockdown-less device is unsupported.
+Could not connect to lockdown port (%d) on device %d - %@: 0x%08x (%s)
+Device '%@' appeared on the network.
+Device '%@' disappeared from the network.
+Device class does not support lockdown: '%@'.
+Device is booted and lockdown responded.
+Device's network address doesn't fit in sockaddr.
+DisableRestoreModeUSBMux
+DiscoveredByMux
+Error from lockdown: %@
+Failed to connect to device for lockdown query
+Failed to connect to lockdownd (device %d): 0x%x (%s).
+Failed to convert network URL's to file URL's
+Failed to create normalized network URL
+Failed to create pairable network device: %s %@
+Failed to create paired network device: %s %@
+Failed to get hardware model from lockdown
+Failed to get local URL for network URL:%@
+Failed to get lockdownForwardingPort (watch lockdown services unavailable) from %@
+Failed to get scheme from network URL
+Failed to get value from lockdown for device (%{public}@): 0x%08x (%{public}@)
+Failed to handle device appearing on network: 0x%08x (%s)
+Failed to handle device disappearing from network: 0x%08x (%s)
+Failed to send message to lockdown: %s
+Failed to start service via AppleUSBDeviceMux: 0x%08x (%s)
+First message is not a protocol upgrade, assuming Mux socket
+Found RSD device which supports lockdown, ignoring
+Ignoring USBMux device at 0x%08x: supports RemoteServiceDiscovery.
+Ignoring USBMux device at 0x%08x: supports newer protocols.
+Ignoring USBMux device at 0x%08x: unsupported device type (%d).

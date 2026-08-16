@@ -1,0 +1,21 @@
+Executable=/Applications/iMovie.app/Contents/PlugIns/Compressor/CompressorKit.bundle/Contents/Frameworks/Qmaster.framework/Versions/A/Frameworks/SwampUI.framework/Versions/A/SwampUI
+Identifier=com.apple.qmaster.SwampUI
+Format=bundle with Mach-O universal (x86_64 arm64)
+CodeDirectory v=20400 size=1853 flags=0x0(none) hashes=51+3 location=embedded
+Hash type=sha256 size=32
+CandidateCDHash sha1=1dcfb2722e5d78c8a60e942693f4a01815addbc8
+CandidateCDHashFull sha1=1dcfb2722e5d78c8a60e942693f4a01815addbc8
+CandidateCDHash sha256=ec09dac30c46262951591700f2c3a2dc22b9f9b6
+CandidateCDHashFull sha256=ec09dac30c46262951591700f2c3a2dc22b9f9b6117b5d752cc624310d1b6396
+Hash choices=sha1,sha256
+CMSDigest=acbf4411ba7e1b7d3214f2d1ff0f3b878a4b29afd58d3ff3ac4353d4ad25ba01
+CMSDigestType=2
+CDHash=ec09dac30c46262951591700f2c3a2dc22b9f9b6
+Signature size=4797
+Authority=Apple Mac OS Application Signing
+Authority=Apple Worldwide Developer Relations Certification Authority
+Authority=Apple Root CA
+Info.plist entries=21
+TeamIdentifier=PTN9T2S29T
+Sealed Resources version=2 rules=13 files=66
+Internal requirements count=1 size=228

@@ -1,0 +1,21 @@
+Executable=/System/Library/PrivateFrameworks/Categories.framework/Versions/A/XPCServices/CategoriesService.xpc/Contents/MacOS/CategoriesService
+Identifier=com.apple.ctcategories.service
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=1111 flags=0x0(none) hashes=24+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=517dc528d9508c7f3860d26a41a18f193720029d
+CandidateCDHashFull sha256=517dc528d9508c7f3860d26a41a18f193720029d5de807878113612fc905cd30
+Hash choices=sha256
+CMSDigest=517dc528d9508c7f3860d26a41a18f193720029d5de807878113612fc905cd30
+CMSDigestType=2
+CDHash=517dc528d9508c7f3860d26a41a18f193720029d
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 4:44:07 AM
+Info.plist entries=21
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=80

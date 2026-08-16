@@ -1,0 +1,17 @@
+iOS_DDI
+tvOS_DDI
+watchOS_DDI
+xrOS_DDI
+/Library/Developer/DeveloperDiskImages
+/Library/Developer/DeveloperDiskImages/watchOS_DDI
+/Library/Developer/DeveloperDiskImages/watchOS_DDI/Restore
+/Library/Developer/DeveloperDiskImages/watchOS_DDI/Restore/Firmware
+/Library/Developer/DeveloperDiskImages/tvOS_DDI
+/Library/Developer/DeveloperDiskImages/tvOS_DDI/Restore
+/Library/Developer/DeveloperDiskImages/tvOS_DDI/Restore/Firmware
+/Library/Developer/DeveloperDiskImages/xrOS_DDI
+/Library/Developer/DeveloperDiskImages/xrOS_DDI/Restore
+/Library/Developer/DeveloperDiskImages/xrOS_DDI/Restore/Firmware
+/Library/Developer/DeveloperDiskImages/iOS_DDI
+/Library/Developer/DeveloperDiskImages/iOS_DDI/Restore
+/Library/Developer/DeveloperDiskImages/iOS_DDI/Restore/Firmware

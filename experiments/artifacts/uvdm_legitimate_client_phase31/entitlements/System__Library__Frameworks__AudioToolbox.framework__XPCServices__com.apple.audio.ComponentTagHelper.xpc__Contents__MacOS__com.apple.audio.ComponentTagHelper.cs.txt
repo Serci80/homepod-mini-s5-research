@@ -1,0 +1,21 @@
+Executable=/System/Library/Frameworks/AudioToolbox.framework/XPCServices/com.apple.audio.ComponentTagHelper.xpc/Contents/MacOS/com.apple.audio.ComponentTagHelper
+Identifier=com.apple.audio.ComponentTagHelper
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=763 flags=0x0(none) hashes=13+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=000ace22b63bfe91b3be92873c790bf7c20dabc7
+CandidateCDHashFull sha256=000ace22b63bfe91b3be92873c790bf7c20dabc7e742a9622e3ff7a0d768778f
+Hash choices=sha256
+CMSDigest=000ace22b63bfe91b3be92873c790bf7c20dabc7e742a9622e3ff7a0d768778f
+CMSDigestType=2
+CDHash=000ace22b63bfe91b3be92873c790bf7c20dabc7
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:07:10 AM
+Info.plist entries=21
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=84

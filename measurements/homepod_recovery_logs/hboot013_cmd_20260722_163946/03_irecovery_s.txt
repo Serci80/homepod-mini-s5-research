@@ -1,0 +1,2 @@
+===== 3) irecovery -s (non-interactive probe) =====
+(eval):26: command not found: timeout

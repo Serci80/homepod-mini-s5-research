@@ -1,0 +1,21 @@
+Executable=/Applications/ChatGPT.app/Contents/Frameworks/Sparkle.framework/Versions/B/XPCServices/Downloader.xpc/Contents/MacOS/Downloader
+Identifier=org.sparkle-project.DownloaderService
+Format=bundle with Mach-O universal (x86_64 arm64)
+CodeDirectory v=20500 size=945 flags=0x10000(runtime) hashes=18+7 location=embedded
+Hash type=sha256 size=32
+CandidateCDHash sha256=994b758f63357cd685b7796ea4e95e7538414d01
+CandidateCDHashFull sha256=994b758f63357cd685b7796ea4e95e7538414d0115a6e5d42d01124240d6ae7f
+Hash choices=sha256
+CMSDigest=994b758f63357cd685b7796ea4e95e7538414d0115a6e5d42d01124240d6ae7f
+CMSDigestType=2
+CDHash=994b758f63357cd685b7796ea4e95e7538414d01
+Signature size=9046
+Authority=Developer ID Application: OpenAI OpCo, LLC (2DC432GLL2)
+Authority=Developer ID Certification Authority
+Authority=Apple Root CA
+Timestamp=30 Jul 2026 at 6:45:27 PM
+Info.plist entries=23
+TeamIdentifier=2DC432GLL2
+Runtime Version=26.5.0
+Sealed Resources version=2 rules=13 files=0
+Internal requirements count=1 size=200

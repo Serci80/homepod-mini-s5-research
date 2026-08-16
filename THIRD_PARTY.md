@@ -90,7 +90,7 @@ Für diesen Schritt wurde macvdmtool verwendet. Das ursprüngliche Tool ist nich
 
 - **Originalprojekt:** doronz88/pymobiledevice3
 - **Quelle:** https://github.com/doronz88/pymobiledevice3
-- **verwendete Version:** lokale Version nicht abschließend festgehalten
+- **verwendete Version:** `9.36.0` (aus archivierter lokaler `dist-info`-Metadatei wiederhergestellt)
 - **Zweck:** TSS-/Restore-/IRecv-Abläufe und personalisierte Recovery-Komponenten.
 - **verwendete Funktion:** IRecv, Restore-Objekte und TSS-bezogene Abläufe.
 - **beobachtetes Ergebnis:** offizielle iBSS/iBEC-/Restore-Uploadketten konnten experimentell ausgeführt werden.
@@ -100,7 +100,7 @@ Für diesen Schritt wurde macvdmtool verwendet. Das ursprüngliche Tool ist nich
 
 - **Originalprojekt:** NewRo1/ipsw_parser
 - **Quelle:** https://github.com/NewRo1/ipsw_parser
-- **verwendete Version:** nicht abschließend festgehalten
+- **verwendete Version:** `1.7.3` (Paketname `ipsw-parser`, aus archivierter lokaler `dist-info`-Metadatei wiederhergestellt)
 - **Zweck:** BuildManifest-/IPSW-Strukturen lesen und Komponenten auswählen.
 - **beobachtetes Ergebnis:** passende b520ap-Erase-Identities und Komponentpfade wurden ermittelt.
 - **Bestandteil dieses Verzeichnisses:** nein.

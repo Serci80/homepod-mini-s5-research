@@ -1,0 +1,5 @@
+Usage: pymobiledevice3 developer dvt ls [OPTIONS] PATH
+Try 'pymobiledevice3 developer dvt ls -h' for help.
+╭─ Error ──────────────────────────────────────────────────────────────────────╮
+│ Missing argument 'PATH'.                                                     │
+╰──────────────────────────────────────────────────────────────────────────────╯

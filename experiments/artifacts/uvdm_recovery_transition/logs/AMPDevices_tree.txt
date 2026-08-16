@@ -1,0 +1,80 @@
+/System/Library/PrivateFrameworks/AMPDevices.framework/Versions/A/_CodeSignature/CodeResources
+/System/Library/PrivateFrameworks/AMPDevices.framework/Versions/A/Resources/de.lproj/iPod License.rtf
+/System/Library/PrivateFrameworks/AMPDevices.framework/Versions/A/Resources/de.lproj/iOS License.rtf
+/System/Library/PrivateFrameworks/AMPDevices.framework/Versions/A/Resources/iPod17-Orange.icns
+/System/Library/PrivateFrameworks/AMPDevices.framework/Versions/A/Resources/iPodTZData.dat
+/System/Library/PrivateFrameworks/AMPDevices.framework/Versions/A/Resources/SidebariPodClassic.icns
+/System/Library/PrivateFrameworks/AMPDevices.framework/Versions/A/Resources/iPod2.icns
+/System/Library/PrivateFrameworks/AMPDevices.framework/Versions/A/Resources/SidebariPodNano3.icns
+/System/Library/PrivateFrameworks/AMPDevices.framework/Versions/A/Resources/he.lproj/iPod License.rtf
+/System/Library/PrivateFrameworks/AMPDevices.framework/Versions/A/Resources/he.lproj/iOS License.rtf
+/System/Library/PrivateFrameworks/AMPDevices.framework/Versions/A/Resources/iPod18-Silver.icns
+/System/Library/PrivateFrameworks/AMPDevices.framework/Versions/A/Resources/iPod9-Black.icns
+/System/Library/PrivateFrameworks/AMPDevices.framework/Versions/A/Resources/iPod130-Blue.icns
+/System/Library/PrivateFrameworks/AMPDevices.framework/Versions/A/Resources/ar.lproj/iPod License.rtf
+/System/Library/PrivateFrameworks/AMPDevices.framework/Versions/A/Resources/ar.lproj/iOS License.rtf
+/System/Library/PrivateFrameworks/AMPDevices.framework/Versions/A/Resources/SidebariPhone1.icns
+/System/Library/PrivateFrameworks/AMPDevices.framework/Versions/A/Resources/el.lproj/iPod License.rtf
+/System/Library/PrivateFrameworks/AMPDevices.framework/Versions/A/Resources/el.lproj/iOS License.rtf
+/System/Library/PrivateFrameworks/AMPDevices.framework/Versions/A/Resources/ja.lproj/iPod License.rtf
+/System/Library/PrivateFrameworks/AMPDevices.framework/Versions/A/Resources/ja.lproj/iOS License.rtf
+/System/Library/PrivateFrameworks/AMPDevices.framework/Versions/A/Resources/iPod16-Green.icns
+/System/Library/PrivateFrameworks/AMPDevices.framework/Versions/A/Resources/iPod15-Pink.icns
+/System/Library/PrivateFrameworks/AMPDevices.framework/Versions/A/Resources/iPod11-Silver.icns
+/System/Library/PrivateFrameworks/AMPDevices.framework/Versions/A/Resources/en.lproj/iPod License.rtf
+/System/Library/PrivateFrameworks/AMPDevices.framework/Versions/A/Resources/en.lproj/iOS License.rtf
+/System/Library/PrivateFrameworks/AMPDevices.framework/Versions/A/Resources/iPod133-Orange.icns
+/System/Library/PrivateFrameworks/AMPDevices.framework/Versions/A/Resources/iPod5-White.icns
+/System/Library/PrivateFrameworks/AMPDevices.framework/Versions/A/Resources/iPod18-Pink.icns
+/System/Library/PrivateFrameworks/AMPDevices.framework/Versions/A/Resources/uk.lproj/iPod License.rtf
+/System/Library/PrivateFrameworks/AMPDevices.framework/Versions/A/Resources/uk.lproj/iOS License.rtf
+/System/Library/PrivateFrameworks/AMPDevices.framework/Versions/A/Resources/es_419.lproj/iPod License.rtf
+/System/Library/PrivateFrameworks/AMPDevices.framework/Versions/A/Resources/es_419.lproj/iOS License.rtf
+/System/Library/PrivateFrameworks/AMPDevices.framework/Versions/A/Resources/iPod3-Green.icns
+/System/Library/PrivateFrameworks/AMPDevices.framework/Versions/A/Resources/iPod133D-Gold.icns
+/System/Library/PrivateFrameworks/AMPDevices.framework/Versions/A/Resources/zh_CN.lproj/iPod License.rtf
+/System/Library/PrivateFrameworks/AMPDevices.framework/Versions/A/Resources/zh_CN.lproj/iOS License.rtf
+/System/Library/PrivateFrameworks/AMPDevices.framework/Versions/A/Resources/PhotoKitImport.loctable
+/System/Library/PrivateFrameworks/AMPDevices.framework/Versions/A/Resources/iPod3-Gold.icns
+/System/Library/PrivateFrameworks/AMPDevices.framework/Versions/A/Resources/iPod130F-Blue.icns
+/System/Library/PrivateFrameworks/AMPDevices.framework/Versions/A/Resources/es.lproj/iPod License.rtf
+/System/Library/PrivateFrameworks/AMPDevices.framework/Versions/A/Resources/es.lproj/iOS License.rtf
+/System/Library/PrivateFrameworks/AMPDevices.framework/Versions/A/Resources/SidebariPodShuffle1.icns
+/System/Library/PrivateFrameworks/AMPDevices.framework/Versions/A/Resources/iPod132-Pink.icns
+/System/Library/PrivateFrameworks/AMPDevices.framework/Versions/A/Resources/iPod17-Blue.icns
+/System/Library/PrivateFrameworks/AMPDevices.framework/Versions/A/Resources/iPod15-Red.icns
+/System/Library/PrivateFrameworks/AMPDevices.framework/Versions/A/Resources/iPod130-Silver.icns
+/System/Library/PrivateFrameworks/AMPDevices.framework/Versions/A/Resources/iPod9-Blue.icns
+/System/Library/PrivateFrameworks/AMPDevices.framework/Versions/A/Resources/iPod132-Green.icns
+/System/Library/PrivateFrameworks/AMPDevices.framework/Versions/A/Resources/da.lproj/iPod License.rtf
+/System/Library/PrivateFrameworks/AMPDevices.framework/Versions/A/Resources/da.lproj/iOS License.rtf
+/System/Library/PrivateFrameworks/AMPDevices.framework/Versions/A/Resources/iPod11-Black.icns
+/System/Library/PrivateFrameworks/AMPDevices.framework/Versions/A/Resources/iPod18-Purple.icns
+/System/Library/PrivateFrameworks/AMPDevices.framework/Versions/A/Resources/iPod16-Black.icns
+/System/Library/PrivateFrameworks/AMPDevices.framework/Versions/A/Resources/it.lproj/iPod License.rtf
+/System/Library/PrivateFrameworks/AMPDevices.framework/Versions/A/Resources/it.lproj/iOS License.rtf
+/System/Library/PrivateFrameworks/AMPDevices.framework/Versions/A/Resources/iPod133-Silver.icns
+/System/Library/PrivateFrameworks/AMPDevices.framework/Versions/A/Resources/iPod130C-Red.icns
+/System/Library/PrivateFrameworks/AMPDevices.framework/Versions/A/Resources/iPod3-Blue.icns
+/System/Library/PrivateFrameworks/AMPDevices.framework/Versions/A/Resources/iPod130F-Gold.icns
+/System/Library/PrivateFrameworks/AMPDevices.framework/Versions/A/Resources/sk.lproj/iPod License.rtf
+/System/Library/PrivateFrameworks/AMPDevices.framework/Versions/A/Resources/sk.lproj/iOS License.rtf
+/System/Library/PrivateFrameworks/AMPDevices.framework/Versions/A/Resources/SidebariPodTouch1.icns
+/System/Library/PrivateFrameworks/AMPDevices.framework/Versions/A/Resources/iPod9-Green.icns
+/System/Library/PrivateFrameworks/AMPDevices.framework/Versions/A/Resources/DeviceReportViewController.loctable
+/System/Library/PrivateFrameworks/AMPDevices.framework/Versions/A/Resources/iPod133B-DarkGray.icns
+/System/Library/PrivateFrameworks/AMPDevices.framework/Versions/A/Resources/pt_PT.lproj/iPod License.rtf
+/System/Library/PrivateFrameworks/AMPDevices.framework/Versions/A/Resources/pt_PT.lproj/iOS License.rtf
+/System/Library/PrivateFrameworks/AMPDevices.framework/Versions/A/Resources/iPod18-Yellow.icns
+/System/Library/PrivateFrameworks/AMPDevices.framework/Versions/A/Resources/iPod18-Red.icns
+/System/Library/PrivateFrameworks/AMPDevices.framework/Versions/A/Resources/iPod11B-Black.icns
+/System/Library/PrivateFrameworks/AMPDevices.framework/Versions/A/Resources/SidebariPadMini.icns
+/System/Library/PrivateFrameworks/AMPDevices.framework/Versions/A/Resources/iPod7-White.icns
+/System/Library/PrivateFrameworks/AMPDevices.framework/Versions/A/Resources/iPod18-DarkGray.icns
+/System/Library/PrivateFrameworks/AMPDevices.framework/Versions/A/Resources/iPod133B-Green.icns
+/System/Library/PrivateFrameworks/AMPDevices.framework/Versions/A/Resources/iPod18A-Red.icns
+/System/Library/PrivateFrameworks/AMPDevices.framework/Versions/A/Resources/SidebariPodNano5.icns
+/System/Library/PrivateFrameworks/AMPDevices.framework/Versions/A/Resources/iPod4-BlackRed.icns
+/System/Library/PrivateFrameworks/AMPDevices.framework/Versions/A/Resources/iPod133D-Blue.icns
+/System/Library/PrivateFrameworks/AMPDevices.framework/Versions/A/Resources/iPod6-Black.icns
+/System/Library/PrivateFrameworks/AMPDevices.framework/Versions/A/Resources/ms.lproj/iPod License.rtf

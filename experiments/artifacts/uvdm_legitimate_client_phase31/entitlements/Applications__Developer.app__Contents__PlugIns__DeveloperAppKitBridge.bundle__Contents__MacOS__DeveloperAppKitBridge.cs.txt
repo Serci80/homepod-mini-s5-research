@@ -1,0 +1,22 @@
+Executable=/Applications/Developer.app/Contents/PlugIns/DeveloperAppKitBridge.bundle/Contents/MacOS/DeveloperAppKitBridge
+Identifier=developer.apple.DeveloperAppKitBridge
+Format=bundle with Mach-O universal (x86_64 arm64)
+CodeDirectory v=20500 size=657 flags=0x10000(runtime) hashes=13+3 location=embedded
+Hash type=sha256 size=32
+CandidateCDHash sha1=ddb421837a63a792b5f08b430dd6627cc2a2b411
+CandidateCDHashFull sha1=ddb421837a63a792b5f08b430dd6627cc2a2b411
+CandidateCDHash sha256=dc868624743a00ddecf1163ea2f6a5ffbb58d1bf
+CandidateCDHashFull sha256=dc868624743a00ddecf1163ea2f6a5ffbb58d1bf1b6816b87ed4692fadbaa213
+Hash choices=sha1,sha256
+CMSDigest=12564468d986595b880402c2b9bf771ff35ef7aaad74f9940c3e651819b15865
+CMSDigestType=2
+CDHash=dc868624743a00ddecf1163ea2f6a5ffbb58d1bf
+Signature size=4797
+Authority=Apple Mac OS Application Signing
+Authority=Apple Worldwide Developer Relations Certification Authority
+Authority=Apple Root CA
+Info.plist entries=21
+TeamIdentifier=9JA89QQLNQ
+Runtime Version=15.5.0
+Sealed Resources version=2 rules=13 files=1
+Internal requirements count=1 size=240

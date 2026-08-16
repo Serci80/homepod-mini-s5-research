@@ -1,0 +1,21 @@
+Executable=/System/Library/CoreServices/UAUPlugins/MessagesAccountUpdater.bundle/Contents/MacOS/MessagesAccountUpdater
+Identifier=com.apple.MessagesAccountUpdater
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=633 flags=0x0(none) hashes=13+3 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=5afc314b3729780ef54183d10251b6b88c41ff8f
+CandidateCDHashFull sha256=5afc314b3729780ef54183d10251b6b88c41ff8f7f722aec2abf3c4f230c5da4
+Hash choices=sha256
+CMSDigest=5afc314b3729780ef54183d10251b6b88c41ff8f7f722aec2abf3c4f230c5da4
+CMSDigestType=2
+CDHash=5afc314b3729780ef54183d10251b6b88c41ff8f
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=11 Nov 2025 at 9:35:21 AM
+Info.plist entries=22
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=80

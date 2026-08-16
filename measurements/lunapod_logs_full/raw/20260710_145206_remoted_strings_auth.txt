@@ -1,0 +1,22 @@
+%{public}@> Unexpected or missing entitlement in service definition
+Bogus request: client missing entitlement
+Client is lack of entitlement
+Entitlement
+EntitlementOverride
+RequireEntitlement
+T*,N,V_entitlement
+_entitlement
+com.apple.private.RemoteServiceDiscovery.compute-platform
+com.apple.private.RemoteServiceDiscovery.device-admin
+com.apple.remoted.compute-platform
+compute-platform-tls-requirement
+device_get_service: Client lacks privilege to find service with name %{public}s (client="%{public}s")
+device_get_service: GET query with no name key
+device_get_service: Returning service "%{public}s" (client="%{public}s")
+device_get_service: Unable to find service with name %{public}s (client="%{public}s")
+entitlement
+forbidden-remote-device-admin
+get_device
+get_service
+setAvailableService:
+setEntitlement:

@@ -1,0 +1,2 @@
+start_utc=2026-07-15T18:33:56Z label=POWER total=180s interval=10s
+end_utc=2026-07-15T18:37:00Z

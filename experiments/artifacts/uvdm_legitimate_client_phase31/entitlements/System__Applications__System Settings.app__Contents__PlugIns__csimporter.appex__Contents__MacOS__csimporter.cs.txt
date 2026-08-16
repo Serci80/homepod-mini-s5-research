@@ -1,0 +1,21 @@
+Executable=/System/Applications/System Settings.app/Contents/PlugIns/csimporter.appex/Contents/MacOS/csimporter
+Identifier=com.apple.systempreferences.SpotlightIndexExtension
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=9388 flags=0x0(none) hashes=282+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=a4d7574a46680339903c42c3cd331c4c64db1c56
+CandidateCDHashFull sha256=a4d7574a46680339903c42c3cd331c4c64db1c56472214d2cb5e39b222c72105
+Hash choices=sha256
+CMSDigest=a4d7574a46680339903c42c3cd331c4c64db1c56472214d2cb5e39b222c72105
+CMSDigestType=2
+CDHash=a4d7574a46680339903c42c3cd331c4c64db1c56
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 7:18:42 AM
+Info.plist entries=19
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=100

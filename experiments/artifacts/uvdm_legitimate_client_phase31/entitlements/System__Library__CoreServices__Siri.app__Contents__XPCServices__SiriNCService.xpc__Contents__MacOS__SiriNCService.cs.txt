@@ -1,0 +1,21 @@
+Executable=/System/Library/CoreServices/Siri.app/Contents/XPCServices/SiriNCService.xpc/Contents/MacOS/SiriNCService
+Identifier=com.apple.SiriNCService
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=2032 flags=0x0(none) hashes=53+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=8356162b8d6479adf7613ecb651f72bc65d7d2f9
+CandidateCDHashFull sha256=8356162b8d6479adf7613ecb651f72bc65d7d2f9591c6cfdc8c98f2948af3de4
+Hash choices=sha256
+CMSDigest=8356162b8d6479adf7613ecb651f72bc65d7d2f9591c6cfdc8c98f2948af3de4
+CMSDigestType=2
+CDHash=8356162b8d6479adf7613ecb651f72bc65d7d2f9
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 8:53:18 AM
+Info.plist entries=23
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=72

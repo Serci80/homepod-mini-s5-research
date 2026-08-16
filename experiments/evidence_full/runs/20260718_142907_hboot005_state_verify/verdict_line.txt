@@ -1,0 +1,1 @@
+REF_COMPARE: USB=0x1281 => Recovery per H-BOOT-004

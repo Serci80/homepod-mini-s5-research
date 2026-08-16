@@ -18,7 +18,7 @@
 | MTU | 1500 |
 | Media | `autoselect (100baseTX <full-duplex>)` |
 | MAC | `[REDACTED-MAC]` |
-| IPv4 | `169.254.154.125` / Netmask `0xffff0000` (`255.255.0.0`) / Broadcast `169.254.255.255` |
+| IPv4 | `<PRIVATE_IP>` / Netmask `0xffff0000` (`255.255.0.0`) / Broadcast `<PRIVATE_IP>` |
 | IPv6 | Link-Local vorhanden (`fe80::…%en11`, im Log geschwärzt) |
 | Options | `VLAN_MTU,CHANNEL_IO` |
 
@@ -48,8 +48,8 @@
 | Ziel | Interface | Beleg |
 |------|-----------|-------|
 | `169.254` (link#21) | en11 | vorhanden |
-| `169.254.154.125/32` | en11 | Host-Route der lokalen IPv4 |
-| `169.254.117.139` | en11 | Host-Route zu Peer-IP |
+| `<PRIVATE_IP>/32` | en11 | Host-Route der lokalen IPv4 |
+| `<PRIVATE_IP>` | en11 | Host-Route zu Peer-IP |
 | `224.0.0/4` | en11 | Multicast |
 | `255.255.255.255/32` | en11 | Broadcast |
 | `fe80::%en11/64` | en11 | IPv6 Link-Local Netz |
@@ -61,7 +61,7 @@
 
 | Feld | Wert |
 |------|------|
-| Peer auf en11 | `169.254.117.139` (`manuela.local`) — MAC `[REDACTED-MAC]` |
+| Peer auf en11 | `<PRIVATE_IP>` (`<DEVICE_NAME>.local`) — MAC `[REDACTED-MAC]` |
 | Peer/Gateway auf en12 (IPv4 ARP) | kein Eintrag |
 | Default-Gateway auf en11/en12 | kein Eintrag |
 
@@ -101,8 +101,8 @@
 
 ## C. Interpretation
 
-1. en11 und en12 sind aktiv und haben MTU 1500; en11 trägt eine IPv4-Link-Local-Adresse im Netz `169.254.0.0/16`, en12 nur IPv6-Link-Local.
-2. Auf en11 ist ein IPv4-Peer sichtbar (`169.254.117.139` / `manuela.local`) inklusive Host-Route und ARP-Eintrag. Das ist ein Peer, kein klassisches Default-Gateway.
+1. en11 und en12 sind aktiv und haben MTU 1500; en11 trägt eine IPv4-Link-Local-Adresse im Netz `<PRIVATE_IP>/16`, en12 nur IPv6-Link-Local.
+2. Auf en11 ist ein IPv4-Peer sichtbar (`<PRIVATE_IP>` / `<DEVICE_NAME>.local`) inklusive Host-Route und ARP-Eintrag. Das ist ein Peer, kein klassisches Default-Gateway.
 3. en11/en12 erscheinen nicht in `networksetup -listallhardwareports`; die Interfaces existieren dennoch in `ifconfig`/`netstat`.
 4. usbmuxd und audioaccessoryd laufen. Ob sie aktuell Sockets über en11/en12 halten, ist mit den ausgeführten `lsof`-Befehlen ohne erhöhte Rechte nicht belegt.
 5. Frühere USB-Diagnose (separater Bericht) zeigte usbmuxd als Owner von Interface 0 (Apple USB Multiplexor), nicht als Owner der NCM-Data-Interfaces; die NCM-Interfaces en11/en12 sind davon getrennt zu betrachten.

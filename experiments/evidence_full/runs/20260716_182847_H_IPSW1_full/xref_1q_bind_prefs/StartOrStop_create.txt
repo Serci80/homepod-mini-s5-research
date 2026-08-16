@@ -1,0 +1,107 @@
+   • Loading symbol cache file...
+
+__StartOrStopServersIfNeeded
+0x1aa5245d0:  7f 23 03 d5   pacibsp
+0x1aa5245d4:  ff c3 01 d1   sub	sp, sp, #0x70
+0x1aa5245d8:  f6 57 04 a9   stp	x22, x21, [sp, #0x40]
+0x1aa5245dc:  f4 4f 05 a9   stp	x20, x19, [sp, #0x50]
+0x1aa5245e0:  fd 7b 06 a9   stp	fp, lr, [sp, #0x60]
+0x1aa5245e4:  fd 83 01 91   add	fp, sp, #0x60
+0x1aa5245e8:  f3 03 00 aa   mov	x19, x0
+0x1aa5245ec:  28 db 1e f0   adrp	x8, 0x1e808b000
+0x1aa5245f0:  08 e9 44 f9   ldr	x8, [x8, #0x9d0] ; _ptr.___stack_chk_guard
+0x1aa5245f4:  08 01 40 f9   ldr	x8, [x8]
+0x1aa5245f8:  a8 83 1d f8   stur	x8, [fp, #-0x28]
+0x1aa5245fc:  00 4c 40 f9   ldr	x0, [x0, #0x98]
+0x1aa524600:  c4 1d 25 90   adrp	x4, 0x1f48dc000
+0x1aa524604:  84 80 31 91   add	x4, x4, #0xc60 ; _ptr.__NSCFConstantString
+0x1aa524608:  f0 f7 ff d0   adrp	x16, 0x1aa422000
+0x1aa52460c:  10 22 01 91   add	x16, x16, #0x48 ; _APReceiverSystemInfoCopyProperty
+0x1aa524610:  f0 23 c1 da   paciza	x16
+0x1aa524614:  e2 03 10 aa   mov	x2, x16
+0x1aa524618:  01 00 80 d2   mov	x1, #0
+0x1aa52461c:  23 00 80 52   mov	w3, #0x1
+0x1aa524620:  05 00 80 d2   mov	x5, #0
+0x1aa524624:  06 00 80 d2   mov	x6, #0
+0x1aa524628:  ca 58 15 95   bl	_CFObjectGetPropertyInt64Sync_stub
+0x1aa52462c:  e0 11 00 b4   cbz	x0, loc_1aa524868 ; ⤵ 0x23c
+0x1aa524630:  68 f2 41 39   ldrb	w8, [x19, #0x7c]
+0x1aa524634:  28 2d 00 35   cbnz	w8, loc_1aa524bd8 ; ⤵ 0x5a4
+0x1aa524638:  61 12 42 79   ldrh	w1, [x19, #0x108]
+0x1aa52463c:  e0 03 13 aa   mov	x0, x19
+0x1aa524640:  9a 03 00 94   bl	__CreateHTTPServerForPort
+0x1aa524644:  60 22 00 f9   str	x0, [x19, #0x40]
+0x1aa524648:  68 d2 43 39   ldrb	w8, [x19, #0xf4]
+0x1aa52464c:  28 01 00 34   cbz	w8, loc_1aa524670 ; ⤵ 0x24
+0x1aa524650:  e0 03 13 aa   mov	x0, x19
+0x1aa524654:  01 71 82 52   mov	w1, #0x1388
+0x1aa524658:  94 03 00 94   bl	__CreateHTTPServerForPort
+0x1aa52465c:  60 2a 00 f9   str	x0, [x19, #0x50]
+0x1aa524660:  e0 03 13 aa   mov	x0, x19
+0x1aa524664:  81 77 83 52   mov	w1, #0x1bbc
+0x1aa524668:  90 03 00 94   bl	__CreateHTTPServerForPort
+0x1aa52466c:  60 2e 00 f9   str	x0, [x19, #0x58]
+0x1aa524670:  ; loc_1aa524670
+0x1aa524670:  68 c2 43 39   ldrb	w8, [x19, #0xf0]
+0x1aa524674:  88 00 00 34   cbz	w8, loc_1aa524684 ; ⤵ 0x10
+0x1aa524678:  60 05 00 d0   adrp	x0, 0x1aa5d2000
+0x1aa52467c:  00 1c 29 91   add	x0, x0, #0xa47 ; "/tmp/AirTunes/resources"
+0x1aa524680:  58 5d 15 95   bl	_RemovePath_stub
+0x1aa524684:  ; loc_1aa524684
+0x1aa524684:  68 ca 43 39   ldrb	w8, [x19, #0xf2]
+0x1aa524688:  08 06 00 34   cbz	w8, loc_1aa524748 ; ⤵ 0xc0
+0x1aa52468c:  16 6e 8c 52   mov	w22, #0x6370
+0x1aa524690:  36 8c ac 72   movk	w22, #0x6461, lsl #0x10
+0x1aa524694:  42 93 8f d2   mov	x2, #0x7c9a
+0x1aa524698:  c2 9e b5 f2   movk	x2, #0xacf6, lsl #0x10
+0x1aa52469c:  02 08 c0 f2   movk	x2, #0x40, lsl #0x20
+0x1aa5246a0:  e2 21 e0 f2   movk	x2, #0x10f, lsl #0x30
+0x1aa5246a4:  20 00 80 52   mov	w0, #0x1
+0x1aa5246a8:  01 c0 94 52   mov	w1, #0xa600
+0x1aa5246ac:  45 5f 15 95   bl	_malloc_type_calloc_stub
+0x1aa5246b0:  00 2e 00 b4   cbz	x0, loc_1aa524c70 ; ⤵ 0x5c0
+0x1aa5246b4:  f4 03 00 aa   mov	x20, x0
+0x1aa5246b8:  f5 03 00 aa   mov	x21, x0
+0x1aa5246bc:  b6 86 00 b8   str	w22, [x21], #0x8
+0x1aa5246c0:  e0 03 15 aa   mov	x0, x21
+0x1aa5246c4:  01 00 80 d2   mov	x1, #0
+0x1aa5246c8:  56 60 15 95   bl	_pthread_mutex_init_stub
+0x1aa5246cc:  80 2e 00 35   cbnz	w0, loc_1aa524c9c ; ⤵ 0x5d0
+0x1aa5246d0:  95 26 00 f9   str	x21, [x20, #0x48]
+0x1aa5246d4:  95 42 01 91   add	x21, x20, #0x50
+0x1aa5246d8:  e0 03 15 aa   mov	x0, x21
+0x1aa5246dc:  01 00 80 d2   mov	x1, #0
+0x1aa5246e0:  34 60 15 95   bl	_pthread_cond_init_stub
+0x1aa5246e4:  c0 2e 00 35   cbnz	w0, loc_1aa524cbc ; ⤵ 0x5d8
+0x1aa5246e8:  95 42 00 f9   str	x21, [x20, #0x80]
+0x1aa5246ec:  80 62 02 91   add	x0, x20, #0x98
+0x1aa5246f0:  c8 5c 15 95   bl	_NetSocket_Create_stub
+0x1aa5246f4:  40 2f 00 35   cbnz	w0, loc_1aa524cdc ; ⤵ 0x5e8
+0x1aa5246f8:  95 22 02 91   add	x21, x20, #0x88
+0x1aa5246fc:  d0 00 00 b0   adrp	x16, 0x1aa53d000
+0x1aa524700:  10 62 22 91   add	x16, x16, #0x898 ; __AirTunesDACPClient_Thread
+0x1aa524704:  f0 23 c1 da   paciza	x16
+0x1aa524708:  e2 03 10 aa   mov	x2, x16
+0x1aa52470c:  e0 03 15 aa   mov	x0, x21
+0x1aa524710:  01 00 80 d2   mov	x1, #0
+0x1aa524714:  e3 03 14 aa   mov	x3, x20
+0x1aa524718:  7d 81 01 94   bl	j__pthread_create
+0x1aa52471c:  40 2f 00 35   cbnz	w0, loc_1aa524d04 ; ⤵ 0x5e8
+0x1aa524720:  95 4a 00 f9   str	x21, [x20, #0x90]
+0x1aa524724:  08 3d 23 f0   adrp	x8, 0x1f0cc7000
+0x1aa524728:  14 a1 05 f9   str	x20, [x8, #0xb40]
+0x1aa52472c:  88 02 40 b9   ldr	w8, [x20]
+0x1aa524730:  1f 01 16 6b   cmp	w8, w22
+0x1aa524734:  a1 2a 00 54   b.ne	loc_1aa524c88 ; ⤵ 0x554
+0x1aa524738:  10 00 00 b0   adrp	x16, 0x1aa525000
+0x1aa52473c:  10 92 16 91   add	x16, x16, #0x5a4
+0x1aa524740:  f0 23 c1 da   paciza	x16
+0x1aa524744:  90 ce 0a a9   stp	x16, x19, [x20, #0xa8]
+0x1aa524748:  ; loc_1aa524748
+0x1aa524748:  e0 03 13 aa   mov	x0, x19
+0x1aa52474c:  09 fe ff 97   bl	0x1aa523f70
+0x1aa524750:  e0 03 13 aa   mov	x0, x19
+0x1aa524754:  57 fe ff 97   bl	0x1aa5240b0
+0x1aa524758:  68 e6 43 39   ldrb	w8, [x19, #0xf9]
+0x1aa52475c:  54 d7 1e b0   adrp	x20, 0x1e800d000
+

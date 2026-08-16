@@ -1,0 +1,21 @@
+Executable=/usr/libexec/ASPCarryLog
+Identifier=com.apple.ASPCarryLog
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=8590 flags=0x2000(library-validation) hashes=258+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=432162cab14299842c3966dd0c8f147127afd81a
+CandidateCDHashFull sha256=432162cab14299842c3966dd0c8f147127afd81aaa59ec7cbe089334d8bfb8e6
+Hash choices=sha256
+CMSDigest=432162cab14299842c3966dd0c8f147127afd81aaa59ec7cbe089334d8bfb8e6
+CMSDigestType=2
+CDHash=432162cab14299842c3966dd0c8f147127afd81a
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:32:17 AM
+Info.plist entries=13
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=72

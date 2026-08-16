@@ -1,0 +1,21 @@
+Executable=/usr/libexec/swift/swift-backtrace
+Identifier=com.apple.swift-backtrace
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=2930 flags=0x0(none) hashes=86+2 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=a6d8cdf4b9306e3ce21e793ce3e795560c63399b
+CandidateCDHashFull sha256=a6d8cdf4b9306e3ce21e793ce3e795560c63399bf790b36edff798d3a9c5cff1
+Hash choices=sha256
+CMSDigest=a6d8cdf4b9306e3ce21e793ce3e795560c63399bf790b36edff798d3a9c5cff1
+CMSDigestType=2
+CDHash=a6d8cdf4b9306e3ce21e793ce3e795560c63399b
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=31 Oct 2025 at 11:16:43 PM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=76

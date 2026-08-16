@@ -1,0 +1,14 @@
+vid=0x05ac
+pid=0x1227
+method=libusb_control_transfer GET_DESCRIPTOR only
+set_interface=NO
+set_configuration=NO
+claim_interface=NO
+dfu_class_requests=NO
+device_descriptor_len=18
+iManufacturer=2
+iProduct=3
+iSerialNumber=4
+bNumConfigurations=1
+langid=0x0409
+raw_descriptors_len=329

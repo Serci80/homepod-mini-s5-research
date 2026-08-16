@@ -1,0 +1,21 @@
+Executable=/System/Library/PrivateFrameworks/FindMyMac.framework/XPCServices/com.apple.HasTRB.xpc/Contents/MacOS/com.apple.HasTRB
+Identifier=com.apple.HasTRB
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=809 flags=0x0(none) hashes=19+3 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=e4599f1e8e95c81359d1653859879923873d601b
+CandidateCDHashFull sha256=e4599f1e8e95c81359d1653859879923873d601b4ef4814f06b83eab48377a53
+Hash choices=sha256
+CMSDigest=e4599f1e8e95c81359d1653859879923873d601b4ef4814f06b83eab48377a53
+CMSDigestType=2
+CDHash=e4599f1e8e95c81359d1653859879923873d601b
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:07:34 AM
+Info.plist entries=22
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=64

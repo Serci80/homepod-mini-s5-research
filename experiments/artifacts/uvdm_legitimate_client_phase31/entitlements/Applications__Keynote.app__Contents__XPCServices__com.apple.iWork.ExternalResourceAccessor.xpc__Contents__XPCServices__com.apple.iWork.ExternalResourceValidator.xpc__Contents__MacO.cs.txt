@@ -1,0 +1,21 @@
+Executable=/Applications/Keynote.app/Contents/XPCServices/com.apple.iWork.ExternalResourceAccessor.xpc/Contents/XPCServices/com.apple.iWork.ExternalResourceValidator.xpc/Contents/MacOS/com.apple.iWork.ExternalResourceValidator
+Identifier=com.apple.iWork.ExternalResourceValidator
+Format=bundle with Mach-O universal (x86_64 arm64)
+CodeDirectory v=20400 size=813 flags=0x0(none) hashes=14+7 location=embedded
+Hash type=sha256 size=32
+CandidateCDHash sha1=a08715e8a27eacc4c6573137d31a045c80e51e34
+CandidateCDHashFull sha1=a08715e8a27eacc4c6573137d31a045c80e51e34
+CandidateCDHash sha256=d2ed40d65a61b17636bfef5cf793e4474ec878b9
+CandidateCDHashFull sha256=d2ed40d65a61b17636bfef5cf793e4474ec878b977ff3aea86e72547a7f6d182
+Hash choices=sha1,sha256
+CMSDigest=536695a6d674d42119f28f91ad3376f07d4bf6c5ae099167887eb08e98cb41d2
+CMSDigestType=2
+CDHash=d2ed40d65a61b17636bfef5cf793e4474ec878b9
+Signature size=4797
+Authority=Apple Mac OS Application Signing
+Authority=Apple Worldwide Developer Relations Certification Authority
+Authority=Apple Root CA
+Info.plist entries=21
+TeamIdentifier=74J34U3R6X
+Sealed Resources version=2 rules=13 files=2
+Internal requirements count=1 size=244

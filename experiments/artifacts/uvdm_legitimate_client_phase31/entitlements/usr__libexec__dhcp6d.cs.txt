@@ -1,0 +1,21 @@
+Executable=/usr/libexec/dhcp6d
+Identifier=com.apple.dhcp6d
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=777 flags=0x0(none) hashes=19+2 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=acd65deec444b6bf05f747f2da0997ab710a9812
+CandidateCDHashFull sha256=acd65deec444b6bf05f747f2da0997ab710a98129eaa98756ac7145fbf1d8b42
+Hash choices=sha256
+CMSDigest=acd65deec444b6bf05f747f2da0997ab710a98129eaa98756ac7145fbf1d8b42
+CMSDigestType=2
+CDHash=acd65deec444b6bf05f747f2da0997ab710a9812
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 4:23:46 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=64

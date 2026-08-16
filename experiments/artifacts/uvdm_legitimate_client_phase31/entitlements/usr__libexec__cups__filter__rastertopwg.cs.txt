@@ -1,0 +1,21 @@
+Executable=/usr/libexec/cups/filter/rastertopwg
+Identifier=com.apple.rastertopwg
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=462 flags=0x0(none) hashes=9+2 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=0588904d03e0ebd2fd0c140eb9d75dae6022d46f
+CandidateCDHashFull sha256=0588904d03e0ebd2fd0c140eb9d75dae6022d46f1d4107ec100fff570c162833
+Hash choices=sha256
+CMSDigest=0588904d03e0ebd2fd0c140eb9d75dae6022d46f1d4107ec100fff570c162833
+CMSDigestType=2
+CDHash=0588904d03e0ebd2fd0c140eb9d75dae6022d46f
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 4:57:24 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=72

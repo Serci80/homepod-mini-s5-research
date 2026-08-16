@@ -1,0 +1,139 @@
+======== kernelcache_decompressed.strings.txt ========
+ QDRD
+"AppleSynopsysMIPIDSIController::_sacGenerateFrequencyList: failed to generate any valid frequencies" @%s:%d
+"AppleSynopsysMIPIDSIController::_sacGenerateFrequencyList: kSACMaxFrequencyCount exceeded" @%s:%d
+"AppleSynopsysMIPIDSIController::_sacGenerateFrequencyList: unsupported SAC Version (%d)" @%s:%d
+"AppleSynopsysMIPIDSIController::_waitPhyStatus timeout " "(status & 0x%08x) %s 0x%08x\n" @%s:%d
+"AppleSynopsysMIPIDSIController::enableInterfaceGated : MIPI PLL Failed to lock: 0x%08x" @%s:%d
+"AppleSynopsysMIPIDSIController::start AppleARMFunctionSlowAdaptiveClockingAggressor::withProvider() LPM failed" @%s:%d
+"AppleSynopsysMIPIDSIController::start AppleARMFunctionSlowAdaptiveClockingAggressor::withProvider() failed" @%s:%d
+"AppleSynopsysMIPIDSIController::start Could not create lock" @%s:%d
+"AppleSynopsysMIPIDSIController::start Not enough information to enable SAC " @%s:%d
+"AppleSynopsysMIPIDSIController::start _sacGenerateFrequencyList failed: %08x" @%s:%d
+"AppleSynopsysMIPIDSIController::start: Failed to create the SAC thread" @%s:%d
+"AppleSynopsysMIPIDSIController:_leaveAPIFunction usage count < 0" @%s:%d
+"Unable to initialize AppleUSBPhyServiceNotifier members" @%s:%d
+%06lu.%06u %s::%s: AppleUSBNCM host version %#x (%s)
+%lldus ** AppleUSBCController<%p> - _isRestoreOS: %s
+%lldus ** AppleUSBCController<%p> - mode = '%c%c%c%c' (looking for 'DFUf' to enable overrides)
+%lldus ** AppleUSBCController<%p>::updateCachedRegisters - _isRestoreOS: %s
+%lldus **** AppleUSBCController<%p : %p>::PowerStateThreadEntry -     statusReg.bits.plugPresent = %u, dataStatusReg.bits.DataConnection = %u, dataStatusReg.bits.DPConnection = %u, _currentPowerState = %u, _usbcEnabled = %u, _remoteWakeEnabled = %u
+%lldus **** AppleUSBCController<%p : %p>::PowerStateThreadEntry - Waiting for USBw to disable before setting Ace power state - statusReg.bits.plugPresent = %u, dataStatusReg.bits.DataConnection = %u, dataStatusReg.bits.DPConnection = %u, _currentPowerState = %u, _usbcEnabled = %u, _remoteWakeEnabled = %u
+%lldus **** AppleUSBCController<%p : %p>::hpmEnterExitFirmwareUpdateMode -     statusReg.bits.plugPresent = %u, dataStatusReg.bits.DataConnection = %u, dataStatusReg.bits.DPConnection = %u, _currentPowerState = %u, _usbcEnabled = %u, _remoteWakeEnabled = %u
+%lldus **** AppleUSBCController<%p : %p>::interruptAction(%p, %d) -     statusReg.bits.plugPresent = %u, dataStatusReg.bits.DataConnection = %u, dataStatusReg.bits.DPConnection = %u, _currentPowerState = %u, _usbcEnabled = %u, _remoteWakeEnabled = %u
+%lldus AppleUSBCController<%p : %p>::handleAccessoryDetect - _currentPowerState = %u, plugPresent: %s, _remoteWakeEnabled = %u
+%lldus AppleUSBCController<%p : %p>::handleAccessoryDetect - forcing disconnected as hardware not enabled (yet)
+%lldus AppleUSBCController<%p : %p>::setDPConfiguration - Starting setDPConfiguration.  enabled = %s.  laneMappingIndex = %u.  laneCount = %u
+%lldus AppleUSBCController<%p>::SleepThreadEntry - delaying power state change to allow USB wake to enable (or firmware update to complete)
+%lldus AppleUSBCController<%p>::SleepThreadEntry - operationMode: %s, usbMode: %u, _remoteWakeEnabled: %s
+%lldus AppleUSBCController<%p>::SleepWakeThreadEntry - enabling normal operation on Ace.  _interruptSource->enable()'d
+%lldus AppleUSBCController<%p>::configureUSBRemoteWakeup -  USB wake should now be enabled.  ACK'ing power state change.  _interruptSource->disable()'d
+%s The usbmuxd attempted to set the log level but its version supposedly doesn't support it
+%s: %s.%dbrhf_arp_pullup_failed
+%s: %s: m_pullup VLAN header failed
+%s: %s: needed to m_pullup VLAN header
+%s: %s: usb get preloads the fw is true, fEnableFwCTRR = true
+%s: ARP %s size %lu mbuf_pullup fail
+%s: IP %s size %lu mbuf_pullup fail
+%s: failed to pullup icmp6 + payload
+%s: failed to pullup icmp6 header
+%s: kAIDPDCtlMsg_PS_RDY _requestedAccessoryRdoPosition %d, _sourceCapsPending %d
+%s: kAIDPDDataMsg_Request sent kAIDPDCtlMsg_Accept, waiting for PS_RDY
+%s: m_pullup %d failed
+%s: m_pullup failed
+%s: m_pullup failed hlen %d
+%s: mbuf_pullup(%lu) failed %d
+%s::%s(): Handling Attach/Detach/AccessoryDetected/ConfigChange/USBConnectChange notification... (m_mgrPrimaryPortID: %d)
+%s::%s(): usbConnectType: %d, usbPower: %s, ignoreVbus: %s (m_mgrPrimaryPortID: %d)
+%s::%s: USB3PHY registers at virtual: %p, physical: %p
+%s::%s: USB3PHY setting - Offset 0x%08x Value 0x%08x
+%s::%s: USB3PHY_CTL registers at virtual: %p, physical: %p
+%s::%s: did not find _usb3phyRegisterMap
+%s::%s: did not find _usb3phyctlRegisterMap
+%s@%d: Async response, hdrData.length %d
+%s@%d: Async response, hdrData.length %d CagedBuffer.buffer=%p calling complete
+%s@%s: %s::%s: AppleSynopsysOTGDevice::start : failed to start provider 
+%s@%s: %s::%s: IOUSBDeviceController::hardwareException: Type: 0x%08x %s
+%s@%s: %s::%s: IOUSBDeviceController::joinPowerPlane
+%s@%s: %s::%s: ignoring kIOUSBDeviceCommandForceOffBusDisable from "%s" as we are already off bus
+%s@%s: %s::%s: received kIOUSBDeviceCommandGoOffAndOnBus from "%s"
+%s[%p]::%s() Cannot create fdrData
+%s[%p]::%s() No loadFDRDataComplete callback registered
+** AppleUSBCController<%p> - _isRestoreOS: %s
+** AppleUSBCController<%p> - mode = '%c%c%c%c' (looking for 'DFUf' to enable overrides)
+** AppleUSBCController<%p>::updateCachedRegisters - _isRestoreOS: %s
+**** AppleUSBCController<%p : %p>::PowerStateThreadEntry -     statusReg.bits.plugPresent = %u, dataStatusReg.bits.DataConnection = %u, dataStatusReg.bits.DPConnection = %u, _currentPowerState = %u, _usbcEnabled = %u, _remoteWakeEnabled = %u
+**** AppleUSBCController<%p : %p>::PowerStateThreadEntry - Waiting for USBw to disable before setting Ace power state - statusReg.bits.plugPresent = %u, dataStatusReg.bits.DataConnection = %u, dataStatusReg.bits.DPConnection = %u, _currentPowerState = %u, _usbcEnabled = %u, _remoteWakeEnabled = %u
+**** AppleUSBCController<%p : %p>::hpmEnterExitFirmwareUpdateMode -     statusReg.bits.plugPresent = %u, dataStatusReg.bits.DataConnection = %u, dataStatusReg.bits.DPConnection = %u, _currentPowerState = %u, _usbcEnabled = %u, _remoteWakeEnabled = %u
+**** AppleUSBCController<%p : %p>::interruptAction(%p, %d) -     statusReg.bits.plugPresent = %u, dataStatusReg.bits.DataConnection = %u, dataStatusReg.bits.DPConnection = %u, _currentPowerState = %u, _usbcEnabled = %u, _remoteWakeEnabled = %u
+.PDRD
+;kudC
+<key>AppleS5L8960XUSBPhy</key>
+<key>AppleSPUDCPDriver</key>
+<key>AppleSynopsysMIPIDSIController</key>
+<key>AppleSynopsysOTGDevice</key>
+<key>AppleT8006USBPhy</key>
+<key>AppleT8011USBPhy</key>
+<key>AppleUSBHostCompositeDevice</key>
+<key>UsbConnector</key>
+<key>UsbUserClientEnableDataToggleReset</key>
+<key>UsbUserClientEnableReset</key>
+<key>com.apple.driver.usb.AppleUSBHostCompositeDevice</key>
+<key>com.apple.iokit.IOUSBDeviceFamily</key>
+<key>kUSBHostDeviceEnableLPM</key>
+<string>/System/Library/Extensions/AppleSynopsysMIPIDSI.kext</string>
+<string>/System/Library/Extensions/AppleUSBDeviceMux.kext</string>
+<string>/System/Library/Extensions/AppleUSBDeviceNCM.kext</string>
+<string>/System/Library/Extensions/IOUSBDeviceFamily.kext/PlugIns/AppleSynopsysOTGDevice.kext</string>
+<string>/System/Library/Extensions/IOUSBDeviceFamily.kext</string>
+<string>/System/Library/Extensions/IOUSBHostFamily.kext/PlugIns/AppleUSBHostCompositeDevice.kext</string>
+<string>AppleNubSynopsysOTGDevice</string>
+<string>AppleS5L8960XUSBPhy</string>
+<string>AppleSPUDCPDriver</string>
+<string>AppleSynopsysMIPIDSI</string>
+<string>AppleSynopsysMIPIDSIController</string>
+<string>AppleSynopsysOTGDevice</string>
+<string>AppleT8006USBPhy</string>
+<string>AppleT8011USBPhy</string>
+<string>AppleUSBDeviceMux</string>
+<string>AppleUSBDeviceNCM</string>
+<string>AppleUSBDeviceNCMControl</string>
+<string>AppleUSBDeviceNCMData</string>
+<string>AppleUSBHostCompositeDevice</string>
+<string>AppleUSBMux</string>
+<string>AppleUSBNCMControl</string>
+<string>AppleUSBNCMControlAux</string>
+<string>AppleUSBNCMControlDirect</string>
+<string>AppleUSBNCMData</string>
+<string>AppleUSBNCMDataAux</string>
+<string>I/O Kit Driver for USB Composite Devices</string>
+<string>IOAccessoryUSBConnectShim</string>
+<string>IOUSBDevice</string>
+<string>IOUSBDeviceConfigurator</string>
+<string>IOUSBDeviceController</string>
+<string>IOUSBDeviceFamily</string>
+<string>IOUSBDeviceInterface</string>
+<string>IOUSBDeviceInterfaceReserved</string>
+<string>com.apple.driver.AppleSynopsysMIPIDSI</string>
+<string>com.apple.driver.AppleSynopsysOTGDevice</string>
+<string>com.apple.driver.AppleUSBDeviceMux</string>
+<string>com.apple.driver.AppleUSBDeviceNCM</string>
+<string>com.apple.driver.usb.AppleUSBHostCompositeDevice</string>
+--- count ---
+126
+======== iBEC.b520.RELEASE.im4p.strings.txt ========
+--- count ---
+======== iBSS.b520.RELEASE.im4p.strings.txt ========
+--- count ---
+======== kernelcache.strings.txt ========
+! Dgctl
+3DRD
+90DRD
+<ADrd
+B|DRD
+MDrD
+O.UdCh
+UDc:
+dRDa3l9i'
+gctl
+--- count ---

@@ -1,0 +1,6 @@
+      "SOPType" = "SOP"
+      "EP Length" = 76
+      "Protocol Type" = "IECS Protocol"
+      "Protocol ID" = 4
+      "SOPType" = "SOP"
+      "SOPType" = "SOP"

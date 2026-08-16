@@ -1,0 +1,80 @@
+%{public}s %u resetting self to unsatisfied: %{public}@
+%{public}s %{public}s No ethernet input frame
+%{public}s %{public}s Received ethernet frame with incorrect length %u
+%{public}s %{public}s%s<i%u:c%u:s%u> input request satisfied, not requesting new input from below: (%u frames, %u bytes)
+%{public}s Cannot use nw_ethernet_channel on inline contexts
+%{public}s Cannot use nw_ethernet_channel on inline contexts, backtrace limit exceeded
+%{public}s Cannot use nw_ethernet_channel on inline contexts, dumping backtrace:%{public}s
+%{public}s Cannot use nw_ethernet_channel on inline contexts, no backtrace
+%{public}s Failed to clear sysctl to attach fake ethernet
+%{public}s Failed to set sysctl to attach fake ethernet
+%{public}s NWPathEvaluator alloc initWithEndpoint:parameters: failed
+%{public}s NWPathEvaluator alloc initWithEndpoint:parameters: failed, backtrace limit exceeded
+%{public}s NWPathEvaluator alloc initWithEndpoint:parameters: failed, dumping backtrace:%{public}s
+%{public}s NWPathEvaluator alloc initWithEndpoint:parameters: failed, no backtrace
+%{public}s Updated path is satisfied, opening %{public}@
+%{public}s Updated path is unsatisfied, closing %{public}@
+%{public}s Wi-Fi %{public}s%{bool}d->%{bool}d%{public}s, Ethernet primary: %{bool}d->%{bool}d, VPN active: %{bool}d->%{bool}d
+%{public}s [%s: nexus instance %{public,uuid_t}.16P <fd %d>] Ethernet Channel - path not satisfied, closing flow
+%{public}s [%s: nexus instance %{public,uuid_t}.16P <fd %d>] Ethernet Channel handle update: added flow registration for nexus agent %{public,uuid_t}.16P on %s
+%{public}s [%s: nexus instance %{public,uuid_t}.16P <fd %d>] Ethernet Channel handle update: adding flow registration for nexus agent %{public,uuid_t}.16P on %s
+%{public}s [%s: nexus instance %{public,uuid_t}.16P <fd %d>] Ethernet Channel handle update: failed to create flow registration for nexus agent %{public,uuid_t}.16P on %s
+%{public}s [%s: nexus instance %{public,uuid_t}.16P <fd %d>] Ethernet Channel handle update: flow already exists
+%{public}s [%s: nexus instance %{public,uuid_t}.16P <fd %d>] Ethernet Channel handle update: flow registration already exists for nexus agent %{public,uuid_t}.16P on %s
+%{public}s [%s: nexus instance %{public,uuid_t}.16P <fd %d>] Ethernet Channel handle update: for %s (%u) nexus agent %{public, uuid_t}.16P
+%{public}s [%s: nexus instance %{public,uuid_t}.16P <fd %d>] Ethernet Channel handle update: got %d flows from path
+%{public}s [%s: nexus instance %{public,uuid_t}.16P <fd %d>] Ethernet Channel handle update: mismatched interface %s (idx %u) != %s (idx %u)
+%{public}s [%s: nexus instance %{public,uuid_t}.16P <fd %d>] Ethernet Channel handle update: no nexus agent
+%{public}s [%s: nexus instance %{public,uuid_t}.16P <fd %d>] Ethernet Channel handle update: updated flow
+%{public}s [%s: nexus instance %{public,uuid_t}.16P <fd %d>] Ethernet Channel handle update: updating interface to %s (idx %u)
+%{public}s [%s: nexus instance %{public,uuid_t}.16P <fd %d>] receiveDatafromRing: ethertype %X vlantag %X local %{public,nw_ethernet_address_t}.6P remote %{public,nw_ethernet_address_t}.6P data size %d
+%{public}s [%s: nexus instance %{public,uuid_t}.16P <fd %d>] resetFlow failed to set flow, no local ethernet address
+%{public}s [%s: nexus instance %{public,uuid_t}.16P <fd %d>] vlantag %X ethertype %X local %{public,nw_ethernet_address_t}.6P remote %{public,nw_ethernet_address_t}.6P data size %d (frame size %u)
+%{public}s [%{public}@] Ethernet Channel - path not satisfied, closing flow
+%{public}s [%{public}@] Ethernet Channel handle update: added flow registration for nexus agent %{public,uuid_t}.16P on %s
+%{public}s [%{public}@] Ethernet Channel handle update: adding flow registration for nexus agent %{public,uuid_t}.16P on %s
+%{public}s [%{public}@] Ethernet Channel handle update: failed to create flow registration for nexus agent %{public,uuid_t}.16P on %s
+%{public}s [%{public}@] Ethernet Channel handle update: flow already exists
+%{public}s [%{public}@] Ethernet Channel handle update: flow registration already exists for nexus agent %{public,uuid_t}.16P on %s
+%{public}s [%{public}@] Ethernet Channel handle update: for %s (%u) nexus agent %{public, uuid_t}.16P
+%{public}s [%{public}@] Ethernet Channel handle update: got %d flows from path
+%{public}s [%{public}@] Ethernet Channel handle update: mismatched interface %s (idx %u) != %s (idx %u)
+%{public}s [%{public}@] Ethernet Channel handle update: no nexus agent
+%{public}s [%{public}@] Ethernet Channel handle update: updated flow
+%{public}s [%{public}@] Ethernet Channel handle update: updating interface to %s (idx %u)
+%{public}s [%{public}@] receiveDatafromRing: ethertype %X vlantag %X local %{public,nw_ethernet_address_t}.6P remote %{public,nw_ethernet_address_t}.6P data size %d
+%{public}s [%{public}@] resetFlow failed to set flow, no local ethernet address
+%{public}s [%{public}@] vlantag %X ethertype %X local %{public,nw_ethernet_address_t}.6P remote %{public,nw_ethernet_address_t}.6P data size %d (frame size %u)
+%{public}s [C%{public}s %{public}s%{public}s %{public}s %{public}s (%{public}@)] flow is no longer satisfied
+%{public}s [C%{public}s %{public}s%{public}s %{public}s %{public}s (%{public}@)] handling unsatisfied updated path for proxy
+%{public}s [C%{public}s %{public}s%{public}s %{public}s %{public}s (%{public}@)] ignoring unsatisfied path
+%{public}s [C%{public}s %{public}s%{public}s %{public}s %{public}s (%{public}@)] overriding unsatisfied, awdl eligible
+%{public}s [C%{public}s %{public}s%{public}s %{public}s %{public}s (%{public}@)] overriding unsatisfied, eligible interface: %{public}@
+%{public}s [C%{public}s %{public}s%{public}s %{public}s %{public}s (%{public}@)] path no longer satisfied, resetting
+%{public}s [C%{public}s %{public}s%{public}s %{public}s %{public}s (%{public}@)] trying fallback with unsatisfied path
+%{public}s [C%{public}s %{public}s%{public}s %{public}s %{public}s (%{public}@)] trying proxy with unsatisfied path
+%{public}s [C%{public}s %{public}s%{public}s %{public}s %{public}s (%{public}@)] trying resolution with unsatisfied path
+%{public}s [C%{public}s %{public}s%{public}s %{public}s %{public}s (%{public}@)] trying transform with unsatisfied path
+%{public}s [[NWPath alloc] initWithPath:nw_path_evaluator_copy_path(%{public}@)] failed
+%{public}s [[NWPath alloc] initWithPath:nw_path_evaluator_copy_path(%{public}@)] failed, backtrace limit exceeded
+%{public}s [[NWPath alloc] initWithPath:nw_path_evaluator_copy_path(%{public}@)] failed, dumping backtrace:%{public}s
+%{public}s [[NWPath alloc] initWithPath:nw_path_evaluator_copy_path(%{public}@)] failed, no backtrace
+%{public}s bailing because path not satisfied: %{public}s
+%{public}s called with null ethernet
+%{public}s called with null ethernet, backtrace limit exceeded
+%{public}s called with null ethernet, dumping backtrace:%{public}s
+%{public}s called with null ethernet, no backtrace
+%{public}s called with null ethernet_channel
+%{public}s called with null ethernet_channel, backtrace limit exceeded
+%{public}s called with null ethernet_channel, dumping backtrace:%{public}s
+%{public}s called with null ethernet_channel, no backtrace
+%{public}s unsatisfied path allowed to use proxy: %d
++[NWInterface interfaceWithProtocolBufferData:]
++[NWPath pathWithProtocolBufferData:]
+-[NWConcrete_nw_ethernet_channel closeChannel:]
+-[NWConcrete_nw_ethernet_channel close]
+-[NWConcrete_nw_ethernet_channel createChannel]
+-[NWConcrete_nw_ethernet_channel createChannel]_block_invoke
+-[NWConcrete_nw_ethernet_channel dealloc]
+-[NWConcrete_nw_ethernet_channel initWithEtherType:interface:parameters:]
+-[NWConcrete_nw_ethernet_channel matchesNexusInstance:]

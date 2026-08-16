@@ -1,0 +1,13 @@
+=== irecovery -q ===
+ERROR: Unable to connect to device
+=== getenv candidates ===
+auto-boot: irecovery: invalid option -- g
+Unknown argument
+boot-args: irecovery: invalid option -- g
+Unknown argument
+debug-uarts: irecovery: invalid option -- g
+Unknown argument
+bootdelay: irecovery: invalid option -- g
+Unknown argument
+loadaddr: irecovery: invalid option -- g
+Unknown argument

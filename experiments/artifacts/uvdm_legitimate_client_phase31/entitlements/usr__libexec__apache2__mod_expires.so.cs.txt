@@ -1,0 +1,21 @@
+Executable=/usr/libexec/apache2/mod_expires.so
+Identifier=com.apple.mod_expires
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=590 flags=0x0(none) hashes=13+2 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=b2682fe1ac6100741c78149e209f263cfcc959c6
+CandidateCDHashFull sha256=b2682fe1ac6100741c78149e209f263cfcc959c608d61a9aed852021d7b3c890
+Hash choices=sha256
+CMSDigest=b2682fe1ac6100741c78149e209f263cfcc959c608d61a9aed852021d7b3c890
+CMSDigestType=2
+CDHash=b2682fe1ac6100741c78149e209f263cfcc959c6
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:13:24 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=72

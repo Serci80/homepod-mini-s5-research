@@ -1,0 +1,18 @@
+PROBE_START	afc_staging_integrity_probe
+local_path	/Users/<USER>/Desktop/LunaPod_Export/tools/fixtures/extraction_variants/payload_itunes_sinf.zip
+remote_path	PublicStaging/com.luna.probe.integrity.check
+local_bytes	1852
+local_sha256	bb081b0ec77745bd3fdefa31a303ce01d0bbfe0644c8c6d840df2672b1d3b5d5
+AFC_UPLOAD_START	fd=10
+upload	ok
+AFC_READ_START	fd=10
+afc_info_key	st_size	0
+remote_st_size	(unavailable)
+afc_info_key	st_size	0
+afc_get_file_info	warn	continuing
+afc_read_handle	1
+afc_read_chunk	got	0
+afc_read_file	zero_bytes
+readback	fail
+FINAL_device_alive	yes
+PROBE_END	rc=0

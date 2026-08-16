@@ -1,0 +1,21 @@
+Executable=/System/Applications/Calendar.app/Contents/PlugIns/CalendarWidgetExtension.appex/Contents/MacOS/CalendarWidgetExtension
+Identifier=com.apple.iCal.CalendarWidgetExtension
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=767 flags=0x0(none) hashes=13+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=eaa3c2581c5f4aa43d9e1d3215894d078a256b27
+CandidateCDHashFull sha256=eaa3c2581c5f4aa43d9e1d3215894d078a256b27598656ab6464bb177ab1a4f8
+Hash choices=sha256
+CMSDigest=eaa3c2581c5f4aa43d9e1d3215894d078a256b27598656ab6464bb177ab1a4f8
+CMSDigestType=2
+CDHash=eaa3c2581c5f4aa43d9e1d3215894d078a256b27
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 9:20:12 AM
+Info.plist entries=25
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=88

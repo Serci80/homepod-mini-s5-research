@@ -1,0 +1,8 @@
+%s::%s - localEP: %u, remoteEP: %u, inBufLen: %u, offset 0x%X
+%s::%s - extData: 0x%X
+%s::%s - outExtData: 0x%X
+%s::%s - atomic4cc failed or couldn't lock
+%s::%s - Failed: extData: 0x%x, outExtData: 0x%x
+%s::%s - localEP: %u, remoteEP: %u, inBufLen: %u
+!CMD
+ABRT

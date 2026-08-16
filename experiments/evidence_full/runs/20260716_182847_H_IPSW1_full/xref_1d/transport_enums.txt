@@ -1,0 +1,9 @@
+=== AirPlayReceiver transport enums ===
+9137:ConnectedOverUSB
+10701:void mcProcessor_logVideoStarted(APReceiverRequestProcessorRef, CFDictionaryRef, NetTransportType, CFAbsoluteTime)
+12588:OSStatus APReceiverRequestProcessorAirPlayCreate(CFAllocatorRef, HTTPConnectionRef, AirPlayReceiverServerRef, APReceiverUIControllerRef, dispatch_queue_t, NetTransportType, uint64_t, sockaddr_ip, APReceiverSessionManagerRef, APReceiverRequestProcessorRef *)
+13022:Failed to add TransportTypes, which is required. Can't create RAOP data.
+13050:RAOP TXT record: TransportTypes missing.
+14082:TransportType
+=== AirPlaySupport transport enums ===
+=== airplayd transport enums ===

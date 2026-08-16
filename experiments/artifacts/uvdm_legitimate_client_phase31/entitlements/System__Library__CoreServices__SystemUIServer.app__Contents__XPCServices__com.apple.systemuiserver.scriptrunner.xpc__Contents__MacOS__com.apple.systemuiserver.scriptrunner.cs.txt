@@ -1,0 +1,21 @@
+Executable=/System/Library/CoreServices/SystemUIServer.app/Contents/XPCServices/com.apple.systemuiserver.scriptrunner.xpc/Contents/MacOS/com.apple.systemuiserver.scriptrunner
+Identifier=com.apple.systemuiserver.scriptrunner
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=766 flags=0x2100(hard,library-validation) hashes=13+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=9e64c1417dc219d6eccfebfd415763e5aa094933
+CandidateCDHashFull sha256=9e64c1417dc219d6eccfebfd415763e5aa09493360459cb12ba3bc1d0ea7d4bf
+Hash choices=sha256
+CMSDigest=9e64c1417dc219d6eccfebfd415763e5aa09493360459cb12ba3bc1d0ea7d4bf
+CMSDigestType=2
+CDHash=9e64c1417dc219d6eccfebfd415763e5aa094933
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:26:38 AM
+Info.plist entries=23
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=88

@@ -1,0 +1,21 @@
+Executable=/System/Library/PrivateFrameworks/NetworkInfo.framework/PlugIns/NetworkInfoDiagnosticExtension.appex/Contents/MacOS/NetworkInfoDiagnosticExtension
+Identifier=com.apple.NetworkInfo.DiagnosticExtension
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=1410 flags=0x0(none) hashes=33+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=cc9b14e999a22378bf8ae20fe732ae36a7b83274
+CandidateCDHashFull sha256=cc9b14e999a22378bf8ae20fe732ae36a7b83274143cdf40d4b09899790f1226
+Hash choices=sha256
+CMSDigest=cc9b14e999a22378bf8ae20fe732ae36a7b83274143cdf40d4b09899790f1226
+CMSDigestType=2
+CDHash=cc9b14e999a22378bf8ae20fe732ae36a7b83274
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:11:14 AM
+Info.plist entries=21
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=92

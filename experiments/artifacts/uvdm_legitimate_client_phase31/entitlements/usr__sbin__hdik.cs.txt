@@ -1,0 +1,21 @@
+Executable=/usr/sbin/hdik
+Identifier=com.apple.hdik
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=647 flags=0x0(none) hashes=10+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=7c8e61517f81cfac65485b6c864c59bda7abbcb8
+CandidateCDHashFull sha256=7c8e61517f81cfac65485b6c864c59bda7abbcb825689eb85a8a1bfb3052cb9f
+Hash choices=sha256
+CMSDigest=7c8e61517f81cfac65485b6c864c59bda7abbcb825689eb85a8a1bfb3052cb9f
+CMSDigestType=2
+CDHash=7c8e61517f81cfac65485b6c864c59bda7abbcb8
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:25:27 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=64

@@ -1,0 +1,21 @@
+Executable=/usr/libexec/NANDTaskScheduler
+Identifier=com.apple.NANDTaskScheduler
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=3860 flags=0x0(none) hashes=110+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=27d6ccc72e3d0bb096ca3eff0631f5bdcf8fc996
+CandidateCDHashFull sha256=27d6ccc72e3d0bb096ca3eff0631f5bdcf8fc9963d006395ab56b7f7f10e45ac
+Hash choices=sha256
+CMSDigest=27d6ccc72e3d0bb096ca3eff0631f5bdcf8fc9963d006395ab56b7f7f10e45ac
+CMSDigestType=2
+CDHash=27d6ccc72e3d0bb096ca3eff0631f5bdcf8fc996
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 4:08:40 AM
+Info.plist entries=15
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=76

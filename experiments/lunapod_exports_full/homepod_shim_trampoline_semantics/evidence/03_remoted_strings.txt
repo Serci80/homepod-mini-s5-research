@@ -1,0 +1,13 @@
+# remoted — Listener-/Connect-Strings
+# Quelle: strings /usr/libexec/remoted
+# Log: logs/raw/20260710_151600_remoted_listen_strings.txt
+
+%{public}@> Trying to listen for new service "%s"
+%{public}@> Listening for "%s" on port %s.
+%{public}@> Accepting device connection (client="%{public}s")
+%{public}@> CONNECT_TO_LISTENER for port %{public}u failed: %@
+%{public}@> CONNECT_TO_LISTENER dup for port %{public}u failed: %s
+%{public}@> Accepting service connection for "%{public}s" (client="%{public}s")
+%{public}@> listenForService "%s" returning port %d
+%{public}@> No listener for "%s"
+com.apple.remoted.service

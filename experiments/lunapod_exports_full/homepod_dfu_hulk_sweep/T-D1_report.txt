@@ -1,0 +1,12 @@
+======== TEST_REPORT T-D1 ========
+title=Touch + USB connect
+status=SKIPPED
+skip_reason=Hardware not supported
+hardware_mode=single_usb_c
+hardware_label=Single USB-C (Power + Data)
+detail=Erfordert eingeschaltetes Gerät ohne USB — dann USB anschließen.
+time_end=2026-07-10T15:39:43Z
+
+--- Bewertung ---
+Nicht aussagekräftig auf diesem Hardwareaufbau — Test übersprungen.
+======== END_REPORT T-D1 ========

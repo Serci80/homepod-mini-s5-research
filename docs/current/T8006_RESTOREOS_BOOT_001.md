@@ -31,7 +31,7 @@ Startzustand (Auftrag):
 | Stage | **iBEC** (`build-version=iBoot-13822.120.5`, kein `SRTG`) |
 | Product | Apple Mobile Device (Recovery Mode) |
 
-Während der Versuche rotierte die NONC mehrfach (iBEC-Refresh). Letzte Session-NONC: `d7fc7bc3…e84a` / SNON `10b5bf50…fb96` · IBFL `0x3d`.
+Während der Versuche rotierte die NONC mehrfach (iBEC-Refresh). Letzte Session-NONC: `<YOUR_APNONCE>` / SNON `<YOUR_SEPNONCE>` · IBFL `0x3d`.
 
 Quellen: `pre_irecovery_q.txt`, Attempt-Preflights unter `attempt*/`.
 

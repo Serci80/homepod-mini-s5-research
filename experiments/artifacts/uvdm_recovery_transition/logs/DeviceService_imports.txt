@@ -1,0 +1,9 @@
+=== DeviceService undefined symbols (recovery) ===
+_ACUDeviceServiceDeviceDidRestoreNotification
+_OBJC_CLASS_$_ACUEnterRecoveryServiceRequest
+_OBJC_CLASS_$_ACURestoreBackupServiceRequest
+_OBJC_CLASS_$_ACURestoreFirmwareServiceRequest
+(file: /Applications/Apple Configurator.app/Contents/Frameworks/ConfigurationUtilityKit.framework/Versions/A/XPCServices/com.apple.configurator.xpc.DeviceService.xpc/Contents/MacOS/com.apple.configurator.xpc.DeviceService)
+/Applications/Apple Configurator.app/Contents/Frameworks/ConfigurationUtilityKit.framework/Versions/A/XPCServices/com.apple.configurator.xpc.DeviceService.xpc/Contents/MacOS/com.apple.configurator.xpc.DeviceService: Mach-O universal binary with 2 architectures: [x86_64:Mach-O 64-bit executable x86_64] [arm64:Mach-O 64-bit executable arm64]
+/Applications/Apple Configurator.app/Contents/Frameworks/ConfigurationUtilityKit.framework/Versions/A/XPCServices/com.apple.configurator.xpc.DeviceService.xpc/Contents/MacOS/com.apple.configurator.xpc.DeviceService (for architecture x86_64):	Mach-O 64-bit executable x86_64
+/Applications/Apple Configurator.app/Contents/Frameworks/ConfigurationUtilityKit.framework/Versions/A/XPCServices/com.apple.configurator.xpc.DeviceService.xpc/Contents/MacOS/com.apple.configurator.xpc.DeviceService (for architecture arm64):	Mach-O 64-bit executable arm64

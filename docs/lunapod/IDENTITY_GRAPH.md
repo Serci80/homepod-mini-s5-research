@@ -189,7 +189,7 @@ deviceid = <MAC_ADDRESS>
 
 - `exports/ota_test001_baseline_20260712_155717/L_airplay_wz2.txt`
 - `exports/ota_test001_baseline_20260712_155717/L_companion_wz2.txt`
-- `exports/test003_companion_inventory/L_airplay_Wohnzimmer_2_pass1.txt`
+- `exports/test003_companion_inventory/L_airplay_<DEVICE_NAME>_2_pass1.txt`
 - `exports/test003_companion_inventory/inventory.json`
 - `exports/test004_cross_service_identity/analysis.json#pass1`
 - `exports/test004_cross_service_identity/analysis.json#pass2`

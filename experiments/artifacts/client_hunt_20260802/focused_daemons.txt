@@ -1,0 +1,32 @@
+======== /usr/libexec/usbctelemetryd ========
+-rwxr-xr-x  1 root  wheel  136336 Nov 22  2025 /usr/libexec/usbctelemetryd
+Executable=/usr/libexec/usbctelemetryd
+warning: Specifying ':' in the path is deprecated and will not work in a future release
+
+======== /usr/libexec/usbcupdater ========
+-rwxr-xr-x  1 root  wheel  202992 Nov 22  2025 /usr/libexec/usbcupdater
+Executable=/usr/libexec/usbcupdater
+warning: Specifying ':' in the path is deprecated and will not work in a future release
+
+======== /usr/libexec/usbpowerd ========
+-rwxr-xr-x  1 root  wheel  172752 Nov 22  2025 /usr/libexec/usbpowerd
+Executable=/usr/libexec/usbpowerd
+warning: Specifying ':' in the path is deprecated and will not work in a future release
+
+======== /usr/libexec/usbnotificationagent ========
+-rwxr-xr-x  1 root  wheel  257376 Nov 22  2025 /usr/libexec/usbnotificationagent
+Executable=/usr/libexec/usbnotificationagent
+warning: Specifying ':' in the path is deprecated and will not work in a future release
+<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "https://www.apple.com/DTDs/PropertyList-1.0.dtd"><plist version="1.0"><dict><key>com.apple.private.usernotifications.bundle-identifiers</key><array><string>com.apple.usbnotificationagent</string></array></dict></plist>
+
+======== /usr/libexec/uarpd ========
+-rwxr-xr-x  1 root  wheel  2046576 Nov 22  2025 /usr/libexec/uarpd
+Executable=/usr/libexec/uarpd
+warning: Specifying ':' in the path is deprecated and will not work in a future release
+<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "https://www.apple.com/DTDs/PropertyList-1.0.dtd"><plist version="1.0"><dict><key>application-identifier</key><string>com.apple.uarpd</string><key>com.apple.application-identifier</key><string>com.apple.uarpd</string><key>com.apple.private.MobileGestalt.AllowedProtectedKeys</key><array><string>SerialNumber</string></array><key>com.apple.private.corespeech.xpc</key><true/><key>com.apple.private.osanalytics.write-logs.allow</key><true/><key>com.apple.private.tcc.allow</key><array><string>kTCCServiceListenEvent</string></array><key>com.apple.private.xpc.launchd.per-user-lookup</key><true/><key>com.apple.security.exception.files.absolute-path.read-write</key><array><string>/private/var/db/accessoryupdater/</string></array><key>com.apple.security.exception.mach-lookup.global-name</key><array><string>com.apple.SBUserNotification</string><string>com.apple.installerauthagent</string><string>com.apple.AppSSO.service-xpc</string><string>com.apple.uarpassetmanager.uarp</string></array><key>com.apple.softwareupdatesso.tokenaccessallowed</key><true/><key>com.apple.uarpassetmanager.uarp</key><true/></dict></plist>
+
+======== /usr/libexec/ucupdate ========
+-rwxr-xr-x  1 root  wheel  40480 Nov 22  2025 /usr/libexec/ucupdate
+Executable=/usr/libexec/ucupdate
+warning: Specifying ':' in the path is deprecated and will not work in a future release
+

@@ -1,0 +1,5 @@
+Usage: pymobiledevice3 mounter [OPTIONS] COMMAND [ARGS]...
+Try 'pymobiledevice3 mounter -h' for help.
+╭─ Error ──────────────────────────────────────────────────────────────────────╮
+│ No such command 'mount'. Did you mean 'auto-mount'?                          │
+╰──────────────────────────────────────────────────────────────────────────────╯

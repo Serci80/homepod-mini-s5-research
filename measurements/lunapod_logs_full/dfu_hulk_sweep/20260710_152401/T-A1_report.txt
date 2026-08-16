@@ -1,0 +1,17 @@
+======== TEST_REPORT T-A1 ========
+title=T-A1 automated
+status=RUN
+hardware_mode=single_usb_c
+time_end=2026-07-10T15:25:16Z
+
+--- Änderungen (CHANGE) ---
+(keine Watch-Logs)
+
+--- Alerts ---
+(keine)
+
+--- Endzustand ---
+
+--- Bewertung ---
+Kein messbarer Zustandswechsel in Beobachtungsfenstern
+======== END_REPORT T-A1 ========

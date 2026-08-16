@@ -1,0 +1,22 @@
+APSWirelessCoexManager [%{ptr}] %sSet critical airplay enabled: %d, duration: %d ms, criticality: %d%%
+screenLatencyCarPlayUSBMs
+IsEnabled
+APSEndpointStreamAudioHoseProtocolProperty_EchoCancellationIsEnabled
+enabled
+APSSettingsSetUseXPCHelper
+APSSettingsCopyKeys
+APSSettingsIsFeatureEnabledInDomain
+APSSettingsSetCString
+APSSettingsSetInt64
+APSSettingsSetNumber
+APSNetworkAddressSetInterfaceName
+Glitch_CoreCapturesEnabled
+Boolean APSIsOpenNANSenderEnabled(void)_block_invoke
+AppleUSBNCMData
+Found USB DirectLink on the network interface %@ 
+Boolean APSIsDemoModeEnabled(void)_block_invoke
+Demo mode enabled
+com.apple.airplay.prefsChanged
+APSAudioProtocolDriverHoseProperty_EchoCancellationIsEnabled
+rateController:isECNEnabled:isECNCapable:
+setCriticalAirPlayEnabled:estimatedDuration:criticalityPercentage:

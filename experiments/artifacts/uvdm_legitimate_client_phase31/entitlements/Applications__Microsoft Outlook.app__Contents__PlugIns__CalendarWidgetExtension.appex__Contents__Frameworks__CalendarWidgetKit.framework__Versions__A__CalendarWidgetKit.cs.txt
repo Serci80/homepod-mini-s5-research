@@ -1,0 +1,20 @@
+Executable=/Applications/Microsoft Outlook.app/Contents/PlugIns/CalendarWidgetExtension.appex/Contents/Frameworks/CalendarWidgetKit.framework/Versions/A/CalendarWidgetKit
+Identifier=com.microsoft.Office.Outlook.CalendarWidgetKit
+Format=bundle with Mach-O universal (x86_64 arm64)
+CodeDirectory v=20400 size=13426 flags=0x0(none) hashes=412+3 location=embedded
+Hash type=sha256 size=32
+CandidateCDHash sha256=abc07b1914f654cd65cb97c7fc2e6913e84bc5a0
+CandidateCDHashFull sha256=abc07b1914f654cd65cb97c7fc2e6913e84bc5a08a45fb8f083b4fecf140129a
+Hash choices=sha256
+CMSDigest=abc07b1914f654cd65cb97c7fc2e6913e84bc5a08a45fb8f083b4fecf140129a
+CMSDigestType=2
+CDHash=abc07b1914f654cd65cb97c7fc2e6913e84bc5a0
+Signature size=9011
+Authority=Developer ID Application: Microsoft Corporation (UBF8T346G9)
+Authority=Developer ID Certification Authority
+Authority=Apple Root CA
+Timestamp=27 Jul 2026 at 9:28:52 AM
+Info.plist entries=18
+TeamIdentifier=UBF8T346G9
+Sealed Resources version=2 rules=13 files=2
+Internal requirements count=1 size=208

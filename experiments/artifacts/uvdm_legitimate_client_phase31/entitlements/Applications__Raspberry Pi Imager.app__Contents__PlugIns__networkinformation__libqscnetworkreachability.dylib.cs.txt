@@ -1,0 +1,21 @@
+Executable=/Applications/Raspberry Pi Imager.app/Contents/PlugIns/networkinformation/libqscnetworkreachability.dylib
+Identifier=libqscnetworkreachability
+Format=Mach-O universal (x86_64 arm64)
+CodeDirectory v=20500 size=645 flags=0x10000(runtime) hashes=14+2 location=embedded
+Hash type=sha256 size=32
+CandidateCDHash sha256=2cdefd6e16192a0a22594ae693eca9afee424442
+CandidateCDHashFull sha256=2cdefd6e16192a0a22594ae693eca9afee4244424b7ffd9032f4a87c8d6644f8
+Hash choices=sha256
+CMSDigest=2cdefd6e16192a0a22594ae693eca9afee4244424b7ffd9032f4a87c8d6644f8
+CMSDigestType=2
+CDHash=2cdefd6e16192a0a22594ae693eca9afee424442
+Signature size=8998
+Authority=Developer ID Application: Raspberry Pi Trading Ltd (8RDZTRXE62)
+Authority=Developer ID Certification Authority
+Authority=Apple Root CA
+Timestamp=21 Jul 2025 at 12:03:14 PM
+Info.plist=not bound
+TeamIdentifier=8RDZTRXE62
+Runtime Version=15.0.0
+Sealed Resources=none
+Internal requirements count=1 size=188

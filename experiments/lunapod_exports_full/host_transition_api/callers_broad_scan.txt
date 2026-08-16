@@ -1,0 +1,9 @@
+=== broader import scan ===
+FILE: /System/Library/PrivateFrameworks/AMPDevices.framework/Versions/A/Support/AMPDevicesAgent
+_AMDeviceEnterRecovery
+_AMDeviceEnterRecovery
+
+FILE: /Library/Developer/PrivateFrameworks/CoreDevice.framework/Versions/A/CoreDevice
+_AMRestorableDevicePutIntoDFU
+_AMRestorableDevicePutIntoDFU
+

@@ -1,0 +1,21 @@
+Executable=/usr/sbin/systemsoundserverd
+Identifier=com.apple.systemsoundserverd
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=1493 flags=0x0(none) hashes=41+2 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=2b5cf56aad2716ab13c0bbc91a63467af2731a95
+CandidateCDHashFull sha256=2b5cf56aad2716ab13c0bbc91a63467af2731a95c6fa9ed357a5b2b19339d28f
+Hash choices=sha256
+CMSDigest=2b5cf56aad2716ab13c0bbc91a63467af2731a95c6fa9ed357a5b2b19339d28f
+CMSDigestType=2
+CDHash=2b5cf56aad2716ab13c0bbc91a63467af2731a95
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:09:21 AM
+Info.plist entries=19
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=76

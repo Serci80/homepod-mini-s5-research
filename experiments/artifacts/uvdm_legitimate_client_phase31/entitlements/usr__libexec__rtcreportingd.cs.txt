@@ -1,0 +1,21 @@
+Executable=/usr/libexec/rtcreportingd
+Identifier=com.apple.rtcreportingd
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=6000 flags=0x0(none) hashes=177+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=0f25540e2ebc7f0f8c6c654b96162b86774af149
+CandidateCDHashFull sha256=0f25540e2ebc7f0f8c6c654b96162b86774af149ae07daeb843c8907a4baf979
+Hash choices=sha256
+CMSDigest=0f25540e2ebc7f0f8c6c654b96162b86774af149ae07daeb843c8907a4baf979
+CMSDigestType=2
+CDHash=0f25540e2ebc7f0f8c6c654b96162b86774af149
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 4:53:48 AM
+Info.plist entries=17
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=72

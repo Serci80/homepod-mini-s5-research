@@ -1,0 +1,21 @@
+Executable=/Applications/Raspberry Pi Imager.app/Contents/PlugIns/quick/libqmlplugin.dylib
+Identifier=libqmlplugin
+Format=Mach-O universal (x86_64 arm64)
+CodeDirectory v=20500 size=600 flags=0x10000(runtime) hashes=13+2 location=embedded
+Hash type=sha256 size=32
+CandidateCDHash sha256=80dd45a572d53d8624bfd958f2b1d7d604b7b61c
+CandidateCDHashFull sha256=80dd45a572d53d8624bfd958f2b1d7d604b7b61c7faef79201e3fa5efa7be2dd
+Hash choices=sha256
+CMSDigest=80dd45a572d53d8624bfd958f2b1d7d604b7b61c7faef79201e3fa5efa7be2dd
+CMSDigestType=2
+CDHash=80dd45a572d53d8624bfd958f2b1d7d604b7b61c
+Signature size=8998
+Authority=Developer ID Application: Raspberry Pi Trading Ltd (8RDZTRXE62)
+Authority=Developer ID Certification Authority
+Authority=Apple Root CA
+Timestamp=21 Jul 2025 at 12:02:55 PM
+Info.plist=not bound
+TeamIdentifier=8RDZTRXE62
+Runtime Version=14.4.0
+Sealed Resources=none
+Internal requirements count=1 size=172

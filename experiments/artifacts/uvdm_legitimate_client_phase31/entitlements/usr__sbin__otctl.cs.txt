@@ -1,0 +1,21 @@
+Executable=/usr/sbin/otctl
+Identifier=com.apple.otctl-v2
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=1835 flags=0x0(none) hashes=47+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=f9f6b80d9522edd68957168920399171dd904723
+CandidateCDHashFull sha256=f9f6b80d9522edd68957168920399171dd9047233bd415d9438bca0e1e573e11
+Hash choices=sha256
+CMSDigest=f9f6b80d9522edd68957168920399171dd9047233bd415d9438bca0e1e573e11
+CMSDigestType=2
+CDHash=f9f6b80d9522edd68957168920399171dd904723
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 7:35:39 AM
+Info.plist entries=19
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=68

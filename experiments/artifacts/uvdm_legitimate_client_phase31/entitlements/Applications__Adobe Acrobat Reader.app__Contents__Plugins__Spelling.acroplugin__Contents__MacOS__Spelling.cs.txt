@@ -1,0 +1,21 @@
+Executable=/Applications/Adobe Acrobat Reader.app/Contents/Plugins/Spelling.acroplugin/Contents/MacOS/Spelling
+Identifier=com.adobe.AcrobatPlugin.Spelling
+Format=bundle with Mach-O universal (x86_64 arm64)
+CodeDirectory v=20500 size=3692 flags=0x10000(runtime) hashes=108+3 location=embedded
+Hash type=sha256 size=32
+CandidateCDHash sha256=f5bffcf3802190df32a7848351a2cb0bba302eec
+CandidateCDHashFull sha256=f5bffcf3802190df32a7848351a2cb0bba302eec7ff3813ce869111c0b7163ad
+Hash choices=sha256
+CMSDigest=f5bffcf3802190df32a7848351a2cb0bba302eec7ff3813ce869111c0b7163ad
+CMSDigestType=2
+CDHash=f5bffcf3802190df32a7848351a2cb0bba302eec
+Signature size=8991
+Authority=Developer ID Application: Adobe Inc. (JQ525L2MZD)
+Authority=Developer ID Certification Authority
+Authority=Apple Root CA
+Timestamp=22 Jul 2026 at 1:22:34 AM
+Info.plist entries=25
+TeamIdentifier=JQ525L2MZD
+Runtime Version=26.0.0
+Sealed Resources version=2 rules=13 files=26
+Internal requirements count=1 size=180

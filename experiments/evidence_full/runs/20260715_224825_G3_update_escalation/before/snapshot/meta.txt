@@ -1,0 +1,4 @@
+ts_local=2026-07-15 22:48:47 +0200
+ts_utc=2026-07-15T20:48:47Z
+note=before update
+host=MacBook Air von <USER>

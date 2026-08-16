@@ -1,0 +1,21 @@
+Executable=/Applications/iMovie.app/Contents/PlugIns/RADPlugins/AVCHD.RADPlug/Contents/MacOS/AVCHD
+Identifier=com.apple.AVCHDPlugin
+Format=bundle with Mach-O universal (x86_64 arm64)
+CodeDirectory v=20400 size=1113 flags=0x0(none) hashes=28+3 location=embedded
+Hash type=sha256 size=32
+CandidateCDHash sha1=02c5ea9781d79f430bd6133bd85b718a7ff58ccb
+CandidateCDHashFull sha1=02c5ea9781d79f430bd6133bd85b718a7ff58ccb
+CandidateCDHash sha256=52cb9155f8874351a964fe4ff4b61e8dca928132
+CandidateCDHashFull sha256=52cb9155f8874351a964fe4ff4b61e8dca92813295cec79e13d37ab6e530a63c
+Hash choices=sha1,sha256
+CMSDigest=c7e86035398d75bce5e9c74be9c9d287818631edbb54d2048f038bd62d0c00a4
+CMSDigestType=2
+CDHash=52cb9155f8874351a964fe4ff4b61e8dca928132
+Signature size=4797
+Authority=Apple Mac OS Application Signing
+Authority=Apple Worldwide Developer Relations Certification Authority
+Authority=Apple Root CA
+Info.plist entries=22
+TeamIdentifier=PTN9T2S29T
+Sealed Resources version=2 rules=13 files=68
+Internal requirements count=1 size=224

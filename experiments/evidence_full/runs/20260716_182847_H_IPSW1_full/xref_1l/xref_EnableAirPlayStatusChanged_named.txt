@@ -1,0 +1,2 @@
+Usage:
+  ipsw dyld a2s <DSC> <ADDR> [flags]

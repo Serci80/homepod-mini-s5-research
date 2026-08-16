@@ -1,0 +1,21 @@
+Executable=/usr/libexec/smd
+Identifier=com.apple.xpc.smd
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=1642 flags=0x0(none) hashes=41+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=e0e4fc51b6d7ee8704a3e6049a205268b3317c1c
+CandidateCDHashFull sha256=e0e4fc51b6d7ee8704a3e6049a205268b3317c1cb2cf3fa64b32393ed7ea752f
+Hash choices=sha256
+CMSDigest=e0e4fc51b6d7ee8704a3e6049a205268b3317c1cb2cf3fa64b32393ed7ea752f
+CMSDigestType=2
+CDHash=e0e4fc51b6d7ee8704a3e6049a205268b3317c1c
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 4:52:53 AM
+Info.plist entries=18
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=68

@@ -1,0 +1,21 @@
+Executable=/System/Library/Frameworks/AppKit.framework/Versions/C/XPCServices/SandboxedServiceRunner.xpc/Contents/MacOS/SandboxedServiceRunner
+Identifier=com.apple.appkit.xpc.sandboxedServiceRunner
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=644 flags=0x0(none) hashes=13+3 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=1efa9ee32b48f7ba50069c0d9df6f7e5d45ba8c4
+CandidateCDHashFull sha256=1efa9ee32b48f7ba50069c0d9df6f7e5d45ba8c440672b535badd394adfe497d
+Hash choices=sha256
+CMSDigest=1efa9ee32b48f7ba50069c0d9df6f7e5d45ba8c440672b535badd394adfe497d
+CMSDigestType=2
+CDHash=1efa9ee32b48f7ba50069c0d9df6f7e5d45ba8c4
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=18 Nov 2025 at 6:11:19 AM
+Info.plist entries=24
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=92

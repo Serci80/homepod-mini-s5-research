@@ -1,0 +1,75 @@
+authenticate_device
+browse
+browse_cancel
+browse_results_changed: %@ -> %@
+browser
+browser local_device_uuid: %{uuid_t}.16P
+browser_tx
+check_service
+connect
+connect(fd: %d, ...) failed with %{darwin.errno}d
+connect:
+connectToPort:completionHandler:
+connectToService:withTcpOption:
+connectToService:withTcpOption:callback:
+connectVsock:
+connect_loopback
+connect_network_peer
+connect_timeout
+connectable
+connected
+connection
+connection_timer
+copy_socket_remote_address: %{darwin.errno}d
+create_local_device_identity
+disconnect
+disconnect_device
+disconnecting all devices
+get_connectable
+get_device
+get_heartbeat_stats
+get_latest_connect_error
+get_local_device_description
+get_local_device_identity
+get_service
+get_unique_device
+heartbeat
+heartbeat %s
+heartbeat failed
+heartbeatWithCallback:
+heartbeat_requests
+heartbeat_sequence_number
+heartbeat_stats
+list_local_device_services
+list_local_services
+list_services
+listen
+listen(2): %{darwin.errno}d
+listenForService:
+listenForService:port:
+listenOnBonjourName:type:domain:configureTLS:connectionHandler:
+listenOnPort:connectionHandler:
+listenVsock:
+listenVsock:port:
+listen_cancel
+listener
+listener boot session uuid: %{uuid_t}.16P
+listener device uuid: %{uuid_t}.16P
+listener local endpoint: %s
+listener port: %u
+listener port: %u for device: %{public}s
+listener port: %u for device: %{public}s, ignored because client is no longer waiting for reply
+listener ready with no port for device: %{public}s
+listener xor-ed device uuid: %{uuid_t}.16P
+listener:shouldAcceptNewConnection:fromSocketDevice:
+listenerForService:
+listener_address
+listener_port
+listener_source
+listening on %@ (state %u, error %@)
+reset
+reset_loopback
+set_alias
+timesync
+timesync with %{public}s %{public}s
+timesyncWithCallback:

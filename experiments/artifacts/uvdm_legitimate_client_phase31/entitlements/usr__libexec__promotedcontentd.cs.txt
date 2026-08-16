@@ -1,0 +1,21 @@
+Executable=/usr/libexec/promotedcontentd
+Identifier=com.apple.ap.promotedcontentd
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=39062 flags=0x0(none) hashes=1210+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=ac3d466be064dad5ac628071eea8eb104e3a9a16
+CandidateCDHashFull sha256=ac3d466be064dad5ac628071eea8eb104e3a9a16fa5f28415127dc16d9eb453a
+Hash choices=sha256
+CMSDigest=ac3d466be064dad5ac628071eea8eb104e3a9a16fa5f28415127dc16d9eb453a
+CMSDigestType=2
+CDHash=ac3d466be064dad5ac628071eea8eb104e3a9a16
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=17 Nov 2025 at 6:48:51 AM
+Info.plist entries=19
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=80

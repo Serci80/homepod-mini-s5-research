@@ -1,0 +1,24 @@
+# Lokale Fundstellen — notification_proxy.shim.remote
+
+## netcat → create_connected_socket
+- remotectl @ 0x1000030fc: bl remote_service_copy_service (0x1000059b0)
+- remotectl @ 0x1000030fc+0x3c: bl symbol612 (0x1000067b4)
+- 0x1000067c8: bl remote_service_create_connected_socket
+- Fehler @ 0x100003200: "Unable to connect" exit 69 (0x45)
+- Fehler @ 0x1000031f4: "Unable to find service" exit 65 (0x41)
+
+## trampoline → remote_service_listen
+- getopt "2:" @ 0x100003bd0; Option '2' (0x32) → atoi → Block+0x48
+- 0x100003d54: bl remote_service_listen
+- Callback 0x100006ca4: posix_spawn_file_actions_adddup2(conn, 0/1/[opt -2 fd])
+- posix_spawn via 0x1000069c8 (NSGetExecutablePath + rsdtrampoline string)
+
+## Shim / notification strings
+- MobileDevice: ObserveNotification, PostNotification, com.apple.mobile.insecure_notification_proxy, %@.shim.remote
+- remotectl: rsdtrampoline, .shim.remote, ObserveNotification, PostNotification
+- RSD / CoreDevice: keine shim-Treffer
+
+## Live (einmalig)
+- Command: remotectl netcat ncm-1 com.apple.mobile.insecure_notification_proxy.shim.remote </dev/null
+- UsesRemoteXPC: false
+- exit: 69, stdout: 0 bytes, stderr: Unable to connect

@@ -1,0 +1,21 @@
+Executable=/usr/libexec/postfix/discard
+Identifier=com.apple.discard
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=2570 flags=0x0(none) hashes=75+2 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=0fff613f20f56ce218eb02d7b19526a37e53af6e
+CandidateCDHashFull sha256=0fff613f20f56ce218eb02d7b19526a37e53af6e2ab10f6ad0e464e061a3df51
+Hash choices=sha256
+CMSDigest=0fff613f20f56ce218eb02d7b19526a37e53af6e2ab10f6ad0e464e061a3df51
+CMSDigestType=2
+CDHash=0fff613f20f56ce218eb02d7b19526a37e53af6e
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:10:30 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=68

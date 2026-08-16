@@ -1,0 +1,7 @@
+Lookup MacBook Air von <USER>._airplay._tcp.local.
+DATE: ---Sun 12 Jul 2026---
+16:34:33.990  ...STARTING...
+16:34:34.002  MacBook\032Air\032von\032Serci._airplay._tcp.local. can be reached at MacBook-Air-von-<USER>-2.local.:7000 (interface 11) Flags: 1
+ acl=0 deviceid=<MAC_REDACTED> fex=1c9/St5PFzg2IYxA features=0x4A7FCFD5,0x38174FDE flags=0x204 gid=<UUID_REDACTED> igl=0 gcgl=0 model=Mac16,12 at=4 protovers=1.1 pi=<UUID_REDACTED> psi=<UUID_REDACTED> pk=0f4a7892caad0365742b88bc1cb6d22ada34cbd60c32c2748667bb64d1ae8d81 srcvers=925.5.1
+16:34:34.002  MacBook\032Air\032von\032Serci._airplay._tcp.local. can be reached at MacBook-Air-von-<USER>-2.local.:7000 (interface 11)
+ acl=0 deviceid=<MAC_REDACTED> fex=1c9/St5PFzg2IYxA features=0x4A7FCFD5,0x38174FDE flags=0x204 gid=<UUID_REDACTED> igl=0 gcgl=0 model=Mac16,12 at=4 protovers=1.1 pi=<UUID_REDACTED> psi=<UUID_REDACTED> pk=0f4a7892caad0365742b88bc1cb6d22ada34cbd60c32c2748667bb64d1ae8d81 srcvers=925.5.1

@@ -1,0 +1,37 @@
+HPM Mode Register on Boot
+hpmForcePlugUpsideDown
+%s::%s(0x%x@0x%x): AppleTCControllerSingleTransport::start(@0x%x) - Pins will be set in the upsidedown orientation.
+%s::%s(0x%x@0x%x): AppleTCControllerType15::processInterruptEvents(@0x%x) - status or datastatus set, process registers
+AppleHPMLDCM::getLDCMStatusRegister - Invalid ret length of 0x%x retry = 0x%x
+AppleHPMLDCM::getLDCMStatusRegister - invalid buffer length, data gathering aborted
+%s::%s(0x%x@0x%x): AppleHPMInterface::processInterruptEvents(@0x%x) - status or datastatus set, process registers
+%s::%s(0x%x@0x%x): AppleHPMInterfaceType::processStatusRegisters(@0x%x) - exiting tametimeout early
+processStatusRegisters
+%s::%s(0x%x@0x%x): AppleHPMInterface::processStatusRegisters(@0x%x) - advertise unplug
+%s::%s(0x%x@0x%x): AppleHPMInterface::processStatusRegisters(@0x%x) - fWaitingForUSB = 0x%x, fOverrideHPMMode = 0x%x
+%s::%s(0x%x@0x%x): AppleHPMInterface::setCurrentModeFlags(@0x%x) - Process data and status register
+%s::%s(0x%x@0x%x): AppleHPMInterface::writeReg(@0x%x) - Writing to register 0x%x with Data %s
+%s::%s(0x%x@0x%x): AppleHPMInterface::execute4Cc(@0x%x) - 4cc = %s
+execute4Cc
+%s::%s(0x%x@0x%x): AppleHPMInterface::rtPanicHandler(@0x%x) - Byte 0 of register 0x5d = 0x%x
+%s::%s(0x%x@0x%x): AppleHPMInterface::challengeCrypto(@0x%x) - Warning: CRYm returned !CMD, aborting
+AppleHPMARMSPMI::start - failed to register sleep event int
+AppleHPMARMSPMI::start - failed to register wake event int
+AppleHPMARMSPMI::readRegs - WARNING: Actual register length for addr 0x%x is shorter than expected, expected 0x%x, IECS returned 0x%x
+AppleHPMARMSPMI::failureRegisterDump - Mode = 0x%x 0x%x 0x%x 0x%x
+AppleHPMARMSPMI::failureRegisterDump - [Reg 0x2d] = 0x%x 0x%x 0x%x 0x%x
+Unsupported emulation register 0x%x
+%s::%s(0x%x@0x%x): AppleTCController::processInterruptEvents(@0x%x) - status or datastatus set, process registers
+%s::%s(0x%x@0x%x): AppleTCControllerType::processStatusRegisters(@0x%x) - exiting tametimeout early
+%s::%s(0x%x@0x%x): AppleTCController::processStatusRegisters(@0x%x) - advertise unplug
+%s::%s(0x%x@0x%x): AppleTCController::processStatusRegisters(@0x%x) - fWaitingForUSB = 0x%x, fOverrideHPMMode = 0x%x
+%s::%s(0x%x@0x%x): AppleTCController::setCurrentModeFlags(@0x%x) - Process data and status register
+%s::%s(0x%x@0x%x): AppleTCController::writeReg(@0x%x) - Writing to register 0x%x with Data %s
+%s::%s(0x%x@0x%x): AppleTCController::execute4Cc(@0x%x) - 4cc = %s
+%s::%s(0x%x@0x%x): AppleTCController::rtPanicHandler(@0x%x) - Byte 0 of register 0x5d = 0x%x
+%s::%s(0x%x@0x%x): AppleTCController::challengeCrypto(@0x%x) - Warning: CRYm returned !CMD, aborting
+aUFC
+AppleHPM::atomic4cc -- UBaS/SAlr/NSup detected
+AppleHPM::atomic4cc -- PD3 alert message WA error 0x%X
+!CMD
+ABRT

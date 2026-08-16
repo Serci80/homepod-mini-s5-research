@@ -1,0 +1,21 @@
+Executable=/usr/libexec/postfix/trivial-rewrite
+Identifier=com.apple.trivial-rewrite
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=2610 flags=0x0(none) hashes=76+2 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=2cd64a1bd9dff5d80b300cebe64a89610838a01a
+CandidateCDHashFull sha256=2cd64a1bd9dff5d80b300cebe64a89610838a01a8836b71930ddd8983a874a4c
+Hash choices=sha256
+CMSDigest=2cd64a1bd9dff5d80b300cebe64a89610838a01a8836b71930ddd8983a874a4c
+CMSDigestType=2
+CDHash=2cd64a1bd9dff5d80b300cebe64a89610838a01a
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:10:31 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=76

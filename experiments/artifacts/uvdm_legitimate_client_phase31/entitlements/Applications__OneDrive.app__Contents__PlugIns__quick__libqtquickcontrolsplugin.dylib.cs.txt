@@ -1,0 +1,20 @@
+Executable=/Applications/OneDrive.app/Contents/PlugIns/quick/libqtquickcontrolsplugin.dylib
+Identifier=libqtquickcontrolsplugin
+Format=Mach-O universal (x86_64 arm64)
+CodeDirectory v=20400 size=5372 flags=0x0(none) hashes=162+2 location=embedded
+Hash type=sha256 size=32
+CandidateCDHash sha256=99c92c5b6dad9a5a39e0e4b483a64711849ef6f6
+CandidateCDHashFull sha256=99c92c5b6dad9a5a39e0e4b483a64711849ef6f6df20565a8538163421c38644
+Hash choices=sha256
+CMSDigest=99c92c5b6dad9a5a39e0e4b483a64711849ef6f6df20565a8538163421c38644
+CMSDigestType=2
+CDHash=99c92c5b6dad9a5a39e0e4b483a64711849ef6f6
+Signature size=9012
+Authority=Developer ID Application: Microsoft Corporation (UBF8T346G9)
+Authority=Developer ID Certification Authority
+Authority=Apple Root CA
+Timestamp=14 Dec 2024 at 6:09:48 AM
+Info.plist=not bound
+TeamIdentifier=UBF8T346G9
+Sealed Resources=none
+Internal requirements count=1 size=184

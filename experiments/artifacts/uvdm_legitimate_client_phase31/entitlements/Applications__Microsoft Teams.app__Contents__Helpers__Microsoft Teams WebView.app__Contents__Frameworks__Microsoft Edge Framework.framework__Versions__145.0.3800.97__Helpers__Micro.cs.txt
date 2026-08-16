@@ -1,0 +1,24 @@
+Executable=/Applications/Microsoft Teams.app/Contents/Helpers/Microsoft Teams WebView.app/Contents/Frameworks/Microsoft Edge Framework.framework/Versions/145.0.3800.97/Helpers/Microsoft Teams WebView Helper (Plugin).app/Contents/MacOS/Microsoft Teams WebView Helper (Plugin)
+Identifier=com.microsoft.teams2.helper
+Format=app bundle with Mach-O universal (x86_64 arm64)
+CodeDirectory v=20500 size=967 flags=0x10000(runtime) hashes=17+9 location=embedded
+Hash type=sha256 size=32
+CandidateCDHash sha256=ac6bfe3d1ba08b28111952f883b828712a6b7ecd
+CandidateCDHashFull sha256=ac6bfe3d1ba08b28111952f883b828712a6b7ecd394858e62c375df513aa5323
+Hash choices=sha256
+CMSDigest=ac6bfe3d1ba08b28111952f883b828712a6b7ecd394858e62c375df513aa5323
+CMSDigestType=2
+Launch Constraints:
+	Has Self Launch Constraints
+	Has Parent Launch Constraints
+CDHash=ac6bfe3d1ba08b28111952f883b828712a6b7ecd
+Signature size=9013
+Authority=Developer ID Application: Microsoft Corporation (UBF8T346G9)
+Authority=Developer ID Certification Authority
+Authority=Apple Root CA
+Timestamp=15 Apr 2026 at 7:09:55 AM
+Info.plist entries=23
+TeamIdentifier=UBF8T346G9
+Runtime Version=26.2.0
+Sealed Resources version=2 rules=13 files=0
+Internal requirements count=1 size=188

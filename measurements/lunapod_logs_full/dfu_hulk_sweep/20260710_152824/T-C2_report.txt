@@ -1,0 +1,18 @@
+======== TEST_REPORT T-C2 ========
+title=Touch-hold only
+status=RUN
+hardware_mode=single_usb_c
+time_end=2026-07-10T15:39:43Z
+
+--- Änderungen (CHANGE) ---
+(keine)
+
+--- Alerts ---
+(keine)
+
+--- Endzustand ---
+STATE ts=2026-07-10T15:38:53Z hp=present vid=0x05ac pid=0x12b0 prod=HomePod speed=na ncm=yes ifc=na apple_all=apple_dev vid=0x05ac pid=0x12b0 name=HomePod; remotectl_ncm=1 irecovery_ok=no irecovery_m=ERROR: Unable to connect to device  irecovery_q=ERROR: Unable to connect to device 
+
+--- Bewertung ---
+Kein messbarer Zustandswechsel in Beobachtungsfenstern
+======== END_REPORT T-C2 ========

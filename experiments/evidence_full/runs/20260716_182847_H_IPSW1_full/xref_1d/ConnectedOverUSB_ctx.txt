@@ -1,0 +1,28 @@
+9135-UserConnected
+9136-DevFused
+9137:ConnectedOverUSB
+9138-Central
+9139-UserRouted
+--
+10127-%@ Created UDPNW connection [%{ptr}]
+10128-### %@ Failed to create APSNetworkAddress err=%#m!
+10129:### %@ Failed to set kAPTransportConnectionProperty_RemoteNetworkIPAddress!
+10130:### %@ Failed to set kAPTransportConnectionProperty_LocalInterfaceName!
+10131-enableW5Log
+10132-rasEnableIssueReporter
+10133-rasIssueReporterBackoffSecs
+10134:### %@ Failed to set kAPTransportConnectionProperty_RemoteNetworkInfo!
+10135-### %@ Failed to start connection!
+10136-### %@ Failed to get network info!
+--
+10699-Audio
+10700-Video
+10701:void mcProcessor_logVideoStarted(APReceiverRequestProcessorRef, CFDictionaryRef, NetTransportType, CFAbsoluteTime)
+10702-AirPlay %s of local file %'@ (%?@), Start=%@, TP=%s %?@
+10703-AirPlay %s of local file FP %'@ (%?@), Start=%@, TP=%s %?@
+--
+12586-APReceiverRequestProcessorAirPlay
+12587-APReceiverRequestProcessorAirPlayCreate
+12588:OSStatus APReceiverRequestProcessorAirPlayCreate(CFAllocatorRef, HTTPConnectionRef, AirPlayReceiverServerRef, APReceiverUIControllerRef, dispatch_queue_t, NetTransportType, uint64_t, sockaddr_ip, APReceiverSessionManagerRef, APReceiverRequestProcessorRef *)
+12589-%{ptr}: direct wired link on %@
+12590-%{ptr}: P2P WiFi on %s

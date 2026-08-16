@@ -1,0 +1,278 @@
+
+AppleARMIICDevice::transferDataWithTimestamp(unsigned int, unsigned long long, unsigned char*, unsigned long long, unsigned char*, unsigned long long*):
+0xfffffe000931aa24:  7f 23 03 d5   pacibsp
+0xfffffe000931aa28:  ff 83 01 d1   sub	sp, sp, #0x60
+0xfffffe000931aa2c:  f4 4f 04 a9   stp	x20, x19, [sp, #0x40]
+0xfffffe000931aa30:  fd 7b 05 a9   stp	fp, lr, [sp, #0x50]
+0xfffffe000931aa34:  fd 43 01 91   add	fp, sp, #0x50
+0xfffffe000931aa38:  f3 03 06 aa   mov	x19, x6
+0xfffffe000931aa3c:  e8 03 00 aa   mov	x8, x0
+0xfffffe000931aa40:  40 58 80 52   mov	w0, #0x2c2
+0xfffffe000931aa44:  00 00 bc 72   movk	w0, #0xe000, lsl #0x10
+0xfffffe000931aa48:  c2 00 00 b4   cbz	x2, loc_fffffe000931aa60 ; ⤵ 0x18
+0xfffffe000931aa4c:  a3 00 00 b5   cbnz	x3, loc_fffffe000931aa60 ; ⤵ 0x14
+0xfffffe000931aa50:  ; loc_fffffe000931aa50
+0xfffffe000931aa50:  fd 7b 45 a9   ldp	fp, lr, [sp, #0x50]
+0xfffffe000931aa54:  f4 4f 44 a9   ldp	x20, x19, [sp, #0x40]
+0xfffffe000931aa58:  ff 83 01 91   add	sp, sp, #0x60
+0xfffffe000931aa5c:  ff 0f 5f d6   retab
+0xfffffe000931aa60:  ; loc_fffffe000931aa60
+0xfffffe000931aa60:  84 ff ff b4   cbz	x4, loc_fffffe000931aa50 ; ⤴ -0x10
+0xfffffe000931aa64:  65 ff ff b4   cbz	x5, loc_fffffe000931aa50 ; ⤴ -0x14
+0xfffffe000931aa68:  e8 7f 00 a9   stp	x8, xzr, [sp]
+0xfffffe000931aa6c:  e1 0b 00 b9   str	w1, [sp, #0x8]
+0xfffffe000931aa70:  e2 0f 01 a9   stp	x2, x3, [sp, #0x10]
+0xfffffe000931aa74:  e4 17 02 a9   stp	x4, x5, [sp, #0x20]
+0xfffffe000931aa78:  ff 7f 03 a9   stp	xzr, xzr, [sp, #0x30]
+0xfffffe000931aa7c:  00 45 40 f9   ldr	x0, [x8, #0x88]
+0xfffffe000931aa80:  09 80 43 39   ldrb	w9, [x0, #0xe0]
+0xfffffe000931aa84:  89 00 00 34   cbz	w9, loc_fffffe000931aa94 ; ⤵ 0x10
+0xfffffe000931aa88:  09 6c 40 f9   ldr	x9, [x0, #0xd8]
+0xfffffe000931aa8c:  3f 01 08 eb   cmp	x9, x8
+0xfffffe000931aa90:  80 02 00 54   b.eq	loc_fffffe000931aae0 ; ⤵ 0x50
+0xfffffe000931aa94:  ; loc_fffffe000931aa94
+0xfffffe000931aa94:  08 04 4c a9   ldp	x8, x1, [x0, #0xc0]
+0xfffffe000931aa98:  10 01 40 f9   ldr	x16, [x8]
+0xfffffe000931aa9c:  f1 03 08 aa   mov	x17, x8
+0xfffffe000931aaa0:  31 b4 f9 f2   movk	x17, #0xcda1, lsl #0x30
+0xfffffe000931aaa4:  30 1a c1 da   autda	x16, x17
+0xfffffe000931aaa8:  11 3d 80 d2   mov	x17, #0x1e8
+0xfffffe000931aaac:  10 02 11 8b   add	x16, x16, x17
+0xfffffe000931aab0:  09 02 40 f9   ldr	x9, [x16]
+0xfffffe000931aab4:  ea 03 10 aa   mov	x10, x16
+0xfffffe000931aab8:  e2 03 00 91   mov	x2, sp
+0xfffffe000931aabc:  e0 03 08 aa   mov	x0, x8
+0xfffffe000931aac0:  03 00 80 d2   mov	x3, #0
+0xfffffe000931aac4:  04 00 80 d2   mov	x4, #0
+0xfffffe000931aac8:  05 00 80 d2   mov	x5, #0
+0xfffffe000931aacc:  f1 03 0a aa   mov	x17, x10
+0xfffffe000931aad0:  f1 3f ff f2   movk	x17, #0xf9ff, lsl #0x30
+0xfffffe000931aad4:  31 09 3f d7   blraa	x9, x17
+0xfffffe000931aad8:  f3 01 00 b5   cbnz	x19, loc_fffffe000931ab14 ; ⤵ 0x3c
+0xfffffe000931aadc:  dd ff ff 17   b	loc_fffffe000931aa50 ; ⤴ -0x8c
+0xfffffe000931aae0:  ; loc_fffffe000931aae0
+0xfffffe000931aae0:  10 00 40 f9   ldr	x16, [x0]
+0xfffffe000931aae4:  f1 03 00 aa   mov	x17, x0
+0xfffffe000931aae8:  31 b4 f9 f2   movk	x17, #0xcda1, lsl #0x30
+0xfffffe000931aaec:  30 1a c1 da   autda	x16, x17
+0xfffffe000931aaf0:  11 17 81 d2   mov	x17, #0x8b8
+0xfffffe000931aaf4:  10 02 11 8b   add	x16, x16, x17
+0xfffffe000931aaf8:  08 02 40 f9   ldr	x8, [x16]
+0xfffffe000931aafc:  e9 03 10 aa   mov	x9, x16
+0xfffffe000931ab00:  e1 03 00 91   mov	x1, sp
+0xfffffe000931ab04:  f1 03 09 aa   mov	x17, x9
+0xfffffe000931ab08:  f1 b1 ef f2   movk	x17, #0x7d8f, lsl #0x30
+0xfffffe000931ab0c:  11 09 3f d7   blraa	x8, x17
+0xfffffe000931ab10:  13 fa ff b4   cbz	x19, loc_fffffe000931aa50 ; ⤴ -0xc0
+0xfffffe000931ab14:  ; loc_fffffe000931ab14
+0xfffffe000931ab14:  e0 f9 ff 35   cbnz	w0, loc_fffffe000931aa50 ; ⤴ -0xc4
+0xfffffe000931ab18:  e8 1f 40 f9   ldr	x8, [sp, #0x38]
+0xfffffe000931ab1c:  88 00 00 b4   cbz	x8, loc_fffffe000931ab2c ; ⤵ 0x10
+0xfffffe000931ab20:  00 00 80 52   mov	w0, #0
+0xfffffe000931ab24:  68 02 00 f9   str	x8, [x19]
+0xfffffe000931ab28:  ca ff ff 17   b	loc_fffffe000931aa50 ; ⤴ -0xd8
+0xfffffe000931ab2c:  ; loc_fffffe000931ab2c
+0xfffffe000931ab2c:  e0 03 13 aa   mov	x0, x19
+0xfffffe000931ab30:  25 13 d6 97   bl	0xfffffe000889f7c4
+0xfffffe000931ab34:  00 00 80 52   mov	w0, #0
+0xfffffe000931ab38:  c6 ff ff 17   b	loc_fffffe000931aa50 ; ⤴ -0xe8
+
+AppleARMIICDevice::transferData(unsigned int, unsigned long long, unsigned char*, unsigned long long, unsigned char*):
+0xfffffe000931ab3c:  5f 24 03 d5   bti	c
+0xfffffe000931ab40:  10 00 40 f9   ldr	x16, [x0]
+0xfffffe000931ab44:  f1 03 00 aa   mov	x17, x0
+0xfffffe000931ab48:  31 b4 f9 f2   movk	x17, #0xcda1, lsl #0x30
+0xfffffe000931ab4c:  30 1a c1 da   autda	x16, x17
+0xfffffe000931ab50:  11 15 81 d2   mov	x17, #0x8a8
+0xfffffe000931ab54:  10 02 11 8b   add	x16, x16, x17
+0xfffffe000931ab58:  08 02 40 f9   ldr	x8, [x16]
+0xfffffe000931ab5c:  e7 03 10 aa   mov	x7, x16
+0xfffffe000931ab60:  f0 03 08 aa   mov	x16, x8
+0xfffffe000931ab64:  06 00 80 d2   mov	x6, #0
+0xfffffe000931ab68:  f1 03 07 aa   mov	x17, x7
+0xfffffe000931ab6c:  b1 30 e0 f2   movk	x17, #0x185, lsl #0x30
+0xfffffe000931ab70:  11 0a 1f d7   braa	x16, x17
+
+AppleARMIICDevice::compareName(OSString*, OSString**) const:
+0xfffffe000931ab74:  7f 23 03 d5   pacibsp
+0xfffffe000931ab78:  f6 57 bd a9   stp	x22, x21, [sp, #-0x30]!
+0xfffffe000931ab7c:  f4 4f 01 a9   stp	x20, x19, [sp, #0x10]
+0xfffffe000931ab80:  fd 7b 02 a9   stp	fp, lr, [sp, #0x20]
+0xfffffe000931ab84:  fd 83 00 91   add	fp, sp, #0x20
+0xfffffe000931ab88:  f3 03 02 aa   mov	x19, x2
+0xfffffe000931ab8c:  f4 03 01 aa   mov	x20, x1
+0xfffffe000931ab90:  f5 03 00 aa   mov	x21, x0
+0xfffffe000931ab94:  de 74 f4 97   bl	0xfffffe0009037f0c
+0xfffffe000931ab98:  c0 00 00 36   tbz	w0, #0, loc_fffffe000931abb0 ; ⤵ 0x18
+0xfffffe000931ab9c:  20 00 80 52   mov	w0, #0x1
+0xfffffe000931aba0:  fd 7b 42 a9   ldp	fp, lr, [sp, #0x20]
+0xfffffe000931aba4:  f4 4f 41 a9   ldp	x20, x19, [sp, #0x10]
+0xfffffe000931aba8:  f6 57 c3 a8   ldp	x22, x21, [sp], #0x30
+0xfffffe000931abac:  ff 0f 5f d6   retab
+0xfffffe000931abb0:  ; loc_fffffe000931abb0
+0xfffffe000931abb0:  88 59 ff f0   adrp	x8, 0xfffffe0007e4d000
+0xfffffe000931abb4:  08 7d 40 f9   ldr	x8, [x8, #0xf8] ; __got_d77b48
+0xfffffe000931abb8:  03 41 0f 91   add	x3, x8, #0x3d0
+0xfffffe000931abbc:  10 e9 41 f9   ldr	x16, [x8, #0x3d0]
+0xfffffe000931abc0:  e0 03 15 aa   mov	x0, x21
+0xfffffe000931abc4:  e1 03 14 aa   mov	x1, x20
+0xfffffe000931abc8:  e2 03 13 aa   mov	x2, x19
+0xfffffe000931abcc:  fd 7b 42 a9   ldp	fp, lr, [sp, #0x20]
+0xfffffe000931abd0:  f4 4f 41 a9   ldp	x20, x19, [sp, #0x10]
+0xfffffe000931abd4:  f6 57 c3 a8   ldp	x22, x21, [sp], #0x30
+0xfffffe000931abd8:  ff 23 03 d5   autibsp
+0xfffffe000931abdc:  d1 07 1e ca   eor	x17, lr, lr, lsl #0x1
+0xfffffe000931abe0:  51 00 f0 b6   tbz	x17, #0x3e, loc_fffffe000931abe8 ; ⤵ 0x8
+0xfffffe000931abe4:  20 8e 38 d4   brk	#0xc471
+0xfffffe000931abe8:  ; loc_fffffe000931abe8
+0xfffffe000931abe8:  f1 03 03 aa   mov	x17, x3
+0xfffffe000931abec:  b1 2f ec f2   movk	x17, #0x617d, lsl #0x30
+0xfffffe000931abf0:  11 0a 1f d7   braa	x16, x17
+
+AppleARMIICDevice::matchLocation(IOService*):
+0xfffffe000931abf4:  5f 24 03 d5   bti	c
+0xfffffe000931abf8:  c0 03 5f d6   ret
+
+AppleARMIICDevice::initWithRegistryEntry(IORegistryEntry*, IOService*):
+0xfffffe000931abfc:  7f 23 03 d5   pacibsp
+0xfffffe000931ac00:  f4 4f be a9   stp	x20, x19, [sp, #-0x20]!
+0xfffffe000931ac04:  fd 7b 01 a9   stp	fp, lr, [sp, #0x10]
+0xfffffe000931ac08:  fd 43 00 91   add	fp, sp, #0x10
+0xfffffe000931ac0c:  f4 03 02 aa   mov	x20, x2
+0xfffffe000931ac10:  f3 03 00 aa   mov	x19, x0
+0xfffffe000931ac14:  88 59 ff f0   adrp	x8, 0xfffffe0007e4d000
+0xfffffe000931ac18:  08 a5 40 f9   ldr	x8, [x8, #0x148] ; __got_dbb6d0
+0xfffffe000931ac1c:  09 81 10 91   add	x9, x8, #0x420
+0xfffffe000931ac20:  08 11 42 f9   ldr	x8, [x8, #0x420]
+0xfffffe000931ac24:  8a 59 ff f0   adrp	x10, 0xfffffe0007e4d000
+0xfffffe000931ac28:  4a b9 40 f9   ldr	x10, [x10, #0x170] ; __got_5676498
+0xfffffe000931ac2c:  42 01 40 f9   ldr	x2, [x10]
+0xfffffe000931ac30:  f1 03 09 aa   mov	x17, x9
+0xfffffe000931ac34:  91 a1 ea f2   movk	x17, #0x550c, lsl #0x30
+0xfffffe000931ac38:  11 09 3f d7   blraa	x8, x17
+0xfffffe000931ac3c:  60 08 00 34   cbz	w0, loc_fffffe000931ad48 ; ⤵ 0x10c
+0xfffffe000931ac40:  21 a2 01 b0   adrp	x1, 0xfffffe000c75f000
+0xfffffe000931ac44:  21 c0 22 91   add	x1, x1, #0x8b0 ; AppleARMIICController::gMetaClass
+0xfffffe000931ac48:  e0 03 14 aa   mov	x0, x20
+0xfffffe000931ac4c:  f2 62 f2 97   bl	0xfffffe0008fb3814
+0xfffffe000931ac50:  60 46 00 f9   str	x0, [x19, #0x88]
+0xfffffe000931ac54:  a0 07 00 b4   cbz	x0, loc_fffffe000931ad48 ; ⤵ 0xf4
+0xfffffe000931ac58:  70 02 40 f9   ldr	x16, [x19]
+0xfffffe000931ac5c:  f1 03 13 aa   mov	x17, x19
+0xfffffe000931ac60:  31 b4 f9 f2   movk	x17, #0xcda1, lsl #0x30
+0xfffffe000931ac64:  30 1a c1 da   autda	x16, x17
+0xfffffe000931ac68:  11 5b 80 d2   mov	x17, #0x2d8
+0xfffffe000931ac6c:  10 02 11 8b   add	x16, x16, x17
+0xfffffe000931ac70:  08 02 40 f9   ldr	x8, [x16]
+0xfffffe000931ac74:  e9 03 10 aa   mov	x9, x16
+0xfffffe000931ac78:  c1 f1 fe d0   adrp	x1, 0xfffffe0007154000
+0xfffffe000931ac7c:  21 d8 05 91   add	x1, x1, #0x176 ; "reg"
+0xfffffe000931ac80:  e0 03 13 aa   mov	x0, x19
+0xfffffe000931ac84:  f1 03 09 aa   mov	x17, x9
+0xfffffe000931ac88:  b1 f4 e6 f2   movk	x17, #0x37a5, lsl #0x30
+0xfffffe000931ac8c:  11 09 3f d7   blraa	x8, x17
+0xfffffe000931ac90:  88 59 ff f0   adrp	x8, 0xfffffe0007e4d000
+0xfffffe000931ac94:  08 49 40 f9   ldr	x8, [x8, #0x90] ; __got_dbbfa0
+0xfffffe000931ac98:  01 01 40 f9   ldr	x1, [x8]
+0xfffffe000931ac9c:  de 62 f2 97   bl	0xfffffe0008fb3814
+0xfffffe000931aca0:  40 05 00 b4   cbz	x0, loc_fffffe000931ad48 ; ⤵ 0xa8
+0xfffffe000931aca4:  f4 03 00 aa   mov	x20, x0
+0xfffffe000931aca8:  10 00 40 f9   ldr	x16, [x0]
+0xfffffe000931acac:  f1 03 00 aa   mov	x17, x0
+0xfffffe000931acb0:  31 b4 f9 f2   movk	x17, #0xcda1, lsl #0x30
+0xfffffe000931acb4:  30 1a c1 da   autda	x16, x17
+0xfffffe000931acb8:  11 2c 80 d2   mov	x17, #0x160
+0xfffffe000931acbc:  10 02 11 8b   add	x16, x16, x17
+0xfffffe000931acc0:  08 02 40 f9   ldr	x8, [x16]
+0xfffffe000931acc4:  e9 03 10 aa   mov	x9, x16
+0xfffffe000931acc8:  f1 03 09 aa   mov	x17, x9
+0xfffffe000931accc:  71 73 f7 f2   movk	x17, #0xbb9b, lsl #0x30
+0xfffffe000931acd0:  11 09 3f d7   blraa	x8, x17
+0xfffffe000931acd4:  1f 40 00 71   cmp	w0, #0x10
+0xfffffe000931acd8:  63 03 00 54   b.lo	loc_fffffe000931ad44 ; ⤵ 0x6c
+0xfffffe000931acdc:  90 02 40 f9   ldr	x16, [x20]
+0xfffffe000931ace0:  f1 03 14 aa   mov	x17, x20
+0xfffffe000931ace4:  31 b4 f9 f2   movk	x17, #0xcda1, lsl #0x30
+0xfffffe000931ace8:  30 1a c1 da   autda	x16, x17
+0xfffffe000931acec:  11 33 80 d2   mov	x17, #0x198
+0xfffffe000931acf0:  10 02 11 8b   add	x16, x16, x17
+0xfffffe000931acf4:  08 02 40 f9   ldr	x8, [x16]
+0xfffffe000931acf8:  e9 03 10 aa   mov	x9, x16
+0xfffffe000931acfc:  e0 03 14 aa   mov	x0, x20
+0xfffffe000931ad00:  f1 03 09 aa   mov	x17, x9
+0xfffffe000931ad04:  11 48 fa f2   movk	x17, #0xd240, lsl #0x30
+0xfffffe000931ad08:  11 09 3f d7   blraa	x8, x17
+0xfffffe000931ad0c:  e1 03 00 aa   mov	x1, x0
+0xfffffe000931ad10:  70 02 40 f9   ldr	x16, [x19]
+0xfffffe000931ad14:  f1 03 13 aa   mov	x17, x19
+0xfffffe000931ad18:  31 b4 f9 f2   movk	x17, #0xcda1, lsl #0x30
+0xfffffe000931ad1c:  30 1a c1 da   autda	x16, x17
+0xfffffe000931ad20:  11 12 81 d2   mov	x17, #0x890
+0xfffffe000931ad24:  10 02 11 8b   add	x16, x16, x17
+0xfffffe000931ad28:  08 02 40 f9   ldr	x8, [x16]
+0xfffffe000931ad2c:  e9 03 10 aa   mov	x9, x16
+0xfffffe000931ad30:  e0 03 13 aa   mov	x0, x19
+0xfffffe000931ad34:  f1 03 09 aa   mov	x17, x9
+0xfffffe000931ad38:  31 9f f3 f2   movk	x17, #0x9cf9, lsl #0x30
+0xfffffe000931ad3c:  11 09 3f d7   blraa	x8, x17
+0xfffffe000931ad40:  a0 00 00 34   cbz	w0, loc_fffffe000931ad54 ; ⤵ 0x14
+0xfffffe000931ad44:  ; loc_fffffe000931ad44
+0xfffffe000931ad44:  00 00 80 52   mov	w0, #0
+0xfffffe000931ad48:  ; loc_fffffe000931ad48
+0xfffffe000931ad48:  fd 7b 41 a9   ldp	fp, lr, [sp, #0x10]
+0xfffffe000931ad4c:  f4 4f c2 a8   ldp	x20, x19, [sp], #0x20
+0xfffffe000931ad50:  ff 0f 5f d6   retab
+0xfffffe000931ad54:  ; loc_fffffe000931ad54
+0xfffffe000931ad54:  70 02 40 f9   ldr	x16, [x19]
+0xfffffe000931ad58:  f1 03 13 aa   mov	x17, x19
+0xfffffe000931ad5c:  31 b4 f9 f2   movk	x17, #0xcda1, lsl #0x30
+0xfffffe000931ad60:  30 1a c1 da   autda	x16, x17
+0xfffffe000931ad64:  11 52 80 d2   mov	x17, #0x290
+0xfffffe000931ad68:  10 02 11 8b   add	x16, x16, x17
+0xfffffe000931ad6c:  08 02 40 f9   ldr	x8, [x16]
+0xfffffe000931ad70:  e9 03 10 aa   mov	x9, x16
+0xfffffe000931ad74:  c1 f1 fe d0   adrp	x1, 0xfffffe0007154000
+0xfffffe000931ad78:  21 c4 38 91   add	x1, x1, #0xe31 ; "IOUserClientClass"
+0xfffffe000931ad7c:  c2 f1 fe d0   adrp	x2, 0xfffffe0007154000
+0xfffffe000931ad80:  42 0c 39 91   add	x2, x2, #0xe43 ; "AppleARMIICUserClient"
+0xfffffe000931ad84:  e0 03 13 aa   mov	x0, x19
+0xfffffe000931ad88:  f1 03 09 aa   mov	x17, x9
+0xfffffe000931ad8c:  91 02 e3 f2   movk	x17, #0x1814, lsl #0x30
+0xfffffe000931ad90:  11 09 3f d7   blraa	x8, x17
+0xfffffe000931ad94:  20 00 80 52   mov	w0, #0x1
+0xfffffe000931ad98:  ec ff ff 17   b	loc_fffffe000931ad48 ; ⤴ -0x50
+
+AppleARMIICUserClient::MetaClass::MetaClass():
+0xfffffe000931ad9c:  7f 23 03 d5   pacibsp
+0xfffffe000931ada0:  fd 7b bf a9   stp	fp, lr, [sp, #-0x10]!
+0xfffffe000931ada4:  fd 03 00 91   mov	fp, sp
+0xfffffe000931ada8:  c1 f1 fe d0   adrp	x1, 0xfffffe0007154000
+0xfffffe000931adac:  21 0c 39 91   add	x1, x1, #0xe43 ; "AppleARMIICUserClient"
+0xfffffe000931adb0:  82 59 ff f0   adrp	x2, 0xfffffe0007e4d000
+0xfffffe000931adb4:  42 10 40 f9   ldr	x2, [x2, #0x20] ; __got_5675d68
+0xfffffe000931adb8:  03 1b 80 52   mov	w3, #0xd8
+0xfffffe000931adbc:  24 62 f2 97   bl	0xfffffe0008fb364c
+0xfffffe000931adc0:  b0 59 ff f0   adrp	x16, 0xfffffe0007e51000
+0xfffffe000931adc4:  10 62 2d 91   add	x16, x16, #0xb58 ; vtable for AppleARMIICUserClient::MetaClass
+0xfffffe000931adc8:  10 42 00 91   add	x16, x16, #0x10
+0xfffffe000931adcc:  f1 03 00 aa   mov	x17, x0
+0xfffffe000931add0:  31 b4 f9 f2   movk	x17, #0xcda1, lsl #0x30
+0xfffffe000931add4:  30 0a c1 da   pacda	x16, x17
+0xfffffe000931add8:  10 00 00 f9   str	x16, [x0]
+0xfffffe000931addc:  fd 7b c1 a8   ldp	fp, lr, [sp], #0x10
+0xfffffe000931ade0:  ff 0f 5f d6   retab
+
+AppleARMIICUserClient::MetaClass::~MetaClass():
+0xfffffe000931ade4:  5f 24 03 d5   bti	c
+0xfffffe000931ade8:  4e 65 f2 17   b	0xfffffe0008fb4320
+
+AppleARMIICUserClient::AppleARMIICUserClient(OSMetaClass const*):
+0xfffffe000931adec:  7f 23 03 d5   pacibsp
+0xfffffe000931adf0:  fd 7b bf a9   stp	fp, lr, [sp, #-0x10]!
+0xfffffe000931adf4:  fd 03 00 91   mov	fp, sp
+0xfffffe000931adf8:  e3 42 f7 97   bl	0xfffffe00090eb984
+0xfffffe000931adfc:  b0 59 ff f0   adrp	x16, 0xfffffe0007e51000
+0xfffffe000931ae00:  10 c2 06 91   add	x16, x16, #0x1b0 ; vtable for AppleARMIICUserClient
+0xfffffe000931ae04:  10 42 00 91   add	x16, x16, #0x10
+0xfffffe000931ae08:  f1 03 00 aa   mov	x17, x0
+

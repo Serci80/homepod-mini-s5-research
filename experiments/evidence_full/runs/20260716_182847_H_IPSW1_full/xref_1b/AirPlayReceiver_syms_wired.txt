@@ -1,0 +1,120 @@
+0x1aa5656e8:  (__TEXT,__text) private	-[APAdvertiserBTLEManager startMonitoringForNetworkChanges]	
+0x1aa5656b0:  (__TEXT,__text) private	-[APAdvertiserBTLEManager stopMonitoringForNetworkChanges]	
+0x1aa51bac0:  (__TEXT,__text) private	-[BluetoothAddressMonitor observeValueForKeyPath:ofObject:change:context:]	
+0x1aa540cf0:  (__TEXT,__text) private	_APReceiverAudioSessionGhostConvertProgressRTPTimeToSecond	
+0x1aa540fd8:  (__TEXT,__text) private	_APReceiverAudioSessionGhostCopyAudioBufferInfo	
+0x1aa540fc8:  (__TEXT,__text) private	_APReceiverAudioSessionGhostCopyMetrics	
+0x1aa540dc8:  (__TEXT,__text) private	_APReceiverAudioSessionGhostCopyProperty	
+0x1aa5403d8:  (__TEXT,__text) private	_APReceiverAudioSessionGhostFinalize	
+0x1aa540c54:  (__TEXT,__text) private	_APReceiverAudioSessionGhostFlushAudio	
+0x1aa540fd0:  (__TEXT,__text) private	_APReceiverAudioSessionGhostLogEnded	
+0x1aa540d9c:  (__TEXT,__text) private	_APReceiverAudioSessionGhostReadAudio	
+0x1aa540fc0:  (__TEXT,__text) private	_APReceiverAudioSessionGhostSetProperty	
+0x1aa540c78:  (__TEXT,__text) private	_APReceiverAudioSessionGhostSetRateAndAnchorTime	
+0x1aa540b68:  (__TEXT,__text) private	_APReceiverAudioSessionGhostSetSecurityInfo	
+0x1aa540b70:  (__TEXT,__text) private	_APReceiverAudioSessionGhostStartPacketProcesser	
+0x1aa540bdc:  (__TEXT,__text) private	_APReceiverAudioSessionGhostStopPacketProcesser	
+0x1aa540dc0:  (__TEXT,__text) private	_APReceiverAudioSessionGhostUpdateLatency	
+0x1aa4ed8cc:  (__TEXT,__text) private	__APAdvertiserStartListeningForNetwork	
+0x1aa4eb5a8:  (__TEXT,__text) private	__APAdvertiserStopListeningForNetwork	
+0x1aa5658c8:  (__TEXT,__text) private	___59-[APAdvertiserBTLEManager startMonitoringForNetworkChanges]_block_invoke	
+0x1aa5659dc:  (__TEXT,__text) private	___59-[APAdvertiserBTLEManager startMonitoringForNetworkChanges]_block_invoke_2	
+0x1aa565a64:  (__TEXT,__text) private	___59-[APAdvertiserBTLEManager startMonitoringForNetworkChanges]_block_invoke_3	
+0x1aa51bba4:  (__TEXT,__text) private	___74-[BluetoothAddressMonitor observeValueForKeyPath:ofObject:change:context:]_block_invoke	
+0x1aa4eed80:  (__TEXT,__text) private	___APAdvertiserUpdateNANLinkStatus_block_invoke	
+0x1aa500ec8:  (__TEXT,__text) private	___APReceiverStatsCollectorSetNetworkClock_block_invoke	
+0x1e8f50ea0:  (__DATA_CONST,__const) private	___block_descriptor_64_e8_32o40o48r_e22_v16?0"MRPlayerPath"8ls32l8r48l8s40l8	
+0x1aa4e4728:  (__TEXT,__text) private	___getMRPlayerPathClass_block_invoke	
+0x1aa4e50a8:  (__TEXT,__text) private	___getkMRNowPlayingPlayerPathUserInfoKeySymbolLoc_block_invoke	
+0x1aa4fee88:  (__TEXT,__text) private	_aprstats_getSynchronizedNetworkTime	
+0x1aa55e9ac:  (__TEXT,__text) private	_audioSessionBufferedHose_networkThread	
+0x1aa559918:  (__TEXT,__text) private	_audioSessionBufferedHose_resumeNetworkReads	
+0x1aa558494:  (__TEXT,__text) private	_audioSessionBufferedHose_updateNetworkThreadPriority	
+0x1aa4f8328:  (__TEXT,__text) private	_audioSession_consumeNetworkDataBufferPacket	
+0x1aa514c28:  (__TEXT,__text) private	_audioSession_getCurrentNetworkTime	
+0x1aa4fa694:  (__TEXT,__text) private	_audioSession_networkThread	
+0x1aa56be1c:  (__TEXT,__text) private	audioSession_networkThread.6749	
+0x1aa569520:  (__TEXT,__text) private	_audioSession_resumeNetworkReads	
+0x1aa5142f8:  (__TEXT,__text) private	_audioSession_setupGhostAudio	
+0x1aa56d3f0:  (__TEXT,__text) private	_audioSession_suspendNetworkReads	
+0x1edf0a638:  (__DATA,__data) private	_gLogCategory_APNetworkClockNTPClientLegacy	
+0x1edf0a1c8:  (__DATA,__data) private	_gLogCategory_APReceiverAudioSessionGhost	
+0x1edf0a928:  (__DATA,__bss) private	getMRPlayerPathClass.softClass	
+0x1f0cc7aa0:  (__DATA_DIRTY,__bss) private	getkMRNowPlayingPlayerPathUserInfoKeySymbolLoc.ptr	
+0x1f48d7298:  (__AUTH_CONST,__const) private	_kAPNetworkClockNTPClientLegacyVTable	
+0x1f48d72b0:  (__AUTH_CONST,__const) private	_kAPNetworkClockNTPClientLegacy_BaseClassWrapper	
+0x1f48d7310:  (__AUTH_CONST,__const) private	_kAPNetworkClockNTPClientLegacy_Class	
+0x1aa57e790:  (__TEXT,__text) private	_ntpClientLegacy_ConvertNetworkTimeToUpTicks	
+0x1aa57e868:  (__TEXT,__text) private	_ntpClientLegacy_ConvertUpTicksToNetworkTime	
+0x1aa57e914:  (__TEXT,__text) private	_ntpClientLegacy_GetSynchronizedNetworkTime	
+0x1aa5f59c0:  (__TEXT,__objc_stubs) non-external (was a private external)	_objc_msgSend$addObserver:forKeyPath:options:context:	
+0x1aa5f72e0:  (__TEXT,__objc_stubs) non-external (was a private external)	_objc_msgSend$primaryIPv4NetworkSignature	
+0x1aa5f7320:  (__TEXT,__objc_stubs) non-external (was a private external)	_objc_msgSend$primaryIPv6NetworkSignature	
+0x1aa5f74e0:  (__TEXT,__objc_stubs) non-external (was a private external)	_objc_msgSend$removeObserver:forKeyPath:context:	
+0x1aa5f81a0:  (__TEXT,__objc_stubs) non-external (was a private external)	_objc_msgSend$setPrimaryIPUseNetworkFramework:	
+0x1aa5f8620:  (__TEXT,__objc_stubs) non-external (was a private external)	_objc_msgSend$startMonitoringForNetworkChanges	
+0x1aa5f87c0:  (__TEXT,__objc_stubs) non-external (was a private external)	_objc_msgSend$stopMonitoringForNetworkChanges	
+0x1aa5f8880:  (__TEXT,__objc_stubs) non-external (was a private external)	_objc_msgSend$stringByAppendingPathComponent:	
+0x1aa4eecdc:  (__TEXT,__text) external	_APAdvertiserUpdateNANLinkStatus	
+0x1aa57d9ac:  (__TEXT,__text) external	_APNetworkClockNTPClientLegacyCreate	
+0x1aa500e4c:  (__TEXT,__text) external	_APReceiverStatsCollectorSetNetworkClock	
+0x1e8f528f0:  (__DATA_CONST,__const) external	_kAPReceiverAudioSessionOption_NetworkClock	
+0x1e8f528c0:  (__DATA_CONST,__const) external	_kAPReceiverAudioSessionOption_NetworkInfoRemoteRTP	
+0x1e8f52a38:  (__DATA_CONST,__const) external	_kAPReceiverAudioSessionProperty_AudioNetworkInfo	
+0x1e8f526d8:  (__DATA_CONST,__const) external	_kAPReceiverScreenSessionOption_NetworkClock	
+0x1e8f51330:  (__DATA_CONST,__const) external	_kAPReceiverScreenSinkOption_FilePath	
+0x1e8f527c0:  (__DATA_CONST,__const) external	_kAPReceiverUIControllerParam_NetworkClock	
+0x1e8f52720:  (__DATA_CONST,__const) external	_kAPReceiverUIControllerProperty_DemoDeviceInfo	
+0x1e8f51e30:  (__DATA_CONST,__const) external	_kAPReceiverUIControllerProperty_IsWiredLink	
+              (undefined) external	_APConnectivityHelperCopyCurrentWiFiNetworkInfo	 (from APTransport)
+              (undefined) external	_APSIsDirectLinkInterface	 (from AirPlaySupport)
+              (undefined) external	_APSNetworkAddressCopyInterfaceName	 (from AirPlaySupport)
+              (undefined) external	_APSNetworkAddressCreateWithSocketAddr	 (from AirPlaySupport)
+              (undefined) external	_APSNetworkAddressCreateWithString	 (from AirPlaySupport)
+              (undefined) external	_APSNetworkAddressGetSocketAddr	 (from AirPlaySupport)
+              (undefined) external	_APSNetworkAddressSetInterfaceName	 (from AirPlaySupport)
+              (undefined) external	_APSNetworkClockAddOrUpdatePeerFromSerializablePeerDictionary	 (from AirPlaySupport)
+              (undefined) external	_APSNetworkClockAddOrUpdatePeerWithAddressAndInterfaceNameStrings	 (from AirPlaySupport)
+              (undefined) external	_APSNetworkClockDetermineAndSetOrUpdateLocalPeerInfo	 (from AirPlaySupport)
+              (undefined) external	_APSNetworkClockGetCMBaseObject	 (from AirPlaySupport)
+              (undefined) external	_APSNetworkClockGetClassID	 (from AirPlaySupport)
+              (undefined) external	_APSNetworkClockGetTypeID	 (from AirPlaySupport)
+              (undefined) external	_APSNetworkClockLogCurrentNetworkTime	 (from AirPlaySupport)
+              (undefined) external	_APSNetworkClockPTPCreate	 (from AirPlaySupport)
+              (undefined) external	_APSNetworkClockReportRTCMetrics	 (from AirPlaySupport)
+              (undefined) external	_APSNetworkClockSetPeersFromSetPeersMessagePayload	 (from AirPlaySupport)
+              (undefined) external	_APSNetworkCopyConvertedLinkLocalIPv6Addresses	 (from AirPlaySupport)
+              (undefined) external	_AVAudioSessionModeMoviePlayback	 (from AVFAudio)
+              (undefined) external	_BonjourAdvertiserUpdateLinkStatusNAN	 (from CoreUtils)
+              (undefined) external	_CMClockMakeHostTimeFromSystemUnits	 (from CoreMedia)
+              (undefined) external	_CreateCAContextForRemoteHosting	 (from CoreUtils)
+              (undefined) external	_NSSearchPathForDirectoriesInDomains	 (from Foundation)
+              (undefined) external	_RemovePath	 (from CoreUtils)
+              (undefined) external	_URLGetNextPathSegment	 (from CoreUtils)
+              (undefined) external	__sl_dlopen	 (from SoftLinking)
+              (undefined) external	_kAPConnectivityHelperEventInfoKey_WiFiNetworkSSID	 (from APTransport)
+              (undefined) external	_kAPSNetworkClockProperty_IsLocked	 (from AirPlaySupport)
+              (undefined) external	_kAPSNetworkClockProperty_Type	 (from AirPlaySupport)
+              (undefined) external	_kAPSNetworkClockType_NTP	 (from AirPlaySupport)
+              (undefined) external	_kAPSNetworkClockType_PTP	 (from AirPlaySupport)
+              (undefined) external	_kAPSNetworkTimeInvalid	 (from AirPlaySupport)
+              (undefined) external	_kAPTransportConnectionProperty_LocalNetworkInfo	 (from APTransport)
+              (undefined) external	_kAPTransportConnectionProperty_LocalNetworkPort	 (from APTransport)
+              (undefined) external	_kAPTransportConnectionProperty_RemoteNetworkIPAddress	 (from APTransport)
+              (undefined) external	_kAPTransportConnectionProperty_RemoteNetworkInfo	 (from APTransport)
+              (undefined) external	_kCFPreferencesAnyHost	 (from CoreFoundation)
+              (undefined) external	_nw_activity_activate	 (from Network)
+              (undefined) external	_nw_activity_complete_with_reason	 (from Network)
+              (undefined) external	_nw_activity_create	 (from Network)
+              (undefined) external	_nw_release	 (from Network)
+0x1aa4eecdc:  regular	_APAdvertiserUpdateNANLinkStatus
+0x1aa57d9ac:  regular	_APNetworkClockNTPClientLegacyCreate
+0x1aa500e4c:  regular	_APReceiverStatsCollectorSetNetworkClock
+0x1e8f528f0:  regular	_kAPReceiverAudioSessionOption_NetworkClock
+0x1e8f528c0:  regular	_kAPReceiverAudioSessionOption_NetworkInfoRemoteRTP
+0x1e8f52a38:  regular	_kAPReceiverAudioSessionProperty_AudioNetworkInfo
+0x1e8f526d8:  regular	_kAPReceiverScreenSessionOption_NetworkClock
+0x1e8f51330:  regular	_kAPReceiverScreenSinkOption_FilePath
+0x1e8f527c0:  regular	_kAPReceiverUIControllerParam_NetworkClock
+0x1e8f52720:  regular	_kAPReceiverUIControllerProperty_DemoDeviceInfo
+0x1e8f51e30:  regular	_kAPReceiverUIControllerProperty_IsWiredLink

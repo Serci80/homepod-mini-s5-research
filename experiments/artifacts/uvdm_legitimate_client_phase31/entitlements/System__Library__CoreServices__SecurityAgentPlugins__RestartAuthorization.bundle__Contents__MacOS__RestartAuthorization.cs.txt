@@ -1,0 +1,21 @@
+Executable=/System/Library/CoreServices/SecurityAgentPlugins/RestartAuthorization.bundle/Contents/MacOS/RestartAuthorization
+Identifier=com.apple.securityAgentPlugin.RestartAuthorization
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=811 flags=0x0(none) hashes=18+3 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=2c60801f869c0ace29822266556c60b88c418fe1
+CandidateCDHashFull sha256=2c60801f869c0ace29822266556c60b88c418fe1491191a555ad77c709dc87ad
+Hash choices=sha256
+CMSDigest=2c60801f869c0ace29822266556c60b88c418fe1491191a555ad77c709dc87ad
+CMSDigestType=2
+CDHash=2c60801f869c0ace29822266556c60b88c418fe1
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:22:40 AM
+Info.plist entries=20
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=100

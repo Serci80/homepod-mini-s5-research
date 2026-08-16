@@ -1,0 +1,89 @@
+   • Loaded 103 symbols from cache file: /var/folders/ss/0xxhmb_95hvg18r_r09vq9dw0000gn/T/<UUID_REDACTED>.a2s
+
+AppleUVDMLibPriv::writeAccess(void*, unsigned long long, unsigned char, unsigned short, unsigned char*):
+0x00000bec:  7f 23 03 d5   pacibsp
+0x00000bf0:  fc 6f ba a9   stp	x28, x27, [sp, #-0x60]!
+0x00000bf4:  fa 67 01 a9   stp	x26, x25, [sp, #0x10]
+0x00000bf8:  f8 5f 02 a9   stp	x24, x23, [sp, #0x20]
+0x00000bfc:  f6 57 03 a9   stp	x22, x21, [sp, #0x30]
+0x00000c00:  f4 4f 04 a9   stp	x20, x19, [sp, #0x40]
+0x00000c04:  fd 7b 05 a9   stp	fp, lr, [sp, #0x50]
+0x00000c08:  fd 43 01 91   add	fp, sp, #0x50
+0x00000c0c:  ff c3 00 d1   sub	sp, sp, #0x30
+0x00000c10:  f3 03 04 aa   mov	x19, x4
+0x00000c14:  28 00 00 90   adrp	x8, 0x4000
+0x00000c18:  08 5d 40 f9   ldr	x8, [x8, #0xb8] ; __got.___stack_chk_guard
+0x00000c1c:  08 01 40 f9   ldr	x8, [x8]
+0x00000c20:  a8 83 1a f8   stur	x8, [fp, #-0x58]
+0x00000c24:  95 57 80 52   mov	w21, #0x2bc
+0x00000c28:  15 00 bc 72   movk	w21, #0xe000, lsl #0x10
+0x00000c2c:  1a 04 40 f9   ldr	x26, [x0, #0x8]
+0x00000c30:  48 3b 40 b9   ldr	w8, [x26, #0x38]
+0x00000c34:  bf 83 18 f8   stur	xzr, [fp, #-0x78]
+0x00000c38:  38 00 00 90   adrp	x24, 0x4000
+0x00000c3c:  18 63 40 f9   ldr	x24, [x24, #0xc0] ; __got._mach_task_self_
+0x00000c40:  08 05 00 34   cbz	w8, loc_ce0 ; ⤵ 0xa0
+0x00000c44:  f6 03 03 aa   mov	x22, x3
+0x00000c48:  f7 03 01 aa   mov	x23, x1
+0x00000c4c:  f4 03 02 2a   mov	w20, w2
+0x00000c50:  00 03 40 b9   ldr	w0, [x24]
+0x00000c54:  3b 00 80 52   mov	w27, #0x1
+0x00000c58:  a1 e3 01 d1   sub	x1, fp, #0x78
+0x00000c5c:  e2 03 14 aa   mov	x2, x20
+0x00000c60:  23 00 80 52   mov	w3, #0x1
+0x00000c64:  55 02 00 94   bl	j__vm_allocate
+0x00000c68:  a0 83 58 f8   ldur	x0, [fp, #-0x78]
+0x00000c6c:  e0 03 00 b4   cbz	x0, loc_ce8 ; ⤵ 0x7c
+0x00000c70:  e1 03 17 aa   mov	x1, x23
+0x00000c74:  e2 03 14 aa   mov	x2, x20
+0x00000c78:  4c 02 00 94   bl	j__memmove
+0x00000c7c:  f9 03 00 91   mov	x25, sp
+0x00000c80:  bb 43 18 b8   stur	w27, [fp, #-0x7c]
+0x00000c84:  09 01 80 52   mov	w9, #0x8
+0x00000c88:  31 00 00 90   adrp	x17, 0x4000
+0x00000c8c:  31 22 03 91   add	x17, x17, #0xc8 ; __got.___chkstk_darwin
+0x00000c90:  30 02 40 f9   ldr	x16, [x17]
+0x00000c94:  11 0a 3f d7   blraa	x16, x17
+0x00000c98:  e8 03 00 91   mov	x8, sp
+0x00000c9c:  17 41 00 d1   sub	x23, x8, #0x10
+0x00000ca0:  ff 02 00 91   mov	sp, x23
+0x00000ca4:  1f 01 1f f8   stur	xzr, [x8, #-0x10]
+0x00000ca8:  a8 83 58 f8   ldur	x8, [fp, #-0x78]
+0x00000cac:  a8 53 39 a9   stp	x8, x20, [fp, #-0x70]
+0x00000cb0:  e8 03 16 2a   mov	w8, w22
+0x00000cb4:  a8 03 1a f8   stur	x8, [fp, #-0x60]
+0x00000cb8:  40 3b 40 b9   ldr	w0, [x26, #0x38]
+0x00000cbc:  a2 c3 01 d1   sub	x2, fp, #0x70
+0x00000cc0:  a5 f3 01 d1   sub	x5, fp, #0x7c
+0x00000cc4:  81 00 80 52   mov	w1, #0x4
+0x00000cc8:  63 00 80 52   mov	w3, #0x3
+0x00000ccc:  e4 03 17 aa   mov	x4, x23
+0x00000cd0:  0a 02 00 94   bl	j__IOConnectCallScalarMethod
+0x00000cd4:  f5 03 00 aa   mov	x21, x0
+0x00000cd8:  53 02 00 b5   cbnz	x19, loc_d20 ; ⤵ 0x48
+0x00000cdc:  13 00 00 14   b	loc_d28 ; ⤵ 0x4c
+0x00000ce0:  ; loc_ce0
+0x00000ce0:  14 00 80 d2   mov	x20, #0
+0x00000ce4:  02 00 00 14   b	loc_cec ; ⤵ 0x8
+0x00000ce8:  ; loc_ce8
+0x00000ce8:  b5 0a 00 11   add	w21, w21, #0x2
+0x00000cec:  ; loc_cec
+0x00000cec:  f9 03 00 91   mov	x25, sp
+0x00000cf0:  28 00 80 52   mov	w8, #0x1
+0x00000cf4:  a8 43 18 b8   stur	w8, [fp, #-0x7c]
+0x00000cf8:  09 01 80 52   mov	w9, #0x8
+0x00000cfc:  31 00 00 90   adrp	x17, 0x4000
+0x00000d00:  31 22 03 91   add	x17, x17, #0xc8 ; __got.___chkstk_darwin
+0x00000d04:  30 02 40 f9   ldr	x16, [x17]
+0x00000d08:  11 0a 3f d7   blraa	x16, x17
+0x00000d0c:  e8 03 00 91   mov	x8, sp
+0x00000d10:  17 41 00 d1   sub	x23, x8, #0x10
+0x00000d14:  ff 02 00 91   mov	sp, x23
+0x00000d18:  1f 01 1f f8   stur	xzr, [x8, #-0x10]
+0x00000d1c:  73 00 00 b4   cbz	x19, loc_d28 ; ⤵ 0xc
+0x00000d20:  ; loc_d20
+0x00000d20:  e8 02 40 f9   ldr	x8, [x23]
+0x00000d24:  68 02 00 39   strb	w8, [x19]
+0x00000d28:  ; loc_d28
+0x00000d28:  a1 83 58 f8   ldur	x1, [fp, #-0x78]
+

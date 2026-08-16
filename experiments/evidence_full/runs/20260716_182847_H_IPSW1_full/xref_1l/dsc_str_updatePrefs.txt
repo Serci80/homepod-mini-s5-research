@@ -1,0 +1,5 @@
+   • Searching for strings: updatePrefs
+0x1aa5cae88: "updatePrefs"	image=AirPlayReceiver
+0x1aa5cfbe6: "void sysInfo_updatePrefs(APReceiverSystemInfoRef, Boolean, Boolean)"	image=AirPlayReceiver
+0x0: "_updatePrefsDict"	offset=0x8475482	mapping=sub_cache (.symbols)
+0x0: "_sysInfo_updatePrefs"	offset=0x1117d4c7	mapping=sub_cache (.symbols)

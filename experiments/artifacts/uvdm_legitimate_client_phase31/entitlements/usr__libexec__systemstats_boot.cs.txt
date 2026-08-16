@@ -1,0 +1,21 @@
+Executable=/usr/libexec/systemstats_boot
+Identifier=com.apple.systemstats_boot
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=467 flags=0x0(none) hashes=9+2 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=55dc100ecce72f022026b842920ba4789b04d695
+CandidateCDHashFull sha256=55dc100ecce72f022026b842920ba4789b04d69576e893cd18b450fa82ac5e09
+Hash choices=sha256
+CMSDigest=55dc100ecce72f022026b842920ba4789b04d69576e893cd18b450fa82ac5e09
+CMSDigestType=2
+CDHash=55dc100ecce72f022026b842920ba4789b04d695
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:17:38 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=76

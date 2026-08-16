@@ -1,0 +1,23 @@
+Executable=/usr/sbin/bless
+Identifier=com.apple.bless
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=2312 flags=0x0(none) hashes=62+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha1=31a2f8b7baf483e61e713dcb0265322cba0ccbb1
+CandidateCDHashFull sha1=31a2f8b7baf483e61e713dcb0265322cba0ccbb1
+CandidateCDHash sha256=b67312a442415d1d8772ca9c2e242134d4c26f14
+CandidateCDHashFull sha256=b67312a442415d1d8772ca9c2e242134d4c26f147fa10ece4b76b110b511d441
+Hash choices=sha1,sha256
+CMSDigest=3306ab474769d162eddf11bd12da8e6f16494a7c4a7f2d622100074b238c97d8
+CMSDigestType=2
+CDHash=b67312a442415d1d8772ca9c2e242134d4c26f14
+Signature size=4523
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=21 Nov 2025 at 5:34:00 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=64

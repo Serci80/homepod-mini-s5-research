@@ -1,0 +1,6 @@
++-o DataEP1  <class AppleUVDMEndpoint, id 0x100000a4e, registered, matched, active, busy 0 (1 ms), retain 5>
+      "IOUserClientClass" = "AppleUVDMUserClient"
++-o DataEP1  <class AppleUVDMEndpoint, id 0x10000114b, registered, matched, active, busy 0 (0 ms), retain 5>
+      "IOUserClientClass" = "AppleUVDMUserClient"
++-o DataEP2  <class AppleUVDMEndpoint, id 0x10000114c, registered, matched, active, busy 0 (0 ms), retain 5>
+      "IOUserClientClass" = "AppleUVDMUserClient"

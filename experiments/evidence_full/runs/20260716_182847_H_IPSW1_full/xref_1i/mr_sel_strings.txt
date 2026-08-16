@@ -1,0 +1,5 @@
+_networkMonitor
+T@"MRDNetworkMonitor",R,N,V_networkMonitor
+startWithQueue:
+isUsingWiredEthernet
+networkMonitor

@@ -1,0 +1,21 @@
+Executable=/usr/sbin/dnctl
+Identifier=com.apple.dnctl
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=584 flags=0x0(none) hashes=13+2 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=e4f45ca0e58b30d687a776cbaf2d2f03c02c274d
+CandidateCDHashFull sha256=e4f45ca0e58b30d687a776cbaf2d2f03c02c274dfb699bd9ec856691bb4567ea
+Hash choices=sha256
+CMSDigest=e4f45ca0e58b30d687a776cbaf2d2f03c02c274dfb699bd9ec856691bb4567ea
+CMSDigestType=2
+CDHash=e4f45ca0e58b30d687a776cbaf2d2f03c02c274d
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 2:43:24 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=64

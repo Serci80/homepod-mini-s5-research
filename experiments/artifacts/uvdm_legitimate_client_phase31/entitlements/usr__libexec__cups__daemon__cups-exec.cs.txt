@@ -1,0 +1,21 @@
+Executable=/usr/libexec/cups/daemon/cups-exec
+Identifier=com.apple.cups-exec
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=460 flags=0x0(none) hashes=9+2 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=8d1957b6d6f2f929c53233db53d53bac52480d74
+CandidateCDHashFull sha256=8d1957b6d6f2f929c53233db53d53bac52480d742ebba9b2d5b7a444a614bdd3
+Hash choices=sha256
+CMSDigest=8d1957b6d6f2f929c53233db53d53bac52480d742ebba9b2d5b7a444a614bdd3
+CMSDigestType=2
+CDHash=8d1957b6d6f2f929c53233db53d53bac52480d74
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 4:57:20 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=68

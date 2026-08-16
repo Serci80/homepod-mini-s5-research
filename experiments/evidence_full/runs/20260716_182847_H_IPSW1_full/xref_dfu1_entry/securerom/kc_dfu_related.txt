@@ -1,0 +1,80 @@
+915:bootstrap port
+965:ipc_bootstrap_port_label
+1432:vm_mem_bootstrap
+1457:kernel_bootstrap: result = %08X @%s:%d
+1458:kernel_bootstrap_thread
+1485:OSKextRemoveKextBootstrap
+2067:vm_page_bootstrap
+2068:zone_bootstrap
+2069:vm_object_bootstrap
+2325:vm_page_bootstrap complete
+2637:pmap_bootstrap
+3164:kernel_startup_bootstrap
+3177:The cpumask=N boot arg cannot be used together with cpus=N, and the boot CPU must be enabled @%s:%d
+3385:Boot args: %s
+3526:SART PPL: Attempted to bootstrap PPL after early boot. @%s:%d
+9580:old workq implementation selected with bootarg set @%s:%d
+9966:bootargs
+13018:Kernel kext log filter 0x%x per kextlog boot arg.
+13030:Jettisoning kext bootstrap segments.
+13038:keepsyms boot arg specified; keeping linkedit segment for symbols.
+14428:boot-args
+14707:boot_arg io
+15258:iouat_bootstrap
+15265:iouat_bootstrap_shared_mode
+15318:IOPMUserTriggeredFullWake
+15343:swd_sleeptimeout
+15344:swd_waketimeout
+15345:swd_timeout
+15365:swd_panic
+15426:Full wake on dark wake promotion boot-arg
+15533:PMRD: Clearing gSleepDisabledFlag due to test_sleep_in_vm boot-arg
+15702:swd_sleep_timeout
+15703:swd_wake_timeout
+19550:PMRD: Clearing gSleepDisabledFlag due to test_sleep_in_vm boot-arg
+19769:%s@%d: ****** Due to boot-arg - Not reaping FW memory ******
+20058:%s() boot-args 'wlan.skywalk.txpacketpoolsize' set as %d
+20060:%s() boot-args 'wlan.skywalk.rxpacketpoolsize' set as %d
+20106:%s@%d: Failed to bootstrap WIO
+20107:%s@%d: All done bootstrapping WIO
+20141:bootstrapWIO
+20477:WIO needs bootstrapping
+20488:WIO has been bootstrap
+21550:"%s::%s(): wifiaddr boot-arg is deprecated" @%s:%d
+21639:parseBootArgs
+24741:%s::%s(): Aborting WiFi init by boot-arg.
+25334:%s@%d: Skip WSKU by boot-args
+25396:%s@%d: boot-args set BTM: %s
+25827:ACIWiFiFirmware::patchFirmware() override 5g Band is configuration by boot-arg [%d]
+25832:ACIWiFiFirmware::patchFirmware() override Prohibit Channels is configuration by boot-arg [%d]
+25834:ACIWiFiFirmware::patchFirmware() override WPA3 H2E feature is configuration by boot-arg [%d]
+25836:ACIWiFiFirmware::patchFirmware() override R1 is configuration by boot-arg [%d]
+25842:ACIWiFiFirmware::patchFirmware() boot-args set 5g-switch, value [%d]
+25846:ACIWiFiFirmware::patchFirmware() RCU2 is %s by boot-args
+25852:ACIWiFiFirmware::patchFirmware() override TXThrottleSupport is configuration by boot-arg [%d]
+25859:ACIWiFiFirmware::patchFirmware() boot-args set lprx mode [%d]
+25874:ACIWiFiFirmware::patchFirmware() boot-args set radium mode [%d]
+25876:ACIWiFiFirmware::patchFirmware() boot-args set DPD PPSD mode 2G [%d]
+25879:ACIWiFiFirmware::patchFirmware() boot-args set DPD PPSD mode 5G [%d]
+25882:ACIWiFiFirmware::patchFirmware() boot-args set CFR Emission mode 2G [%d]
+25885:ACIWiFiFirmware::patchFirmware() boot-args set CFR Emission mode 5G [%d]
+25888:ACIWiFiFirmware::patchFirmware() boot-args set PMPM RF Switch mode 2G [%d]
+25891:ACIWiFiFirmware::patchFirmware() boot-args set PMPM RF Switch mode 5G [%d]
+25894:ACIWiFiFirmware::patchFirmware() boot-args set DPD RF Switch mode 2G [%d]
+25897:ACIWiFiFirmware::patchFirmware() boot-args set DPD RF Switch mode 5G [%d]
+25900:ACIWiFiFirmware::patchFirmware() boot-args set TPC RF Switch mode 2G [%d]
+25903:ACIWiFiFirmware::patchFirmware() boot-args set TPC RF Switch mode 5G [%d]
+25906:ACIWiFiFirmware::patchFirmware() band 5G Tx filter split is %s by boot-args
+25909:ACIWiFiFirmware::patchFirmware() tuner control is %d by boot-args
+25912:ACIWiFiFirmware::patchFirmware() antenna type is %d by boot-args
+29742:%s: capacityLevel=%d.%d displayCapacity=%d.%d charging=%d PoSM=%u reducedFullChargelevel=%d.%d
+29943:Found -disable_mcc in boot-args, will skip switching to M$ into cache mode
+29944:Found mcc_clampwaycount in boot-args. Way count clamped to %d ways
+30762:%s:%d: Found -disable_mcc in boot-args, will skip switching to M$ into cache mode
+30764:%s:%d: Found mcc_clampwaycount in boot-args. Way count clamped to %d ways
+31048:kISP_PyramidFusion
+31737:watchdog disabled by boot-arg
+31738:invalid watchdog (wdt) boot-arg specified, bits 0x%llx will be ignored
+31739:wdt boot-arg
+35318: dFuF
+35496: dFuF

@@ -1,0 +1,3 @@
+utc=2026-07-15T20:38:53Z
+label=replug2_11
+udid=<YOUR_UDID>

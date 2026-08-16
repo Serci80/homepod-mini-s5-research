@@ -1,0 +1,13 @@
+=== en12 scope20 addrs ===
+  <PRIVATE_IPV6>
+  <PRIVATE_IPV6>
+  <PRIVATE_IPV6>
+  <PRIVATE_IPV6>
+  <PRIVATE_IPV6>
+=== en13 scope21 addrs ===
+  <PRIVATE_IPV6>
+  <PRIVATE_IPV6>
+  <PRIVATE_IPV6>
+  <PRIVATE_IPV6>
+  <PRIVATE_IPV6>
+done

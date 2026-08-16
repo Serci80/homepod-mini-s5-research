@@ -1,0 +1,9 @@
+0	AppleSynopsysOTGDevice
+0	IOUSBDeviceController
+0	AppleT8006USBPhy
+0	AppleUSBDeviceMux
+0	AppleUSBDeviceNCM
+0	AppleUSBCController
+0	AppleUSBPhy
+0	soft-disconnect-interval
+0	ForceOffBusEnable

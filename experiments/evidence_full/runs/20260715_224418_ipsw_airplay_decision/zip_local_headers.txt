@@ -1,0 +1,5 @@
+eocd_offset -1 size 1539477504
+local_headers_sample 3
+0	094-55306-084.dmg.aea
+192938055	094-55401-084.dmg
+300644488	094-55588-081.dmg.aea

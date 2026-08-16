@@ -1,0 +1,30 @@
+recovery mode
+BootedOS
+AudioAccessory
+switching to recovery mode for device %{public}@
+handleRestorableDeviceEvent: %{public}@ %{public}@ %{public}@ %{public}@
+ignoring restorable device event; unknown device class
+productTypeID = %u, productType = %{public}@, deviceClass = %{public}@
+AMRestoreEnableExtraDFUDevices(): %d
+AMRestorableDeviceRegisterForNotificationsForDevices failed: %{public}@
+ignoring kAMDeviceAttached action for device %p; unsupported device class "%{public}@"
+TI,N,V_productTypeID
+_productTypeID
+handleRestorableDeviceEvent:withDevice:
+productTypeID
+setProductTypeID:
+v28@0:8i16^{__AMRestorableDevice=}20
+_AMRestorableDeviceCopyProductString
+_AMRestorableDeviceCopySerialNumber
+_AMRestorableDeviceGetChipID
+_AMRestorableDeviceGetDeviceClass
+_AMRestorableDeviceGetECID
+_AMRestorableDeviceGetLocationID
+_AMRestorableDeviceGetProductID
+_AMRestorableDeviceGetProductType
+_AMRestorableDeviceGetState
+_AMRestorableDeviceRegisterForNotificationsForDevices
+_AMRestorableDeviceUnregisterForNotifications
+_AMRestoreEnableExtraDFUDevices
+_kAMRestorableInvalidClientID
+_AMPDeviceClassAudioAccessory

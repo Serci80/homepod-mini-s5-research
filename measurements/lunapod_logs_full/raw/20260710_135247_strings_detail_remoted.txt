@@ -1,0 +1,18 @@
+==== /usr/libexec/remoted ====
+%{public}@> Applying TLS to RemoteXPC connection.
+DeviceSupportsLockdown
+EncryptedRemoteXPCPopulatedOIDs
+ExtendedSecurityDomain
+RemoteXPCVersionFlags
+SecurityDomain
+SensitivePropertiesVisible
+T@"NSString",R,N,V_prefDomain
+_prefDomain
+domain
+initWithDomain:code:userInfo:
+initWithPrefDomain:
+listenOnBonjourName:type:domain:configureTLS:connectionHandler:
+prefDomain
+remotexpc-bonjour-enabled
+setValue:forKey:
+socket(domain: %d, type: %d, protocol: %d) ret: %d

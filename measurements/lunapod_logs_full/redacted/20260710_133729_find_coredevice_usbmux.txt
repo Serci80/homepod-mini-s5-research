@@ -1,0 +1,4 @@
+/System/Library/PrivateFrameworks/RemotePairingDevice.framework
+/System/Library/PrivateFrameworks/RemotePairingDevice.framework/Versions/A/Resources/com.apple.dt.remotepairing.plist
+/System/Library/PrivateFrameworks/RemotePairingDevice.framework/Versions/A/RemotePairingDevice
+/System/Library/PrivateFrameworks/RemotePairingDevice.framework/RemotePairingDevice

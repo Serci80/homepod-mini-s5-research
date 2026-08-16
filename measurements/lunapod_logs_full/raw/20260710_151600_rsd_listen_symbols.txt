@@ -1,0 +1,18 @@
+(lldb) target create "/usr/libexec/remotectl"
+Current executable set to '/usr/libexec/remotectl' (arm64e).
+(lldb) image lookup -r -n listen_with_device_block_invoke
+7 matches found in /System/Library/PrivateFrameworks/RemoteServiceDiscovery.framework/Versions/A/RemoteServiceDiscovery:
+        Address: RemoteServiceDiscovery[0x000000019c3fe740] (RemoteServiceDiscovery.__TEXT.__text + 10280)
+        Summary: RemoteServiceDiscovery`__remote_service_listen_with_device_block_invoke
+        Address: RemoteServiceDiscovery[0x000000019c4053a0] (RemoteServiceDiscovery.__TEXT.__text + 38024)
+        Summary: RemoteServiceDiscovery`__remote_service_listen_with_device_block_invoke_2
+        Address: RemoteServiceDiscovery[0x000000019c40573c] (RemoteServiceDiscovery.__TEXT.__text + 38948)
+        Summary: RemoteServiceDiscovery`__remote_service_listen_with_device_block_invoke_3
+        Address: RemoteServiceDiscovery[0x000000019c405a04] (RemoteServiceDiscovery.__TEXT.__text + 39660)
+        Summary: RemoteServiceDiscovery`__remote_service_listen_with_device_block_invoke.280
+        Address: RemoteServiceDiscovery[0x000000019c40a564] (RemoteServiceDiscovery.__TEXT.__text + 58956)
+        Summary: RemoteServiceDiscovery`__remote_service_listen_with_device_block_invoke_3.cold.1
+        Address: RemoteServiceDiscovery[0x000000019c40a5dc] (RemoteServiceDiscovery.__TEXT.__text + 59076)
+        Summary: RemoteServiceDiscovery`__remote_service_listen_with_device_block_invoke_3.cold.2
+        Address: RemoteServiceDiscovery[0x000000019c40a690] (RemoteServiceDiscovery.__TEXT.__text + 59256)
+        Summary: RemoteServiceDiscovery`__remote_service_listen_with_device_block_invoke_3.cold.3

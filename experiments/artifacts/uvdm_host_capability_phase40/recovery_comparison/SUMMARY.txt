@@ -1,0 +1,9 @@
+Consumer macOS 26.2 / 25C56 / Mac16,12
+Secure Boot: Full Security; SIP enabled
+SystemRecovery on disk: metadata+apticket only (15.5/15.6), no browsable root
+Recovery/BaseSystem volume mounts: empty
+Cryptex os.dmg/app.dmg: NO UVDM entitlement / AppleUVDMLib / UUID
+Cryptex os.dmg: AudioAccessory+IECS string hits (generic/device-type, not UVDM host client)
+HomePod IPSW KC: entitlement string present (kernel gate, same pattern as Mac)
+HomePod IPSW userspace FS: no entitlement file hits in initial scan
+Live: AppleUVDMEndpoint Protocol ID 4 visible

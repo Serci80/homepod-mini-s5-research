@@ -1,0 +1,21 @@
+Executable=/usr/sbin/kadmin
+Identifier=com.apple.kadmin
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=4329 flags=0x0(none) hashes=130+2 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=10c50432c30fb3ca3d97d292d832baf9dc067f19
+CandidateCDHashFull sha256=10c50432c30fb3ca3d97d292d832baf9dc067f19c80e08627168417d337bd6a5
+Hash choices=sha256
+CMSDigest=10c50432c30fb3ca3d97d292d832baf9dc067f19c80e08627168417d337bd6a5
+CMSDigestType=2
+CDHash=10c50432c30fb3ca3d97d292d832baf9dc067f19
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:11:53 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=64

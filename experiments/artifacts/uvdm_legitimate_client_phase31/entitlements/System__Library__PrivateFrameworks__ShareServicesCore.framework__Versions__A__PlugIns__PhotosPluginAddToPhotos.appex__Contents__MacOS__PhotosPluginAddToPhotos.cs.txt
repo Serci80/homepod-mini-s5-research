@@ -1,0 +1,21 @@
+Executable=/System/Library/PrivateFrameworks/ShareServicesCore.framework/Versions/A/PlugIns/PhotosPluginAddToPhotos.appex/Contents/MacOS/PhotosPluginAddToPhotos
+Identifier=com.apple.share.System.add-to-iphoto
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=765 flags=0x0(none) hashes=13+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=8f59257e3186dd9f56a0b0425a498d24c13ed2e4
+CandidateCDHashFull sha256=8f59257e3186dd9f56a0b0425a498d24c13ed2e493185f2ceffd7ba3f70a1a16
+Hash choices=sha256
+CMSDigest=8f59257e3186dd9f56a0b0425a498d24c13ed2e493185f2ceffd7ba3f70a1a16
+CMSDigestType=2
+CDHash=8f59257e3186dd9f56a0b0425a498d24c13ed2e4
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=11 Nov 2025 at 9:30:59 AM
+Info.plist entries=25
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=84

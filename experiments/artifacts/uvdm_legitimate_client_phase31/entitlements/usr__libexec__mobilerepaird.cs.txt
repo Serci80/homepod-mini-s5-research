@@ -1,0 +1,21 @@
+Executable=/usr/libexec/mobilerepaird
+Identifier=com.apple.mobilerepaird
+Format=Mach-O thin (arm64e)
+CodeDirectory v=20400 size=1328 flags=0x2000(library-validation) hashes=31+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=c0743994dcc3bf913c936bd768feb4bd31623047
+CandidateCDHashFull sha256=c0743994dcc3bf913c936bd768feb4bd31623047996391d24135a999eec262b6
+Hash choices=sha256
+CMSDigest=c0743994dcc3bf913c936bd768feb4bd31623047996391d24135a999eec262b6
+CMSDigestType=2
+CDHash=c0743994dcc3bf913c936bd768feb4bd31623047
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=19 Nov 2025 at 6:33:51 AM
+Info.plist entries=19
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=72

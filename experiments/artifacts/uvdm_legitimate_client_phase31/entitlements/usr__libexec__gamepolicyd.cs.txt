@@ -1,0 +1,21 @@
+Executable=/usr/libexec/gamepolicyd
+Identifier=com.apple.gamepolicyd
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=5582 flags=0x0(none) hashes=164+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=b42b1169606705fbd80cb2d7dbf39a21d534cf54
+CandidateCDHashFull sha256=b42b1169606705fbd80cb2d7dbf39a21d534cf5422d4e8ac768efc88d79d9917
+Hash choices=sha256
+CMSDigest=b42b1169606705fbd80cb2d7dbf39a21d534cf5422d4e8ac768efc88d79d9917
+CMSDigestType=2
+CDHash=b42b1169606705fbd80cb2d7dbf39a21d534cf54
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:37:10 AM
+Info.plist entries=18
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=72

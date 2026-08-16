@@ -1,0 +1,12 @@
++-o DataEP1  <class AppleUVDMEndpoint, id 0x100001393, registered, matched, active, busy 0 (1 ms), retain 5>
+    {
+      "Number of VDOs" = 0
+      "IOCFPlugInTypes" = {"<UUID_REDACTED>"="AppleUVDM.kext/Contents/PlugIns/AppleUVDMLib.plugin"}
+      "SOPType" = "SOP"
+      "EP Length" = 76
+      "IOUserClientClass" = "AppleUVDMUserClient"
+      "Protocol Type" = "IECS Protocol"
+      "Protocol ID" = 4
+    }
+    
+

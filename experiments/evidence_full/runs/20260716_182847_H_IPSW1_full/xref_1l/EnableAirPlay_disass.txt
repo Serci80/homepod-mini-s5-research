@@ -1,0 +1,92 @@
+   • Loading symbol cache file...
+0x1aa526b18:  ae f6 ff 97   bl	__StartOrStopServersIfNeeded
+0x1aa526b1c:  e0 03 13 aa   mov	x0, x19
+0x1aa526b20:  fd 7b 41 a9   ldp	fp, lr, [sp, #0x10]
+0x1aa526b24:  f4 4f c2 a8   ldp	x20, x19, [sp], #0x20
+0x1aa526b28:  ff 23 03 d5   autibsp
+0x1aa526b2c:  d0 07 1e ca   eor	x16, lr, lr, lsl #0x1
+0x1aa526b30:  50 00 f0 b6   tbz	x16, #0x3e, loc_1aa526b38 ; ⤵ 0x8
+0x1aa526b34:  20 8e 38 d4   brk	#0xc471
+0x1aa526b38:  ; loc_1aa526b38
+0x1aa526b38:  c2 4f 15 15   b	_CFRelease_stub
+
+____HandleAdvertisingParameterChanged_block_invoke
+0x1aa526b3c:  7f 23 03 d5   pacibsp
+0x1aa526b40:  f4 4f be a9   stp	x20, x19, [sp, #-0x20]!
+0x1aa526b44:  fd 7b 01 a9   stp	fp, lr, [sp, #0x10]
+0x1aa526b48:  fd 43 00 91   add	fp, sp, #0x10
+0x1aa526b4c:  f3 03 00 aa   mov	x19, x0
+0x1aa526b50:  00 10 40 f9   ldr	x0, [x0, #0x20]
+0x1aa526b54:  09 00 00 94   bl	__NotifySessionsSystemInfoChange
+0x1aa526b58:  60 12 40 f9   ldr	x0, [x19, #0x20]
+0x1aa526b5c:  fd 7b 41 a9   ldp	fp, lr, [sp, #0x10]
+0x1aa526b60:  f4 4f c2 a8   ldp	x20, x19, [sp], #0x20
+0x1aa526b64:  ff 23 03 d5   autibsp
+0x1aa526b68:  d0 07 1e ca   eor	x16, lr, lr, lsl #0x1
+0x1aa526b6c:  50 00 f0 b6   tbz	x16, #0x3e, loc_1aa526b74 ; ⤵ 0x8
+0x1aa526b70:  20 8e 38 d4   brk	#0xc471
+0x1aa526b74:  ; loc_1aa526b74
+0x1aa526b74:  b3 4f 15 15   b	_CFRelease_stub
+
+__NotifySessionsSystemInfoChange
+0x1aa526b78:  7f 23 03 d5   pacibsp
+0x1aa526b7c:  ff 43 01 d1   sub	sp, sp, #0x50
+0x1aa526b80:  f4 4f 03 a9   stp	x20, x19, [sp, #0x30]
+0x1aa526b84:  fd 7b 04 a9   stp	fp, lr, [sp, #0x40]
+0x1aa526b88:  fd 03 01 91   add	fp, sp, #0x40
+0x1aa526b8c:  f4 03 00 aa   mov	x20, x0
+0x1aa526b90:  00 68 40 f9   ldr	x0, [x0, #0xd0]
+0x1aa526b94:  10 e7 fb 97   bl	_APReceiverSessionManagerCopyAllSessions
+0x1aa526b98:  c0 03 00 b4   cbz	x0, loc_1aa526c10 ; ⤵ 0x78
+0x1aa526b9c:  f3 03 00 aa   mov	x19, x0
+0x1aa526ba0:  24 4e 15 95   bl	_CFArrayGetCount_stub
+0x1aa526ba4:  1f 04 00 f1   cmp	x0, #0x1
+0x1aa526ba8:  0b 03 00 54   b.lt	loc_1aa526c08 ; ⤵ 0x60
+0x1aa526bac:  e2 03 00 aa   mov	x2, x0
+0x1aa526bb0:  e8 23 00 91   add	x8, sp, #0x8
+0x1aa526bb4:  30 db 1e b0   adrp	x16, 0x1e808b000
+0x1aa526bb8:  10 d6 44 f9   ldr	x16, [x16, #0x9a8] ; _ptr.__NSStackBlock__
+0x1aa526bbc:  f1 03 08 aa   mov	x17, x8
+0x1aa526bc0:  31 5c ed f2   movk	x17, #0x6ae1, lsl #0x30
+0x1aa526bc4:  30 0a c1 da   pacda	x16, x17
+0x1aa526bc8:  f0 07 00 f9   str	x16, [sp, #0x8]
+0x1aa526bcc:  89 04 00 d0   adrp	x9, 0x1aa5b8000
+0x1aa526bd0:  20 65 44 fd   ldr	d0, [x9, #0x8c8]
+0x1aa526bd4:  e0 0b 00 fd   str	d0, [sp, #0x10]
+0x1aa526bd8:  08 41 00 91   add	x8, x8, #0x10
+0x1aa526bdc:  b0 fd ff 90   adrp	x16, 0x1aa4da000
+0x1aa526be0:  10 f2 17 91   add	x16, x16, #0x5fc ; ____NotifySessionsSystemInfoChange_block_invoke
+0x1aa526be4:  10 01 c1 da   pacia	x16, x8
+0x1aa526be8:  48 51 1f f0   adrp	x8, 0x1e8f51000
+0x1aa526bec:  08 81 21 91   add	x8, x8, #0x860 ; ___block_descriptor_40_e10_v16?0r^v8l
+0x1aa526bf0:  f0 a3 01 a9   stp	x16, x8, [sp, #0x18]
+0x1aa526bf4:  f4 17 00 f9   str	x20, [sp, #0x28]
+0x1aa526bf8:  e3 23 00 91   add	x3, sp, #0x8
+0x1aa526bfc:  e0 03 13 aa   mov	x0, x19
+0x1aa526c00:  01 00 80 d2   mov	x1, #0
+0x1aa526c04:  ef 4d 15 95   bl	_CFArrayApplyBlock_stub
+0x1aa526c08:  ; loc_1aa526c08
+0x1aa526c08:  e0 03 13 aa   mov	x0, x19
+0x1aa526c0c:  8d 4f 15 95   bl	_CFRelease_stub
+0x1aa526c10:  ; loc_1aa526c10
+0x1aa526c10:  fd 7b 44 a9   ldp	fp, lr, [sp, #0x40]
+0x1aa526c14:  f4 4f 43 a9   ldp	x20, x19, [sp, #0x30]
+0x1aa526c18:  ff 43 01 91   add	sp, sp, #0x50
+0x1aa526c1c:  ff 0f 5f d6   retab
+
+__HandleAdvertisingDeviceSettingChanged
+0x1aa526c20:  7f 23 03 d5   pacibsp
+0x1aa526c24:  ff 43 01 d1   sub	sp, sp, #0x50
+0x1aa526c28:  f4 4f 03 a9   stp	x20, x19, [sp, #0x30]
+0x1aa526c2c:  fd 7b 04 a9   stp	fp, lr, [sp, #0x40]
+0x1aa526c30:  fd 03 01 91   add	fp, sp, #0x40
+0x1aa526c34:  f3 03 00 aa   mov	x19, x0
+0x1aa526c38:  6d f5 ff 97   bl	__RestartAdvertising
+0x1aa526c3c:  e0 03 13 aa   mov	x0, x19
+0x1aa526c40:  84 4f 15 95   bl	_CFRetain_stub
+0x1aa526c44:  60 26 40 f9   ldr	x0, [x19, #0x48]
+0x1aa526c48:  e8 23 00 91   add	x8, sp, #0x8
+0x1aa526c4c:  30 db 1e b0   adrp	x16, 0x1e808b000
+0x1aa526c50:  10 d6 44 f9   ldr	x16, [x16, #0x9a8] ; _ptr.__NSStackBlock__
+0x1aa526c54:  f1 03 08 aa   mov	x17, x8
+

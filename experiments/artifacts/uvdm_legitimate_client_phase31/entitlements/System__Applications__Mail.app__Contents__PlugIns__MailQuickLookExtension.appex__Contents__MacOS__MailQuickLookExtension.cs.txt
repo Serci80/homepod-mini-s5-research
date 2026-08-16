@@ -1,0 +1,21 @@
+Executable=/System/Applications/Mail.app/Contents/PlugIns/MailQuickLookExtension.appex/Contents/MacOS/MailQuickLookExtension
+Identifier=com.apple.mail.MailQuickLookExtension
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=1534 flags=0x0(none) hashes=37+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=ed303c7e723acc79e5ab44c34aa19180c26c6a35
+CandidateCDHashFull sha256=ed303c7e723acc79e5ab44c34aa19180c26c6a35cb8526cc46dff6b42f171c2e
+Hash choices=sha256
+CMSDigest=ed303c7e723acc79e5ab44c34aa19180c26c6a35cb8526cc46dff6b42f171c2e
+CMSDigestType=2
+CDHash=ed303c7e723acc79e5ab44c34aa19180c26c6a35
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=20 Nov 2025 at 6:56:08 AM
+Info.plist entries=22
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=88

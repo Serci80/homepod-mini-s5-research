@@ -1,0 +1,151 @@
+==== AMPDevicesAgent Domain-like strings ====
+(inDomainSelector == kOnSystemDisk and inFolderType == kDocumentsFolderType) == false
+(inMediaKinds == kTrackInfoMediaKind_Unknown) || ((inMediaKinds & kTrackInfoMediaKind_ObsoleteDomain) != 0)
+(mProcessingCloudServerChanges.empty()) || (mProcessingCloudServerChanges.mKind == inKind && mProcessingCloudServerChanges.mDomain == inDomain)
+**ERROR**: Invalid state for StartFetchingDomainInfo! state:%d
+**ERROR**: Invalid state for handling completion of getting domain info! state:%d
+**ERROR**: LibraryPrefsKey dictionary not found in OpenDomainsInfo dictionary!
+**ERROR**: NSErrorToOSStatus unknown NSCocoaErrorDomain error code returned from XPC! code:%ld
+**ERROR**: OpenedPIDKey dictionary not found in OpenDomainsInfo dictionary!
+**ERROR**: SetDatabaseIDsForDomains() failed! error:%d
+**ERROR**: [mLibraryClient closeMediaDomains] failed! error:%@
+**ERROR**: getDomainInfo: failed! error:%@
+**ERROR**: openDomainsForClient: failed! error:%@
+**WARNING**: Application quit detected aborting the get of the domain info from the library.
+**WARNING**: getDomainInfo: client gone or no callback! client:%c callback:%c
+AFCErrorToOSStatus(): unknown AFCDomainError %d
+AMDeviceCopyDictionaryValue failed for com.apple.mobile.iTunes domain for device %{public}@ (%p)
+AMDeviceCopyDictionaryValue failed for global domain for device %{public}@ (%p)
+AMDeviceCopyValue failed for kAMDDiskUsageDomain for device %{public}@ (%p)
+IsDiscreteMediaDomain(inLibraryPrefs->mediaDomain)
+IsDiscreteMediaDomain(mediaDomain)
+NSt3__110__function6__baseIFi12MediaDomainsEEE
+NSt3__110__function6__baseIFiP24TrackDataMediaDomainInfoEEE
+NSt3__110__function6__funcIZ16IsTrackDataDirtyPK9TrackData12MediaDomainsE3$_0NS_9allocatorIS6_EEFiP24TrackDataMediaDomainInfoEEE
+NSt3__110__function6__funcIZ22SetTrackDataDirtyStateP9TrackData12MediaDomainshE3$_0NS_9allocatorIS5_EEFiP24TrackDataMediaDomainInfoEEE
+NSt3__110__function6__funcIZ24DeleteMusicLibraryObjectP9TrackDataPK10JRFileSpecS6_hE3$_0NS_9allocatorIS7_EEFiP24TrackDataMediaDomainInfoEEE
+NSt3__110__function6__funcIZ24DoesTrackDataNeedsSavingPK9TrackData12MediaDomainsE3$_0NS_9allocatorIS6_EEFiP24TrackDataMediaDomainInfoEEE
+NSt3__110__function6__funcIZ24SetTrackDataPersistentIDP9TrackData12MediaDomainsyE3$_0NS_9allocatorIS5_EEFiP24TrackDataMediaDomainInfoEEE
+NSt3__110__function6__funcIZ25ClearTrackDataNeedsSavingP9TrackData12MediaDomainsE3$_0NS_9allocatorIS5_EEFiP24TrackDataMediaDomainInfoEEE
+NSt3__110__function6__funcIZ27FindTrackDataByPersistentIDyE3$_0NS_9allocatorIS2_EEFiP24TrackDataMediaDomainInfoEEE
+NSt3__110__function6__funcIZ27SetTrackDataNeedsSaveOnQuitP9TrackData12MediaDomainsE3$_0NS_9allocatorIS5_EEFiP24TrackDataMediaDomainInfoEEE
+NSt3__110__function6__funcIZ32GetTrackDataCombinedPersistentIDPK9TrackData12MediaDomainsE3$_0NS_9allocatorIS6_EEFiP24TrackDataMediaDomainInfoEEE
+NSt3__110__function6__funcIZN16AMLLibraryParser9ParseInitERK13AMLFileHeaderE3$_0NS_9allocatorIS6_EEFiP24TrackDataMediaDomainInfoEEE
+NSt3__110__function6__funcIZN16AMPLibraryClient21CloseArtworkDatabasesEvE3$_0NS_9allocatorIS3_EEFiP24TrackDataMediaDomainInfoEEE
+NSt3__110__function6__funcIZN16AMPLibraryClient24GetDomainInfoFromLibraryEP12ProgressInfoRK14ITCFDictionaryRS5_E3$_0NS_9allocatorIS9_EEFviS7_EEE
+NSt3__110__function6__funcIZN16AMPLibraryClient24SetDatabaseIDsForDomainsEvE3$_0NS_9allocatorIS3_EEFvRK8ITCFTypeS8_EEE
+NSt3__110__function6__funcIZN16AMPLibraryClient24SetDatabaseIDsForDomainsEvE3$_1NS_9allocatorIS3_EEFvRK8ITCFTypeS8_EEE
+NSt3__110__function6__funcIZN32AMPLLibraryPrefsChangeDataPacker11GetDataDictEvE3$_0NS_9allocatorIS3_EEFi12MediaDomainsEEE
+NSt3__110__function6__funcIZN35AMPLLibraryPrefsChangeDataProcessor11ProcessDataEvE3$_0NS_9allocatorIS3_EEFi12MediaDomainsEEE
+NSt3__110__function6__funcIZNK9AlbumInfo14GetMediaDomainEvE3$_0NS_9allocatorIS3_EEFiP9TrackInfoEEE
+TQ,R,N,V_mediaDomains
+URLForDirectory:inDomain:appropriateForURL:create:error:
+Z16IsTrackDataDirtyPK9TrackData12MediaDomainsE3$_0
+Z22SetTrackDataDirtyStateP9TrackData12MediaDomainshE3$_0
+Z24DoesTrackDataNeedsSavingPK9TrackData12MediaDomainsE3$_0
+Z24SetTrackDataPersistentIDP9TrackData12MediaDomainsyE3$_0
+Z25ClearTrackDataNeedsSavingP9TrackData12MediaDomainsE3$_0
+Z27SetTrackDataNeedsSaveOnQuitP9TrackData12MediaDomainsE3$_0
+Z32GetTrackDataCombinedPersistentIDPK9TrackData12MediaDomainsE3$_0
+ZN16AMPLibraryClient24GetDomainInfoFromLibraryEP12ProgressInfoRK14ITCFDictionaryRS2_E3$_0
+ZN16AMPLibraryClient24SetDatabaseIDsForDomainsEvE3$_0
+ZN16AMPLibraryClient24SetDatabaseIDsForDomainsEvE3$_1
+ZNK9AlbumInfo14GetMediaDomainEvE3$_0
+_mediaDomains
+afcError == kAFCSuccess || afcError == ((AFCDomainError)(((kAFCUnknownPacketError) == 0) ? (0) : ((0x3A << 26) | (0x0001 << 14) | (kAFCUnknownPacketError))))
+albumsForDomains:withMediaKinds:withDeviceCapabilities:withReply:
+amd-domains
+amplc> completed of the loading of domains for clientID:%u with status:%d and revision:%u
+amplc> get domain info:%x
+amplc> get library domain info complete. status:%d
+amplc> opening media domains:%x
+amplc> starting async fetch of the domain info from the library...
+amplc> successfully fetched the domain info from the library.
+artistsForDomains:withMediaKinds:withDeviceCapabilities:withReply:
+closeDomainsForClientID:withReply:
+closeMediaDomains:
+com.apple.Accessibility
+com.apple.PurplePod
+com.apple.PurpleRestore
+com.apple.PurpleRestore4
+com.apple.accessibility.status.itunes
+com.apple.disk_usage
+com.apple.fairplay
+com.apple.iTunes
+com.apple.iTunes.PhotosFolderImport
+com.apple.iTunes.ProxyAutoConfigMode
+com.apple.iTunes.StoreAppleIDSession
+com.apple.iTunes.StoreDevices
+com.apple.iTunes.backup
+com.apple.iTunes.errors.store-request
+com.apple.iTunes.iOSSoftwareRestore
+com.apple.iTunes.libraryChanged
+com.apple.iTunes.parentalPrefsChanged
+com.apple.iTunes.prefsChanged
+com.apple.iTunesStore.downloadInfo
+com.apple.itunes-client.syncCancelRequest
+com.apple.itunes-client.syncResumeRequest
+com.apple.itunes-client.syncSuspendRequest
+com.apple.itunes-mobdev.syncDidFinish
+com.apple.itunes-mobdev.syncDidStart
+com.apple.itunes-mobdev.syncFailedToStart
+com.apple.itunes-mobdev.syncLockRequest
+com.apple.itunes-mobdev.syncWillStart
+com.apple.itunes.extras
+com.apple.itunes.lock_sync
+com.apple.itunes.syncing
+com.apple.itunesstored.application_installed
+com.apple.mobile.application_installed
+com.apple.mobile.application_uninstalled
+com.apple.mobile.backup
+com.apple.mobile.backup.domain_changed
+com.apple.mobile.battery
+com.apple.mobile.data_sync
+com.apple.mobile.data_sync.domain_changed
+com.apple.mobile.iTunes
+com.apple.mobile.iTunes.SQLMusicLibraryPostProcessCommands
+com.apple.mobile.iTunes.accessories
+com.apple.mobile.iTunes.store
+com.apple.mobile.installation_proxy
+com.apple.mobile.integrity_relay
+com.apple.mobile.internal
+com.apple.mobile.lockdown.activation_state
+com.apple.mobile.lockdown.device_name_changed
+com.apple.mobile.lockdown.disk_usage_changed
+com.apple.mobile.lockdown.phone_number_changed
+com.apple.mobile.notification_proxy
+com.apple.mobile.restriction
+com.apple.mobile.sync_data_class
+com.apple.mobile.tethered_sync
+com.apple.mobile.user_preferences
+com.apple.mobile.wireless_lockdown
+com.apple.mobileme.fmip1
+com.apple.purplebuddy
+com.apple.purplebuddy.SetupStateChanged
+db> Begin DB load: mediaDomains = %d
+distinguishedPlaylistForDomains:withDistinguishedKind:withItems:withReply:
+domain
+domain != nullptr
+domainInfo != nullptr
+domainInfo->persistentID != 0
+dsid-domains
+errorWithDomain:code:userInfo:
+genresForDomains:withMediaKinds:withDeviceCapabilities:withReply:
+getDomainInfo:withReply:
+getRelationship:ofDirectory:inDomain:toItemAtURL:error:
+inChangeDataFixed->mMediaDomain == inAlbumInfo->GetMediaDomain()
+inDomainInfo->persistentID != 0
+inDomains != MediaDomains::eNone
+inMediaDomain != MediaDomains::eITunes
+inObjectSize == sizeof( AMLMediaDomainInfo )
+initWithClientInfo:withClientID:withMediaDomains:withEventsDelegate:protocolVersion:error:
+mGetDomainInfoCallback == nullptr
+mLibraryClient.mediaDomainsOpened == __objc_no
+mOpenDomainsResponseDict.IsValid()
+media-domain:
+media-domain:%u
+mediaDomain != MediaDomains::eNone || trackData->supportsMediaDomains == false
+mediaDomains
+mediaDomainsOpened
+mediaItemsForDomains:withMediaKinds:withDeviceCapabilities:withReply:
+mediaItemsWithPersistentIDs:forDomains:withMediaKinds:withDeviceCapabilities:withReply:

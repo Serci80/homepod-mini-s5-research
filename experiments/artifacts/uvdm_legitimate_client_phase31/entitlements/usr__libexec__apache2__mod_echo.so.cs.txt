@@ -1,0 +1,21 @@
+Executable=/usr/libexec/apache2/mod_echo.so
+Identifier=com.apple.mod_echo
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=587 flags=0x0(none) hashes=13+2 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=a3bd211f73f22a9178d8dad452e3be3b5f9e9fd0
+CandidateCDHashFull sha256=a3bd211f73f22a9178d8dad452e3be3b5f9e9fd0e22f1c5c399898f8996dbf47
+Hash choices=sha256
+CMSDigest=a3bd211f73f22a9178d8dad452e3be3b5f9e9fd0e22f1c5c399898f8996dbf47
+CMSDigestType=2
+CDHash=a3bd211f73f22a9178d8dad452e3be3b5f9e9fd0
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:13:38 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=68

@@ -1,0 +1,12 @@
+Browsing for _companion-link._tcp.local.
+DATE: ---Wed 15 Jul 2026---
+23:03:21.251  ...STARTING...
+Timestamp     A/R    Flags  if Domain               Service Type         Instance Name
+23:03:21.253  Add        3  11 local.               _companion-link._tcp. <DEVICE_NAME>
+23:03:21.253  Add        3  20 local.               _companion-link._tcp. HomePod
+23:03:21.253  Add        3  21 local.               _companion-link._tcp. HomePod
+23:03:21.253  Add        3  20 local.               _companion-link._tcp. MacBook Air von <USER>
+23:03:21.253  Add        3   1 local.               _companion-link._tcp. MacBook Air von <USER>
+23:03:21.253  Add        3  11 local.               _companion-link._tcp. MacBook Air von <USER>
+23:03:21.253  Add        3  21 local.               _companion-link._tcp. MacBook Air von <USER>
+23:03:21.253  Add        2  11 local.               _companion-link._tcp. Samuel

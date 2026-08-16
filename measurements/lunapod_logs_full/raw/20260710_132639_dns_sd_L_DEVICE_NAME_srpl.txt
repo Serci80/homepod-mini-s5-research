@@ -1,0 +1,9 @@
+Lookup <DEVICE_NAME>._srpl-tls._tcp.local.
+DATE: ---Fri 10 Jul 2026---
+13:31:50.319  ...STARTING...
+13:31:50.320  <DEVICE_NAME>._srpl-tls._tcp.local. can be reached at <DEVICE_NAME>.local.:853 (interface 11) Flags: 1
+ dn=openthread.thread.home.arpa. pid=76728eaf8c81d0bd did=8ff4fa4b85a51b57 xpanid=263f7ed35c0d4753 priority=64
+13:31:50.320  <DEVICE_NAME>._srpl-tls._tcp.local. can be reached at <DEVICE_NAME>.local.:853 (interface 11) Flags: 1
+ dn=openthread.thread.home.arpa. pid=76728eaf8c81d0bd did=8ff4fa4b85a51b57 xpanid=263f7ed35c0d4753 priority=64
+13:31:50.320  <DEVICE_NAME>._srpl-tls._tcp.local. can be reached at <DEVICE_NAME>.local.:853 (interface 11)
+ dn=openthread.thread.home.arpa. pid=76728eaf8c81d0bd did=8ff4fa4b85a51b57 xpanid=263f7ed35c0d4753 priority=64

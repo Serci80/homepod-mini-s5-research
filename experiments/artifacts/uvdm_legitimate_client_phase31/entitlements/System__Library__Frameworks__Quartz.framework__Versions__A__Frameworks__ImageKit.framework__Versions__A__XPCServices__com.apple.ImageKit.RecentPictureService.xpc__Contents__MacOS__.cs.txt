@@ -1,0 +1,21 @@
+Executable=/System/Library/Frameworks/Quartz.framework/Versions/A/Frameworks/ImageKit.framework/Versions/A/XPCServices/com.apple.ImageKit.RecentPictureService.xpc/Contents/MacOS/com.apple.ImageKit.RecentPictureService
+Identifier=com.apple.ImageKit.RecentPictureService
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=896 flags=0x0(none) hashes=17+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=1647169be3beb516789cde5edfdd74d7ff76f70d
+CandidateCDHashFull sha256=1647169be3beb516789cde5edfdd74d7ff76f70d772f6d77df65abbdfe29caa4
+Hash choices=sha256
+CMSDigest=1647169be3beb516789cde5edfdd74d7ff76f70d772f6d77df65abbdfe29caa4
+CMSDigestType=2
+CDHash=1647169be3beb516789cde5edfdd74d7ff76f70d
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 7:24:33 AM
+Info.plist entries=21
+TeamIdentifier=not set
+Sealed Resources version=2 rules=3 files=0
+Internal requirements count=1 size=88

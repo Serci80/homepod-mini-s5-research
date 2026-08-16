@@ -1,0 +1,9 @@
+# Service probe: 03_usb_change_0x12B0_to_none @ 2026-07-15T19:08:39Z
+USB pid=none sink=na
+NCM ifaces=0 ioreg=0
+CoreDevice=available
+AirPlay Browse=0 Resolve=1 flags=0x180404
+RAOP Browse=0 Resolve=1 sf=0x180404
+Companion Resolve=1 port=49153
+HAP Resolve=1 port=65266
+RTSP :7000 ok=0

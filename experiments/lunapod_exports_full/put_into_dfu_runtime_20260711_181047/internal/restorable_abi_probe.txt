@@ -1,0 +1,19 @@
+PROBE_START	restorable_callback_abi_probe
+FRAMEWORK_PATH	/Library/Apple/System/Library/PrivateFrameworks/MobileDevice.framework/Versions/A/MobileDevice
+FRAMEWORK_LOAD_BASE	0x1017cc000
+FRAMEWORK_SYM	AMRestorableDeviceRegisterForNotifications
+PROBE_USER_DATA	0xdeadbeefcafebabe
+ABI_CALLBACK	#1
+ABI_REG	x0	0x0000000100d98aa0	null=no	readable=yes	avail=0x3ef560	userdata=no	cf=skip_bad_isa
+ABI_REG	x1	0x0000000000000000	null=yes	readable=no	avail=0x0	userdata=no	cf=not_checked
+ABI_REG	x2	0x0000000000000000	null=yes	readable=no	avail=0x0	userdata=no	cf=not_checked
+ABI_REG	x3	0x000000016f896988	null=no	readable=yes	avail=0x5678	userdata=no	cf=skip_bad_isa
+ABI_REG	x4	0x00000000000001a0	null=no	readable=no	avail=0x0	userdata=no	cf=not_checked
+ABI_REG	x5	0x0000000000000020	null=no	readable=no	avail=0x0	userdata=no	cf=not_checked
+ABI_REG	x6	0x0000000000000000	null=yes	readable=no	avail=0x0	userdata=no	cf=not_checked
+ABI_REG	x7	0x0000000000000000	null=yes	readable=no	avail=0x0	userdata=no	cf=not_checked
+AMRestorableDeviceRegisterForNotifications	1
+WAIT_SEC	20
+AMRestorableDeviceUnregisterForNotifications	0x00000001
+CALLBACKS_TOTAL	1
+PROBE_END	rc=0

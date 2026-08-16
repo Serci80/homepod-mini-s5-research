@@ -1,0 +1,21 @@
+Executable=/System/Applications/Music.app/Contents/XPCServices/VisualizerService.xpc/Contents/MacOS/VisualizerService
+Identifier=com.apple.Music.VisualizerService
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=1178 flags=0x0(none) hashes=26+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=ebec298575d49ea258ef43a23c2f5e084a41d28c
+CandidateCDHashFull sha256=ebec298575d49ea258ef43a23c2f5e084a41d28c52e55a8ad9d9416186bdb81c
+Hash choices=sha256
+CMSDigest=ebec298575d49ea258ef43a23c2f5e084a41d28c52e55a8ad9d9416186bdb81c
+CMSDigestType=2
+CDHash=ebec298575d49ea258ef43a23c2f5e084a41d28c
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=11 Nov 2025 at 8:59:42 AM
+Info.plist entries=26
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=84

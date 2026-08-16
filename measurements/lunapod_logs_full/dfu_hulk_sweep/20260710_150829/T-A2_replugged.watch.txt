@@ -1,0 +1,3 @@
+WATCH_START label=T-A2_replugged duration_s=30 interval_s=0.2
+STATE ts=2026-07-10T15:15:22Z hp=present vid=0x05ac pid=0x12b0 prod=HomePod speed=na ncm=yes ifc=na apple_all=apple_dev vid=0x05ac pid=0x12b0 name=HomePod; remotectl_ncm=1 irecovery_ok=no irecovery_m=ERROR: Unable to connect to device  irecovery_q=ERROR: Unable to connect to device 
+WATCH_END

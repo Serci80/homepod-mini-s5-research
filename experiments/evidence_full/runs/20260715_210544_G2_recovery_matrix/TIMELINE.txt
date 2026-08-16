@@ -1,0 +1,8 @@
+# Service timeline
+label                         utc                   usb_pid  sink  cd_state  ncm_ifaces  ncm_ioreg  airplay_browse  airplay_resolve  airplay_flags  raop_browse  raop_resolve  raop_sf  companion_resolve  companion_port  hap_resolve  hap_port  rtsp_ok
+01_before_bootedos            2026-07-15T19:05:44Z  dry      na    na        0           0          0               0                0              0            0             0        0
+04_recovery_NOT_seen_timeout  2026-07-15T19:06:46Z  dry      na    na        0           0          0               0                0              0            0             0        0
+06_recovery_end_dwell         2026-07-15T19:06:48Z  dry      na    na        0           0          0               0                0              0            0             0        0
+08_immediate_after_soft_exit  2026-07-15T19:06:48Z  dry      na    na        0           0          0               0                0              0            0             0        0
+10_bootedos_returned          2026-07-15T19:06:51Z  dry      na    na        0           0          0               0                0              0            0             0        0
+11_final                      2026-07-15T19:06:51Z  dry      na    na        0           0          0               0                0              0            0             0        0

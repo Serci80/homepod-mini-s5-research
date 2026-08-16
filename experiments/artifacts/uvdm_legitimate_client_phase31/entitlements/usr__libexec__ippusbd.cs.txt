@@ -1,0 +1,21 @@
+Executable=/usr/libexec/ippusbd
+Identifier=com.apple.ippusbd
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=874 flags=0x0(none) hashes=22+2 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=e58c6305f7e4adf05da794c5ebf27a1db60a175d
+CandidateCDHashFull sha256=e58c6305f7e4adf05da794c5ebf27a1db60a175d53f96498f25eeb97d030671e
+Hash choices=sha256
+CMSDigest=e58c6305f7e4adf05da794c5ebf27a1db60a175d53f96498f25eeb97d030671e
+CMSDigestType=2
+CDHash=e58c6305f7e4adf05da794c5ebf27a1db60a175d
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:18:01 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=68

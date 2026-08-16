@@ -1,0 +1,21 @@
+Executable=/usr/sbin/rpcbind
+Identifier=com.apple.rpcbind
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=778 flags=0x0(none) hashes=19+2 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=d2db056758094a03563c9aef180fa41fdb1b6455
+CandidateCDHashFull sha256=d2db056758094a03563c9aef180fa41fdb1b645585cd788b16d08ff558881c13
+Hash choices=sha256
+CMSDigest=d2db056758094a03563c9aef180fa41fdb1b645585cd788b16d08ff558881c13
+CMSDigestType=2
+CDHash=d2db056758094a03563c9aef180fa41fdb1b6455
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 2:41:00 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=68

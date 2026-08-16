@@ -11,7 +11,7 @@ LABEL="${2:?label}"
 SECONDS_TOTAL="${3:?seconds}"
 INTERVAL="${4:?interval}"
 mkdir -p "$OUT"
-UDID="${UDID:<REDACTED_DEVICE_ID>}"
+UDID="${UDID:-}"  # required: export UDID=<YOUR_UDID>
 END=$(( $(date +%s) + SECONDS_TOTAL ))
 i=0
 echo "start_utc=$(date -u +%Y-%m-%dT%H:%M:%SZ) label=$LABEL total=${SECONDS_TOTAL}s interval=${INTERVAL}s" | tee "$OUT/meta.txt"
@@ -37,7 +37,7 @@ while [[ $(date +%s) -lt $END ]]; do
     *) usb_pid="dec:$pid" ;;
   esac
 
-  cd_state="$(xcrun devicectl list devices 2>/dev/null | rg 'Wohnzimmer \(2\)' || echo none)"
+  cd_state="$(xcrun devicectl list devices 2>/dev/null | rg '<DEVICE_NAME> \(2\)' || echo none)"
   echo "$cd_state" >"$sample/devicectl_line.txt"
   # simplify state token
   cd_tok="unknown"
@@ -50,14 +50,14 @@ while [[ $(date +%s) -lt $END ]]; do
   set +e
   ( dns-sd -B _airplay._tcp local. >"$sample/airplay_B.txt" 2>&1 & sp=$!; sleep 3; kill $sp 2>/dev/null; wait $sp 2>/dev/null )
   ( dns-sd -B _raop._tcp local. >"$sample/raop_B.txt" 2>&1 & sp=$!; sleep 3; kill $sp 2>/dev/null; wait $sp 2>/dev/null )
-  ( dns-sd -L "Wohnzimmer (2)" _airplay._tcp local. >"$sample/airplay_L.txt" 2>&1 & sp=$!; sleep 3; kill $sp 2>/dev/null; wait $sp 2>/dev/null )
-  ( dns-sd -L "E66BF76214D9@Wohnzimmer (2)" _raop._tcp local. >"$sample/raop_L.txt" 2>&1 & sp=$!; sleep 3; kill $sp 2>/dev/null; wait $sp 2>/dev/null )
+  ( dns-sd -L "<DEVICE_NAME>" _airplay._tcp local. >"$sample/airplay_L.txt" 2>&1 & sp=$!; sleep 3; kill $sp 2>/dev/null; wait $sp 2>/dev/null )
+  ( dns-sd -L "E66BF76214D9@<DEVICE_NAME>" _raop._tcp local. >"$sample/raop_L.txt" 2>&1 & sp=$!; sleep 3; kill $sp 2>/dev/null; wait $sp 2>/dev/null )
   ( dns-sd -L "HomePodSensor 138543" _hap._tcp local. >"$sample/hap_L.txt" 2>&1 & sp=$!; sleep 2; kill $sp 2>/dev/null; wait $sp 2>/dev/null )
-  ( dns-sd -L "Wohnzimmer (2)" _companion-link._tcp local. >"$sample/companion_L.txt" 2>&1 & sp=$!; sleep 2; kill $sp 2>/dev/null; wait $sp 2>/dev/null )
+  ( dns-sd -L "<DEVICE_NAME>" _companion-link._tcp local. >"$sample/companion_L.txt" 2>&1 & sp=$!; sleep 2; kill $sp 2>/dev/null; wait $sp 2>/dev/null )
   set -e
 
-  ap_b=0; rg -q 'Wohnzimmer \(2\)' "$sample/airplay_B.txt" 2>/dev/null && ap_b=1
-  ra_b=0; rg -q 'Wohnzimmer \(2\)|E66BF76214D9' "$sample/raop_B.txt" 2>/dev/null && ra_b=1
+  ap_b=0; rg -q '<DEVICE_NAME> \(2\)' "$sample/airplay_B.txt" 2>/dev/null && ap_b=1
+  ra_b=0; rg -q '<DEVICE_NAME> \(2\)|E66BF76214D9' "$sample/raop_B.txt" 2>/dev/null && ra_b=1
   ap_r=0; flags=""; rg -q 'can be reached' "$sample/airplay_L.txt" 2>/dev/null && ap_r=1
   flags="$(rg -m1 'flags=([0-9a-fxA-F]+)' -or '$1' "$sample/airplay_L.txt" 2>/dev/null || echo)"
   ra_r=0; sf=""; rg -q 'can be reached' "$sample/raop_L.txt" 2>/dev/null && ra_r=1

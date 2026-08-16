@@ -1,0 +1,21 @@
+Executable=/usr/sbin/smbd
+Identifier=com.apple.smbd
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=8039 flags=0x0(none) hashes=241+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=bf9c00c90846db963a8f26e1d14ae2daba877afe
+CandidateCDHashFull sha256=bf9c00c90846db963a8f26e1d14ae2daba877afedd5ac5ff50be60c7c4a08443
+Hash choices=sha256
+CMSDigest=bf9c00c90846db963a8f26e1d14ae2daba877afedd5ac5ff50be60c7c4a08443
+CMSDigestType=2
+CDHash=bf9c00c90846db963a8f26e1d14ae2daba877afe
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 4:48:33 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=64

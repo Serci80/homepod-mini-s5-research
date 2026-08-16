@@ -1,0 +1,21 @@
+Executable=/Applications/Adobe Acrobat Reader.app/Contents/Plugins/DigSig.acroplugin/Contents/MacOS/DigSig
+Identifier=com.adobe.AcrobatPlugin.DigSig
+Format=bundle with Mach-O universal (x86_64 arm64)
+CodeDirectory v=20500 size=13034 flags=0x10000(runtime) hashes=400+3 location=embedded
+Hash type=sha256 size=32
+CandidateCDHash sha256=091511f5532a223f5e8ef8e0eaed74c659964158
+CandidateCDHashFull sha256=091511f5532a223f5e8ef8e0eaed74c65996415841ac0ce693dc7ec3c10dede4
+Hash choices=sha256
+CMSDigest=091511f5532a223f5e8ef8e0eaed74c65996415841ac0ce693dc7ec3c10dede4
+CMSDigestType=2
+CDHash=091511f5532a223f5e8ef8e0eaed74c659964158
+Signature size=8990
+Authority=Developer ID Application: Adobe Inc. (JQ525L2MZD)
+Authority=Developer ID Certification Authority
+Authority=Apple Root CA
+Timestamp=22 Jul 2026 at 1:23:44 AM
+Info.plist entries=25
+TeamIdentifier=JQ525L2MZD
+Runtime Version=26.0.0
+Sealed Resources version=2 rules=13 files=37
+Internal requirements count=1 size=180

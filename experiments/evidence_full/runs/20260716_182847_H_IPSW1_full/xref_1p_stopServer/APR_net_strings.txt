@@ -1,0 +1,43 @@
+ConnectedOverUSB
+UserRouted
+Using interface [%s] with index=%u
+[%{ptr}] Failed to bind to IPv4 configured port=%u with err=%#m, %s
+[%{ptr}] Failed to bind to IPv6 configured port=%u with err=%#m, %s
+kMRMediaRemoteOptionRemoteControlInterfaceIdentifier
+listeningPort
+interfaceName
+Advertising: started=%-3s port=%5d interfaceIndex=%d deviceID=%llu (%@)
+audioSession_startServer
+OSStatus audioSession_startServer(APReceiverAudioSessionRealTimeStateRef, CFDictionaryRef)
+### %@ Failed to set kAPTransportConnectionProperty_LocalInterfaceName!
+ Interface:
+durationCMTime
+AVSystemController CurrentRouteHasVolumeControl changed to %s
+-[AirPlayReceiverPlatform _avSystemControllerActiveAudioRouteChanged:]
+[%{ptr}] AVSystemController active audio route changed. Should pause = %s
+-[AirPlayReceiverPlatform _avSystemControllerActiveAudioRouteChanged:]_block_invoke
+LocalRouteInfo
+IsAirPlayEnabled
+IsLocalRouteActive
+LocalRouteType
+Local sender state changed, routeInfo: %@ -> %@
+InterfaceName
+startServer
+stopServer
+void _StopServers(AirPlayReceiverServerRef)
+void _StartServers(AirPlayReceiverServerRef)
+OSStatus _AirPlayReceiverUI_StartServer(AirPlayReceiverUIRef)
+IsWiredLink
+%{ptr}: direct wired link on %@
+Sender session state changed: non buddy sender active: %s -> %s, local route type: %llu -> %llu
+T@"CUNetInterfaceMonitor",N,V_netInterfaceMonitor
+_avSystemControllerActiveAudioRouteChanged:
+_netInterfaceMonitor
+currentRouteHasVolumeControl
+homeDidUpdateNetworkRouterSupport:
+interfaceWithProtocol:
+netInterfaceMonitor
+setCategory:mode:routeSharingPolicy:options:error:
+setExportedInterface:
+setNetInterfaceMonitor:
+@"CUNetInterfaceMonitor"

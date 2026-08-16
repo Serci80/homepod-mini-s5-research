@@ -1,0 +1,12 @@
+======== TEST_REPORT T-B2 ========
+title=USB at boot
+status=SKIPPED
+skip_reason=Hardware not supported
+hardware_mode=single_usb_c
+hardware_label=Single USB-C (Power + Data)
+detail=Erfordert Stromversorgung ohne USB — beim Single-USB-C-Aufbau nicht möglich.
+time_end=2026-07-10T15:35:05Z
+
+--- Bewertung ---
+Nicht aussagekräftig auf diesem Hardwareaufbau — Test übersprungen.
+======== END_REPORT T-B2 ========

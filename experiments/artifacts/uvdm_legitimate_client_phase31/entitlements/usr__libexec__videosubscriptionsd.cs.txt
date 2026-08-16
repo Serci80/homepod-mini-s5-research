@@ -1,0 +1,21 @@
+Executable=/usr/libexec/videosubscriptionsd
+Identifier=com.apple.videosubscriptionsd
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=1334 flags=0x0(none) hashes=31+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=2e5a16ab462be5e22c3b846870add0ee8558adca
+CandidateCDHashFull sha256=2e5a16ab462be5e22c3b846870add0ee8558adca5c59b61eece69ac96e48f6c9
+Hash choices=sha256
+CMSDigest=2e5a16ab462be5e22c3b846870add0ee8558adca5c59b61eece69ac96e48f6c9
+CMSDigestType=2
+CDHash=2e5a16ab462be5e22c3b846870add0ee8558adca
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:32:48 AM
+Info.plist entries=16
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=80

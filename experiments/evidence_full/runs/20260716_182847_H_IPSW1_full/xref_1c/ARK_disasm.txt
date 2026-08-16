@@ -1,0 +1,173 @@
+#### -[APRKStreamRenderer setIsWiredLink:]
+
+-[APRKStreamRenderer setIsWiredLink:]:
+0x1bb318990:  7f 23 03 d5   pacibsp
+0x1bb318994:  ff 83 01 d1   sub	sp, sp, #0x60
+0x1bb318998:  f4 4f 04 a9   stp	x20, x19, [sp, #0x40]
+0x1bb31899c:  fd 7b 05 a9   stp	fp, lr, [sp, #0x50]
+0x1bb3189a0:  fd 43 01 91   add	fp, sp, #0x50
+0x1bb3189a4:  f3 03 02 aa   mov	x19, x2
+0x1bb3189a8:  f4 03 00 aa   mov	x20, x0
+0x1bb3189ac:  68 cd 1a d0   adrp	x8, 0x1f0cc6000
+0x1bb3189b0:  08 c9 4f b9   ldr	w8, [x8, #0xfc8] ; _gLogCategory_AirPlayReceiverKit
+0x1bb3189b4:  1f 79 00 71   cmp	w8, #0x1e
+0x1bb3189b8:  4c 03 00 54   b.gt	loc_1bb318a20 ; ⤵ 0x68
+0x1bb3189bc:  1f 05 00 31   cmn	w8, #0x1
+0x1bb3189c0:  40 02 00 54   b.eq	loc_1bb318a08 ; ⤵ 0x48
+0x1bb3189c4:  ; loc_1bb3189c4
+0x1bb3189c4:  c8 00 00 90   adrp	x8, 0x1bb330000
+0x1bb3189c8:  08 e9 16 91   add	x8, x8, #0x5ba ; "false"
+0x1bb3189cc:  c9 00 00 90   adrp	x9, 0x1bb330000
+0x1bb3189d0:  29 d5 16 91   add	x9, x9, #0x5b5 ; "true"
+0x1bb3189d4:  7f 02 00 71   cmp	w19, #0
+0x1bb3189d8:  28 11 88 9a   csel	x8, x9, x8, ne
+0x1bb3189dc:  e8 53 00 a9   stp	x8, x20, [sp]
+0x1bb3189e0:  60 cd 1a d0   adrp	x0, 0x1f0cc6000
+0x1bb3189e4:  00 20 3f 91   add	x0, x0, #0xfc8 ; _gLogCategory_AirPlayReceiverKit
+0x1bb3189e8:  c1 00 00 f0   adrp	x1, 0x1bb333000
+0x1bb3189ec:  21 fc 0d 91   add	x1, x1, #0x37f ; "-[APRKStreamRenderer setIsWiredLink:]"
+0x1bb3189f0:  c3 00 00 f0   adrp	x3, 0x1bb333000
+0x1bb3189f4:  63 94 0e 91   add	x3, x3, #0x3a5 ; "Wired link set to %s for renderer %{ptr}."
+0x1bb3189f8:  c2 03 80 52   mov	w2, #0x1e
+0x1bb3189fc:  02 40 a0 72   movk	w2, #0x200, lsl #0x10
+0x1bb318a00:  d0 9d 1e 94   bl	0x1bbac0140
+0x1bb318a04:  07 00 00 14   b	loc_1bb318a20 ; ⤵ 0x1c
+0x1bb318a08:  ; loc_1bb318a08
+0x1bb318a08:  60 cd 1a d0   adrp	x0, 0x1f0cc6000
+0x1bb318a0c:  00 20 3f 91   add	x0, x0, #0xfc8 ; _gLogCategory_AirPlayReceiverKit
+0x1bb318a10:  c1 03 80 52   mov	w1, #0x1e
+0x1bb318a14:  01 40 a0 72   movk	w1, #0x200, lsl #0x10
+0x1bb318a18:  06 9e 1e 94   bl	0x1bbac0230
+0x1bb318a1c:  40 fd ff 35   cbnz	w0, loc_1bb3189c4 ; ⤴ -0x58
+0x1bb318a20:  ; loc_1bb318a20
+0x1bb318a20:  80 4e 40 f9   ldr	x0, [x20, #0x98]
+0x1bb318a24:  e8 43 00 91   add	x8, sp, #0x10
+0x1bb318a28:  90 6b 16 f0   adrp	x16, 0x1e808b000
+0x1bb318a2c:  10 d6 44 f9   ldr	x16, [x16, #0x9a8]
+0x1bb318a30:  f1 03 08 aa   mov	x17, x8
+0x1bb318a34:  31 5c ed f2   movk	x17, #0x6ae1, lsl #0x30
+0x1bb318a38:  30 0a c1 da   pacda	x16, x17
+0x1bb318a3c:  f0 0b 00 f9   str	x16, [sp, #0x10]
+0x1bb318a40:  e9 00 00 f0   adrp	x9, 0x1bb337000
+0x1bb318a44:  20 d1 47 fd   ldr	d0, [x9, #0xfa0]
+0x1bb318a48:  e0 0f 00 fd   str	d0, [sp, #0x18]
+0x1bb318a4c:  08 41 00 91   add	x8, x8, #0x10
+0x1bb318a50:  e9 03 17 f0   adrp	x9, 0x1e9397000
+0x1bb318a54:  29 21 11 91   add	x9, x9, #0x448 ; data_1e9397448 (__DATA_CONST.__const)
+
+#### -[APRKStreamRenderer isWiredLink]
+   • Loaded 2263 symbols from cache file: /Users/<USER>/Desktop/HomePod_Recovery_Research/evidence/runs/20260716_182847_H_IPSW1_full/xref_1c/dylibs/AirPlayReceiverKit.a2s
+
+-[APRKStreamRenderer isWiredLink]:
+0x1bb318aa0:  7f 23 03 d5   pacibsp
+0x1bb318aa4:  ff c3 01 d1   sub	sp, sp, #0x70
+0x1bb318aa8:  f4 4f 05 a9   stp	x20, x19, [sp, #0x50]
+0x1bb318aac:  fd 7b 06 a9   stp	fp, lr, [sp, #0x60]
+0x1bb318ab0:  fd 83 01 91   add	fp, sp, #0x60
+0x1bb318ab4:  e9 c3 00 91   add	x9, sp, #0x30
+0x1bb318ab8:  ff 27 03 a9   stp	xzr, x9, [sp, #0x30]
+0x1bb318abc:  e8 00 00 f0   adrp	x8, 0x1bb337000
+0x1bb318ac0:  00 d9 47 fd   ldr	d0, [x8, #0xfb0]
+0x1bb318ac4:  e0 23 00 fd   str	d0, [sp, #0x40]
+0x1bb318ac8:  08 4c 40 f9   ldr	x8, [x0, #0x98]
+0x1bb318acc:  ea 03 00 91   mov	x10, sp
+0x1bb318ad0:  90 6b 16 f0   adrp	x16, 0x1e808b000
+0x1bb318ad4:  10 d6 44 f9   ldr	x16, [x16, #0x9a8]
+0x1bb318ad8:  f1 03 0a aa   mov	x17, x10
+0x1bb318adc:  31 5c ed f2   movk	x17, #0x6ae1, lsl #0x30
+0x1bb318ae0:  30 0a c1 da   pacda	x16, x17
+0x1bb318ae4:  f0 03 00 f9   str	x16, [sp]
+0x1bb318ae8:  eb 00 00 f0   adrp	x11, 0x1bb337000
+0x1bb318aec:  60 d1 47 fd   ldr	d0, [x11, #0xfa0]
+0x1bb318af0:  e0 07 00 fd   str	d0, [sp, #0x8]
+0x1bb318af4:  4a 41 00 91   add	x10, x10, #0x10
+0x1bb318af8:  eb 03 17 f0   adrp	x11, 0x1e9397000
+0x1bb318afc:  6b 61 0a 91   add	x11, x11, #0x298 ; data_1e9397298 (__DATA_CONST.__const)
+0x1bb318b00:  10 00 00 90   adrp	x16, 0x1bb318000
+0x1bb318b04:  10 22 2d 91   add	x16, x16, #0xb48 ; ___33-[APRKStreamRenderer isWiredLink]_block_invoke
+0x1bb318b08:  50 01 c1 da   pacia	x16, x10
+0x1bb318b0c:  f0 2f 01 a9   stp	x16, x11, [sp, #0x10]
+0x1bb318b10:  e0 27 02 a9   stp	x0, x9, [sp, #0x20]
+0x1bb318b14:  e1 03 00 91   mov	x1, sp
+0x1bb318b18:  e0 03 08 aa   mov	x0, x8
+0x1bb318b1c:  5d 55 00 94   bl	0x1bb32e090
+0x1bb318b20:  e8 1f 40 f9   ldr	x8, [sp, #0x38]
+0x1bb318b24:  13 61 40 39   ldrb	w19, [x8, #0x18]
+0x1bb318b28:  e0 c3 00 91   add	x0, sp, #0x30
+0x1bb318b2c:  01 01 80 52   mov	w1, #0x8
+0x1bb318b30:  b4 9d 1e 94   bl	0x1bbac0200
+0x1bb318b34:  e0 03 13 aa   mov	x0, x19
+0x1bb318b38:  fd 7b 46 a9   ldp	fp, lr, [sp, #0x60]
+0x1bb318b3c:  f4 4f 45 a9   ldp	x20, x19, [sp, #0x50]
+0x1bb318b40:  ff c3 01 91   add	sp, sp, #0x70
+0x1bb318b44:  ff 0f 5f d6   retab
+
+___33-[APRKStreamRenderer isWiredLink]_block_invoke:
+0x1bb318b48:  08 24 42 a9   ldp	x8, x9, [x0, #0x20]
+0x1bb318b4c:  08 45 40 39   ldrb	w8, [x8, #0x11]
+0x1bb318b50:  29 05 40 f9   ldr	x9, [x9, #0x8]
+0x1bb318b54:  28 61 00 39   strb	w8, [x9, #0x18]
+0x1bb318b58:  c0 03 5f d6   ret
+
+-[APRKStreamRenderer setIsP2PWiFi:]:
+0x1bb318b5c:  7f 23 03 d5   pacibsp
+0x1bb318b60:  ff 83 01 d1   sub	sp, sp, #0x60
+0x1bb318b64:  f4 4f 04 a9   stp	x20, x19, [sp, #0x40]
+
+#### -[APRKStreamRenderer setDemoDeviceInfo:]
+   • Loaded 2263 symbols from cache file: /Users/<USER>/Desktop/HomePod_Recovery_Research/evidence/runs/20260716_182847_H_IPSW1_full/xref_1c/dylibs/AirPlayReceiverKit.a2s
+
+-[APRKStreamRenderer setDemoDeviceInfo:]:
+0x1bb31a10c:  7f 23 03 d5   pacibsp
+0x1bb31a110:  ff 83 01 d1   sub	sp, sp, #0x60
+0x1bb31a114:  f6 57 03 a9   stp	x22, x21, [sp, #0x30]
+0x1bb31a118:  f4 4f 04 a9   stp	x20, x19, [sp, #0x40]
+0x1bb31a11c:  fd 7b 05 a9   stp	fp, lr, [sp, #0x50]
+0x1bb31a120:  fd 43 01 91   add	fp, sp, #0x50
+0x1bb31a124:  f3 03 02 aa   mov	x19, x2
+0x1bb31a128:  f4 03 00 aa   mov	x20, x0
+0x1bb31a12c:  0d 99 1e 94   bl	0x1bbac0560
+0x1bb31a130:  95 4e 40 f9   ldr	x21, [x20, #0x98]
+0x1bb31a134:  e8 03 00 91   mov	x8, sp
+0x1bb31a138:  90 6b 16 b0   adrp	x16, 0x1e808b000
+0x1bb31a13c:  10 d6 44 f9   ldr	x16, [x16, #0x9a8]
+0x1bb31a140:  f1 03 08 aa   mov	x17, x8
+0x1bb31a144:  31 5c ed f2   movk	x17, #0x6ae1, lsl #0x30
+0x1bb31a148:  30 0a c1 da   pacda	x16, x17
+0x1bb31a14c:  f0 03 00 f9   str	x16, [sp]
+0x1bb31a150:  e9 00 00 b0   adrp	x9, 0x1bb337000
+0x1bb31a154:  20 d1 47 fd   ldr	d0, [x9, #0xfa0]
+0x1bb31a158:  e0 07 00 fd   str	d0, [sp, #0x8]
+0x1bb31a15c:  08 41 00 91   add	x8, x8, #0x10
+0x1bb31a160:  e9 03 17 b0   adrp	x9, 0x1e9397000
+0x1bb31a164:  29 e1 07 91   add	x9, x9, #0x1f8 ; data_1e93971f8 (__DATA_CONST.__const)
+0x1bb31a168:  10 00 00 90   adrp	x16, 0x1bb31a000
+0x1bb31a16c:  10 b2 06 91   add	x16, x16, #0x1ac ; ___40-[APRKStreamRenderer setDemoDeviceInfo:]_block_invoke
+0x1bb31a170:  10 01 c1 da   pacia	x16, x8
+0x1bb31a174:  f0 27 01 a9   stp	x16, x9, [sp, #0x10]
+0x1bb31a178:  f4 4f 02 a9   stp	x20, x19, [sp, #0x20]
+0x1bb31a17c:  f9 98 1e 94   bl	0x1bbac0560
+0x1bb31a180:  e1 03 00 91   mov	x1, sp
+0x1bb31a184:  e0 03 15 aa   mov	x0, x21
+0x1bb31a188:  8e 4f 00 94   bl	0x1bb32dfc0
+0x1bb31a18c:  e8 17 40 f9   ldr	x8, [sp, #0x28]
+0x1bb31a190:  d8 98 1e 94   bl	0x1bbac04f0
+0x1bb31a194:  af 98 1e 94   bl	0x1bbac0450
+0x1bb31a198:  fd 7b 45 a9   ldp	fp, lr, [sp, #0x50]
+0x1bb31a19c:  f4 4f 44 a9   ldp	x20, x19, [sp, #0x40]
+0x1bb31a1a0:  f6 57 43 a9   ldp	x22, x21, [sp, #0x30]
+0x1bb31a1a4:  ff 83 01 91   add	sp, sp, #0x60
+0x1bb31a1a8:  ff 0f 5f d6   retab
+
+___40-[APRKStreamRenderer setDemoDeviceInfo:]_block_invoke:
+0x1bb31a1ac:  7f 23 03 d5   pacibsp
+0x1bb31a1b0:  f4 4f be a9   stp	x20, x19, [sp, #-0x20]!
+0x1bb31a1b4:  fd 7b 01 a9   stp	fp, lr, [sp, #0x10]
+0x1bb31a1b8:  fd 43 00 91   add	fp, sp, #0x10
+0x1bb31a1bc:  14 4c 42 a9   ldp	x20, x19, [x0, #0x20]
+0x1bb31a1c0:  e8 98 1e 94   bl	0x1bbac0560
+0x1bb31a1c4:  80 aa 40 f9   ldr	x0, [x20, #0x150]
+0x1bb31a1c8:  93 aa 00 f9   str	x19, [x20, #0x150]
+0x1bb31a1cc:  fd 7b 41 a9   ldp	fp, lr, [sp, #0x10]
+0x1bb31a1d0:  f4 4f c2 a8   ldp	x20, x19, [sp], #0x20
+

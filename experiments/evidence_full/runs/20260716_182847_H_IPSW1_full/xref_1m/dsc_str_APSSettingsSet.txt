@@ -1,0 +1,4 @@
+   • Searching for strings: APSSettingsSet
+0x21bdb9b2b: "_APSSettingsSetCString"	image=libLLVM.dylib
+0x2091928f2: "_APSSettingsSetCString"	image=libobjc.A.dylib
+0x198b49992: "APSSettingsSetUseXPCHelper"	image=AirPlaySupport

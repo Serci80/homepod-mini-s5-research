@@ -1,0 +1,16 @@
+PROBE_START	put_into_dfu_phase2
+TARGET_UDID	<YOUR_UDID>
+MODE	phase2
+ACTIVE_ACTION_GATE	explicit_user_approval_required_before_putintodfu
+TARGET_ECID	<YOUR_ECID>
+TARGET_CPID	0x8006
+TARGET_BDID	0x22
+RESTORABLE_CALLBACK_RAW	#1	event=0(Discovered)	device=0x102ca53e0	flags=0
+AMRestorableDeviceRegisterForNotifications	1
+AMDeviceNotificationSubscribe	0
+VALIDATE	ok	product=AudioAccessory5,1	state=2	ecid=<YOUR_ECID>	chip=0x8006	board=0x22
+RESTORABLE_EVENT	event=Discovered	state=2	product=AudioAccessory5,1	udid=(none)	ecid=<YOUR_ECID>	chip=0x8006	board=0x22
+RESTORABLE_EVENT	skipped_before_enter_recovery
+FATAL	no_bootedos_amdevice
+AMRestorableDeviceUnregisterForNotifications	0x00000001
+PROBE_END	rc=0x00000004	name=unknown

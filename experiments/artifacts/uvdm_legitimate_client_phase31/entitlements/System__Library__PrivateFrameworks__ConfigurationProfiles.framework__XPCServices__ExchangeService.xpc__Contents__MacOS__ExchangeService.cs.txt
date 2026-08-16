@@ -1,0 +1,21 @@
+Executable=/System/Library/PrivateFrameworks/ConfigurationProfiles.framework/XPCServices/ExchangeService.xpc/Contents/MacOS/ExchangeService
+Identifier=com.apple.managedclient.pds.Exchange
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=1661 flags=0x2000(library-validation) hashes=41+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=7846957a2db262e17b5af9132219674bf76c443b
+CandidateCDHashFull sha256=7846957a2db262e17b5af9132219674bf76c443b55f6d7c2386a08543c825d38
+Hash choices=sha256
+CMSDigest=7846957a2db262e17b5af9132219674bf76c443b55f6d7c2386a08543c825d38
+CMSDigestType=2
+CDHash=7846957a2db262e17b5af9132219674bf76c443b
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 8:24:26 AM
+Info.plist entries=24
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=84

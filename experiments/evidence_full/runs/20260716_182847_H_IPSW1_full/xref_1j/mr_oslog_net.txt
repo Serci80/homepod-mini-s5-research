@@ -1,0 +1,7 @@
+_networkMonitor
+T@"MRDNetworkMonitor",R,N,V_networkMonitor
+isUsingWiredEthernet
+networkMonitor
+MRDNetworkMonitor
+@"MRDNetworkMonitor"
+NetworkMonitor

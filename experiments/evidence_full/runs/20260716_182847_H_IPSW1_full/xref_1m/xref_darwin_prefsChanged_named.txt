@@ -1,0 +1,8 @@
+   • Address location          dylib=/System/Library/PrivateFrameworks/AirPlayReceiver.framework/AirPlayReceiver section=__TEXT.__text
+0x1aa4e2ab8: -[APReceiverHomeKitChangeListener _updateAccessoryInfo:pgLeaderUUID:pgModel:pgIsLeader:tsUUID:tsLeaderUUID:tsModel:groupName:groupType:groupSize:] + 1356
+   • Address location          dylib=/System/Library/PrivateFrameworks/AirPlayReceiver.framework/AirPlayReceiver section=__TEXT.__text
+0x1aa5282b8: _AirPlayReceiverServerCreate + 5580
+   • Address location          dylib=/System/Library/PrivateFrameworks/AirPlayReceiver.framework/AirPlayReceiver section=__TEXT.__text
+0x1aa528a84: _AirPlayReceiverServerCreate + 7576
+   • Address location          dylib=/System/Library/PrivateFrameworks/AirPlayReceiver.framework/AirPlayReceiver section=__TEXT.__text
+0x1aa529080: _AirPlayReceiverServerCreate + 9108

@@ -1,0 +1,21 @@
+Executable=/System/Library/PrivateFrameworks/MarkupUI.framework/PlugIns/Markup.appex/Contents/MacOS/Markup
+Identifier=com.apple.MarkupUI.Markup
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=914 flags=0x0(none) hashes=18+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=ab5cf20d216cc78e75e4bea25f48b1ce3cf1ef03
+CandidateCDHashFull sha256=ab5cf20d216cc78e75e4bea25f48b1ce3cf1ef03314391d143b495bb52ef196c
+Hash choices=sha256
+CMSDigest=ab5cf20d216cc78e75e4bea25f48b1ce3cf1ef03314391d143b495bb52ef196c
+CMSDigestType=2
+CDHash=ab5cf20d216cc78e75e4bea25f48b1ce3cf1ef03
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 8:28:13 AM
+Info.plist entries=25
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=76

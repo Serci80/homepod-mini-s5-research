@@ -1,0 +1,22 @@
+Executable=/usr/libexec/sshd-auth
+Identifier=com.apple.sshd-auth
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20500 size=4276 flags=0x10000(runtime) hashes=123+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=b5c86e2e341e93a09135cec5f59a0044a3f06e5d
+CandidateCDHashFull sha256=b5c86e2e341e93a09135cec5f59a0044a3f06e5d37455e977ab0a0aa542d0f9e
+Hash choices=sha256
+CMSDigest=b5c86e2e341e93a09135cec5f59a0044a3f06e5d37455e977ab0a0aa542d0f9e
+CMSDigestType=2
+CDHash=b5c86e2e341e93a09135cec5f59a0044a3f06e5d
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:08:40 AM
+Info.plist entries=17
+TeamIdentifier=not set
+Runtime Version=26.2.0
+Sealed Resources=none
+Internal requirements count=1 size=68

@@ -1,0 +1,77 @@
+=== MREPutIntoDFU provider ===
+
+=== otool deps of MobileDevice mentioning Mercury/MRE ===
+/Library/Apple/System/Library/PrivateFrameworks/MobileDevice.framework/Versions/A/MobileDevice:
+	/System/Library/PrivateFrameworks/MobileDevice.framework/Versions/A/MobileDevice (compatibility version 1.0.0, current version 1827.100.17)
+	/System/Library/PrivateFrameworks/CoreUtils.framework/Versions/A/CoreUtils (compatibility version 1.0.0, current version 1.0.0)
+	/System/Library/PrivateFrameworks/DiskImages2.framework/Versions/A/DiskImages2 (compatibility version 1.0.0, current version 272.0.0, weak)
+	/usr/lib/liblzma.5.dylib (compatibility version 6.0.0, current version 6.3.0)
+	/System/Library/PrivateFrameworks/RemoteXPC.framework/Versions/A/RemoteXPC (compatibility version 1.0.0, current version 2679.0.25, weak)
+	/System/Library/PrivateFrameworks/RemoteServiceDiscovery.framework/Versions/A/RemoteServiceDiscovery (compatibility version 1.0.0, current version 127.0.0, weak)
+	/System/Library/PrivateFrameworks/CrashReporterSupport.framework/Versions/A/CrashReporterSupport (compatibility version 1.0.0, current version 15121.0.0)
+	/System/Library/Frameworks/Foundation.framework/Versions/C/Foundation (compatibility version 300.0.0, current version 2048.1.255)
+	/usr/lib/libcrypto.35.dylib (compatibility version 36.0.0, current version 36.0.0)
+	/System/Library/PrivateFrameworks/DiskImages.framework/Versions/A/DiskImages (compatibility version 1.0.8, current version 647.0.0)
+	/System/Library/Frameworks/DiskArbitration.framework/Versions/A/DiskArbitration (compatibility version 1.0.0, current version 1.0.0)
+	/usr/lib/libbz2.1.0.dylib (compatibility version 1.0.0, current version 1.0.8)
+	/usr/lib/libobjc.A.dylib (compatibility version 1.0.0, current version 228.0.0)
+	/System/Library/PrivateFrameworks/Bom.framework/Versions/A/Bom (compatibility version 2.0.0, current version 195.0.0)
+	/System/Library/Frameworks/CoreFoundation.framework/Versions/A/CoreFoundation (compatibility version 150.0.0, current version 2048.1.255)
+	/System/Library/Frameworks/CoreServices.framework/Versions/A/CoreServices (compatibility version 1.0.0, current version 1226.0.0)
+	/System/Library/Frameworks/IOKit.framework/Versions/A/IOKit (compatibility version 1.0.0, current version 275.0.0)
+	/usr/lib/libz.1.dylib (compatibility version 1.0.0, current version 1.2.12)
+	/System/Library/Frameworks/Security.framework/Versions/A/Security (compatibility version 1.0.0, current version 61040.1.3)
+	/System/Library/Frameworks/SystemConfiguration.framework/Versions/A/SystemConfiguration (compatibility version 1.0.0, current version 1296.0.1)
+	/usr/lib/libssl.35.dylib (compatibility version 36.0.0, current version 36.0.0)
+	/usr/lib/libc++.1.dylib (compatibility version 1.0.0, current version 1600.151.0)
+	/usr/lib/libSystem.B.dylib (compatibility version 1.0.0, current version 1336.0.0)
+	/Library/Apple/System/Library/PrivateFrameworks/DeviceInterface.framework/Versions/A/DeviceInterface (compatibility version 0.0.0, current version 0.0.0, weak)
+	/Library/Apple/usr/appleinternal/lib/libMobileRestoreInternalExtensions.dylib (compatibility version 1.0.0, current version 1827.100.17, weak)
+	/System/Library/Frameworks/CFNetwork.framework/Versions/A/CFNetwork (compatibility version 1.0.0, current version 1474.1.0)
+	/System/Library/PrivateFrameworks/AppleKeyStore.framework/Versions/A/AppleKeyStore (compatibility version 0.0.0, current version 0.0.0, weak)
+	/System/Library/PrivateFrameworks/DeviceIdentity.framework/Versions/A/DeviceIdentity (compatibility version 0.0.0, current version 0.0.0, weak)
+	/usr/lib/libReverseProxyDevice.dylib (compatibility version 1.0.0, current version 1.0.0, weak)
+	/usr/lib/libarchive.2.dylib (compatibility version 9.0.0, current version 9.2.0)
+_MREAstrisCreateConnection
+_MREAstrisGetConnectionStatus
+_MREAstrisReleaseConnection
+_MREPutIntoDFU
+_MRESerialDeviceCopyPanicDump
+_MRESerialDeviceCopyPanicDumpWithConnection
+_MRESerialDeviceDidPanic
+_MRESerialDeviceDidPanicWithConnection
+
+=== EnterRecovery related lockdown service strings ===
+1316:15AMDeviceProxyCFIP22__AMRecoveryModeDeviceE
+5813:com.apple.mobile.notification_proxy
+6999:com.apple.mobile.ramrod
+7000:com.apple.mobile.restored
+7324:com.apple.mobile.lockdown
+8741:AMRecoveryModeDeviceConfigureAuthInstall
+8767:AMRecoveryModeDeviceCopyAuthInstallPreflightOptions
+8768:AMRecoveryModeDeviceRequestAbbreviatedSendSync
+8865:AMRecoveryModeDevice
+8866:_AMRecoveryModeDeviceFinalize
+8868:<AMRecoveryModeDevice %p>
+9699:com.apple.mobile.assertion_agent
+9721:com.apple.mobile.lockdown.request_host_buid
+9722:com.apple.mobile.lockdown.request_pair
+9728:com.apple.mobile.heartbeat
+10030:com.apple.mobile.wireless_lockdown
+10099:EnterRecovery
+10213:com.apple.mobile.mobile_image_mounter
+10276:com.apple.mobile.storage_mounter_proxy.bridge
+10317:com.apple.mobile.file_relay
+10647:com.apple.mobile.lockdown.remote.untrusted
+10649:com.apple.mobile.lockdown.remote.trusted
+10795:com.apple.mobile.insecure_notification_proxy
+10846:com.apple.mobile.ldwatch
+11639:com.apple.mobile.installation_proxy
+11684:com.apple.mobile.house_arrest
+14821:RecoveryMode
+
+=== CopyAPIAvailability related ===
+Can't send notification with NULL apiAvailability
+Failed to create dictionary copy from apiAvailability dictionary
+
+=== targeted caller scan: only known likely binaries ===

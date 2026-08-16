@@ -1,0 +1,508 @@
+(lldb) target create "/System/Library/PrivateFrameworks/MobileDevice.framework/Versions/A/MobileDevice"
+Current executable set to '/System/Library/PrivateFrameworks/MobileDevice.framework/Versions/A/MobileDevice' (arm64e).
+(lldb) disassemble -n __MDRemoteServiceStartService_block_invoke
+MobileDevice`__MDRemoteServiceStartService_block_invoke:
+MobileDevice[0x125430] <+0>:   pacibsp 
+MobileDevice[0x125434] <+4>:   sub    sp, sp, #0x30
+MobileDevice[0x125438] <+8>:   stp    x20, x19, [sp, #0x10]
+MobileDevice[0x12543c] <+12>:  stp    x29, x30, [sp, #0x20]
+MobileDevice[0x125440] <+16>:  add    x29, sp, #0x20
+MobileDevice[0x125444] <+20>:  mov    x19, x1
+MobileDevice[0x125448] <+24>:  adrp   x8, 887
+MobileDevice[0x12544c] <+28>:  ldr    x8, [x8, #0x998]
+MobileDevice[0x125450] <+32>:  cmn    x8, #0x1
+MobileDevice[0x125454] <+36>:  b.ne   0x12548c                  ; <+92>
+MobileDevice[0x125458] <+40>:  adrp   x8, 887
+MobileDevice[0x12545c] <+44>:  ldr    x1, [x8, #0x990]
+MobileDevice[0x125460] <+48>:  str    x19, [sp]
+MobileDevice[0x125464] <+52>:  adrp   x0, -293
+MobileDevice[0x125468] <+56>:  add    x0, x0, #0x0
+MobileDevice[0x12546c] <+60>:  adrp   x3, 690
+MobileDevice[0x125470] <+64>:  add    x3, x3, #0x783            ; "MDRemoteServiceProxy IPC Error: %@"
+MobileDevice[0x125474] <+68>:  mov    w2, #0x10                 ; =16 
+MobileDevice[0x125478] <+72>:  bl     0x2964c0                  ; symbol stub for: _os_log_internal
+MobileDevice[0x12547c] <+76>:  ldp    x29, x30, [sp, #0x20]
+MobileDevice[0x125480] <+80>:  ldp    x20, x19, [sp, #0x10]
+MobileDevice[0x125484] <+84>:  add    sp, sp, #0x30
+MobileDevice[0x125488] <+88>:  retab  
+MobileDevice[0x12548c] <+92>:  adrp   x0, 887
+MobileDevice[0x125490] <+96>:  add    x0, x0, #0x998            ; md_log.onceToken
+MobileDevice[0x125494] <+100>: adrp   x1, 806
+MobileDevice[0x125498] <+104>: add    x1, x1, #0x7d8            ; __block_literal_global.2512
+MobileDevice[0x12549c] <+108>: bl     0x2968e0                  ; symbol stub for: dispatch_once
+MobileDevice[0x1254a0] <+112>: b      0x125458                  ; <+40>
+(lldb) disassemble -n __MDRemoteServiceStartService_block_invoke_2
+MobileDevice`__MDRemoteServiceStartService_block_invoke_2:
+MobileDevice[0x1253ec] <+0>:  cbz    x1, 0x12542c              ; <+64>
+MobileDevice[0x1253f0] <+4>:  pacibsp 
+MobileDevice[0x1253f4] <+8>:  stp    x20, x19, [sp, #-0x20]!
+MobileDevice[0x1253f8] <+12>: stp    x29, x30, [sp, #0x10]
+MobileDevice[0x1253fc] <+16>: add    x29, sp, #0x10
+MobileDevice[0x125400] <+20>: mov    x19, x0
+MobileDevice[0x125404] <+24>: ldr    x8, [x0, #0x20]
+MobileDevice[0x125408] <+28>: cbz    x8, 0x125420              ; <+52>
+MobileDevice[0x12540c] <+32>: mov    x0, x1
+MobileDevice[0x125410] <+36>: bl     0x4337c0                  ; objc_msgSend$fileDescriptor
+MobileDevice[0x125414] <+40>: bl     0x296b00                  ; symbol stub for: dup
+MobileDevice[0x125418] <+44>: ldr    x8, [x19, #0x20]
+MobileDevice[0x12541c] <+48>: str    w0, [x8]
+MobileDevice[0x125420] <+52>: ldp    x29, x30, [sp, #0x10]
+MobileDevice[0x125424] <+56>: ldp    x20, x19, [sp], #0x20
+MobileDevice[0x125428] <+60>: autibsp 
+MobileDevice[0x12542c] <+64>: ret    
+(lldb) disassemble -n AMDRemoteObserveNotification
+MobileDevice`AMDRemoteObserveNotification:
+MobileDevice[0x15bbc8] <+0>:   pacibsp 
+MobileDevice[0x15bbcc] <+4>:   stp    x22, x21, [sp, #-0x30]!
+MobileDevice[0x15bbd0] <+8>:   stp    x20, x19, [sp, #0x10]
+MobileDevice[0x15bbd4] <+12>:  stp    x29, x30, [sp, #0x20]
+MobileDevice[0x15bbd8] <+16>:  add    x29, sp, #0x20
+MobileDevice[0x15bbdc] <+20>:  cbz    x0, 0x15bc50              ; <+136>
+MobileDevice[0x15bbe0] <+24>:  mov    x21, x1
+MobileDevice[0x15bbe4] <+28>:  cbz    x1, 0x15bc50              ; <+136>
+MobileDevice[0x15bbe8] <+32>:  mov    x19, x0
+MobileDevice[0x15bbec] <+36>:  mov    x0, #0x0                  ; =0 
+MobileDevice[0x15bbf0] <+40>:  mov    x1, #0x0                  ; =0 
+MobileDevice[0x15bbf4] <+44>:  mov    x2, #0x0                  ; =0 
+MobileDevice[0x15bbf8] <+48>:  bl     0x297e90                  ; symbol stub for: xpc_dictionary_create
+MobileDevice[0x15bbfc] <+52>:  cbz    x0, 0x15bc90              ; <+200>
+MobileDevice[0x15bc00] <+56>:  mov    x20, x0
+MobileDevice[0x15bc04] <+60>:  adrp   x1, 595
+MobileDevice[0x15bc08] <+64>:  add    x1, x1, #0xbd6            ; "Command"
+MobileDevice[0x15bc0c] <+68>:  adrp   x2, 647
+MobileDevice[0x15bc10] <+72>:  add    x2, x2, #0x13c            ; "ObserveNotification"
+MobileDevice[0x15bc14] <+76>:  bl     0x297f20                  ; symbol stub for: xpc_dictionary_set_string
+MobileDevice[0x15bc18] <+80>:  mov    x0, x21
+MobileDevice[0x15bc1c] <+84>:  bl     0x432120                  ; objc_msgSend$UTF8String
+MobileDevice[0x15bc20] <+88>:  mov    x2, x0
+MobileDevice[0x15bc24] <+92>:  adrp   x1, 601
+MobileDevice[0x15bc28] <+96>:  add    x1, x1, #0x8c8            ; "Name"
+MobileDevice[0x15bc2c] <+100>: mov    x0, x20
+MobileDevice[0x15bc30] <+104>: bl     0x297f20                  ; symbol stub for: xpc_dictionary_set_string
+MobileDevice[0x15bc34] <+108>: mov    x0, x19
+MobileDevice[0x15bc38] <+112>: mov    x1, x20
+MobileDevice[0x15bc3c] <+116>: bl     0x297fc0                  ; symbol stub for: xpc_remote_connection_send_message
+MobileDevice[0x15bc40] <+120>: mov    x0, x20
+MobileDevice[0x15bc44] <+124>: bl     0x297f80                  ; symbol stub for: xpc_release
+MobileDevice[0x15bc48] <+128>: mov    w19, #0x0                 ; =0 
+MobileDevice[0x15bc4c] <+132>: b      0x15bcc8                  ; <+256>
+MobileDevice[0x15bc50] <+136>: adrp   x8, 833
+MobileDevice[0x15bc54] <+140>: ldr    x8, [x8, #0x998]
+MobileDevice[0x15bc58] <+144>: cmn    x8, #0x1
+MobileDevice[0x15bc5c] <+148>: b.ne   0x15bcdc                  ; <+276>
+MobileDevice[0x15bc60] <+152>: adrp   x8, 833
+MobileDevice[0x15bc64] <+156>: ldr    x1, [x8, #0x990]
+MobileDevice[0x15bc68] <+160>: adrp   x0, -347
+MobileDevice[0x15bc6c] <+164>: add    x0, x0, #0x0
+MobileDevice[0x15bc70] <+168>: adrp   x3, 658
+MobileDevice[0x15bc74] <+172>: add    x3, x3, #0xc96            ; "Invalid argument(s)."
+MobileDevice[0x15bc78] <+176>: mov    w2, #0x10                 ; =16 
+MobileDevice[0x15bc7c] <+180>: bl     0x2964c0                  ; symbol stub for: _os_log_internal
+MobileDevice[0x15bc80] <+184>: mov    w8, #0x3                  ; =3 
+MobileDevice[0x15bc84] <+188>: movk   w8, #0xe800, lsl #16
+MobileDevice[0x15bc88] <+192>: orr    w19, w8, #0x4
+MobileDevice[0x15bc8c] <+196>: b      0x15bcc8                  ; <+256>
+MobileDevice[0x15bc90] <+200>: adrp   x8, 833
+MobileDevice[0x15bc94] <+204>: ldr    x8, [x8, #0x998]
+MobileDevice[0x15bc98] <+208>: cmn    x8, #0x1
+MobileDevice[0x15bc9c] <+212>: b.ne   0x15bcf4                  ; <+300>
+MobileDevice[0x15bca0] <+216>: mov    w19, #0x3                 ; =3 
+MobileDevice[0x15bca4] <+220>: movk   w19, #0xe800, lsl #16
+MobileDevice[0x15bca8] <+224>: adrp   x8, 833
+MobileDevice[0x15bcac] <+228>: ldr    x1, [x8, #0x990]
+MobileDevice[0x15bcb0] <+232>: adrp   x0, -347
+MobileDevice[0x15bcb4] <+236>: add    x0, x0, #0x0
+MobileDevice[0x15bcb8] <+240>: adrp   x3, 658
+MobileDevice[0x15bcbc] <+244>: add    x3, x3, #0xcf7            ; "Failed to create dictionary."
+MobileDevice[0x15bcc0] <+248>: mov    w2, #0x10                 ; =16 
+MobileDevice[0x15bcc4] <+252>: bl     0x2964c0                  ; symbol stub for: _os_log_internal
+MobileDevice[0x15bcc8] <+256>: mov    x0, x19
+MobileDevice[0x15bccc] <+260>: ldp    x29, x30, [sp, #0x20]
+MobileDevice[0x15bcd0] <+264>: ldp    x20, x19, [sp, #0x10]
+MobileDevice[0x15bcd4] <+268>: ldp    x22, x21, [sp], #0x30
+MobileDevice[0x15bcd8] <+272>: retab  
+MobileDevice[0x15bcdc] <+276>: adrp   x0, 833
+MobileDevice[0x15bce0] <+280>: add    x0, x0, #0x998            ; md_log.onceToken
+MobileDevice[0x15bce4] <+284>: adrp   x1, 752
+MobileDevice[0x15bce8] <+288>: add    x1, x1, #0x7d8            ; __block_literal_global.2512
+MobileDevice[0x15bcec] <+292>: bl     0x2968e0                  ; symbol stub for: dispatch_once
+MobileDevice[0x15bcf0] <+296>: b      0x15bc60                  ; <+152>
+MobileDevice[0x15bcf4] <+300>: adrp   x0, 833
+MobileDevice[0x15bcf8] <+304>: add    x0, x0, #0x998            ; md_log.onceToken
+MobileDevice[0x15bcfc] <+308>: adrp   x1, 752
+MobileDevice[0x15bd00] <+312>: add    x1, x1, #0x7d8            ; __block_literal_global.2512
+MobileDevice[0x15bd04] <+316>: bl     0x2968e0                  ; symbol stub for: dispatch_once
+MobileDevice[0x15bd08] <+320>: b      0x15bca0                  ; <+216>
+(lldb) disassemble -n AMDeviceSecureStartService
+MobileDevice`AMDeviceSecureStartService:
+MobileDevice[0x1190f4] <+0>:    pacibsp 
+MobileDevice[0x1190f8] <+4>:    sub    sp, sp, #0x1d0
+MobileDevice[0x1190fc] <+8>:    stp    x28, x27, [sp, #0x170]
+MobileDevice[0x119100] <+12>:   stp    x26, x25, [sp, #0x180]
+MobileDevice[0x119104] <+16>:   stp    x24, x23, [sp, #0x190]
+MobileDevice[0x119108] <+20>:   stp    x22, x21, [sp, #0x1a0]
+MobileDevice[0x11910c] <+24>:   stp    x20, x19, [sp, #0x1b0]
+MobileDevice[0x119110] <+28>:   stp    x29, x30, [sp, #0x1c0]
+MobileDevice[0x119114] <+32>:   add    x29, sp, #0x1c0
+MobileDevice[0x119118] <+36>:   adrp   x8, 799
+MobileDevice[0x11911c] <+40>:   ldr    x8, [x8, #0x240]
+MobileDevice[0x119120] <+44>:   ldr    x8, [x8]
+MobileDevice[0x119124] <+48>:   stur   x8, [x29, #-0x68]
+MobileDevice[0x119128] <+52>:   str    xzr, [sp, #0x150]
+MobileDevice[0x11912c] <+56>:   add    x8, sp, #0x90
+MobileDevice[0x119130] <+60>:   movi.2d v0, #0000000000000000
+MobileDevice[0x119134] <+64>:   stp    q0, q0, [x8, #0xa0]
+MobileDevice[0x119138] <+68>:   mov    w28, #0x13                ; =19 
+MobileDevice[0x11913c] <+72>:   movk   w28, #0xe800, lsl #16
+MobileDevice[0x119140] <+76>:   stp    q0, q0, [x8, #0x80]
+MobileDevice[0x119144] <+80>:   stp    q0, q0, [x8, #0x60]
+MobileDevice[0x119148] <+84>:   stp    q0, q0, [x8, #0x40]
+MobileDevice[0x11914c] <+88>:   stp    q0, q0, [sp, #0xb0]
+MobileDevice[0x119150] <+92>:   stp    q0, q0, [sp, #0x90]
+MobileDevice[0x119154] <+96>:   str    xzr, [sp, #0x48]
+MobileDevice[0x119158] <+100>:  cbz    x0, 0x1191e8              ; <+244>
+MobileDevice[0x11915c] <+104>:  mov    x21, x1
+MobileDevice[0x119160] <+108>:  cbz    x1, 0x1191e8              ; <+244>
+MobileDevice[0x119164] <+112>:  mov    x20, x3
+MobileDevice[0x119168] <+116>:  cbz    x3, 0x1191e8              ; <+244>
+MobileDevice[0x11916c] <+120>:  mov    x23, x2
+MobileDevice[0x119170] <+124>:  mov    x19, x0
+MobileDevice[0x119174] <+128>:  add    x1, sp, #0x90
+MobileDevice[0x119178] <+132>:  mov    x0, x21
+MobileDevice[0x11917c] <+136>:  mov    w2, #0xc8                 ; =200 
+MobileDevice[0x119180] <+140>:  mov    w3, #0x100                ; =256 
+MobileDevice[0x119184] <+144>:  movk   w3, #0x800, lsl #16
+MobileDevice[0x119188] <+148>:  bl     0x294fa0                  ; symbol stub for: CFStringGetCString
+MobileDevice[0x11918c] <+152>:  ldr    w0, [x19, #0x10]
+MobileDevice[0x119190] <+156>:  add    x1, sp, #0x90
+MobileDevice[0x119194] <+160>:  nop    
+MobileDevice[0x119198] <+164>:  ldrb   w8, [x19, #0x94]
+MobileDevice[0x11919c] <+168>:  cmp    w8, #0x1
+MobileDevice[0x1191a0] <+172>:  b.ne   0x11a02c                  ; <+3896>
+MobileDevice[0x1191a4] <+176>:  mov    x0, x19
+MobileDevice[0x1191a8] <+180>:  bl     0x113b14                  ; AMDeviceIsWiFiPairableRef
+MobileDevice[0x1191ac] <+184>:  cbz    w0, 0x119220              ; <+300>
+MobileDevice[0x1191b0] <+188>:  adrp   x8, 899
+MobileDevice[0x1191b4] <+192>:  ldr    x8, [x8, #0x998]
+MobileDevice[0x1191b8] <+196>:  cmn    x8, #0x1
+MobileDevice[0x1191bc] <+200>:  b.ne   0x11a034                  ; <+3904>
+MobileDevice[0x1191c0] <+204>:  adrp   x8, 899
+MobileDevice[0x1191c4] <+208>:  ldr    x1, [x8, #0x990]
+MobileDevice[0x1191c8] <+212>:  adrp   x0, -281
+MobileDevice[0x1191cc] <+216>:  add    x0, x0, #0x0
+MobileDevice[0x1191d0] <+220>:  adrp   x3, 700
+MobileDevice[0x1191d4] <+224>:  add    x3, x3, #0xfd6            ; "Starting services on wifi pairable refs is not supported."
+MobileDevice[0x1191d8] <+228>:  mov    w2, #0x10                 ; =16 
+MobileDevice[0x1191dc] <+232>:  bl     0x2964c0                  ; symbol stub for: _os_log_internal
+MobileDevice[0x1191e0] <+236>:  sub    w22, w28, #0x4
+MobileDevice[0x1191e4] <+240>:  b      0x119f70                  ; <+3708>
+MobileDevice[0x1191e8] <+244>:  adrp   x8, 899
+MobileDevice[0x1191ec] <+248>:  ldr    x8, [x8, #0x998]
+MobileDevice[0x1191f0] <+252>:  cmn    x8, #0x1
+MobileDevice[0x1191f4] <+256>:  b.ne   0x11a014                  ; <+3872>
+MobileDevice[0x1191f8] <+260>:  adrp   x8, 899
+MobileDevice[0x1191fc] <+264>:  ldr    x1, [x8, #0x990]
+MobileDevice[0x119200] <+268>:  adrp   x0, -281
+MobileDevice[0x119204] <+272>:  add    x0, x0, #0x0
+MobileDevice[0x119208] <+276>:  adrp   x3, 724
+MobileDevice[0x11920c] <+280>:  add    x3, x3, #0xc96            ; "Invalid argument(s)."
+MobileDevice[0x119210] <+284>:  mov    w2, #0x10                 ; =16 
+MobileDevice[0x119214] <+288>:  bl     0x2964c0                  ; symbol stub for: _os_log_internal
+MobileDevice[0x119218] <+292>:  sub    w22, w28, #0xc
+MobileDevice[0x11921c] <+296>:  b      0x119f70                  ; <+3708>
+MobileDevice[0x119220] <+300>:  ldr    x8, [x19, #0xb0]
+MobileDevice[0x119224] <+304>:  cbz    x8, 0x119234              ; <+320>
+MobileDevice[0x119228] <+308>:  ldr    w8, [x19, #0xc8]
+MobileDevice[0x11922c] <+312>:  cmp    w8, #0x0
+MobileDevice[0x119230] <+316>:  b.le   0x119284                  ; <+400>
+MobileDevice[0x119234] <+320>:  add    x0, x19, #0x48
+MobileDevice[0x119238] <+324>:  bl     0x297650                  ; symbol stub for: pthread_mutex_lock
+MobileDevice[0x11923c] <+328>:  str    xzr, [x20]
+MobileDevice[0x119240] <+332>:  cbz    x23, 0x119278             ; <+388>
+MobileDevice[0x119244] <+336>:  adrp   x1, 852
+MobileDevice[0x119248] <+340>:  add    x1, x1, #0xf40            ; @0x00100000003d0812
+MobileDevice[0x11924c] <+344>:  mov    x0, x23
+MobileDevice[0x119250] <+348>:  bl     0x294710                  ; symbol stub for: CFDictionaryGetValue
+MobileDevice[0x119254] <+352>:  adrp   x24, 799
+MobileDevice[0x119258] <+356>:  ldr    x24, [x24, #0xa0]
+MobileDevice[0x11925c] <+360>:  cbz    x0, 0x119270              ; <+380>
+MobileDevice[0x119260] <+364>:  mov    x22, x0
+MobileDevice[0x119264] <+368>:  ldr    x1, [x24]
+MobileDevice[0x119268] <+372>:  bl     0x294770                  ; symbol stub for: CFEqual
+MobileDevice[0x11926c] <+376>:  cbz    w0, 0x1192b0              ; <+444>
+MobileDevice[0x119270] <+380>:  mov    w26, #0x1                 ; =1 
+MobileDevice[0x119274] <+384>:  b      0x1192cc                  ; <+472>
+MobileDevice[0x119278] <+388>:  mov    w25, #0x0                 ; =0 
+MobileDevice[0x11927c] <+392>:  mov    w26, #0x1                 ; =1 
+MobileDevice[0x119280] <+396>:  b      0x119398                  ; <+676>
+MobileDevice[0x119284] <+400>:  adrp   x8, 899
+MobileDevice[0x119288] <+404>:  ldr    x8, [x8, #0x998]
+MobileDevice[0x11928c] <+408>:  cmn    x8, #0x1
+MobileDevice[0x119290] <+412>:  b.ne   0x11a0c8                  ; <+4052>
+MobileDevice[0x119294] <+416>:  adrp   x8, 899
+MobileDevice[0x119298] <+420>:  ldr    x1, [x8, #0x990]
+MobileDevice[0x11929c] <+424>:  adrp   x0, -281
+MobileDevice[0x1192a0] <+428>:  add    x0, x0, #0x0
+MobileDevice[0x1192a4] <+432>:  adrp   x3, 701
+MobileDevice[0x1192a8] <+436>:  add    x3, x3, #0x10             ; "Starting services on paired watches not supported"
+MobileDevice[0x1192ac] <+440>:  b      0x1191d8                  ; <+228>
+MobileDevice[0x1192b0] <+444>:  adrp   x8, 799
+MobileDevice[0x1192b4] <+448>:  ldr    x8, [x8, #0x98]
+MobileDevice[0x1192b8] <+452>:  ldr    x1, [x8]
+MobileDevice[0x1192bc] <+456>:  mov    x0, x22
+MobileDevice[0x1192c0] <+460>:  bl     0x294770                  ; symbol stub for: CFEqual
+MobileDevice[0x1192c4] <+464>:  cmp    w0, #0x0
+MobileDevice[0x1192c8] <+468>:  cset   w26, eq
+MobileDevice[0x1192cc] <+472>:  adrp   x1, 855
+MobileDevice[0x1192d0] <+476>:  add    x1, x1, #0x760            ; @0x00100000003d6042
+MobileDevice[0x1192d4] <+480>:  mov    x0, x23
+MobileDevice[0x1192d8] <+484>:  bl     0x294710                  ; symbol stub for: CFDictionaryGetValue
+MobileDevice[0x1192dc] <+488>:  cbz    x0, 0x1192f4              ; <+512>
+MobileDevice[0x1192e0] <+492>:  ldr    x1, [x24]
+MobileDevice[0x1192e4] <+496>:  bl     0x294770                  ; symbol stub for: CFEqual
+MobileDevice[0x1192e8] <+500>:  cmp    w0, #0x0
+MobileDevice[0x1192ec] <+504>:  cset   w25, ne
+MobileDevice[0x1192f0] <+508>:  b      0x1192f8                  ; <+516>
+MobileDevice[0x1192f4] <+512>:  mov    w25, #0x0                 ; =0 
+MobileDevice[0x1192f8] <+516>:  adrp   x1, 852
+MobileDevice[0x1192fc] <+520>:  add    x1, x1, #0x40             ; @0x00100000003cece0
+MobileDevice[0x119300] <+524>:  mov    x0, x23
+MobileDevice[0x119304] <+528>:  bl     0x294710                  ; symbol stub for: CFDictionaryGetValue
+MobileDevice[0x119308] <+532>:  cbz    x0, 0x119398              ; <+676>
+MobileDevice[0x11930c] <+536>:  ldr    x1, [x24]
+MobileDevice[0x119310] <+540>:  bl     0x294770                  ; symbol stub for: CFEqual
+MobileDevice[0x119314] <+544>:  cbz    w0, 0x119398              ; <+676>
+MobileDevice[0x119318] <+548>:  mov    x0, x19
+MobileDevice[0x11931c] <+552>:  bl     0x12e8cc                  ; device_class_is_watch
+MobileDevice[0x119320] <+556>:  tbnz   w0, #0x0, 0x119398        ; <+676>
+MobileDevice[0x119324] <+560>:  add    x1, sp, #0x48
+MobileDevice[0x119328] <+564>:  mov    x0, x19
+MobileDevice[0x11932c] <+568>:  bl     0x118658                  ; _CopyEscrowBag
+MobileDevice[0x119330] <+572>:  cbz    w0, 0x119398              ; <+676>
+MobileDevice[0x119334] <+576>:  mov    x22, x0
+MobileDevice[0x119338] <+580>:  adrp   x8, 899
+MobileDevice[0x11933c] <+584>:  ldr    x8, [x8, #0x998]
+MobileDevice[0x119340] <+588>:  cmn    x8, #0x1
+MobileDevice[0x119344] <+592>:  b.ne   0x11a1d8                  ; <+4324>
+MobileDevice[0x119348] <+596>:  adrp   x8, 899
+MobileDevice[0x11934c] <+600>:  ldr    x20, [x8, #0x990]
+MobileDevice[0x119350] <+604>:  ldr    x8, [x19, #0x20]
+MobileDevice[0x119354] <+608>:  adrp   x9, 855
+MobileDevice[0x119358] <+612>:  add    x9, x9, #0x7a0            ; @0x00100000003d61b0
+MobileDevice[0x11935c] <+616>:  cmp    x8, #0x0
+MobileDevice[0x119360] <+620>:  csel   x21, x9, x8, eq
+MobileDevice[0x119364] <+624>:  mov    x0, x22
+MobileDevice[0x119368] <+628>:  bl     0x12c900                  ; AMDErrorString
+MobileDevice[0x11936c] <+632>:  mov    x8, x22
+MobileDevice[0x119370] <+636>:  stp    x8, x0, [sp, #0x8]
+MobileDevice[0x119374] <+640>:  str    x21, [sp]
+MobileDevice[0x119378] <+644>:  adrp   x0, -281
+MobileDevice[0x11937c] <+648>:  add    x0, x0, #0x0
+MobileDevice[0x119380] <+652>:  adrp   x3, 701
+MobileDevice[0x119384] <+656>:  add    x3, x3, #0x54             ; "Could not get escrow keybag for device %@: 0x%08x (%s)"
+MobileDevice[0x119388] <+660>:  mov    x1, x20
+MobileDevice[0x11938c] <+664>:  mov    w2, #0x10                 ; =16 
+MobileDevice[0x119390] <+668>:  bl     0x2964c0                  ; symbol stub for: _os_log_internal
+MobileDevice[0x119394] <+672>:  b      0x119f68                  ; <+3700>
+MobileDevice[0x119398] <+676>:  mov    x0, x19
+MobileDevice[0x11939c] <+680>:  bl     0x1260d0                  ; _AMDeviceIsBackedByRSD
+MobileDevice[0x1193a0] <+684>:  cbz    w0, 0x1193e0              ; <+748>
+MobileDevice[0x1193a4] <+688>:  mov    w8, #-0x1                 ; =-1 
+MobileDevice[0x1193a8] <+692>:  str    w8, [sp, #0x50]
+MobileDevice[0x1193ac] <+696>:  mov    x0, x19
+MobileDevice[0x1193b0] <+700>:  bl     0x118e48                  ; AMDeviceIsValid
+MobileDevice[0x1193b4] <+704>:  cbz    w0, 0x119420              ; <+812>
+MobileDevice[0x1193b8] <+708>:  mov    x0, x21
+MobileDevice[0x1193bc] <+712>:  bl     0x294be0                  ; symbol stub for: CFRetain
+MobileDevice[0x1193c0] <+716>:  mov    x24, x0
+MobileDevice[0x1193c4] <+720>:  cbz    x23, 0x1195c8             ; <+1236>
+MobileDevice[0x1193c8] <+724>:  adrp   x1, 855
+MobileDevice[0x1193cc] <+728>:  add    x1, x1, #0x440            ; @0x00100000003d52d9
+MobileDevice[0x1193d0] <+732>:  mov    x0, x23
+MobileDevice[0x1193d4] <+736>:  bl     0x294710                  ; symbol stub for: CFDictionaryGetValue
+MobileDevice[0x1193d8] <+740>:  mov    x22, x0
+MobileDevice[0x1193dc] <+744>:  b      0x1195cc                  ; <+1240>
+MobileDevice[0x1193e0] <+748>:  ldr    x8, [x19, #0xf8]
+MobileDevice[0x1193e4] <+752>:  cbz    x8, 0x119464              ; <+880>
+MobileDevice[0x1193e8] <+756>:  adrp   x8, 899
+MobileDevice[0x1193ec] <+760>:  ldr    x8, [x8, #0x998]
+MobileDevice[0x1193f0] <+764>:  cmn    x8, #0x1
+MobileDevice[0x1193f4] <+768>:  b.ne   0x11a0e0                  ; <+4076>
+MobileDevice[0x1193f8] <+772>:  adrp   x8, 899
+MobileDevice[0x1193fc] <+776>:  ldr    x1, [x8, #0x990]
+MobileDevice[0x119400] <+780>:  adrp   x0, -281
+MobileDevice[0x119404] <+784>:  add    x0, x0, #0x0
+MobileDevice[0x119408] <+788>:  adrp   x3, 701
+MobileDevice[0x11940c] <+792>:  add    x3, x3, #0xcb             ; "No remote device available to start service."
+MobileDevice[0x119410] <+796>:  mov    w2, #0x10                 ; =16 
+MobileDevice[0x119414] <+800>:  bl     0x2964c0                  ; symbol stub for: _os_log_internal
+MobileDevice[0x119418] <+804>:  add    w22, w28, #0xff
+MobileDevice[0x11941c] <+808>:  b      0x119f68                  ; <+3700>
+MobileDevice[0x119420] <+812>:  adrp   x8, 899
+MobileDevice[0x119424] <+816>:  ldr    x8, [x8, #0x998]
+MobileDevice[0x119428] <+820>:  cmn    x8, #0x1
+MobileDevice[0x11942c] <+824>:  b.ne   0x11a0f8                  ; <+4100>
+MobileDevice[0x119430] <+828>:  adrp   x8, 899
+MobileDevice[0x119434] <+832>:  ldr    x1, [x8, #0x990]
+MobileDevice[0x119438] <+836>:  ldr    x8, [x19, #0x20]
+MobileDevice[0x11943c] <+840>:  stp    x8, x21, [sp]
+MobileDevice[0x119440] <+844>:  adrp   x0, -281
+MobileDevice[0x119444] <+848>:  add    x0, x0, #0x0
+MobileDevice[0x119448] <+852>:  adrp   x3, 701
+MobileDevice[0x11944c] <+856>:  add    x3, x3, #0x6e0            ; "Device '%@' is no longer valid; cannot start remote service '%@'."
+MobileDevice[0x119450] <+860>:  mov    w2, #0x10                 ; =16 
+MobileDevice[0x119454] <+864>:  bl     0x2964c0                  ; symbol stub for: _os_log_internal
+MobileDevice[0x119458] <+868>:  sub    w22, w28, #0x8
+MobileDevice[0x11945c] <+872>:  mov    w23, #-0x1                ; =-1 
+MobileDevice[0x119460] <+876>:  b      0x1199a0                  ; <+2220>
+MobileDevice[0x119464] <+880>:  ldr    x24, [sp, #0x48]
+MobileDevice[0x119468] <+884>:  str    xzr, [sp, #0x60]
+MobileDevice[0x11946c] <+888>:  mov    w8, #-0x1                 ; =-1 
+MobileDevice[0x119470] <+892>:  str    w8, [sp, #0x5c]
+MobileDevice[0x119474] <+896>:  str    xzr, [sp, #0x50]
+MobileDevice[0x119478] <+900>:  sub    w22, w28, #0x8
+MobileDevice[0x11947c] <+904>:  ldr    x8, [x19, #0x38]
+MobileDevice[0x119480] <+908>:  str    w26, [sp, #0x34]
+MobileDevice[0x119484] <+912>:  str    w25, [sp, #0x44]
+MobileDevice[0x119488] <+916>:  cbz    x8, 0x11a110              ; <+4124>
+MobileDevice[0x11948c] <+920>:  adrp   x1, 855
+MobileDevice[0x119490] <+924>:  add    x1, x1, #0x900            ; @0x00100000003d67cd
+MobileDevice[0x119494] <+928>:  mov    x0, x21
+MobileDevice[0x119498] <+932>:  bl     0x294770                  ; symbol stub for: CFEqual
+MobileDevice[0x11949c] <+936>:  cbnz   w0, 0x1194d0              ; <+988>
+MobileDevice[0x1194a0] <+940>:  adrp   x1, 851
+MobileDevice[0x1194a4] <+944>:  add    x1, x1, #0xda0            ; @0x00100000003ce9ab
+MobileDevice[0x1194a8] <+948>:  mov    x0, x21
+MobileDevice[0x1194ac] <+952>:  bl     0x294770                  ; symbol stub for: CFEqual
+MobileDevice[0x1194b0] <+956>:  cbnz   w0, 0x1194d0              ; <+988>
+MobileDevice[0x1194b4] <+960>:  adrp   x1, 852
+MobileDevice[0x1194b8] <+964>:  add    x1, x1, #0x840            ; @0x00100000003cf926
+MobileDevice[0x1194bc] <+968>:  mov    x0, x21
+MobileDevice[0x1194c0] <+972>:  bl     0x294770                  ; symbol stub for: CFEqual
+MobileDevice[0x1194c4] <+976>:  cbnz   w0, 0x1194d0              ; <+988>
+MobileDevice[0x1194c8] <+980>:  ldr    x8, [x19, #0x40]
+MobileDevice[0x1194cc] <+984>:  cbz    x8, 0x11a314              ; <+4640>
+MobileDevice[0x1194d0] <+988>:  str    xzr, [sp, #0x68]
+MobileDevice[0x1194d4] <+992>:  ldr    x8, [x19, #0x38]
+MobileDevice[0x1194d8] <+996>:  cbz    x8, 0x11a130              ; <+4156>
+MobileDevice[0x1194dc] <+1000>: adrp   x0, 853
+MobileDevice[0x1194e0] <+1004>: add    x0, x0, #0x2e0            ; @0x00100000003d0c44
+MobileDevice[0x1194e4] <+1008>: bl     0xf8aac                   ; _CreateMessageDict
+MobileDevice[0x1194e8] <+1012>: mov    x25, x0
+MobileDevice[0x1194ec] <+1016>: cbz    x0, 0x11a13c              ; <+4168>
+MobileDevice[0x1194f0] <+1020>: adrp   x1, 853
+MobileDevice[0x1194f4] <+1024>: add    x1, x1, #0x300            ; @0x00100000003d0c51
+MobileDevice[0x1194f8] <+1028>: mov    x0, x25
+MobileDevice[0x1194fc] <+1032>: mov    x2, x21
+MobileDevice[0x119500] <+1036>: bl     0x294760                  ; symbol stub for: CFDictionarySetValue
+MobileDevice[0x119504] <+1040>: cbz    x24, 0x11951c             ; <+1064>
+MobileDevice[0x119508] <+1044>: adrp   x1, 853
+MobileDevice[0x11950c] <+1048>: add    x1, x1, #0x1a0            ; @0x00100000003d0b50
+MobileDevice[0x119510] <+1052>: mov    x0, x25
+MobileDevice[0x119514] <+1056>: mov    x2, x24
+MobileDevice[0x119518] <+1060>: bl     0x294760                  ; symbol stub for: CFDictionarySetValue
+MobileDevice[0x11951c] <+1064>: ldr    x26, [x19, #0x40]
+MobileDevice[0x119520] <+1068>: mov    x0, x19
+MobileDevice[0x119524] <+1072>: mov    x1, x25
+MobileDevice[0x119528] <+1076>: bl     0xfaee4                   ; lockconn_send_message
+MobileDevice[0x11952c] <+1080>: cbz    w0, 0x1197d4              ; <+1760>
+MobileDevice[0x119530] <+1084>: mov    x22, x0
+MobileDevice[0x119534] <+1088>: mov    w26, #0x0                 ; =0 
+MobileDevice[0x119538] <+1092>: ldr    x0, [sp, #0x68]
+MobileDevice[0x11953c] <+1096>: cbz    x0, 0x119544              ; <+1104>
+MobileDevice[0x119540] <+1100>: bl     0x294bd0                  ; symbol stub for: CFRelease
+MobileDevice[0x119544] <+1104>: cbz    x25, 0x119550             ; <+1116>
+MobileDevice[0x119548] <+1108>: mov    x0, x25
+MobileDevice[0x11954c] <+1112>: bl     0x294bd0                  ; symbol stub for: CFRelease
+MobileDevice[0x119550] <+1116>: str    w22, [sp, #0x64]
+MobileDevice[0x119554] <+1120>: cbz    w22, 0x119780             ; <+1676>
+MobileDevice[0x119558] <+1124>: mov    w25, #0x0                 ; =0 
+MobileDevice[0x11955c] <+1128>: cbz    x24, 0x119cd0             ; <+3036>
+MobileDevice[0x119560] <+1132>: add    w8, w28, #0x7
+MobileDevice[0x119564] <+1136>: cmp    w22, w8
+MobileDevice[0x119568] <+1140>: b.ne   0x119cd0                  ; <+3036>
+MobileDevice[0x11956c] <+1144>: adrp   x8, 899
+MobileDevice[0x119570] <+1148>: ldr    x8, [x8, #0x998]
+MobileDevice[0x119574] <+1152>: cmn    x8, #0x1
+MobileDevice[0x119578] <+1156>: b.ne   0x11a238                  ; <+4420>
+MobileDevice[0x11957c] <+1160>: adrp   x8, 899
+MobileDevice[0x119580] <+1164>: ldr    x1, [x8, #0x990]
+MobileDevice[0x119584] <+1168>: ldr    x8, [x19, #0x20]
+MobileDevice[0x119588] <+1172>: adrp   x9, 855
+MobileDevice[0x11958c] <+1176>: add    x9, x9, #0x7a0            ; @0x00100000003d61b0
+MobileDevice[0x119590] <+1180>: cmp    x8, #0x0
+MobileDevice[0x119594] <+1184>: csel   x8, x9, x8, eq
+MobileDevice[0x119598] <+1188>: str    x8, [sp]
+MobileDevice[0x11959c] <+1192>: adrp   x0, -281
+MobileDevice[0x1195a0] <+1196>: add    x0, x0, #0x0
+MobileDevice[0x1195a4] <+1200>: adrp   x3, 701
+MobileDevice[0x1195a8] <+1204>: add    x3, x3, #0x7fa            ; "Escrow bag mismatch for device %@!"
+MobileDevice[0x1195ac] <+1208>: mov    w2, #0x10                 ; =16 
+MobileDevice[0x1195b0] <+1212>: bl     0x2964c0                  ; symbol stub for: _os_log_internal
+MobileDevice[0x1195b4] <+1216>: mov    x0, x19
+MobileDevice[0x1195b8] <+1220>: bl     0x11aac8                  ; _DestroyEscrowBag
+MobileDevice[0x1195bc] <+1224>: mov    w25, #0x0                 ; =0 
+MobileDevice[0x1195c0] <+1228>: ldr    w22, [sp, #0x64]
+MobileDevice[0x1195c4] <+1232>: b      0x119cd0                  ; <+3036>
+MobileDevice[0x1195c8] <+1236>: mov    x22, #0x0                 ; =0 
+MobileDevice[0x1195cc] <+1240>: mov    x0, x22
+MobileDevice[0x1195d0] <+1244>: bl     0x12ebf8                  ; isCFBoolean
+MobileDevice[0x1195d4] <+1248>: adrp   x8, 799
+MobileDevice[0x1195d8] <+1252>: ldr    x8, [x8, #0x98]
+MobileDevice[0x1195dc] <+1256>: ldr    x8, [x8]
+MobileDevice[0x1195e0] <+1260>: cmp    x0, #0x0
+MobileDevice[0x1195e4] <+1264>: csel   x0, x8, x22, eq
+MobileDevice[0x1195e8] <+1268>: bl     0x2943b0                  ; symbol stub for: CFBooleanGetValue
+MobileDevice[0x1195ec] <+1272>: str    w25, [sp, #0x44]
+MobileDevice[0x1195f0] <+1276>: cbnz   w0, 0x119678              ; <+1412>
+MobileDevice[0x1195f4] <+1280>: adrp   x1, 855
+MobileDevice[0x1195f8] <+1284>: add    x1, x1, #0x8c0            ; @0x00100000003d6722
+MobileDevice[0x1195fc] <+1288>: mov    x0, x21
+MobileDevice[0x119600] <+1292>: bl     0x295070                  ; symbol stub for: CFStringHasSuffix
+MobileDevice[0x119604] <+1296>: cbz    w0, 0x119644              ; <+1360>
+MobileDevice[0x119608] <+1300>: adrp   x8, 899
+MobileDevice[0x11960c] <+1304>: ldr    x8, [x8, #0x998]
+MobileDevice[0x119610] <+1308>: cmn    x8, #0x1
+MobileDevice[0x119614] <+1312>: b.ne   0x11a1f0                  ; <+4348>
+MobileDevice[0x119618] <+1316>: adrp   x8, 899
+MobileDevice[0x11961c] <+1320>: ldr    x1, [x8, #0x990]
+MobileDevice[0x119620] <+1324>: adrp   x8, 701
+MobileDevice[0x119624] <+1328>: add    x8, x8, #0x722            ; ".shim.remote"
+MobileDevice[0x119628] <+1332>: str    x8, [sp]
+MobileDevice[0x11962c] <+1336>: adrp   x0, -281
+MobileDevice[0x119630] <+1340>: add    x0, x0, #0x0
+MobileDevice[0x119634] <+1344>: adrp   x3, 701
+MobileDevice[0x119638] <+1348>: add    x3, x3, #0x72f            ; "Appending %s to a service name that already has this suffix."
+MobileDevice[0x11963c] <+1352>: mov    w2, #0x0                  ; =0 
+MobileDevice[0x119640] <+1356>: bl     0x2964c0                  ; symbol stub for: _os_log_internal
+MobileDevice[0x119644] <+1360>: adrp   x8, 799
+MobileDevice[0x119648] <+1364>: ldr    x8, [x8, #0x78]
+MobileDevice[0x11964c] <+1368>: ldr    x0, [x8]
+MobileDevice[0x119650] <+1372>: str    x21, [sp]
+MobileDevice[0x119654] <+1376>: adrp   x2, 855
+MobileDevice[0x119658] <+1380>: add    x2, x2, #0x8e0            ; @0x00100000003d676c
+MobileDevice[0x11965c] <+1384>: mov    x1, #0x0                  ; =0 
+MobileDevice[0x119660] <+1388>: bl     0x294f10                  ; symbol stub for: CFStringCreateWithFormat
+MobileDevice[0x119664] <+1392>: cbz    x0, 0x1198b4              ; <+1984>
+MobileDevice[0x119668] <+1396>: mov    x22, x0
+MobileDevice[0x11966c] <+1400>: mov    x0, x24
+MobileDevice[0x119670] <+1404>: bl     0x294bd0                  ; symbol stub for: CFRelease
+MobileDevice[0x119674] <+1408>: mov    x24, x22
+MobileDevice[0x119678] <+1412>: ldr    x0, [x19, #0xf0]
+MobileDevice[0x11967c] <+1416>: bl     0x159668                  ; MDRemoteServiceDeviceProviderCopyRemoteDevice
+MobileDevice[0x119680] <+1420>: cbz    x0, 0x119740              ; <+1612>
+MobileDevice[0x119684] <+1424>: mov    x25, x0
+MobileDevice[0x119688] <+1428>: ldr    x1, [x0, #0x18]
+MobileDevice[0x11968c] <+1432>: cbz    x1, 0x119898              ; <+1956>
+MobileDevice[0x119690] <+1436>: adrp   x8, 799
+MobileDevice[0x119694] <+1440>: ldr    x8, [x8, #0x78]
+MobileDevice[0x119698] <+1444>: ldr    x0, [x8]
+MobileDevice[0x11969c] <+1448>: bl     0x2952d0                  ; symbol stub for: CFUUIDCreateString
+MobileDevice[0x1196a0] <+1452>: cbz    x0, 0x1198f4              ; <+2048>
+MobileDevice[0x1196a4] <+1456>: mov    x22, x0
+MobileDevice[0x1196a8] <+1460>: adrp   x8, 899
+MobileDevice[0x1196ac] <+1464>: ldr    x0, [x8, #0x898]
+MobileDevice[0x1196b0] <+1468>: adrp   x2, 818
+MobileDevice[0x1196b4] <+1472>: add    x2, x2, #0x2a8            ; __block_literal_global.83
+MobileDevice[0x1196b8] <+1476>: bl     0x437140                  ; objc_msgSend$synchronousRemoteObjectProxyWithErrorHandler:
+MobileDevice[0x1196bc] <+1480>: cbz    x0, 0x119928              ; <+2100>

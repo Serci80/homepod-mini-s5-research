@@ -1,0 +1,99 @@
+╭───────────────────── Traceback (most recent call last) ──────────────────────╮
+│ /Users/<USER>/Desktop/HomePod_Recovery_Research/.venv_mobile/lib/python3.9/si │
+│ te-packages/typer_injector/_inject.py:154 in wrapper                         │
+│                                                                              │
+│ /Users/<USER>/Desktop/HomePod_Recovery_Research/.venv_mobile/lib/python3.9/si │
+│ te-packages/typer_injector/_inject.py:125 in invoke_with_dependencies        │
+│                                                                              │
+│ /Users/<USER>/Desktop/HomePod_Recovery_Research/.venv_mobile/lib/python3.9/si │
+│ te-packages/pymobiledevice3/cli/cli_common.py:143 in wrapper                 │
+│                                                                              │
+│   140 │   def wrapper(*args: P.args, **kwargs: P.kwargs) -> R:               │
+│   141 │   │   task = cli_loop.create_task(func(*args, **kwargs))             │
+│   142 │   │   try:                                                           │
+│ ❱ 143 │   │   │   return cli_loop.run_until_complete(task)                   │
+│   144 │   │   except KeyboardInterrupt:                                      │
+│   145 │   │   │   # Ensure graceful coroutine finalization on Ctrl-C; otherw │
+│   146 │   │   │   # may report "coroutine ignored GeneratorExit" during GC s │
+│                                                                              │
+│ /Applications/Xcode.app/Contents/Developer/Library/Frameworks/Python3.framew │
+│ ork/Versions/3.9/lib/python3.9/asyncio/base_events.py:642 in                 │
+│ run_until_complete                                                           │
+│                                                                              │
+│    639 │   │   if not future.done():                                         │
+│    640 │   │   │   raise RuntimeError('Event loop stopped before Future comp │
+│    641 │   │                                                                 │
+│ ❱  642 │   │   return future.result()                                        │
+│    643 │                                                                     │
+│    644 │   def stop(self):                                                   │
+│    645 │   │   """Stop running the event loop.                               │
+│                                                                              │
+│ /Users/<USER>/Desktop/HomePod_Recovery_Research/.venv_mobile/lib/python3.9/si │
+│ te-packages/pymobiledevice3/cli/usbmux.py:127 in usbmux_list                 │
+│                                                                              │
+│   124 │   │   │   connected_devices.append(udid)                             │
+│   125 │   │   │   continue                                                   │
+│   126 │   │                                                                  │
+│ ❱ 127 │   │   lockdown = await create_using_usbmux(                          │
+│   128 │   │   │   udid, <YOUR_UDID>=False, connection_type=device.connection_ty │
+│   129 │   │   )                                                              │
+│   130 │   │   connected_devices.append(lockdown.short_info)                  │
+│                                                                              │
+│ /Users/<USER>/Desktop/HomePod_Recovery_Research/.venv_mobile/lib/python3.9/si │
+│ te-packages/pymobiledevice3/lockdown.py:1399 in create_using_usbmux          │
+│                                                                              │
+│   1396 │   │   │   port=port,                                                │
+│   1397 │   │   │   usbmux_address=usbmux_address,                            │
+│   1398 │   │   )                                                             │
+│ ❱ 1399 │   │   await lockdown_client._initialize()                           │
+│   1400 │   │   await lockdown_client._handle_autopair(autopair, pair_timeout │
+│   1401 │   except Exception:                                                 │
+│   1402 │   │   await service.close()                                         │
+│                                                                              │
+│ /Users/<USER>/Desktop/HomePod_Recovery_Research/.venv_mobile/lib/python3.9/si │
+│ te-packages/pymobiledevice3/lockdown.py:216 in _initialize                   │
+│                                                                              │
+│    213 │   │                                                                 │
+│    214 │   │   :return: None                                                 │
+│    215 │   │   """                                                           │
+│ ❱  216 │   │   if (await self.query_type()) != "com.apple.mobile.lockdown":  │
+│    217 │   │   │   raise IncorrectModeError()                                │
+│    218 │   │   self.all_values = await self.get_value()                      │
+│    219 │   │   self.udid = self.all_values.get("UniqueDeviceID")             │
+│                                                                              │
+│ /Users/<USER>/Desktop/HomePod_Recovery_Research/.venv_mobile/lib/python3.9/si │
+│ te-packages/pymobiledevice3/lockdown.py:391 in query_type                    │
+│                                                                              │
+│    388 │   │                                                                 │
+│    389 │   │   :returns: The reported daemon type string.                    │
+│    390 │   │   """                                                           │
+│ ❱  391 │   │   return (await self._request("QueryType")).get("Type")         │
+│    392 │                                                                     │
+│    393 │   async def set_language(self, language: str) -> None:              │
+│    394 │   │   """Set the device's language (``Language`` key in the ``com.a │
+│                                                                              │
+│ /Users/<USER>/Desktop/HomePod_Recovery_Research/.venv_mobile/lib/python3.9/si │
+│ te-packages/pymobiledevice3/lockdown.py:994 in _request                      │
+│                                                                              │
+│    991 │   │   │   │   await self.areestablish_connection()                  │
+│    992 │   │   │   │   response = await self.service.send_recv_plist(message │
+│    993 │   │   │   try:                                                      │
+│ ❱  994 │   │   │   │   return self._verify_request_response(request, respons │
+│    995 │   │   │   except (InvalidConnectionError, LockdownError) as e:      │
+│    996 │   │   │   │   if not (isinstance(e, InvalidConnectionError) or str( │
+│    997 │   │   │   │   │   raise                                             │
+│                                                                              │
+│ /Users/<USER>/Desktop/HomePod_Recovery_Research/.venv_mobile/lib/python3.9/si │
+│ te-packages/pymobiledevice3/lockdown.py:1019 in _verify_request_response     │
+│                                                                              │
+│   1016 │   │   """                                                           │
+│   1017 │   │   if verify_request and response.get("Request") != request:     │
+│   1018 │   │   │   if response.get("Type") == RESTORED_SERVICE_TYPE:         │
+│ ❱ 1019 │   │   │   │   raise IncorrectModeError(f"Incorrect mode returned. G │
+│   1020 │   │   │   raise LockdownError(f"Incorrect response returned. Got: { │
+│   1021 │   │                                                                 │
+│   1022 │   │   error = response.get("Error")                                 │
+╰──────────────────────────────────────────────────────────────────────────────╯
+IncorrectModeError: Incorrect mode returned. Got: {'SerialNumber': 
+'<YOUR_SERIAL>', 'Type': 'com.apple.mobile.restored', 'Result': 'Success', 
+'HardwareModel': 'B520AP', 'RestoreProtocolVersion': 15}

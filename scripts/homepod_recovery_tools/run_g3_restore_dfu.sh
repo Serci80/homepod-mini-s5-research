@@ -52,7 +52,7 @@ Kein unsigned Flash. Kein PutIntoDFU. Kein usbliter8 am Gerät.
 (run/"g3_accept.txt").write_text("I ACCEPT RESTORE RISK\n")
 (run/"OPERATOR_FINDER.txt").write_text(f"""FINDER RESTORE (offiziell) + DFU-Watch läuft bereits:
 
-1. HomePod im Finder unter Orte wählen (Wohnzimmer (2) / HomePod).
+1. HomePod im Finder unter Orte wählen (<DEVICE_NAME> / HomePod).
 2. **HomePod wiederherstellen** (nicht nur Aktualisieren).
 3. Warten bis fertig (RestoreOS `0x12AC` möglich; Setup/Pairing danach).
 4. Wenn fertig: echo READY > {root}/evidence/runs/CUE_G3_DONE.txt

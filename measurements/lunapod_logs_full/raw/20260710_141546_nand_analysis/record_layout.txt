@@ -1,0 +1,9 @@
+divisible_by_16	yes
+assumed_record_size	16
+assumed_record_count	2201
+all_zero_records	1374
+non_zero_records	827
+unique_field0_values	589
+field1_histogram	{0: 1851, 1: 295, 2: 8, 4: 6, 5: 9, 6: 2, 8: 4, 10: 9, 16: 6, 22: 1, 30: 1, 32: 3, 45: 1, 64: 1, 100: 1, 160: 1, 256: 1, 161020: 1}
+layout_hypothesis	little_endian_u32_u32_u64_per_16_bytes
+layout_status	interpretation_not_confirmed_by_spec

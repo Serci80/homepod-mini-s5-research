@@ -1,0 +1,21 @@
+Executable=/usr/sbin/gpt
+Identifier=com.apple.gpt
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=742 flags=0x0(none) hashes=13+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=4ed163d5bacdd290df3edc1f57fe180a0458db4f
+CandidateCDHashFull sha256=4ed163d5bacdd290df3edc1f57fe180a0458db4f03c77e1498bc2a49ca62dfe3
+Hash choices=sha256
+CMSDigest=4ed163d5bacdd290df3edc1f57fe180a0458db4f03c77e1498bc2a49ca62dfe3
+CMSDigestType=2
+CDHash=4ed163d5bacdd290df3edc1f57fe180a0458db4f
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 2:40:42 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=64

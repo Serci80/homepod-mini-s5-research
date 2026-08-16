@@ -1,0 +1,21 @@
+Executable=/Applications/iMovie.app/Contents/Frameworks/Flexo.framework/Versions/A/Frameworks/AudioAnalysis.framework/Versions/A/XPCServices/SpeechHelper.xpc/Contents/MacOS/SpeechHelper
+Identifier=com.apple.FinalCut.SpeechHelper
+Format=bundle with Mach-O universal (x86_64 arm64)
+CodeDirectory v=20400 size=835 flags=0x0(none) hashes=15+7 location=embedded
+Hash type=sha256 size=32
+CandidateCDHash sha1=c582f965ff277f58a766771ef5f308e5281f145e
+CandidateCDHashFull sha1=c582f965ff277f58a766771ef5f308e5281f145e
+CandidateCDHash sha256=51bbd349830b9d6f620ce7b1825417cd0a42c2ff
+CandidateCDHashFull sha256=51bbd349830b9d6f620ce7b1825417cd0a42c2fffc4521aefe3eb8d6e9cddf99
+Hash choices=sha1,sha256
+CMSDigest=48456d88c25b80e0dc9e00b8fcd404dcef462b3c133bd04414519f1aeea231f9
+CMSDigestType=2
+CDHash=51bbd349830b9d6f620ce7b1825417cd0a42c2ff
+Signature size=4797
+Authority=Apple Mac OS Application Signing
+Authority=Apple Worldwide Developer Relations Certification Authority
+Authority=Apple Root CA
+Info.plist entries=22
+TeamIdentifier=PTN9T2S29T
+Sealed Resources version=2 rules=13 files=32
+Internal requirements count=1 size=232

@@ -1,0 +1,21 @@
+Executable=/System/Library/PrivateFrameworks/NotesShared.framework/Versions/A/XPCServices/com.apple.Notes.datastore.xpc/Contents/MacOS/com.apple.Notes.datastore
+Identifier=com.apple.Notes.datastore
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=754 flags=0x0(none) hashes=13+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=bf02832fb8736ee412ae42e18d662ecde024ef51
+CandidateCDHashFull sha256=bf02832fb8736ee412ae42e18d662ecde024ef51562817cf907cbb838da2378a
+Hash choices=sha256
+CMSDigest=bf02832fb8736ee412ae42e18d662ecde024ef51562817cf907cbb838da2378a
+CMSDigestType=2
+CDHash=bf02832fb8736ee412ae42e18d662ecde024ef51
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=12 Nov 2025 at 6:46:06 AM
+Info.plist entries=22
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=76

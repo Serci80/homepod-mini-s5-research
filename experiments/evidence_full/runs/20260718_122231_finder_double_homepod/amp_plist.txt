@@ -1,0 +1,18 @@
+{
+  "debugAssertCategoriesEnabled" => 0
+  "debugAssertCategoriesVersion" => 3
+  "MobileDeviceSoftwareUpdateQueue" => {
+  }
+  "persistentUserID" => -3924069063528237378
+  "updateLevel" => 52
+  "userMaxConcurrentDownloads" => 3
+}
+{
+    MobileDeviceSoftwareUpdateQueue =     {
+    };
+    debugAssertCategoriesEnabled = 0;
+    debugAssertCategoriesVersion = 3;
+    persistentUserID = "-3924069063528237378";
+    updateLevel = 52;
+    userMaxConcurrentDownloads = 3;
+}

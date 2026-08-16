@@ -1,0 +1,206 @@
+Network:
+
+    USB JTAG/serial debug unit 3:
+
+      Type: PPP (PPPSerial)
+      Hardware: Modem
+      BSD Device Name: usbmodem1301
+      IPv4:
+          Configuration Method: PPP
+      IPv6:
+          Configuration Method: Automatic
+      Proxies:
+          FTP Passive Mode: Yes
+      Service Order: 0
+
+    USB JTAG/serial debug unit 4:
+
+      Type: PPP (PPPSerial)
+      Hardware: Modem
+      BSD Device Name: usbmodem1401
+      IPv4:
+          Configuration Method: PPP
+      IPv6:
+          Configuration Method: Automatic
+      Proxies:
+          FTP Passive Mode: Yes
+      Service Order: 1
+
+    USB JTAG/serial debug unit 5:
+
+      Type: PPP (PPPSerial)
+      Hardware: Modem
+      BSD Device Name: usbmodem1201
+      IPv4:
+          Configuration Method: PPP
+      IPv6:
+          Configuration Method: Automatic
+      Proxies:
+          FTP Passive Mode: Yes
+      Service Order: 2
+
+    USB JTAG/serial debug unit 2:
+
+      Type: PPP (PPPSerial)
+      Hardware: Modem
+      BSD Device Name: usbmodem101
+      IPv4:
+          Configuration Method: PPP
+      IPv6:
+          Configuration Method: Automatic
+      Proxies:
+          FTP Passive Mode: Yes
+      Service Order: 3
+
+    USB JTAG/serial debug unit:
+
+      Type: PPP (PPPSerial)
+      Hardware: Modem
+      BSD Device Name: usbmodem1101
+      IPv4:
+          Configuration Method: PPP
+      IPv6:
+          Configuration Method: Automatic
+      Proxies:
+          FTP Passive Mode: Yes
+      Service Order: 4
+
+    Ethernet Adapter (en3):
+
+      Type: Ethernet
+      Hardware: Ethernet
+      BSD Device Name: en3
+      IPv4:
+          Configuration Method: DHCP
+      IPv6:
+          Configuration Method: Automatic
+      Ethernet:
+          MAC Address: <MAC_REDACTED>
+          Media Options: 
+          Media Subtype: none
+      Proxies:
+          Exceptions List: *.local, 169.254/16
+          FTP Passive Mode: Yes
+      Service Order: 5
+
+    Ethernet Adapter (en4):
+
+      Type: Ethernet
+      Hardware: Ethernet
+      BSD Device Name: en4
+      IPv4:
+          Configuration Method: DHCP
+      IPv6:
+          Configuration Method: Automatic
+      Ethernet:
+          MAC Address: <MAC_REDACTED>
+          Media Options: 
+          Media Subtype: none
+      Proxies:
+          Exceptions List: *.local, 169.254/16
+          FTP Passive Mode: Yes
+      Service Order: 6
+
+    AX88179B:
+
+      Type: Ethernet
+      Hardware: Ethernet
+      BSD Device Name: en9
+      IPv4:
+          Configuration Method: DHCP
+      IPv6:
+          Configuration Method: Automatic
+      Proxies:
+          Exceptions List: *.local, 169.254/16
+          FTP Passive Mode: Yes
+      Service Order: 7
+
+    Lenovo Powered Hub:
+
+      Type: Ethernet
+      Hardware: Ethernet
+      BSD Device Name: en11
+      IPv4:
+          Configuration Method: DHCP
+      IPv6:
+          Configuration Method: Automatic
+      Proxies:
+          Exceptions List: *.local, 169.254/16
+          FTP Passive Mode: Yes
+      Service Order: 8
+
+    Thunderbolt Bridge:
+
+      Type: Ethernet
+      Hardware: Ethernet
+      BSD Device Name: bridge0
+      IPv4:
+          Configuration Method: DHCP
+      IPv6:
+          Configuration Method: Automatic
+      Proxies:
+          Exceptions List: *.local, 169.254/16
+          FTP Passive Mode: Yes
+      Service Order: 9
+
+    Wi-Fi:
+
+      Type: AirPort
+      Hardware: AirPort
+      BSD Device Name: en0
+      IPv4 Addresses: <PRIVATE_IP>
+      IPv4:
+          Additional Routes:
+              Destination Address: <PRIVATE_IP>
+              Subnet Mask: 255.255.255.255
+              Destination Address: <PRIVATE_IP>
+              Subnet Mask: 255.255.0.0
+          Addresses: <PRIVATE_IP>
+          ARP Resolved Hardware Address: <MAC_REDACTED>
+          ARP Resolved IP Address: <PRIVATE_IP>
+          Configuration Method: DHCP
+          Confirmed Interface Name: en0
+          Interface Name: en0
+          Network Signature: IPv4.Router=<PRIVATE_IP>;IPv4.RouterHardwareAddress=<MAC_REDACTED>
+          NetworkSignatureHash: {length = 20, bytes = 0xad3deaf83f0469c5615fe5d4ec3aa53b3d883add}
+          Router: <PRIVATE_IP>
+          Subnet Masks: 255.255.255.0
+      IPv6:
+          Addresses: fdc8:1f49:e6f7:438a:4be:2631:2a37:c2a6
+          Configuration Method: Automatic
+          Confirmed Interface Name: en0
+          Interface Name: en0
+          Prefix Length: 64
+      DNS:
+          Server Addresses: 127.99.78.133
+      DHCP Server Responses:
+          Domain Name: telekom.ip
+          Domain Name Servers: <PRIVATE_IP>
+          Lease Duration (seconds): 0
+          DHCP Message Type: 0x05
+          Routers: <PRIVATE_IP>
+          Server Identifier: <PRIVATE_IP>
+          Subnet Mask: 255.255.255.0
+      Ethernet:
+          MAC Address: <MAC_REDACTED>
+          Media Options: 
+          Media Subtype: Auto Select
+      Proxies:
+          Exceptions List: *.local, 169.254/16
+          FTP Passive Mode: Yes
+      Service Order: 10
+
+    iPhone:
+
+      Type: Ethernet
+      Hardware: Ethernet
+      BSD Device Name: en5
+      IPv4:
+          Configuration Method: DHCP
+      IPv6:
+          Configuration Method: Automatic
+      Proxies:
+          Exceptions List: *.local, 169.254/16
+          FTP Passive Mode: Yes
+      Service Order: 11
+

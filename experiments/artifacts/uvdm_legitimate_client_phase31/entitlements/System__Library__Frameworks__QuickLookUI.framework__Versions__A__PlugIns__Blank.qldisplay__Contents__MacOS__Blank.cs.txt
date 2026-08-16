@@ -1,0 +1,21 @@
+Executable=/System/Library/Frameworks/QuickLookUI.framework/Versions/A/PlugIns/Blank.qldisplay/Contents/MacOS/Blank
+Identifier=com.apple.qldisplay.Blank
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=626 flags=0x0(none) hashes=13+3 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=d88eae06b266a522161146dc7d03331ec04a62d8
+CandidateCDHashFull sha256=d88eae06b266a522161146dc7d03331ec04a62d8914c9320a57e1b78ba52bed7
+Hash choices=sha256
+CMSDigest=d88eae06b266a522161146dc7d03331ec04a62d8914c9320a57e1b78ba52bed7
+CMSDigestType=2
+CDHash=d88eae06b266a522161146dc7d03331ec04a62d8
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 8:14:34 AM
+Info.plist entries=22
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=76

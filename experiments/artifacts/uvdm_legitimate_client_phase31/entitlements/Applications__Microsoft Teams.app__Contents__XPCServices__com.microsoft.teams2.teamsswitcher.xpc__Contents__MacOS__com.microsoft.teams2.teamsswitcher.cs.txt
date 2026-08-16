@@ -1,0 +1,23 @@
+Executable=/Applications/Microsoft Teams.app/Contents/XPCServices/com.microsoft.teams2.teamsswitcher.xpc/Contents/MacOS/com.microsoft.teams2.teamsswitcher
+Identifier=com.microsoft.teams2.teamsswitcher
+Format=bundle with Mach-O universal (x86_64 arm64)
+CodeDirectory v=20500 size=4430 flags=0x10000(runtime) hashes=126+8 location=embedded
+Hash type=sha256 size=32
+CandidateCDHash sha256=52fef93d2c74e12c330c23bf9cbd4fd7dc436cfc
+CandidateCDHashFull sha256=52fef93d2c74e12c330c23bf9cbd4fd7dc436cfc4a08c94563249aac06cc39bf
+Hash choices=sha256
+CMSDigest=52fef93d2c74e12c330c23bf9cbd4fd7dc436cfc4a08c94563249aac06cc39bf
+CMSDigestType=2
+Launch Constraints:
+	Has Self Launch Constraints
+CDHash=52fef93d2c74e12c330c23bf9cbd4fd7dc436cfc
+Signature size=9013
+Authority=Developer ID Application: Microsoft Corporation (UBF8T346G9)
+Authority=Developer ID Certification Authority
+Authority=Apple Root CA
+Timestamp=15 Apr 2026 at 7:09:51 AM
+Info.plist entries=20
+TeamIdentifier=UBF8T346G9
+Runtime Version=26.2.0
+Sealed Resources version=2 rules=13 files=0
+Internal requirements count=1 size=196

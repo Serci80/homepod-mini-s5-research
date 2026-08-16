@@ -1,0 +1,2 @@
+pymobiledevice3_usbmux_error: ModuleNotFoundError No module named 'pymobiledevice3'
+{'DeviceList': [{'DeviceID': 1, 'MessageType': 'Attached', 'Properties': {'ConnectionSpeed': 480000000, 'ConnectionType': 'USB', 'DeviceID': 1, 'LocationID': 17825792, 'ProductID': 4784, 'SerialNumber': '<YOUR_UDID>', 'USBSerialNumber': '00008006<YOUR_ECID>'}}]}

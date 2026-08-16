@@ -1,0 +1,21 @@
+Executable=/usr/libexec/remoted
+Identifier=com.apple.remoted
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=4234 flags=0x0(none) hashes=122+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=c38730c5545ac8bd66c7645c5c1246746c6a37ce
+CandidateCDHashFull sha256=c38730c5545ac8bd66c7645c5c1246746c6a37ce77f8e1b77d1b7abb9495a57c
+Hash choices=sha256
+CMSDigest=c38730c5545ac8bd66c7645c5c1246746c6a37ce77f8e1b77d1b7abb9495a57c
+CMSDigestType=2
+CDHash=c38730c5545ac8bd66c7645c5c1246746c6a37ce
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=09.11.2025 at 05:38:34
+Info.plist entries=13
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=68

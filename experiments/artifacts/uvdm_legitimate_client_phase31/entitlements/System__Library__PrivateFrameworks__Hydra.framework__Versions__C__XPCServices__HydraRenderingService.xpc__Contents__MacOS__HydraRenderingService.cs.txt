@@ -1,0 +1,21 @@
+Executable=/System/Library/PrivateFrameworks/Hydra.framework/Versions/C/XPCServices/HydraRenderingService.xpc/Contents/MacOS/HydraRenderingService
+Identifier=com.apple.HydraRenderingService
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=2808 flags=0x0(none) hashes=77+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=9bf6ae3966ff16d7341e5a5c9c19f820d0c2ab8b
+CandidateCDHashFull sha256=9bf6ae3966ff16d7341e5a5c9c19f820d0c2ab8bc604eab1f1c6ac3e2005ed82
+Hash choices=sha256
+CMSDigest=9bf6ae3966ff16d7341e5a5c9c19f820d0c2ab8bc604eab1f1c6ac3e2005ed82
+CMSDigestType=2
+CDHash=9bf6ae3966ff16d7341e5a5c9c19f820d0c2ab8b
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:22:58 AM
+Info.plist entries=21
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=80

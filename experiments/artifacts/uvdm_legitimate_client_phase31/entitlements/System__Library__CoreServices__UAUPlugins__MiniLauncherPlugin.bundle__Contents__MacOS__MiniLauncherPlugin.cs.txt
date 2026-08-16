@@ -1,0 +1,21 @@
+Executable=/System/Library/CoreServices/UAUPlugins/MiniLauncherPlugin.bundle/Contents/MacOS/MiniLauncherPlugin
+Identifier=com.apple.MiniBuddyLauncher
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=756 flags=0x0(none) hashes=17+3 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=e01aff1690e5e2d46b1e16e442753e221add5441
+CandidateCDHashFull sha256=e01aff1690e5e2d46b1e16e442753e221add544144f85f9a0a77f2cde1bbb580
+Hash choices=sha256
+CMSDigest=e01aff1690e5e2d46b1e16e442753e221add544144f85f9a0a77f2cde1bbb580
+CMSDigestType=2
+CDHash=e01aff1690e5e2d46b1e16e442753e221add5441
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=12 Nov 2025 at 6:58:17 AM
+Info.plist entries=21
+TeamIdentifier=not set
+Sealed Resources version=2 rules=8 files=0
+Internal requirements count=1 size=76

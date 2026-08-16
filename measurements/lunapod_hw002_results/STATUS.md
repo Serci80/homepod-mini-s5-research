@@ -9,7 +9,7 @@ Gerät: BootedOS `0x12B0`, paired, NCM `en12`/`en13`, kein DDI
 | # | Komponente | Status | Praxis-Versuch | Warum |
 |---|---|---|---|---|
 | 1 | LED / LED-Treiber | 🔴 | USB-Claim aller IFs, HID-Scan (17 Geräte), CoreAudio, Bus-Scan | Kein LED/HID/Vendor-IF. Alle 5 USB-IFs exclusive (`usbmuxd` / `AppleUSBNCM*`). I²C/SPI der LED hängen hinter dem S5, nicht am Host-USB. Farbe/Helligkeit nicht setzbar. Orange-Blinken = Gerät-Firmware, nicht Host-Steuerung. |
-| 2 | Lautsprecher / Amp | 🔴 | CoreAudio-Enumeration, ffmpeg AVFoundation, DNS-SD AirPlay/RAOP | Kein USB-Audio-IF, kein CoreAudio-Gerät „HomePod“. Amp Enable/Reset/Register vom Host unmöglich. AirPlay „Wohnzimmer“ existiert **nur über WLAN/S5-Stack** → zählt nicht als S5-freier Amp-Pfad. |
+| 2 | Lautsprecher / Amp | 🔴 | CoreAudio-Enumeration, ffmpeg AVFoundation, DNS-SD AirPlay/RAOP | Kein USB-Audio-IF, kein CoreAudio-Gerät „HomePod“. Amp Enable/Reset/Register vom Host unmöglich. AirPlay „<DEVICE_NAME>“ existiert **nur über WLAN/S5-Stack** → zählt nicht als S5-freier Amp-Pfad. |
 | 3 | Mikrofone | 🔴 | CoreAudio + ffmpeg Input-Liste | Inputs: nur MacBook-Mic + Teams. Kein HomePod-USB-Mic, kein Capture-Endpoint. |
 | 4 | Touch | 🔴 | HID-Scan nach HomePod/AudioAccessory/0x12B0 | 0 Treffer. Touchcontroller nicht als HID am Host. |
 | 5 | Sensoren (Temp/Feuchte/Licht) | 🔴 | HID + USB-IF + IOKit unter HomePod | Keine Sensor-Devices/Reports am Host. |

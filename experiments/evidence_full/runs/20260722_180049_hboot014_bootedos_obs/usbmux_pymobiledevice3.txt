@@ -1,0 +1,4 @@
+Traceback (most recent call last):
+  File "<stdin>", line 5, in <module>
+TypeError: 'coroutine' object is not iterable
+sys:1: RuntimeWarning: coroutine 'list_devices' was never awaited

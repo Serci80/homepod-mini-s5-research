@@ -1,0 +1,21 @@
+Executable=/usr/libexec/IOAccelMemoryInfoCollector
+Identifier=com.apple.IOAccelMemoryInfoCollector
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=637 flags=0x0(none) hashes=9+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=85d0d95b77bebd5ab54dc68a84af90013d90707e
+CandidateCDHashFull sha256=85d0d95b77bebd5ab54dc68a84af90013d90707ecab42fc14f277725ea07bdbe
+Hash choices=sha256
+CMSDigest=85d0d95b77bebd5ab54dc68a84af90013d90707ecab42fc14f277725ea07bdbe
+CMSDigestType=2
+CDHash=85d0d95b77bebd5ab54dc68a84af90013d90707e
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 4:09:10 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=84

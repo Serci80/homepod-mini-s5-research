@@ -1,0 +1,21 @@
+Executable=/usr/libexec/historicalaudiod
+Identifier=com.apple.historicalaudiod
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=787 flags=0x0(none) hashes=14+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=4f2ba3b3995e1e4e7c7db7b484bfe05a4e149037
+CandidateCDHashFull sha256=4f2ba3b3995e1e4e7c7db7b484bfe05a4e14903771411d525239bda633b28b34
+Hash choices=sha256
+CMSDigest=4f2ba3b3995e1e4e7c7db7b484bfe05a4e14903771411d525239bda633b28b34
+CMSDigestType=2
+CDHash=4f2ba3b3995e1e4e7c7db7b484bfe05a4e149037
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 4:13:22 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=76

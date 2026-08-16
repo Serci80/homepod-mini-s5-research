@@ -1,0 +1,21 @@
+Executable=/Applications/iMovie.app/Contents/Frameworks/PluginManager.framework/Versions/B/PluginManager
+Identifier=com.apple.PluginManager
+Format=bundle with Mach-O universal (x86_64 arm64)
+CodeDirectory v=20400 size=1339 flags=0x0(none) hashes=35+3 location=embedded
+Hash type=sha256 size=32
+CandidateCDHash sha1=44cb9f1fd795d97e2a31f57c8b9c02986ebb9ec5
+CandidateCDHashFull sha1=44cb9f1fd795d97e2a31f57c8b9c02986ebb9ec5
+CandidateCDHash sha256=1298fe88086065f25b03b53794696c2b78bc67b1
+CandidateCDHashFull sha256=1298fe88086065f25b03b53794696c2b78bc67b1f3fc246802cef90a9e93cb5c
+Hash choices=sha1,sha256
+CMSDigest=4922b1a9ec26137c5466722cf2f1d57d387b6d2f6f9293ce911f0cccc82a5516
+CMSDigestType=2
+CDHash=1298fe88086065f25b03b53794696c2b78bc67b1
+Signature size=4797
+Authority=Apple Mac OS Application Signing
+Authority=Apple Worldwide Developer Relations Certification Authority
+Authority=Apple Root CA
+Info.plist entries=22
+TeamIdentifier=PTN9T2S29T
+Sealed Resources version=2 rules=13 files=5
+Internal requirements count=1 size=224

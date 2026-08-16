@@ -1,0 +1,3 @@
+   • Searching for strings: psgInfoChanged
+0x19f850923: "com.apple.airplay.psgInfoChanged"	image=AirPlaySender
+0x1aa5ce753: "com.apple.airplay.psgInfoChanged"	image=AirPlayReceiver

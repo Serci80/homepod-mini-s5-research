@@ -1,0 +1,3 @@
+FOUND_USB	pid=0x1281
+SetAutoBoot(true)	rc=0x00000000	ok
+Reboot		rc=0x00000000	ok

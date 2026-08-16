@@ -1,0 +1,429 @@
+
+AppleHPMARMI2C::start(IOService*):
+0xfffffe0009dff58c:  7f 23 03 d5   pacibsp
+0xfffffe0009dff590:  ff 83 01 d1   sub	sp, sp, #0x60
+0xfffffe0009dff594:  fa 67 01 a9   stp	x26, x25, [sp, #0x10]
+0xfffffe0009dff598:  f8 5f 02 a9   stp	x24, x23, [sp, #0x20]
+0xfffffe0009dff59c:  f6 57 03 a9   stp	x22, x21, [sp, #0x30]
+0xfffffe0009dff5a0:  f4 4f 04 a9   stp	x20, x19, [sp, #0x40]
+0xfffffe0009dff5a4:  fd 7b 05 a9   stp	fp, lr, [sp, #0x50]
+0xfffffe0009dff5a8:  fd 43 01 91   add	fp, sp, #0x50
+0xfffffe0009dff5ac:  f3 03 01 aa   mov	x19, x1
+0xfffffe0009dff5b0:  f4 03 00 aa   mov	x20, x0
+0xfffffe0009dff5b4:  1f c0 04 39   strb	wzr, [x0, #0x130]
+0xfffffe0009dff5b8:  16 d0 04 91   add	x22, x0, #0x134
+0xfffffe0009dff5bc:  15 e0 04 91   add	x21, x0, #0x138
+0xfffffe0009dff5c0:  68 b6 fe 90   adrp	x8, 0xfffffe00074cb000
+0xfffffe0009dff5c4:  00 19 42 fd   ldr	d0, [x8, #0x430]
+0xfffffe0009dff5c8:  c0 02 00 fd   str	d0, [x22]
+0xfffffe0009dff5cc:  1f 44 04 39   strb	wzr, [x0, #0x111]
+0xfffffe0009dff5d0:  30 00 40 f9   ldr	x16, [x1]
+0xfffffe0009dff5d4:  f1 03 01 aa   mov	x17, x1
+0xfffffe0009dff5d8:  31 b4 f9 f2   movk	x17, #0xcda1, lsl #0x30
+0xfffffe0009dff5dc:  30 1a c1 da   autda	x16, x17
+0xfffffe0009dff5e0:  11 5b 80 d2   mov	x17, #0x2d8
+0xfffffe0009dff5e4:  10 02 11 8b   add	x16, x16, x17
+0xfffffe0009dff5e8:  08 02 40 f9   ldr	x8, [x16]
+0xfffffe0009dff5ec:  e9 03 10 aa   mov	x9, x16
+0xfffffe0009dff5f0:  c1 b5 fe d0   adrp	x1, 0xfffffe00074b9000
+0xfffffe0009dff5f4:  21 b8 15 91   add	x1, x1, #0x56e ; "compatible"
+0xfffffe0009dff5f8:  e0 03 13 aa   mov	x0, x19
+0xfffffe0009dff5fc:  f1 03 09 aa   mov	x17, x9
+0xfffffe0009dff600:  b1 f4 e6 f2   movk	x17, #0x37a5, lsl #0x30
+0xfffffe0009dff604:  11 09 3f d7   blraa	x8, x17
+0xfffffe0009dff608:  a8 10 ff d0   adrp	x8, 0xfffffe0008015000
+0xfffffe0009dff60c:  08 f5 45 f9   ldr	x8, [x8, #0xbe8] ; __got_dbbfa0
+0xfffffe0009dff610:  17 01 40 f9   ldr	x23, [x8]
+0xfffffe0009dff614:  e1 03 17 aa   mov	x1, x23
+0xfffffe0009dff618:  7f d0 c6 97   bl	OSMetaClassBase::safeMetaCast(OSMetaClassBase const*, OSMetaClass const*)
+0xfffffe0009dff61c:  f9 03 00 aa   mov	x25, x0
+0xfffffe0009dff620:  c0 b5 fe d0   adrp	x0, 0xfffffe00074b9000
+0xfffffe0009dff624:  00 e4 15 91   add	x0, x0, #0x579 ; "usbc,cd3217"
+0xfffffe0009dff628:  7a e8 c7 97   bl	OSString::withCString(char const*)
+0xfffffe0009dff62c:  f8 03 00 aa   mov	x24, x0
+0xfffffe0009dff630:  3f 03 00 f1   cmp	x25, #0
+0xfffffe0009dff634:  04 18 40 fa   ccmp	x0, #0, #0x4, ne
+0xfffffe0009dff638:  61 00 00 54   b.ne	loc_fffffe0009dff644 ; ⤵ 0xc
+0xfffffe0009dff63c:  58 02 00 b5   cbnz	x24, loc_fffffe0009dff684 ; ⤵ 0x48
+0xfffffe0009dff640:  1b 00 00 14   b	loc_fffffe0009dff6ac ; ⤵ 0x6c
+0xfffffe0009dff644:  ; loc_fffffe0009dff644
+0xfffffe0009dff644:  30 03 40 f9   ldr	x16, [x25]
+0xfffffe0009dff648:  f1 03 19 aa   mov	x17, x25
+0xfffffe0009dff64c:  31 b4 f9 f2   movk	x17, #0xcda1, lsl #0x30
+0xfffffe0009dff650:  30 1a c1 da   autda	x16, x17
+0xfffffe0009dff654:  11 37 80 d2   mov	x17, #0x1b8
+0xfffffe0009dff658:  10 02 11 8b   add	x16, x16, x17
+0xfffffe0009dff65c:  08 02 40 f9   ldr	x8, [x16]
+0xfffffe0009dff660:  e9 03 10 aa   mov	x9, x16
+0xfffffe0009dff664:  e0 03 19 aa   mov	x0, x25
+0xfffffe0009dff668:  e1 03 18 aa   mov	x1, x24
+0xfffffe0009dff66c:  f1 03 09 aa   mov	x17, x9
+0xfffffe0009dff670:  31 64 e9 f2   movk	x17, #0x4b21, lsl #0x30
+0xfffffe0009dff674:  11 09 3f d7   blraa	x8, x17
+0xfffffe0009dff678:  60 00 00 34   cbz	w0, loc_fffffe0009dff684 ; ⤵ 0xc
+0xfffffe0009dff67c:  e8 01 80 52   mov	w8, #0xf
+0xfffffe0009dff680:  a8 02 00 b9   str	w8, [x21]
+0xfffffe0009dff684:  ; loc_fffffe0009dff684
+0xfffffe0009dff684:  10 03 40 f9   ldr	x16, [x24]
+0xfffffe0009dff688:  f1 03 18 aa   mov	x17, x24
+0xfffffe0009dff68c:  31 b4 f9 f2   movk	x17, #0xcda1, lsl #0x30
+0xfffffe0009dff690:  30 1a c1 da   autda	x16, x17
+0xfffffe0009dff694:  08 8e 42 f8   ldr	x8, [x16, #0x28]!
+0xfffffe0009dff698:  e9 03 10 aa   mov	x9, x16
+0xfffffe0009dff69c:  e0 03 18 aa   mov	x0, x24
+0xfffffe0009dff6a0:  f1 03 09 aa   mov	x17, x9
+0xfffffe0009dff6a4:  f1 50 e7 f2   movk	x17, #0x3a87, lsl #0x30
+0xfffffe0009dff6a8:  11 09 3f d7   blraa	x8, x17
+0xfffffe0009dff6ac:  ; loc_fffffe0009dff6ac
+0xfffffe0009dff6ac:  70 02 40 f9   ldr	x16, [x19]
+0xfffffe0009dff6b0:  f1 03 13 aa   mov	x17, x19
+0xfffffe0009dff6b4:  31 b4 f9 f2   movk	x17, #0xcda1, lsl #0x30
+0xfffffe0009dff6b8:  30 1a c1 da   autda	x16, x17
+0xfffffe0009dff6bc:  11 5b 80 d2   mov	x17, #0x2d8
+0xfffffe0009dff6c0:  10 02 11 8b   add	x16, x16, x17
+0xfffffe0009dff6c4:  08 02 40 f9   ldr	x8, [x16]
+0xfffffe0009dff6c8:  e9 03 10 aa   mov	x9, x16
+0xfffffe0009dff6cc:  c1 b5 fe d0   adrp	x1, 0xfffffe00074b9000
+0xfffffe0009dff6d0:  21 14 16 91   add	x1, x1, #0x585 ; "iic-retry-interval-override-ms"
+0xfffffe0009dff6d4:  e0 03 13 aa   mov	x0, x19
+0xfffffe0009dff6d8:  f1 03 09 aa   mov	x17, x9
+0xfffffe0009dff6dc:  b1 f4 e6 f2   movk	x17, #0x37a5, lsl #0x30
+0xfffffe0009dff6e0:  11 09 3f d7   blraa	x8, x17
+0xfffffe0009dff6e4:  e1 03 17 aa   mov	x1, x23
+0xfffffe0009dff6e8:  4b d0 c6 97   bl	OSMetaClassBase::safeMetaCast(OSMetaClassBase const*, OSMetaClass const*)
+0xfffffe0009dff6ec:  40 02 00 b4   cbz	x0, loc_fffffe0009dff734 ; ⤵ 0x48
+0xfffffe0009dff6f0:  10 00 40 f9   ldr	x16, [x0]
+0xfffffe0009dff6f4:  f1 03 00 aa   mov	x17, x0
+0xfffffe0009dff6f8:  31 b4 f9 f2   movk	x17, #0xcda1, lsl #0x30
+0xfffffe0009dff6fc:  30 1a c1 da   autda	x16, x17
+0xfffffe0009dff700:  11 33 80 d2   mov	x17, #0x198
+0xfffffe0009dff704:  10 02 11 8b   add	x16, x16, x17
+0xfffffe0009dff708:  08 02 40 f9   ldr	x8, [x16]
+0xfffffe0009dff70c:  e9 03 10 aa   mov	x9, x16
+0xfffffe0009dff710:  f1 03 09 aa   mov	x17, x9
+0xfffffe0009dff714:  11 48 fa f2   movk	x17, #0xd240, lsl #0x30
+0xfffffe0009dff718:  11 09 3f d7   blraa	x8, x17
+0xfffffe0009dff71c:  08 00 40 b9   ldr	w8, [x0]
+0xfffffe0009dff720:  a8 02 00 b9   str	w8, [x21]
+0xfffffe0009dff724:  e8 03 00 f9   str	x8, [sp]
+0xfffffe0009dff728:  c0 b5 fe d0   adrp	x0, 0xfffffe00074b9000
+0xfffffe0009dff72c:  00 90 16 91   add	x0, x0, #0x5a4 ; "AppleHPMARMI2C::start - i2c retry interval set to: %u ms\n"
+0xfffffe0009dff730:  82 ca c8 97   bl	_IOLog
+0xfffffe0009dff734:  ; loc_fffffe0009dff734
+0xfffffe0009dff734:  c0 b5 fe b0   adrp	x0, 0xfffffe00074b8000
+0xfffffe0009dff738:  00 a4 29 91   add	x0, x0, #0xa69 ; "hpmlog"
+0xfffffe0009dff73c:  17 4c 01 d0   adrp	x23, 0xfffffe000c781000
+0xfffffe0009dff740:  f7 22 18 91   add	x23, x23, #0x608 ; _gAppleHPMLogBootArgs
+0xfffffe0009dff744:  e1 03 17 aa   mov	x1, x23
+0xfffffe0009dff748:  82 00 80 52   mov	w2, #0x4
+0xfffffe0009dff74c:  b9 b8 cd 97   bl	_PE_parse_boot_argn
+0xfffffe0009dff750:  e0 00 00 34   cbz	w0, loc_fffffe0009dff76c ; ⤵ 0x1c
+0xfffffe0009dff754:  e8 02 40 b9   ldr	w8, [x23]
+0xfffffe0009dff758:  e8 03 00 f9   str	x8, [sp]
+0xfffffe0009dff75c:  c0 b5 fe d0   adrp	x0, 0xfffffe00074b9000
+0xfffffe0009dff760:  00 58 18 91   add	x0, x0, #0x616 ; "AppleHPMARMI2C::start - hpmlog boot-arg: 0x%X\n"
+0xfffffe0009dff764:  75 ca c8 97   bl	_IOLog
+0xfffffe0009dff768:  06 00 00 14   b	loc_fffffe0009dff780 ; ⤵ 0x18
+0xfffffe0009dff76c:  ; loc_fffffe0009dff76c
+0xfffffe0009dff76c:  c0 b5 fe d0   adrp	x0, 0xfffffe00074b9000
+0xfffffe0009dff770:  00 78 17 91   add	x0, x0, #0x5de ; "AppleHPMARMI2C::start - Unable to read hpmlog boot-arg\n"
+0xfffffe0009dff774:  71 ca c8 97   bl	_IOLog
+0xfffffe0009dff778:  48 00 80 52   mov	w8, #0x2
+0xfffffe0009dff77c:  e8 02 00 b9   str	w8, [x23]
+0xfffffe0009dff780:  ; loc_fffffe0009dff780
+0xfffffe0009dff780:  c0 b5 fe d0   adrp	x0, 0xfffffe00074b9000
+0xfffffe0009dff784:  00 14 19 91   add	x0, x0, #0x645 ; "hpmI2CRetries"
+0xfffffe0009dff788:  e1 03 16 aa   mov	x1, x22
+0xfffffe0009dff78c:  82 00 80 52   mov	w2, #0x4
+0xfffffe0009dff790:  a8 b8 cd 97   bl	_PE_parse_boot_argn
+0xfffffe0009dff794:  c0 00 00 34   cbz	w0, loc_fffffe0009dff7ac ; ⤵ 0x18
+0xfffffe0009dff798:  c8 02 40 b9   ldr	w8, [x22]
+0xfffffe0009dff79c:  e8 03 00 f9   str	x8, [sp]
+0xfffffe0009dff7a0:  c0 b5 fe d0   adrp	x0, 0xfffffe00074b9000
+0xfffffe0009dff7a4:  00 4c 19 91   add	x0, x0, #0x653 ; "AppleHPMARMI2C::start - hpmI2CRetries boot-arg: %u ms\n"
+0xfffffe0009dff7a8:  64 ca c8 97   bl	_IOLog
+0xfffffe0009dff7ac:  ; loc_fffffe0009dff7ac
+0xfffffe0009dff7ac:  c0 b5 fe d0   adrp	x0, 0xfffffe00074b9000
+0xfffffe0009dff7b0:  00 28 1a 91   add	x0, x0, #0x68a ; "hpmI2CRetryInterval"
+0xfffffe0009dff7b4:  e1 03 15 aa   mov	x1, x21
+0xfffffe0009dff7b8:  82 00 80 52   mov	w2, #0x4
+0xfffffe0009dff7bc:  9d b8 cd 97   bl	_PE_parse_boot_argn
+0xfffffe0009dff7c0:  c0 00 00 34   cbz	w0, loc_fffffe0009dff7d8 ; ⤵ 0x18
+0xfffffe0009dff7c4:  a8 02 40 b9   ldr	w8, [x21]
+0xfffffe0009dff7c8:  e8 03 00 f9   str	x8, [sp]
+0xfffffe0009dff7cc:  c0 b5 fe d0   adrp	x0, 0xfffffe00074b9000
+0xfffffe0009dff7d0:  00 78 1a 91   add	x0, x0, #0x69e ; "AppleHPMARMI2C::start - hpmI2CRetryInterval boot-arg: %u ms\n"
+0xfffffe0009dff7d4:  59 ca c8 97   bl	_IOLog
+0xfffffe0009dff7d8:  ; loc_fffffe0009dff7d8
+0xfffffe0009dff7d8:  a8 10 ff d0   adrp	x8, 0xfffffe0008015000
+0xfffffe0009dff7dc:  08 09 46 f9   ldr	x8, [x8, #0xc10] ; __got_dbbf90
+0xfffffe0009dff7e0:  01 01 40 f9   ldr	x1, [x8]
+0xfffffe0009dff7e4:  e0 03 13 aa   mov	x0, x19
+0xfffffe0009dff7e8:  0b d0 c6 97   bl	OSMetaClassBase::safeMetaCast(OSMetaClassBase const*, OSMetaClass const*)
+0xfffffe0009dff7ec:  80 96 00 f9   str	x0, [x20, #0x128]
+0xfffffe0009dff7f0:  e0 0d 00 b4   cbz	x0, loc_fffffe0009dff9ac ; ⤵ 0x1bc
+0xfffffe0009dff7f4:  b8 6c ca 97   bl	IOWorkLoop::workLoop()
+0xfffffe0009dff7f8:  80 92 00 f9   str	x0, [x20, #0x120]
+0xfffffe0009dff7fc:  80 0d 00 b4   cbz	x0, loc_fffffe0009dff9ac ; ⤵ 0x1b0
+0xfffffe0009dff800:  70 02 40 f9   ldr	x16, [x19]
+0xfffffe0009dff804:  f1 03 13 aa   mov	x17, x19
+0xfffffe0009dff808:  31 b4 f9 f2   movk	x17, #0xcda1, lsl #0x30
+0xfffffe0009dff80c:  30 1a c1 da   autda	x16, x17
+0xfffffe0009dff810:  11 5b 80 d2   mov	x17, #0x2d8
+0xfffffe0009dff814:  10 02 11 8b   add	x16, x16, x17
+0xfffffe0009dff818:  08 02 40 f9   ldr	x8, [x16]
+0xfffffe0009dff81c:  e9 03 10 aa   mov	x9, x16
+0xfffffe0009dff820:  c1 b5 fe d0   adrp	x1, 0xfffffe00074b9000
+0xfffffe0009dff824:  21 6c 1b 91   add	x1, x1, #0x6db ; "iicProvider"
+0xfffffe0009dff828:  e0 03 13 aa   mov	x0, x19
+0xfffffe0009dff82c:  f1 03 09 aa   mov	x17, x9
+0xfffffe0009dff830:  b1 f4 e6 f2   movk	x17, #0x37a5, lsl #0x30
+0xfffffe0009dff834:  11 09 3f d7   blraa	x8, x17
+0xfffffe0009dff838:  60 04 00 b4   cbz	x0, loc_fffffe0009dff8c4 ; ⤵ 0x8c
+0xfffffe0009dff83c:  e1 03 00 aa   mov	x1, x0
+0xfffffe0009dff840:  a8 10 ff d0   adrp	x8, 0xfffffe0008015000
+0xfffffe0009dff844:  08 2d 46 f9   ldr	x8, [x8, #0xc58] ; __got_566ca68
+0xfffffe0009dff848:  00 01 40 f9   ldr	x0, [x8]
+0xfffffe0009dff84c:  02 00 80 d2   mov	x2, #0
+0xfffffe0009dff850:  46 a8 c9 97   bl	IOService::propertyMatching(OSSymbol const*, OSObject const*, OSDictionary*)
+0xfffffe0009dff854:  f5 03 00 aa   mov	x21, x0
+0xfffffe0009dff858:  c0 0a 00 b4   cbz	x0, loc_fffffe0009dff9b0 ; ⤵ 0x158
+0xfffffe0009dff85c:  e0 03 15 aa   mov	x0, x21
+0xfffffe0009dff860:  01 00 80 92   mov	x1, #0xffffffffffffffff
+0xfffffe0009dff864:  94 a4 c9 97   bl	IOService::waitForMatchingService(OSDictionary*, unsigned long long)
+0xfffffe0009dff868:  a8 10 ff d0   adrp	x8, 0xfffffe0008015000
+0xfffffe0009dff86c:  08 d5 45 f9   ldr	x8, [x8, #0xba8] ; __got_e4c7a0
+0xfffffe0009dff870:  01 01 40 f9   ldr	x1, [x8]
+0xfffffe0009dff874:  e8 cf c6 97   bl	OSMetaClassBase::safeMetaCast(OSMetaClassBase const*, OSMetaClass const*)
+0xfffffe0009dff878:  f1 03 15 aa   mov	x17, x21
+0xfffffe0009dff87c:  80 8e 00 f9   str	x0, [x20, #0x118]
+0xfffffe0009dff880:  b0 02 40 f9   ldr	x16, [x21]
+0xfffffe0009dff884:  31 b4 f9 f2   movk	x17, #0xcda1, lsl #0x30
+0xfffffe0009dff888:  30 1a c1 da   autda	x16, x17
+0xfffffe0009dff88c:  f1 03 10 aa   mov	x17, x16
+0xfffffe0009dff890:  f1 47 c1 da   xpacd	x17
+0xfffffe0009dff894:  1f 02 11 eb   cmp	x16, x17
+0xfffffe0009dff898:  40 00 00 54   b.eq	loc_fffffe0009dff8a0 ; ⤵ 0x8
+0xfffffe0009dff89c:  40 8e 38 d4   brk	#0xc472
+0xfffffe0009dff8a0:  ; loc_fffffe0009dff8a0
+0xfffffe0009dff8a0:  08 a2 00 91   add	x8, x16, #0x28
+0xfffffe0009dff8a4:  09 16 40 f9   ldr	x9, [x16, #0x28]
+0xfffffe0009dff8a8:  e0 03 15 aa   mov	x0, x21
+0xfffffe0009dff8ac:  f1 03 08 aa   mov	x17, x8
+0xfffffe0009dff8b0:  f1 50 e7 f2   movk	x17, #0x3a87, lsl #0x30
+0xfffffe0009dff8b4:  31 09 3f d7   blraa	x9, x17
+0xfffffe0009dff8b8:  28 00 80 52   mov	w8, #0x1
+0xfffffe0009dff8bc:  88 c2 04 39   strb	w8, [x20, #0x130]
+0xfffffe0009dff8c0:  0b 00 00 14   b	loc_fffffe0009dff8ec ; ⤵ 0x2c
+0xfffffe0009dff8c4:  ; loc_fffffe0009dff8c4
+0xfffffe0009dff8c4:  9f c2 04 39   strb	wzr, [x20, #0x130]
+0xfffffe0009dff8c8:  a8 10 ff d0   adrp	x8, 0xfffffe0008015000
+0xfffffe0009dff8cc:  08 d5 45 f9   ldr	x8, [x8, #0xba8] ; __got_e4c7a0
+0xfffffe0009dff8d0:  01 01 40 f9   ldr	x1, [x8]
+0xfffffe0009dff8d4:  e0 03 13 aa   mov	x0, x19
+0xfffffe0009dff8d8:  cf cf c6 97   bl	OSMetaClassBase::safeMetaCast(OSMetaClassBase const*, OSMetaClass const*)
+0xfffffe0009dff8dc:  80 8e 00 f9   str	x0, [x20, #0x118]
+0xfffffe0009dff8e0:  60 06 00 b4   cbz	x0, loc_fffffe0009dff9ac ; ⤵ 0xcc
+0xfffffe0009dff8e4:  88 c2 44 39   ldrb	w8, [x20, #0x130]
+0xfffffe0009dff8e8:  a8 04 00 36   tbz	w8, #0, loc_fffffe0009dff97c ; ⤵ 0x94
+0xfffffe0009dff8ec:  ; loc_fffffe0009dff8ec
+0xfffffe0009dff8ec:  80 92 40 f9   ldr	x0, [x20, #0x120]
+0xfffffe0009dff8f0:  10 00 40 f9   ldr	x16, [x0]
+0xfffffe0009dff8f4:  f1 03 00 aa   mov	x17, x0
+0xfffffe0009dff8f8:  31 b4 f9 f2   movk	x17, #0xcda1, lsl #0x30
+0xfffffe0009dff8fc:  30 1a c1 da   autda	x16, x17
+0xfffffe0009dff900:  08 8e 42 f8   ldr	x8, [x16, #0x28]!
+0xfffffe0009dff904:  e9 03 10 aa   mov	x9, x16
+0xfffffe0009dff908:  f1 03 09 aa   mov	x17, x9
+0xfffffe0009dff90c:  f1 50 e7 f2   movk	x17, #0x3a87, lsl #0x30
+0xfffffe0009dff910:  11 09 3f d7   blraa	x8, x17
+0xfffffe0009dff914:  80 96 40 f9   ldr	x0, [x20, #0x128]
+0xfffffe0009dff918:  f1 03 00 aa   mov	x17, x0
+0xfffffe0009dff91c:  10 00 40 f9   ldr	x16, [x0]
+0xfffffe0009dff920:  31 b4 f9 f2   movk	x17, #0xcda1, lsl #0x30
+0xfffffe0009dff924:  30 1a c1 da   autda	x16, x17
+0xfffffe0009dff928:  f1 03 10 aa   mov	x17, x16
+0xfffffe0009dff92c:  f1 47 c1 da   xpacd	x17
+0xfffffe0009dff930:  1f 02 11 eb   cmp	x16, x17
+0xfffffe0009dff934:  40 00 00 54   b.eq	loc_fffffe0009dff93c ; ⤵ 0x8
+0xfffffe0009dff938:  40 8e 38 d4   brk	#0xc472
+0xfffffe0009dff93c:  ; loc_fffffe0009dff93c
+0xfffffe0009dff93c:  08 e2 1a 91   add	x8, x16, #0x6b8
+0xfffffe0009dff940:  09 5e 43 f9   ldr	x9, [x16, #0x6b8]
+0xfffffe0009dff944:  f1 03 08 aa   mov	x17, x8
+0xfffffe0009dff948:  d1 71 ec f2   movk	x17, #0x638e, lsl #0x30
+0xfffffe0009dff94c:  31 09 3f d7   blraa	x9, x17
+0xfffffe0009dff950:  80 92 00 f9   str	x0, [x20, #0x120]
+0xfffffe0009dff954:  c0 02 00 b4   cbz	x0, loc_fffffe0009dff9ac ; ⤵ 0x58
+0xfffffe0009dff958:  10 00 40 f9   ldr	x16, [x0]
+0xfffffe0009dff95c:  f1 03 00 aa   mov	x17, x0
+0xfffffe0009dff960:  31 b4 f9 f2   movk	x17, #0xcda1, lsl #0x30
+0xfffffe0009dff964:  30 1a c1 da   autda	x16, x17
+0xfffffe0009dff968:  08 0e 42 f8   ldr	x8, [x16, #0x20]!
+0xfffffe0009dff96c:  e9 03 10 aa   mov	x9, x16
+0xfffffe0009dff970:  f1 03 09 aa   mov	x17, x9
+0xfffffe0009dff974:  51 c9 e5 f2   movk	x17, #0x2e4a, lsl #0x30
+0xfffffe0009dff978:  11 09 3f d7   blraa	x8, x17
+0xfffffe0009dff97c:  ; loc_fffffe0009dff97c
+0xfffffe0009dff97c:  80 8e 40 f9   ldr	x0, [x20, #0x118]
+0xfffffe0009dff980:  10 00 40 f9   ldr	x16, [x0]
+0xfffffe0009dff984:  f1 03 00 aa   mov	x17, x0
+0xfffffe0009dff988:  31 b4 f9 f2   movk	x17, #0xcda1, lsl #0x30
+0xfffffe0009dff98c:  30 1a c1 da   autda	x16, x17
+0xfffffe0009dff990:  08 0e 42 f8   ldr	x8, [x16, #0x20]!
+0xfffffe0009dff994:  e9 03 10 aa   mov	x9, x16
+0xfffffe0009dff998:  f1 03 09 aa   mov	x17, x9
+0xfffffe0009dff99c:  51 c9 e5 f2   movk	x17, #0x2e4a, lsl #0x30
+0xfffffe0009dff9a0:  11 09 3f d7   blraa	x8, x17
+0xfffffe0009dff9a4:  35 00 80 52   mov	w21, #0x1
+0xfffffe0009dff9a8:  02 00 00 14   b	loc_fffffe0009dff9b0 ; ⤵ 0x8
+0xfffffe0009dff9ac:  ; loc_fffffe0009dff9ac
+0xfffffe0009dff9ac:  15 00 80 52   mov	w21, #0
+0xfffffe0009dff9b0:  ; loc_fffffe0009dff9b0
+0xfffffe0009dff9b0:  88 11 ff 90   adrp	x8, 0xfffffe000802f000
+0xfffffe0009dff9b4:  08 61 2d 91   add	x8, x8, #0xb58 ; vtable for AppleHPMARM
+0xfffffe0009dff9b8:  09 01 18 91   add	x9, x8, #0x600
+0xfffffe0009dff9bc:  08 01 43 f9   ldr	x8, [x8, #0x600]
+0xfffffe0009dff9c0:  e0 03 14 aa   mov	x0, x20
+0xfffffe0009dff9c4:  e1 03 13 aa   mov	x1, x19
+0xfffffe0009dff9c8:  f1 03 09 aa   mov	x17, x9
+0xfffffe0009dff9cc:  11 8d e7 f2   movk	x17, #0x3c68, lsl #0x30
+0xfffffe0009dff9d0:  11 09 3f d7   blraa	x8, x17
+0xfffffe0009dff9d4:  a0 02 00 0a   and	w0, w21, w0
+0xfffffe0009dff9d8:  fd 7b 45 a9   ldp	fp, lr, [sp, #0x50]
+0xfffffe0009dff9dc:  f4 4f 44 a9   ldp	x20, x19, [sp, #0x40]
+0xfffffe0009dff9e0:  f6 57 43 a9   ldp	x22, x21, [sp, #0x30]
+0xfffffe0009dff9e4:  f8 5f 42 a9   ldp	x24, x23, [sp, #0x20]
+0xfffffe0009dff9e8:  fa 67 41 a9   ldp	x26, x25, [sp, #0x10]
+0xfffffe0009dff9ec:  ff 83 01 91   add	sp, sp, #0x60
+0xfffffe0009dff9f0:  ff 0f 5f d6   retab
+
+AppleHPMARMI2C::finalize(unsigned int):
+0xfffffe0009dff9f4:  7f 23 03 d5   pacibsp
+0xfffffe0009dff9f8:  f4 4f be a9   stp	x20, x19, [sp, #-0x20]!
+0xfffffe0009dff9fc:  fd 7b 01 a9   stp	fp, lr, [sp, #0x10]
+0xfffffe0009dffa00:  fd 43 00 91   add	fp, sp, #0x10
+0xfffffe0009dffa04:  f3 03 00 aa   mov	x19, x0
+0xfffffe0009dffa08:  88 11 ff 90   adrp	x8, 0xfffffe000802f000
+0xfffffe0009dffa0c:  08 61 2d 91   add	x8, x8, #0xb58 ; vtable for AppleHPMARM
+0xfffffe0009dffa10:  09 21 19 91   add	x9, x8, #0x648
+0xfffffe0009dffa14:  08 25 43 f9   ldr	x8, [x8, #0x648]
+0xfffffe0009dffa18:  f1 03 09 aa   mov	x17, x9
+0xfffffe0009dffa1c:  31 43 ea f2   movk	x17, #0x5219, lsl #0x30
+0xfffffe0009dffa20:  11 09 3f d7   blraa	x8, x17
+0xfffffe0009dffa24:  f4 03 00 aa   mov	x20, x0
+0xfffffe0009dffa28:  60 8e 40 f9   ldr	x0, [x19, #0x118]
+0xfffffe0009dffa2c:  60 01 00 b4   cbz	x0, loc_fffffe0009dffa58 ; ⤵ 0x2c
+0xfffffe0009dffa30:  10 00 40 f9   ldr	x16, [x0]
+0xfffffe0009dffa34:  f1 03 00 aa   mov	x17, x0
+0xfffffe0009dffa38:  31 b4 f9 f2   movk	x17, #0xcda1, lsl #0x30
+0xfffffe0009dffa3c:  30 1a c1 da   autda	x16, x17
+0xfffffe0009dffa40:  08 8e 42 f8   ldr	x8, [x16, #0x28]!
+0xfffffe0009dffa44:  e9 03 10 aa   mov	x9, x16
+0xfffffe0009dffa48:  f1 03 09 aa   mov	x17, x9
+0xfffffe0009dffa4c:  f1 50 e7 f2   movk	x17, #0x3a87, lsl #0x30
+0xfffffe0009dffa50:  11 09 3f d7   blraa	x8, x17
+0xfffffe0009dffa54:  7f 8e 00 f9   str	xzr, [x19, #0x118]
+0xfffffe0009dffa58:  ; loc_fffffe0009dffa58
+0xfffffe0009dffa58:  e0 03 14 aa   mov	x0, x20
+0xfffffe0009dffa5c:  fd 7b 41 a9   ldp	fp, lr, [sp, #0x10]
+0xfffffe0009dffa60:  f4 4f c2 a8   ldp	x20, x19, [sp], #0x20
+0xfffffe0009dffa64:  ff 0f 5f d6   retab
+
+AppleHPMARMI2C::free():
+0xfffffe0009dffa68:  7f 23 03 d5   pacibsp
+0xfffffe0009dffa6c:  f4 4f be a9   stp	x20, x19, [sp, #-0x20]!
+0xfffffe0009dffa70:  fd 7b 01 a9   stp	fp, lr, [sp, #0x10]
+0xfffffe0009dffa74:  fd 43 00 91   add	fp, sp, #0x10
+0xfffffe0009dffa78:  f3 03 00 aa   mov	x19, x0
+0xfffffe0009dffa7c:  00 90 40 f9   ldr	x0, [x0, #0x120]
+0xfffffe0009dffa80:  60 01 00 b4   cbz	x0, loc_fffffe0009dffaac ; ⤵ 0x2c
+0xfffffe0009dffa84:  10 00 40 f9   ldr	x16, [x0]
+0xfffffe0009dffa88:  f1 03 00 aa   mov	x17, x0
+0xfffffe0009dffa8c:  31 b4 f9 f2   movk	x17, #0xcda1, lsl #0x30
+0xfffffe0009dffa90:  30 1a c1 da   autda	x16, x17
+0xfffffe0009dffa94:  08 8e 42 f8   ldr	x8, [x16, #0x28]!
+0xfffffe0009dffa98:  e9 03 10 aa   mov	x9, x16
+0xfffffe0009dffa9c:  f1 03 09 aa   mov	x17, x9
+0xfffffe0009dffaa0:  f1 50 e7 f2   movk	x17, #0x3a87, lsl #0x30
+0xfffffe0009dffaa4:  11 09 3f d7   blraa	x8, x17
+0xfffffe0009dffaa8:  7f 92 00 f9   str	xzr, [x19, #0x120]
+0xfffffe0009dffaac:  ; loc_fffffe0009dffaac
+0xfffffe0009dffaac:  88 11 ff 90   adrp	x8, 0xfffffe000802f000
+0xfffffe0009dffab0:  08 61 2d 91   add	x8, x8, #0xb58 ; vtable for AppleHPMARM
+0xfffffe0009dffab4:  01 01 03 91   add	x1, x8, #0xc0
+0xfffffe0009dffab8:  10 61 40 f9   ldr	x16, [x8, #0xc0]
+0xfffffe0009dffabc:  e0 03 13 aa   mov	x0, x19
+0xfffffe0009dffac0:  fd 7b 41 a9   ldp	fp, lr, [sp, #0x10]
+0xfffffe0009dffac4:  f4 4f c2 a8   ldp	x20, x19, [sp], #0x20
+0xfffffe0009dffac8:  ff 23 03 d5   autibsp
+0xfffffe0009dffacc:  d1 07 1e ca   eor	x17, lr, lr, lsl #0x1
+0xfffffe0009dffad0:  51 00 f0 b6   tbz	x17, #0x3e, loc_fffffe0009dffad8 ; ⤵ 0x8
+0xfffffe0009dffad4:  20 8e 38 d4   brk	#0xc471
+0xfffffe0009dffad8:  ; loc_fffffe0009dffad8
+0xfffffe0009dffad8:  f1 03 01 aa   mov	x17, x1
+0xfffffe0009dffadc:  b1 b8 fd f2   movk	x17, #0xedc5, lsl #0x30
+0xfffffe0009dffae0:  11 0a 1f d7   braa	x16, x17
+
+AppleHPMARMI2C::getWorkLoop() const:
+0xfffffe0009dffae4:  5f 24 03 d5   bti	c
+0xfffffe0009dffae8:  00 90 40 f9   ldr	x0, [x0, #0x120]
+0xfffffe0009dffaec:  c0 03 5f d6   ret
+
+AppleHPMARMI2C::publishHPMDevices():
+0xfffffe0009dffaf0:  7f 23 03 d5   pacibsp
+0xfffffe0009dffaf4:  ff 43 02 d1   sub	sp, sp, #0x90
+0xfffffe0009dffaf8:  f8 5f 05 a9   stp	x24, x23, [sp, #0x50]
+0xfffffe0009dffafc:  f6 57 06 a9   stp	x22, x21, [sp, #0x60]
+0xfffffe0009dffb00:  f4 4f 07 a9   stp	x20, x19, [sp, #0x70]
+0xfffffe0009dffb04:  fd 7b 08 a9   stp	fp, lr, [sp, #0x80]
+0xfffffe0009dffb08:  fd 03 02 91   add	fp, sp, #0x80
+0xfffffe0009dffb0c:  f3 03 00 aa   mov	x19, x0
+0xfffffe0009dffb10:  a8 10 ff d0   adrp	x8, 0xfffffe0008015000
+0xfffffe0009dffb14:  08 21 46 f9   ldr	x8, [x8, #0xc40] ; __got_55f7000
+0xfffffe0009dffb18:  08 01 40 f9   ldr	x8, [x8]
+0xfffffe0009dffb1c:  a8 83 1c f8   stur	x8, [fp, #-0x38]
+0xfffffe0009dffb20:  ff 7f 01 a9   stp	xzr, xzr, [sp, #0x10]
+0xfffffe0009dffb24:  28 00 80 52   mov	w8, #0x1
+0xfffffe0009dffb28:  e8 0f 00 b9   str	w8, [sp, #0xc]
+0xfffffe0009dffb2c:  00 8c 40 f9   ldr	x0, [x0, #0x118]
+0xfffffe0009dffb30:  10 00 40 f9   ldr	x16, [x0]
+0xfffffe0009dffb34:  f1 03 00 aa   mov	x17, x0
+0xfffffe0009dffb38:  31 b4 f9 f2   movk	x17, #0xcda1, lsl #0x30
+0xfffffe0009dffb3c:  30 1a c1 da   autda	x16, x17
+0xfffffe0009dffb40:  11 11 81 d2   mov	x17, #0x888
+0xfffffe0009dffb44:  10 02 11 8b   add	x16, x16, x17
+0xfffffe0009dffb48:  08 02 40 f9   ldr	x8, [x16]
+0xfffffe0009dffb4c:  e9 03 10 aa   mov	x9, x16
+0xfffffe0009dffb50:  e1 43 00 91   add	x1, sp, #0x10
+0xfffffe0009dffb54:  f1 03 09 aa   mov	x17, x9
+0xfffffe0009dffb58:  91 69 e7 f2   movk	x17, #0x3b4c, lsl #0x30
+0xfffffe0009dffb5c:  11 09 3f d7   blraa	x8, x17
+0xfffffe0009dffb60:  f4 03 00 aa   mov	x20, x0
+0xfffffe0009dffb64:  68 c2 44 39   ldrb	w8, [x19, #0x130]
+0xfffffe0009dffb68:  b5 10 ff d0   adrp	x21, 0xfffffe0008015000
+0xfffffe0009dffb6c:  b5 f6 45 f9   ldr	x21, [x21, #0xbe8] ; __got_dbbfa0
+0xfffffe0009dffb70:  c8 06 00 36   tbz	w8, #0, loc_fffffe0009dffc48 ; ⤵ 0xd8
+0xfffffe0009dffb74:  a8 10 ff d0   adrp	x8, 0xfffffe0008015000
+0xfffffe0009dffb78:  08 41 46 f9   ldr	x8, [x8, #0xc80] ; __got_5676528
+0xfffffe0009dffb7c:  02 01 40 f9   ldr	x2, [x8]
+0xfffffe0009dffb80:  70 02 40 f9   ldr	x16, [x19]
+0xfffffe0009dffb84:  f1 03 13 aa   mov	x17, x19
+0xfffffe0009dffb88:  31 b4 f9 f2   movk	x17, #0xcda1, lsl #0x30
+0xfffffe0009dffb8c:  30 1a c1 da   autda	x16, x17
+0xfffffe0009dffb90:  11 5e 80 d2   mov	x17, #0x2f0
+0xfffffe0009dffb94:  10 02 11 8b   add	x16, x16, x17
+0xfffffe0009dffb98:  08 02 40 f9   ldr	x8, [x16]
+0xfffffe0009dffb9c:  e9 03 10 aa   mov	x9, x16
+0xfffffe0009dffba0:  c1 b5 fe d0   adrp	x1, 0xfffffe00074b9000
+0xfffffe0009dffba4:  21 9c 1b 91   add	x1, x1, #0x6e7 ; "hpm-iic-addr"
+0xfffffe0009dffba8:  e0 03 13 aa   mov	x0, x19
+0xfffffe0009dffbac:  63 00 80 52   mov	w3, #0x3
+0xfffffe0009dffbb0:  f1 03 09 aa   mov	x17, x9
+0xfffffe0009dffbb4:  f1 41 f4 f2   movk	x17, #0xa20f, lsl #0x30
+0xfffffe0009dffbb8:  11 09 3f d7   blraa	x8, x17
+0xfffffe0009dffbbc:  b5 02 40 f9   ldr	x21, [x21]
+0xfffffe0009dffbc0:  e1 03 15 aa   mov	x1, x21
+0xfffffe0009dffbc4:  14 cf c6 97   bl	OSMetaClassBase::safeMetaCast(OSMetaClassBase const*, OSMetaClass const*)
+0xfffffe0009dffbc8:  20 04 00 b4   cbz	x0, loc_fffffe0009dffc4c ; ⤵ 0x84
+

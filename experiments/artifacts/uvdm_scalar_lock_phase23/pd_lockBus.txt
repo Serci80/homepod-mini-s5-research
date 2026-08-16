@@ -1,0 +1,111 @@
+   • Loaded 593 symbols from cache file: /Users/<USER>/Desktop/HomePod_Recovery_Research/artifacts/kernel_extract/com.apple.driver.AppleUVDMDriver.a2s
+
+AppleUVDMPDControllerInterface::lockBus(unsigned long long):
+0xfffffe000a85337c:  7f 23 03 d5   pacibsp
+0xfffffe000a853380:  ff 83 01 d1   sub	sp, sp, #0x60
+0xfffffe000a853384:  f8 5f 02 a9   stp	x24, x23, [sp, #0x20]
+0xfffffe000a853388:  f6 57 03 a9   stp	x22, x21, [sp, #0x30]
+0xfffffe000a85338c:  f4 4f 04 a9   stp	x20, x19, [sp, #0x40]
+0xfffffe000a853390:  fd 7b 05 a9   stp	fp, lr, [sp, #0x50]
+0xfffffe000a853394:  fd 43 01 91   add	fp, sp, #0x50
+0xfffffe000a853398:  f3 03 00 aa   mov	x19, x0
+0xfffffe000a85339c:  ff 0f 00 f9   str	xzr, [sp, #0x18]
+0xfffffe000a8533a0:  e2 63 00 91   add	x2, sp, #0x18
+0xfffffe000a8533a4:  e0 03 01 aa   mov	x0, x1
+0xfffffe000a8533a8:  01 40 99 52   mov	w1, #0xca00
+0xfffffe000a8533ac:  41 73 a7 72   movk	w1, #0x3b9a, lsl #0x10
+0xfffffe000a8533b0:  a3 30 81 97   bl	_clock_interval_to_deadline
+0xfffffe000a8533b4:  2e 4a 87 97   bl	_mach_absolute_time
+0xfffffe000a8533b8:  e8 0f 40 f9   ldr	x8, [sp, #0x18]
+0xfffffe000a8533bc:  1f 00 08 eb   cmp	x0, x8
+0xfffffe000a8533c0:  82 08 00 54   b.hs	loc_fffffe000a8534d0 ; ⤵ 0x110
+0xfffffe000a8533c4:  55 79 fe f0   adrp	x21, 0xfffffe000777e000
+0xfffffe000a8533c8:  b5 0e 3c 91   add	x21, x21, #0xf03 ; "lockBus"
+0xfffffe000a8533cc:  56 79 fe f0   adrp	x22, 0xfffffe000777e000
+0xfffffe000a8533d0:  d6 12 39 91   add	x22, x22, #0xe44 ; "AppleUVDMPDControllerInterface"
+0xfffffe000a8533d4:  54 79 fe f0   adrp	x20, 0xfffffe000777e000
+0xfffffe000a8533d8:  94 2e 3c 91   add	x20, x20, #0xf0b ; "%s::%s - SOPx lock not acquired, retrying\n\n"
+0xfffffe000a8533dc:  ; loc_fffffe000a8533dc
+0xfffffe000a8533dc:  60 0a 40 f9   ldr	x0, [x19, #0x10]
+0xfffffe000a8533e0:  ab 7d 9f 97   bl	_IORecursiveLockTryLock
+0xfffffe000a8533e4:  20 02 00 34   cbz	w0, loc_fffffe000a853428 ; ⤵ 0x44
+0xfffffe000a8533e8:  60 0e 40 f9   ldr	x0, [x19, #0x18]
+0xfffffe000a8533ec:  10 00 40 f9   ldr	x16, [x0]
+0xfffffe000a8533f0:  f1 03 00 aa   mov	x17, x0
+0xfffffe000a8533f4:  31 b4 f9 f2   movk	x17, #0xcda1, lsl #0x30
+0xfffffe000a8533f8:  30 1a c1 da   autda	x16, x17
+0xfffffe000a8533fc:  11 38 81 d2   mov	x17, #0x9c0
+0xfffffe000a853400:  10 02 11 8b   add	x16, x16, x17
+0xfffffe000a853404:  08 02 40 f9   ldr	x8, [x16]
+0xfffffe000a853408:  e9 03 10 aa   mov	x9, x16
+0xfffffe000a85340c:  f1 03 09 aa   mov	x17, x9
+0xfffffe000a853410:  11 87 f7 f2   movk	x17, #0xbc38, lsl #0x30
+0xfffffe000a853414:  11 09 3f d7   blraa	x8, x17
+0xfffffe000a853418:  c0 01 00 36   tbz	w0, #0, loc_fffffe000a853450 ; ⤵ 0x38
+0xfffffe000a85341c:  60 0a 40 f9   ldr	x0, [x19, #0x10]
+0xfffffe000a853420:  bc 7d 9f 97   bl	_IORecursiveLockUnlock
+0xfffffe000a853424:  04 00 00 14   b	loc_fffffe000a853434 ; ⤵ 0x10
+0xfffffe000a853428:  ; loc_fffffe000a853428
+0xfffffe000a853428:  f6 57 00 a9   stp	x22, x21, [sp]
+0xfffffe000a85342c:  e0 03 14 aa   mov	x0, x20
+0xfffffe000a853430:  42 7b 9f 97   bl	_IOLog
+0xfffffe000a853434:  ; loc_fffffe000a853434
+0xfffffe000a853434:  a0 00 80 52   mov	w0, #0x5
+0xfffffe000a853438:  32 7b 9f 97   bl	_IOSleep
+0xfffffe000a85343c:  0c 4a 87 97   bl	_mach_absolute_time
+0xfffffe000a853440:  e8 0f 40 f9   ldr	x8, [sp, #0x18]
+0xfffffe000a853444:  1f 00 08 eb   cmp	x0, x8
+0xfffffe000a853448:  a3 fc ff 54   b.lo	loc_fffffe000a8533dc ; ⤴ -0x6c
+0xfffffe000a85344c:  21 00 00 14   b	loc_fffffe000a8534d0 ; ⤵ 0x84
+0xfffffe000a853450:  ; loc_fffffe000a853450
+0xfffffe000a853450:  60 0e 40 f9   ldr	x0, [x19, #0x18]
+0xfffffe000a853454:  10 00 40 f9   ldr	x16, [x0]
+0xfffffe000a853458:  f1 03 00 aa   mov	x17, x0
+0xfffffe000a85345c:  31 b4 f9 f2   movk	x17, #0xcda1, lsl #0x30
+0xfffffe000a853460:  30 1a c1 da   autda	x16, x17
+0xfffffe000a853464:  11 39 81 d2   mov	x17, #0x9c8
+0xfffffe000a853468:  10 02 11 8b   add	x16, x16, x17
+0xfffffe000a85346c:  08 02 40 f9   ldr	x8, [x16]
+0xfffffe000a853470:  e9 03 10 aa   mov	x9, x16
+0xfffffe000a853474:  37 00 80 52   mov	w23, #0x1
+0xfffffe000a853478:  21 00 80 52   mov	w1, #0x1
+0xfffffe000a85347c:  f1 03 09 aa   mov	x17, x9
+0xfffffe000a853480:  71 c0 ee f2   movk	x17, #0x7603, lsl #0x30
+0xfffffe000a853484:  11 09 3f d7   blraa	x8, x17
+0xfffffe000a853488:  ; loc_fffffe000a853488
+0xfffffe000a853488:  f4 03 17 aa   mov	x20, x23
+0xfffffe000a85348c:  60 0e 40 f9   ldr	x0, [x19, #0x18]
+0xfffffe000a853490:  10 00 40 f9   ldr	x16, [x0]
+0xfffffe000a853494:  f1 03 00 aa   mov	x17, x0
+0xfffffe000a853498:  31 b4 f9 f2   movk	x17, #0xcda1, lsl #0x30
+0xfffffe000a85349c:  30 1a c1 da   autda	x16, x17
+0xfffffe000a8534a0:  11 38 81 d2   mov	x17, #0x9c0
+0xfffffe000a8534a4:  10 02 11 8b   add	x16, x16, x17
+0xfffffe000a8534a8:  08 02 40 f9   ldr	x8, [x16]
+0xfffffe000a8534ac:  e9 03 10 aa   mov	x9, x16
+0xfffffe000a8534b0:  f1 03 09 aa   mov	x17, x9
+0xfffffe000a8534b4:  11 87 f7 f2   movk	x17, #0xbc38, lsl #0x30
+0xfffffe000a8534b8:  11 09 3f d7   blraa	x8, x17
+0xfffffe000a8534bc:  00 02 00 35   cbnz	w0, loc_fffffe000a8534fc ; ⤵ 0x40
+0xfffffe000a8534c0:  a0 00 80 52   mov	w0, #0x5
+0xfffffe000a8534c4:  0f 7b 9f 97   bl	_IOSleep
+0xfffffe000a8534c8:  17 00 80 52   mov	w23, #0
+0xfffffe000a8534cc:  f4 fd 07 37   tbnz	w20, #0, loc_fffffe000a853488 ; ⤴ -0x44
+0xfffffe000a8534d0:  ; loc_fffffe000a8534d0
+0xfffffe000a8534d0:  34 00 80 52   mov	w20, #0x1
+0xfffffe000a8534d4:  60 0a 40 f9   ldr	x0, [x19, #0x10]
+0xfffffe000a8534d8:  a2 7d 9f 97   bl	_IORecursiveLockHaveLock
+0xfffffe000a8534dc:  1f 00 00 71   cmp	w0, #0
+0xfffffe000a8534e0:  e0 03 94 1a   csel	w0, wzr, w20, eq
+0xfffffe000a8534e4:  fd 7b 45 a9   ldp	fp, lr, [sp, #0x50]
+0xfffffe000a8534e8:  f4 4f 44 a9   ldp	x20, x19, [sp, #0x40]
+0xfffffe000a8534ec:  f6 57 43 a9   ldp	x22, x21, [sp, #0x30]
+0xfffffe000a8534f0:  f8 5f 42 a9   ldp	x24, x23, [sp, #0x20]
+0xfffffe000a8534f4:  ff 83 01 91   add	sp, sp, #0x60
+0xfffffe000a8534f8:  ff 0f 5f d6   retab
+0xfffffe000a8534fc:  ; loc_fffffe000a8534fc
+0xfffffe000a8534fc:  60 0e 40 f9   ldr	x0, [x19, #0x18]
+0xfffffe000a853500:  10 00 40 f9   ldr	x16, [x0]
+0xfffffe000a853504:  f1 03 00 aa   mov	x17, x0
+0xfffffe000a853508:  31 b4 f9 f2   movk	x17, #0xcda1, lsl #0x30
+

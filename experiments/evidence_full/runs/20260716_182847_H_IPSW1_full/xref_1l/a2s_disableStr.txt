@@ -1,0 +1,3 @@
+   • Loading symbol cache file...
+   • Address location          dylib=/System/Library/PrivateFrameworks/AirPlayReceiver.framework/AirPlayReceiver section=__TEXT.__cstring
+0x1aa5d3a4f: "disableAdvertiser"

@@ -1,0 +1,86 @@
+======== HARDWARE_TEST_MATRIX ========
+hardware_mode=single_usb_c
+hardware_label=Single USB-C (Power + Data)
+detected_at=2026-07-10T15:24:01Z
+
+Profil: Single USB-C (Power + Data)
+Annahme: Mac USB-C liefert Strom und Daten gleichzeitig.
+USB-Trennung = sofortiger Stromverlust.
+
+| Test | Status | Beschreibung |
+|------|--------|--------------|
+| T00 | RUN | Baseline Normal-USB |
+| T-A1 | RUN | USB-C Power Cycle 10 s |
+| T-A2 | RUN | USB-C Power Cycle 15 s |
+| T-A3 | SKIP | Datenpfad trennen — erfordert getrennte Versorgung |
+| T-B1 | RUN | Verbunden beobachten (kein Restore-Klick) |
+| T-B2 | SKIP | USB beim Boot — erfordert Strom ohne USB |
+| T-C1 | RUN | Factory Reset (USB trennen/anstecken + Touch) |
+| T-C2 | RUN | Touch-Hold Reset (USB verbunden) |
+| T-D1 | SKIP | Touch + USB anschließen — erfordert Strom ohne USB |
+| T-D2 | SKIP | USB während Reset trennen — erfordert Datenpfad ohne Stromverlust |
+| T-S1 | RUN | Cold-Boot USB-Enumeration nach Reconnect |
+| T-E1 | RUN | Post-Test Beobachtung |
+
+Nicht aussagekräftig (SKIP): T-A3, T-B2, T-D1, T-D2
+Fokus: USB enumerate/vanish, PID-Wechsel, NCM, irecovery, Touch-Reset unter durchgängiger oder zyklischer USB-Versorgung.
+======== END_MATRIX ========
+SWEEP_START stamp=20260710_152401 mode=1 hardware=single_usb_c
+HARDWARE_LABEL=Single USB-C (Power + Data)
+LOGDIR=/Users/<USER>/Desktop/LunaPod_Export/logs/dfu_hulk_sweep/20260710_152401
+BASELINE_PID=0x12b0
+Constraints: no Restore click, no firmware, no exploit
+MODE=AUTOMATED legacy fast path hardware=single_usb_c
+======== TEST_REPORT T00 ========
+title=T00 automated
+status=RUN
+hardware_mode=single_usb_c
+time_end=2026-07-10T15:24:38Z
+
+--- Änderungen (CHANGE) ---
+(keine Watch-Logs)
+
+--- Alerts ---
+(keine)
+
+--- Endzustand ---
+
+--- Bewertung ---
+Kein messbarer Zustandswechsel in Beobachtungsfenstern
+======== END_REPORT T00 ========
+
+======== TEST_REPORT T-A1 ========
+title=T-A1 automated
+status=RUN
+hardware_mode=single_usb_c
+time_end=2026-07-10T15:25:16Z
+
+--- Änderungen (CHANGE) ---
+(keine Watch-Logs)
+
+--- Alerts ---
+(keine)
+
+--- Endzustand ---
+
+--- Bewertung ---
+Kein messbarer Zustandswechsel in Beobachtungsfenstern
+======== END_REPORT T-A1 ========
+
+======== TEST_REPORT T-A2 ========
+title=T-A2 automated
+status=RUN
+hardware_mode=single_usb_c
+time_end=2026-07-10T15:25:54Z
+
+--- Änderungen (CHANGE) ---
+(keine Watch-Logs)
+
+--- Alerts ---
+(keine)
+
+--- Endzustand ---
+
+--- Bewertung ---
+Kein messbarer Zustandswechsel in Beobachtungsfenstern
+======== END_REPORT T-A2 ========

@@ -1,0 +1,21 @@
+Executable=/System/Library/PrivateFrameworks/ViewBridge.framework/Versions/A/XPCServices/ViewBridgeAuxiliary.xpc/Contents/MacOS/ViewBridgeAuxiliary
+Identifier=com.apple.ViewBridgeAuxiliary
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=630 flags=0x0(none) hashes=9+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=c22cd8445597127654b035322dabe9b56d10c652
+CandidateCDHashFull sha256=c22cd8445597127654b035322dabe9b56d10c6524b4e003c51422e939274744f
+Hash choices=sha256
+CMSDigest=c22cd8445597127654b035322dabe9b56d10c6524b4e003c51422e939274744f
+CMSDigestType=2
+CDHash=c22cd8445597127654b035322dabe9b56d10c652
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:06:26 AM
+Info.plist entries=17
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=80

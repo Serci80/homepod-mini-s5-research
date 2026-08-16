@@ -1,0 +1,2 @@
+/Users/<USER>/Desktop/HomePod_Recovery_Research/evidence/runs/20260716_182847_H_IPSW1_full/ipsw_tool/fs/23L471__AudioAccessory5,1/usr/libexec/tvairplayd:
+    0x100000a8b startReceiverServerWithSupportedRenderingModes:

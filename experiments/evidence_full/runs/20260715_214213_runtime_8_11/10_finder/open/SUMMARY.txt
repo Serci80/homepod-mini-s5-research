@@ -1,0 +1,9 @@
+# Service probe: 10_finder_open @ 2026-07-15T19:45:18Z
+USB pid=0x12B0 sink=500
+NCM ifaces=2 ioreg=1
+CoreDevice=connected
+AirPlay Browse=0 Resolve=1 flags=0x180404
+RAOP Browse=0 Resolve=1 sf=0x180404
+Companion Resolve=1 port=49153
+HAP Resolve=1 port=63452
+RTSP :7000 ok=0

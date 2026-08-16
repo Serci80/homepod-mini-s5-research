@@ -1,0 +1,21 @@
+Executable=/System/Library/PrivateFrameworks/DesktopServicesPriv.framework/Versions/A/XPCServices/QuarantineService.xpc/Contents/MacOS/QuarantineService
+Identifier=com.apple.desktopservices.QuarantineService
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=772 flags=0x0(none) hashes=13+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=cc204c0ac9ee213d84010cd1b22165bbfa3931ad
+CandidateCDHashFull sha256=cc204c0ac9ee213d84010cd1b22165bbfa3931ad7a68a1fe3ea83b0fffa5ab84
+Hash choices=sha256
+CMSDigest=cc204c0ac9ee213d84010cd1b22165bbfa3931ad7a68a1fe3ea83b0fffa5ab84
+CMSDigestType=2
+CDHash=cc204c0ac9ee213d84010cd1b22165bbfa3931ad
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:26:04 AM
+Info.plist entries=21
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=92

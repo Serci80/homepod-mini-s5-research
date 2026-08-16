@@ -1,0 +1,24 @@
+18:25:21  Acquired tunnel connection to device.
+18:25:21  Enabling developer disk image services.
+ERROR: The developer disk image could not be mounted on this device. (com.apple.dt.CoreDeviceError error 12040 (0x2F08))
+       DDIPath = /Library/Developer/DeveloperDiskImages/tvOS_DDI
+       Options = {
+           MountedBundlePath = "file:///Library/Developer/DeveloperDiskImages/tvOS_DDI/";
+           UseCredentials = 0;
+       }
+       DeviceFusing = prod
+       DDIBuildUpdate = 17B100 (developerTools)
+       DeviceIdentifier = <UUID_REDACTED>
+       NSURL = file:///Library/Developer/DeveloperDiskImages/tvOS_DDI/
+       ----------------------------------------
+           Error mounting image: 0xe800010f (kAMDMobileImageMounterPersonalizedBundleMissingVariantError: The bundle image is missing the requested variant for this device.) (com.apple.mobiledevice error -402652913 (0xE800010F))
+           LineNumber = 2127
+           FunctionName = AMDeviceRemoteMountPersonalizedBundle
+       ----------------------------------------
+               Failed to initialize image properties: 0xe800010f (kAMDMobileImageMounterPersonalizedBundleMissingVariantError: The bundle image is missing the requested variant for this device.) (com.apple.mobiledevice error -402652913 (0xE800010F))
+               LineNumber = 1793
+               FunctionName = -[PersonalizedImage mountImage:]
+       ----------------------------------------
+                   Failed to find image for variant/identity: (variant: DeveloperDiskImage | boardID: 34 | chipID: 32774 | securityDomain: 1). (com.apple.mobiledevice error -402652913 (0xE800010F))
+                   LineNumber = 1039
+                   FunctionName = -[PersonalizedImage initializeImageProperties:]

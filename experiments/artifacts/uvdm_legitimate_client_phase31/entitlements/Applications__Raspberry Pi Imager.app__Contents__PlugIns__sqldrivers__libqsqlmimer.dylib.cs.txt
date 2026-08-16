@@ -1,0 +1,21 @@
+Executable=/Applications/Raspberry Pi Imager.app/Contents/PlugIns/sqldrivers/libqsqlmimer.dylib
+Identifier=libqsqlmimer
+Format=Mach-O universal (x86_64 arm64)
+CodeDirectory v=20500 size=1144 flags=0x10000(runtime) hashes=30+2 location=embedded
+Hash type=sha256 size=32
+CandidateCDHash sha256=d31e310b7d66ea631ab4e41709c4b0ca4b571e43
+CandidateCDHashFull sha256=d31e310b7d66ea631ab4e41709c4b0ca4b571e436d2cef81fa5688d23d941b2e
+Hash choices=sha256
+CMSDigest=d31e310b7d66ea631ab4e41709c4b0ca4b571e436d2cef81fa5688d23d941b2e
+CMSDigestType=2
+CDHash=d31e310b7d66ea631ab4e41709c4b0ca4b571e43
+Signature size=8999
+Authority=Developer ID Application: Raspberry Pi Trading Ltd (8RDZTRXE62)
+Authority=Developer ID Certification Authority
+Authority=Apple Root CA
+Timestamp=21 Jul 2025 at 12:03:08 PM
+Info.plist=not bound
+TeamIdentifier=8RDZTRXE62
+Runtime Version=15.0.0
+Sealed Resources=none
+Internal requirements count=1 size=172

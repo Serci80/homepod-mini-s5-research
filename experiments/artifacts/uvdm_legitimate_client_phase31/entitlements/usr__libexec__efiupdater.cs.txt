@@ -1,0 +1,21 @@
+Executable=/usr/libexec/efiupdater
+Identifier=com.apple.efiupdater
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=749 flags=0x0(none) hashes=18+2 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=602dc24c0333b47f46d79b41142d0b00b3c06d38
+CandidateCDHashFull sha256=602dc24c0333b47f46d79b41142d0b00b3c06d38cc2a4b28581d0376bbcbfada
+Hash choices=sha256
+CMSDigest=602dc24c0333b47f46d79b41142d0b00b3c06d38cc2a4b28581d0376bbcbfada
+CMSDigestType=2
+CDHash=602dc24c0333b47f46d79b41142d0b00b3c06d38
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 4:08:57 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=68

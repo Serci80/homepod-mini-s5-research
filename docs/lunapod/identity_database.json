@@ -5,12 +5,12 @@
   "target": {
     "ip": "<PRIVATE_IP>",
     "model": "AudioAccessory5,1",
-    "preferred_host": "Wohnzimmer-2.local"
+    "preferred_host": "<DEVICE_NAME>-2.local"
   },
   "sources_used": [
     "exports/ota_test001_baseline_20260712_155717/L_airplay_wz2.txt",
     "exports/ota_test001_baseline_20260712_155717/L_companion_wz2.txt",
-    "exports/test003_companion_inventory/L_airplay_Wohnzimmer_2_pass1.txt",
+    "exports/test003_companion_inventory/L_airplay_<DEVICE_NAME>_2_pass1.txt",
     "exports/test003_companion_inventory/inventory.json",
     "exports/test004_cross_service_identity/analysis.json#pass1",
     "exports/test004_cross_service_identity/analysis.json#pass2",
@@ -223,7 +223,7 @@
       "scope": "dienstübergreifend_identisch",
       "unique_value_count": 1,
       "values_seen": [
-        "Wohnzimmer-2.local"
+        "<DEVICE_NAME>-2.local"
       ],
       "services": [
         "airplay",
@@ -250,9 +250,9 @@
       "scope": "dienstübergreifend",
       "unique_value_count": 3,
       "values_seen": [
-        "E66BF76214D9@Wohnzimmer (2)",
+        "E66BF76214D9@<DEVICE_NAME>",
         "HomePodSensor 138543",
-        "Wohnzimmer (2)"
+        "<DEVICE_NAME>"
       ],
       "services": [
         "airplay",
@@ -1087,7 +1087,7 @@
         "value": "<MAC_ADDRESS>",
         "service": "airplay",
         "snapshot": "test003",
-        "source": "exports/test003_companion_inventory/L_airplay_Wohnzimmer_2_pass1.txt"
+        "source": "exports/test003_companion_inventory/L_airplay_<DEVICE_NAME>_2_pass1.txt"
       },
       {
         "value": "<MAC_ADDRESS>",
@@ -1141,7 +1141,7 @@
         "value": "<MAC_ADDRESS>",
         "service": "airplay",
         "snapshot": "test003",
-        "source": "exports/test003_companion_inventory/L_airplay_Wohnzimmer_2_pass1.txt"
+        "source": "exports/test003_companion_inventory/L_airplay_<DEVICE_NAME>_2_pass1.txt"
       },
       {
         "value": "<MAC_ADDRESS>",
@@ -1175,7 +1175,7 @@
         "value": "0x4A7FCA00,0x3C356BD0",
         "service": "airplay",
         "snapshot": "test003",
-        "source": "exports/test003_companion_inventory/L_airplay_Wohnzimmer_2_pass1.txt"
+        "source": "exports/test003_companion_inventory/L_airplay_<DEVICE_NAME>_2_pass1.txt"
       },
       {
         "value": "0x4A7FCA00,0x3C356BD0",
@@ -1201,7 +1201,7 @@
         "value": "AMp/StBrNTwQoS54",
         "service": "airplay",
         "snapshot": "test003",
-        "source": "exports/test003_companion_inventory/L_airplay_Wohnzimmer_2_pass1.txt"
+        "source": "exports/test003_companion_inventory/L_airplay_<DEVICE_NAME>_2_pass1.txt"
       },
       {
         "value": "AMp/StBrNTwQoS54",
@@ -1241,7 +1241,7 @@
         "value": "0x80404",
         "service": "airplay",
         "snapshot": "test003",
-        "source": "exports/test003_companion_inventory/L_airplay_Wohnzimmer_2_pass1.txt"
+        "source": "exports/test003_companion_inventory/L_airplay_<DEVICE_NAME>_2_pass1.txt"
       },
       {
         "value": "0x80404",
@@ -1281,7 +1281,7 @@
         "value": "<UUID>+<UUID>",
         "service": "airplay",
         "snapshot": "test003",
-        "source": "exports/test003_companion_inventory/L_airplay_Wohnzimmer_2_pass1.txt"
+        "source": "exports/test003_companion_inventory/L_airplay_<DEVICE_NAME>_2_pass1.txt"
       },
       {
         "value": "<UUID>+<UUID>",
@@ -1292,73 +1292,73 @@
     ],
     "hostname": [
       {
-        "value": "Wohnzimmer-2.local",
+        "value": "<DEVICE_NAME>-2.local",
         "service": "airplay",
         "snapshot": "test004_pass1",
         "source": "exports/test004_cross_service_identity/analysis.json#pass1"
       },
       {
-        "value": "Wohnzimmer-2.local",
+        "value": "<DEVICE_NAME>-2.local",
         "service": "companion",
         "snapshot": "test004_pass1",
         "source": "exports/test004_cross_service_identity/analysis.json#pass1"
       },
       {
-        "value": "Wohnzimmer-2.local",
+        "value": "<DEVICE_NAME>-2.local",
         "service": "hap",
         "snapshot": "test004_pass1",
         "source": "exports/test004_cross_service_identity/analysis.json#pass1"
       },
       {
-        "value": "Wohnzimmer-2.local",
+        "value": "<DEVICE_NAME>-2.local",
         "service": "raop",
         "snapshot": "test004_pass1",
         "source": "exports/test004_cross_service_identity/analysis.json#pass1"
       },
       {
-        "value": "Wohnzimmer-2.local",
+        "value": "<DEVICE_NAME>-2.local",
         "service": "airplay",
         "snapshot": "test004_pass2",
         "source": "exports/test004_cross_service_identity/analysis.json#pass2"
       },
       {
-        "value": "Wohnzimmer-2.local",
+        "value": "<DEVICE_NAME>-2.local",
         "service": "companion",
         "snapshot": "test004_pass2",
         "source": "exports/test004_cross_service_identity/analysis.json#pass2"
       },
       {
-        "value": "Wohnzimmer-2.local",
+        "value": "<DEVICE_NAME>-2.local",
         "service": "hap",
         "snapshot": "test004_pass2",
         "source": "exports/test004_cross_service_identity/analysis.json#pass2"
       },
       {
-        "value": "Wohnzimmer-2.local",
+        "value": "<DEVICE_NAME>-2.local",
         "service": "raop",
         "snapshot": "test004_pass2",
         "source": "exports/test004_cross_service_identity/analysis.json#pass2"
       },
       {
-        "value": "Wohnzimmer-2.local",
+        "value": "<DEVICE_NAME>-2.local",
         "service": "companion",
         "snapshot": "test003",
         "source": "exports/test003_companion_inventory/inventory.json"
       },
       {
-        "value": "Wohnzimmer-2.local",
+        "value": "<DEVICE_NAME>-2.local",
         "service": "airplay",
         "snapshot": "test003",
-        "source": "exports/test003_companion_inventory/L_airplay_Wohnzimmer_2_pass1.txt"
+        "source": "exports/test003_companion_inventory/L_airplay_<DEVICE_NAME>_2_pass1.txt"
       },
       {
-        "value": "Wohnzimmer-2.local",
+        "value": "<DEVICE_NAME>-2.local",
         "service": "companion",
         "snapshot": "test001",
         "source": "exports/ota_test001_baseline_20260712_155717/L_companion_wz2.txt"
       },
       {
-        "value": "Wohnzimmer-2.local",
+        "value": "<DEVICE_NAME>-2.local",
         "service": "airplay",
         "snapshot": "test001",
         "source": "exports/ota_test001_baseline_20260712_155717/L_airplay_wz2.txt"
@@ -1380,13 +1380,13 @@
     ],
     "instance_name": [
       {
-        "value": "Wohnzimmer (2)",
+        "value": "<DEVICE_NAME>",
         "service": "airplay",
         "snapshot": "test004_pass1",
         "source": "exports/test004_cross_service_identity/analysis.json#pass1"
       },
       {
-        "value": "Wohnzimmer (2)",
+        "value": "<DEVICE_NAME>",
         "service": "companion",
         "snapshot": "test004_pass1",
         "source": "exports/test004_cross_service_identity/analysis.json#pass1"
@@ -1398,19 +1398,19 @@
         "source": "exports/test004_cross_service_identity/analysis.json#pass1"
       },
       {
-        "value": "E66BF76214D9@Wohnzimmer (2)",
+        "value": "E66BF76214D9@<DEVICE_NAME>",
         "service": "raop",
         "snapshot": "test004_pass1",
         "source": "exports/test004_cross_service_identity/analysis.json#pass1"
       },
       {
-        "value": "Wohnzimmer (2)",
+        "value": "<DEVICE_NAME>",
         "service": "airplay",
         "snapshot": "test004_pass2",
         "source": "exports/test004_cross_service_identity/analysis.json#pass2"
       },
       {
-        "value": "Wohnzimmer (2)",
+        "value": "<DEVICE_NAME>",
         "service": "companion",
         "snapshot": "test004_pass2",
         "source": "exports/test004_cross_service_identity/analysis.json#pass2"
@@ -1422,31 +1422,31 @@
         "source": "exports/test004_cross_service_identity/analysis.json#pass2"
       },
       {
-        "value": "E66BF76214D9@Wohnzimmer (2)",
+        "value": "E66BF76214D9@<DEVICE_NAME>",
         "service": "raop",
         "snapshot": "test004_pass2",
         "source": "exports/test004_cross_service_identity/analysis.json#pass2"
       },
       {
-        "value": "Wohnzimmer (2)",
+        "value": "<DEVICE_NAME>",
         "service": "companion",
         "snapshot": "test003",
         "source": "exports/test003_companion_inventory/inventory.json"
       },
       {
-        "value": "Wohnzimmer (2)",
+        "value": "<DEVICE_NAME>",
         "service": "airplay",
         "snapshot": "test003",
-        "source": "exports/test003_companion_inventory/L_airplay_Wohnzimmer_2_pass1.txt"
+        "source": "exports/test003_companion_inventory/L_airplay_<DEVICE_NAME>_2_pass1.txt"
       },
       {
-        "value": "Wohnzimmer (2)",
+        "value": "<DEVICE_NAME>",
         "service": "companion",
         "snapshot": "test001",
         "source": "exports/ota_test001_baseline_20260712_155717/L_companion_wz2.txt"
       },
       {
-        "value": "Wohnzimmer (2)",
+        "value": "<DEVICE_NAME>",
         "service": "airplay",
         "snapshot": "test001",
         "source": "exports/ota_test001_baseline_20260712_155717/L_airplay_wz2.txt"
@@ -1511,7 +1511,7 @@
         "value": "<PRIVATE_IP>",
         "service": "airplay",
         "snapshot": "test003",
-        "source": "exports/test003_companion_inventory/L_airplay_Wohnzimmer_2_pass1.txt"
+        "source": "exports/test003_companion_inventory/L_airplay_<DEVICE_NAME>_2_pass1.txt"
       },
       {
         "value": "<PRIVATE_IP>",
@@ -1569,7 +1569,7 @@
         "value": "AudioAccessory5,1",
         "service": "airplay",
         "snapshot": "test003",
-        "source": "exports/test003_companion_inventory/L_airplay_Wohnzimmer_2_pass1.txt"
+        "source": "exports/test003_companion_inventory/L_airplay_<DEVICE_NAME>_2_pass1.txt"
       },
       {
         "value": "AudioAccessory5,1",
@@ -1595,7 +1595,7 @@
         "value": "26.5",
         "service": "airplay",
         "snapshot": "test003",
-        "source": "exports/test003_companion_inventory/L_airplay_Wohnzimmer_2_pass1.txt"
+        "source": "exports/test003_companion_inventory/L_airplay_<DEVICE_NAME>_2_pass1.txt"
       },
       {
         "value": "26.5",
@@ -1635,7 +1635,7 @@
         "value": "<UUID>",
         "service": "airplay",
         "snapshot": "test003",
-        "source": "exports/test003_companion_inventory/L_airplay_Wohnzimmer_2_pass1.txt"
+        "source": "exports/test003_companion_inventory/L_airplay_<DEVICE_NAME>_2_pass1.txt"
       },
       {
         "value": "<UUID>",
@@ -1673,7 +1673,7 @@
         "value": "24d15c8c6ae6a7dcb1e47054041b5fb6d9cd2fdee87ab93fb92dd2b3ba98ac13",
         "service": "airplay",
         "snapshot": "test003",
-        "source": "exports/test003_companion_inventory/L_airplay_Wohnzimmer_2_pass1.txt"
+        "source": "exports/test003_companion_inventory/L_airplay_<DEVICE_NAME>_2_pass1.txt"
       },
       {
         "value": "24d15c8c6ae6a7dcb1e47054041b5fb6d9cd2fdee87ab93fb92dd2b3ba98ac13",
@@ -1699,7 +1699,7 @@
         "value": "1.1",
         "service": "airplay",
         "snapshot": "test003",
-        "source": "exports/test003_companion_inventory/L_airplay_Wohnzimmer_2_pass1.txt"
+        "source": "exports/test003_companion_inventory/L_airplay_<DEVICE_NAME>_2_pass1.txt"
       },
       {
         "value": "1.1",
@@ -1725,7 +1725,7 @@
         "value": "<UUID>",
         "service": "airplay",
         "snapshot": "test003",
-        "source": "exports/test003_companion_inventory/L_airplay_Wohnzimmer_2_pass1.txt"
+        "source": "exports/test003_companion_inventory/L_airplay_<DEVICE_NAME>_2_pass1.txt"
       },
       {
         "value": "<UUID>",
@@ -2075,7 +2075,7 @@
         "value": "950.7.1",
         "service": "airplay",
         "snapshot": "test003",
-        "source": "exports/test003_companion_inventory/L_airplay_Wohnzimmer_2_pass1.txt"
+        "source": "exports/test003_companion_inventory/L_airplay_<DEVICE_NAME>_2_pass1.txt"
       },
       {
         "value": "950.7.1",
@@ -2127,7 +2127,7 @@
         "value": "1",
         "service": "airplay",
         "snapshot": "test003",
-        "source": "exports/test003_companion_inventory/L_airplay_Wohnzimmer_2_pass1.txt"
+        "source": "exports/test003_companion_inventory/L_airplay_<DEVICE_NAME>_2_pass1.txt"
       },
       {
         "value": "1",

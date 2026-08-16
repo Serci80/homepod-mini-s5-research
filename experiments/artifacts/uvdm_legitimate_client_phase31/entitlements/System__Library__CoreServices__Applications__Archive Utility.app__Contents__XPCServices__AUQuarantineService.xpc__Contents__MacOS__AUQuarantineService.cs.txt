@@ -1,0 +1,21 @@
+Executable=/System/Library/CoreServices/Applications/Archive Utility.app/Contents/XPCServices/AUQuarantineService.xpc/Contents/MacOS/AUQuarantineService
+Identifier=com.apple.archiveutility.auquarantineservice
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=773 flags=0x0(none) hashes=13+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=78bac199fb5b630c1fed9f5c35da6b8762a4c207
+CandidateCDHashFull sha256=78bac199fb5b630c1fed9f5c35da6b8762a4c207f2909e0a155f8022f8f57c5e
+Hash choices=sha256
+CMSDigest=78bac199fb5b630c1fed9f5c35da6b8762a4c207f2909e0a155f8022f8f57c5e
+CMSDigestType=2
+CDHash=78bac199fb5b630c1fed9f5c35da6b8762a4c207
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:20:32 AM
+Info.plist entries=21
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=92

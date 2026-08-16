@@ -1,0 +1,21 @@
+Executable=/System/Applications/FaceTime.app/Contents/PlugIns/FaceTimeCatalyst.docktileplugin/Contents/MacOS/FaceTimeCatalyst
+Identifier=com.apple.FaceTimeCatalyst-docktileplugin
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=642 flags=0x0(none) hashes=13+3 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=198c5cabd5f8353f9d6af9f01b3d0626627409a4
+CandidateCDHashFull sha256=198c5cabd5f8353f9d6af9f01b3d0626627409a416ccf528a0a10c73584079fe
+Hash choices=sha256
+CMSDigest=198c5cabd5f8353f9d6af9f01b3d0626627409a416ccf528a0a10c73584079fe
+CMSDigestType=2
+CDHash=198c5cabd5f8353f9d6af9f01b3d0626627409a4
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=14 Nov 2025 at 8:33:37 AM
+Info.plist entries=21
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=92

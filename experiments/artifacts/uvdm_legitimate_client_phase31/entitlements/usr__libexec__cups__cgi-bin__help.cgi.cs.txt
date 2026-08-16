@@ -1,0 +1,21 @@
+Executable=/usr/libexec/cups/cgi-bin/help.cgi
+Identifier=com.apple.help
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=871 flags=0x0(none) hashes=22+2 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=b60e1aebf59c020f70a124f402e7c825039ac686
+CandidateCDHashFull sha256=b60e1aebf59c020f70a124f402e7c825039ac6866e1ec280ece1cc1cecbd1ec6
+Hash choices=sha256
+CMSDigest=b60e1aebf59c020f70a124f402e7c825039ac6866e1ec280ece1cc1cecbd1ec6
+CMSDigestType=2
+CDHash=b60e1aebf59c020f70a124f402e7c825039ac686
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 4:57:22 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=64

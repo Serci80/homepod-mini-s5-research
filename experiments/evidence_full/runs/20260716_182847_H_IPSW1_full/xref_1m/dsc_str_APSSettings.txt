@@ -1,0 +1,10 @@
+   • Searching for strings: APSSettings
+0x0: "_getAPSSettingsGetInt64SymbolLoc"	offset=0x9a779c4	mapping=sub_cache (.symbols)
+0x0: "_getAPSSettingsGetInt64SymbolLoc.ptr"	offset=0x9afc875	mapping=sub_cache (.symbols)
+0x0: "___APSSettingsIsFeatureEnabled_block_invoke"	offset=0xd535671	mapping=sub_cache (.symbols)
+0x0: "_APSSettingsIsFeatureEnabled.sFeatureCacheOnce"	offset=0xd542dbf	mapping=sub_cache (.symbols)
+0x18ccfd176: "APSSettingsGetInt64"	image=iTunesCloud
+0x209192625: "_APSSettingsCopyKeys"	image=libobjc.A.dylib
+0x21bdb7ff9: "_APSSettingsGetInt64"	image=libLLVM.dylib
+0x21bdb9a63: "_APSSettingsGetInt64IfPresent"	image=libLLVM.dylib
+0x198b49992: "APSSettingsSetUseXPCHelper"	image=AirPlaySupport

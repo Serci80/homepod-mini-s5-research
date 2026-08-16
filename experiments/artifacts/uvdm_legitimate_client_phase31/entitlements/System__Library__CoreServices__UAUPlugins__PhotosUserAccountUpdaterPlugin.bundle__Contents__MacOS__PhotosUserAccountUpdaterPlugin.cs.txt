@@ -1,0 +1,21 @@
+Executable=/System/Library/CoreServices/UAUPlugins/PhotosUserAccountUpdaterPlugin.bundle/Contents/MacOS/PhotosUserAccountUpdaterPlugin
+Identifier=com.apple.Photos.PhotosUserAccountUpdaterPlugin
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=648 flags=0x0(none) hashes=13+3 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=d76883f9a1af933f2c620e9f352d4a9d30e1b43c
+CandidateCDHashFull sha256=d76883f9a1af933f2c620e9f352d4a9d30e1b43ce994e42af555e761626dfacf
+Hash choices=sha256
+CMSDigest=d76883f9a1af933f2c620e9f352d4a9d30e1b43ce994e42af555e761626dfacf
+CMSDigestType=2
+CDHash=d76883f9a1af933f2c620e9f352d4a9d30e1b43c
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=11 Nov 2025 at 9:31:01 AM
+Info.plist entries=21
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=96

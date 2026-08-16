@@ -1,0 +1,60 @@
+ChannelDemoController
+isSourceAirPlay
+Could not launch ChannelDemoCap: %@
+Found %s in obliteration or oblit-begins. Enabling demo mode.
+%@HPKronoApp: needsFade: fadeMode: %lu ending at %@
+%@Setting AirPlaySettings restricted to people on the same network
+%@Initial Home airplay MinUserPrivilege setting state = %ld
+%@Initial Home airplay P2P setting state = %d
+%@Disabling HomeKit Airplay access control 
+%@SBAccessControlManager: AirplayP2P value is = %d
+%@AirplaySetPassword set notification
+%@Submitting CA Metric for Airplay privilege level changed to :%ld
+%@Disabling AirPlay P2P
+%@Error retrieving value of Airplaysettings %@
+%@Note Restoring Airplay P2P Settings since HomeKit sync isn't complete, error %@
+%@Triggering Smart Play since activity is idle and retail demo profile is enabled
+%@Requestor with id '%@' requests subsystem '%@' %@
+%@activity '%@' requests subsystem '%@' %@
+%@Flipping main switch for subsystem '%@' to %@
+%@_activityManager.enableBootSpinner = %d
+%@Profile identifier matches for retail demo ? %d
+%@Setting Store Demo Mode (defaults write %@ %@ %d)
+%@StoreDemoMode Status..%d
+%@Registered for AirPlay's StopTightSyncBuddy notification
+%@Failed to register for AirPlay's StopTightSyncBuddy notification
+ChannelDemoController
+com.apple.ChannelDemoCap
+com.apple.SoundBoardFramework.ChannelDemoController
+com.apple.channeldemocontroller.queue
+com.apple.HomePodCannedDemo
+ChannelDemoMPNList.plist
+-[SBAccessControlManager getHomeAirplaySettings:]
+com.apple.airplay
+-[SBAccessControlManager airplayMinimumMediaUserPrivilegeHandler:]
+sb_airplayp2p_control
+-[SBAccessControlManager _restoreAirPlayP2PSettingsFromHomeKit]
+com.apple.airplay.isPlayingAmbientAudioChanged
+-[HPAAirplayAmbientAudio initWithActivityDelegate:managerAdapter:]_block_invoke
+HPAAirplayAmbientAudio.m
+token == weakSelf.airplayisPlayingAmbientAudioToken
+-[HPAAirplayAmbientAudio initWithActivityDelegate:managerAdapter:]
+com.apple.airplay.AmbientAudioGlitched
+AirplayAmbientAudio
+AirplayAmbientAudio Running
+airplayisPlayingAmbientAudio
+-[HPAAirplayAmbientAudio _updateAirplayAmbientAudioState]
+-[HPAAirplayAmbientAudio _handleGlitchNotification]
+HPAAirplayAmbientAudio
+-[SBAppleRetailModeManager _restoreToRetailStoreDemoMode]
+com.apple.SoundBoard.FinishedInitializeActivityManager
+com.apple.soundboard.HPActivityManager.activitystackop
+com.apple.soundboard.HPActivityManager.interaction
+com.apple.soundboard.HPActivityManager.ambienceResponder
+-[HPActivityManager initWithDelegate:theActivities:buttonInterface:tuningExposer:managerAdapter:]
+-[HPActivityManager setEnableBootSpinner:]
+-[HPActivityManager _handleActivity:activationRequest:]
+-[HPActivityManager _handleActivityActivate:]
+-[HPActivityManager _handleActivityInactivate:]
+-[HPActivityManager _launchForegroundActivity:dismissActivity:]
+-[HPActivityManager _foregroundActivity:]

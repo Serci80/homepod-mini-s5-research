@@ -1,0 +1,19 @@
+Executable=/Applications/Apple Configurator.app/Contents/Frameworks/ConfigurationUtilityKit.framework/Versions/A/XPCServices/com.apple.configurator.xpc.AirTrafficService.xpc/Contents/MacOS/com.apple.configurator.xpc.AirTrafficService
+Identifier=com.apple.configurator.xpc.AirTrafficService
+Format=bundle with Mach-O universal (x86_64 arm64)
+CodeDirectory v=20400 size=656 flags=0x2000(library-validation) hashes=9+7 location=embedded
+Hash type=sha256 size=32
+CandidateCDHash sha256=9ab0c9a832b2c713874b3bbcc75744695cf1046c
+CandidateCDHashFull sha256=9ab0c9a832b2c713874b3bbcc75744695cf1046cc6fe0c215ec1661ed405a64f
+Hash choices=sha256
+CMSDigest=9ab0c9a832b2c713874b3bbcc75744695cf1046cc6fe0c215ec1661ed405a64f
+CMSDigestType=2
+CDHash=9ab0c9a832b2c713874b3bbcc75744695cf1046c
+Signature size=4710
+Authority=Apple Mac OS Application Signing
+Authority=Apple Worldwide Developer Relations Certification Authority
+Authority=Apple Root CA
+Info.plist entries=24
+TeamIdentifier=4WXS7A4F54
+Sealed Resources version=2 rules=13 files=10
+Internal requirements count=1 size=244

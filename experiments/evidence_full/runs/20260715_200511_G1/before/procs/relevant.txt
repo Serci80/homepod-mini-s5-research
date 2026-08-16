@@ -1,0 +1,11 @@
+<USER>              469   0,6  0,3 435398496  68224   ??  S     5:21     1:08.37 /usr/libexec/sharingd
+_usbmuxd           810   0,0  0,0 435308336   4496   ??  Ss    5:21     0:00.02 /Library/Apple/System/Library/PrivateFrameworks/RemotePairing.framework/Versions/A/Resources/bin/RemotePairingDataVaultHelper
+<USER>              786   0,0  0,1 435386096  30480   ??  S     5:21     0:28.42 /Library/Developer/PrivateFrameworks/CoreDevice.framework/Versions/A/XPCServices/CoreDeviceService.xpc/Contents/MacOS/CoreDeviceService
+<USER>              735   0,0  0,1 435364880  17584   ??  S     5:21     0:00.08 /System/Library/CoreServices/AirPlayUIAgent.app/Contents/MacOS/AirPlayUIAgent --launchd
+_fpsd              717   0,0  0,1 435333472  15152   ??  Ss    5:21     0:00.09 /System/Library/PrivateFrameworks/CoreFP.framework/Versions/A/fairplayd
+_fpsd              714   0,0  0,1 435391696  26064   ??  Ss    5:21     0:02.18 /usr/libexec/fairplaydeviceidentityd
+<USER>              489   0,0  0,2 435367312  54288   ??  S     5:21     0:01.15 /System/Library/PrivateFrameworks/HomeKitDaemon.framework/Support/homed
+_usbmuxd           141   0,0  0,0 435365584  11280   ??  Ss    5:21     0:00.72 /System/Library/PrivateFrameworks/MobileDevice.framework/Versions/A/Resources/usbmuxd -launchd
+root               101   0,0  0,1 435362128  14784   ??  Ss    5:21     0:00.64 /System/Library/PrivateFrameworks/MediaRemote.framework/Support/mediaremoted
+root               165   0,0  0,1 435324016  12768   ??  Ss    5:21     0:01.91 /usr/libexec/AirPlayXPCHelper
+root               115   0,0  0,0 435355952  11232   ??  Ss    5:21     0:02.79 /usr/libexec/remoted

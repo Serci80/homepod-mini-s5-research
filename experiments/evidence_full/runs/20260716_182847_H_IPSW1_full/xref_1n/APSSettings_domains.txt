@@ -1,0 +1,9 @@
+==== 0x1f379c0f0 → 0x198b49a40 ====
+   • Address location          dylib=/System/Library/PrivateFrameworks/AirPlaySupport.framework/AirPlaySupport section=__TEXT.__cstring
+0x198b49a40: "wirelessdisplay_enable_timestamps_diagnostic"
+==== 0x1f379c0b0 → 0x198b499c1 ====
+   • Address location          dylib=/System/Library/PrivateFrameworks/AirPlaySupport.framework/AirPlaySupport section=__TEXT.__cstring
+0x198b499c1: "com.apple.coremedia"
+==== 0x1f379ac70 → 0x198b41432 ====
+   • Address location          dylib=/System/Library/PrivateFrameworks/AirPlaySupport.framework/AirPlaySupport section=__TEXT.__cstring
+0x198b41432: "com.apple.airplay"

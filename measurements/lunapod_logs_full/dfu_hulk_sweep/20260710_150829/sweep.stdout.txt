@@ -1,0 +1,234 @@
+SWEEP_START stamp=20260710_150829 mode=interactive
+LOGDIR=/Users/<USER>/Desktop/LunaPod_Export/logs/dfu_hulk_sweep/20260710_150829
+BASELINE_PID=0x12b0
+Constraints: no Restore click, no firmware, no exploit
+
+INTERACTIVE HULK MODE — Operator am Terminal (/dev/tty) erforderlich.
+Strg+C zum Abbrechen.
+
+
+====================================
+TEST T00 — Baseline
+Keine Aktion am Gerät.
+Nur Normalzustand messen (30 s).
+
+Bereit? ENTER drücken.
+====================================
+
+>>> Beobachtung: 30s @ 0.2s Intervall
+>>> Log: /Users/<USER>/Desktop/LunaPod_Export/logs/dfu_hulk_sweep/20260710_150829/T00_baseline.watch.txt
+    Countdown:  30 s       Countdown:  29 s       Countdown:  28 s       Countdown:  27 s       Countdown:  26 s       Countdown:  25 s       Countdown:  24 s       Countdown:  23 s       Countdown:  22 s       Countdown:  21 s       Countdown:  20 s       Countdown:  19 s       Countdown:  18 s       Countdown:  17 s       Countdown:  16 s       Countdown:  15 s       Countdown:  14 s       Countdown:  13 s       Countdown:  12 s       Countdown:  11 s       Countdown:  10 s       Countdown:   9 s       Countdown:   8 s       Countdown:   7 s       Countdown:   6 s       Countdown:   5 s       Countdown:   4 s       Countdown:   3 s       Countdown:   2 s       Countdown:   1 s       Countdown: fertig.     
+======== TEST_REPORT T00 ========
+title=Baseline Normal USB
+time_end=2026-07-10T15:10:16Z
+
+--- Änderungen (CHANGE) ---
+(keine)
+
+--- Alerts ---
+(keine)
+
+--- Endzustand ---
+STATE ts=2026-07-10T15:09:51Z hp=present vid=0x05ac pid=0x12b0 prod=HomePod speed=na ncm=yes ifc=na apple_all=apple_dev vid=0x05ac pid=0x12b0 name=HomePod; remotectl_ncm=1 irecovery_ok=no irecovery_m=ERROR: Unable to connect to device  irecovery_q=ERROR: Unable to connect to device 
+
+--- Bewertung ---
+Kein messbarer Zustandswechsel in Beobachtungsfenstern
+======== END_REPORT T00 ========
+
+
+====================================
+TEST T-A1 — Power Cycle 10 s (Apple 108389)
+HomePod mini vom Strom trennen (Netzteil/USB-C).
+Mindestens 10 Sekunden warten.
+
+Bereit? ENTER drücken.
+====================================
+
+>>> Beobachtung: 15s @ 0.2s Intervall
+>>> Log: /Users/<USER>/Desktop/LunaPod_Export/logs/dfu_hulk_sweep/20260710_150829/T-A1_unplugged.watch.txt
+    Countdown:  15 s       Countdown:  14 s       Countdown:  13 s       Countdown:  12 s       Countdown:  11 s       Countdown:  10 s       Countdown:   9 s       Countdown:   8 s       Countdown:   7 s       Countdown:   6 s       Countdown:   5 s       Countdown:   4 s       Countdown:   3 s       Countdown:   2 s       Countdown:   1 s       Countdown: fertig.     
+
+====================================
+TEST T-A1 — Schritt 2
+HomePod wieder an Strom anschließen.
+NICHT auf Wiederherstellen in Finder klicken.
+
+Bereit? ENTER drücken.
+====================================
+
+>>> Beobachtung: 30s @ 0.2s Intervall
+>>> Log: /Users/<USER>/Desktop/LunaPod_Export/logs/dfu_hulk_sweep/20260710_150829/T-A1_replugged.watch.txt
+    Countdown:  30 s       Countdown:  29 s       Countdown:  28 s       Countdown:  27 s       Countdown:  26 s       Countdown:  25 s       Countdown:  24 s       Countdown:  23 s       Countdown:  22 s       Countdown:  21 s       Countdown:  20 s       Countdown:  19 s       Countdown:  18 s       Countdown:  17 s       Countdown:  16 s       Countdown:  15 s       Countdown:  14 s       Countdown:  13 s       Countdown:  12 s       Countdown:  11 s       Countdown:  10 s       Countdown:   9 s       Countdown:   8 s       Countdown:   7 s       Countdown:   6 s       Countdown:   5 s       Countdown:   4 s       Countdown:   3 s       Countdown:   2 s       Countdown:   1 s       Countdown: fertig.     
+!!! ALERTS in T-A1_replugged — siehe Log
+======== TEST_REPORT T-A1 ========
+title=Power cycle 10s
+time_end=2026-07-10T15:12:49Z
+
+--- Änderungen (CHANGE) ---
+CHANGE ts=2026-07-10T15:12:31Z hp=present vid=0x05ac pid=0x12b0 prod=HomePod speed=na ncm=yes ifc=na apple_all=apple_dev vid=0x05ac pid=0x12b0 name=HomePod; remotectl_ncm=1 irecovery_ok=no irecovery_m=ERROR: Unable to connect to device  irecovery_q=ERROR: Unable to connect to device 
+
+--- Alerts ---
+ALERT DEVICE_APPEAR ts=2026-07-10T15:12:31Z hp=present vid=0x05ac pid=0x12b0 prod=HomePod speed=na ncm=yes ifc=na apple_all=apple_dev vid=0x05ac pid=0x12b0 name=HomePod; remotectl_ncm=1 irecovery_ok=no irecovery_m=ERROR: Unable to connect to device  irecovery_q=ERROR: Unable to connect to device 
+
+--- Endzustand ---
+STATE ts=2026-07-10T15:11:07Z hp=absent absent prod=na speed=na ncm=no ifc=na apple_all=none remotectl_ncm=0
+
+--- Bewertung ---
+Auffällig: relevanter Zustandswechsel — Snapshots in /Users/<USER>/Desktop/LunaPod_Export/logs/dfu_hulk_sweep/20260710_150829/snapshots
+======== END_REPORT T-A1 ========
+
+
+====================================
+TEST T-A2 — Power Cycle 15 s (Apple 101607)
+HomePod vom Strom trennen.
+15 Sekunden warten (weiß-blinkend-Fix).
+
+Bereit? ENTER drücken.
+====================================
+
+>>> Beobachtung: 20s @ 0.2s Intervall
+>>> Log: /Users/<USER>/Desktop/LunaPod_Export/logs/dfu_hulk_sweep/20260710_150829/T-A2_unplugged.watch.txt
+    Countdown:  20 s       Countdown:  19 s       Countdown:  18 s       Countdown:  17 s       Countdown:  16 s       Countdown:  15 s       Countdown:  14 s       Countdown:  13 s       Countdown:  12 s       Countdown:  11 s       Countdown:  10 s       Countdown:   9 s       Countdown:   8 s       Countdown:   7 s       Countdown:   6 s       Countdown:   5 s       Countdown:   4 s       Countdown:   3 s       Countdown:   2 s       Countdown:   1 s       Countdown: fertig.     
+!!! ALERTS in T-A2_unplugged — siehe Log
+
+====================================
+TEST T-A2 — Schritt 2
+HomePod wieder anstecken.
+
+Bereit? ENTER drücken.
+====================================
+
+>>> Beobachtung: 30s @ 0.2s Intervall
+>>> Log: /Users/<USER>/Desktop/LunaPod_Export/logs/dfu_hulk_sweep/20260710_150829/T-A2_replugged.watch.txt
+    Countdown:  30 s       Countdown:  29 s       Countdown:  28 s       Countdown:  27 s       Countdown:  26 s       Countdown:  25 s       Countdown:  24 s       Countdown:  23 s       Countdown:  22 s       Countdown:  21 s       Countdown:  20 s       Countdown:  19 s       Countdown:  18 s       Countdown:  17 s       Countdown:  16 s       Countdown:  15 s       Countdown:  14 s       Countdown:  13 s       Countdown:  12 s       Countdown:  11 s       Countdown:  10 s       Countdown:   9 s       Countdown:   8 s       Countdown:   7 s       Countdown:   6 s       Countdown:   5 s       Countdown:   4 s       Countdown:   3 s       Countdown:   2 s       Countdown:   1 s       Countdown: fertig.     
+======== TEST_REPORT T-A2 ========
+title=Power cycle 15s
+time_end=2026-07-10T15:15:47Z
+
+--- Änderungen (CHANGE) ---
+CHANGE ts=2026-07-10T15:14:44Z hp=absent absent prod=na speed=na ncm=no ifc=na apple_all=apple_dev vid=0x05ac pid=0x12b0 name=HomePod; remotectl_ncm=0
+
+--- Alerts ---
+ALERT APPLE_USB_CHANGE ts=2026-07-10T15:14:44Z hp=absent absent prod=na speed=na ncm=no ifc=na apple_all=apple_dev vid=0x05ac pid=0x12b0 name=HomePod; remotectl_ncm=0
+
+--- Endzustand ---
+CHANGE ts=2026-07-10T15:14:44Z hp=absent absent prod=na speed=na ncm=no ifc=na apple_all=apple_dev vid=0x05ac pid=0x12b0 name=HomePod; remotectl_ncm=0
+
+--- Bewertung ---
+Kleinere USB/Lockdown-Änderungen ohne PID-Wechsel
+======== END_REPORT T-A2 ========
+
+
+====================================
+TEST T-A3 — USB-C Datenpfad trennen
+USB-C Kabel am Mac trennen (Gerät kann am Netzteil bleiben).
+10 Sekunden warten.
+
+Bereit? ENTER drücken.
+====================================
+
+>>> Beobachtung: 15s @ 0.2s Intervall
+>>> Log: /Users/<USER>/Desktop/LunaPod_Export/logs/dfu_hulk_sweep/20260710_150829/T-A3_usb_unplug.watch.txt
+    Countdown:  15 s       Countdown:  14 s       Countdown:  13 s       Countdown:  12 s       Countdown:  11 s       Countdown:  10 s       Countdown:   9 s       Countdown:   8 s       Countdown:   7 s       Countdown:   6 s       Countdown:   5 s       Countdown:   4 s       Countdown:   3 s       Countdown:   2 s       Countdown:   1 s       Countdown: fertig.     
+
+====================================
+TEST T-A3 — Schritt 2
+USB-C wieder an denselben Mac-Port.
+
+Bereit? ENTER drücken.
+====================================
+
+>>> Beobachtung: 30s @ 0.2s Intervall
+>>> Log: /Users/<USER>/Desktop/LunaPod_Export/logs/dfu_hulk_sweep/20260710_150829/T-A3_usb_replug.watch.txt
+    Countdown:  30 s       Countdown:  29 s       Countdown:  28 s       Countdown:  27 s       Countdown:  26 s       Countdown:  25 s       Countdown:  24 s       Countdown:  23 s       Countdown:  22 s       Countdown:  21 s       Countdown:  20 s       Countdown:  19 s       Countdown:  18 s       Countdown:  17 s       Countdown:  16 s       Countdown:  15 s       Countdown:  14 s       Countdown:  13 s       Countdown:  12 s       Countdown:  11 s       Countdown:  10 s       Countdown:   9 s       Countdown:   8 s       Countdown:   7 s       Countdown:   6 s       Countdown:   5 s       Countdown:   4 s       Countdown:   3 s       Countdown:   2 s       Countdown:   1 s       Countdown: fertig.     
+!!! ALERTS in T-A3_usb_replug — siehe Log
+======== TEST_REPORT T-A3 ========
+title=USB-C disconnect 10s
+time_end=2026-07-10T15:17:29Z
+
+--- Änderungen (CHANGE) ---
+CHANGE ts=2026-07-10T15:17:11Z hp=absent absent prod=na speed=na ncm=no ifc=na apple_all=apple_dev vid=0x05ac pid=0x12b0 name=HomePod; remotectl_ncm=0
+
+--- Alerts ---
+ALERT APPLE_USB_CHANGE ts=2026-07-10T15:17:11Z hp=absent absent prod=na speed=na ncm=no ifc=na apple_all=apple_dev vid=0x05ac pid=0x12b0 name=HomePod; remotectl_ncm=0
+
+--- Endzustand ---
+STATE ts=2026-07-10T15:16:10Z hp=absent absent prod=na speed=na ncm=no ifc=na apple_all=none remotectl_ncm=0
+
+--- Bewertung ---
+Kleinere USB/Lockdown-Änderungen ohne PID-Wechsel
+======== END_REPORT T-A3 ========
+
+
+====================================
+TEST T-B1 — Restore-Beobachtung (ohne Restore-Klick)
+USB-C mit Mac verbunden lassen.
+Orange blinkende LED notieren falls sichtbar.
+Finder darf Gerät zeigen — NICHT auf Wiederherstellen klicken.
+
+Bereit? ENTER drücken.
+====================================
+
+>>> Beobachtung: 45s @ 0.2s Intervall
+>>> Log: /Users/<USER>/Desktop/LunaPod_Export/logs/dfu_hulk_sweep/20260710_150829/T-B1_restore_observe.watch.txt
+    Countdown:  45 s       Countdown:  44 s       Countdown:  43 s       Countdown:  42 s       Countdown:  41 s       Countdown:  40 s       Countdown:  39 s       Countdown:  38 s       Countdown:  37 s       Countdown:  36 s       Countdown:  35 s       Countdown:  34 s       Countdown:  33 s       Countdown:  32 s       Countdown:  31 s       Countdown:  30 s       Countdown:  29 s       Countdown:  28 s       Countdown:  27 s       Countdown:  26 s       Countdown:  25 s       Countdown:  24 s       Countdown:  23 s       Countdown:  22 s       Countdown:  21 s       Countdown:  20 s       Countdown:  19 s       Countdown:  18 s       Countdown:  17 s       Countdown:  16 s       Countdown:  15 s       Countdown:  14 s       Countdown:  13 s       Countdown:  12 s       Countdown:  11 s       Countdown:  10 s       Countdown:   9 s       Countdown:   8 s       Countdown:   7 s       Countdown:   6 s       Countdown:   5 s       Countdown:   4 s       Countdown:   3 s       Countdown:   2 s       Countdown:   1 s       Countdown: fertig.     
+======== TEST_REPORT T-B1 ========
+title=Restore path observe
+time_end=2026-07-10T15:18:49Z
+
+--- Änderungen (CHANGE) ---
+(keine)
+
+--- Alerts ---
+(keine)
+
+--- Endzustand ---
+STATE ts=2026-07-10T15:18:11Z hp=present vid=0x05ac pid=0x12b0 prod=HomePod speed=na ncm=yes ifc=na apple_all=apple_dev vid=0x05ac pid=0x12b0 name=HomePod; remotectl_ncm=1 irecovery_ok=no irecovery_m=ERROR: Unable to connect to device  irecovery_q=ERROR: Unable to connect to device 
+
+--- Bewertung ---
+Kein messbarer Zustandswechsel in Beobachtungsfenstern
+======== END_REPORT T-B1 ========
+
+
+====================================
+TEST T-B2 — USB-C beim Boot
+HomePod vom Strom trennen.
+
+Bereit? ENTER drücken.
+====================================
+
+====================================
+TEST T-B2 — Schritt 2
+Wieder anstecken — bei weißem Spin USB-C an Mac innerhalb 5 s.
+
+Bereit? ENTER drücken.
+====================================
+
+>>> Beobachtung: 45s @ 0.2s Intervall
+>>> Log: /Users/<USER>/Desktop/LunaPod_Export/logs/dfu_hulk_sweep/20260710_150829/T-B2_boot_usb.watch.txt
+    Countdown:  45 s       Countdown:  44 s       Countdown:  43 s       Countdown:  42 s       Countdown:  41 s       Countdown:  40 s       Countdown:  39 s       Countdown:  38 s       Countdown:  37 s       Countdown:  36 s       Countdown:  35 s       Countdown:  34 s       Countdown:  33 s       Countdown:  32 s       Countdown:  31 s       Countdown:  30 s       Countdown:  29 s       Countdown:  28 s       Countdown:  27 s       Countdown:  26 s       Countdown:  25 s       Countdown:  24 s       Countdown:  23 s       Countdown:  22 s       Countdown:  21 s       Countdown:  20 s       Countdown:  19 s       Countdown:  18 s       Countdown:  17 s       Countdown:  16 s       Countdown:  15 s       Countdown:  14 s       Countdown:  13 s       Countdown:  12 s       Countdown:  11 s       Countdown:  10 s       Countdown:   9 s       Countdown:   8 s       Countdown:   7 s       Countdown:   6 s       Countdown:   5 s       Countdown:   4 s       Countdown:   3 s       Countdown:   2 s       Countdown:   1 s       Countdown: fertig.     
+!!! ALERTS in T-B2_boot_usb — siehe Log
+======== TEST_REPORT T-B2 ========
+title=USB-C at boot
+time_end=2026-07-10T15:20:04Z
+
+--- Änderungen (CHANGE) ---
+CHANGE ts=2026-07-10T15:19:45Z hp=absent absent prod=na speed=na ncm=no ifc=na apple_all=apple_dev vid=0x05ac pid=0x12b0 name=HomePod; remotectl_ncm=0
+
+--- Alerts ---
+ALERT APPLE_USB_CHANGE ts=2026-07-10T15:19:45Z hp=absent absent prod=na speed=na ncm=no ifc=na apple_all=apple_dev vid=0x05ac pid=0x12b0 name=HomePod; remotectl_ncm=0
+
+--- Endzustand ---
+CHANGE ts=2026-07-10T15:19:45Z hp=absent absent prod=na speed=na ncm=no ifc=na apple_all=apple_dev vid=0x05ac pid=0x12b0 name=HomePod; remotectl_ncm=0
+
+--- Bewertung ---
+Kleinere USB/Lockdown-Änderungen ohne PID-Wechsel
+======== END_REPORT T-B2 ========
+
+
+====================================
+TEST T-C1 — Manueller Factory Reset (Apple 108389)
+HomePod vom Strom trennen.
+
+Bereit? ENTER drücken.
+====================================

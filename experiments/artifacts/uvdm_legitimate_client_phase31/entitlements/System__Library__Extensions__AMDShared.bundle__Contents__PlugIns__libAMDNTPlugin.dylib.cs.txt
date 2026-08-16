@@ -1,0 +1,21 @@
+Executable=/System/Library/Extensions/AMDShared.bundle/Contents/PlugIns/libAMDNTPlugin.dylib
+Identifier=com.apple.libAMDNTPlugin
+Format=Mach-O thin (x86_64h)
+CodeDirectory v=20400 size=1425 flags=0x0(none) hashes=39+2 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=cd1c9076e944eba4d37405bda55c15c1a5a23c8b
+CandidateCDHashFull sha256=cd1c9076e944eba4d37405bda55c15c1a5a23c8b3ba843a319f7efc1cdfea874
+Hash choices=sha256
+CMSDigest=cd1c9076e944eba4d37405bda55c15c1a5a23c8b3ba843a319f7efc1cdfea874
+CMSDigestType=2
+CDHash=cd1c9076e944eba4d37405bda55c15c1a5a23c8b
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=19 Nov 2025 at 6:35:12 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=72

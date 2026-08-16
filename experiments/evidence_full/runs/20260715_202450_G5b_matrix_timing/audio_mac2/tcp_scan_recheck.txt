@@ -1,0 +1,24 @@
+=== MAC2 TCP recheck 2026-07-15T18:56:25Z ===
+targets_ips=<PRIVATE_IP> <PRIVATE_IP>
+ports=7000 7001 49152 49153 65266
+
+--- <PRIVATE_IP> ---
+port 7000: CLOSED_or_REFUSED | nc: nc: connectx to <PRIVATE_IP> port 7000 (tcp) failed: Connection refused
+port 7001: CLOSED_or_REFUSED | nc: nc: connectx to <PRIVATE_IP> port 7001 (tcp) failed: Connection refused
+port 49152: CLOSED_or_REFUSED | nc: Connection to <PRIVATE_IP> port 49152 [tcp/*] succeeded!
+port 49153: CLOSED_or_REFUSED | nc: Connection to <PRIVATE_IP> port 49153 [tcp/*] succeeded!
+port 65266: CLOSED_or_REFUSED | nc: Connection to <PRIVATE_IP> port 65266 [tcp/*] succeeded!
+
+--- RTSP OPTIONS <PRIVATE_IP>:7000 ---
+RTSP_ERROR: ConnectionRefusedError: [Errno 61] Connection refused
+
+--- <PRIVATE_IP> ---
+port 7000: CLOSED_or_REFUSED | nc: nc: connectx to <PRIVATE_IP> port 7000 (tcp) failed: Connection refused
+port 7001: CLOSED_or_REFUSED | nc: nc: connectx to <PRIVATE_IP> port 7001 (tcp) failed: Connection refused
+port 49152: CLOSED_or_REFUSED | nc: Connection to <PRIVATE_IP> port 49152 [tcp/*] succeeded!
+port 49153: CLOSED_or_REFUSED | nc: Connection to <PRIVATE_IP> port 49153 [tcp/*] succeeded!
+port 65266: CLOSED_or_REFUSED | nc: Connection to <PRIVATE_IP> port 65266 [tcp/*] succeeded!
+
+--- RTSP OPTIONS <PRIVATE_IP>:7000 ---
+RTSP_ERROR: ConnectionRefusedError: [Errno 61] Connection refused
+

@@ -1,0 +1,21 @@
+Executable=/System/Library/PrivateFrameworks/AOSKit.framework/Versions/A/XPCServices/com.apple.iCloudHelper.xpc/Contents/MacOS/com.apple.iCloudHelper
+Identifier=com.apple.iCloudHelper
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=1391 flags=0x0(none) hashes=33+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=9cf5ad1521cef2f4095bd1789ac71eb91e39678a
+CandidateCDHashFull sha256=9cf5ad1521cef2f4095bd1789ac71eb91e39678a4d468baea2c276ebdcd7638b
+Hash choices=sha256
+CMSDigest=9cf5ad1521cef2f4095bd1789ac71eb91e39678a4d468baea2c276ebdcd7638b
+CMSDigestType=2
+CDHash=9cf5ad1521cef2f4095bd1789ac71eb91e39678a
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 7:34:40 AM
+Info.plist entries=24
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=72

@@ -1,0 +1,195 @@
+Collecting pymobiledevice3
+  Downloading pymobiledevice3-9.36.0-py3-none-any.whl (1.0 MB)
+Collecting psutil
+  Downloading psutil-7.2.2-cp36-abi3-macosx_11_0_arm64.whl (129 kB)
+Collecting pyimg4>=0.8.8
+  Downloading pyimg4-0.8.8-py3-none-any.whl (16 kB)
+Collecting plumbum
+  Downloading plumbum-2.0.1-py3-none-any.whl (164 kB)
+Collecting construct>=2.9.29
+  Downloading construct-2.10.70-py3-none-any.whl (63 kB)
+Collecting typer-injector>=0.2.0
+  Downloading typer_injector-0.3.0-py3-none-any.whl (7.6 kB)
+Requirement already satisfied: wsproto in /Users/<USER>/Library/Python/3.9/lib/python/site-packages (from pymobiledevice3) (1.2.0)
+Collecting IPython
+  Downloading ipython-8.18.1-py3-none-any.whl (808 kB)
+Collecting daemonize
+  Downloading daemonize-2.5.0-py2.py3-none-any.whl (5.2 kB)
+Collecting ipsw_parser>=1.6.0
+  Downloading ipsw_parser-1.7.3-py3-none-any.whl (39 kB)
+Collecting pykdebugparser>=1.2.7
+  Downloading pykdebugparser-1.2.8-py2.py3-none-any.whl (77 kB)
+Requirement already satisfied: packaging in /Users/<USER>/Library/Python/3.9/lib/python/site-packages (from pymobiledevice3) (25.0)
+Collecting pytun-pmd3>=3.0.3
+  Downloading pytun_pmd3-3.0.3-py3-none-any.whl (766 kB)
+Collecting pyiosbackup>=0.2.4
+  Downloading pyiosbackup-0.2.4-py3-none-any.whl (38 kB)
+Collecting parameter_decorators
+  Downloading parameter_decorators-0.0.2-py2.py3-none-any.whl (30 kB)
+Collecting qh3<2,>=1.0.0
+  Downloading qh3-1.9.4-cp37-abi3-macosx_10_12_x86_64.macosx_11_0_arm64.macosx_10_12_universal2.whl (4.4 MB)
+Collecting construct-typing>=0.7.0
+  Downloading construct_typing-0.7.0-py3-none-any.whl (24 kB)
+Collecting Pillow
+  Downloading pillow-11.3.0-cp39-cp39-macosx_11_0_arm64.whl (4.7 MB)
+Collecting tqdm
+  Downloading tqdm-4.68.4-py3-none-any.whl (676 kB)
+Collecting python-pcapng>=2.1.1
+  Downloading python_pcapng-2.1.1-py3-none-any.whl (33 kB)
+Collecting defusedxml
+  Downloading defusedxml-0.7.1-py2.py3-none-any.whl (25 kB)
+Requirement already satisfied: uvicorn>=0.15.0 in /Users/<USER>/Library/Python/3.9/lib/python/site-packages (from pymobiledevice3) (0.34.3)
+Collecting gpxpy!=1.6.0,<1.7.0
+  Downloading gpxpy-1.6.2-py3-none-any.whl (42 kB)
+Collecting cryptography>=41.0.1
+  Downloading cryptography-49.0.0-cp39-abi3-macosx_11_0_arm64.whl (4.0 MB)
+Collecting xonsh
+  Downloading xonsh-0.19.9-py39-none-any.whl (637 kB)
+Collecting pygments
+  Downloading pygments-2.20.0-py3-none-any.whl (1.2 MB)
+Collecting ifaddr
+  Downloading ifaddr-0.2.0-py3-none-any.whl (12 kB)
+Collecting srptools
+  Downloading srptools-1.0.1-py2.py3-none-any.whl (13 kB)
+Collecting opack2
+  Downloading opack2-0.0.1-py3-none-any.whl (29 kB)
+Collecting developer_disk_image>=0.0.2
+  Downloading developer_disk_image-0.2.0-py3-none-any.whl (4.6 kB)
+Collecting typer<0.24.0,>=0.23.2
+  Downloading typer-0.23.2-py3-none-any.whl (56 kB)
+Collecting hexdump
+  Downloading hexdump-3.3.zip (12 kB)
+Collecting pycrashreport>=2.0.0
+  Downloading pycrashreport-2.0.0-py3-none-any.whl (34 kB)
+Collecting bpylist2>=4.0.1
+  Downloading bpylist2-4.1.1-py3-none-any.whl (16 kB)
+Collecting inquirer3>=0.6.0
+  Downloading inquirer3-0.6.1-py3-none-any.whl (18 kB)
+Collecting coloredlogs
+  Downloading coloredlogs-15.0.1-py2.py3-none-any.whl (46 kB)
+Collecting asn1
+  Downloading asn1-3.3.0-py2.py3-none-any.whl (17 kB)
+Collecting hyperframe
+  Downloading hyperframe-6.1.0-py3-none-any.whl (13 kB)
+Collecting sslpsk-pmd3>=1.0.3
+  Downloading sslpsk_pmd3-1.0.3-cp39-cp39-macosx_11_0_arm64.whl (25 kB)
+Collecting fastapi>=0.93.0
+  Downloading fastapi-0.128.8-py3-none-any.whl (103 kB)
+Collecting pyusb>=1.2.1
+  Downloading pyusb-1.3.1-py3-none-any.whl (58 kB)
+Collecting pmd-pytcp>=0.1.0
+  Downloading pmd_pytcp-0.1.0-py3-none-any.whl (755 kB)
+Collecting pygnuutils>=0.0.7
+  Downloading pygnuutils-0.1.1-py3-none-any.whl (46 kB)
+Collecting prompt_toolkit
+  Downloading prompt_toolkit-3.0.52-py3-none-any.whl (391 kB)
+Requirement already satisfied: requests in /Users/<USER>/Library/Python/3.9/lib/python/site-packages (from pymobiledevice3) (2.32.5)
+Requirement already satisfied: typing_extensions>=4.6.0 in /Users/<USER>/Library/Python/3.9/lib/python/site-packages (from construct-typing>=0.7.0->pymobiledevice3) (4.15.0)
+Collecting cffi>=2.0.0
+  Downloading cffi-2.0.0-cp39-cp39-macosx_11_0_arm64.whl (180 kB)
+Collecting pycparser
+  Downloading pycparser-2.23-py3-none-any.whl (118 kB)
+Requirement already satisfied: starlette<1.0.0,>=0.40.0 in /Users/<USER>/Library/Python/3.9/lib/python/site-packages (from fastapi>=0.93.0->pymobiledevice3) (0.46.2)
+Collecting annotated-doc>=0.0.2
+  Downloading annotated_doc-0.0.4-py3-none-any.whl (5.3 kB)
+Collecting pydantic>=2.7.0
+  Downloading pydantic-2.13.4-py3-none-any.whl (472 kB)
+Collecting typing-inspection>=0.4.2
+  Downloading typing_inspection-0.4.2-py3-none-any.whl (14 kB)
+Collecting blessed<2.0.0,>=1.20.0
+  Downloading blessed-1.47.0-py3-none-any.whl (131 kB)
+Collecting editor<2.0.0,>=1.6.6
+  Downloading editor-1.6.6-py3-none-any.whl (4.0 kB)
+Collecting readchar<5.0.0,>=4.0.6
+  Downloading readchar-4.2.2-py3-none-any.whl (9.4 kB)
+Collecting jinxed<3,>=2.1
+  Downloading jinxed-2.1.0-py2.py3-none-any.whl (104 kB)
+Collecting wcwidth>=0.8.1
+  Downloading wcwidth-0.8.2-py3-none-any.whl (323 kB)
+Collecting runs
+  Downloading runs-1.2.2-py3-none-any.whl (7.0 kB)
+Collecting xmod
+  Downloading xmod-1.8.1-py3-none-any.whl (4.6 kB)
+Collecting remotezip2
+  Downloading remotezip2-0.0.2-py3-none-any.whl (6.1 kB)
+Collecting pmd-net-addr==0.0.2
+  Downloading pmd_net_addr-0.0.2-py3-none-any.whl (69 kB)
+Collecting pmd-net-proto==0.0.2
+  Downloading pmd_net_proto-0.0.2-py3-none-any.whl (500 kB)
+Collecting pydantic-core==2.46.4
+  Downloading pydantic_core-2.46.4-cp39-cp39-macosx_11_0_arm64.whl (2.0 MB)
+Collecting annotated-types>=0.6.0
+  Downloading annotated_types-0.7.0-py3-none-any.whl (13 kB)
+Requirement already satisfied: click in /Users/<USER>/Library/Python/3.9/lib/python/site-packages (from pygnuutils>=0.0.7->pymobiledevice3) (8.1.7)
+Collecting apple-compress>=0.2.3
+  Downloading apple_compress-0.2.3-py3-none-any.whl (6.2 kB)
+Collecting asn1
+  Downloading asn1-2.8.0-py2.py3-none-any.whl (10 kB)
+Collecting pycryptodome>=3.18.0
+  Downloading pycryptodome-3.23.0-cp37-abi3-macosx_10_9_universal2.whl (2.5 MB)
+Collecting pylzss==0.3.4
+  Downloading pylzss-0.3.4-cp39-cp39-macosx_11_0_arm64.whl (21 kB)
+Collecting loguru<0.8.0,>=0.7.2
+  Downloading loguru-0.7.3-py3-none-any.whl (61 kB)
+Collecting enum-compat
+  Downloading enum_compat-0.0.3-py3-none-any.whl (1.3 kB)
+Collecting termcolor
+  Downloading termcolor-3.1.0-py3-none-any.whl (7.7 kB)
+Requirement already satisfied: anyio<5,>=3.6.2 in /Users/<USER>/Library/Python/3.9/lib/python/site-packages (from starlette<1.0.0,>=0.40.0->fastapi>=0.93.0->pymobiledevice3) (4.11.0)
+Requirement already satisfied: sniffio>=1.1 in /Users/<USER>/Library/Python/3.9/lib/python/site-packages (from anyio<5,>=3.6.2->starlette<1.0.0,>=0.40.0->fastapi>=0.93.0->pymobiledevice3) (1.3.1)
+Requirement already satisfied: idna>=2.8 in /Users/<USER>/Library/Python/3.9/lib/python/site-packages (from anyio<5,>=3.6.2->starlette<1.0.0,>=0.40.0->fastapi>=0.93.0->pymobiledevice3) (3.11)
+Requirement already satisfied: exceptiongroup>=1.0.2 in /Users/<USER>/Library/Python/3.9/lib/python/site-packages (from anyio<5,>=3.6.2->starlette<1.0.0,>=0.40.0->fastapi>=0.93.0->pymobiledevice3) (1.3.0)
+Collecting shellingham>=1.3.0
+  Downloading shellingham-1.5.4-py2.py3-none-any.whl (9.8 kB)
+Collecting rich>=12.3.0
+  Downloading rich-15.0.0-py3-none-any.whl (310 kB)
+Collecting markdown-it-py>=2.2.0
+  Downloading markdown_it_py-3.0.0-py3-none-any.whl (87 kB)
+Collecting mdurl~=0.1
+  Downloading mdurl-0.1.2-py3-none-any.whl (10.0 kB)
+Requirement already satisfied: h11>=0.8 in /Users/<USER>/Library/Python/3.9/lib/python/site-packages (from uvicorn>=0.15.0->pymobiledevice3) (0.16.0)
+Collecting humanfriendly>=9.1
+  Downloading humanfriendly-10.0-py2.py3-none-any.whl (86 kB)
+Collecting jedi>=0.16
+  Downloading jedi-0.19.2-py2.py3-none-any.whl (1.6 MB)
+Collecting matplotlib-inline
+  Downloading matplotlib_inline-0.2.2-py3-none-any.whl (9.5 kB)
+Collecting traitlets>=5
+  Downloading traitlets-5.15.1-py3-none-any.whl (85 kB)
+Collecting decorator
+  Downloading decorator-5.3.1-py3-none-any.whl (10 kB)
+Collecting stack-data
+  Downloading stack_data-0.6.3-py3-none-any.whl (24 kB)
+Collecting pexpect>4.3
+  Downloading pexpect-4.9.0-py2.py3-none-any.whl (63 kB)
+Collecting parso<0.9.0,>=0.8.4
+  Downloading parso-0.8.7-py2.py3-none-any.whl (107 kB)
+Collecting ptyprocess>=0.5
+  Downloading ptyprocess-0.7.0-py2.py3-none-any.whl (13 kB)
+Collecting arrow
+  Downloading arrow-1.4.0-py3-none-any.whl (68 kB)
+Collecting python-dateutil>=2.7.0
+  Downloading python_dateutil-2.9.0.post0-py2.py3-none-any.whl (229 kB)
+Collecting tzdata
+  Downloading tzdata-2026.3-py2.py3-none-any.whl (348 kB)
+Requirement already satisfied: six>=1.5 in /Applications/Xcode.app/Contents/Developer/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/site-packages (from python-dateutil>=2.7.0->arrow->opack2->pymobiledevice3) (1.15.0)
+Requirement already satisfied: urllib3<3,>=1.21.1 in /Users/<USER>/Library/Python/3.9/lib/python/site-packages (from requests->pymobiledevice3) (2.5.0)
+Requirement already satisfied: certifi>=2017.4.17 in /Users/<USER>/Library/Python/3.9/lib/python/site-packages (from requests->pymobiledevice3) (2025.10.5)
+Requirement already satisfied: charset_normalizer<4,>=2 in /Users/<USER>/Library/Python/3.9/lib/python/site-packages (from requests->pymobiledevice3) (3.4.4)
+Collecting pure-eval
+  Downloading pure_eval-0.2.3-py3-none-any.whl (11 kB)
+Collecting executing>=1.2.0
+  Downloading executing-2.2.1-py2.py3-none-any.whl (28 kB)
+Collecting asttokens>=2.1.0
+  Downloading asttokens-3.0.2-py3-none-any.whl (28 kB)
+Building wheels for collected packages: hexdump
+  Building wheel for hexdump (setup.py): started
+  Building wheel for hexdump (setup.py): finished with status 'done'
+  Created wheel for hexdump: filename=hexdump-3.3-py3-none-any.whl size=8913 sha256=1e0497482c938949ce511bf6335626931d760ecab8c8f806b799735baeca3405
+  Stored in directory: /private/var/folders/ss/0xxhmb_95hvg18r_r09vq9dw0000gn/T/cursor-sandbox-cache/43b6a831c3eb7abd271244e56ee2eacf/pip/wheels/91/40/39/0409f392f88124b0c07b4439bff985703dd0e737b5040febfb
+Successfully built hexdump
+Installing collected packages: mdurl, xmod, pygments, pycparser, markdown-it-py, loguru, enum-compat, wcwidth, tzdata, typing-inspection, traitlets, shellingham, runs, rich, python-dateutil, pylzss, pydantic-core, pycryptodome, pure-eval, ptyprocess, pmd-net-addr, parso, jinxed, humanfriendly, executing, cffi, asttokens, asn1, apple-compress, annotated-types, annotated-doc, typer, termcolor, stack-data, remotezip2, readchar, pyimg4, pydantic, prompt-toolkit, pmd-net-proto, plumbum, pexpect, matplotlib-inline, jedi, editor, decorator, cryptography, construct, coloredlogs, bpylist2, blessed, arrow, xonsh, typer-injector, tqdm, sslpsk-pmd3, srptools, qh3, pyusb, pytun-pmd3, python-pcapng, pykdebugparser, pyiosbackup, pygnuutils, pycrashreport, psutil, pmd-pytcp, Pillow, parameter-decorators, opack2, IPython, ipsw-parser, inquirer3, ifaddr, hyperframe, hexdump, gpxpy, fastapi, developer-disk-image, defusedxml, daemonize, construct-typing, pymobiledevice3
+ERROR: Could not install packages due to an OSError: [Errno 1] Operation not permitted: '/Users/<USER>/Library/Python/3.9/lib/python/site-packages/mdurl'
+
+WARNING: You are using pip version 21.2.4; however, version 26.0.1 is available.
+You should consider upgrading via the '/Applications/Xcode.app/Contents/Developer/usr/bin/python3 -m pip install --upgrade pip' command.

@@ -1,0 +1,27 @@
+=== devicectl ===
+Name             Hostname                        Identifier                             State                Model                           
+--------------   -----------------------------   ------------------------------------   ------------------   --------------------------------
+Focus-RS         Focus-RS.coredevice.local       <UUID_REDACTED>   unavailable          iPhone 16 Pro (iPhone17,1)      
+<DEVICE_NAME>   <DEVICE_NAME>-2.coredevice.local   <UUID_REDACTED>   connected (no DDI)   HomePod mini (AudioAccessory5,1)
+=== remotectl ===
+<UUID_REDACTED> ncm-1            AudioAccessory5,1 B520AP   26.5 (23L471/-) -
+<UUID_REDACTED> coredevice-2     AudioAccessory5,1 B520AP   26.5 (23L471/-) -
+=== USB HomePod ===
+NO_HOMEPOD_IN_SPUSB
+=== ifconfig NCM ===
+en12: flags=8863<UP,BROADCAST,SMART,RUNNING,SIMPLEX,MULTICAST> mtu 1500
+	options=404<VLAN_MTU,CHANNEL_IO>
+	ether <MAC_REDACTED>
+	inet6 <PRIVATE_IPV6>n12 prefixlen 64 scopeid 0x14 
+	nd6 options=201<PERFORMNUD,DAD>
+	media: autoselect
+	status: active
+---
+en13: flags=8863<UP,BROADCAST,SMART,RUNNING,SIMPLEX,MULTICAST> mtu 1500
+	options=404<VLAN_MTU,CHANNEL_IO>
+	ether <MAC_REDACTED>
+	inet6 <PRIVATE_IPV6>n13 prefixlen 64 secured scopeid 0x15 
+	inet <PRIVATE_IP> netmask 0xffff0000 broadcast <PRIVATE_IP>
+	nd6 options=201<PERFORMNUD,DAD>
+	media: autoselect (100baseTX <full-duplex>)
+	status: active

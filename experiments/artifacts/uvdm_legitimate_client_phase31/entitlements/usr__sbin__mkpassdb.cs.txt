@@ -1,0 +1,21 @@
+Executable=/usr/sbin/mkpassdb
+Identifier=com.apple.mkpassdb
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=1323 flags=0x0(none) hashes=36+2 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=ec7bf0c01ace5df8b70a6e232527aca82ccf758d
+CandidateCDHashFull sha256=ec7bf0c01ace5df8b70a6e232527aca82ccf758dd1666efee0384c81840e4999
+Hash choices=sha256
+CMSDigest=ec7bf0c01ace5df8b70a6e232527aca82ccf758dd1666efee0384c81840e4999
+CMSDigestType=2
+CDHash=ec7bf0c01ace5df8b70a6e232527aca82ccf758d
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:06:41 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=68

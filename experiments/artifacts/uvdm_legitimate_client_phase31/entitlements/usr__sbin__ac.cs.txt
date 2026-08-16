@@ -1,0 +1,21 @@
+Executable=/usr/sbin/ac
+Identifier=com.apple.ac
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=581 flags=0x0(none) hashes=13+2 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=2cc917bb323e0ee8074966f00d9d37dc696dac09
+CandidateCDHashFull sha256=2cc917bb323e0ee8074966f00d9d37dc696dac09fb2182113df51fffb0b92aac
+Hash choices=sha256
+CMSDigest=2cc917bb323e0ee8074966f00d9d37dc696dac09fb2182113df51fffb0b92aac
+CMSDigestType=2
+CDHash=2cc917bb323e0ee8074966f00d9d37dc696dac09
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 4:16:27 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=60

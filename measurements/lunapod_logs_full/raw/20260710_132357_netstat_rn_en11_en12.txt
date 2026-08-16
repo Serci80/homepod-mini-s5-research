@@ -1,0 +1,17 @@
+169.254            link#11            UCS                   en0      !
+169.254            link#21            UCSI                 en11      !
+<PRIVATE_IP>    <MAC_REDACTED>  UHLSW                en11      !
+<PRIVATE_IP>/32 link#21            UCS                  en11      !
+224.0.0/4          link#21            UmCSI                en11      !
+255.255.255.255/32 link#21            UCSI                 en11      !
+<PRIVATE_IPV6>n11/64                          link#21                                 UCI                  en11       
+<PRIVATE_IPV6>n11           <MAC_REDACTED>                       UHLI                  lo0       
+<PRIVATE_IPV6>n12/64                          link#22                                 UCI                  en12       
+<PRIVATE_IPV6>n12          <MAC_REDACTED>                       UHLI                  lo0       
+<PRIVATE_IPV6>n12          <MAC_REDACTED>                       UHLWIi               en12       
+ff00::/8                                link#21                                 UmCI                 en11       
+ff00::/8                                link#22                                 UmCI                 en12       
+ff01::%en11/32                          link#21                                 UmCI                 en11       
+ff01::%en12/32                          link#22                                 UmCI                 en12       
+ff02::%en11/32                          link#21                                 UmCI                 en11       
+ff02::%en12/32                          link#22                                 UmCI                 en12       

@@ -1,0 +1,21 @@
+Executable=/System/Library/PrivateFrameworks/AssistantServices.framework/Versions/A/XPCServices/media-indexer.xpc/Contents/MacOS/media-indexer
+Identifier=com.apple.siri.media-indexer
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=1045 flags=0x0(none) hashes=22+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=e661d7237a41cac579dbb93fd36a1a75afbc1fec
+CandidateCDHashFull sha256=e661d7237a41cac579dbb93fd36a1a75afbc1fec72b6335e39b7f3381cdce3c3
+Hash choices=sha256
+CMSDigest=e661d7237a41cac579dbb93fd36a1a75afbc1fec72b6335e39b7f3381cdce3c3
+CMSDigestType=2
+CDHash=e661d7237a41cac579dbb93fd36a1a75afbc1fec
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 9:26:19 AM
+Info.plist entries=23
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=76

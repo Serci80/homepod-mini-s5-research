@@ -1,0 +1,21 @@
+Executable=/usr/libexec/appleidsetupd
+Identifier=com.apple.appleidsetupd
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=1168 flags=0x0(none) hashes=26+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=4ccd802ffadecc664eedffc8719c3edb6c715f1c
+CandidateCDHashFull sha256=4ccd802ffadecc664eedffc8719c3edb6c715f1ce3e5f3e08716b0200910e526
+Hash choices=sha256
+CMSDigest=4ccd802ffadecc664eedffc8719c3edb6c715f1ce3e5f3e08716b0200910e526
+CMSDigestType=2
+CDHash=4ccd802ffadecc664eedffc8719c3edb6c715f1c
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 9:27:14 AM
+Info.plist entries=18
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=72

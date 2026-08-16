@@ -1,0 +1,21 @@
+Executable=/usr/sbin/scselect
+Identifier=com.apple.scselect
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=459 flags=0x0(none) hashes=9+2 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=778fdc6107bda32463df5cd6eefdc7137c4f1e1e
+CandidateCDHashFull sha256=778fdc6107bda32463df5cd6eefdc7137c4f1e1eeb4e23f6736e7cadf441d168
+Hash choices=sha256
+CMSDigest=778fdc6107bda32463df5cd6eefdc7137c4f1e1eeb4e23f6736e7cadf441d168
+CMSDigestType=2
+CDHash=778fdc6107bda32463df5cd6eefdc7137c4f1e1e
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=19 Nov 2025 at 6:39:17 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=68

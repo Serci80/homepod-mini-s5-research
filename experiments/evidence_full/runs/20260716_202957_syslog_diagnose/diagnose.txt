@@ -1,0 +1,7 @@
+product AudioAccessory5,1 version 26.5 paired True
+=== legacy syslog_relay ===
+ENTER_OK dt=0.04s
+NO_LINE_IN_8.0s (service open, silent)
+=== os_trace_relay ===
+PidList_OK n=156 dt=0.11s
+SYSLOG_ERR ConnectionResetError: Connection lost

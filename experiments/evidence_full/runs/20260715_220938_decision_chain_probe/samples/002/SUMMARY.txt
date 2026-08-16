@@ -1,0 +1,6 @@
+# decision_chain sample 2 @ 2026-07-15T20:10:07Z
+USB=0x12B0 sink=500 NCM=0/1 CD=unknown
+HostAttached=na Trusted=na External=na
+AP Browse=0 Resolve=0 flags= RAOP Browse=0
+Companion Resolve=0 port=na
+RTSP wifi=0 ncm_fe80=0 companion_ncm=0

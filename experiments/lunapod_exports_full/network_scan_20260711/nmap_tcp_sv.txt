@@ -1,0 +1,8 @@
+# Nmap 7.99 scan initiated Sat Jul 11 22:39:53 2026 as: nmap -sT -sV -Pn -oN /Users/<USER>/Desktop/LunaPod_Export/exports/network_scan_20260711/nmap_tcp_sv.txt -oX /Users/<USER>/Desktop/LunaPod_Export/exports/network_scan_20260711/nmap_tcp_sv.xml <PRIVATE_IP>
+Nmap scan report for <PRIVATE_IP>
+Host is up (0.00s latency).
+All 1000 scanned ports on <PRIVATE_IP> are in ignored states.
+Not shown: 1000 filtered tcp ports (host-unreach)
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Sat Jul 11 22:39:54 2026 -- 1 IP address (1 host up) scanned in 0.97 seconds

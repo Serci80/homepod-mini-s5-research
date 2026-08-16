@@ -1,0 +1,20 @@
+Executable=/usr/libexec/cryptexd
+Identifier=com.apple.security.cryptexd
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=7060 flags=0x2000(library-validation) hashes=210+7 location=embedded
+Hash type=sha256 size=32
+CandidateCDHash sha256=1c9b76dd3f4f92b316d4dbf6b901ad1c14020aaa
+CandidateCDHashFull sha256=1c9b76dd3f4f92b316d4dbf6b901ad1c14020aaa55652c846f7607c9a8f1cb36
+Hash choices=sha256
+CMSDigest=1c9b76dd3f4f92b316d4dbf6b901ad1c14020aaa55652c846f7607c9a8f1cb36
+CMSDigestType=2
+CDHash=1c9b76dd3f4f92b316d4dbf6b901ad1c14020aaa
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 6:04:22 AM
+Info.plist entries=18
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=76

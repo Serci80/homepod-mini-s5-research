@@ -1,0 +1,7 @@
+run_id=20260722_180049_hboot014_bootedos_obs
+started=2026-07-22T18:01:01+02:00
+host=MacBook-Air-von-<USER>-2.local
+policy=observation_only_no_writes
+system_profiler_bytes=       0
+lockdown_async_api_not_reprobed_this_step=1
+finished=2026-07-22T18:02:27+02:00

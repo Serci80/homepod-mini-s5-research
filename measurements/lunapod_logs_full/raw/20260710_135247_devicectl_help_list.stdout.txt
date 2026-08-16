@@ -1,0 +1,29 @@
+OVERVIEW: List things that devicectl knows about.
+
+This command lists different kinds of things that CoreDevice knows about.
+
+USAGE: devicectl list [--verbose] [--quiet] [--timeout <seconds>] [--json-output <path>] [--log-output <path>] <subcommand>
+
+OUTPUT OPTIONS:
+  -v, --verbose           If given, provide more logging output than normal.
+  -q, --quiet             If given, output will include only errors.
+  -t, --timeout <seconds> The overall command timeout in seconds. If this limit
+                          is exceeded the command is abandoned as a failure.
+  -j, --json-output <path>
+                          An optional path to write a JSON file with command
+                          results.
+        Note: JSON output to a user-provided file on disk is the ONLY supported
+        interface for scripts/programs to consume command output.
+  -l, --log-output <path> An optional path to write all logging otherwise
+                          passed to stdout/stderr.
+
+OPTIONS:
+  --version               Show the version.
+  -h, --help              Show help information.
+
+SUBCOMMANDS:
+  devices                 Lists devices that CoreDevice knows about
+  preferredDDI            List the DDI that CoreDevice will use for a given
+                          platform.
+
+  See 'devicectl help list <subcommand>' for detailed help.

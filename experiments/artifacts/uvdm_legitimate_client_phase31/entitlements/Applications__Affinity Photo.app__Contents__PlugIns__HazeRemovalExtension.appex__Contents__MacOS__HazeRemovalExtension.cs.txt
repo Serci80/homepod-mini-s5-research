@@ -1,0 +1,23 @@
+Executable=/Applications/Affinity Photo.app/Contents/PlugIns/HazeRemovalExtension.appex/Contents/MacOS/HazeRemovalExtension
+Identifier=com.seriflabs.affinityphoto.HazeRemovalExtension
+Format=bundle with Mach-O universal (x86_64 arm64)
+CodeDirectory v=20500 size=2876 flags=0x10000(runtime) hashes=78+7 location=embedded
+Hash type=sha256 size=32
+CandidateCDHash sha1=74486d1b72b5e85659901968726e0c3d45aca59a
+CandidateCDHashFull sha1=74486d1b72b5e85659901968726e0c3d45aca59a
+CandidateCDHash sha256=b2f81d0471a867f33eed12cb9f12e6f7b491424f
+CandidateCDHashFull sha256=b2f81d0471a867f33eed12cb9f12e6f7b491424f60f7c821143a0b088ec7c967
+Hash choices=sha1,sha256
+CMSDigest=f293363f95822aa83bf758be941798a44cd794867a2068d157f5ed1a91b50b17
+CMSDigestType=2
+CDHash=b2f81d0471a867f33eed12cb9f12e6f7b491424f
+Signature size=9026
+Authority=Developer ID Application: Serif (Europe) Ltd. (6LVTQB9699)
+Authority=Developer ID Certification Authority
+Authority=Apple Root CA
+Timestamp=2 Nov 2023 at 11:10:34 AM
+Info.plist entries=23
+TeamIdentifier=6LVTQB9699
+Runtime Version=13.0.0
+Sealed Resources version=2 rules=13 files=77
+Internal requirements count=1 size=240

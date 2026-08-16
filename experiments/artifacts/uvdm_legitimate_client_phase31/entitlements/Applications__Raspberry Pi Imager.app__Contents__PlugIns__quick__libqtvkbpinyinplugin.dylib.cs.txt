@@ -1,0 +1,21 @@
+Executable=/Applications/Raspberry Pi Imager.app/Contents/PlugIns/quick/libqtvkbpinyinplugin.dylib
+Identifier=libqtvkbpinyinplugin
+Format=Mach-O universal (x86_64 arm64)
+CodeDirectory v=20500 size=9952 flags=0x10000(runtime) hashes=305+2 location=embedded
+Hash type=sha256 size=32
+CandidateCDHash sha256=0bdcb40eb870d14fd1638975564f96430c40c922
+CandidateCDHashFull sha256=0bdcb40eb870d14fd1638975564f96430c40c9222b23320f602ad77de29abf34
+Hash choices=sha256
+CMSDigest=0bdcb40eb870d14fd1638975564f96430c40c9222b23320f602ad77de29abf34
+CMSDigestType=2
+CDHash=0bdcb40eb870d14fd1638975564f96430c40c922
+Signature size=8998
+Authority=Developer ID Application: Raspberry Pi Trading Ltd (8RDZTRXE62)
+Authority=Developer ID Certification Authority
+Authority=Apple Root CA
+Timestamp=21 Jul 2025 at 12:02:46 PM
+Info.plist=not bound
+TeamIdentifier=8RDZTRXE62
+Runtime Version=14.4.0
+Sealed Resources=none
+Internal requirements count=1 size=180

@@ -7,7 +7,7 @@ source tools/env_mobile.sh
 export PYTHONWARNINGS=ignore
 export PATH="/usr/bin:/bin:/usr/sbin:/sbin:/opt/homebrew/bin:$PATH"
 
-UDID="${UDID:<REDACTED_DEVICE_ID>}"
+UDID="${UDID:-}"  # required: export UDID=<YOUR_UDID>
 SECS_WATCH="${SECS_WATCH:-90}"
 IMS="${IMS:-50}"
 TS="$(date +%Y%m%d_%H%M%S)"

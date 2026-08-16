@@ -1,0 +1,21 @@
+Executable=/System/Library/PrivateFrameworks/WorkflowKit.framework/PlugIns/ShortcutsIntents.appex/Contents/MacOS/ShortcutsIntents
+Identifier=com.apple.WorkflowKit.ShortcutsIntents
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=927 flags=0x0(none) hashes=18+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=e97f280c483825ab2848ac4b6bb902416be5e264
+CandidateCDHashFull sha256=e97f280c483825ab2848ac4b6bb902416be5e264b59ee83f436efff1748a48c7
+Hash choices=sha256
+CMSDigest=e97f280c483825ab2848ac4b6bb902416be5e264b59ee83f436efff1748a48c7
+CMSDigestType=2
+CDHash=e97f280c483825ab2848ac4b6bb902416be5e264
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 9:01:56 AM
+Info.plist entries=23
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=88

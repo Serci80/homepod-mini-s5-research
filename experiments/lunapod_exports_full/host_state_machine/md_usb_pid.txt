@@ -1,0 +1,51 @@
+ProductID
+Failed to create product ID strign for traditional iPod
+Can't get product ID with NULL device
+Can't get product ID with NULL proxy
+Can't get product ID for RestoreOS mode device
+Can't get product ID for booted OS device
+Can't get product ID with NULL function pointer
+location ID = 0x%x, product ID = 0x%x
+AMDeviceUSBProductID
+Can't get product ID for NULL proxy
+Can't get product ID for NULL device
+cProductID
+_AMDFUModeDeviceGetProductID
+_AMDeviceUSBProductID
+_AMRecoveryModeDeviceGetProductID
+_AMRestorableDeviceGetProductID
+_kUSBMuxProperty_ProductID
+_AMBootedModeDeviceGetProductID
+__AMRUSBDeviceGetProductID
+__AMBootedLockdownlessOSDeviceProxyGetProductID
+__AMRemoteServiceDeviceProxyGetProductID
+__AMDFUDeviceProxyGetProductID
+__AMRecoveryDeviceProxyGetProductID
+__AMRestoreOSDeviceProxyGetProductID
+__AMBootedOSDeviceProxyGetProductID
+___thr_AMRestorableDeviceGetProductID
+Starting Device Discovery for DFU devices with VID 0x%x PID 0x%x
+_AMRUSBDeviceGetProductID_block_invoke
+unable to get TAD device product ID - %d
+Error: Got unexpected VID 0x%x
+getProductIDWithReply:
+A_TADFU_Device_ProductID
+pProductID
+_AMGenericDeviceGetProductID
+_AMRestoreModeDeviceGetProductID
+_TADFU_Device_ProductID
+_safeUSBProductID
+_AMPortDFUModeDeviceGetProductID
+____AMRUSBDeviceGetProductID_block_invoke
+-[AMRLocalUSBDevice getProductIDWithReply:]
+_AMTADModeDeviceGetProductID
+__ZN20AMPortDFUDeviceProxy12GetProductIDEv
+__ZN33AMBootedLockdownlessOSDeviceProxy12GetProductIDEv
+__ZN26AMRemoteServiceDeviceProxy12GetProductIDEv
+__ZN16AMTADDeviceProxy12GetProductIDEv
+__ZN16AMDFUDeviceProxy12GetProductIDEv
+__ZN21AMRecoveryDeviceProxy12GetProductIDEv
+__ZN22AMRestoreOSDeviceProxy12GetProductIDEv
+__ZN21AMBootedOSDeviceProxy12GetProductIDEv
+__ZL36__thr_AMRestorableDeviceGetProductIDP29_AMRestorableArgsGetProductID
+_objc_msgSend$getProductIDWithReply:

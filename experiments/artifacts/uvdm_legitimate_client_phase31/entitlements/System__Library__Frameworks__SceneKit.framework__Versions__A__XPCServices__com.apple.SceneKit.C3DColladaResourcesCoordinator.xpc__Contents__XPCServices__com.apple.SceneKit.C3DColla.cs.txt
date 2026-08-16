@@ -1,0 +1,21 @@
+Executable=/System/Library/Frameworks/SceneKit.framework/Versions/A/XPCServices/com.apple.SceneKit.C3DColladaResourcesCoordinator.xpc/Contents/XPCServices/com.apple.SceneKit.C3DColladaResourcesExtractor.xpc/Contents/MacOS/com.apple.SceneKit.C3DColladaResourcesExtractor
+Identifier=com.apple.SceneKit.C3DColladaResourcesExtractor
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=680 flags=0x0(none) hashes=14+3 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=0d962f823ab0de89e7fa71c8942056f93b9c3558
+CandidateCDHashFull sha256=0d962f823ab0de89e7fa71c8942056f93b9c3558c941e4bc79360c8727eaaf4c
+Hash choices=sha256
+CMSDigest=0d962f823ab0de89e7fa71c8942056f93b9c3558c941e4bc79360c8727eaaf4c
+CMSDigestType=2
+CDHash=0d962f823ab0de89e7fa71c8942056f93b9c3558
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:22:27 AM
+Info.plist entries=21
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=96

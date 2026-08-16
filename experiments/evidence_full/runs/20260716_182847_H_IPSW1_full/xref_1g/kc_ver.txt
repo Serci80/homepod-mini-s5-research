@@ -1,0 +1,18 @@
+Usage:
+  ipsw kernel version [flags]
+
+Aliases:
+  version, v
+
+Flags:
+  -a, --arch string   Which architecture to use for fat/universal MachO
+  -h, --help          help for version
+  -j, --json          Output as JSON
+
+Global Flags:
+      --color           colorize output
+      --config string   config file (default is $HOME/.config/ipsw/config.yaml)
+      --no-color        disable colorize output
+  -V, --verbose         verbose output
+
+   ⨯ invalid magic number in record at byte 0x0

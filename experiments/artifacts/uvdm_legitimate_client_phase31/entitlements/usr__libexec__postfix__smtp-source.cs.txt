@@ -1,0 +1,21 @@
+Executable=/usr/libexec/postfix/smtp-source
+Identifier=com.apple.smtp-source
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=1006 flags=0x0(none) hashes=26+2 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=13d1bae623eddad124d2a83edc61d4551b32839a
+CandidateCDHashFull sha256=13d1bae623eddad124d2a83edc61d4551b32839a9492767a1e29fbca3b7f9560
+Hash choices=sha256
+CMSDigest=13d1bae623eddad124d2a83edc61d4551b32839a9492767a1e29fbca3b7f9560
+CMSDigestType=2
+CDHash=13d1bae623eddad124d2a83edc61d4551b32839a
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:10:34 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=72

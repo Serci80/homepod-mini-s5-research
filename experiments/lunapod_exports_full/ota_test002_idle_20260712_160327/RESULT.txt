@@ -1,0 +1,57 @@
+TEST-002 — Idle outbound (passiv) · 2026-07-12
+================================================
+filter: host <PRIVATE_IP>
+method: tcpdump BPF (root), no MITM / no TLS / no rewrite
+pcap: capture.pcap (2390 bytes, 13 frames)
+window (local): 16:04:59 – 16:12:32 (≈7.5 min with packets; capture process ran longer then STOPPED)
+status: STOPPED
+
+LIMITATION
+----------
+Sibling Mac Wi‑Fi cannot see HomePod→Internet unicast (AP/client isolation + 802.11 pairwise encryption).
+Only broadcast/multicast and frames addressed to this Mac were visible.
+
+OBSERVED FROM <PRIVATE_IP>
+---------------------------
+dst_ip          dst_port  proto   count   notes
+224.0.0.251     5353      UDP     9       mDNS (Bonjour announce/query)
+<PRIVATE_IP>    5353      UDP     1       mDNS unicast to this Mac (Companion PTR)
+ARP             —         ARP     1       who-has <PRIVATE_IP>
+
+INBOUND TO .200 (same capture)
+------------------------------
+<PRIVATE_IP>:5353 → .200:5353  n=1  (Companion PTR reply)
+
+DNS (unicast :53)
+-----------------
+none
+
+Internet / Apple / CDN / SoftwareUpdate / MobileAsset
+-----------------------------------------------------
+none visible in this capture
+
+NEUE ZIELE
+----------
+keine Internet-Ziele; nur bekannte LAN-mDNS-Muster
+
+APPLE-DOMÄNEN
+-------------
+keine (kein unicast DNS, kein TLS-Ziel sichtbar)
+
+CDN
+---
+keine
+
+SoftwareUpdate
+--------------
+keine
+
+MobileAsset
+-----------
+keine
+
+AUFFÄLLIGKEITEN
+---------------
+1. Im Leerlauf nur mDNS/ARP — kein sichtbarer Cloud-Egress von diesem Beobachtungspunkt.
+2. Periodische Bonjour-Ankündigungen (AirPlay/HAP/Companion/TREL/SRPL/meshcop) mit model=B520AP.
+3. Für echte Idle-Egress-Messung: Router-Logs / SPAN / AP-Mirror nötig.

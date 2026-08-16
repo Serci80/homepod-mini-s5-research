@@ -1,0 +1,34 @@
+1:628 AppleUVDMEndpoint
+2:63a site.AppleUVDMEndpoint
+7:6be %s::%s - [%s] Provider not IOPortTransportProtocolAppleUVDM
+27:8c6 %s::%s - [%s] ProtocolVDO is 0!
+28:8e8 Protocol Type
+29:8f6 Protocol ID
+31:936 EP Unused
+32:940 Discovery
+33:94a Charger FW Update Protocol
+34:965 Charger Telemetry Update
+35:97e IECS Protocol
+36:98c Diagnostic Tester
+37:99e Charger Authentication
+38:9b5 Reserved
+45:a68 readAccess
+47:a9b writeAccess
+67:d22 %s::%s - Message length exceeds maximum supported by this PD controller (%u > %u). See getTransportParameters.
+69:dc4 Number of VDOs
+70:dd3 %s::%s - VDO count: %u
+71:dec getAppleVDOs
+73:e03 %s::%s - Found AppleVDO of type %s and of length %u at offset %u
+78:eb0 %s::%s - Failed to get VDO %u
+79:ecf %s::%s - Failed to fetch the number of VDOs
+85:f70 IOPortTransportProtocolAppleUVDM
+86:f91 site.IOPortTransportProtocolAppleUVDM
+88:fde %s::%s - [%s] Provider not an IOPortTransportComponentCC
+101:1162 %s::%s - [%s] VDO count: %u
+102:1180 %s::%s - [%s] WARNING: potentially bad number of AppleVDOs returned, numVDOs=0x%X; Setting the max to read to %u
+103:11f3 %s::%s - [%s] Found AppleVDO of type %s and of length %u at offset 0x%X
+107:127e %s::%s - [%s] Failed to get VDO%d content, status=0x%X, failCode=0x%X
+108:12c6 %s::%s - [%s] Failed to get VDO%d info, status=0x%X, failCode=0x%X
+110:1333 %s::%s - [%s] Failed to fetch the number of VDOs, status=0x%X, failCode=0x%X
+129:14ce %s::%s - [%s] ERROR: loopIter=0x%X >= MAX_ACCESS_TIMES=0x%X OR bytesRead=0x%X >= MAX_APPLEVDO_LEN=0x%X
+130:1537 readAccessForStart

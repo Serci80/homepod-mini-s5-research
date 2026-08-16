@@ -1,0 +1,21 @@
+Executable=/usr/libexec/icloudmailagent
+Identifier=com.apple.icloudmailagent
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=3218 flags=0x0(none) hashes=90+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=ac54684234c1eb00778e569581f905cda56729cb
+CandidateCDHashFull sha256=ac54684234c1eb00778e569581f905cda56729cbbd83926f5cb6cd7d9d7d4115
+Hash choices=sha256
+CMSDigest=ac54684234c1eb00778e569581f905cda56729cbbd83926f5cb6cd7d9d7d4115
+CMSDigestType=2
+CDHash=ac54684234c1eb00778e569581f905cda56729cb
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 8:05:59 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=76

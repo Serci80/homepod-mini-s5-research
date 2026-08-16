@@ -1,0 +1,21 @@
+Executable=/System/Library/PrivateFrameworks/GeoServices.framework/Versions/A/XPCServices/com.apple.geod.xpc/Contents/MacOS/com.apple.geod
+Identifier=com.apple.geod
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=4871 flags=0x0(none) hashes=142+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=c72219e9eb798d79f660b061498def410183d17d
+CandidateCDHashFull sha256=c72219e9eb798d79f660b061498def410183d17d267acdc538ab4fd96ba31098
+Hash choices=sha256
+CMSDigest=c72219e9eb798d79f660b061498def410183d17d267acdc538ab4fd96ba31098
+CMSDigestType=2
+CDHash=c72219e9eb798d79f660b061498def410183d17d
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=14 Nov 2025 at 7:24:46 AM
+Info.plist entries=22
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=64

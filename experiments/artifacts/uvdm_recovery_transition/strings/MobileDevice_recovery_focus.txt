@@ -1,0 +1,66 @@
+%@ %@ not found in RemotePairing KVS; falling back to lockdown remote service.
+%@: Recovery mode failed (result = %d)
+%@: Recovery mode succeeded
+/var/db/lockdown/
+12ACFUFTABFile
+12ACFUFirmware
+33AMBootedLockdownlessOSDeviceProxy
+<Recovery Mode Device %p>
+AMRestorableDeviceRebootToRecovery
+Apple Mobile Device (Recovery Mode)
+Attempted to install a Beta profile over lockdown connection.
+AudioAccessory
+AudioAccessory1,1
+AudioAccessory1,2
+AudioAccessory5,1
+AudioAccessory6,1
+AudioAccessory99,1
+AudioAccessory99,2
+Can't copy env variable since device is not in recovery mode
+Can't copy lockdown value from NULL device
+Can't return recovery mode device for device in different state
+Can't return recovery mode device from NULL restorable
+Can't send blind command since device is not in recovery mode
+Can't send command since device is not in recovery mode
+Can't send dump_console command since device is not in recovery mode
+Can't send file since device is not in recovery mode
+CompanionLockdownProxyPort
+Connecting to lockdown-less device is unsupported.
+Could not connect to lockdown port (%d) on device %d - %@: 0x%08x (%s)
+Could not enter recovery mode for device %u: %s
+Device class does not support lockdown: '%@'.
+Device is booted and lockdown responded.
+DeviceSupportsLockdown
+EnterRecovery
+Entering recovery mode
+Error from lockdown: %@
+Failed to connect to device for lockdown query
+Failed to connect to lockdownd (device %d): 0x%x (%s).
+Failed to copy preflight options during recovery mode restore.
+Failed to get hardware model from lockdown
+Failed to get lockdownForwardingPort (watch lockdown services unavailable) from %@
+Failed to get value from lockdown for device (%{public}@): 0x%08x (%{public}@)
+Failed to restore device in recovery mode, libusbrestore error:%d
+Failed to send message to lockdown: %s
+Found RSD device which supports lockdown, ignoring
+Ignoring device that does not support lockdown.
+Ignoring lockdownless device connect outside of restore
+Invalid device key-value store. Cannot infer lockdown support.
+Lockdown didn't respond. The restore succeeded but maybe the device did not complete the boot process.
+Recovery mode device connected with ECID: 0x%lX
+Recovery mode device disconnected with ECID: 0x%lX
+Test Automation Lockdown Root CA
+[MDRemoteServiceRebootToRecovery] MDRemoteServiceProxy returned an error: %@
+_resolveBundlePathOptions(true) for recovery mode failed
+booted lockdownless OS device
+com.apple.mobile.lockdown
+com.apple.mobile.lockdown.remote.trusted
+com.apple.mobile.lockdown.remote.untrusted
+com.apple.mobile.lockdown.request_host_buid
+com.apple.mobile.lockdown.request_pair
+com.apple.mobile.wireless_lockdown
+copy_lockdown_valuecu
+deviceLacksLockdown:
+fatal recovery mode radio error
+lockdownForwardingPort out of range (watch lockdown services unavailable) from %@
+recovery mode device

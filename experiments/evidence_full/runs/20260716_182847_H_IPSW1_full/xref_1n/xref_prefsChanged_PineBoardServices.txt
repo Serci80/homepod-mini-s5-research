@@ -1,0 +1,9 @@
+0x1d33d0d04: -[PBSAirPlaySettings setPreferCloudPlayback:] + 60
+0x1d33d0d8c: -[PBSAirPlaySettings setSecurityType:] + 36
+0x1d33d1104: -[PBSAirPlaySettings setOverscanAdjustment:] + 56
+0x1d33d11e4: -[PBSAirPlaySettings setRestrictToInfraAdvertising:] + 56
+0x1d33d1234: -[PBSAirPlaySettings _setHkAccessControlEnabled:] + 48
+0x1d33d1a48: -[PBSAirPlaySettings _writeAirPlayAccessSettings] + 132
+0x1d33d080c: -[PBSAirPlaySettings init] + 316
+0x1d33d0ca8: -[PBSAirPlaySettings setEnabled:] + 60
+0x1d33d0d48: -[PBSAirPlaySettings setPassword:] + 36

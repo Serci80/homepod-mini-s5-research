@@ -1,0 +1,21 @@
+Executable=/usr/libexec/apache2/mod_dav_fs.so
+Identifier=com.apple.mod_dav_fs
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=909 flags=0x0(none) hashes=23+2 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=c43ccb51bd2f28d1a2bc757b8f473b9a16e6c2e8
+CandidateCDHashFull sha256=c43ccb51bd2f28d1a2bc757b8f473b9a16e6c2e85ac32cb97c6bea375033e907
+Hash choices=sha256
+CMSDigest=c43ccb51bd2f28d1a2bc757b8f473b9a16e6c2e85ac32cb97c6bea375033e907
+CMSDigestType=2
+CDHash=c43ccb51bd2f28d1a2bc757b8f473b9a16e6c2e8
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:13:41 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=68

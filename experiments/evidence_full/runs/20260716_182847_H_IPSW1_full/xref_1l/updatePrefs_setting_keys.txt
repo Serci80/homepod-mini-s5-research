@@ -1,0 +1,35 @@
+==== CFSTR 0x1f48ddaa0 ====
+0x1f06e35c0
+0x1800007c8
+0x1aa5cf972
+0x180000007
+   • Address location          dylib=/System/Library/PrivateFrameworks/AirPlayReceiver.framework/AirPlayReceiver section=__TEXT.__cstring
+0x1aa5cf972: "enabled"
+==== CFSTR 0x1f48ddac0 ====
+0x1f06e35c0
+0x1800007c8
+0x1aa5cf9ca
+0x180000011
+   • Address location          dylib=/System/Library/PrivateFrameworks/AirPlayReceiver.framework/AirPlayReceiver section=__TEXT.__cstring
+0x1aa5cf9ca: "denyInterruptions"
+==== CFSTR 0x1f48ddae0 ====
+0x1f06e35c0
+0x1800007c8
+0x1aa5cf9dc
+0x180000015
+   • Address location          dylib=/System/Library/PrivateFrameworks/AirPlayReceiver.framework/AirPlayReceiver section=__TEXT.__cstring
+0x1aa5cf9dc: "enableHKAccessControl"
+==== CFSTR 0x1f48dd020 ====
+0x1f06e35c0
+0x1800007c8
+0x1aa5cdcfa
+0x18000001a
+   • Address location          dylib=/System/Library/PrivateFrameworks/AirPlayReceiver.framework/AirPlayReceiver section=__TEXT.__cstring
+0x1aa5cdcfa: "EnableAirPlayStatusChanged"
+==== CFSTR 0x1f48dd040 ====
+0x1f06e35c0
+0x1800007c8
+0x1aa5cdd15
+0x18000001e
+   • Address location          dylib=/System/Library/PrivateFrameworks/AirPlayReceiver.framework/AirPlayReceiver section=__TEXT.__cstring
+0x1aa5cdd15: "DenyInterruptionsStatusChanged"

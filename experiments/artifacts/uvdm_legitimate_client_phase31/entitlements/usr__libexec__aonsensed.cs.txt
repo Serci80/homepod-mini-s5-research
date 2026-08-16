@@ -1,0 +1,21 @@
+Executable=/usr/libexec/aonsensed
+Identifier=com.apple.aonsensed
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=1452 flags=0x0(none) hashes=35+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=64b015bb1a8578d1d47420e05c983d4a1b7bf971
+CandidateCDHashFull sha256=64b015bb1a8578d1d47420e05c983d4a1b7bf97160fe20555f84d37e61f7be87
+Hash choices=sha256
+CMSDigest=64b015bb1a8578d1d47420e05c983d4a1b7bf97160fe20555f84d37e61f7be87
+CMSDigestType=2
+CDHash=64b015bb1a8578d1d47420e05c983d4a1b7bf971
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:20:12 AM
+Info.plist entries=17
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=68

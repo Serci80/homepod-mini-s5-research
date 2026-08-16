@@ -1,0 +1,21 @@
+Executable=/usr/libexec/cups/backend/usb
+Identifier=com.apple.usb
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=934 flags=0x0(none) hashes=19+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=3494f8269260c0d51c09ba848316debda4c5f06f
+CandidateCDHashFull sha256=3494f8269260c0d51c09ba848316debda4c5f06ff398f19255f0210cfe5b4d14
+Hash choices=sha256
+CMSDigest=3494f8269260c0d51c09ba848316debda4c5f06ff398f19255f0210cfe5b4d14
+CMSDigestType=2
+CDHash=3494f8269260c0d51c09ba848316debda4c5f06f
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 4:32:30 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=64

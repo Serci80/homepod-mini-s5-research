@@ -1,0 +1,21 @@
+Executable=/usr/libexec/dmd
+Identifier=com.apple.dmd
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=7366 flags=0x0(none) hashes=220+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=a42499cca8b92f2df42ae9977b1f8ca0ef40144d
+CandidateCDHashFull sha256=a42499cca8b92f2df42ae9977b1f8ca0ef40144da4d6b1226ac566d08384793f
+Hash choices=sha256
+CMSDigest=a42499cca8b92f2df42ae9977b1f8ca0ef40144da4d6b1226ac566d08384793f
+CMSDigestType=2
+CDHash=a42499cca8b92f2df42ae9977b1f8ca0ef40144d
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 8:02:19 AM
+Info.plist entries=22
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=64

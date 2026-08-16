@@ -1,0 +1,21 @@
+Executable=/System/Library/PrivateFrameworks/AppleMediaServicesUIPaymentSheets.framework/Versions/A/XPCServices/AMSUIPaymentViewService_macOS.xpc/Contents/MacOS/AMSUIPaymentViewService_macOS
+Identifier=com.apple.AMSUIPaymentViewService
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=954 flags=0x0(none) hashes=19+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=64677d1e1e4170c45ce2f3a876c598051b2dcd7f
+CandidateCDHashFull sha256=64677d1e1e4170c45ce2f3a876c598051b2dcd7f4aa6052cc89345af8186587b
+Hash choices=sha256
+CMSDigest=64677d1e1e4170c45ce2f3a876c598051b2dcd7f4aa6052cc89345af8186587b
+CMSDigestType=2
+CDHash=64677d1e1e4170c45ce2f3a876c598051b2dcd7f
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=12 Nov 2025 at 6:41:00 AM
+Info.plist entries=22
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=84

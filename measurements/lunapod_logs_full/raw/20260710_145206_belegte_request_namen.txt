@@ -1,0 +1,37 @@
+Belegte remoted/RSD Request-Namen (cmd-Werte / Handler-Strings), lokal aus Strings+Disassembly:
+
+Über remoted_conn (Mach com.apple.remoted):
+  get_device          — remote_device_copy_device_matching (RSD Disassembly)
+  get_unique_device   — remote_device_copy_unique_of_type (RSD Disassembly)
+
+Über device.connection (nach Geräteobjekt; remoted-Log device_get_service*):
+  get_service         — remote_device_copy_service (RSD Disassembly)
+  list_services       — remote_device_copy_service_names (RSD Disassembly)
+  check_service       — remote_device_check_service (RSD Disassembly)
+
+Weitere Request-Namen in remoted-Strings (Handler/Logging, nicht alle mit RSD-Client-Callsite belegt):
+  get_connectable
+  get_heartbeat_stats
+  get_latest_connect_error
+  get_local_device_description
+  get_local_device_identity
+  list_local_device_services
+  list_local_services
+  authenticate_device
+  disconnect_device
+  connect_loopback / connect_network_peer
+  create_local_device_identity
+  heartbeat / timesync / reset / set_alias / browse / listen*
+
+Belegte XPC-Keys (RSD Client-Disassembly / remotectl):
+  cmd
+  name
+  result
+  service
+  device_type
+  DeviceName
+  DeviceUUID
+  DeviceType
+  AvailableService
+  properties
+  endpoint

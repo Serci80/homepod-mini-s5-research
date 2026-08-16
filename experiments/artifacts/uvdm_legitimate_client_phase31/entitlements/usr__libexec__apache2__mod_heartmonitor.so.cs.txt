@@ -1,0 +1,21 @@
+Executable=/usr/libexec/apache2/mod_heartmonitor.so
+Identifier=com.apple.mod_heartmonitor
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=755 flags=0x0(none) hashes=18+2 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=ad89a4f3d16b5d4524de94cc3c7f54c9001389fa
+CandidateCDHashFull sha256=ad89a4f3d16b5d4524de94cc3c7f54c9001389fa35934902f61d940d82917987
+Hash choices=sha256
+CMSDigest=ad89a4f3d16b5d4524de94cc3c7f54c9001389fa35934902f61d940d82917987
+CMSDigestType=2
+CDHash=ad89a4f3d16b5d4524de94cc3c7f54c9001389fa
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:13:33 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=76

@@ -1,0 +1,21 @@
+Executable=/usr/libexec/cups/filter/rastertohp
+Identifier=com.apple.rastertohp
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=461 flags=0x0(none) hashes=9+2 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=ad53a77fdb94889600d6fe9846b481d9840c97e3
+CandidateCDHashFull sha256=ad53a77fdb94889600d6fe9846b481d9840c97e33df010ecb1b88d0d1054f04b
+Hash choices=sha256
+CMSDigest=ad53a77fdb94889600d6fe9846b481d9840c97e33df010ecb1b88d0d1054f04b
+CMSDigestType=2
+CDHash=ad53a77fdb94889600d6fe9846b481d9840c97e3
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 4:57:25 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=68

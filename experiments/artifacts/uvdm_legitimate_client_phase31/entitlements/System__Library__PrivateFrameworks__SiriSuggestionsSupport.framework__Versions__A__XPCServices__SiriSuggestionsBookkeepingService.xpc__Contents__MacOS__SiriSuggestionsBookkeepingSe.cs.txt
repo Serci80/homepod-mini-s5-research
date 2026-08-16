@@ -1,0 +1,21 @@
+Executable=/System/Library/PrivateFrameworks/SiriSuggestionsSupport.framework/Versions/A/XPCServices/SiriSuggestionsBookkeepingService.xpc/Contents/MacOS/SiriSuggestionsBookkeepingService
+Identifier=com.apple.siri.SuggestionsBookkeepingService
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=1413 flags=0x0(none) hashes=33+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=a4bf9121c2aa9a63bda25a9c6c4fc88d7ffc22fe
+CandidateCDHashFull sha256=a4bf9121c2aa9a63bda25a9c6c4fc88d7ffc22fe451fa5a3eec8a90605894d0a
+Hash choices=sha256
+CMSDigest=a4bf9121c2aa9a63bda25a9c6c4fc88d7ffc22fe451fa5a3eec8a90605894d0a
+CMSDigestType=2
+CDHash=a4bf9121c2aa9a63bda25a9c6c4fc88d7ffc22fe
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 8:53:17 AM
+Info.plist entries=21
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=92

@@ -1,0 +1,45 @@
+   • Loading symbol cache file...
+0x1aa422a30:  c1 25 25 d0   adrp	x1, 0x1f48dc000
+0x1aa422a34:  21 80 30 91   add	x1, x1, #0xc20 ; _ptr.__NSCFConstantString
+0x1aa422a38:  e0 03 15 aa   mov	x0, x21
+0x1aa422a3c:  55 5f 19 95   bl	_CFEqual_stub
+0x1aa422a40:  80 00 00 34   cbz	w0, loc_1aa422a50 ; ⤵ 0x10
+0x1aa422a44:  80 1e 40 f9   ldr	x0, [x20, #0x38]
+0x1aa422a48:  20 c9 ff b5   cbnz	x0, loc_1aa42236c ; ⤴ -0x6dc
+0x1aa422a4c:  75 00 00 14   b	loc_1aa422c20 ; ⤵ 0x1d4
+0x1aa422a50:  ; loc_1aa422a50
+0x1aa422a50:  c1 25 25 d0   adrp	x1, 0x1f48dc000
+0x1aa422a54:  21 80 31 91   add	x1, x1, #0xc60 ; _ptr.__NSCFConstantString
+0x1aa422a58:  e0 03 15 aa   mov	x0, x21
+0x1aa422a5c:  4d 5f 19 95   bl	_CFEqual_stub
+0x1aa422a60:  a0 00 00 34   cbz	w0, loc_1aa422a74 ; ⤵ 0x14
+0x1aa422a64:  48 df 1e f0   adrp	x8, 0x1e800d000
+0x1aa422a68:  08 89 46 f9   ldr	x8, [x8, #0xd10] ; _ptr._kCFBooleanTrue
+0x1aa422a6c:  89 02 41 39   ldrb	w9, [x20, #0x40]
+0x1aa422a70:  27 fe ff 17   b	loc_1aa42230c ; ⤴ -0x764
+0x1aa422a74:  ; loc_1aa422a74
+0x1aa422a74:  c1 25 25 d0   adrp	x1, 0x1f48dc000
+0x1aa422a78:  21 00 32 91   add	x1, x1, #0xc80 ; _ptr.__NSCFConstantString
+0x1aa422a7c:  e0 03 15 aa   mov	x0, x21
+0x1aa422a80:  44 5f 19 95   bl	_CFEqual_stub
+0x1aa422a84:  e0 00 00 34   cbz	w0, loc_1aa422aa0 ; ⤵ 0x1c
+0x1aa422a88:  80 2e 40 f9   ldr	x0, [x20, #0x58]
+0x1aa422a8c:  00 c7 ff b5   cbnz	x0, loc_1aa42236c ; ⤴ -0x720
+0x1aa422a90:  48 df 1e f0   adrp	x8, 0x1e800d000
+0x1aa422a94:  08 89 46 f9   ldr	x8, [x8, #0xd10] ; _ptr._kCFBooleanTrue
+0x1aa422a98:  89 42 41 39   ldrb	w9, [x20, #0x50]
+0x1aa422a9c:  1c fe ff 17   b	loc_1aa42230c ; ⤴ -0x790
+0x1aa422aa0:  ; loc_1aa422aa0
+0x1aa422aa0:  f6 d4 9c 52   mov	w22, #0xe6a7
+0x1aa422aa4:  d6 ff bf 72   movk	w22, #0xfffe, lsl #0x10
+0x1aa422aa8:  c1 25 25 d0   adrp	x1, 0x1f48dc000
+0x1aa422aac:  21 00 3b 91   add	x1, x1, #0xec0 ; _ptr.__NSCFConstantString
+0x1aa422ab0:  e0 03 15 aa   mov	x0, x21
+0x1aa422ab4:  37 5f 19 95   bl	_CFEqual_stub
+0x1aa422ab8:  40 01 00 34   cbz	w0, loc_1aa422ae0 ; ⤵ 0x28
+0x1aa422abc:  82 72 0a 91   add	x2, x20, #0x29c
+0x1aa422ac0:  e0 03 19 aa   mov	x0, x25
+0x1aa422ac4:  21 01 80 52   mov	w1, #0x9
+0x1aa422ac8:  62 5f 19 95   bl	_CFNumberCreate_stub
+0x1aa422acc:  20 c5 ff b5   cbnz	x0, loc_1aa422370 ; ⤴ -0x75c
+

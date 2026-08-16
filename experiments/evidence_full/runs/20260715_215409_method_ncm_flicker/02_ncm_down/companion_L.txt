@@ -1,0 +1,5 @@
+Lookup <DEVICE_NAME>._companion-link._tcp.local.
+DATE: ---Wed 15 Jul 2026---
+21:56:01.737  ...STARTING...
+21:56:01.738  <DEVICE_NAME>\032(2)._companion-link._tcp.local. can be reached at <DEVICE_NAME>-2.local.:49153 (interface 11)
+ rpMac=2 rpHN=8fb813f14604 rpFl=0x62792 rpHA=a0c6a2c212e9 rpMd=AudioAccessory5,1 rpVr=715.2 rpAD=e6ff559d722d rpHI=73b0dc0027c7 rpBA=<MAC_REDACTED>

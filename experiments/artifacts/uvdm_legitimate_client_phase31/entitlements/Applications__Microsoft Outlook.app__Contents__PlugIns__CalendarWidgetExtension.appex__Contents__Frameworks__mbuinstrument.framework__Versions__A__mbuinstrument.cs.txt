@@ -1,0 +1,20 @@
+Executable=/Applications/Microsoft Outlook.app/Contents/PlugIns/CalendarWidgetExtension.appex/Contents/Frameworks/mbuinstrument.framework/Versions/A/mbuinstrument
+Identifier=com.microsoft.mbuinstrument
+Format=bundle with Mach-O universal (x86_64 arm64)
+CodeDirectory v=20400 size=3295 flags=0x0(none) hashes=96+3 location=embedded
+Hash type=sha256 size=32
+CandidateCDHash sha256=9d37225697172a4fe42adac81eaaa210142914da
+CandidateCDHashFull sha256=9d37225697172a4fe42adac81eaaa210142914da7b9b5e543aa40a0a1ba9ffed
+Hash choices=sha256
+CMSDigest=9d37225697172a4fe42adac81eaaa210142914da7b9b5e543aa40a0a1ba9ffed
+CMSDigestType=2
+CDHash=9d37225697172a4fe42adac81eaaa210142914da
+Signature size=9011
+Authority=Developer ID Application: Microsoft Corporation (UBF8T346G9)
+Authority=Developer ID Certification Authority
+Authority=Apple Root CA
+Timestamp=27 Jul 2026 at 9:28:51 AM
+Info.plist entries=25
+TeamIdentifier=UBF8T346G9
+Sealed Resources version=2 rules=13 files=1
+Internal requirements count=1 size=188

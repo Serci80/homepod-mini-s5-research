@@ -1,0 +1,19 @@
+Executable=/Applications/Apple Configurator.app/Contents/Frameworks/ConfigurationUtilityKit.framework/Versions/A/XPCServices/com.apple.configurator.xpc.SmartHubService.xpc/Contents/MacOS/com.apple.configurator.xpc.SmartHubService
+Identifier=com.apple.configurator.xpc.SmartHubService
+Format=bundle with Mach-O universal (x86_64 arm64)
+CodeDirectory v=20400 size=590 flags=0x2000(library-validation) hashes=7+7 location=embedded
+Hash type=sha256 size=32
+CandidateCDHash sha256=fe3d1106da453798650168480dbed3ad4cc6ed20
+CandidateCDHashFull sha256=fe3d1106da453798650168480dbed3ad4cc6ed201dabd2cb697632b4d6373833
+Hash choices=sha256
+CMSDigest=fe3d1106da453798650168480dbed3ad4cc6ed201dabd2cb697632b4d6373833
+CMSDigestType=2
+CDHash=fe3d1106da453798650168480dbed3ad4cc6ed20
+Signature size=4710
+Authority=Apple Mac OS Application Signing
+Authority=Apple Worldwide Developer Relations Certification Authority
+Authority=Apple Root CA
+Info.plist entries=24
+TeamIdentifier=4WXS7A4F54
+Sealed Resources version=2 rules=13 files=10
+Internal requirements count=1 size=244

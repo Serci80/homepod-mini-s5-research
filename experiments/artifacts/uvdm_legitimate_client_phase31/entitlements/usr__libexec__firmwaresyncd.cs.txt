@@ -1,0 +1,23 @@
+Executable=/usr/libexec/firmwaresyncd
+Identifier=com.apple.firmwaresyncd
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=784 flags=0x0(none) hashes=19+2 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha1=22eb90490c80f868b234f1334df710e042183b18
+CandidateCDHashFull sha1=22eb90490c80f868b234f1334df710e042183b18
+CandidateCDHash sha256=e4543d75b85f2ca9e79357d6633332b985fb907a
+CandidateCDHashFull sha256=e4543d75b85f2ca9e79357d6633332b985fb907a803a8132898dcc16d0a82657
+Hash choices=sha1,sha256
+CMSDigest=405f566fe704c1137a26254c7d7b260eeec3671bb3af6726e6f1d1ba178f8d1b
+CMSDigestType=2
+CDHash=e4543d75b85f2ca9e79357d6633332b985fb907a
+Signature size=4523
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=21 Nov 2025 at 5:34:00 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=72

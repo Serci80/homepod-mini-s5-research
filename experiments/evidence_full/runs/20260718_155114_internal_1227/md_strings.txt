@@ -1,0 +1,33 @@
+=== PutIntoDFU / MREPut / Astris fixture strings ===
+%s: PortDFURestoreInfoOfferFirmware returned a NULL request. Please check your UARP binary
+15AMDeviceProxyCFIP21__AMPortDFUModeDeviceE
+20AMPortDFUDeviceProxy
+<AMPortDFUModeDevice %p>
+AMPortDFUModeDevice
+AMPortDFUModeDeviceCopyAPNonce
+AMPortDFUModeDeviceCopyAuthInstallPreflightOptions
+AMPortDFUModeDeviceGetBoardID
+AMPortDFUModeDeviceGetChipID
+AMPortDFUModeDeviceGetImage4Aware
+ApInRomDFU
+Astris connection established - status: %d
+Astris connection kicked
+Astris connection status: %d
+Astris detected a device panic after a failed restore.
+ChimpSWD
+Found no immediate match by locationID. Looking for PortDFU device in the children of the hub.
+Gorilla
+GorillaSWD
+HIDBridgeSWD
+KanziSWD
+KobaSWD
+Kong
+KongSWD
+MIID9TCCAt2gAwIBAgICAcswDQYJKoZIhvcNAQEFBQAwfjELMAkGA1UEBhMCVVMx
+ParrotSWD
+PoodleSWD
+PortDFU mode device
+SWD update failure
+Updating SWDHID
+_AMPortDFUModeDeviceFinalize
+microsoftgraduallydiscussedhe becameexecutivejquery.jshouseholdconfirmedpurchasedliterallydestroyedup to thevariationremainingit is notcenturiesJapanese among thecompletedalgorithminterestsrebellionundefinedencourageresizableinvolvingsensitiveuniversalprovision(althoughfeaturingconducted), which continued-header">February numerous overflow:componentfragmentsexcellentcolspan="technicalnear the Advanced source ofexpressedHong Kong Facebookmultiple mechanismelevationoffensive</form>

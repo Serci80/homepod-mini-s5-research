@@ -1,0 +1,21 @@
+Executable=/System/Library/Frameworks/ModelIO.framework/Versions/A/XPCServices/AssetLoader.xpc/Contents/MacOS/AssetLoader
+Identifier=com.apple.ModelIO.AssetLoader
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=630 flags=0x0(none) hashes=13+3 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=09eb4d00d61b02770cf689aca9659c664b8f898b
+CandidateCDHashFull sha256=09eb4d00d61b02770cf689aca9659c664b8f898b4b7d25e209df9ba279a9695a
+Hash choices=sha256
+CMSDigest=09eb4d00d61b02770cf689aca9659c664b8f898b4b7d25e209df9ba279a9695a
+CMSDigestType=2
+CDHash=09eb4d00d61b02770cf689aca9659c664b8f898b
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 4:49:34 AM
+Info.plist entries=22
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=80

@@ -1,0 +1,37 @@
+=== USB HOMEPOD CLAIM / CONTROL ===
+HomePod device product=HomePod idProduct=0x12b0
+  UsbPowerSinkAllocation=500 mA
+  Serial=00008006<YOUR_ECID>
+  child AppleUSBHostiOSDevice class=AppleUSBHostiOSDevice if=- cls=-/-/- exclusive=none
+  child Apple USB Multiplexor class=IOUSBHostInterface if=0 cls=255/254/2 exclusive=pid 141, usbmuxd
+    RESULT: interface busy/exclusive — cannot claim for LED/sensor vendor traffic
+    -> AppleUSBHostInterfaceUserClient
+  child NCM Control class=IOUSBHostInterface if=1 cls=2/13/0 exclusive=AppleUSBNCMControl
+    RESULT: interface busy/exclusive — cannot claim for LED/sensor vendor traffic
+    -> AppleUSBNCMControl
+  child NCM Data class=IOUSBHostInterface if=2 cls=10/0/1 exclusive=AppleUSBNCMData
+    RESULT: interface busy/exclusive — cannot claim for LED/sensor vendor traffic
+    -> AppleUSBNCMData
+  child NCM Control class=IOUSBHostInterface if=3 cls=2/13/0 exclusive=AppleUSBNCMControl
+    RESULT: interface busy/exclusive — cannot claim for LED/sensor vendor traffic
+    -> AppleUSBNCMControl
+  child NCM Data class=IOUSBHostInterface if=4 cls=10/0/1 exclusive=AppleUSBNCMData
+    RESULT: interface busy/exclusive — cannot claim for LED/sensor vendor traffic
+    -> AppleUSBNCMData
+
+=== HID SCAN (HomePod-related) ===
+HID total devices=17 HomePod-related hits=0
+RESULT: no HID device for HomePod LED/touch/sensors on host
+
+=== COREAUDIO DEVICES ===
+  AudioDeviceID=89 name=MacBook Air-Mikrofon
+  AudioDeviceID=82 name=MacBook Air-Lautsprecher
+  AudioDeviceID=72 name=Microsoft Teams Audio
+HomePod CoreAudio devices=0
+RESULT: no USB/CoreAudio mic or speaker endpoint for HomePod
+
+=== HOST I2C INTERFACES ===
+Host IOI2CInterface count=0 (Mac-internal; not HomePod buses)
+RESULT: no I2C/SPI/UART/I2S/PDM/GPIO of HomePod enumerated on host USB graph
+
+Wrote /Users/<USER>/Desktop/LunaPod_Export/LUNA-HW-002_bringup/results/probe_all_out.txt

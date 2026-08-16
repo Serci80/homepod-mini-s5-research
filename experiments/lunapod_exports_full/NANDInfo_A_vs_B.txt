@@ -1,0 +1,283 @@
+# NANDInfo differential analysis
+hypothesis	16-byte LE records: u32 field0, u32 field1, u64 value
+
+## snapshot NANDInfo_A.bin
+path	private/nand/snapshots/NANDInfo_A.bin
+size	35216
+sha256	bfe7afc180ec190f705093abbf3a7c43125524dfbae9aafa16bcfe899a442590
+records	2201
+## field0 histogram (NANDInfo_A.bin)
+unique	589
+  0	0x0	count=1545
+  2	0x2	count=7
+  1	0x1	count=6
+  3	0x3	count=4
+  4	0x4	count=4
+  8	0x8	count=4
+  24	0x18	count=4
+  61	0x3d	count=4
+  5	0x5	count=3
+  7	0x7	count=3
+  11	0xb	count=3
+  17	0x11	count=3
+  28	0x1c	count=3
+  27	0x1b	count=2
+  10	0xa	count=2
+  12	0xc	count=2
+  13	0xd	count=2
+  14	0xe	count=2
+  30	0x1e	count=2
+  36	0x24	count=2
+  41	0x29	count=2
+  42	0x2a	count=2
+  45	0x2d	count=2
+  335	0x14f	count=2
+  49	0x31	count=2
+  57	0x39	count=2
+  69	0x45	count=2
+  72	0x48	count=2
+  81	0x51	count=2
+  20260	0x4f24	count=2
+  … (559 more)
+## field1 histogram (NANDInfo_A.bin)
+unique	18
+  0	0x0	count=1851
+  1	0x1	count=295
+  10	0xa	count=9
+  5	0x5	count=9
+  2	0x2	count=8
+  4	0x4	count=6
+  16	0x10	count=6
+  8	0x8	count=4
+  32	0x20	count=3
+  6	0x6	count=2
+  100	0x64	count=1
+  160	0xa0	count=1
+  161020	0x274fc	count=1
+  22	0x16	count=1
+  30	0x1e	count=1
+  45	0x2d	count=1
+  256	0x100	count=1
+  64	0x40	count=1
+
+## snapshot NANDInfo_B.bin
+path	private/nand/snapshots/NANDInfo_B.bin
+size	35216
+sha256	8c0444a718c5235b9257c895bfa36b2230a012379e07199d16efb958e36d759b
+records	2201
+## field0 histogram (NANDInfo_B.bin)
+unique	589
+  0	0x0	count=1545
+  2	0x2	count=7
+  1	0x1	count=6
+  3	0x3	count=4
+  4	0x4	count=4
+  8	0x8	count=4
+  24	0x18	count=4
+  61	0x3d	count=4
+  5	0x5	count=3
+  7	0x7	count=3
+  11	0xb	count=3
+  17	0x11	count=3
+  28	0x1c	count=3
+  27	0x1b	count=2
+  10	0xa	count=2
+  12	0xc	count=2
+  13	0xd	count=2
+  14	0xe	count=2
+  30	0x1e	count=2
+  36	0x24	count=2
+  41	0x29	count=2
+  42	0x2a	count=2
+  45	0x2d	count=2
+  335	0x14f	count=2
+  49	0x31	count=2
+  57	0x39	count=2
+  69	0x45	count=2
+  72	0x48	count=2
+  81	0x51	count=2
+  20260	0x4f24	count=2
+  … (559 more)
+## field1 histogram (NANDInfo_B.bin)
+unique	18
+  0	0x0	count=1851
+  1	0x1	count=295
+  10	0xa	count=9
+  5	0x5	count=9
+  2	0x2	count=8
+  4	0x4	count=6
+  16	0x10	count=6
+  8	0x8	count=4
+  32	0x20	count=3
+  6	0x6	count=2
+  100	0x64	count=1
+  160	0xa0	count=1
+  161020	0x274fc	count=1
+  22	0x16	count=1
+  30	0x1e	count=1
+  45	0x2d	count=1
+  256	0x100	count=1
+  64	0x40	count=1
+
+## pair NANDInfo_A.bin → NANDInfo_B.bin
+records_compared	2201
+identical	2121
+changed	80
+zeroed	0
+newly_set	0
+
+### changed records (NANDInfo_A.bin → NANDInfo_B.bin)
+idx=1	off=0x10	A[field0=2(0x2) field1=1(0x1) value=293221137(0x117a3311)]	B[field0=2(0x2) field1=1(0x1) value=293221932(0x117a362c)]	delta_value=795
+idx=2	off=0x20	A[field0=3(0x3) field1=1(0x1) value=240913391(0xe5c0bef)]	B[field0=3(0x3) field1=1(0x1) value=240913506(0xe5c0c62)]	delta_value=115
+idx=3	off=0x30	A[field0=4(0x4) field1=1(0x1) value=888648279(0x34f7b257)]	B[field0=4(0x4) field1=1(0x1) value=888649782(0x34f7b836)]	delta_value=1503
+idx=4	off=0x40	A[field0=5(0x5) field1=1(0x1) value=572045777(0x2218b9d1)]	B[field0=5(0x5) field1=1(0x1) value=572046447(0x2218bc6f)]	delta_value=670
+idx=6	off=0x60	A[field0=27(0x1b) field1=1(0x1) value=285736491(0x1107fe2b)]	B[field0=27(0x1b) field1=1(0x1) value=285737324(0x1108016c)]	delta_value=833
+idx=9	off=0x90	A[field0=191(0xbf) field1=1(0x1) value=278245626(0x1095b0fa)]	B[field0=191(0xbf) field1=1(0x1) value=278246303(0x1095b39f)]	delta_value=677
+idx=10	off=0xa0	A[field0=7(0x7) field1=1(0x1) value=1376922750(0x52122c7e)]	B[field0=7(0x7) field1=1(0x1) value=1376922953(0x52122d49)]	delta_value=203
+idx=11	off=0xb0	A[field0=8(0x8) field1=1(0x1) value=2131668(0x2086d4)]	B[field0=8(0x8) field1=1(0x1) value=2131770(0x20873a)]	delta_value=102
+idx=15	off=0xf0	A[field0=12(0xc) field1=1(0x1) value=3428544(0x3450c0)]	B[field0=12(0xc) field1=1(0x1) value=3428352(0x345000)]	delta_value=-192
+idx=17	off=0x110	A[field0=14(0xe) field1=10(0xa) value=210978841(0xc934819)]	B[field0=14(0xe) field1=10(0xa) value=210979414(0xc934a56)]	delta_value=573
+idx=18	off=0x120	A[field0=23375014(0x164aca6) field1=0(0x0) value=48228664(0x2dfe938)]	B[field0=23375075(0x164ace3) field1=0(0x0) value=48228808(0x2dfe9c8)]	delta_value=144
+idx=19	off=0x130	A[field0=5922136(0x5a5d58) field1=0(0x0) value=1626550(0x18d1b6)]	B[field0=5922152(0x5a5d68) field1=0(0x0) value=1626551(0x18d1b7)]	delta_value=1
+idx=23	off=0x170	A[field0=99170718(0x5e9399e) field1=0(0x0) value=8591079(0x8316e7)]	B[field0=99170823(0x5e93a07) field1=0(0x0) value=8591081(0x8316e9)]	delta_value=2
+idx=24	off=0x180	A[field0=76342361(0x48ce459) field1=0(0x0) value=40166442(0x264e42a)]	B[field0=76342364(0x48ce45c) field1=0(0x0) value=40166445(0x264e42d)]	delta_value=3
+idx=25	off=0x190	A[field0=11090858(0xa93baa) field1=0(0x0) value=3848045(0x3ab76d)]	B[field0=11090860(0xa93bac) field1=0(0x0) value=3848045(0x3ab76d)]	delta_value=0
+idx=29	off=0x1d0	A[field0=18(0x12) field1=1(0x1) value=1373564314(0x51deed9a)]	B[field0=18(0x12) field1=1(0x1) value=1373565616(0x51def2b0)]	delta_value=1302
+idx=30	off=0x1e0	A[field0=19(0x13) field1=1(0x1) value=2053303534(0x7a62ecee)]	B[field0=19(0x13) field1=1(0x1) value=2053303736(0x7a62edb8)]	delta_value=202
+idx=43	off=0x2b0	A[field0=37(0x25) field1=1(0x1) value=3118078(0x2f93fe)]	B[field0=37(0x25) field1=1(0x1) value=3118089(0x2f9409)]	delta_value=11
+idx=44	off=0x2c0	A[field0=190(0xbe) field1=1(0x1) value=17895864(0x11111b8)]	B[field0=190(0xbe) field1=1(0x1) value=17895925(0x11111f5)]	delta_value=61
+idx=47	off=0x2f0	A[field0=41(0x29) field1=1(0x1) value=3923196(0x3bdcfc)]	B[field0=41(0x29) field1=1(0x1) value=3923213(0x3bdd0d)]	delta_value=17
+idx=170	off=0xaa0	A[field0=325171(0x4f633) field1=0(0x0) value=551153(0x868f1)]	B[field0=325172(0x4f634) field1=0(0x0) value=551158(0x868f6)]	delta_value=5
+idx=171	off=0xab0	A[field0=343785(0x53ee9) field1=0(0x0) value=146075(0x23a9b)]	B[field0=343787(0x53eeb) field1=0(0x0) value=146076(0x23a9c)]	delta_value=1
+idx=173	off=0xad0	A[field0=24860(0x611c) field1=0(0x0) value=1440118(0x15f976)]	B[field0=24860(0x611c) field1=0(0x0) value=1440120(0x15f978)]	delta_value=2
+idx=185	off=0xb90	A[field0=3513(0xdb9) field1=0(0x0) value=9245575(0x8d1387)]	B[field0=3513(0xdb9) field1=0(0x0) value=9245618(0x8d13b2)]	delta_value=43
+idx=186	off=0xba0	A[field0=24665584(0x1785df0) field1=0(0x0) value=10833906(0xa54ff2)]	B[field0=24665703(0x1785e67) field1=0(0x0) value=10833959(0xa55027)]	delta_value=53
+idx=187	off=0xbb0	A[field0=3824563(0x3a5bb3) field1=0(0x0) value=2471487(0x25b63f)]	B[field0=3824579(0x3a5bc3) field1=0(0x0) value=2471493(0x25b645)]	delta_value=6
+idx=193	off=0xc10	A[field0=4138(0x102a) field1=0(0x0) value=20077279(0x1325adf)]	B[field0=4138(0x102a) field1=0(0x0) value=20077445(0x1325b85)]	delta_value=166
+idx=194	off=0xc20	A[field0=40997118(0x27190fe) field1=0(0x0) value=77361880(0x49c72d8)]	B[field0=40997171(0x2719133) field1=0(0x0) value=77362026(0x49c736a)]	delta_value=146
+idx=195	off=0xc30	A[field0=27762443(0x1a79f0b) field1=0(0x0) value=10271659(0x9cbbab)]	B[field0=27762504(0x1a79f48) field1=0(0x0) value=10271681(0x9cbbc1)]	delta_value=22
+idx=196	off=0xc40	A[field0=6435126(0x623136) field1=0(0x0) value=6404016(0x61b7b0)]	B[field0=6435153(0x623151) field1=0(0x0) value=6404044(0x61b7cc)]	delta_value=28
+idx=197	off=0xc50	A[field0=2625307(0x280f1b) field1=0(0x0) value=8121568(0x7bece0)]	B[field0=2625310(0x280f1e) field1=0(0x0) value=8121571(0x7bece3)]	delta_value=3
+idx=201	off=0xc90	A[field0=15967(0x3e5f) field1=0(0x0) value=10375704(0x9e5218)]	B[field0=15967(0x3e5f) field1=0(0x0) value=10375708(0x9e521c)]	delta_value=4
+idx=202	off=0xca0	A[field0=2652701(0x287a1d) field1=0(0x0) value=626410(0x98eea)]	B[field0=2652703(0x287a1f) field1=0(0x0) value=626410(0x98eea)]	delta_value=0
+idx=209	off=0xd10	A[field0=10764(0x2a0c) field1=0(0x0) value=10797695(0xa4c27f)]	B[field0=10764(0x2a0c) field1=0(0x0) value=10797736(0xa4c2a8)]	delta_value=41
+idx=210	off=0xd20	A[field0=4969828(0x4bd564) field1=0(0x0) value=1273483(0x136e8b)]	B[field0=4969830(0x4bd566) field1=0(0x0) value=1273483(0x136e8b)]	delta_value=0
+idx=217	off=0xd90	A[field0=7541(0x1d75) field1=0(0x0) value=704580(0xac044)]	B[field0=7541(0x1d75) field1=0(0x0) value=704581(0xac045)]	delta_value=1
+idx=218	off=0xda0	A[field0=27715541(0x1a6e7d5) field1=0(0x0) value=19510766(0x129b5ee)]	B[field0=27715589(0x1a6e805) field1=0(0x0) value=19510772(0x129b5f4)]	delta_value=6
+idx=219	off=0xdb0	A[field0=14730734(0xe0c5ee) field1=0(0x0) value=4532676(0x4529c4)]	B[field0=14730741(0xe0c5f5) field1=0(0x0) value=4532678(0x4529c6)]	delta_value=2
+idx=220	off=0xdc0	A[field0=1706647(0x1a0a97) field1=0(0x0) value=1089225(0x109ec9)]	B[field0=1706649(0x1a0a99) field1=0(0x0) value=1089225(0x109ec9)]	delta_value=0
+idx=226	off=0xe20	A[field0=55962316(0x355eacc) field1=0(0x0) value=14003591(0xd5ad87)]	B[field0=55962350(0x355eaee) field1=0(0x0) value=14003598(0xd5ad8e)]	delta_value=7
+idx=227	off=0xe30	A[field0=5406316(0x527e6c) field1=0(0x0) value=2582898(0x276972)]	B[field0=5406320(0x527e70) field1=0(0x0) value=2582899(0x276973)]	delta_value=1
+idx=234	off=0xea0	A[field0=23400256(0x1650f40) field1=0(0x0) value=26046300(0x18d6f5c)]	B[field0=23400257(0x1650f41) field1=0(0x0) value=26046300(0x18d6f5c)]	delta_value=0
+idx=235	off=0xeb0	A[field0=16285747(0xf88033) field1=0(0x0) value=4689974(0x479036)]	B[field0=16285749(0xf88035) field1=0(0x0) value=4689974(0x479036)]	delta_value=0
+idx=277	off=0x1150	A[field0=80(0x50) field1=1(0x1) value=846715985(0x3277dc51)]	B[field0=80(0x50) field1=1(0x1) value=846716962(0x3277e022)]	delta_value=977
+idx=283	off=0x11b0	A[field0=1574184(0x180528) field1=0(0x0) value=481750(0x759d6)]	B[field0=1574283(0x18058b) field1=0(0x0) value=481750(0x759d6)]	delta_value=0
+idx=334	off=0x14e0	A[field0=118(0x76) field1=4(0x4) value=312291482(0x129d309a)]	B[field0=118(0x76) field1=4(0x4) value=312292363(0x129d340b)]	delta_value=881
+idx=337	off=0x1510	A[field0=66486763(0x3f681eb) field1=0(0x0) value=1114(0x45a)]	B[field0=66486908(0x3f6827c) field1=0(0x0) value=1114(0x45a)]	delta_value=0
+idx=340	off=0x1540	A[field0=3615251(0x372a13) field1=0(0x0) value=0(0x0)]	B[field0=3615253(0x372a15) field1=0(0x0) value=0(0x0)]	delta_value=0
+idx=345	off=0x1590	A[field0=121(0x79) field1=4(0x4) value=2704801(0x2945a1)]	B[field0=121(0x79) field1=4(0x4) value=2704803(0x2945a3)]	delta_value=2
+idx=504	off=0x1f80	A[field0=204(0xcc) field1=1(0x1) value=1338(0x53a)]	B[field0=204(0xcc) field1=1(0x1) value=1349(0x545)]	delta_value=11
+idx=549	off=0x2250	A[field0=217(0xd9) field1=1(0x1) value=888633718(0x34f77976)]	B[field0=217(0xd9) field1=1(0x1) value=888635221(0x34f77f55)]	delta_value=1503
+idx=642	off=0x2820	A[field0=273(0x111) field1=1(0x1) value=94843(0x1727b)]	B[field0=273(0x111) field1=1(0x1) value=94844(0x1727c)]	delta_value=1
+idx=643	off=0x2830	A[field0=274(0x112) field1=1(0x1) value=565594(0x8a15a)]	B[field0=274(0x112) field1=1(0x1) value=565600(0x8a160)]	delta_value=6
+idx=661	off=0x2950	A[field0=288(0x120) field1=1(0x1) value=1606526(0x18837e)]	B[field0=288(0x120) field1=1(0x1) value=1606527(0x18837f)]	delta_value=1
+idx=753	off=0x2f10	A[field0=1376671025(0x520e5531) field1=0(0x0) value=0(0x0)]	B[field0=1376671228(0x520e55fc) field1=0(0x0) value=0(0x0)]	delta_value=0
+idx=754	off=0x2f20	A[field0=299(0x12b) field1=2(0x2) value=240889080(0xe5bacf8)]	B[field0=299(0x12b) field1=2(0x2) value=240889195(0xe5bad6b)]	delta_value=115
+idx=756	off=0x2f40	A[field0=888634407(0x34f77c27) field1=0(0x0) value=0(0x0)]	B[field0=888635910(0x34f78206) field1=0(0x0) value=0(0x0)]	delta_value=0
+idx=757	off=0x2f50	A[field0=301(0x12d) field1=2(0x2) value=293216389(0x117a2085)]	B[field0=301(0x12d) field1=2(0x2) value=293217184(0x117a23a0)]	delta_value=795
+idx=759	off=0x2f70	A[field0=3118058(0x2f93ea) field1=0(0x0) value=0(0x0)]	B[field0=3118069(0x2f93f5) field1=0(0x0) value=0(0x0)]	delta_value=0
+idx=760	off=0x2f80	A[field0=303(0x12f) field1=2(0x2) value=17895710(0x111111e)]	B[field0=303(0x12f) field1=2(0x2) value=17895771(0x111115b)]	delta_value=61
+idx=762	off=0x2fa0	A[field0=2705328(0x2947b0) field1=0(0x0) value=0(0x0)]	B[field0=2705330(0x2947b2) field1=0(0x0) value=0(0x0)]	delta_value=0
+idx=767	off=0x2ff0	A[field0=305(0x131) field1=10(0xa) value=2361375(0x24081f)]	B[field0=305(0x131) field1=10(0xa) value=2361376(0x240820)]	delta_value=1
+idx=768	off=0x3000	A[field0=979794(0xef352) field1=0(0x0) value=15965602(0xf39da2)]	B[field0=979794(0xef352) field1=0(0x0) value=15965675(0xf39deb)]	delta_value=73
+idx=773	off=0x3050	A[field0=68946477(0x41c0a2d) field1=0(0x0) value=0(0x0)]	B[field0=68946770(0x41c0b52) field1=0(0x0) value=0(0x0)]	delta_value=0
+idx=798	off=0x31e0	A[field0=3628115(0x375c53) field1=0(0x0) value=145031(0x23687)]	B[field0=3628131(0x375c63) field1=0(0x0) value=145031(0x23687)]	delta_value=0
+idx=799	off=0x31f0	A[field0=116035(0x1c543) field1=0(0x0) value=33983(0x84bf)]	B[field0=116036(0x1c544) field1=0(0x0) value=33983(0x84bf)]	delta_value=0
+idx=844	off=0x34c0	A[field0=17233517(0x106f66d) field1=0(0x0) value=17144507(0x1059abb)]	B[field0=17233517(0x106f66d) field1=0(0x0) value=17144632(0x1059b38)]	delta_value=125
+idx=877	off=0x36d0	A[field0=38988(0x984c) field1=0(0x0) value=859643(0xd1dfb)]	B[field0=38988(0x984c) field1=0(0x0) value=859645(0xd1dfd)]	delta_value=2
+idx=890	off=0x37a0	A[field0=332(0x14c) field1=10(0xa) value=296058005(0x11a57c95)]	B[field0=332(0x14c) field1=10(0xa) value=296058800(0x11a57fb0)]	delta_value=795
+idx=896	off=0x3800	A[field0=2102425(0x201499) field1=0(0x0) value=977932(0xeec0c)]	B[field0=2102426(0x20149a) field1=0(0x0) value=977932(0xeec0c)]	delta_value=0
+idx=897	off=0x3810	A[field0=1607817(0x188889) field1=0(0x0) value=279429(0x44385)]	B[field0=1607821(0x18888d) field1=0(0x0) value=279429(0x44385)]	delta_value=0
+idx=901	off=0x3850	A[field0=468(0x1d4) field1=16(0x10) value=3117802(0x2f92ea)]	B[field0=468(0x1d4) field1=16(0x10) value=3117813(0x2f92f5)]	delta_value=11
+idx=957	off=0x3bd0	A[field0=94589(0x1717d) field1=0(0x0) value=4294967673(0x100000179)]	B[field0=94590(0x1717e) field1=0(0x0) value=4294967673(0x100000179)]	delta_value=0
+idx=1012	off=0x3f40	A[field0=489(0x1e9) field1=5(0x5) value=93441(0x16d01)]	B[field0=489(0x1e9) field1=5(0x5) value=93442(0x16d02)]	delta_value=1
+idx=1015	off=0x3f70	A[field0=460(0x1cc) field1=256(0x100) value=512529987(0x1e8c9643)]	B[field0=460(0x1cc) field1=256(0x100) value=512531507(0x1e8c9c33)]	delta_value=1520
+idx=1023	off=0x3ff0	A[field0=0(0x0) field1=0(0x0) value=138507835(0x841763b)]	B[field0=0(0x0) field1=0(0x0) value=138508593(0x8417931)]	delta_value=758
+idx=1031	off=0x4070	A[field0=0(0x0) field1=0(0x0) value=73053241(0x45ab439)]	B[field0=0(0x0) field1=0(0x0) value=73053325(0x45ab48d)]	delta_value=84
+idx=1039	off=0x40f0	A[field0=0(0x0) field1=0(0x0) value=39540102(0x25b5586)]	B[field0=0(0x0) field1=0(0x0) value=39540131(0x25b55a3)]	delta_value=29
+idx=1047	off=0x4170	A[field0=0(0x0) field1=0(0x0) value=26050090(0x18d7e2a)]	B[field0=0(0x0) field1=0(0x0) value=26050091(0x18d7e2b)]	delta_value=1
+idx=1055	off=0x41f0	A[field0=0(0x0) field1=0(0x0) value=22995514(0x15ee23a)]	B[field0=0(0x0) field1=0(0x0) value=22995701(0x15ee2f5)]	delta_value=187
+
+## constant across all snapshots
+count	2121
+idx=0	off=0x0	field0=1(0x1) field1=1(0x1) value=9223372036854775809(0x8000000000000001)
+idx=5	off=0x50	field0=6(0x6) field1=1(0x1) value=30866011(0x1d6fa5b)
+idx=7	off=0x70	field0=99(0x63) field1=1(0x1) value=0(0x0)
+idx=8	off=0x80	field0=107(0x6b) field1=1(0x1) value=0(0x0)
+idx=12	off=0xc0	field0=9(0x9) field1=1(0x1) value=128(0x80)
+idx=13	off=0xd0	field0=10(0xa) field1=1(0x1) value=617(0x269)
+idx=14	off=0xe0	field0=11(0xb) field1=1(0x1) value=512(0x200)
+idx=16	off=0x100	field0=13(0xd) field1=1(0x1) value=4198400(0x401000)
+idx=20	off=0x140	field0=1736135(0x1a7dc7) field1=0(0x0) value=388699(0x5ee5b)
+idx=21	off=0x150	field0=564889(0x89e99) field1=0(0x0) value=400209(0x61b51)
+idx=22	off=0x160	field0=0(0x0) field1=0(0x0) value=42949672975(0xa0000000f)
+idx=26	off=0x1a0	field0=733441(0xb3101) field1=0(0x0) value=742581(0xb54b5)
+idx=27	off=0x1b0	field0=227866(0x37a1a) field1=0(0x0) value=0(0x0)
+idx=28	off=0x1c0	field0=17(0x11) field1=1(0x1) value=626(0x272)
+idx=31	off=0x1f0	field0=20(0x14) field1=1(0x1) value=35430(0x8a66)
+idx=32	off=0x200	field0=414(0x19e) field1=1(0x1) value=0(0x0)
+idx=33	off=0x210	field0=22(0x16) field1=1(0x1) value=0(0x0)
+idx=34	off=0x220	field0=23(0x17) field1=1(0x1) value=0(0x0)
+idx=35	off=0x230	field0=24(0x18) field1=1(0x1) value=0(0x0)
+idx=36	off=0x240	field0=28(0x1c) field1=1(0x1) value=612(0x264)
+… (2101 more constant records)
+
+## monotone counter candidates
+count	45
+idx=1	off=0x10	field0=2	field1=1	dir=non_decreasing	values=293221137,293221932	delta_total=795
+idx=2	off=0x20	field0=3	field1=1	dir=non_decreasing	values=240913391,240913506	delta_total=115
+idx=3	off=0x30	field0=4	field1=1	dir=non_decreasing	values=888648279,888649782	delta_total=1503
+idx=4	off=0x40	field0=5	field1=1	dir=non_decreasing	values=572045777,572046447	delta_total=670
+idx=6	off=0x60	field0=27	field1=1	dir=non_decreasing	values=285736491,285737324	delta_total=833
+idx=9	off=0x90	field0=191	field1=1	dir=non_decreasing	values=278245626,278246303	delta_total=677
+idx=10	off=0xa0	field0=7	field1=1	dir=non_decreasing	values=1376922750,1376922953	delta_total=203
+idx=11	off=0xb0	field0=8	field1=1	dir=non_decreasing	values=2131668,2131770	delta_total=102
+idx=15	off=0xf0	field0=12	field1=1	dir=non_increasing	values=3428544,3428352	delta_total=-192
+idx=17	off=0x110	field0=14	field1=10	dir=non_decreasing	values=210978841,210979414	delta_total=573
+idx=29	off=0x1d0	field0=18	field1=1	dir=non_decreasing	values=1373564314,1373565616	delta_total=1302
+idx=30	off=0x1e0	field0=19	field1=1	dir=non_decreasing	values=2053303534,2053303736	delta_total=202
+idx=43	off=0x2b0	field0=37	field1=1	dir=non_decreasing	values=3118078,3118089	delta_total=11
+idx=44	off=0x2c0	field0=190	field1=1	dir=non_decreasing	values=17895864,17895925	delta_total=61
+idx=47	off=0x2f0	field0=41	field1=1	dir=non_decreasing	values=3923196,3923213	delta_total=17
+idx=173	off=0xad0	field0=24860	field1=0	dir=non_decreasing	values=1440118,1440120	delta_total=2
+idx=185	off=0xb90	field0=3513	field1=0	dir=non_decreasing	values=9245575,9245618	delta_total=43
+idx=193	off=0xc10	field0=4138	field1=0	dir=non_decreasing	values=20077279,20077445	delta_total=166
+idx=201	off=0xc90	field0=15967	field1=0	dir=non_decreasing	values=10375704,10375708	delta_total=4
+idx=209	off=0xd10	field0=10764	field1=0	dir=non_decreasing	values=10797695,10797736	delta_total=41
+idx=217	off=0xd90	field0=7541	field1=0	dir=non_decreasing	values=704580,704581	delta_total=1
+idx=277	off=0x1150	field0=80	field1=1	dir=non_decreasing	values=846715985,846716962	delta_total=977
+idx=334	off=0x14e0	field0=118	field1=4	dir=non_decreasing	values=312291482,312292363	delta_total=881
+idx=345	off=0x1590	field0=121	field1=4	dir=non_decreasing	values=2704801,2704803	delta_total=2
+idx=504	off=0x1f80	field0=204	field1=1	dir=non_decreasing	values=1338,1349	delta_total=11
+idx=549	off=0x2250	field0=217	field1=1	dir=non_decreasing	values=888633718,888635221	delta_total=1503
+idx=642	off=0x2820	field0=273	field1=1	dir=non_decreasing	values=94843,94844	delta_total=1
+idx=643	off=0x2830	field0=274	field1=1	dir=non_decreasing	values=565594,565600	delta_total=6
+idx=661	off=0x2950	field0=288	field1=1	dir=non_decreasing	values=1606526,1606527	delta_total=1
+idx=754	off=0x2f20	field0=299	field1=2	dir=non_decreasing	values=240889080,240889195	delta_total=115
+idx=757	off=0x2f50	field0=301	field1=2	dir=non_decreasing	values=293216389,293217184	delta_total=795
+idx=760	off=0x2f80	field0=303	field1=2	dir=non_decreasing	values=17895710,17895771	delta_total=61
+idx=767	off=0x2ff0	field0=305	field1=10	dir=non_decreasing	values=2361375,2361376	delta_total=1
+idx=768	off=0x3000	field0=979794	field1=0	dir=non_decreasing	values=15965602,15965675	delta_total=73
+idx=844	off=0x34c0	field0=17233517	field1=0	dir=non_decreasing	values=17144507,17144632	delta_total=125
+idx=877	off=0x36d0	field0=38988	field1=0	dir=non_decreasing	values=859643,859645	delta_total=2
+idx=890	off=0x37a0	field0=332	field1=10	dir=non_decreasing	values=296058005,296058800	delta_total=795
+idx=901	off=0x3850	field0=468	field1=16	dir=non_decreasing	values=3117802,3117813	delta_total=11
+idx=1012	off=0x3f40	field0=489	field1=5	dir=non_decreasing	values=93441,93442	delta_total=1
+idx=1015	off=0x3f70	field0=460	field1=256	dir=non_decreasing	values=512529987,512531507	delta_total=1520
+idx=1023	off=0x3ff0	field0=0	field1=0	dir=non_decreasing	values=138507835,138508593	delta_total=758
+idx=1031	off=0x4070	field0=0	field1=0	dir=non_decreasing	values=73053241,73053325	delta_total=84
+idx=1039	off=0x40f0	field0=0	field1=0	dir=non_decreasing	values=39540102,39540131	delta_total=29
+idx=1047	off=0x4170	field0=0	field1=0	dir=non_decreasing	values=26050090,26050091	delta_total=1
+idx=1055	off=0x41f0	field0=0	field1=0	dir=non_decreasing	values=22995514,22995701	delta_total=187
+
+# END

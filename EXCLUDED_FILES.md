@@ -1,309 +1,34 @@
 # Ausgeschlossene Dateien und Bäume
 
-Die Ausschlüsse folgen der verbindlichen Public-Research-Policy. Originale wurden nicht verändert. Pfade sind anonymisiert.
+Die Vollständigkeitsprüfung behält technische Rohlogs, Captures, Fehler, Timings und Analyseausgaben. Ausgeschlossen bleiben nur Materialklassen, die nicht eigenständig veröffentlicht werden dürfen oder nicht sicher anonymisiert werden können.
 
-## Zusammenfassung
+## Weiterhin ausgeschlossen
 
-- Explizite Ausschlussdatensätze: **63**
-- Nach dem Kopieren wegen Privacy-Risiko entfernte Public-Copy-Dateien: **19**
-- SHA-256-identische Kopien zusammengeführt: **199**
+- Apple-Firmware-Binaries und Extraktionsbäume: IPSW, IMG4/IM4P/IM4M, KernelCache, RestoreRamDisk, SEP, DeviceTree, TrustCache und Baseband-Firmware
+- gerätegebundene TSS-Tickets, SHSH-Dateien und personalisierte Restore-Komponenten
+- vollständige fremde Source-Trees: macvdmtool, usbliter8, PongoOS, Tamarin-C, Pico SDK und Pico-PIO-USB
+- virtuelle Umgebungen, Site-Packages, Toolchains, Build-Verzeichnisse und fremde Binärartefakte
+- private lokale Konfigurationen und Notizen (`PRIVATE_NOTES.md`, `homepod_local.json`)
+- unreviewte `incoming/`-Inhalte
+- Originalscreenshots mit nicht sicher pixelredigierten persönlichen Werten
+- fremde App-/DDI-Testarchive und ZIP-Fixtures
+- historisch geprüfte usbliter8-Upstream-Trees unter Artefakten; ersetzt durch Hash-Inventare
+  (`SOURCE_TREE_INVENTORY.json` / `EXTRACT_INVENTORY.json`), eigene Berichte und `patches/usbliter8-homepod-changes.patch`
 
-## Grundsätzliche Ausschlüsse
+## Bewusst wiederaufgenommen
 
-- Apple-Firmware: IPSW, IMG4/IM4P, KernelCaches, RestoreRamDisks, TSS-Tickets und personalisierte Komponenten
-- fremde Repository-Bäume, SDKs, Libraries, Toolchains, `vendor/`, virtuelle Umgebungen und Build-Ausgaben
-- fremde Binärdateien und Build-Artefakte externer Projekte
-- unredigierte Rohlogs, private lokale Konfigurationen, private Notizen und nicht sicher bereinigbare Screenshots
-- rohe Strings-/Disassembly-/Framework-Extrakte; eigene Schlussfolgerungen bleiben als Berichte erhalten
+Nach der neuen Reproduktionsregel wurden die früher nur wegen ihrer Größe oder ihres hostweiten Umfangs ausgeschlossenen Textdaten anonymisiert wiederaufgenommen:
 
-## Explizite Ausschlüsse
+- `measurements/dfu_logs/*/pre_ioreg.txt`
+- `measurements/legacy_traces/**/unified_log_raw.txt`
+- `measurements/legacy_traces/**/unified_log_filtered.txt`
+- LunaPod-Raw-/Recovery-/Hardware-Logs unter `measurements/lunapod_*_full/`
+- vollständige textuelle Attempt-Artefakte unter `experiments/artifacts/`
+- textuelle Evidence unter `experiments/evidence_full/`
+- Apple-VDM-/UVDM-Strings-, Symbol-, ioreg- und Disassembly-Ausgaben als eigene Analyseartefakte
 
-- `/Users/<USER>/Desktop/HOMEPOD_PUBLIC_RESEARCH/experiments/audio_research/evidence/usb_audio_iface_20260712_164529/ioreg_iousb_raw.txt` — host-wide raw inventory excluded after privacy review
-- `/Users/<USER>/Desktop/HOMEPOD_PUBLIC_RESEARCH/experiments/audio_research/evidence/usb_audio_iface_20260712_164529/spaudio_raw.txt` — host-wide raw inventory excluded after privacy review
-- `/Users/<USER>/Desktop/HOMEPOD_PUBLIC_RESEARCH/measurements/dfu_logs/20260805_225913/pre_ioreg.txt` — host-wide raw inventory excluded after privacy review
-- `/Users/<USER>/Desktop/HOMEPOD_PUBLIC_RESEARCH/measurements/dfu_logs/20260806_181933/pre_ioreg.txt` — host-wide raw inventory excluded after privacy review
-- `/Users/<USER>/Desktop/HOMEPOD_PUBLIC_RESEARCH/measurements/dfu_logs/20260806_202136/pre_ioreg.txt` — host-wide raw inventory excluded after privacy review
-- `/Users/<USER>/Desktop/HOMEPOD_PUBLIC_RESEARCH/measurements/dfu_logs/20260807_170022/pre_ioreg.txt` — host-wide raw inventory excluded after privacy review
-- `/Users/<USER>/Desktop/HOMEPOD_PUBLIC_RESEARCH/measurements/dfu_logs/20260807_185057/pre_ioreg.txt` — host-wide raw inventory excluded after privacy review
-- `/Users/<USER>/Desktop/HOMEPOD_PUBLIC_RESEARCH/measurements/dfu_logs/20260808_100133/pre_ioreg.txt` — host-wide raw inventory excluded after privacy review
-- `/Users/<USER>/Desktop/HOMEPOD_PUBLIC_RESEARCH/measurements/dfu_logs/20260808_124807/pre_ioreg.txt` — host-wide raw inventory excluded after privacy review
-- `/Users/<USER>/Desktop/HOMEPOD_PUBLIC_RESEARCH/measurements/dfu_logs/20260812_182538/pre_ioreg.txt` — host-wide raw inventory excluded after privacy review
-- `/Users/<USER>/Desktop/HOMEPOD_PUBLIC_RESEARCH/measurements/dfu_logs/20260812_203701/pre_ioreg.txt` — host-wide raw inventory excluded after privacy review
-- `/Users/<USER>/Desktop/HOMEPOD_PUBLIC_RESEARCH/measurements/dfu_logs/20260812_210736/pre_ioreg.txt` — host-wide raw inventory excluded after privacy review
-- `/Users/<USER>/Desktop/HOMEPOD_PUBLIC_RESEARCH/measurements/dfu_logs/20260812_213452/pre_ioreg.txt` — host-wide raw inventory excluded after privacy review
-- `/Users/<USER>/Desktop/HOMEPOD_PUBLIC_RESEARCH/measurements/dfu_logs/20260812_215549/pre_ioreg.txt` — host-wide raw inventory excluded after privacy review
-- `/Users/<USER>/Desktop/HOMEPOD_PUBLIC_RESEARCH/measurements/dfu_logs/20260814_155246/pre_ioreg.txt` — host-wide raw inventory excluded after privacy review
-- `/Users/<USER>/Desktop/HOMEPOD_PUBLIC_RESEARCH/measurements/dfu_logs/20260814_165327/pre_ioreg.txt` — host-wide raw inventory excluded after privacy review
-- `/Users/<USER>/Desktop/HOMEPOD_PUBLIC_RESEARCH/measurements/legacy_traces/homepod_research_booted_20260711_161113/system.txt` — host-wide raw inventory excluded after privacy review
-- `/Users/<USER>/Desktop/HOMEPOD_PUBLIC_RESEARCH/measurements/legacy_traces/homepod_state_check/ioreg_after.txt` — host-wide raw inventory excluded after privacy review
-- `/Users/<USER>/Desktop/HOMEPOD_PUBLIC_RESEARCH/measurements/legacy_traces/homepod_state_check/ioreg_before.txt` — host-wide raw inventory excluded after privacy review
-- `/Users/<USER>/Desktop/HomePod_Recovery_Research/.venv_mobile` — virtual environment/site-packages
-- `/Users/<USER>/Desktop/HomePod_Recovery_Research/.venv_usbliter8ctl` — virtual environment/site-packages
-- `/Users/<USER>/Desktop/HomePod_Recovery_Research/PRIVATE_NOTES.md` — private notes
-- `/Users/<USER>/Desktop/HomePod_Recovery_Research/config/homepod_local.json` — private local device configuration
-- `/Users/<USER>/Desktop/HomePod_Recovery_Research/firmware` — Apple firmware/dry-run payload area not copied
-- `/Users/<USER>/Desktop/HomePod_Recovery_Research/incoming` — unreviewed incoming material
-- `/Users/<USER>/Desktop/HomePod_Recovery_Research/research_tool/firmware/pico_sdk_import.cmake` — upstream Pico SDK import helper
-- `/Users/<USER>/Desktop/HomePod_Recovery_Research/screenshots` — pixel content not safely anonymized
-- `/Users/<USER>/Desktop/HomePod_Recovery_Research/source/usb_host_api.h` — interface synced from external usbliter8; referenced instead
-- `/Users/<USER>/Desktop/HomePod_Recovery_Research/vendor` — foreign repositories/SDK/toolchain
-- `/Users/<USER>/Desktop/LunaPod_Export/exports/ipsw_AudioAccessory5,1_23L471` — Apple firmware IPSW/extraction
-- `/Users/<USER>/Desktop/LunaPod_Export/logs/raw` — unredacted raw logs
-- `/Users/<USER>/Desktop/LunaPod_Export/tools/fixtures/build_extraction_variant_fixtures.sh` — excluded path category
-- `/Users/<USER>/Desktop/LunaPod_Export/tools/fixtures/build_inspection_fixtures.sh` — excluded path category
-- `/Users/<USER>/Desktop/LunaPod_Export/tools/fixtures/extraction_variants/dummy.sinf` — excluded path category
-- `/Users/<USER>/Desktop/LunaPod_Export/tools/fixtures/extraction_variants/itunes_metadata.plist` — excluded path category
-- `/Users/<USER>/Desktop/LunaPod_Export/tools/fixtures/extraction_variants/nobundle_itunes_sinf.zip` — excluded path category
-- `/Users/<USER>/Desktop/LunaPod_Export/tools/fixtures/extraction_variants/payload_itunes.zip` — excluded path category
-- `/Users/<USER>/Desktop/LunaPod_Export/tools/fixtures/extraction_variants/payload_itunes_sinf.zip` — excluded path category
-- `/Users/<USER>/Desktop/LunaPod_Export/tools/fixtures/extraction_variants/payload_only.zip` — excluded path category
-- `/Users/<USER>/Desktop/LunaPod_Export/tools/fixtures/inspection/appletvos_no_exec.zip` — excluded path category
-- `/Users/<USER>/Desktop/LunaPod_Export/tools/fixtures/inspection/bundle_id_integer.zip` — excluded path category
-- `/Users/<USER>/Desktop/LunaPod_Export/tools/fixtures/inspection/codesign_folder.zip` — excluded path category
-- `/Users/<USER>/Desktop/LunaPod_Export/tools/fixtures/inspection/empty_app.zip` — excluded path category
-- `/Users/<USER>/Desktop/LunaPod_Export/tools/fixtures/inspection/empty_bundle_id.zip` — excluded path category
-- `/Users/<USER>/Desktop/LunaPod_Export/tools/fixtures/inspection/exec_is_directory.zip` — excluded path category
-- `/Users/<USER>/Desktop/LunaPod_Export/tools/fixtures/inspection/iphone_only.zip` — excluded path category
-- `/Users/<USER>/Desktop/LunaPod_Export/tools/fixtures/inspection/malformed_plist.zip` — excluded path category
-- `/Users/<USER>/Desktop/LunaPod_Export/tools/fixtures/inspection/no_bundle_id.zip` — excluded path category
-- `/Users/<USER>/Desktop/LunaPod_Export/tools/fixtures/inspection/no_bundle_id_reachable.zip` — excluded path category
-- `/Users/<USER>/Desktop/LunaPod_Export/tools/fixtures/inspection/no_exec_key.zip` — excluded path category
-- `/Users/<USER>/Desktop/LunaPod_Export/tools/fixtures/inspection/no_executable.zip` — excluded path category
-- `/Users/<USER>/Desktop/LunaPod_Export/tools/fixtures/inspection/no_payload_dir.zip` — excluded path category
-- `/Users/<USER>/Desktop/LunaPod_Export/tools/fixtures/inspection/not_dot_app.zip` — excluded path category
-- `/Users/<USER>/Desktop/LunaPod_Export/tools/fixtures/inspection/resources_folder.zip` — excluded path category
-- `/Users/<USER>/Desktop/LunaPod_Export/tools/fixtures/inspection/two_apps.zip` — excluded path category
-- `/Users/<USER>/Desktop/LunaPod_Export/tools/fixtures/inspection/uid_family_iphone.zip` — excluded path category
-- `/Users/<USER>/Desktop/LunaPod_Export/tools/fixtures/inspection/zero_byte_exec.zip` — excluded path category
-- `/Users/<USER>/Desktop/LunaPod_Export/tools/fixtures/luna_probe_dummy.zip` — excluded path category
-- `/Users/<USER>/Desktop/LunaPod_Export/tools/host_ddi_scan_manifest.pl` — non-text/binary not explicitly approved
-- `/Users/<USER>/Desktop/PongoOS` — foreign repository; patch only
-- `/Users/<USER>/Desktop/macvdmtool` — foreign repository; patch only
-- `/Users/<USER>/Desktop/usbliter8` — foreign repository; only own host_enum_probe source + patches
-- `/Users/<USER>/Desktop/usbliter8/vendor/tamarin-c-homepod` — foreign repository; patch only
+Diese Dateien wurden nicht gekürzt. Private Pfade, Namen, Netzwerkwerte, Gerätekennungen, Nonces, UUIDs und Secrets sind durch Platzhalter ersetzt. Code-Adressen, Register, Offsets, VID/PID, CPID, Board-/Chipwerte, VDM-Wörter, Firmware-/Buildwerte, Hashes, Timings und Fehler bleiben erhalten.
 
-## Aus der Public Copy nach Privacy-Prüfung entfernt
+## Originale
 
-- `experiments/audio_research/evidence/usb_audio_iface_20260712_164529/ioreg_iousb_raw.txt` — host-wide raw inventory excluded after privacy review
-- `experiments/audio_research/evidence/usb_audio_iface_20260712_164529/spaudio_raw.txt` — host-wide raw inventory excluded after privacy review
-- `measurements/dfu_logs/20260805_225913/pre_ioreg.txt` — host-wide raw inventory excluded after privacy review
-- `measurements/dfu_logs/20260806_181933/pre_ioreg.txt` — host-wide raw inventory excluded after privacy review
-- `measurements/dfu_logs/20260806_202136/pre_ioreg.txt` — host-wide raw inventory excluded after privacy review
-- `measurements/dfu_logs/20260807_170022/pre_ioreg.txt` — host-wide raw inventory excluded after privacy review
-- `measurements/dfu_logs/20260807_185057/pre_ioreg.txt` — host-wide raw inventory excluded after privacy review
-- `measurements/dfu_logs/20260808_100133/pre_ioreg.txt` — host-wide raw inventory excluded after privacy review
-- `measurements/dfu_logs/20260808_124807/pre_ioreg.txt` — host-wide raw inventory excluded after privacy review
-- `measurements/dfu_logs/20260812_182538/pre_ioreg.txt` — host-wide raw inventory excluded after privacy review
-- `measurements/dfu_logs/20260812_203701/pre_ioreg.txt` — host-wide raw inventory excluded after privacy review
-- `measurements/dfu_logs/20260812_210736/pre_ioreg.txt` — host-wide raw inventory excluded after privacy review
-- `measurements/dfu_logs/20260812_213452/pre_ioreg.txt` — host-wide raw inventory excluded after privacy review
-- `measurements/dfu_logs/20260812_215549/pre_ioreg.txt` — host-wide raw inventory excluded after privacy review
-- `measurements/dfu_logs/20260814_155246/pre_ioreg.txt` — host-wide raw inventory excluded after privacy review
-- `measurements/dfu_logs/20260814_165327/pre_ioreg.txt` — host-wide raw inventory excluded after privacy review
-- `measurements/legacy_traces/homepod_research_booted_20260711_161113/system.txt` — host-wide raw inventory excluded after privacy review
-- `measurements/legacy_traces/homepod_state_check/ioreg_after.txt` — host-wide raw inventory excluded after privacy review
-- `measurements/legacy_traces/homepod_state_check/ioreg_before.txt` — host-wide raw inventory excluded after privacy review
-
-## Deduplizierte identische Kopien
-
-Die folgende Liste nennt die ausgelassene Quelle und die kanonische Public-Copy-Datei.
-
-- `/Users/<USER>/Desktop/HomePod_Audio_Research_Working/evidence/usb_audio_iface_20260712_164529/spusb_raw.txt` → `experiments/developer_door/20260710_160654_image_mounter_query.stdout.txt` (`e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`)
-- `/Users/<USER>/Desktop/HomePod_Audio_Research_Working/evidence/usb_audio_iface_20260712_164529/spusb_stderr.txt` → `experiments/developer_door/20260710_160654_image_mounter_query.stdout.txt` (`e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`)
-- `/Users/<USER>/Desktop/HomePod_Audio_Research_Working/phase7_usb_mic_activity/analysis/COMPARE.md` → `experiments/audio_research/phase7_usb_mic_activity/RESULT.md` (`7e2fe74e6d8ada77760c06ee11c64e9f2eecb7e961a62ebcc5443e275d5636f7`)
-- `/Users/<USER>/Desktop/HomePod_Audio_Research_Working/phase7_usb_mic_activity/meta/netstat_linklocal_pre.txt` → `experiments/developer_door/20260710_160654_image_mounter_query.stdout.txt` (`e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`)
-- `/Users/<USER>/Desktop/HomePod_Audio_Research_Working/phase7_usb_mic_activity/meta/tcpdump_en12_val.txt` → `experiments/developer_door/20260710_160654_image_mounter_query.stdout.txt` (`e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`)
-- `/Users/<USER>/Desktop/HomePod_Audio_Research_Working/phase7_usb_mic_activity/meta/tcpdump_en13_val.txt` → `experiments/developer_door/20260710_160654_image_mounter_query.stdout.txt` (`e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`)
-- `/Users/<USER>/Desktop/HomePod_Audio_Research_Working/phase7_usb_mic_activity/meta/tcpdump_en13_val_stderr.txt` → `experiments/audio_research/phase7_usb_mic_activity/meta/tcpdump_en12_val_stderr.txt` (`27577ed2ce2a1870e112421b66c34fbe98e8888375f4fcf9a0c6989b245fe69c`)
-- `/Users/<USER>/Desktop/HomePod_DFU_Logs/20260805_225913/irecovery_verify.txt` → `measurements/dfu_logs/20260808_124807/irecovery_verify.txt` (`ee7135a14d44b92d278e321be9d59347cd5f825dc98b4687c0801e893c005817`)
-- `/Users/<USER>/Desktop/HomePod_DFU_Logs/20260805_225913/macvdmtool_dfu.txt` → `measurements/dfu_logs/20260808_124807/macvdmtool_dfu.txt` (`2e2b8e3d73b6f5ca947139aca1a95a93cc4b64f8223e87a7c619398d24e7bd2b`)
-- `/Users/<USER>/Desktop/HomePod_DFU_Logs/20260805_225913/pre_idevice_id.txt` → `measurements/dfu_logs/20260814_165327/pre_idevice_id.txt` (`99f1faa45aabc029b096537bb55451ec39a09abe6477ed2a711a597a8d786cfc`)
-- `/Users/<USER>/Desktop/HomePod_DFU_Logs/20260806_181933/irecovery_verify.txt` → `measurements/dfu_logs/20260808_124807/irecovery_verify.txt` (`ee7135a14d44b92d278e321be9d59347cd5f825dc98b4687c0801e893c005817`)
-- `/Users/<USER>/Desktop/HomePod_DFU_Logs/20260806_181933/macvdmtool_dfu.txt` → `measurements/dfu_logs/20260808_124807/macvdmtool_dfu.txt` (`2e2b8e3d73b6f5ca947139aca1a95a93cc4b64f8223e87a7c619398d24e7bd2b`)
-- `/Users/<USER>/Desktop/HomePod_DFU_Logs/20260806_181933/pre_idevice_id.txt` → `measurements/dfu_logs/20260814_165327/pre_idevice_id.txt` (`99f1faa45aabc029b096537bb55451ec39a09abe6477ed2a711a597a8d786cfc`)
-- `/Users/<USER>/Desktop/HomePod_DFU_Logs/20260806_202136/pre_idevice_id.txt` → `experiments/developer_door/20260710_160654_image_mounter_query.stdout.txt` (`e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`)
-- `/Users/<USER>/Desktop/HomePod_DFU_Logs/20260807_170022/irecovery_verify.txt` → `measurements/dfu_logs/20260808_124807/irecovery_verify.txt` (`ee7135a14d44b92d278e321be9d59347cd5f825dc98b4687c0801e893c005817`)
-- `/Users/<USER>/Desktop/HomePod_DFU_Logs/20260807_170022/macvdmtool_dfu.txt` → `measurements/dfu_logs/20260808_124807/macvdmtool_dfu.txt` (`2e2b8e3d73b6f5ca947139aca1a95a93cc4b64f8223e87a7c619398d24e7bd2b`)
-- `/Users/<USER>/Desktop/HomePod_DFU_Logs/20260807_170022/pre_idevice_id.txt` → `measurements/dfu_logs/20260814_165327/pre_idevice_id.txt` (`99f1faa45aabc029b096537bb55451ec39a09abe6477ed2a711a597a8d786cfc`)
-- `/Users/<USER>/Desktop/HomePod_DFU_Logs/20260807_185057/irecovery_verify.txt` → `measurements/dfu_logs/20260808_124807/irecovery_verify.txt` (`ee7135a14d44b92d278e321be9d59347cd5f825dc98b4687c0801e893c005817`)
-- `/Users/<USER>/Desktop/HomePod_DFU_Logs/20260807_185057/pre_idevice_id.txt` → `experiments/developer_door/20260710_160654_image_mounter_query.stdout.txt` (`e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`)
-- `/Users/<USER>/Desktop/HomePod_DFU_Logs/20260808_100133/macvdmtool_dfu.txt` → `measurements/dfu_logs/20260808_124807/macvdmtool_dfu.txt` (`2e2b8e3d73b6f5ca947139aca1a95a93cc4b64f8223e87a7c619398d24e7bd2b`)
-- `/Users/<USER>/Desktop/HomePod_DFU_Logs/20260808_100133/pre_idevice_id.txt` → `experiments/developer_door/20260710_160654_image_mounter_query.stdout.txt` (`e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`)
-- `/Users/<USER>/Desktop/HomePod_DFU_Logs/20260808_124807/pre_idevice_id.txt` → `experiments/developer_door/20260710_160654_image_mounter_query.stdout.txt` (`e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`)
-- `/Users/<USER>/Desktop/HomePod_DFU_Logs/20260812_182538/pre_idevice_id.txt` → `experiments/developer_door/20260710_160654_image_mounter_query.stdout.txt` (`e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`)
-- `/Users/<USER>/Desktop/HomePod_DFU_Logs/20260812_203701/irecovery_verify.txt` → `measurements/dfu_logs/20260808_124807/irecovery_verify.txt` (`ee7135a14d44b92d278e321be9d59347cd5f825dc98b4687c0801e893c005817`)
-- `/Users/<USER>/Desktop/HomePod_DFU_Logs/20260812_203701/pre_idevice_id.txt` → `measurements/dfu_logs/20260814_165327/pre_idevice_id.txt` (`99f1faa45aabc029b096537bb55451ec39a09abe6477ed2a711a597a8d786cfc`)
-- `/Users/<USER>/Desktop/HomePod_DFU_Logs/20260812_210736/pre_idevice_id.txt` → `measurements/dfu_logs/20260814_165327/pre_idevice_id.txt` (`99f1faa45aabc029b096537bb55451ec39a09abe6477ed2a711a597a8d786cfc`)
-- `/Users/<USER>/Desktop/HomePod_DFU_Logs/20260812_213452/macvdmtool_dfu.txt` → `measurements/dfu_logs/20260814_165327/macvdmtool_dfu.txt` (`ee4318c6d8abacd272cdea6b14c6a52d4abb590599d3693d3d884b8b586382cc`)
-- `/Users/<USER>/Desktop/HomePod_DFU_Logs/20260812_213452/pre_idevice_id.txt` → `experiments/developer_door/20260710_160654_image_mounter_query.stdout.txt` (`e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`)
-- `/Users/<USER>/Desktop/HomePod_DFU_Logs/20260812_215549/macvdmtool_dfu.txt` → `measurements/dfu_logs/20260812_182538/macvdmtool_dfu.txt` (`caf0176583f9d562a59eebb82c33806339dd150f1c1d93450c3f1ccfa31c249f`)
-- `/Users/<USER>/Desktop/HomePod_DFU_Logs/20260812_215549/pre_idevice_id.txt` → `experiments/developer_door/20260710_160654_image_mounter_query.stdout.txt` (`e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`)
-- `/Users/<USER>/Desktop/HomePod_DFU_Logs/20260814_155246/irecovery_verify.txt` → `measurements/dfu_logs/20260808_124807/irecovery_verify.txt` (`ee7135a14d44b92d278e321be9d59347cd5f825dc98b4687c0801e893c005817`)
-- `/Users/<USER>/Desktop/HomePod_DFU_Logs/20260814_155246/macvdmtool_dfu.txt` → `measurements/dfu_logs/20260808_124807/macvdmtool_dfu.txt` (`2e2b8e3d73b6f5ca947139aca1a95a93cc4b64f8223e87a7c619398d24e7bd2b`)
-- `/Users/<USER>/Desktop/HomePod_DFU_Logs/20260814_155246/pre_idevice_id.txt` → `measurements/dfu_logs/20260814_165327/pre_idevice_id.txt` (`99f1faa45aabc029b096537bb55451ec39a09abe6477ed2a711a597a8d786cfc`)
-- `/Users/<USER>/Desktop/HomePod_Developer_Door_Research/docs/11_OPEN_QUESTIONS.md` → `docs/developer_door/OPEN_QUESTIONS.md` (`e718d840a76462c3ea53834aa5fbbf6e97a5015fc3fa86138c9dae1a8bbbfa82`)
-- `/Users/<USER>/Desktop/HomePod_Developer_Door_Research/evidence/redacted/20260710_160810_image_mounter_query.stdout.txt` → `experiments/developer_door/20260710_160654_image_mounter_query.stdout.txt` (`e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`)
-- `/Users/<USER>/Desktop/HomePod_Developer_Door_Research/evidence/redacted/image_mounter_extended_probe_latest.stdout.txt` → `experiments/developer_door/ddi_map_image_mounter_state.txt` (`d2a9743de2397c468a9fd74df56be46c21144443b50334521baa6672745a0893`)
-- `/Users/<USER>/Desktop/HomePod_Recovery_Research/artifacts/dfuusb_002/dfuusb_perform_20260805_185738.log` → `experiments/audio_research/phase7_usb_mic_activity/meta/tcpdump_en12_val_stderr.txt` (`27577ed2ce2a1870e112421b66c34fbe98e8888375f4fcf9a0c6989b245fe69c`)
-- `/Users/<USER>/Desktop/HomePod_Recovery_Research/artifacts/t8006_ibec_handoff_001/build_identity.json` → `experiments/artifacts/t8006_ibec_prepare_26_6_current/build_identity.json` (`48cd7ef94e35e1a6091c893630616e2e0b1e7f777e5edc0a23dfb9ec31637b1c`)
-- `/Users/<USER>/Desktop/HomePod_Recovery_Research/artifacts/t8006_ibss_prepare_26_6_current/build_identity.json` → `experiments/artifacts/t8006_ibss_handoff_001/build_identity.json` (`a16c559858a4e5e3d7e5b950d85c7706f8123f71eae113614540159cbe260319`)
-- `/Users/<USER>/Desktop/HomePod_Recovery_Research/artifacts/t8006_restoreos_boot_001/attempt11_20260812_212924/restore_logo_note.json` → `experiments/artifacts/t8006_restoreos_boot_001/restore_logo_note.json` (`e292254f0f27ba7228ef53584e3a3696d7db877b0fc24c9fbc6196f5f8492920`)
-- `/Users/<USER>/Desktop/HomePod_Recovery_Research/artifacts/t8006_restoreos_boot_001/attempt1_failed/build_identity.json` → `experiments/artifacts/t8006_restoreos_boot_001/attempt2_partial/build_identity.json` (`e1ef4dedcc7a1ed8fbf2fc603d7c148633a967fd60ed6ee5047c291acfaaa210`)
-- `/Users/<USER>/Desktop/HomePod_Recovery_Research/artifacts/t8006_restoreos_boot_001/attempt1_failed/restore_logo_note.json` → `experiments/artifacts/t8006_restoreos_boot_001/attempt2_partial/restore_logo_note.json` (`f2d70a91a8bb3802ddbfda667706d87fe4ad0531fe2a89a411af2e7087b77f25`)
-- `/Users/<USER>/Desktop/HomePod_Recovery_Research/artifacts/t8006_restoreos_boot_001/attempt3_nonce_mismatch/restore_logo_note.json` → `experiments/artifacts/t8006_restoreos_boot_001/restore_logo_note.json` (`e292254f0f27ba7228ef53584e3a3696d7db877b0fc24c9fbc6196f5f8492920`)
-- `/Users/<USER>/Desktop/HomePod_Recovery_Research/artifacts/t8006_restoreos_boot_001/attempt4_radio_error_crash/build_identity.json` → `experiments/artifacts/t8006_restoreos_boot_001/attempt4b_ramdisk_pipe_abort/build_identity.json` (`1217ed4472eeae928bb57485ffa2f55b55026ab627788898c8a198e58f27881b`)
-- `/Users/<USER>/Desktop/HomePod_Recovery_Research/artifacts/t8006_restoreos_boot_001/attempt4_radio_error_crash/restore_logo_note.json` → `experiments/artifacts/t8006_restoreos_boot_001/restore_logo_note.json` (`e292254f0f27ba7228ef53584e3a3696d7db877b0fc24c9fbc6196f5f8492920`)
-- `/Users/<USER>/Desktop/HomePod_Recovery_Research/artifacts/t8006_restoreos_boot_001/attempt4_radio_error_crash/timing.json` → `experiments/artifacts/t8006_restoreos_boot_001/attempt3_nonce_mismatch/timing.json` (`15526a1fce4d3e1b4b60146512e42447043b460d32d447bbc705f5c77e09631a`)
-- `/Users/<USER>/Desktop/HomePod_Recovery_Research/artifacts/t8006_restoreos_boot_001/attempt4b_ramdisk_pipe_abort/restore_logo_note.json` → `experiments/artifacts/t8006_restoreos_boot_001/restore_logo_note.json` (`e292254f0f27ba7228ef53584e3a3696d7db877b0fc24c9fbc6196f5f8492920`)
-- `/Users/<USER>/Desktop/HomePod_Recovery_Research/artifacts/t8006_restoreos_boot_001/attempt4b_ramdisk_pipe_abort/timing.json` → `experiments/artifacts/t8006_restoreos_boot_001/attempt3_nonce_mismatch/timing.json` (`15526a1fce4d3e1b4b60146512e42447043b460d32d447bbc705f5c77e09631a`)
-- `/Users/<USER>/Desktop/HomePod_Recovery_Research/artifacts/t8006_restoreos_boot_001/attempt4c_full_chain_no_12ac/build_identity.json` → `experiments/artifacts/t8006_restoreos_boot_001/attempt4b_ramdisk_pipe_abort/build_identity.json` (`1217ed4472eeae928bb57485ffa2f55b55026ab627788898c8a198e58f27881b`)
-- `/Users/<USER>/Desktop/HomePod_Recovery_Research/artifacts/t8006_restoreos_boot_001/attempt4c_full_chain_no_12ac/restore_logo_note.json` → `experiments/artifacts/t8006_restoreos_boot_001/restore_logo_note.json` (`e292254f0f27ba7228ef53584e3a3696d7db877b0fc24c9fbc6196f5f8492920`)
-- `/Users/<USER>/Desktop/HomePod_Recovery_Research/artifacts/t8006_restoreos_boot_001/attempt5_minimal_no_12ac/restore_logo_note.json` → `experiments/artifacts/t8006_restoreos_boot_001/restore_logo_note.json` (`e292254f0f27ba7228ef53584e3a3696d7db877b0fc24c9fbc6196f5f8492920`)
-- `/Users/<USER>/Desktop/HomePod_Recovery_Research/artifacts/t8006_restoreos_boot_001/attempt6_dt_pipe_no_12ac/build_identity.json` → `experiments/artifacts/t8006_restoreos_boot_001/attempt11_20260812_212924/build_identity.json` (`ba32ac40b9365e40e79d9f22e58cc8148735e622f2d45b71bb37e569de8a3108`)
-- `/Users/<USER>/Desktop/HomePod_Recovery_Research/artifacts/t8006_restoreos_boot_001/attempt6_dt_pipe_no_12ac/restore_logo_note.json` → `experiments/artifacts/t8006_restoreos_boot_001/restore_logo_note.json` (`e292254f0f27ba7228ef53584e3a3696d7db877b0fc24c9fbc6196f5f8492920`)
-- `/Users/<USER>/Desktop/HomePod_Recovery_Research/artifacts/t8006_restoreos_boot_001/attempt7_access_denied/restore_logo_note.json` → `experiments/artifacts/t8006_restoreos_boot_001/restore_logo_note.json` (`e292254f0f27ba7228ef53584e3a3696d7db877b0fc24c9fbc6196f5f8492920`)
-- `/Users/<USER>/Desktop/HomePod_Recovery_Research/artifacts/t8006_restoreos_boot_001/attempt8_irecovery_dt_ok_no_12ac/build_identity.json` → `experiments/artifacts/t8006_restoreos_boot_001/attempt11_20260812_212924/build_identity.json` (`ba32ac40b9365e40e79d9f22e58cc8148735e622f2d45b71bb37e569de8a3108`)
-- `/Users/<USER>/Desktop/HomePod_Recovery_Research/artifacts/t8006_restoreos_boot_001/attempt8_irecovery_dt_ok_no_12ac/restore_logo_note.json` → `experiments/artifacts/t8006_restoreos_boot_001/restore_logo_note.json` (`e292254f0f27ba7228ef53584e3a3696d7db877b0fc24c9fbc6196f5f8492920`)
-- `/Users/<USER>/Desktop/HomePod_Recovery_Research/evidence/runs/20260715_210750_G2_recovery_matrix/phases/07_exit/poll.csv` → `experiments/evidence_history/runs/20260715_210544_G2_recovery_matrix/phases/07_exit/poll.csv` (`e3fb530e095903eb4fa3b370baf3c1bb705071ccb593f2b5b7623588147a7085`)
-- `/Users/<USER>/Desktop/HomePod_Recovery_Research/evidence/runs/20260715_215846_matrix7_attach_consumer/samples/02_attach_03/row.csv` → `experiments/evidence_history/runs/20260715_215857_matrix7_attach_consumer/samples/02_attach_03/row.csv` (`cc0ca28f27e00efe501d49a38c64cae985f2c441979542a9d97638bd07eb897b`)
-- `/Users/<USER>/Desktop/HomePod_Recovery_Research/evidence/runs/20260715_215846_matrix7_attach_consumer/samples/02_attach_04/row.csv` → `experiments/evidence_history/runs/20260715_215857_matrix7_attach_consumer/samples/02_attach_04/row.csv` (`884501645335bafa0271e4ce408bd50178acfd41d35de47a6ce17fac3aac5796`)
-- `/Users/<USER>/Desktop/HomePod_Recovery_Research/evidence/runs/20260715_215846_matrix7_attach_consumer/samples/02_attach_05/row.csv` → `experiments/evidence_history/runs/20260715_215857_matrix7_attach_consumer/samples/02_attach_05/row.csv` (`7ca701fe1ce45404ac6ff0c6a43759be30eaaf3262d3314006be1a0041a22c65`)
-- `/Users/<USER>/Desktop/HomePod_Recovery_Research/evidence/runs/20260715_215846_matrix7_attach_consumer/samples/02_attach_06/row.csv` → `experiments/evidence_history/runs/20260715_215857_matrix7_attach_consumer/samples/02_attach_06/row.csv` (`3203caed22d57fd3629cbe45c909ee76bccfe98b7b217c877a15dfde20d13651`)
-- `/Users/<USER>/Desktop/HomePod_Recovery_Research/evidence/runs/20260715_215846_matrix7_attach_consumer/samples/02_attach_07/row.csv` → `experiments/evidence_history/runs/20260715_215857_matrix7_attach_consumer/samples/02_attach_07/row.csv` (`b1c1ef758a78eb74891b1035bafc5058b811a8e93754ad3635702fbc954a0d7f`)
-- `/Users/<USER>/Desktop/HomePod_Recovery_Research/evidence/runs/20260715_215846_matrix7_attach_consumer/samples/02_attach_08/row.csv` → `experiments/evidence_history/runs/20260715_215857_matrix7_attach_consumer/samples/02_attach_08/row.csv` (`bca407662b50f92dbfce5860b53d181b49b0bcd3fbe417ef7e9dfa1bbaf905fe`)
-- `/Users/<USER>/Desktop/HomePod_Recovery_Research/evidence/runs/20260715_215846_matrix7_attach_consumer/samples/03_final/row.csv` → `experiments/evidence_history/runs/20260715_215857_matrix7_attach_consumer/samples/03_final/row.csv` (`84bc0a89b18c1657b4c8fb677251fea08430ab5aa9a177dd61c412c0c5642631`)
-- `/Users/<USER>/Desktop/HomePod_Recovery_Research/evidence/runs/20260716_175407_dfu_pid_watch/poll.csv` → `experiments/evidence_history/runs/20260716_175407_hdfu4_recovery_dfu_watch/watch/poll.csv` (`9435a13d7cdd1211c31c7f735785cffe27c866edd58c6de8e114cf18c38ef94d`)
-- `/Users/<USER>/Desktop/HomePod_Recovery_Research/tools/t8006_restoreos_boot_001.py` → `scripts/homepod_recovery_tools/t8006_restoreos_boot_001_attempt8.py` (`ccf720919304973f46b6f807fe3fe3abf96d36bec79cb2a6f39e63897d52eb9c`)
-- `/Users/<USER>/Desktop/LunaPod_Export/LUNA-HW-001_live/analysis/spusb_homepod_20260715_172857.txt` → `experiments/developer_door/20260710_160654_image_mounter_query.stdout.txt` (`e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`)
-- `/Users/<USER>/Desktop/LunaPod_Export/LUNA-HW-001_live/docs/IDENTITY_USB.txt` → `measurements/lunapod_hw001_analysis/identity_decode_20260715_172857.txt` (`a38b380efa26a6c3509a693e5d86754b458e35ce3c919197f9015acf30f79d95`)
-- `/Users/<USER>/Desktop/LunaPod_Export/docs/MRE_DFU_INFRASTRUCTURE_ANALYSIS.md` → `docs/current/MRE_DFU_INFRASTRUCTURE_ANALYSIS.md` (`fdb98addb0a8f98bed0b9dd8392955ec6fa167063fafb3a0d445c7c515120164`)
-- `/Users/<USER>/Desktop/LunaPod_Export/exports/recovery_trace_20260711_142207/after/usb_summary.txt` → `experiments/lunapod_exports/recovery_trace_20260711_142207/before/usb_summary.txt` (`c2b3b8f5645005b0f5f6f494047511d6116306c8b69f88fab2fbd2aa4bf19783`)
-- `/Users/<USER>/Desktop/LunaPod_Export/exports/recovery_trace_20260711_151636/before/usb_summary.txt` → `experiments/lunapod_exports/recovery_trace_20260711_142207/before/usb_summary.txt` (`c2b3b8f5645005b0f5f6f494047511d6116306c8b69f88fab2fbd2aa4bf19783`)
-- `/Users/<USER>/Desktop/LunaPod_Export/exports/recovery_trace_20260711_181047/before/usb_summary.txt` → `experiments/lunapod_exports/recovery_trace_20260711_142207/before/usb_summary.txt` (`c2b3b8f5645005b0f5f6f494047511d6116306c8b69f88fab2fbd2aa4bf19783`)
-- `/Users/<USER>/Desktop/LunaPod_Export/logs/redacted/20260710_130403_irecovery_m.txt` → `measurements/legacy_traces/homepod_state_check/irecovery_before.txt` (`fb8dfefe9068ee9bb64bfff8dd9b9381b5ff3db068f4db6fa2d50ccb96406d69`)
-- `/Users/<USER>/Desktop/LunaPod_Export/logs/redacted/20260710_130403_irecovery_q.txt` → `measurements/legacy_traces/homepod_state_check/irecovery_before.txt` (`fb8dfefe9068ee9bb64bfff8dd9b9381b5ff3db068f4db6fa2d50ccb96406d69`)
-- `/Users/<USER>/Desktop/LunaPod_Export/logs/redacted/20260710_130403_system_profiler_SPUSBDataType.txt` → `experiments/developer_door/20260710_160654_image_mounter_query.stdout.txt` (`e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`)
-- `/Users/<USER>/Desktop/LunaPod_Export/logs/redacted/20260710_132053_system_profiler_SPUSBDataType_full.txt` → `experiments/developer_door/20260710_160654_image_mounter_query.stdout.txt` (`e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`)
-- `/Users/<USER>/Desktop/LunaPod_Export/logs/redacted/20260710_132357_lsof_c_usbmuxd.txt` → `experiments/developer_door/20260710_160654_image_mounter_query.stdout.txt` (`e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`)
-- `/Users/<USER>/Desktop/LunaPod_Export/logs/redacted/20260710_132357_lsof_usbmuxd_pid141.txt` → `experiments/developer_door/20260710_160654_image_mounter_query.stdout.txt` (`e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`)
-- `/Users/<USER>/Desktop/LunaPod_Export/logs/redacted/20260710_133729_find_CoreDevice_all.txt` → `experiments/developer_door/20260710_160654_image_mounter_query.stdout.txt` (`e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`)
-- `/Users/<USER>/Desktop/LunaPod_Export/logs/redacted/20260710_133729_find_CoreDevice_fw.txt` → `experiments/developer_door/20260710_160654_image_mounter_query.stdout.txt` (`e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`)
-- `/Users/<USER>/Desktop/LunaPod_Export/logs/redacted/20260710_133729_launch_plist_paths.txt` → `experiments/developer_door/20260710_160654_image_mounter_query.stdout.txt` (`e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`)
-- `/Users/<USER>/Desktop/LunaPod_Export/logs/redacted/20260710_133729_lsof_remoted_net.txt` → `experiments/developer_door/20260710_160654_image_mounter_query.stdout.txt` (`e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`)
-- `/Users/<USER>/Desktop/LunaPod_Export/logs/redacted/20260710_133729_strings_RemoteServiceDiscovery.txt` → `experiments/developer_door/20260710_160654_image_mounter_query.stdout.txt` (`e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`)
-- `/Users/<USER>/Desktop/LunaPod_Export/logs/redacted/20260710_134239_remotectl_bare.stderr.txt` → `measurements/lunapod_redacted_logs/20260710_134239_remotectl_help.stderr.txt` (`6d6e0ae3375d3994af8ca50e8b469fe554c96ddbaadeff336194216586c86fd9`)
-- `/Users/<USER>/Desktop/LunaPod_Export/logs/redacted/20260710_134239_remotectl_bare.stdout.txt` → `experiments/developer_door/20260710_160654_image_mounter_query.stdout.txt` (`e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`)
-- `/Users/<USER>/Desktop/LunaPod_Export/logs/redacted/20260710_134239_remotectl_dashdash_help.stderr.txt` → `measurements/lunapod_redacted_logs/20260710_134239_remotectl_help.stderr.txt` (`6d6e0ae3375d3994af8ca50e8b469fe554c96ddbaadeff336194216586c86fd9`)
-- `/Users/<USER>/Desktop/LunaPod_Export/logs/redacted/20260710_134239_remotectl_dashdash_help.stdout.txt` → `experiments/developer_door/20260710_160654_image_mounter_query.stdout.txt` (`e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`)
-- `/Users/<USER>/Desktop/LunaPod_Export/logs/redacted/20260710_134239_remotectl_dump_local_ports.stderr.txt` → `experiments/developer_door/20260710_160654_image_mounter_query.stdout.txt` (`e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`)
-- `/Users/<USER>/Desktop/LunaPod_Export/logs/redacted/20260710_134239_remotectl_dumpstate.stderr.txt` → `experiments/developer_door/20260710_160654_image_mounter_query.stdout.txt` (`e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`)
-- `/Users/<USER>/Desktop/LunaPod_Export/logs/redacted/20260710_134239_remotectl_help.stdout.txt` → `experiments/developer_door/20260710_160654_image_mounter_query.stdout.txt` (`e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`)
-- `/Users/<USER>/Desktop/LunaPod_Export/logs/redacted/20260710_134239_remotectl_list.stderr.txt` → `experiments/developer_door/20260710_160654_image_mounter_query.stdout.txt` (`e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`)
-- `/Users/<USER>/Desktop/LunaPod_Export/logs/redacted/20260710_134239_remotectl_list.stdout.txt` → `measurements/lunapod_redacted_logs/20260710_135247_remotectl_list.stdout.txt` (`1723f48fe90a623897327e7ef07969afefd967a65792a3ac2ca539fb6fe0884b`)
-- `/Users/<USER>/Desktop/LunaPod_Export/logs/redacted/20260710_134239_remotectl_show.stderr.txt` → `measurements/lunapod_redacted_logs/20260710_134239_remotectl_help.stderr.txt` (`6d6e0ae3375d3994af8ca50e8b469fe554c96ddbaadeff336194216586c86fd9`)
-- `/Users/<USER>/Desktop/LunaPod_Export/logs/redacted/20260710_134239_remotectl_show.stdout.txt` → `experiments/developer_door/20260710_160654_image_mounter_query.stdout.txt` (`e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`)
-- `/Users/<USER>/Desktop/LunaPod_Export/logs/redacted/20260710_134937_remotectl_get_BoardId.stderr.txt` → `experiments/developer_door/20260710_160654_image_mounter_query.stdout.txt` (`e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`)
-- `/Users/<USER>/Desktop/LunaPod_Export/logs/redacted/20260710_134937_remotectl_get_BuildVersion.stderr.txt` → `experiments/developer_door/20260710_160654_image_mounter_query.stdout.txt` (`e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`)
-- `/Users/<USER>/Desktop/LunaPod_Export/logs/redacted/20260710_134937_remotectl_get_ChipID.stderr.txt` → `experiments/developer_door/20260710_160654_image_mounter_query.stdout.txt` (`e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`)
-- `/Users/<USER>/Desktop/LunaPod_Export/logs/redacted/20260710_134937_remotectl_get_DeviceSupportsLockdown.stderr.txt` → `experiments/developer_door/20260710_160654_image_mounter_query.stdout.txt` (`e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`)
-- `/Users/<USER>/Desktop/LunaPod_Export/logs/redacted/20260710_134937_remotectl_get_HardwarePlatform.stderr.txt` → `experiments/developer_door/20260710_160654_image_mounter_query.stdout.txt` (`e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`)
-- `/Users/<USER>/Desktop/LunaPod_Export/logs/redacted/20260710_134937_remotectl_get_InterfaceName.stderr.txt` → `experiments/developer_door/20260710_160654_image_mounter_query.stdout.txt` (`e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`)
-- `/Users/<USER>/Desktop/LunaPod_Export/logs/redacted/20260710_134937_remotectl_get_ProductType.stderr.txt` → `experiments/developer_door/20260710_160654_image_mounter_query.stdout.txt` (`e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`)
-- `/Users/<USER>/Desktop/LunaPod_Export/logs/redacted/20260710_134937_remotectl_get_SensitivePropertiesVisible.stderr.txt` → `experiments/developer_door/20260710_160654_image_mounter_query.stdout.txt` (`e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`)
-- `/Users/<USER>/Desktop/LunaPod_Export/logs/redacted/20260710_134937_remotectl_get_SensitivePropertiesVisible.stdout.txt` → `measurements/lunapod_redacted_logs/20260710_134937_remotectl_get_DeviceSupportsLockdown.stdout.txt` (`a17fcf0a2f50e2d495e4f90ce263410edc183add6c62699a2facbccf60410f74`)
-- `/Users/<USER>/Desktop/LunaPod_Export/logs/redacted/20260710_134937_remotectl_show_ncm1.stderr.txt` → `experiments/developer_door/20260710_160654_image_mounter_query.stdout.txt` (`e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`)
-- `/Users/<USER>/Desktop/LunaPod_Export/logs/redacted/20260710_134937_remotectl_show_ncm1.stdout.txt` → `measurements/lunapod_redacted_logs/20260710_141125_remotectl_show_ncm1.stdout.txt` (`7f1d0ecc0f42e2a8d244bbfae570340be53b347e0bf3cc7a37798537ef313367`)
-- `/Users/<USER>/Desktop/LunaPod_Export/logs/redacted/20260710_134937_remotectl_show_t_ncm_device_ncm1.stderr.txt` → `experiments/developer_door/20260710_160654_image_mounter_query.stdout.txt` (`e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`)
-- `/Users/<USER>/Desktop/LunaPod_Export/logs/redacted/20260710_134937_remotectl_show_t_ncm_device_ncm1.stdout.txt` → `measurements/lunapod_redacted_logs/20260710_141125_remotectl_show_ncm1.stdout.txt` (`7f1d0ecc0f42e2a8d244bbfae570340be53b347e0bf3cc7a37798537ef313367`)
-- `/Users/<USER>/Desktop/LunaPod_Export/logs/redacted/20260710_135247_devicectl_list_devices.stdout.txt` → `measurements/lunapod_redacted_logs/20260710_140428_devicectl_list_devices.stdout.txt` (`577adbe17fc9f7914a2b83a959409e268bb9d3fed64d9058bdb5b04aaa41815f`)
-- `/Users/<USER>/Desktop/LunaPod_Export/logs/redacted/20260710_135247_getprop_DeviceSupportsLockdown.stdout.txt` → `measurements/lunapod_redacted_logs/20260710_134937_remotectl_get_DeviceSupportsLockdown.stdout.txt` (`a17fcf0a2f50e2d495e4f90ce263410edc183add6c62699a2facbccf60410f74`)
-- `/Users/<USER>/Desktop/LunaPod_Export/logs/redacted/20260710_135247_getprop_SensitivePropertiesVisible.stdout.txt` → `measurements/lunapod_redacted_logs/20260710_134937_remotectl_get_DeviceSupportsLockdown.stdout.txt` (`a17fcf0a2f50e2d495e4f90ce263410edc183add6c62699a2facbccf60410f74`)
-- `/Users/<USER>/Desktop/LunaPod_Export/logs/redacted/20260710_135247_remotectl_bare.stderr.txt` → `measurements/lunapod_redacted_logs/20260710_134239_remotectl_help.stderr.txt` (`6d6e0ae3375d3994af8ca50e8b469fe554c96ddbaadeff336194216586c86fd9`)
-- `/Users/<USER>/Desktop/LunaPod_Export/logs/redacted/20260710_135247_remotectl_dump_local_ports.stdout.txt` → `measurements/lunapod_redacted_logs/20260710_134239_remotectl_dump_local_ports.stdout.txt` (`33389e595a580553b8ed50b950f3d4f1d38393305076319d3307931f659e66e1`)
-- `/Users/<USER>/Desktop/LunaPod_Export/logs/redacted/20260710_135247_remotectl_dumpstate.stdout.txt` → `experiments/audio_research/evidence/remotectl_dumpstate_excerpt_source.txt` (`41221d2e34125b5db39ad3e1b94bd6303633ee9a2a6f72e6f53051c32580a140`)
-- `/Users/<USER>/Desktop/LunaPod_Export/logs/redacted/20260710_135247_remotectl_get_DeviceSupportsLockdown.stdout.txt` → `measurements/lunapod_redacted_logs/20260710_134937_remotectl_get_DeviceSupportsLockdown.stdout.txt` (`a17fcf0a2f50e2d495e4f90ce263410edc183add6c62699a2facbccf60410f74`)
-- `/Users/<USER>/Desktop/LunaPod_Export/logs/redacted/20260710_135247_remotectl_get_SensitivePropertiesVisible.stdout.txt` → `measurements/lunapod_redacted_logs/20260710_134937_remotectl_get_DeviceSupportsLockdown.stdout.txt` (`a17fcf0a2f50e2d495e4f90ce263410edc183add6c62699a2facbccf60410f74`)
-- `/Users/<USER>/Desktop/LunaPod_Export/logs/redacted/20260710_135247_remotectl_help.stderr.txt` → `measurements/lunapod_redacted_logs/20260710_134239_remotectl_help.stderr.txt` (`6d6e0ae3375d3994af8ca50e8b469fe554c96ddbaadeff336194216586c86fd9`)
-- `/Users/<USER>/Desktop/LunaPod_Export/logs/redacted/20260710_135247_remotectl_help.stdout.txt` → `experiments/developer_door/20260710_160654_image_mounter_query.stdout.txt` (`e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`)
-- `/Users/<USER>/Desktop/LunaPod_Export/logs/redacted/20260710_135247_remotectl_show_ncm1.stdout.txt` → `measurements/lunapod_redacted_logs/20260710_141125_remotectl_show_ncm1.stdout.txt` (`7f1d0ecc0f42e2a8d244bbfae570340be53b347e0bf3cc7a37798537ef313367`)
-- `/Users/<USER>/Desktop/LunaPod_Export/logs/redacted/20260710_135247_strings_md_enablesession.txt` → `experiments/developer_door/20260710_160654_image_mounter_query.stdout.txt` (`e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`)
-- `/Users/<USER>/Desktop/LunaPod_Export/logs/redacted/20260710_135856_devicectl_help_info.stdout.txt` → `measurements/lunapod_redacted_logs/20260710_135856_devicectl_help_info_full.stdout.txt` (`4a289ce74c567eed6288ae3d5dcc10b087567c25b6cc0e11a68d92bd8473d1b1`)
-- `/Users/<USER>/Desktop/LunaPod_Export/logs/redacted/20260710_135856_devicectl_list_devices.stderr.txt` → `experiments/developer_door/20260710_160654_image_mounter_query.stdout.txt` (`e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`)
-- `/Users/<USER>/Desktop/LunaPod_Export/logs/redacted/20260710_135856_devicectl_list_devices.stdout.txt` → `measurements/lunapod_redacted_logs/20260710_140428_devicectl_list_devices.stdout.txt` (`577adbe17fc9f7914a2b83a959409e268bb9d3fed64d9058bdb5b04aaa41815f`)
-- `/Users/<USER>/Desktop/LunaPod_Export/logs/redacted/20260710_135856_remotectl_getprop_missing.stdout.txt` → `experiments/developer_door/20260710_160654_image_mounter_query.stdout.txt` (`e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`)
-- `/Users/<USER>/Desktop/LunaPod_Export/logs/redacted/20260710_135856_remotectl_getprop_present.stderr.txt` → `experiments/developer_door/20260710_160654_image_mounter_query.stdout.txt` (`e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`)
-- `/Users/<USER>/Desktop/LunaPod_Export/logs/redacted/20260710_135856_remotectl_list.stderr.txt` → `experiments/developer_door/20260710_160654_image_mounter_query.stdout.txt` (`e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`)
-- `/Users/<USER>/Desktop/LunaPod_Export/logs/redacted/20260710_135856_remotectl_list.stdout.txt` → `measurements/lunapod_redacted_logs/20260710_135247_remotectl_list.stdout.txt` (`1723f48fe90a623897327e7ef07969afefd967a65792a3ac2ca539fb6fe0884b`)
-- `/Users/<USER>/Desktop/LunaPod_Export/logs/redacted/20260710_135856_remotectl_usage.stderr.txt` → `measurements/lunapod_redacted_logs/20260710_134239_remotectl_help.stderr.txt` (`6d6e0ae3375d3994af8ca50e8b469fe554c96ddbaadeff336194216586c86fd9`)
-- `/Users/<USER>/Desktop/LunaPod_Export/logs/redacted/20260710_140428_compile.stderr.txt` → `experiments/developer_door/20260710_160654_image_mounter_query.stdout.txt` (`e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`)
-- `/Users/<USER>/Desktop/LunaPod_Export/logs/redacted/20260710_140428_compile2.stderr.txt` → `experiments/developer_door/20260710_160654_image_mounter_query.stdout.txt` (`e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`)
-- `/Users/<USER>/Desktop/LunaPod_Export/logs/redacted/20260710_140428_probe.stderr.txt` → `measurements/lunapod_redacted_logs/20260710_140428_probe2.stderr.txt` (`f7a345c891bf842f2439dbbcb1ae85e359e56d30ccc32cc32f8eebdc591abcb5`)
-- `/Users/<USER>/Desktop/LunaPod_Export/logs/redacted/20260710_140428_remotectl_list.stdout.txt` → `measurements/lunapod_redacted_logs/20260710_135247_remotectl_list.stdout.txt` (`1723f48fe90a623897327e7ef07969afefd967a65792a3ac2ca539fb6fe0884b`)
-- `/Users/<USER>/Desktop/LunaPod_Export/logs/redacted/20260710_141125_compile.stderr.txt` → `experiments/developer_door/20260710_160654_image_mounter_query.stdout.txt` (`e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`)
-- `/Users/<USER>/Desktop/LunaPod_Export/logs/redacted/20260710_141125_remotectl_show_ncm1.stderr.txt` → `experiments/developer_door/20260710_160654_image_mounter_query.stdout.txt` (`e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`)
-- `/Users/<USER>/Desktop/LunaPod_Export/logs/redacted/20260710_141546_compile_fetch.stderr.txt` → `experiments/developer_door/20260710_160654_image_mounter_query.stdout.txt` (`e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`)
-- `/Users/<USER>/Desktop/LunaPod_Export/logs/redacted/20260710_141546_host_NANDInfo_exact.txt` → `experiments/developer_door/20260710_160654_image_mounter_query.stdout.txt` (`e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`)
-- `/Users/<USER>/Desktop/LunaPod_Export/logs/redacted/20260710_141546_strings_sample_redacted.txt` → `experiments/developer_door/20260710_160654_image_mounter_query.stdout.txt` (`e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`)
-- `/Users/<USER>/Desktop/LunaPod_Export/logs/redacted/20260710_142721_compile.stderr.txt` → `experiments/developer_door/20260710_160654_image_mounter_query.stdout.txt` (`e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`)
-- `/Users/<USER>/Desktop/LunaPod_Export/logs/redacted/20260710_142721_remoted_com_apple_services.txt` → `experiments/developer_door/20260710_160654_image_mounter_query.stdout.txt` (`e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`)
-- `/Users/<USER>/Desktop/LunaPod_Export/logs/redacted/20260710_142721_remoted_service_strings.txt` → `experiments/developer_door/20260710_160654_image_mounter_query.stdout.txt` (`e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`)
-- `/Users/<USER>/Desktop/LunaPod_Export/logs/redacted/20260710_143152_remotectl_Uses.txt` → `experiments/developer_door/20260710_160654_image_mounter_query.stdout.txt` (`e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`)
-- `/Users/<USER>/Desktop/LunaPod_Export/logs/redacted/20260710_143152_remotectl_UsesRemoteXPC.txt` → `experiments/developer_door/20260710_160654_image_mounter_query.stdout.txt` (`e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`)
-- `/Users/<USER>/Desktop/LunaPod_Export/logs/redacted/20260710_143152_remoted_Uses.txt` → `experiments/developer_door/20260710_160654_image_mounter_query.stdout.txt` (`e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`)
-- `/Users/<USER>/Desktop/LunaPod_Export/scripts/homepod_enter_recovery_runtime_test.sh` → `src/core/homepod_enter_recovery_runtime_test.sh` (`0c7aef3b26bd49fd3f0c0d5afee73c6022406801e270cfe04c2d95b198fa2deb`)
-- `/Users/<USER>/Desktop/LunaPod_Export/tools/ddi_service_discovery.c` → `src/developer_door/tools/ddi_service_discovery.c` (`7d47c6ee2615f2f9d0f8974d791e66d2eea002c84b107a61ec2e7e9313ce2d33`)
-- `/Users/<USER>/Desktop/LunaPod_Export/tools/enter_recovery_once.c` → `src/core/enter_recovery_once.c` (`74ca7f8dd3bbc6fca6df8bcf23744dea13201f0faa2d3619dc9e595a9ab460b0`)
-- `/Users/<USER>/Desktop/LunaPod_Export/tools/exit_recovery_once.c` → `src/core/exit_recovery_once.c` (`48155d072851e8811d42be37e288c74589de10844410ce09fda0cff40de28c6b`)
-- `/Users/<USER>/Desktop/LunaPod_Export/tools/host_ddi_asset_hunt.sh` → `src/developer_door/scripts/host_ddi_asset_hunt.sh` (`e0a271128d739a7bf24bc040db3137f513536c24b734c68411b560dcced384a6`)
-- `/Users/<USER>/Desktop/LunaPod_Export/tools/image_mounter_query_probe.c` → `src/developer_door/tools/image_mounter_query_probe.c` (`28d95a0c48edbd3ce2c56d867fecde13c5633269b555a0695eb8700db4674ed7`)
-- `/Users/<USER>/Desktop/LunaPod_Export/tools/image_mounter_receivebytes_probe.c` → `src/developer_door/tools/image_mounter_receivebytes_probe.c` (`9207660becd5006ccfe84d157f51504f2934a2c617e90f24ef9912578b020e65`)
-- `/Users/<USER>/Desktop/LunaPod_Export/tools/run_image_mounter_receivebytes_probe.sh` → `src/developer_door/scripts/run_image_mounter_receivebytes_probe.sh` (`c7a13aaf78622af877aee04ac40dcf75399fed9d2071bc473cea77d37de856eb`)
-- `/Users/<USER>/Desktop/UVDM_DEEP_DIVE/06_otool_dependencies.txt` → `measurements/uvdm_host/05_otool_loadcommands.txt` (`af4bcd6b492ec9856a46fd447a17a47643b214d38fc01d9adeef7041fa06ab7d`)
-- `/Users/<USER>/Desktop/homepod_capture_20260711_161952/devices.txt` → `measurements/legacy_traces/homepod_capture_20260711_161846/devices.txt` (`93020de2e144f0bb6b75b5aaa9457e9390cfb6ba4a2227a70764ba8b525ea09c`)
-- `/Users/<USER>/Desktop/homepod_capture_20260711_165812/lockstate.txt` → `measurements/legacy_traces/homepod_capture_20260711_165812/details.txt` (`7ed989ca9c91df3775e8d2ba3e1f9a34efb6824a4b7469b1b11c90546e0c809e`)
-- `/Users/<USER>/Desktop/homepod_install_trace_20260711_143512/apple_files_diff.txt` → `measurements/legacy_traces/homepod_install_trace_20260711_143512/frameworks_diff.txt` (`53b3238102216f18e57167bf54b9379b57cd6dba897b625468d5c2b2b56ead44`)
-- `/Users/<USER>/Desktop/homepod_install_trace_20260711_143512/end_time.txt` → `experiments/developer_door/20260710_160654_image_mounter_query.stdout.txt` (`e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`)
-- `/Users/<USER>/Desktop/homepod_install_trace_20260711_143512/frameworks_before.txt` → `measurements/legacy_traces/homepod_install_trace_20260711_143512/frameworks_after.txt` (`0478ca38532c59db538499e7c9e7d67c8460869ce915be223f9b64a5879f064c`)
-- `/Users/<USER>/Desktop/homepod_install_trace_20260711_143512/ioreg_usb_diff.txt` → `measurements/legacy_traces/homepod_install_trace_20260711_143512/frameworks_diff.txt` (`53b3238102216f18e57167bf54b9379b57cd6dba897b625468d5c2b2b56ead44`)
-- `/Users/<USER>/Desktop/homepod_install_trace_20260711_143512/packages_diff.txt` → `measurements/legacy_traces/homepod_install_trace_20260711_143512/frameworks_diff.txt` (`53b3238102216f18e57167bf54b9379b57cd6dba897b625468d5c2b2b56ead44`)
-- `/Users/<USER>/Desktop/homepod_install_trace_20260711_143512/processes_after.txt` → `experiments/developer_door/20260710_160654_image_mounter_query.stdout.txt` (`e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`)
-- `/Users/<USER>/Desktop/homepod_install_trace_20260711_143512/usb_before.txt` → `experiments/developer_door/20260710_160654_image_mounter_query.stdout.txt` (`e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`)
-- `/Users/<USER>/Desktop/homepod_install_trace_20260711_143512/usb_diff.txt` → `measurements/legacy_traces/homepod_install_trace_20260711_143512/frameworks_diff.txt` (`53b3238102216f18e57167bf54b9379b57cd6dba897b625468d5c2b2b56ead44`)
-- `/Users/<USER>/Desktop/homepod_network_probe_20260712_145408/04_G_Wohnzimmer-2.txt` → `experiments/developer_door/20260710_160654_image_mounter_query.stdout.txt` (`e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`)
-- `/Users/<USER>/Desktop/homepod_network_probe_20260712_145408/05_arp_after_resolve.txt` → `measurements/legacy_traces/homepod_network_probe_20260712_145408/09_arp_final.txt` (`a5477730cf31df1b98bc8201fdfc751da6396ef9919efb7f9d9d15862f05f237`)
-- `/Users/<USER>/Desktop/homepod_network_probe_20260712_145408/06_B_airport.txt` → `experiments/developer_door/20260710_160654_image_mounter_query.stdout.txt` (`e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`)
-- `/Users/<USER>/Desktop/homepod_network_probe_20260712_145408/06_B_mediaremotetv.txt` → `experiments/developer_door/20260710_160654_image_mounter_query.stdout.txt` (`e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`)
-- `/Users/<USER>/Desktop/homepod_state_check/idevice_after.txt` → `experiments/developer_door/20260710_160654_image_mounter_query.stdout.txt` (`e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`)
-- `/Users/<USER>/Desktop/homepod_state_check/idevice_before.txt` → `experiments/developer_door/20260710_160654_image_mounter_query.stdout.txt` (`e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`)
-- `/Users/<USER>/Desktop/homepod_state_check/irecovery_after.txt` → `measurements/legacy_traces/homepod_state_check/irecovery_before.txt` (`fb8dfefe9068ee9bb64bfff8dd9b9381b5ff3db068f4db6fa2d50ccb96406d69`)
-- `/Users/<USER>/Desktop/homepod_trace_20260711_124203/before/pkgutil_pkgs.txt` → `measurements/legacy_traces/homepod_install_trace_20260711_143512/packages_before.txt` (`58e34c7753d41efd14790258a5d99c07e4dba21e606098eb81b63054ea0b4157`)
-- `/Users/<USER>/Desktop/homepod_trace_20260711_124203/before/usb_system_profiler.txt` → `experiments/developer_door/20260710_160654_image_mounter_query.stdout.txt` (`e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`)
-- `/Users/<USER>/Desktop/homepod_trace_20260711_124612/before/frameworks.txt` → `measurements/legacy_traces/homepod_trace_20260711_124203/before/frameworks.txt` (`8f3d932425ffcb5ed6f578ba310d47b37147bfe55871c4ce460c18ba3e4f6381`)
-- `/Users/<USER>/Desktop/homepod_trace_20260711_124612/before/ioreg_iousb_short.txt` → `measurements/legacy_traces/homepod_trace_20260711_124203/before/ioreg_iousb_short.txt` (`86bb3cd8594cbf0d928c40e2f44fb5f4b1089ce33186f6a132ebeb9294ef800d`)
-- `/Users/<USER>/Desktop/homepod_trace_20260711_124612/before/pkgutil_pkgs.txt` → `measurements/legacy_traces/homepod_install_trace_20260711_143512/packages_before.txt` (`58e34c7753d41efd14790258a5d99c07e4dba21e606098eb81b63054ea0b4157`)
-- `/Users/<USER>/Desktop/homepod_trace_20260711_124612/before/pkgutil_relevant.txt` → `measurements/legacy_traces/homepod_trace_20260711_124203/before/pkgutil_relevant.txt` (`3adb741d631ee5530aef3424e1b440412590187d6a7d4cfd5eedf8e69473f291`)
-- `/Users/<USER>/Desktop/homepod_trace_20260711_124612/before/usb_filtered.txt` → `measurements/legacy_traces/homepod_trace_20260711_124203/before/usb_filtered.txt` (`ede015b8f8e90dca7fa43c49e2203ed5a2a93e148bedbbcfe3793dd5222cf440`)
-- `/Users/<USER>/Desktop/homepod_trace_20260711_124612/before/usb_system_profiler.txt` → `experiments/developer_door/20260710_160654_image_mounter_query.stdout.txt` (`e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`)
-- `/Users/<USER>/Desktop/homepod_trace_20260711_124729/.usb_ids_after.txt` → `experiments/developer_door/20260710_160654_image_mounter_query.stdout.txt` (`e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`)
-- `/Users/<USER>/Desktop/homepod_trace_20260711_124729/.usb_ids_before.txt` → `experiments/developer_door/20260710_160654_image_mounter_query.stdout.txt` (`e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`)
-- `/Users/<USER>/Desktop/homepod_trace_20260711_124729/after/frameworks.txt` → `measurements/legacy_traces/homepod_trace_20260711_124203/before/frameworks.txt` (`8f3d932425ffcb5ed6f578ba310d47b37147bfe55871c4ce460c18ba3e4f6381`)
-- `/Users/<USER>/Desktop/homepod_trace_20260711_124729/after/ioreg_iousb_short.txt` → `measurements/legacy_traces/homepod_trace_20260711_124203/before/ioreg_iousb_short.txt` (`86bb3cd8594cbf0d928c40e2f44fb5f4b1089ce33186f6a132ebeb9294ef800d`)
-- `/Users/<USER>/Desktop/homepod_trace_20260711_124729/after/pkgutil_pkgs.txt` → `measurements/legacy_traces/homepod_install_trace_20260711_143512/packages_before.txt` (`58e34c7753d41efd14790258a5d99c07e4dba21e606098eb81b63054ea0b4157`)
-- `/Users/<USER>/Desktop/homepod_trace_20260711_124729/after/pkgutil_relevant.txt` → `measurements/legacy_traces/homepod_trace_20260711_124203/before/pkgutil_relevant.txt` (`3adb741d631ee5530aef3424e1b440412590187d6a7d4cfd5eedf8e69473f291`)
-- `/Users/<USER>/Desktop/homepod_trace_20260711_124729/after/usb_filtered.txt` → `measurements/legacy_traces/homepod_trace_20260711_124203/before/usb_filtered.txt` (`ede015b8f8e90dca7fa43c49e2203ed5a2a93e148bedbbcfe3793dd5222cf440`)
-- `/Users/<USER>/Desktop/homepod_trace_20260711_124729/after/usb_system_profiler.txt` → `experiments/developer_door/20260710_160654_image_mounter_query.stdout.txt` (`e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`)
-- `/Users/<USER>/Desktop/homepod_trace_20260711_124729/before/frameworks.txt` → `measurements/legacy_traces/homepod_trace_20260711_124203/before/frameworks.txt` (`8f3d932425ffcb5ed6f578ba310d47b37147bfe55871c4ce460c18ba3e4f6381`)
-- `/Users/<USER>/Desktop/homepod_trace_20260711_124729/before/ioreg_iousb_short.txt` → `measurements/legacy_traces/homepod_trace_20260711_124203/before/ioreg_iousb_short.txt` (`86bb3cd8594cbf0d928c40e2f44fb5f4b1089ce33186f6a132ebeb9294ef800d`)
-- `/Users/<USER>/Desktop/homepod_trace_20260711_124729/before/pkgutil_pkgs.txt` → `measurements/legacy_traces/homepod_install_trace_20260711_143512/packages_before.txt` (`58e34c7753d41efd14790258a5d99c07e4dba21e606098eb81b63054ea0b4157`)
-- `/Users/<USER>/Desktop/homepod_trace_20260711_124729/before/pkgutil_relevant.txt` → `measurements/legacy_traces/homepod_trace_20260711_124203/before/pkgutil_relevant.txt` (`3adb741d631ee5530aef3424e1b440412590187d6a7d4cfd5eedf8e69473f291`)
-- `/Users/<USER>/Desktop/homepod_trace_20260711_124729/before/usb_filtered.txt` → `measurements/legacy_traces/homepod_trace_20260711_124203/before/usb_filtered.txt` (`ede015b8f8e90dca7fa43c49e2203ed5a2a93e148bedbbcfe3793dd5222cf440`)
-- `/Users/<USER>/Desktop/homepod_trace_20260711_124729/before/usb_system_profiler.txt` → `experiments/developer_door/20260710_160654_image_mounter_query.stdout.txt` (`e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`)
-- `/Users/<USER>/Desktop/homepod_trace_20260711_124904/.usb_ids_after.txt` → `experiments/developer_door/20260710_160654_image_mounter_query.stdout.txt` (`e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`)
-- `/Users/<USER>/Desktop/homepod_trace_20260711_124904/.usb_ids_before.txt` → `experiments/developer_door/20260710_160654_image_mounter_query.stdout.txt` (`e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`)
-- `/Users/<USER>/Desktop/homepod_trace_20260711_124904/after/usb_system_profiler.txt` → `experiments/developer_door/20260710_160654_image_mounter_query.stdout.txt` (`e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`)
-- `/Users/<USER>/Desktop/homepod_trace_20260711_124904/before/frameworks.txt` → `measurements/legacy_traces/homepod_trace_20260711_124203/before/frameworks.txt` (`8f3d932425ffcb5ed6f578ba310d47b37147bfe55871c4ce460c18ba3e4f6381`)
-- `/Users/<USER>/Desktop/homepod_trace_20260711_124904/before/ioreg_iousb_short.txt` → `measurements/legacy_traces/homepod_trace_20260711_124203/before/ioreg_iousb_short.txt` (`86bb3cd8594cbf0d928c40e2f44fb5f4b1089ce33186f6a132ebeb9294ef800d`)
-- `/Users/<USER>/Desktop/homepod_trace_20260711_124904/before/pkgutil_pkgs.txt` → `measurements/legacy_traces/homepod_install_trace_20260711_143512/packages_before.txt` (`58e34c7753d41efd14790258a5d99c07e4dba21e606098eb81b63054ea0b4157`)
-- `/Users/<USER>/Desktop/homepod_trace_20260711_124904/before/pkgutil_relevant.txt` → `measurements/legacy_traces/homepod_trace_20260711_124203/before/pkgutil_relevant.txt` (`3adb741d631ee5530aef3424e1b440412590187d6a7d4cfd5eedf8e69473f291`)
-- `/Users/<USER>/Desktop/homepod_trace_20260711_124904/before/usb_system_profiler.txt` → `experiments/developer_door/20260710_160654_image_mounter_query.stdout.txt` (`e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`)
-- `/Users/<USER>/Desktop/usbliter8/docs/USBLITER8_PIZERO_BUILD_002.md` → `docs/current/USBLITER8_PIZERO_BUILD_002.md` (`462761a56fdf2bfdec26925a18dea1a83df0b1e9c6cde4e6869d95523a397f84`)
+Originaldateien außerhalb von `HOMEPOD_PUBLIC_RESEARCH` wurden weder geändert noch verschoben. Die Public Copy enthält keine Symlinks auf ausgeschlossene Originale.

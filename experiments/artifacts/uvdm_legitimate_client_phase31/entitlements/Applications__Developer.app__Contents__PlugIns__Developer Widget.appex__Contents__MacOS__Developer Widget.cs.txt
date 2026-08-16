@@ -1,0 +1,22 @@
+Executable=/Applications/Developer.app/Contents/PlugIns/Developer Widget.appex/Contents/MacOS/Developer Widget
+Identifier=developer.apple.wwdc-Release.Developer-Widget
+Format=bundle with Mach-O universal (x86_64 arm64)
+CodeDirectory v=20500 size=1593 flags=0x10000(runtime) hashes=38+7 location=embedded
+Hash type=sha256 size=32
+CandidateCDHash sha1=6f30f7998441b9ad8e7e22d48106c3f03d70b44d
+CandidateCDHashFull sha1=6f30f7998441b9ad8e7e22d48106c3f03d70b44d
+CandidateCDHash sha256=0d30b9f82923b43448ee542118916b316b571cdb
+CandidateCDHashFull sha256=0d30b9f82923b43448ee542118916b316b571cdb20075b6132cf1438df09ed1a
+Hash choices=sha1,sha256
+CMSDigest=6787cf3779e3f4875c567e7f05c0e19903d25c2e83b8b1beb4e7a0aa6f781224
+CMSDigestType=2
+CDHash=0d30b9f82923b43448ee542118916b316b571cdb
+Signature size=4797
+Authority=Apple Mac OS Application Signing
+Authority=Apple Worldwide Developer Relations Certification Authority
+Authority=Apple Root CA
+Info.plist entries=22
+TeamIdentifier=9JA89QQLNQ
+Runtime Version=18.5.0
+Sealed Resources version=2 rules=13 files=9
+Internal requirements count=1 size=248

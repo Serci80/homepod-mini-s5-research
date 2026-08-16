@@ -1,0 +1,22 @@
+Executable=/Applications/GarageBand.app/Contents/PlugIns/GarageBandThumbnailExtension.appex/Contents/MacOS/GarageBandThumbnailExtension
+Identifier=com.apple.garageband10.GarageBandThumbnailExtension
+Format=bundle with Mach-O universal (x86_64 arm64)
+CodeDirectory v=20500 size=799 flags=0x10000(runtime) hashes=13+7 location=embedded
+Hash type=sha256 size=32
+CandidateCDHash sha1=affd85c27d3f043bacd81e0e81a52870ec414412
+CandidateCDHashFull sha1=affd85c27d3f043bacd81e0e81a52870ec414412
+CandidateCDHash sha256=d2cc7ae0e5ab8b4a4351b834b6cd59ae9981f2d8
+CandidateCDHashFull sha256=d2cc7ae0e5ab8b4a4351b834b6cd59ae9981f2d8f20d6757f2762d999da95558
+Hash choices=sha1,sha256
+CMSDigest=e1ba3e591b3919552975cfd4afa3fe54d34f6b97e68f69a95b3628df30dafdd2
+CMSDigestType=2
+CDHash=d2cc7ae0e5ab8b4a4351b834b6cd59ae9981f2d8
+Signature size=4797
+Authority=Apple Mac OS Application Signing
+Authority=Apple Worldwide Developer Relations Certification Authority
+Authority=Apple Root CA
+Info.plist entries=22
+TeamIdentifier=F3LWYJ7GM7
+Runtime Version=15.0.0
+Sealed Resources version=2 rules=13 files=1
+Internal requirements count=1 size=252

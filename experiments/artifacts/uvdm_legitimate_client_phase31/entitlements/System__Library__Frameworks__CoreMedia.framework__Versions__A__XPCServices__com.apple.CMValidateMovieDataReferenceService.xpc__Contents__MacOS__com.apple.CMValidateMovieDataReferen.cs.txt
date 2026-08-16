@@ -1,0 +1,21 @@
+Executable=/System/Library/Frameworks/CoreMedia.framework/Versions/A/XPCServices/com.apple.CMValidateMovieDataReferenceService.xpc/Contents/MacOS/com.apple.CMValidateMovieDataReferenceService
+Identifier=com.apple.CMValidateMovieDataReferenceService
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=646 flags=0x0(none) hashes=9+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=58c600a97a0827695b87697c8339067ae6c84841
+CandidateCDHashFull sha256=58c600a97a0827695b87697c8339067ae6c848413435592ee43242ee78df3154
+Hash choices=sha256
+CMSDigest=58c600a97a0827695b87697c8339067ae6c848413435592ee43242ee78df3154
+CMSDigestType=2
+CDHash=58c600a97a0827695b87697c8339067ae6c84841
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=15 Nov 2025 at 3:23:07 AM
+Info.plist entries=22
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=96

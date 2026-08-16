@@ -1,0 +1,21 @@
+Executable=/usr/libexec/cups/apple/smb
+Identifier=com.apple.smb
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=1574 flags=0x0(none) hashes=44+2 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=4e0f7e99920ef2f8d131371e7d32e8d3bc10932b
+CandidateCDHashFull sha256=4e0f7e99920ef2f8d131371e7d32e8d3bc10932bc6dacfbe19cf86d12b7d20f7
+Hash choices=sha256
+CMSDigest=4e0f7e99920ef2f8d131371e7d32e8d3bc10932bc6dacfbe19cf86d12b7d20f7
+CMSDigestType=2
+CDHash=4e0f7e99920ef2f8d131371e7d32e8d3bc10932b
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 4:48:34 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=64

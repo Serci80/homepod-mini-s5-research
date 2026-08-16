@@ -1,0 +1,21 @@
+Executable=/System/Library/CoreServices/ControlCenter.app/Contents/PlugIns/DisplayControls.appex/Contents/MacOS/DisplayControls
+Identifier=com.apple.controls.display
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=1395 flags=0x0(none) hashes=33+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=14c5414fb3beb60ee710a82d35b028a59e562d67
+CandidateCDHashFull sha256=14c5414fb3beb60ee710a82d35b028a59e562d6761d401f2d2f3df28ca89df7a
+Hash choices=sha256
+CMSDigest=14c5414fb3beb60ee710a82d35b028a59e562d6761d401f2d2f3df28ca89df7a
+CMSDigestType=2
+CDHash=14c5414fb3beb60ee710a82d35b028a59e562d67
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=15 Nov 2025 at 4:08:25 AM
+Info.plist entries=23
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=76

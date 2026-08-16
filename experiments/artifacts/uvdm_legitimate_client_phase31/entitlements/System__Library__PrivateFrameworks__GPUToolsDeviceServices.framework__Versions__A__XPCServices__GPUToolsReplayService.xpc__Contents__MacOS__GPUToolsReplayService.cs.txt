@@ -1,0 +1,24 @@
+Executable=/System/Library/PrivateFrameworks/GPUToolsDeviceServices.framework/Versions/A/XPCServices/GPUToolsReplayService.xpc/Contents/MacOS/GPUToolsReplayService
+Identifier=com.apple.gputools.GPUToolsReplayService
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=833 flags=0x0(none) hashes=13+9 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=886bd31534cdb38228fe00ac7a7897f4ae048f9e
+CandidateCDHashFull sha256=886bd31534cdb38228fe00ac7a7897f4ae048f9e625c6278cce9a24dd59bbf93
+Hash choices=sha256
+CMSDigest=886bd31534cdb38228fe00ac7a7897f4ae048f9e625c6278cce9a24dd59bbf93
+CMSDigestType=2
+Launch Constraints:
+	Has Self Launch Constraints
+	Has Parent Launch Constraints
+CDHash=886bd31534cdb38228fe00ac7a7897f4ae048f9e
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 6:36:34 AM
+Info.plist entries=21
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=88

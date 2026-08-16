@@ -1,0 +1,7 @@
+2026-07-11T14:22:09Z event=INITIAL present=yes vid=0x05AC pid=0x12B0 product=HomePod location=0x01100000 interfaces=mux=no;ncm_ctrl=0;ncm_data=0
+2026-07-11T14:24:20Z event=DETACH present=no vid=na pid=na product=na location=na interfaces=mux=no;ncm_ctrl=0;ncm_data=0
+2026-07-11T14:24:56Z event=ATTACH present=yes vid=0x05AC pid=0x12B0 product=HomePod location=0x01100000 interfaces=mux=no;ncm_ctrl=0;ncm_data=0
+2026-07-11T14:31:10Z event=DETACH present=no vid=na pid=na product=na location=na interfaces=mux=no;ncm_ctrl=0;ncm_data=0
+2026-07-11T14:31:38Z event=ATTACH present=yes vid=0x05AC pid=0x12AC product=HomePod location=0x01100000 interfaces=mux=no;ncm_ctrl=0;ncm_data=0
+2026-07-11T14:37:06Z event=DETACH present=no vid=na pid=na product=na location=na interfaces=mux=no;ncm_ctrl=0;ncm_data=0
+2026-07-11T14:37:48Z event=ATTACH present=yes vid=0x05AC pid=0x12B0 product=HomePod location=0x01100000 interfaces=mux=no;ncm_ctrl=0;ncm_data=0

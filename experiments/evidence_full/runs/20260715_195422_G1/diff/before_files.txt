@@ -1,0 +1,17 @@
+./EXTRACTED_airplay_homepod.txt
+./EXTRACTED_raop_homepod.txt
+./cd/devicectl_list.txt
+./cd/remotectl_list.txt
+./lockdown/battery.txt
+./lockdown/host.txt
+./mdns/airplay_B.txt
+./net/en0_ip.txt
+./net/ifconfig.txt
+./net/routes.txt
+./procs/relevant.txt
+./snapshot/CAPTURE_OK.txt
+./snapshot/EXTRACTED_sink_ma.txt
+./snapshot/EXTRACTED_usb_pid.txt
+./snapshot/mdns_airplay.txt
+./snapshot/meta.txt
+./snapshot/usb_ioreg_hits.txt

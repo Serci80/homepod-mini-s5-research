@@ -1,0 +1,21 @@
+Executable=/Applications/Adobe Acrobat Reader.app/Contents/Plugins/Multimedia.acroplugin/Contents/MacOS/MPP/QuickTimeMPP.mpp/Contents/MacOS/QuickTimeMPP
+Identifier=com.adobe.AcrobatPlugin.Multimedia.MPP.QuickTime
+Format=bundle with Mach-O universal (x86_64 arm64)
+CodeDirectory v=20500 size=2972 flags=0x10000(runtime) hashes=85+3 location=embedded
+Hash type=sha256 size=32
+CandidateCDHash sha256=89e77c53fec34a9640c7ec234048c22e3b7cbc03
+CandidateCDHashFull sha256=89e77c53fec34a9640c7ec234048c22e3b7cbc03a7f993b983ebb1d25c99574e
+Hash choices=sha256
+CMSDigest=89e77c53fec34a9640c7ec234048c22e3b7cbc03a7f993b983ebb1d25c99574e
+CMSDigestType=2
+CDHash=89e77c53fec34a9640c7ec234048c22e3b7cbc03
+Signature size=8990
+Authority=Developer ID Application: Adobe Inc. (JQ525L2MZD)
+Authority=Developer ID Certification Authority
+Authority=Apple Root CA
+Timestamp=22 Jul 2026 at 1:22:58 AM
+Info.plist entries=25
+TeamIdentifier=JQ525L2MZD
+Runtime Version=26.0.0
+Sealed Resources version=2 rules=13 files=0
+Internal requirements count=1 size=180

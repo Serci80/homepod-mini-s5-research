@@ -1,0 +1,21 @@
+Executable=/usr/libexec/cups/cgi-bin/jobs.cgi
+Identifier=com.apple.jobs
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=743 flags=0x0(none) hashes=18+2 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=58fcc541607b22badfb7db5dc63fb046d280ff8c
+CandidateCDHashFull sha256=58fcc541607b22badfb7db5dc63fb046d280ff8c471cbe10514429df01da96ba
+Hash choices=sha256
+CMSDigest=58fcc541607b22badfb7db5dc63fb046d280ff8c471cbe10514429df01da96ba
+CMSDigestType=2
+CDHash=58fcc541607b22badfb7db5dc63fb046d280ff8c
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 4:57:21 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=64

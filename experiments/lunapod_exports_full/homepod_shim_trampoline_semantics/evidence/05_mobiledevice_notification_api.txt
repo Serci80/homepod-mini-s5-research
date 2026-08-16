@@ -1,0 +1,29 @@
+# MobileDevice — notification_proxy APIs
+# Log: logs/raw/20260710_151600_lldb_mobiledevice_remote_start.txt
+
+## Klassisch: AMDObserveNotification @ 0x13d42c
+MobileDevice[0x13d440]: bl _CreateTemporaryServConn
+MobileDevice[0x13d450]: bl AMDSecureObserveNotification
+
+## AMDSecureObserveNotification @ 0x13d47c (Lockdown-plist)
+MobileDevice[0x13d4c0]: add x1, #0x240         ; Command key
+MobileDevice[0x13d4c8]: add x2, #0xf60         ; "ObserveNotification" (offset 0x3e213c)
+
+## AMDSecurePostNotification @ 0x13d360
+MobileDevice[0x13d4bc]: add x2, #0xf40         ; "PostNotification" (offset 0x3e212b)
+
+## Remote: AMDRemoteObserveNotification @ 0x15bbc8
+MobileDevice[0x15bc08]: add x2, #0x13c         ; "ObserveNotification"
+MobileDevice[0x15bc28]: add x1, #0x8c8         ; "Name"
+MobileDevice[0x15bc3c]: bl xpc_remote_connection_send_message
+
+## Service-Strings
+com.apple.mobile.insecure_notification_proxy
+com.apple.mobile.notification_proxy
+ObserveNotification
+PostNotification
+Proxy shutdown complete..
+
+## Nicht in MobileDevice gefunden
+remote_service_listen
+.shim.remote in remotectl (separate Suche: keine Treffer)

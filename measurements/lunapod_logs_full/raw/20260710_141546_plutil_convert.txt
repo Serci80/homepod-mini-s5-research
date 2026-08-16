@@ -1,0 +1,2 @@
+/Users/<USER>/Desktop/LunaPod_Export/private/nand/work/NANDInfo_for_xml.bin: Property List error: Unexpected character  at line 1 / JSON error: Unable to convert data to a string using the detected encoding. The data may be corrupt.
+ls: /Users/<USER>/Desktop/LunaPod_Export/private/nand/work/NANDInfo.xml: No such file or directory

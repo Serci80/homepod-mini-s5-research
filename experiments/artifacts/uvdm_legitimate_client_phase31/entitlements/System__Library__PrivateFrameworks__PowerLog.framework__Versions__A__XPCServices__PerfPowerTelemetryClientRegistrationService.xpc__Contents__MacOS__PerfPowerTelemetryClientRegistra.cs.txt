@@ -1,0 +1,21 @@
+Executable=/System/Library/PrivateFrameworks/PowerLog.framework/Versions/A/XPCServices/PerfPowerTelemetryClientRegistrationService.xpc/Contents/MacOS/PerfPowerTelemetryClientRegistrationService
+Identifier=com.apple.PerfPowerTelemetryClientRegistrationService
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=782 flags=0x0(none) hashes=13+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=9cca6655ee8f934da00aecab06c58ed8bed69df1
+CandidateCDHashFull sha256=9cca6655ee8f934da00aecab06c58ed8bed69df1fe0f193588140261a77b9f16
+Hash choices=sha256
+CMSDigest=9cca6655ee8f934da00aecab06c58ed8bed69df1fe0f193588140261a77b9f16
+CMSDigestType=2
+CDHash=9cca6655ee8f934da00aecab06c58ed8bed69df1
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 4:11:30 AM
+Info.plist entries=21
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=104

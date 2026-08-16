@@ -1,0 +1,12 @@
+uid=0 euid=0
+=== live_probe HomePod UVDM (sudo 2026-08-02) ===
+
+PROTOCOL HomePod: open type0-3 → 0xe00002c7
+ENDPOINT HomePod DataEP1 IECS/4/76: open type0-3 → 0xe00002c1 privilege violation
+CFPlugIn → 0xe00002be
+
+PROTOCOL Adapter: open → 0xe00002c7
+ENDPOINT Adapter DataEP1/2: open type0-3 → 0xe00002c1
+CFPlugIn → 0xe00002be
+
+uvdm_write_test --write: IOServiceOpen 0xe00002c1 — no selectors

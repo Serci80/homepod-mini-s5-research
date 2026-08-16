@@ -1,0 +1,21 @@
+Executable=/Applications/LM Studio.app/Contents/Frameworks/LM Studio Helper (Plugin).app/Contents/MacOS/LM Studio Helper (Plugin)
+Identifier=ai.elementlabs.lmstudio.helper.Plugin
+Format=app bundle with Mach-O thin (arm64)
+CodeDirectory v=20500 size=1969 flags=0x10000(runtime) hashes=50+7 location=embedded
+Hash type=sha256 size=32
+CandidateCDHash sha256=648c85cc76d5b3b068b93ae48aae5041201955ac
+CandidateCDHashFull sha256=648c85cc76d5b3b068b93ae48aae5041201955ac7fc277bcb9fe334b7253b23f
+Hash choices=sha256
+CMSDigest=648c85cc76d5b3b068b93ae48aae5041201955ac7fc277bcb9fe334b7253b23f
+CMSDigestType=2
+CDHash=648c85cc76d5b3b068b93ae48aae5041201955ac
+Signature size=8982
+Authority=Developer ID Application: Element Labs Inc (D65G88RHWN)
+Authority=Developer ID Certification Authority
+Authority=Apple Root CA
+Timestamp=2 Dec 2025 at 5:13:05 PM
+Info.plist entries=14
+TeamIdentifier=D65G88RHWN
+Runtime Version=15.4.0
+Sealed Resources version=2 rules=13 files=0
+Internal requirements count=1 size=200

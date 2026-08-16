@@ -1,0 +1,23 @@
+      "idProductArray" => [
+        0 => 4752
+        1 => 4768
+        2 => 4784
+      ]
+      "idProductMask" => 65520
+      "idVendor" => 1452
+      "IOClass" => "AppleUSBHostiOSDevice"
+      "IOProbeScore" => 10000
+      "IOProviderClass" => "IOUSBHostDevice"
+    }
+    "IOUSBHostInterface-Valeria" => {
+      "bInterfaceSubClass" => 42
+      "CFBundleIdentifier" => "com.apple.driver.AppleUSBHostMergeProperties"
+      "idVendor" => 1452
+--
+      "IOProviderClass" => "IOUSBHostInterface"
+      "IOProviderMergeProperties" => {
+        "UsbUserClientEntitlementRequired" => "com.apple.coremedia.valeria.allow"
+      }
+    }
+  }
+  "LSMinimumSystemVersion" => "26.2"

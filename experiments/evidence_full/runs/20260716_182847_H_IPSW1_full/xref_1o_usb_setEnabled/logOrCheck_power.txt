@@ -1,0 +1,64 @@
+   • Loading symbol cache file...
+
+-[HPAInsufficientPower logInsufficientPowerState:]
+0x19f21a1bc:  7f 23 03 d5   pacibsp
+0x19f21a1c0:  ff 43 01 d1   sub	sp, sp, #0x50
+0x19f21a1c4:  f8 5f 01 a9   stp	x24, x23, [sp, #0x10]
+0x19f21a1c8:  f6 57 02 a9   stp	x22, x21, [sp, #0x20]
+0x19f21a1cc:  f4 4f 03 a9   stp	x20, x19, [sp, #0x30]
+0x19f21a1d0:  fd 7b 04 a9   stp	fp, lr, [sp, #0x40]
+0x19f21a1d4:  fd 03 01 91   add	fp, sp, #0x40
+0x19f21a1d8:  f5 03 02 aa   mov	x21, x2
+0x19f21a1dc:  b7 d3 24 d0   adrp	x23, 0x1e8c90000
+0x19f21a1e0:  e0 46 43 f9   ldr	x0, [x23, #0x688] ; "Xr\xb5p"
+0x19f21a1e4:  27 4f 02 94   bl	_objc_msgSend$sharedDefaults
+0x19f21a1e8:  fd 03 1d aa   mov	fp, fp
+0x19f21a1ec:  a9 d6 b1 94   bl	_objc_retainAutoreleasedReturnValue_stub
+0x19f21a1f0:  f3 03 00 aa   mov	x19, x0
+0x19f21a1f4:  02 62 2a b0   adrp	x2, 0x1f3e5b000
+0x19f21a1f8:  42 a0 0d 91   add	x2, x2, #0x368 ; _ptr.__NSCFConstantString
+0x19f21a1fc:  21 33 02 94   bl	_objc_msgSend$integerForKey:
+0x19f21a200:  f4 03 00 aa   mov	x20, x0
+0x19f21a204:  67 d6 b1 94   bl	_objc_release_x19_stub
+0x19f21a208:  e0 46 43 f9   ldr	x0, [x23, #0x688]
+0x19f21a20c:  1d 4f 02 94   bl	_objc_msgSend$sharedDefaults
+0x19f21a210:  fd 03 1d aa   mov	fp, fp
+0x19f21a214:  9f d6 b1 94   bl	_objc_retainAutoreleasedReturnValue_stub
+0x19f21a218:  f6 03 00 aa   mov	x22, x0
+0x19f21a21c:  02 62 2a b0   adrp	x2, 0x1f3e5b000
+0x19f21a220:  42 20 0e 91   add	x2, x2, #0x388 ; _ptr.__NSCFConstantString
+0x19f21a224:  17 33 02 94   bl	_objc_msgSend$integerForKey:
+0x19f21a228:  f3 03 00 aa   mov	x19, x0
+0x19f21a22c:  69 d6 b1 94   bl	_objc_release_x22_stub
+0x19f21a230:  35 04 00 34   cbz	w21, loc_19f21a2b4 ; ⤵ 0x84
+0x19f21a234:  a8 d3 24 d0   adrp	x8, 0x1e8c90000
+0x19f21a238:  00 ed 43 f9   ldr	x0, [x8, #0x7d8] ; "0\x9f\xb5p"
+0x19f21a23c:  e9 24 02 94   bl	_objc_msgSend$currentPowerInput
+0x19f21a240:  f4 03 00 aa   mov	x20, x0
+0x19f21a244:  e0 46 43 f9   ldr	x0, [x23, #0x688]
+0x19f21a248:  0e 4f 02 94   bl	_objc_msgSend$sharedDefaults
+0x19f21a24c:  fd 03 1d aa   mov	fp, fp
+0x19f21a250:  90 d6 b1 94   bl	_objc_retainAutoreleasedReturnValue_stub
+0x19f21a254:  f5 03 00 aa   mov	x21, x0
+0x19f21a258:  03 62 2a b0   adrp	x3, 0x1f3e5b000
+0x19f21a25c:  63 a0 0d 91   add	x3, x3, #0x368 ; _ptr.__NSCFConstantString
+0x19f21a260:  e2 03 14 aa   mov	x2, x20
+0x19f21a264:  5f 48 02 94   bl	_objc_msgSend$setInteger:forKey:
+0x19f21a268:  56 d6 b1 94   bl	_objc_release_x21_stub
+0x19f21a26c:  73 06 00 91   add	x19, x19, #0x1
+0x19f21a270:  e0 46 43 f9   ldr	x0, [x23, #0x688]
+0x19f21a274:  03 4f 02 94   bl	_objc_msgSend$sharedDefaults
+0x19f21a278:  fd 03 1d aa   mov	fp, fp
+0x19f21a27c:  85 d6 b1 94   bl	_objc_retainAutoreleasedReturnValue_stub
+0x19f21a280:  f5 03 00 aa   mov	x21, x0
+0x19f21a284:  03 62 2a b0   adrp	x3, 0x1f3e5b000
+0x19f21a288:  63 20 0e 91   add	x3, x3, #0x388 ; _ptr.__NSCFConstantString
+0x19f21a28c:  e2 03 13 aa   mov	x2, x19
+0x19f21a290:  54 48 02 94   bl	_objc_msgSend$setInteger:forKey:
+0x19f21a294:  4b d6 b1 94   bl	_objc_release_x21_stub
+0x19f21a298:  e0 46 43 f9   ldr	x0, [x23, #0x688]
+0x19f21a29c:  f9 4e 02 94   bl	_objc_msgSend$sharedDefaults
+0x19f21a2a0:  fd 03 1d aa   mov	fp, fp
+0x19f21a2a4:  7b d6 b1 94   bl	_objc_retainAutoreleasedReturnValue_stub
+0x19f21a2a8:  f5 03 00 aa   mov	x21, x0
+

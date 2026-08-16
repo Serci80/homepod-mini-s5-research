@@ -1,0 +1,89 @@
+HUNT_START	host_ddi_asset_hunt
+purpose	tools_vs_apple_input_and_source_vectors
+ts_utc	2026-07-10T17:30:10Z
+target_product_type	AudioAccessory5,1
+target_identity	b520ap board=34(0x22) chip=32774(0x8006)
+xcode_select	/Applications/Xcode.app/Contents/Developer
+xcode_version	Xcode 26.1.1 Build version 17B100 
+
+SECTION	source_vector_alternate_xcode
+xcode_app	/Applications/Xcode.app	beta=no	version=Xcode 26.1.1 Build version 17B100 
+xcode_ddi_dir	/Applications/Xcode.app	none_under_maxdepth_6
+xcode_pattern_hits	/Applications/Xcode.app	AudioAccessory5_1_or_audioOS_DDI=0
+xcode_install_count	1
+source_vector	alternate_xcode	no	no_extra_xcode_with_input
+
+SECTION	source_vector_xcode_beta
+xcode_beta_installed	no	path=/Applications/Xcode-beta.app
+source_vector	xcode_beta	no
+
+SECTION	source_vector_extra_paths
+extra_path_pattern	/Library/Developer/DeveloperDiskImages	AudioAccessory5,1	hits_raw=0	hits_ddi_relevant=0
+extra_path_pattern	/Library/Developer/DeveloperDiskImages	audioOS_DDI	hits_raw=0	hits_ddi_relevant=0
+extra_path_pattern	/Library/Developer/DeveloperDiskImages	b520ap	hits_raw=0	hits_ddi_relevant=0
+extra_path_pattern	/Library/Developer/DeveloperDiskImages	B520AP	hits_raw=0	hits_ddi_relevant=0
+extra_path_pattern	/Library/Developer/CoreDevice/CandidateDDIs	AudioAccessory5,1	hits_raw=0	hits_ddi_relevant=0
+extra_path_pattern	/Library/Developer/CoreDevice/CandidateDDIs	audioOS_DDI	hits_raw=0	hits_ddi_relevant=0
+extra_path_pattern	/Library/Developer/CoreDevice/CandidateDDIs	b520ap	hits_raw=0	hits_ddi_relevant=0
+extra_path_pattern	/Library/Developer/CoreDevice/CandidateDDIs	B520AP	hits_raw=0	hits_ddi_relevant=0
+extra_path_pattern	/Library/Developer/CoreDevice	AudioAccessory5,1	hits_raw=0	hits_ddi_relevant=0
+extra_path_pattern	/Library/Developer/CoreDevice	audioOS_DDI	hits_raw=0	hits_ddi_relevant=0
+extra_path_pattern	/Library/Developer/CoreDevice	b520ap	hits_raw=0	hits_ddi_relevant=0
+extra_path_pattern	/Library/Developer/CoreDevice	B520AP	hits_raw=0	hits_ddi_relevant=0
+extra_path_pattern	/Users/<USER>/Library/Developer	AudioAccessory5,1	hits_raw=2	hits_ddi_relevant=0
+extra_path_pattern	/Users/<USER>/Library/Developer	audioOS_DDI	hits_raw=0	hits_ddi_relevant=0
+extra_path_pattern	/Users/<USER>/Library/Developer	b520ap	hits_raw=0	hits_ddi_relevant=0
+extra_path_pattern	/Users/<USER>/Library/Developer	B520AP	hits_raw=0	hits_ddi_relevant=0
+extra_path_pattern	/Users/<USER>/Library/Caches/com.apple.dt.Xcode	AudioAccessory5,1	hits_raw=0	hits_ddi_relevant=0
+extra_path_pattern	/Users/<USER>/Library/Caches/com.apple.dt.Xcode	audioOS_DDI	hits_raw=0	hits_ddi_relevant=0
+extra_path_pattern	/Users/<USER>/Library/Caches/com.apple.dt.Xcode	b520ap	hits_raw=0	hits_ddi_relevant=0
+extra_path_pattern	/Users/<USER>/Library/Caches/com.apple.dt.Xcode	B520AP	hits_raw=0	hits_ddi_relevant=0
+source_vector	extra_paths_ddi_relevant	no
+note	extra_paths_raw_hits	may_include_simulator_assets — only hits_ddi_relevant counts
+note	other_mac	cannot_verify_locally — gleiche Hunt dort ausführen
+source_vector	other_mac	unverified_local
+
+SECTION	source_vector_manifest_scan
+manifest_files_scanned	4
+note	candidate_dmg_innards	not_scanned — nur expandierte Bäume + Xcode Developer
+source_vector	manifest_tuple_0x22_0x8006	no
+source_vector	manifest_product_AudioAccessory5_1	no
+source_vector	candidate_ddi_apple_on_host	no
+
+SECTION	toolchain_paths
+path_coredevice	/Library/Developer/PrivateFrameworks/CoreDevice.framework/Versions/A/CoreDevice	exists=yes
+path_devicectl	/usr/bin/devicectl
+path_ddi_root	/Library/Developer/DeveloperDiskImages	exists=yes
+path_candidate_ddis	/Library/Developer/CoreDevice/CandidateDDIs	exists=yes
+
+SECTION	devicectl_manage_ddis
+manage_ddis_cli	yes
+manage_ddis_note	update_accepts	--source-dir <candidate-dir>
+
+SECTION	installed_ddi_platforms
+ddi_installed	iOS_DDI	platform=iOS	build=17B100
+ddi_installed	tvOS_DDI	platform=tvOS	build=17B100
+ddi_installed	watchOS_DDI	platform=watchOS	build=17B100
+ddi_installed	xrOS_DDI	platform=xrOS	build=17B100
+input_audioOS_DDI_dir	no
+
+SECTION	VERDICT
+check	devicectl	yes
+check	devicectl_manage_ddis	yes
+check	coredevice_manage_host_ddis	yes
+check	audioOS_DDI_dir	no
+check	host_AudioAccessory5_1_files	0
+check	host_manifest_tuple_0x22_0x8006	no
+check	host_manifest_product_match	no
+source_vector_summary	alternate_xcode=no xcode_beta=no extra_paths_ddi=no tuple_manifest=no product_manifest=no
+tools_present	yes
+apple_input_AudioAccessory5_1_on_host	no
+CONCLUSION_CODE	TOOLS_OK_INPUT_MISSING
+CONCLUSION	Werkzeug vorhanden, Apple-Input für AudioAccessory5,1 fehlt auf diesem Host
+HUNT_NEXT	Extern prüfen (dieselbe Hunt auf Zielsystem):
+HUNT_NEXT	  1) Xcode-Beta / neuere Xcode-Version
+HUNT_NEXT	  2) Anderer Mac mit DeveloperDiskImages / CandidateDDIs
+HUNT_NEXT	  3) Echtes Apple-Candidate-DDI (--source-dir für manage ddis update)
+HUNT_NEXT	  4) BuildManifest mit ApBoardID=0x22 + ApChipID=0x8006 oder AudioAccessory5,1
+HUNT_NEXT	Lokal bereits negativ: alternate_xcode=no xcode_beta=no extra_paths_ddi=no manifest_tuple=no
+HUNT_END	rc=0

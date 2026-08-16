@@ -1,0 +1,21 @@
+Executable=/usr/libexec/remindd
+Identifier=com.apple.remindd
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=83850 flags=0x0(none) hashes=2610+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=98127eacc6df9b8a03b07fb4c911455953ff2a16
+CandidateCDHashFull sha256=98127eacc6df9b8a03b07fb4c911455953ff2a1697ea5346a8e81382f271e68c
+Hash choices=sha256
+CMSDigest=98127eacc6df9b8a03b07fb4c911455953ff2a1697ea5346a8e81382f271e68c
+CMSDigestType=2
+CDHash=98127eacc6df9b8a03b07fb4c911455953ff2a16
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 8:52:01 AM
+Info.plist entries=16
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=68

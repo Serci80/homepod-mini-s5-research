@@ -1,0 +1,21 @@
+Executable=/usr/libexec/coreduetd
+Identifier=com.apple.coreduetd
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=1900 flags=0x0(none) hashes=49+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=3d4c24e965beda69f32adbde8b51d01f04bd256b
+CandidateCDHashFull sha256=3d4c24e965beda69f32adbde8b51d01f04bd256b3ef2ef636bad033a76e36c90
+Hash choices=sha256
+CMSDigest=3d4c24e965beda69f32adbde8b51d01f04bd256b3ef2ef636bad033a76e36c90
+CMSDigestType=2
+CDHash=3d4c24e965beda69f32adbde8b51d01f04bd256b
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 5:29:57 AM
+Info.plist entries=12
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=68

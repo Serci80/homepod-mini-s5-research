@@ -1,0 +1,21 @@
+Executable=/usr/libexec/ospredictiond
+Identifier=com.apple.ospredictiond
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=6288 flags=0x0(none) hashes=186+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=16e918c99a2ce3736baee3a64125a81c95d6ac54
+CandidateCDHashFull sha256=16e918c99a2ce3736baee3a64125a81c95d6ac54c6b2e5b14d0591167e656791
+Hash choices=sha256
+CMSDigest=16e918c99a2ce3736baee3a64125a81c95d6ac54c6b2e5b14d0591167e656791
+CMSDigestType=2
+CDHash=16e918c99a2ce3736baee3a64125a81c95d6ac54
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 7:59:58 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=72

@@ -1,0 +1,6 @@
+ProductVersion/Build via remotectl + xcrun devicectl device info:
+  BEFORE: AudioAccessory5,1 B520AP  26.5 (23L471/-)  [before/snapshot/remotectl_list.txt]
+  AFTER:  AudioAccessory5,1 B520AP  26.5 (23L471/-)  [after/snapshot/remotectl_list.txt]
+  AFTER devicectl deviceProperties: osVersionNumber=26.5 osBuildUpdate=23L471
+  Delta: NONE (same ProductVersion 26.5 / Build 23L471). Finder Update either no-op (already current) or same build reported.
+  Host name changed <DEVICE_NAME> → HomePod in CoreDevice list.

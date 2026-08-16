@@ -1,0 +1,5 @@
+AMDeviceSecureStartService	0
+send_rc	0
+response_Status	BrowsingApplications
+response_Status	Complete
+browse_total_apps	7

@@ -1,0 +1,21 @@
+Executable=/usr/sbin/automount
+Identifier=com.apple.automount
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=1196 flags=0x0(none) hashes=27+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=dd9e71a5f42f781e33ba1bc3b73633d9b774eaa1
+CandidateCDHashFull sha256=dd9e71a5f42f781e33ba1bc3b73633d9b774eaa18901add61e195a3f14e0444d
+Hash choices=sha256
+CMSDigest=dd9e71a5f42f781e33ba1bc3b73633d9b774eaa18901add61e195a3f14e0444d
+CMSDigestType=2
+CDHash=dd9e71a5f42f781e33ba1bc3b73633d9b774eaa1
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=19 Nov 2025 at 6:03:34 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=68

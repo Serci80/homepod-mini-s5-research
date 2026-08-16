@@ -1,0 +1,21 @@
+Executable=/usr/libexec/diskmanagementstartup
+Identifier=com.apple.diskmanagementstartup
+Format=Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=600 flags=0x2000(library-validation) hashes=13+2 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=aae80e55539bd6bafadb9fe1ac0ddf068ecc5968
+CandidateCDHashFull sha256=aae80e55539bd6bafadb9fe1ac0ddf068ecc59685c9efdc1a2c4494faee5c7c0
+Hash choices=sha256
+CMSDigest=aae80e55539bd6bafadb9fe1ac0ddf068ecc59685c9efdc1a2c4494faee5c7c0
+CMSDigestType=2
+CDHash=aae80e55539bd6bafadb9fe1ac0ddf068ecc5968
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 4:47:48 AM
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+Internal requirements count=1 size=80

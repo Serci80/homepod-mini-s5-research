@@ -1,0 +1,16 @@
+0x19f13cacc sub=2 en=None 0x19f13cacc: func_19f13c898 + 564
+0x19f13ce98 sub=2 en=1 0x19f13ce98: func_19f13cb10 + 904
+0x19f1ae6c0 sub=5 en=None 0x19f1ae6c0: -[HPASiriSparkleMagic didEnterForeground] + 56
+0x19f1ae6f8 sub=2 en=None 0x19f1ae6f8: -[HPASiriSparkleMagic didEnterForeground] + 112
+0x19f1ae720 sub=1 en=None 0x19f1ae720: -[HPASiriSparkleMagic didEnterForeground] + 152
+0x19f1ae748 sub=3 en=None 0x19f1ae748: -[HPASiriSparkleMagic didEnterForeground] + 192
+0x19f1c94c0 sub=2 en=1 0x19f1c94c0: -[HPATelephony endRemoteSessionHandling:] + 216
+0x19f1c95cc sub=2 en=None 0x19f1c95cc: -[HPATelephony beginRemoteSessionHandling:] + 216
+0x19f1d1db4 sub=5 en=None 0x19f1d1db4: -[HPAThermalTrap applyThermalTrapState:] + 236
+0x19f1d1e80 sub=1 en=None 0x19f1d1e80: -[HPAThermalTrap applyThermalTrapState:] + 440
+0x19f1d1ea8 sub=3 en=None 0x19f1d1ea8: -[HPAThermalTrap applyThermalTrapState:] + 480
+0x19f21a3b4 sub=5 en=None 0x19f21a3b4: -[HPAInsufficientPower applyInsufficientPowerState:] + 64
+0x19f21a490 sub=2 en=None 0x19f21a490: -[HPAInsufficientPower applyInsufficientPowerState:] + 284
+0x19f21a4b8 sub=1 en=None 0x19f21a4b8: -[HPAInsufficientPower applyInsufficientPowerState:] + 324
+0x19f21a4e0 sub=3 en=None 0x19f21a4e0: -[HPAInsufficientPower applyInsufficientPowerState:] + 364
+0x19f21a508 sub=4 en=None 0x19f21a508: -[HPAInsufficientPower applyInsufficientPowerState:] + 404

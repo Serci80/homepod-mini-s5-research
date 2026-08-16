@@ -1,0 +1,47 @@
++-o Apple Mobile Device (Recovery Mode)@01100000  <class IOUSBHostDevice, id 0x100001816, registered, matched, active, busy 0 (32 ms), retain 78>
+  | {
+  |   "kUSBSerialNumberString" = "<YOUR_SERIAL>"
+--
+  |   "kUSBProductString" = "Apple Mobile Device (Recovery Mode)"
+  |   "kUSBConfigurationCurrentOverride" = 0
+  |   "Authenticated" = Yes
+--
+  |   "USB Product Name" = "Apple Mobile Device (Recovery Mode)"
+  |   "iManufacturer" = 2
+  |   "idVendor" = 1452
+--
+  |   "idProduct" = 4737
+  |   "bcdDevice" = 0
+  |   "UsbDeviceSignature" = <ac058112000053444f4d3a303120435049443a3830303620435052563a3131204350464d3a303320534345503a303120424449443a323220454349443a30303138433332383031413334303245204942464c3a33442053524e4d3a5b48304b4654313447505131485d000000fe0102ffff51>
+--
+  +-o IOUSBHostInterface@0  <class IOUSBHostInterface, id 0x100001823, registered, matched, active, busy 0 (23 ms), retain 5>
+  |   {
+  |     "USBPortType" = 5
+--
+  |     "idProduct" = 4737
+  |     "IOServiceDEXTEntitlements" = (("com.apple.developer.driverkit.transport.usb"))
+  |     "bInterfaceSubClass" = 1
+--
+  |     "USB Product Name" = "Apple Mobile Device (Recovery Mode)"
+  |     "bInterfaceProtocol" = 2
+  |     "iInterface" = 0
+--
+  |     "bInterfaceClass" = 254
+  |     "bNumEndpoints" = 1
+  |   }
+--
+  +-o IOUSBHostInterface@1  <class IOUSBHostInterface, id 0x100001824, registered, matched, active, busy 0 (17 ms), retain 5>
+  |   {
+  |     "USBPortType" = 5
+--
+  |     "idProduct" = 4737
+  |     "IOServiceDEXTEntitlements" = (("com.apple.developer.driverkit.transport.usb"))
+  |     "bInterfaceSubClass" = 255
+--
+  |     "USB Product Name" = "Apple Mobile Device (Recovery Mode)"
+  |     "bInterfaceProtocol" = 81
+  |     "iInterface" = 0
+--
+  |     "bInterfaceClass" = 255
+  |     "bNumEndpoints" = 0
+  |   }

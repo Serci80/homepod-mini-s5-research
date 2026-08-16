@@ -1,0 +1,40 @@
+Connecting to %##a, interface %d
+Retrying connect to %##a, interface %u, delay %llu ms, %u of %u
+Delaying connect to %##a, interface %u by %llu ms
+### WakeDevice with no interfaces: %.*s
+OSStatus _AsyncConnection_StartWakeInterface(AsyncConnectionRef, const char *, uint32_t)
+WakeDevice interface: %s, %u
+interface
+Ignoring interface: Nm '%s', ST '%s', IFI %u (%s), %#ll{flags}
+, Interface '%@'
+### No XPC listener endpoint
+-[CUMessageSessionServer listener:shouldAcceptNewConnection:]
+CUNetInterfaceMonitor
+-[CUNetInterfaceMonitor activateWithCompletion:]_block_invoke
+-[CUNetInterfaceMonitor _invalidate]
+-[CUNetInterfaceMonitor _invalidated]
+-[CUNetInterfaceMonitor _ensureStartedSC]
+CUNetInterfaceMonitor-%@
+CUNetInterfaceMonitor-%s
+-[CUNetInterfaceMonitor _ensureStartedNW]
+-[CUNetInterfaceMonitor _ensureStopped]
+-[CUNetInterfaceMonitor _networkInterfacesChanged:]
+### Get interface list failed: %#m
+Network interface: Nm '%s', Type %s
+Network interface flags changed: %#{flags} -> %#{flags}
+-[CUNetInterfaceMonitor _primaryIPChanged:]
+-[CUNetInterfaceMonitor _primaryIPChangedNW:]
+### No primary interface
+### No interface name
+### Get interface addresses failed: interface=%s, error=%@
+Primary IPs %s: interface=%s, IPv4=%@, IPv4Sig=%@, IPv6=%@, IPv6Sig=%@, cellular=%s, %s
+void _networkInterfacesChanged(SCDynamicStoreRef, CFArrayRef, void *)
+Network interfaces changed: %##@
+### Probe socket bind failed (%s): %#m
+XPC listener still active during dealloc
+-[CUPairingDaemon listener:shouldAcceptNewConnection:]
+State:/Network/Interface/
+Get interface info failed
+CWFInterface
+-[CUXPCAgent listener:shouldAcceptNewConnection:]
+Listening on port %d

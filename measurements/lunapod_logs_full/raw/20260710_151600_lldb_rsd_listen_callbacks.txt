@@ -1,0 +1,4 @@
+(lldb) target create "/usr/libexec/remotectl"
+Current executable set to '/usr/libexec/remotectl' (arm64e).
+(lldb) disassemble -n __remote_service_listen_with_device_block_invoke.280
+error: Unable to find symbol with name '__remote_service_listen_with_device_block_invoke.280'.

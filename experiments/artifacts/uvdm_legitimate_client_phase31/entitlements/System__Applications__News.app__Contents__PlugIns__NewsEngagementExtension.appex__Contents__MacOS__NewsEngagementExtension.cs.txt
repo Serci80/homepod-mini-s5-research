@@ -1,0 +1,21 @@
+Executable=/System/Applications/News.app/Contents/PlugIns/NewsEngagementExtension.appex/Contents/MacOS/NewsEngagementExtension
+Identifier=com.apple.news.engagementExtension
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=1083 flags=0x0(none) hashes=23+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=51c2ae1d998f18b5ee9486cc8bdaf24b27821e99
+CandidateCDHashFull sha256=51c2ae1d998f18b5ee9486cc8bdaf24b27821e99d5c2977edf76576c123a4a35
+Hash choices=sha256
+CMSDigest=51c2ae1d998f18b5ee9486cc8bdaf24b27821e99d5c2977edf76576c123a4a35
+CMSDigestType=2
+CDHash=51c2ae1d998f18b5ee9486cc8bdaf24b27821e99
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 10:35:33 AM
+Info.plist entries=21
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=84

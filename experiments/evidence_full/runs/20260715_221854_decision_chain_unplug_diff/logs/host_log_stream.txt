@@ -1,0 +1,1 @@
+[2026-07-15T20:18:54Z] stream --style compact --predicate subsystem CONTAINS "AirPlay" OR process == "sharingd" OR process CONTAINS "remoted" OR process CONTAINS "usbmux" OR composedMessage CONTAINS "HomePod" OR composedMessage CONTAINS "AirTunes" OR composedMessage CONTAINS "7000"

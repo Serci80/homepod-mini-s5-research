@@ -1,0 +1,12 @@
+# Prozesse — MobileDevice / AMP / CoreDevice
+Sat Jul 11 18:10:49 UTC 2026
+<USER>            48095  14.2  0.1 435385584  32336   ??  S     3:54PM   0:03.23 /Library/Developer/PrivateFrameworks/CoreDevice.framework/Versions/A/XPCServices/CoreDeviceService.xpc/Contents/MacOS/CoreDeviceService
+<USER>            48096   1.9  0.0 435322752   5424   ??  Ss    3:54PM   0:00.19 /Library/Apple/System/Library/PrivateFrameworks/MobileDevice.framework/Versions/A/XPCServices/MDRemoteServiceSupport.xpc/Contents/MacOS/MDRemoteServiceSupport
+<USER>            48090   0.0  0.0 435321104   4288   ??  Ss    3:54PM   0:00.05 /Library/Apple/System/Library/PrivateFrameworks/MobileDevice.framework/Versions/A/XPCServices/MDRemoteServiceSupport.xpc/Contents/MacOS/MDRemoteServiceSupport
+<USER>            48088   0.0  0.2 435552416  52400   ??  S     3:54PM   0:00.58 /System/Library/PrivateFrameworks/MobileDevice.framework/Resources/MobileDeviceUpdater.app/Contents/MacOS/MobileDeviceUpdater
+<USER>            56875   0.0  0.1 435537264  21760   ??  S     2:51PM   0:00.64 /System/Library/PrivateFrameworks/AMPDevices.framework/Versions/A/Support/AMPDeviceDiscoveryAgent --launchd
+<USER>            90015   0.0  0.0 435317584   4160   ??  Ss    7:57PM   0:00.03 /Library/Apple/System/Library/PrivateFrameworks/MobileDevice.framework/Versions/A/XPCServices/MDRemoteServiceSupport.xpc/Contents/MacOS/MDRemoteServiceSupport
+<USER>            83989   0.0  0.3 435456480  69600   ??  S     6:56PM   0:14.44 /System/Library/PrivateFrameworks/AMPDevices.framework/Versions/A/Support/AMPDevicesAgent --launchd
+_usbmuxd         79810   0.0  0.0 435366032   8544   ??  Ss    5:01PM   0:01.94 /System/Library/PrivateFrameworks/MobileDevice.framework/Versions/A/Resources/usbmuxd -launchd
+<USER>            74093   0.0  0.0 435321024   4752   ??  Ss    4:37PM   0:00.05 /Library/Apple/System/Library/PrivateFrameworks/MobileDevice.framework/Versions/A/XPCServices/MDRemoteServiceSupport.xpc/Contents/MacOS/MDRemoteServiceSupport
+_accessoryupdater 70181   0.0  0.0 435320768   4384   ??  Ss    4:37PM   0:00.03 /Library/Apple/System/Library/PrivateFrameworks/MobileDevice.framework/Versions/A/XPCServices/MDRemoteServiceSupport.xpc/Contents/MacOS/MDRemoteServiceSupport

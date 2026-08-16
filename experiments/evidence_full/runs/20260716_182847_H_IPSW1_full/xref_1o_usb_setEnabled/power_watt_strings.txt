@@ -1,0 +1,40 @@
+So16SBManagerAdapterC
+managerAdapter
+Manager Adapter Init
+%@Insufficient power detected. Not launching setup.
+%@Missing power adapter details. Could not retrieve current power input.
+%@Missing kIOPSPowerAdapterWattsKey. Could not retrieve current power input.
+%@Is Internal: %d, Ignore Insufficient Power Mode: %d, Simulate Insufficient Power: %d
+%@%s: insufficientPower %d
+init(activityDelegate:managerAdapter:)
+-[HPAAirplayAmbientAudio initWithActivityDelegate:managerAdapter:]_block_invoke
+-[HPAAirplayAmbientAudio initWithActivityDelegate:managerAdapter:]
+insufficientPowerCount
+InsufficientPowerCount
+PowerSupplyWattage
+-[HPActivityManager initWithDelegate:theActivities:buttonInterface:tuningExposer:managerAdapter:]
+18W Power constraint in Watts
+18W Power unconstraint in Watts
+20W Power constraint in Watts
+20W Power unconstraint in Watts
+-[SBManagerAdapter init]
+-[HPAThermalTrap initWithActivityDelegate:managerAdapter:]_block_invoke
+-[HPACoordinatedSession initWithActivityDelegate:managerAdapter:]_block_invoke
+SBHomeKitSoftwareUpdateAdapter
+powerAdapter
+powerLimit18W
+powerLimit20W
+Watts
+IgnoreInsufficientPowerMode
+InsufficientPowerCheckCadence
+Insufficient Power Check Cadence
+OverrideCurrentPowerInput
+Override Power Input (-1 means ignore)
+SimulateInsufficientPower
+InsufficientPower
+-[HPAInsufficientPower drawSurface]
+-[HPAInsufficientPower _handleInsufficientPower:]
+HPAInsufficientPower
+SBManagerAdapter
+SBMutableManagerAdapter
+SBHomeKitSoftwareUpdateAdapter

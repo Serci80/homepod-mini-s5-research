@@ -1,0 +1,15 @@
+[2026-07-15T19:05:44Z] === T0 BEFORE (BootedOS expected) ===
+[2026-07-15T19:05:44Z] PROBE begin label=01_before_bootedos
+[2026-07-15T19:05:44Z] === T1 EnterRecovery ===
+[2026-07-15T19:05:44Z] === T2 Poll until Recovery PID or timeout ===
+[2026-07-15T19:06:46Z] WARN: Recovery PID not observed within poll window — probe anyway
+[2026-07-15T19:06:46Z] PROBE begin label=04_recovery_NOT_seen_timeout
+[2026-07-15T19:06:46Z] === T3 Recovery dwell 2s ===
+[2026-07-15T19:06:48Z] PROBE begin label=06_recovery_end_dwell
+[2026-07-15T19:06:48Z] === T4 Soft exit attempt ===
+[2026-07-15T19:06:48Z] === T5 Post-exit USB watch + probes on change ===
+[2026-07-15T19:06:48Z] PROBE begin label=08_immediate_after_soft_exit
+[2026-07-15T19:06:51Z] BootedOS returned
+[2026-07-15T19:06:51Z] PROBE begin label=10_bootedos_returned
+[2026-07-15T19:06:51Z] PROBE begin label=11_final
+[2026-07-15T19:06:51Z] DONE run=/Users/<USER>/Desktop/HomePod_Recovery_Research/evidence/runs/20260715_210544_G2_recovery_matrix

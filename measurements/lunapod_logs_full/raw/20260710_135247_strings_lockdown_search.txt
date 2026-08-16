@@ -1,0 +1,71 @@
+FILE: /Library/Developer/PrivateFrameworks/CoreDevice.framework/CoreDevice
+  RemoteXPC: 4
+  Unpair: 3
+  DeviceSupportsLockdown: 1
+
+FILE: /Library/Developer/PrivateFrameworks/CoreDevice.framework/Versions/A/CoreDevice
+  RemoteXPC: 4
+  Unpair: 3
+  DeviceSupportsLockdown: 1
+
+FILE: /Library/Developer/PrivateFrameworks/CoreDevice.framework/Versions/A/Frameworks/CoreDeviceInternal.framework/Versions/A/Frameworks/CoreDevice_SQLite.framework/CoreDevice_SQLite
+  QueryType: 2
+
+FILE: /Library/Developer/PrivateFrameworks/CoreDevice.framework/Versions/A/Frameworks/CoreDeviceInternal.framework/Versions/A/Frameworks/CoreDevice_SQLite.framework/Versions/A/CoreDevice_SQLite
+  QueryType: 2
+
+FILE: /Library/Developer/PrivateFrameworks/CoreDevice.framework/Versions/A/Frameworks/CoreDevice_SQLite.framework/CoreDevice_SQLite
+  QueryType: 2
+
+FILE: /Library/Developer/PrivateFrameworks/CoreDevice.framework/Versions/A/Frameworks/CoreDevice_SQLite.framework/Versions/A/CoreDevice_SQLite
+  QueryType: 2
+
+FILE: /Library/Developer/PrivateFrameworks/CoreDevice.framework/Versions/A/Frameworks/DTRemoteServices.framework/DTRemoteServices
+  RemoteXPC: 2
+
+FILE: /Library/Developer/PrivateFrameworks/CoreDevice.framework/Versions/A/Frameworks/DTRemoteServices.framework/Versions/A/DTRemoteServices
+  RemoteXPC: 2
+
+FILE: /Library/Developer/PrivateFrameworks/CoreDevice.framework/Versions/A/Resources/bin/devicectl
+  Unpair: 3
+
+FILE: /Library/Developer/PrivateFrameworks/CoreDevice.framework/Versions/A/XPCServices/CoreDeviceService.xpc/Contents/MacOS/CoreDeviceService
+  Unpair: 2
+
+FILE: /System/Library/PrivateFrameworks/AMPDevices.framework/Versions/A/Support/AMPDeviceDiscoveryAgent
+  com.apple.mobile.lockdown: 3
+  ValidatePair: 2
+  ValidatePair: 2
+  StartService: 1
+  GetValue: 1
+
+FILE: /System/Library/PrivateFrameworks/AMPDevices.framework/Versions/A/Support/AMPDevicesAgent
+  GetValue: 14
+  StartService: 5
+  com.apple.mobile.lockdown: 4
+  ValidatePair: 3
+  ValidatePair: 3
+
+FILE: /System/Library/PrivateFrameworks/MobileDevice.framework/Versions/A/Resources/usbmuxd
+  GetValue: 1
+
+FILE: /System/Library/PrivateFrameworks/RemotePairingDevice.framework/RemotePairingDevice
+  RemoteXPC: 2
+  Unpair: 2
+  DeviceSupportsLockdown: 1
+  tunnelservice: 1
+
+FILE: /System/Library/PrivateFrameworks/RemotePairingDevice.framework/Versions/A/RemotePairingDevice
+  RemoteXPC: 2
+  Unpair: 2
+  DeviceSupportsLockdown: 1
+  tunnelservice: 1
+
+FILE: /usr/libexec/remotectl
+  RemoteXPC: 1
+
+FILE: /usr/libexec/remoted
+  RemoteXPC: 3
+  DeviceSupportsLockdown: 1
+  SensitivePropertiesVisible: 1
+

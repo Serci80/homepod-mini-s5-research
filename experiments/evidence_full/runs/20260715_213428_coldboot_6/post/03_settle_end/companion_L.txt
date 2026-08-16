@@ -1,0 +1,9 @@
+Lookup <DEVICE_NAME>._companion-link._tcp.local.
+DATE: ---Wed 15 Jul 2026---
+21:38:12.924  ...STARTING...
+21:38:12.926  <DEVICE_NAME>\032(2)._companion-link._tcp.local. can be reached at <DEVICE_NAME>-2.local.:49153 (interface 11) Flags: 1
+ rpMac=2 rpHN=bc6267f015e9 rpFl=0x62792 rpHA=b6660afce679 rpMd=AudioAccessory5,1 rpVr=715.2 rpAD=b089fdcafb1a rpHI=ffaa073e7064 rpBA=<MAC_REDACTED>
+21:38:12.926  <DEVICE_NAME>\032(2)._companion-link._tcp.local. can be reached at <DEVICE_NAME>-2.local.:49153 (interface 11) Flags: 1
+ rpMac=2 rpHN=bc6267f015e9 rpFl=0x62792 rpHA=b6660afce679 rpMd=AudioAccessory5,1 rpVr=715.2 rpAD=b089fdcafb1a rpHI=ffaa073e7064 rpBA=<MAC_REDACTED>
+21:38:12.926  <DEVICE_NAME>\032(2)._companion-link._tcp.local. can be reached at <DEVICE_NAME>-2.local.:49153 (interface 11)
+ rpMac=2 rpHN=bc6267f015e9 rpFl=0x62792 rpHA=b6660afce679 rpMd=AudioAccessory5,1 rpVr=715.2 rpAD=b089fdcafb1a rpHI=ffaa073e7064 rpBA=<MAC_REDACTED>

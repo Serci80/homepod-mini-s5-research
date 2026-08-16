@@ -1,0 +1,5 @@
+Lookup <DEVICE_NAME>._airplay._tcp.local.
+DATE: ---Sun 12 Jul 2026---
+16:34:02.243  ...STARTING...
+16:34:02.253  <DEVICE_NAME>._airplay._tcp.local. can be reached at <DEVICE_NAME>.local.:7000 (interface 11)
+ acl=0 btaddr=<MAC_REDACTED> deviceid=<MAC_REDACTED> fex=1d9/St5/Fzw4oY78Dg features=0x4A7FDFD5,0x3C177FDE flags=0x644 gid=<UUID_REDACTED> igl=1 gcgl=1 model=AppleTV14,1 protovers=1.1 pi=<UUID_REDACTED> psi=<UUID_REDACTED> pk=40a4d7b8362294d604f4e2f7a854b33c1c63aee6696b74b2ddc21550ea2fc39f srcvers=980.58.1 osvers=27.0 vv=1

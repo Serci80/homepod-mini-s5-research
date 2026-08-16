@@ -1,0 +1,13 @@
+15:  |   "kUSBProductString" = "HomePod"
+20:  |   "Device Speed" = 2
+22:  |   "idProduct" = 4784
+30:  |   "UsbPowerSinkAllocation" = 500
+43:  |     "idProductArray" = (4752,4768,4784)
+44:  |     "idProductMask" = 65520
+60:  | |   "idProduct" = 4784
+94:  | |   "idProduct" = 4784
+134:  | |   "idProduct" = 4784
+176:  |   |   "idProduct" = 4784
+251:  | |   "idProduct" = 4784
+291:    |   "idProduct" = 4784
+335:      |   "idProduct" = 4784

@@ -1,0 +1,23 @@
+%@Setting AirPlaySettings restricted to people on the same network
+%@Initial Home airplay P2P setting state = %d
+%@SBAccessControlManager: AirplayP2P value is = %d
+%@Disabling AirPlay P2P
+%@Error retrieving value of Airplaysettings %@
+%@Note Restoring Airplay P2P Settings since HomeKit sync isn't complete, error %@
+-[SBAccessControlManager getHomeAirplaySettings:]
+p2pAllow
+sb_airplayp2p_control
+-[SBAccessControlManager _restoreAirPlayP2PSettingsFromHomeKit]
+setAirPlayDebt:
+_airplayP2PEnabled
+_restoreAirPlayP2PSettingsFromHomeKit
+airplayP2PAccessHandler:
+getAirPlaySettings:
+getHomeAirplaySettings:
+resetHomeAirplaySettings
+setAirPlaySettingsForHome:andMediaP2PEnabled:
+setAirPlayWHAStopTightSyncBuddyToken:
+setAirplayisPlayingAmbientAudio:
+setAirplayisPlayingAmbientAudioToken:
+setupAirplayP2P:
+submitAirplayPasswordEnabledMetric:

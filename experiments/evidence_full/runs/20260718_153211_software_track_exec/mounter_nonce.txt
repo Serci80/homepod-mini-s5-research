@@ -1,0 +1,5 @@
+Usage: pymobiledevice3 mounter query-nonce [OPTIONS]
+Try 'pymobiledevice3 mounter query-nonce -h' for help.
+╭─ Error ──────────────────────────────────────────────────────────────────────╮
+│ Missing option '--image-type'.                                               │
+╰──────────────────────────────────────────────────────────────────────────────╯

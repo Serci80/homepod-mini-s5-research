@@ -1,0 +1,580 @@
+==================================================
+FILE: /System/Library/CoreServices/Applications/Feedback Assistant.app/Contents/MacOS/Feedback Assistant
+loadFileURL:allowingReadAccessToURL:
+==================================================
+FILE: /System/Library/CoreServices/audioaccessoryd
+WriteAccessoryBlob
+writeAccessoryKey
+ManateeWriteAccessoryBlob
+writeAccessoryBlob:withRetryCount:
+ >>> writeAccessoryBlob Record Zone %@
+writeAccessoryBlob: MagicCloudPairingProtectedAccessoryBlob fetch:  encryptedBlob %@
+writeAccessoryBlob saveRecordZone: error %@ 
+writeAccessoryBlob failed with network error %@ 
+writeAccessoryBlob failed with error %@, retry count = %lu, retry time: %lu
+writeAccessoryBlob createRecordZone record  %@
+Manatee: >>> writeAccessoryBlob Record Zone %@
+Manatee: writeAccessoryBlob: MagicCloudPairingProtectedAccessoryBlob fetch: encryptedBlob %@
+Manatee: writeAccessoryBlob saveRecordZone lost access to manatee data. Reset and recreate zone.
+Manatee: writeAccessoryBlob saveRecordZone. Reset and recreate zone DONE!
+Manatee: writeAccessoryBlob failed with network error %@ 
+Manatee: writeAccessoryBlob failed with error %@, retry count = %lu, retry time: %lu
+Manatee: writeAccessoryBlob createRecordZone record  %@
+==================================================
+FILE: /System/Library/CoreServices/Dock.app/Contents/MacOS/Dock
+_lostReadAccess
+_readAccess
+_writeAccess
+==================================================
+FILE: /System/Library/CoreServices/Setup Assistant.app/Contents/MacOS/Setup Assistant
+_writeAccessibilitySettings
+-[PreloginTasksManager _writeAccessibilitySettings]_block_invoke_2
+-[PreloginTasksManager _writeAccessibilitySettings]_block_invoke
+==================================================
+FILE: /System/Library/Extensions/AGXMetal13_3.bundle/Contents/MacOS/AGXMetal13_3
+AGX: %s:%d:%s: *** IOKit IOConnectCallStructMethod with selector %u failed. %u: %s
+AGX: %s:%d:%s: *** IOKit IOConnectCallAsyncScalarMethod call with selector %u failed. %u: %s
+AGX: %s:%d:%s: *** IOConnectCallStructMethod method:%u for:%s failed (0x%x - %s)
+AGX: AGX: %s:%d:%s: *** IOKit IOConnectCallStructMethod with selector %u failed. %u: %s
+AGX: AGX: %s:%d:%s: *** IOKit IOConnectCallAsyncScalarMethod call with selector %u failed. %u: %s
+AGX: AGX: %s:%d:%s: *** IOConnectCallStructMethod method:%u for:%s failed (0x%x - %s)
+optimizeContentsForTexture:readAccessPattern:readAccessor:
+optimizeContentsForTexture:readAccessPattern:readAccessor:slice:level:
+writeAccessPattern
+==================================================
+FILE: /System/Library/Extensions/AGXMetalG13X.bundle/Contents/MacOS/AGXMetalG13X
+AGX: %s:%d:%s: *** IOKit IOConnectCallStructMethod with selector %u failed. %u: %s
+AGX: %s:%d:%s: *** IOKit IOConnectCallAsyncScalarMethod call with selector %u failed. %u: %s
+AGX: %s:%d:%s: *** IOConnectCallStructMethod method:%u for:%s failed (0x%x - %s)
+AGX: AGX: %s:%d:%s: *** IOKit IOConnectCallStructMethod with selector %u failed. %u: %s
+AGX: AGX: %s:%d:%s: *** IOKit IOConnectCallAsyncScalarMethod call with selector %u failed. %u: %s
+AGX: AGX: %s:%d:%s: *** IOConnectCallStructMethod method:%u for:%s failed (0x%x - %s)
+optimizeContentsForTexture:readAccessPattern:readAccessor:
+optimizeContentsForTexture:readAccessPattern:readAccessor:slice:level:
+writeAccessPattern
+==================================================
+FILE: /System/Library/Extensions/AGXMetalG14G.bundle/Contents/MacOS/AGXMetalG14G
+AGX: %s:%d:%s: *** IOKit IOConnectCallStructMethod with selector %u failed. %u: %s
+AGX: %s:%d:%s: *** IOKit IOConnectCallAsyncScalarMethod call with selector %u failed. %u: %s
+AGX: %s:%d:%s: *** IOConnectCallStructMethod method:%u for:%s failed (0x%x - %s)
+AGX: AGX: %s:%d:%s: *** IOKit IOConnectCallStructMethod with selector %u failed. %u: %s
+AGX: AGX: %s:%d:%s: *** IOKit IOConnectCallAsyncScalarMethod call with selector %u failed. %u: %s
+AGX: AGX: %s:%d:%s: *** IOConnectCallStructMethod method:%u for:%s failed (0x%x - %s)
+optimizeContentsForTexture:readAccessPattern:readAccessor:
+optimizeContentsForTexture:readAccessPattern:readAccessor:slice:level:
+writeAccessPattern
+==================================================
+FILE: /System/Library/Extensions/AGXMetalG14X.bundle/Contents/MacOS/AGXMetalG14X
+AGX: %s:%d:%s: *** IOKit IOConnectCallStructMethod with selector %u failed. %u: %s
+AGX: %s:%d:%s: *** IOKit IOConnectCallAsyncScalarMethod call with selector %u failed. %u: %s
+AGX: %s:%d:%s: *** IOConnectCallStructMethod method:%u for:%s failed (0x%x - %s)
+AGX: AGX: %s:%d:%s: *** IOKit IOConnectCallStructMethod with selector %u failed. %u: %s
+AGX: AGX: %s:%d:%s: *** IOKit IOConnectCallAsyncScalarMethod call with selector %u failed. %u: %s
+AGX: AGX: %s:%d:%s: *** IOConnectCallStructMethod method:%u for:%s failed (0x%x - %s)
+optimizeContentsForTexture:readAccessPattern:readAccessor:
+optimizeContentsForTexture:readAccessPattern:readAccessor:slice:level:
+writeAccessPattern
+==================================================
+FILE: /System/Library/Extensions/AGXMetalG15G_B0.bundle/Contents/MacOS/AGXMetalG15G_B0
+AGX: %s:%d:%s: *** IOKit IOConnectCallStructMethod with selector %u failed. %u: %s
+AGX: %s:%d:%s: *** IOKit IOConnectCallAsyncScalarMethod call with selector %u failed. %u: %s
+AGX: %s:%d:%s: *** IOConnectCallStructMethod method:%u for:%s failed (0x%x - %s)
+AGX: AGX: %s:%d:%s: *** IOKit IOConnectCallStructMethod with selector %u failed. %u: %s
+AGX: AGX: %s:%d:%s: *** IOKit IOConnectCallAsyncScalarMethod call with selector %u failed. %u: %s
+AGX: AGX: %s:%d:%s: *** IOConnectCallStructMethod method:%u for:%s failed (0x%x - %s)
+optimizeContentsForTexture:readAccessPattern:readAccessor:
+optimizeContentsForTexture:readAccessPattern:readAccessor:slice:level:
+writeAccessPattern
+==================================================
+FILE: /System/Library/Extensions/AGXMetalG15G_C0.bundle/Contents/MacOS/AGXMetalG15G_C0
+AGX: %s:%d:%s: *** IOKit IOConnectCallStructMethod with selector %u failed. %u: %s
+AGX: %s:%d:%s: *** IOKit IOConnectCallAsyncScalarMethod call with selector %u failed. %u: %s
+AGX: %s:%d:%s: *** IOConnectCallStructMethod method:%u for:%s failed (0x%x - %s)
+AGX: AGX: %s:%d:%s: *** IOKit IOConnectCallStructMethod with selector %u failed. %u: %s
+AGX: AGX: %s:%d:%s: *** IOKit IOConnectCallAsyncScalarMethod call with selector %u failed. %u: %s
+AGX: AGX: %s:%d:%s: *** IOConnectCallStructMethod method:%u for:%s failed (0x%x - %s)
+optimizeContentsForTexture:readAccessPattern:readAccessor:
+optimizeContentsForTexture:readAccessPattern:readAccessor:slice:level:
+writeAccessPattern
+==================================================
+FILE: /System/Library/Extensions/AGXMetalG15X_M1.bundle/Contents/MacOS/AGXMetalG15X_M1
+AGX: %s:%d:%s: *** IOKit IOConnectCallStructMethod with selector %u failed. %u: %s
+AGX: %s:%d:%s: *** IOKit IOConnectCallAsyncScalarMethod call with selector %u failed. %u: %s
+AGX: %s:%d:%s: *** IOConnectCallStructMethod method:%u for:%s failed (0x%x - %s)
+AGX: AGX: %s:%d:%s: *** IOKit IOConnectCallStructMethod with selector %u failed. %u: %s
+AGX: AGX: %s:%d:%s: *** IOKit IOConnectCallAsyncScalarMethod call with selector %u failed. %u: %s
+AGX: AGX: %s:%d:%s: *** IOConnectCallStructMethod method:%u for:%s failed (0x%x - %s)
+optimizeContentsForTexture:readAccessPattern:readAccessor:
+optimizeContentsForTexture:readAccessPattern:readAccessor:slice:level:
+writeAccessPattern
+==================================================
+FILE: /System/Library/Extensions/AGXMetalG15X_M2.bundle/Contents/MacOS/AGXMetalG15X_M2
+AGX: %s:%d:%s: *** IOKit IOConnectCallStructMethod with selector %u failed. %u: %s
+AGX: %s:%d:%s: *** IOKit IOConnectCallAsyncScalarMethod call with selector %u failed. %u: %s
+AGX: %s:%d:%s: *** IOConnectCallStructMethod method:%u for:%s failed (0x%x - %s)
+AGX: AGX: %s:%d:%s: *** IOKit IOConnectCallStructMethod with selector %u failed. %u: %s
+AGX: AGX: %s:%d:%s: *** IOKit IOConnectCallAsyncScalarMethod call with selector %u failed. %u: %s
+AGX: AGX: %s:%d:%s: *** IOConnectCallStructMethod method:%u for:%s failed (0x%x - %s)
+optimizeContentsForTexture:readAccessPattern:readAccessor:
+optimizeContentsForTexture:readAccessPattern:readAccessor:slice:level:
+writeAccessPattern
+==================================================
+FILE: /System/Library/Extensions/AGXMetalG16G_A0.bundle/Contents/MacOS/AGXMetalG16G_A0
+AGX: %s:%d:%s: *** IOKit IOConnectCallStructMethod with selector %u failed. %u: %s
+AGX: %s:%d:%s: *** IOKit IOConnectCallAsyncScalarMethod call with selector %u failed. %u: %s
+AGX: %s:%d:%s: *** IOConnectCallStructMethod method:%u for:%s failed (0x%x - %s)
+AGX: AGX: %s:%d:%s: *** IOKit IOConnectCallStructMethod with selector %u failed. %u: %s
+AGX: AGX: %s:%d:%s: *** IOKit IOConnectCallAsyncScalarMethod call with selector %u failed. %u: %s
+AGX: AGX: %s:%d:%s: *** IOConnectCallStructMethod method:%u for:%s failed (0x%x - %s)
+optimizeContentsForTexture:readAccessPattern:readAccessor:
+optimizeContentsForTexture:readAccessPattern:readAccessor:slice:level:
+writeAccessPattern
+==================================================
+FILE: /System/Library/Extensions/AGXMetalG16G_B0.bundle/Contents/MacOS/AGXMetalG16G_B0
+AGX: %s:%d:%s: *** IOKit IOConnectCallStructMethod with selector %u failed. %u: %s
+AGX: %s:%d:%s: *** IOKit IOConnectCallAsyncScalarMethod call with selector %u failed. %u: %s
+AGX: %s:%d:%s: *** IOConnectCallStructMethod method:%u for:%s failed (0x%x - %s)
+AGX: AGX: %s:%d:%s: *** IOKit IOConnectCallStructMethod with selector %u failed. %u: %s
+AGX: AGX: %s:%d:%s: *** IOKit IOConnectCallAsyncScalarMethod call with selector %u failed. %u: %s
+AGX: AGX: %s:%d:%s: *** IOConnectCallStructMethod method:%u for:%s failed (0x%x - %s)
+optimizeContentsForTexture:readAccessPattern:readAccessor:
+optimizeContentsForTexture:readAccessPattern:readAccessor:slice:level:
+writeAccessPattern
+==================================================
+FILE: /System/Library/Extensions/AGXMetalG16X.bundle/Contents/MacOS/AGXMetalG16X
+AGX: %s:%d:%s: *** IOKit IOConnectCallStructMethod with selector %u failed. %u: %s
+AGX: %s:%d:%s: *** IOKit IOConnectCallAsyncScalarMethod call with selector %u failed. %u: %s
+AGX: %s:%d:%s: *** IOConnectCallStructMethod method:%u for:%s failed (0x%x - %s)
+AGX: AGX: %s:%d:%s: *** IOKit IOConnectCallStructMethod with selector %u failed. %u: %s
+AGX: AGX: %s:%d:%s: *** IOKit IOConnectCallAsyncScalarMethod call with selector %u failed. %u: %s
+AGX: AGX: %s:%d:%s: *** IOConnectCallStructMethod method:%u for:%s failed (0x%x - %s)
+optimizeContentsForTexture:readAccessPattern:readAccessor:
+optimizeContentsForTexture:readAccessPattern:readAccessor:slice:level:
+writeAccessPattern
+==================================================
+FILE: /System/Library/Extensions/AGXMetalG17G.bundle/Contents/MacOS/AGXMetalG17G
+AGX: %s:%d:%s: *** IOKit IOConnectCallStructMethod with selector %u failed. %u: %s
+AGX: %s:%d:%s: *** IOKit IOConnectCallAsyncScalarMethod call with selector %u failed. %u: %s
+AGX: %s:%d:%s: *** IOConnectCallStructMethod method:%u for:%s failed (0x%x - %s)
+AGX: AGX: %s:%d:%s: *** IOKit IOConnectCallStructMethod with selector %u failed. %u: %s
+AGX: AGX: %s:%d:%s: *** IOKit IOConnectCallAsyncScalarMethod call with selector %u failed. %u: %s
+AGX: AGX: %s:%d:%s: *** IOConnectCallStructMethod method:%u for:%s failed (0x%x - %s)
+optimizeContentsForTexture:readAccessPattern:readAccessor:
+optimizeContentsForTexture:readAccessPattern:readAccessor:slice:level:
+writeAccessPattern
+==================================================
+FILE: /System/Library/Extensions/AppleIntelICLGraphicsGLDriver.bundle/Contents/MacOS/libigdmd.dylib
+LlcReadAccesses
+==================================================
+FILE: /System/Library/Extensions/AppleIntelICLGraphicsMTLDriver.bundle/Contents/MacOS/libigdmd.dylib
+LlcReadAccesses
+==================================================
+FILE: /System/Library/Extensions/AppleIntelKBLGraphicsGLDriver.bundle/Contents/MacOS/libigdmd.dylib
+LlcReadAccesses
+==================================================
+FILE: /System/Library/Extensions/AppleIntelKBLGraphicsMTLDriver.bundle/Contents/MacOS/libigdmd.dylib
+LlcReadAccesses
+==================================================
+FILE: /System/Library/Extensions/AppleParavirtGPUMetal.bundle/Contents/MacOS/AppleParavirtGPUMetal
+optimizeContentsForTexture:readAccessPattern:readAccessor:
+optimizeContentsForTexture:readAccessPattern:readAccessor:slice:level:
+writeAccessPattern
+==================================================
+FILE: /System/Library/Extensions/AppleParavirtGPUMetalIOGPUFamily.bundle/Contents/MacOS/AppleParavirtGPUMetalIOGPUFamily
+optimizeContentsForTexture:readAccessPattern:readAccessor:
+optimizeContentsForTexture:readAccessPattern:readAccessor:slice:level:
+writeAccessPattern
+==================================================
+FILE: /System/Library/Extensions/AppleUVDM.kext/Contents/PlugIns/AppleUVDMLib.plugin/Contents/MacOS/AppleUVDMLib
+AppleUVDMEndpoint
+16AppleUVDMLibPriv
+==================================================
+FILE: /System/Library/Extensions/webdav_fs.kext/Contents/Resources/webdavfs_agent
+%s: CFReadStreamCreateForStreamedHTTPRequest failed
+%s: CFReadStreamOpen: HandleSSLErrors: EAGAIN
+%s: CFReadStreamOpen: CFStreamError: domain %ld, error %lld (retrying)
+%s: CFReadStreamOpen failed: CFStreamError: domain %ld, error %lld
+newReadStreamRef != ((void*)0)
+CFReadStreamCreateForStreamedHTTPRequest
+CFReadStreamCreateForHTTPRequest
+CFReadStreamSetProperty(newReadStreamRef, kCFStreamPropertyHTTPShouldAutoredirect, kCFBooleanTrue) != 0
+theReadStreamRec != ((void*)0)
+get_ReadStreamRec
+CFReadStreamSetProperty(newReadStreamRef, ((CFStringRef) __builtin___CFStringMakeConstantString ("" "WebdavConnectionNumber" "")), theReadStreamRec->uniqueValue) != 0
+CFReadStreamCreateWithFile
+==================================================
+FILE: /System/Library/Frameworks/ClassKit.framework/Versions/A/progressd
+readStreamablePayload:reader:error:
+[PDEndpointRequestOperation readStreamablePayload] must be overriden by its subclass
+==================================================
+FILE: /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/AE.framework/Versions/A/Support/AEServer
+%{public}s%{public}s writeStreamCallback,%d - %{public}s
+%{public}s%s: readStreamCallback: %d - %s
+==================================================
+FILE: /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/Metadata.framework/Versions/A/Support/mdbulkimport
+MDImporterRequiresWriteAccess
+==================================================
+FILE: /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/Metadata.framework/Versions/A/Support/mdsync
+MDImporterRequiresWriteAccess
+==================================================
+FILE: /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/Metadata.framework/Versions/A/Support/mdworker
+MDImporterRequiresWriteAccess
+==================================================
+FILE: /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/Metadata.framework/Versions/A/Support/mdworker_shared
+MDImporterRequiresWriteAccess
+==================================================
+FILE: /System/Library/Frameworks/ImageCaptureCore.framework/Versions/A/XPCServices/mscamerad-xpc.xpc/Contents/MacOS/mscamerad-xpc
+readStream:size:offset:
+==================================================
+FILE: /System/Library/Frameworks/OpenCL.framework/Versions/A/Libraries/libCLVMCPUPlugin.dylib
+writeStream
+==================================================
+FILE: /System/Library/Frameworks/QuickLookUI.framework/Versions/A/PlugIns/Web2.qldisplay/Contents/MacOS/Web2
+loadFileURL:allowingReadAccessToURL:
+==================================================
+FILE: /System/Library/Frameworks/StoreKit.framework/Support/storekitagent
+FileWriteStreamAdapter
+==================================================
+FILE: /System/Library/PrivateFrameworks/AMPDevices.framework/Versions/A/Support/AMPDeviceDiscoveryAgent
+JRCFStringGetSInt64( requestBodyContentLengthString, &clientInfo->requestBodyReadStreamContentLength )
+clientInfo->readStream == nullptr
+clientInfo->readStream != nullptr
+JRCFReadStreamSetProperty(clientInfo->readStream, kCFStreamPropertyHTTPAttemptPersistentConnection, kCFBooleanTrue)
+JRCFReadStreamSetProperty(clientInfo->readStream, kCFStreamPropertyHTTPProxy, clientInfo->proxies)
+JRCFReadStreamSetProperty(clientInfo->readStream, kCFStreamPropertySSLSettings, property)
+__null != readStream
+readStream
+JRCFReadStreamSetProperty(readStream, kCFStreamNetworkServiceType, kCFStreamNetworkServiceTypeVoIP)
+JRCFReadStreamSetProperty(readStream, kCFStreamNetworkServiceType, kCFStreamNetworkServiceTypeVideo)
+JRCFReadStreamSetProperty(readStream, kCFStreamNetworkServiceType, kCFStreamNetworkServiceTypeBackground)
+JRCFReadStreamSetProperty(readStream, kCFStreamNetworkServiceType, kCFStreamNetworkServiceTypeVoice)
+threadInfo->clientInfo.readStream == readStream
+==================================================
+FILE: /System/Library/PrivateFrameworks/AMPDevices.framework/Versions/A/Support/AMPDevicesAgent
+inDownload->clientInfo.readStream != __null
+JRCFStringGetSInt64( requestBodyContentLengthString, &clientInfo->requestBodyReadStreamContentLength )
+clientInfo->readStream == nullptr
+clientInfo->readStream != nullptr
+JRCFReadStreamSetProperty(clientInfo->readStream, kCFStreamPropertyHTTPAttemptPersistentConnection, kCFBooleanTrue)
+JRCFReadStreamSetProperty(clientInfo->readStream, kCFStreamPropertyHTTPProxy, clientInfo->proxies)
+JRCFReadStreamSetProperty(clientInfo->readStream, kCFStreamPropertySSLSettings, property)
+__null != readStream
+readStream
+JRCFReadStreamSetProperty(readStream, kCFStreamNetworkServiceType, kCFStreamNetworkServiceTypeVoIP)
+JRCFReadStreamSetProperty(readStream, kCFStreamNetworkServiceType, kCFStreamNetworkServiceTypeVideo)
+JRCFReadStreamSetProperty(readStream, kCFStreamNetworkServiceType, kCFStreamNetworkServiceTypeBackground)
+JRCFReadStreamSetProperty(readStream, kCFStreamNetworkServiceType, kCFStreamNetworkServiceTypeVoice)
+threadInfo->clientInfo.readStream == readStream
+speech> ReadAccessibilityPrefs() - dictSpeakableInfo =
+speech> WriteAccessibilityPrefs() - dictSpeakableInfo =
+==================================================
+FILE: /System/Library/PrivateFrameworks/AMPLibrary.framework/Versions/A/Support/AMPLibraryAgent
+inDownload->clientInfo.readStream != __null
+JRCFStringGetSInt64( requestBodyContentLengthString, &clientInfo->requestBodyReadStreamContentLength )
+clientInfo->readStream == nullptr
+clientInfo->readStream != nullptr
+JRCFReadStreamSetProperty(clientInfo->readStream, kCFStreamPropertyHTTPAttemptPersistentConnection, kCFBooleanTrue)
+JRCFReadStreamSetProperty(clientInfo->readStream, kCFStreamPropertyHTTPProxy, clientInfo->proxies)
+JRCFReadStreamSetProperty(clientInfo->readStream, kCFStreamPropertySSLSettings, property)
+__null != readStream
+readStream
+JRCFReadStreamSetProperty(readStream, kCFStreamNetworkServiceType, kCFStreamNetworkServiceTypeVoIP)
+JRCFReadStreamSetProperty(readStream, kCFStreamNetworkServiceType, kCFStreamNetworkServiceTypeVideo)
+JRCFReadStreamSetProperty(readStream, kCFStreamNetworkServiceType, kCFStreamNetworkServiceTypeBackground)
+JRCFReadStreamSetProperty(readStream, kCFStreamNetworkServiceType, kCFStreamNetworkServiceTypeVoice)
+threadInfo->clientInfo.readStream == readStream
+==================================================
+FILE: /System/Library/PrivateFrameworks/AppStoreDaemon.framework/Support/appstoreagent
+FileWriteStreamAdapter
+==================================================
+FILE: /System/Library/PrivateFrameworks/AppStoreDaemon.framework/Support/appstored
+FileWriteStreamAdapter
+==================================================
+FILE: /System/Library/PrivateFrameworks/AssistantServices.framework/Versions/A/Support/assistantd
+-[ADSiriConnectionRemote _peerReadStreamErrorOccurred:]
+%s IOConnectCallScalarMethod failed %{public}d
+%s IOServiceOpen failed %{public}d
+_peerReadStreamErrorOccurred:
+==================================================
+FILE: /System/Library/PrivateFrameworks/AuthKit.framework/Versions/A/Support/akd
+hasWriteAccess
+==================================================
+FILE: /System/Library/PrivateFrameworks/AuthKitUI.framework/Versions/A/XPCServices/AKAuthorizationRemoteViewService.xpc/Contents/MacOS/AKAuthorizationRemoteViewService
+hasWriteAccess
+==================================================
+FILE: /System/Library/PrivateFrameworks/CoreAccessories.framework/Support/accessoryd
+_handleNvmReadAccessoryInfo
+_handleNvmReadAccessoryInfo: Vendor
+_handleNvmReadAccessoryInfo: User
+_handleNvmReadAccessoryInfo
+_handleNvmReadAccessoryInfo: pMessage
+_handleNvmReadAccessoryInfo: paramID: %d
+_handleNvmReadAccessoryInfo: subParamID:%d, 0x%x
+_handleNvmReadAccessoryInfo: finish
+==================================================
+FILE: /System/Library/PrivateFrameworks/CoreDuetContext.framework/Versions/A/Resources/ContextStoreAgent
+userKnowledgeStoreWithDirectReadWriteAccess
+==================================================
+FILE: /System/Library/PrivateFrameworks/CoreDuetContext.framework/Versions/A/Resources/contextstored
+knowledgeStoreWithDirectReadWriteAccess
+==================================================
+FILE: /System/Library/PrivateFrameworks/CoreThreadRadio.framework/threadradiod
+numHAPThreadAccessories
+numMatterThreadAccessories
+numHAPSleepyThreadAccessories
+numMatterSleepyThreadAccessories
+==================================================
+FILE: /System/Library/PrivateFrameworks/DesktopServicesPriv.framework/Versions/A/XPCServices/ArchiveService.xpc/Contents/MacOS/ArchiveService
+_openAppleArchiveReadStreamWithFD:url:progress:passphrases:addToKeychain:aeaContext:formats:error:
+_openAppleArchiveWriteStreamWithArchiveURL:itemURLs:progress:passphrase:aeaContext:compressionFormat:error:
+==================================================
+FILE: /System/Library/PrivateFrameworks/GPUToolsCapture.framework/Versions/A/GPUToolsCapture
+writeAccessPattern
+==================================================
+FILE: /System/Library/PrivateFrameworks/HomeKitDaemonLegacy.framework/Versions/A/HomeKitDaemonLegacy
+totalThreadAccessories
+numThreadAccessories
+peakConcurrentThreadAccessoryUpdateStaging
+peakConcurrentThreadAccessoryUpdateApply
+HMDLogEventPeakConcurrentThreadAccessoryUpdateStagingCounter
+HMDLogEventPeakConcurrentThreadAccessoryUpdateApplyCounter
+isThreadAccessory
+numThreadAccessoryMinCapable
+numThreadAccessorySleepCapable
+numThreadAccessoryFullCapable
+numThreadAccessoryRouterCapable
+numThreadAccessoryBorderRouterCapable
+numThreadAccessoriesUnknownCapabilities
+hapThreadAccessoryCapabilities
+firmwareUpdateThreadAccessoryStageConcurrentLimit
+firmwareUpdateThreadAccessoryApplyConcurrentLimit
+com.apple.homed.firmwareUpdate.threadAccessory.stage.group
+com.apple.homed.firmwareUpdate.threadAccessory.apply.group
+%{public}@Scheduling connectToThreadAccessoryWithExtendedMACAddress
+%{public}@Scheduling startThreadAccessoryPairingWithExtendedMACAddress
+%{public}@Scheduling stopThreadAccessoryPairingWithCompletion
+%{public}@Scheduling startThreadAccessoryFirmwareUpdateWithExtendedMACAddress
+%{public}@Scheduling stopThreadAccessoryFirmwareUpdateWithCompletion
+%{public}@Updating isThreadAccessory %@ -> %@
+HMDThreadAccessoryInfo
+HMDCharacteristicReadWriteAccessoryStatistics
+_hasWriteAccess
+threadAccessory
+TQ,R,N,V_totalThreadAccessories
+_fetchUntrustedInvitationContextForUser:shouldGrantWriteAccess:
+_numThreadAccessorySleepCapable
+numThreadAccessoryRouterCapable
+T@"NSMutableDictionary",&,N,V_threadAccessoryInfo
+TB,GisThreadAccessory,V_threadAccessory
+TB,N,V_hasWriteAccess
+TB,N,V_isThreadAccessory
+TB,N,V_isThreadAccessoryInfoValid
+TB,R,N,V_isThreadAccessory
+TQ,R,N,V_numThreadAccessories
+TQ,R,N,V_numThreadAccessoriesUnknownCapabilities
+TQ,R,N,V_numThreadAccessoryBorderRouterCapable
+TQ,R,N,V_numThreadAccessoryFullCapable
+TQ,R,N,V_numThreadAccessoryMinCapable
+TQ,R,N,V_numThreadAccessoryRouterCapable
+TQ,R,N,V_numThreadAccessorySleepCapable
+TQ,R,N,V_peakConcurrentThreadAccessoryUpdateApply
+TQ,R,N,V_peakConcurrentThreadAccessoryUpdateStaging
+TQ,V_peakConcurrentThreadAccessoryUpdateApply
+TQ,V_peakConcurrentThreadAccessoryUpdateStaging
+_connectToThreadAccessoryWithExtendedMACAddress:completion:
+_fetchInvitationContextForUser:shouldGrantWriteAccess:
+_fetchInvitationToUser:shouldGrantWriteAccess:
+_isThreadAccessory
+_isThreadAccessoryInfoValid
+_numThreadAccessories
+_numThreadAccessoriesUnknownCapabilities
+_numThreadAccessoryBorderRouterCapable
+_numThreadAccessoryFullCapable
+_numThreadAccessoryMinCapable
+_numThreadAccessoryRouterCapable
+_peakConcurrentThreadAccessoryUpdateApply
+_peakConcurrentThreadAccessoryUpdateStaging
+_readAccessCodeWithIdentifier:accessoryUUID:flow:
+_readAccessCodesFromAccessoriesWithUUIDs:withRetries:flow:
+_readAccessCodesFromAccessoriesWithUUIDs_HAP:withRetries:flow:
+_readAccessCodesFromAccessoriesWithUUIDs_Matter:withRetries:flow:
+_readAccessCodesFromAccessory_Matter:withRetries:flow:
+_readAccessorySelectedConfigWithCompletion:
+_startThreadAccessoryFirmwareUpdateWithExtendedMACAddress:isWedDevice:completion:
+_startThreadAccessoryPairingWithExtendedMACAddress:isWedDevice:completion:
+_stateMachine_readAccessoryConfiguration
+_stopThreadAccessoryFirmwareUpdateWithCompletion:
+_stopThreadAccessoryPairingWithCompletion:
+_threadAccessory
+_threadAccessoryInfo
+_totalThreadAccessories
+_writeAccessoryCapabilities:accessoryUUID:homeUUID:
+connectToThreadAccessoryWithExtendedMACAddress:completion:
+hasMatterThreadAccessoryInHomeWithFabricUUID:
+hasWriteAccess
+initWithPeakConcurrentIPAccessoryUpdateStaging:peakConcurrentIPAccessoryUpdateApply:peakConcurrentBLEAccessoryUpdateStaging:peakConcurrentBLEAccessoryUpdateApply:peakConcurrentThreadAccessoryUpdateStaging:peakConcurrentThreadAccessoryUpdateApply:
+isThreadAccessory
+isThreadAccessory:
+isThreadAccessoryInfoValid
+isThreadAccessoryWithAccessoryServerIdentifier:
+manager:shouldGrantWriteAccessToUser:
+numThreadAccessories
+numThreadAccessoriesUnknownCapabilities
+numThreadAccessoryBorderRouterCapable
+numThreadAccessoryFullCapable
+numThreadAccessoryMinCapable
+numThreadAccessorySleepCapable
+peakConcurrentThreadAccessoryUpdateApply
+peakConcurrentThreadAccessoryUpdateStaging
+readAccessCodeWithIdentifier:accessoryUUID:flow:
+readAccessCodesFromAccessoriesWithUUIDs:flow:
+setHasWriteAccess:
+setIsThreadAccessory:
+setIsThreadAccessoryInfoValid:
+setPeakConcurrentThreadAccessoryUpdateApply:
+setPeakConcurrentThreadAccessoryUpdateStaging:
+setShouldGrantWriteAccess:
+setThreadAccessory:
+setThreadAccessoryInfo:
+setWriteAccessEnabled:forParticipant:
+startThreadAccessoryFirmwareUpdateWithExtendedMACAddress:isWedDevice:completion:
+startThreadAccessoryPairingWithExtendedMACAddress:isWedDevice:completion:
+stopThreadAccessoryFirmwareUpdateWithCompletion:
+stopThreadAccessoryPairingWithCompletion:
+threadAccessoryInfo
+totalThreadAccessories
+==================================================
+FILE: /System/Library/PrivateFrameworks/MobileAccessoryUpdater.framework/Support/accessoryupdaterd
+_WriteStreamIntoFile
+Error WriteStreamOpen
+Error ReadStreamOpen
+Error ReadStreamRead
+%s: Failed to set user authorization status. IOConnectCallScalarMethod returned 0x%08x
+%s: Failed to open user client. IOServiceOpen returned 0x%08x
+==================================================
+FILE: /System/Library/PrivateFrameworks/MobileInstallation.framework/XPCServices/com.apple.MobileInstallationHelperService.xpc/Contents/MacOS/com.apple.MobileInstallationHelperService
+_VerifyWriteAccessToURLWithToken
+==================================================
+FILE: /System/Library/PrivateFrameworks/MobileSoftwareUpdate.framework/Versions/A/XPCServices/com.apple.MobileSoftwareUpdate.CryptegraftService.xpc/Contents/MacOS/com.apple.MobileSoftwareUpdate.CryptegraftService
+Error WriteStreamOpen
+Error ReadStreamOpen
+Error ReadStreamRead
+==================================================
+FILE: /System/Library/PrivateFrameworks/PhotoLibraryServices.framework/Versions/A/Support/photolibraryd
+_cachedWriteAccessPaths
+_cachedReadAccessPaths
+==================================================
+FILE: /System/Library/PrivateFrameworks/PhotoLibraryServicesCore.framework/Versions/A/XPCServices/com.apple.Photos.Migration.xpc/Contents/MacOS/com.apple.Photos.Migration
+obtainWriteAccessForImageStyle:adjustmentUuid:toURLWithHandler:
+obtainReadAccessForImageStyle:toURLWithHandler:
+writeAccessURLWithOptions:error:
+writeAccessUpdateForURL:
+==================================================
+FILE: /System/Library/PrivateFrameworks/ToneLibrary.framework/Versions/A/XPCServices/com.apple.tonelibraryd.xpc/Contents/MacOS/com.apple.tonelibraryd
+_connectionHasTonePreferencesReadAccessEntitlement:
+_connectionHasTonePreferencesWriteAccessEntitlement:
+==================================================
+FILE: /System/Library/PrivateFrameworks/UserActivity.framework/Agents/useractivityd
+clipboardReadStream
+clipboardWriteStream
+==================================================
+FILE: /usr/libexec/airportd
+_createAndRegisterReadStream
+%s: CFReadStreamOpen failed for %s (%s).
+<%s[%d]> %s: CFReadStreamOpen failed for %s (%s).
+%s: CFReadStreamOpen failed for %s.
+<%s[%d]> %s: CFReadStreamOpen failed for %s.
+<%{public}s:%u>: Failed: IOServiceOpen failed with err=%d, type[%u]
+<%{public}s:%u>: Failed: IOConnectCallAsyncMethod failed with err=%d, _notificationPort[%p], _driverConnectHandle[%u] wakePort[%u] internalQ[%p]
+<%{public}s:%u>: IOConnectCallAsyncMethod '%{public}s' with err=%d, _serviceName['%{public}@'] _driverService[%u] _notificationPort[%p] _driverConnectHandle[%u] wakePort[%u] internalQ[%p]
+==================================================
+FILE: /usr/libexec/appleh13camerad
+%s: Cannot create CFDictionary from file: '%@'  (CFReadStreamOpen returned %s)
+%s: Cannot create CFReadStream for Emulator Configuration file: '%@'
+==================================================
+FILE: /usr/libexec/appleh16camerad
+%s - Cannot create CFDictionary from file: '%@'  (CFReadStreamOpen returned %s)
+%s - Cannot create CFReadStream for Emulator Configuration file: '%@'
+==================================================
+FILE: /usr/libexec/arkitd
+hasLibraryDirectoryReadWriteAccess
+==================================================
+FILE: /usr/libexec/captiveagent
+CFReadStreamCreateForHTTPRequest failed
+CFReadStreamSetClient failed
+CFReadStreamOpen failed
+CFReadStreamRead() status=%d, %s (%d)
+CFReadStreamRead() status=%d error=(%d, %d)
+==================================================
+FILE: /usr/libexec/configd
+checkReadAccess
+IOServiceOpen returned %d
+==================================================
+FILE: /usr/libexec/dasd
+writeStream:toFileHandle:withEventPredicate:withStore:
+writeStream: %@ : Adding extra predicate conditions, final predicate: %@
+writeStream: %@ : From %lu events, written %lu events, total written so far: %lu
+writeStream: %@ : Skipping query because JSON write failed with exception: %@
+==================================================
+FILE: /usr/libexec/linkd
+requestReadAccessForStream:reply:
+requestReadAccessWithReply:
+==================================================
+FILE: /usr/libexec/nfcd
+miniNVWriteAccess
+==================================================
+FILE: /usr/libexec/ptpcamerad
+readStream:size:offset:
+IOCreatePlugInInterfaceForService returned: %d [0x%x]
+readStream
+==================================================
+FILE: /usr/libexec/searchpartyd
+readAccessoryMetadata(peripheral:accessory:)
+readAccessoryMetadata(peripheral:using:)
+BeaconPayloadCacheReadAccess
+cancelConnection error in _readAccessoryMetadata() catch block: %{public}@
+$s12searchpartyd28BeaconPayloadCacheReadAccessP
+==================================================
+FILE: /usr/libexec/searchpartyuseragent
+readAccessoryMetadata(peripheral:using:)
+readAccessoryMetadata(peripheral:accessory:)
+BeaconPayloadCacheReadAccess
+cancelConnection error in _readAccessoryMetadata() catch block: %{public}@
+$s20searchpartyuseragent28BeaconPayloadCacheReadAccessP
+==================================================
+FILE: /usr/libexec/sharingd
+initWithReadStream:writeStream:
+_readStream
+_writeStream
+cancelReadStream
+copyReadStream
+handleReadStreamEvent:event:
+setReadStream:
+@32@0:8^{__CFReadStream=}16^{__CFWriteStream=}24
+^{__CFReadStream=}16@0:8
+B40@0:8*16q24^{__CFWriteStream=}32
+B40@0:8*16q24^{__CFReadStream=}32
+^{__CFReadStream=}
+^{__CFWriteStream=}
+v24@0:8^{__CFReadStream=}16
+v32@0:8^{__CFReadStream=}16Q24
+SDAirDropCompressor: CFWriteStreamWrite returned %ld
+SDAirDropCompressor: CFReadStreamRead returned %ld
+SDAirDropCompressor: CFReadStreamOpen error = %@
+SDAirDropCompressor: CFWriteStreamOpen error = %@
+SDAirDropFileZipper: CFWriteStreamOpen failed
+SDAirDropFileZipper: CFReadStreamOpen failed
+SDAirDropClient: CFWriteStreamOpen failed
+SDAirDropClient: CFWriteStreamCreateWithFile returned NULL
+CFReadStreamCreateForHTTPRequest returned NULL
+CFReadStreamRead returned %ld
+bad return value 0x%08x from IOServiceOpen
+SDAirDropConnection: CFReadStreamRead returned %ld
+SDAirDropConnection: CFReadStreamOpen failed
+==================================================
+FILE: /usr/libexec/storagekitd
+_Bool hasSandboxReadAccess(NSString *__strong, DMDiskErrorType *)
+doing IOCreatePlugInInterfaceForService for kIOATASMARTUserClientTypeID/kIOCFPlugInInterfaceID
+error 0x%x IOCreatePlugInInterfaceForService
+doing IOSvc->IOCreatePlugInInterfaceForService, asking for kIONVMeSMARTUserClientTypeID/kIOCFPlugInInterfaceID
+doing PlugInIntfc->IODestroyPlugInInterface, one of the calls in IOCreatePlugInInterfaceForService

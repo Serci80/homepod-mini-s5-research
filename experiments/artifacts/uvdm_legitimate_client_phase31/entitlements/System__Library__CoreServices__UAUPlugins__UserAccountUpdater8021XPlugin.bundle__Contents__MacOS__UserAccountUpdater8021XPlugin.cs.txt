@@ -1,0 +1,21 @@
+Executable=/System/Library/CoreServices/UAUPlugins/UserAccountUpdater8021XPlugin.bundle/Contents/MacOS/UserAccountUpdater8021XPlugin
+Identifier=com.apple.airport.uauplugin.UserAccountUpdater8021XPlugin
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=690 flags=0x0(none) hashes=14+3 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=8d890bd9dee2f9cd04852852e4a76ee1b70df362
+CandidateCDHashFull sha256=8d890bd9dee2f9cd04852852e4a76ee1b70df362249be90734464a8ed1eb52bf
+Hash choices=sha256
+CMSDigest=8d890bd9dee2f9cd04852852e4a76ee1b70df362249be90734464a8ed1eb52bf
+CMSDigestType=2
+CDHash=8d890bd9dee2f9cd04852852e4a76ee1b70df362
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=15 Nov 2025 at 3:51:56 AM
+Info.plist entries=20
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=108

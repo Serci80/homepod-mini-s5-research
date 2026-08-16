@@ -1,0 +1,21 @@
+Executable=/System/Library/PrivateFrameworks/PerformanceTrace.framework/Versions/A/XPCServices/com.apple.PerformanceTrace.PerformanceTraceService.xpc/Contents/MacOS/com.apple.PerformanceTrace.PerformanceTraceService
+Identifier=com.apple.PerformanceTrace.PerformanceTraceService
+Format=bundle with Mach-O universal (x86_64 arm64e)
+CodeDirectory v=20400 size=1643 flags=0x0(none) hashes=40+7 location=embedded
+Platform identifier=26
+Hash type=sha256 size=32
+CandidateCDHash sha256=44602db00d9dc1f8b2cfb3315a6ad5711de58e1a
+CandidateCDHashFull sha256=44602db00d9dc1f8b2cfb3315a6ad5711de58e1ad7f964f44c7dc39580291c5a
+Hash choices=sha256
+CMSDigest=44602db00d9dc1f8b2cfb3315a6ad5711de58e1ad7f964f44c7dc39580291c5a
+CMSDigestType=2
+CDHash=44602db00d9dc1f8b2cfb3315a6ad5711de58e1a
+Signature size=4442
+Authority=Software Signing
+Authority=Apple Code Signing Certification Authority
+Authority=Apple Root CA
+Signed Time=9 Nov 2025 at 6:07:25 AM
+Info.plist entries=21
+TeamIdentifier=not set
+Sealed Resources version=2 rules=2 files=0
+Internal requirements count=1 size=100
