@@ -1,0 +1,61 @@
+{
+  "schema": "luna.ix_install_engine.v1",
+  "utc": "2026-11-26T14:02:55.195352+00:00",
+  "bundle": "com.luna.processwatch01",
+  "provisioning": {
+    "path": "/Users/serci/Library/Developer/Xcode/UserData/Provisioning Profiles/001a2459-7f34-4f24-9131-6f608cb830a7.mobileprovision",
+    "name": "iOS Team Provisioning Profile: *",
+    "uuid": "001a2459-7f34-4f24-9131-6f608cb830a7",
+    "team_id": "46K2W84UUM",
+    "application_identifier": "46K2W84UUM.*",
+    "platforms": [
+      "iOS",
+      "xrOS",
+      "visionOS"
+    ],
+    "provisioned_device_count": 4,
+    "udid_match": true,
+    "wildcard_app": true,
+    "bundle_suffix_match": true,
+    "expires": "2027-09-29 17:53:44",
+    "score": 145,
+    "entitlements_keys": [
+      "application-identifier",
+      "com.apple.developer.team-identifier",
+      "get-task-allow",
+      "keychain-access-groups"
+    ]
+  },
+  "ls_before": {
+    "ok": false,
+    "error": "install coordination request failed: query failed for com.luna.processwatch01: LaunchServices did not have a record for bundleID com.luna.processwatch01, path : (null)"
+  },
+  "clear": {
+    "revert_stash": {
+      "ErrorData": "+[IXSRemoteMessageHandler _handleRevertStashMessage:forRemoteConnection:]",
+      "Success": false,
+      "RequestType": 2
+    },
+    "uninstall": {
+      "ErrorData": "+[IXSRemoteMessageHandler _setHandlerIfNotExistingForIdentifier:messageHandler:withError:]_block_invoke",
+      "Success": false,
+      "RequestType": 3
+    }
+  },
+  "install": {
+    "ok": false,
+    "asset_bytes": 84305,
+    "events": [
+      {
+        "ErrorData": "+[IXSRemoteMessageHandler _setHandlerIfNotExistingForIdentifier:messageHandler:withError:]_block_invoke",
+        "InstallMessageType": 4,
+        "RequestType": 1
+      }
+    ],
+    "error": "+[IXSRemoteMessageHandler _setHandlerIfNotExistingForIdentifier:messageHandler:withError:]_block_invoke"
+  },
+  "ls_after": {
+    "ok": false,
+    "error": "install coordination request failed: query failed for com.luna.processwatch01: LaunchServices did not have a record for bundleID com.luna.processwatch01, path : (null)"
+  }
+}

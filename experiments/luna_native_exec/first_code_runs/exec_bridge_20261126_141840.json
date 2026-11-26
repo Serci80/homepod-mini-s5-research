@@ -1,0 +1,49 @@
+{
+  "schema": "luna.first_code_exec_bridge.v1",
+  "utc": "2026-11-26T14:18:40.957781+00:00",
+  "mechanism": "CoreDevice TEMPORARY + spawn_executable | SoundBoard + DYLD_INSERT_LIBRARIES",
+  "unknown_tested": "spawn/staging bypasses ActionError5 on system paths",
+  "proof": {
+    "stufe_C_spawn": false,
+    "stufe_D_dylib_marker": false,
+    "stufe_D_luna_process": false
+  },
+  "staging": {
+    "dylib": {
+      "name": "libluna_46d53646.dylib",
+      "device_path": "/private/var/tmp/com.apple.CoreDevice/libluna_46d53646.dylib",
+      "len": 68144,
+      "roundtrip_ok": true
+    },
+    "macho": {
+      "name": "LunaProbe_46d53646",
+      "device_path": "/private/var/tmp/com.apple.CoreDevice/LunaProbe_46d53646",
+      "len": 68032,
+      "roundtrip_ok": true
+    },
+    "marker": {
+      "name": "luna_marker_46d53646.txt",
+      "device_path": "/private/var/tmp/com.apple.CoreDevice/luna_marker_46d53646.txt",
+      "len": 0,
+      "roundtrip_ok": true
+    }
+  },
+  "experiment_spawn_staged_macho": {
+    "executable_relative": "/private/var/tmp/com.apple.CoreDevice/LunaProbe_46d53646",
+    "ok": false,
+    "error": "CoreDeviceError: The device failed the com.apple.coredevice.feature.spawnexecutable request: {'CoreDevice.error': {'userInfoWithNSSecureCoding': b'bplist00\\xd4\\x01\\x02\\x03\\x04\\x05\\x06\\x07\\nX$versionY$archiverT$topX$objects\\x12\\x00\\x01\\x86\\xa0_\\x10\\x0fNSKeyedArchiver\\xd1\\x08\\tTroot\\x80\\x01\\xa5\\x0b\\x0c\\x15\\x16\\x17U$null\\xd3\\r\\x0e\\x0f\\x10\\x12\\x14WNS.keysZNS.objectsV$class\\xa1\\x11\\x80\\x02\\xa1\\x13\\x80\\x03\\x80\\x04_\\x10\\x12NSDebugDescription_\\x10#This operation cannot be performed.\\xd2\\x18\\x19\\x1a\\x1bZ$classnameX$classes\\\\NSDictionary\\xa2\\x1a\\x1cXNSObject\\x08\\x11\\x1a$)27ILQSY_fny\\x80\\x82\\x84\\x86\\x88\\x8a\\x9f\\xc5\\xca\\xd5\\xde\\xeb\\xee\\x00\\x00\\x00\\x00\\x00\\x00\\x01\\x01\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x1d\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\xf7', 'code': 5, 'userInfo': {'NSDebugDescription': 'This operation cannot be performed.'}, 'domain': 'CoreDevice.ActionError'}}",
+    "luna_process_hits": []
+  },
+  "experiment_soundboard_dyld_inject": {
+    "dyld_path": "/private/var/tmp/com.apple.CoreDevice/libluna_46d53646.dylib",
+    "marker_path": "/private/var/tmp/com.apple.CoreDevice/luna_marker_46d53646.txt",
+    "launch_ok": true,
+    "launch_sample": "{'processToken': {'processIdentifierVersion': 619, 'processIdentifier': 224, 'executableURL': {'relative': 'file:///System/Library/CoreServices/SoundBoard.app/SoundBoard'}, 'auditToken': [4294967295, 501, 501, 501, 501, 224, 0, 619]}}",
+    "marker_bytes": null,
+    "marker_text": ""
+  },
+  "verdict": {
+    "FIRST_CODE_EXECUTION": "NEIN",
+    "stufe": "B"
+  }
+}

@@ -1,0 +1,420 @@
+{
+  "schema": "luna.ix_install_chain_meter.v1",
+  "utc": "2026-11-26T14:12:53.188405+00:00",
+  "udid": "00008006-001C83020C03402E",
+  "bundle_primary": "com.luna.processwatch01",
+  "note_epistemik": "Stille Phase != Transfer-Ende; Reboot != Session-Heilung ohne Gegenprobe",
+  "baseline": {
+    "query_primary": {
+      "ok": false,
+      "error": "install coordination request failed: query failed for com.luna.processwatch01: LaunchServices did not have a record for bundleID com.luna.processwatch01, path : (null)"
+    },
+    "uninstall_primary": {
+      "op_ms": 458,
+      "Success": true,
+      "RequestType": 3
+    },
+    "query_primary_after_uninstall": {
+      "ok": false,
+      "error": "install coordination request failed: query failed for com.luna.processwatch01: LaunchServices did not have a record for bundleID com.luna.processwatch01, path : (null)"
+    },
+    "query_apple_prefs": {
+      "ok": false,
+      "error": "install coordination request failed: query failed for com.apple.Preferences: LaunchServices did not have a record for bundleID com.apple.Preferences, path : (null)"
+    }
+  },
+  "install_normal": {
+    "bundle": "com.luna.processwatch01",
+    "blob_len": 84305,
+    "asset_size_announced": 84305,
+    "transfer_id": 4747,
+    "snapshots": {
+      "t0_before_request": {
+        "ms": 2709,
+        "install_related_count": 6,
+        "install_related": [
+          {
+            "pid": 204,
+            "name": "file:///usr/libexec/installd",
+            "bundle": null
+          },
+          {
+            "pid": 203,
+            "name": "file:///System/Library/PrivateFrameworks/MobileInstallation.framework/XPCServices/com.apple.MobileInstallationHelperService.xpc/com.apple.MobileInstallationHelperService",
+            "bundle": null
+          },
+          {
+            "pid": 202,
+            "name": "file:///System/Library/PrivateFrameworks/InstallCoordination.framework/Support/installcoordinationd",
+            "bundle": null
+          },
+          {
+            "pid": 201,
+            "name": "file:///System/Library/PrivateFrameworks/InstallCoordination.framework/Support/installcoordination_proxy",
+            "bundle": null
+          },
+          {
+            "pid": 57,
+            "name": "file:///usr/libexec/amfid",
+            "bundle": null
+          },
+          {
+            "pid": 75,
+            "name": "file:///usr/libexec/containermanagerd",
+            "bundle": null
+          }
+        ],
+        "total_processes": 154
+      },
+      "t1_after_transfer": {
+        "ms": 85,
+        "install_related_count": 6,
+        "install_related": [
+          {
+            "pid": 204,
+            "name": "file:///usr/libexec/installd",
+            "bundle": null
+          },
+          {
+            "pid": 203,
+            "name": "file:///System/Library/PrivateFrameworks/MobileInstallation.framework/XPCServices/com.apple.MobileInstallationHelperService.xpc/com.apple.MobileInstallationHelperService",
+            "bundle": null
+          },
+          {
+            "pid": 202,
+            "name": "file:///System/Library/PrivateFrameworks/InstallCoordination.framework/Support/installcoordinationd",
+            "bundle": null
+          },
+          {
+            "pid": 201,
+            "name": "file:///System/Library/PrivateFrameworks/InstallCoordination.framework/Support/installcoordination_proxy",
+            "bundle": null
+          },
+          {
+            "pid": 57,
+            "name": "file:///usr/libexec/amfid",
+            "bundle": null
+          },
+          {
+            "pid": 75,
+            "name": "file:///usr/libexec/containermanagerd",
+            "bundle": null
+          }
+        ],
+        "total_processes": 155
+      },
+      "t_poll_1_15s": {
+        "ms": 103,
+        "install_related_count": 6,
+        "install_related": [
+          {
+            "pid": 204,
+            "name": "file:///usr/libexec/installd",
+            "bundle": null
+          },
+          {
+            "pid": 203,
+            "name": "file:///System/Library/PrivateFrameworks/MobileInstallation.framework/XPCServices/com.apple.MobileInstallationHelperService.xpc/com.apple.MobileInstallationHelperService",
+            "bundle": null
+          },
+          {
+            "pid": 202,
+            "name": "file:///System/Library/PrivateFrameworks/InstallCoordination.framework/Support/installcoordinationd",
+            "bundle": null
+          },
+          {
+            "pid": 201,
+            "name": "file:///System/Library/PrivateFrameworks/InstallCoordination.framework/Support/installcoordination_proxy",
+            "bundle": null
+          },
+          {
+            "pid": 57,
+            "name": "file:///usr/libexec/amfid",
+            "bundle": null
+          },
+          {
+            "pid": 75,
+            "name": "file:///usr/libexec/containermanagerd",
+            "bundle": null
+          }
+        ],
+        "total_processes": 156
+      },
+      "t_poll_2_30s": {
+        "ms": 100,
+        "install_related_count": 6,
+        "install_related": [
+          {
+            "pid": 204,
+            "name": "file:///usr/libexec/installd",
+            "bundle": null
+          },
+          {
+            "pid": 203,
+            "name": "file:///System/Library/PrivateFrameworks/MobileInstallation.framework/XPCServices/com.apple.MobileInstallationHelperService.xpc/com.apple.MobileInstallationHelperService",
+            "bundle": null
+          },
+          {
+            "pid": 202,
+            "name": "file:///System/Library/PrivateFrameworks/InstallCoordination.framework/Support/installcoordinationd",
+            "bundle": null
+          },
+          {
+            "pid": 201,
+            "name": "file:///System/Library/PrivateFrameworks/InstallCoordination.framework/Support/installcoordination_proxy",
+            "bundle": null
+          },
+          {
+            "pid": 57,
+            "name": "file:///usr/libexec/amfid",
+            "bundle": null
+          },
+          {
+            "pid": 75,
+            "name": "file:///usr/libexec/containermanagerd",
+            "bundle": null
+          }
+        ],
+        "total_processes": 155
+      },
+      "t_poll_3_45s": {
+        "ms": 109,
+        "install_related_count": 6,
+        "install_related": [
+          {
+            "pid": 204,
+            "name": "file:///usr/libexec/installd",
+            "bundle": null
+          },
+          {
+            "pid": 203,
+            "name": "file:///System/Library/PrivateFrameworks/MobileInstallation.framework/XPCServices/com.apple.MobileInstallationHelperService.xpc/com.apple.MobileInstallationHelperService",
+            "bundle": null
+          },
+          {
+            "pid": 202,
+            "name": "file:///System/Library/PrivateFrameworks/InstallCoordination.framework/Support/installcoordinationd",
+            "bundle": null
+          },
+          {
+            "pid": 201,
+            "name": "file:///System/Library/PrivateFrameworks/InstallCoordination.framework/Support/installcoordination_proxy",
+            "bundle": null
+          },
+          {
+            "pid": 57,
+            "name": "file:///usr/libexec/amfid",
+            "bundle": null
+          },
+          {
+            "pid": 75,
+            "name": "file:///usr/libexec/containermanagerd",
+            "bundle": null
+          }
+        ],
+        "total_processes": 156
+      },
+      "t_poll_4_60s": {
+        "ms": 102,
+        "install_related_count": 6,
+        "install_related": [
+          {
+            "pid": 204,
+            "name": "file:///usr/libexec/installd",
+            "bundle": null
+          },
+          {
+            "pid": 203,
+            "name": "file:///System/Library/PrivateFrameworks/MobileInstallation.framework/XPCServices/com.apple.MobileInstallationHelperService.xpc/com.apple.MobileInstallationHelperService",
+            "bundle": null
+          },
+          {
+            "pid": 202,
+            "name": "file:///System/Library/PrivateFrameworks/InstallCoordination.framework/Support/installcoordinationd",
+            "bundle": null
+          },
+          {
+            "pid": 201,
+            "name": "file:///System/Library/PrivateFrameworks/InstallCoordination.framework/Support/installcoordination_proxy",
+            "bundle": null
+          },
+          {
+            "pid": 57,
+            "name": "file:///usr/libexec/amfid",
+            "bundle": null
+          },
+          {
+            "pid": 75,
+            "name": "file:///usr/libexec/containermanagerd",
+            "bundle": null
+          }
+        ],
+        "total_processes": 156
+      },
+      "t_poll_5_75s": {
+        "ms": 102,
+        "install_related_count": 6,
+        "install_related": [
+          {
+            "pid": 204,
+            "name": "file:///usr/libexec/installd",
+            "bundle": null
+          },
+          {
+            "pid": 203,
+            "name": "file:///System/Library/PrivateFrameworks/MobileInstallation.framework/XPCServices/com.apple.MobileInstallationHelperService.xpc/com.apple.MobileInstallationHelperService",
+            "bundle": null
+          },
+          {
+            "pid": 202,
+            "name": "file:///System/Library/PrivateFrameworks/InstallCoordination.framework/Support/installcoordinationd",
+            "bundle": null
+          },
+          {
+            "pid": 201,
+            "name": "file:///System/Library/PrivateFrameworks/InstallCoordination.framework/Support/installcoordination_proxy",
+            "bundle": null
+          },
+          {
+            "pid": 57,
+            "name": "file:///usr/libexec/amfid",
+            "bundle": null
+          },
+          {
+            "pid": 75,
+            "name": "file:///usr/libexec/containermanagerd",
+            "bundle": null
+          }
+        ],
+        "total_processes": 155
+      }
+    },
+    "request_sent_ms": 10,
+    "transfer": {
+      "ok": true,
+      "ms": 1,
+      "bytes_sent": 84305
+    },
+    "terminal": "listen_timeout",
+    "xpc": {
+      "event_count": 0,
+      "first_message_ms": null,
+      "events": []
+    },
+    "total_install_phase_ms": 75200
+  },
+  "post_install_immediate": {
+    "query": {
+      "ok": false,
+      "error": "install coordination request failed: query failed for com.luna.processwatch01: LaunchServices did not have a record for bundleID com.luna.processwatch01, path : (null)"
+    },
+    "uninstall": {
+      "op_ms": 15,
+      "ErrorData": "+[IXSRemoteMessageHandler _setHandlerIfNotExistingForIdentifier:messageHandler:withError:]_block_invoke",
+      "Success": false,
+      "RequestType": 3
+    }
+  },
+  "install_repeat_short_listen": {
+    "bundle": "com.luna.processwatch01",
+    "blob_len": 84305,
+    "asset_size_announced": 84305,
+    "transfer_id": 4757,
+    "snapshots": {
+      "t0_before_request": {
+        "ms": 59,
+        "install_related_count": 6,
+        "install_related": [
+          {
+            "pid": 204,
+            "name": "file:///usr/libexec/installd",
+            "bundle": null
+          },
+          {
+            "pid": 203,
+            "name": "file:///System/Library/PrivateFrameworks/MobileInstallation.framework/XPCServices/com.apple.MobileInstallationHelperService.xpc/com.apple.MobileInstallationHelperService",
+            "bundle": null
+          },
+          {
+            "pid": 202,
+            "name": "file:///System/Library/PrivateFrameworks/InstallCoordination.framework/Support/installcoordinationd",
+            "bundle": null
+          },
+          {
+            "pid": 201,
+            "name": "file:///System/Library/PrivateFrameworks/InstallCoordination.framework/Support/installcoordination_proxy",
+            "bundle": null
+          },
+          {
+            "pid": 57,
+            "name": "file:///usr/libexec/amfid",
+            "bundle": null
+          },
+          {
+            "pid": 75,
+            "name": "file:///usr/libexec/containermanagerd",
+            "bundle": null
+          }
+        ],
+        "total_processes": 155
+      },
+      "t1_after_transfer": {
+        "ms": 58,
+        "install_related_count": 6,
+        "install_related": [
+          {
+            "pid": 204,
+            "name": "file:///usr/libexec/installd",
+            "bundle": null
+          },
+          {
+            "pid": 203,
+            "name": "file:///System/Library/PrivateFrameworks/MobileInstallation.framework/XPCServices/com.apple.MobileInstallationHelperService.xpc/com.apple.MobileInstallationHelperService",
+            "bundle": null
+          },
+          {
+            "pid": 202,
+            "name": "file:///System/Library/PrivateFrameworks/InstallCoordination.framework/Support/installcoordinationd",
+            "bundle": null
+          },
+          {
+            "pid": 201,
+            "name": "file:///System/Library/PrivateFrameworks/InstallCoordination.framework/Support/installcoordination_proxy",
+            "bundle": null
+          },
+          {
+            "pid": 57,
+            "name": "file:///usr/libexec/amfid",
+            "bundle": null
+          },
+          {
+            "pid": 75,
+            "name": "file:///usr/libexec/containermanagerd",
+            "bundle": null
+          }
+        ],
+        "total_processes": 155
+      }
+    },
+    "request_sent_ms": 8,
+    "transfer": {
+      "ok": true,
+      "ms": 1,
+      "bytes_sent": 84305
+    },
+    "terminal": "error_xpc",
+    "xpc": {
+      "event_count": 1,
+      "first_message_ms": 67,
+      "events": [
+        {
+          "ErrorData": "+[IXSRemoteMessageHandler _setHandlerIfNotExistingForIdentifier:messageHandler:withError:]_block_invoke",
+          "InstallMessageType": 4,
+          "RequestType": 1,
+          "since_install_start_ms": 67
+        }
+      ]
+    },
+    "total_install_phase_ms": 67
+  }
+}

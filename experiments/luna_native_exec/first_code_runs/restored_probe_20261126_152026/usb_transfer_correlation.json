@@ -1,0 +1,83 @@
+{
+  "schema": "luna.usb_transfer_correlator.v1",
+  "utc": "2026-11-26T15:23:00.561030+00:00",
+  "usb_pid_now": "0x12AC",
+  "attempt3_result": "SUCCESS_0x12AC",
+  "component_bytes_total": 153997786,
+  "components": [
+    {
+      "name": "ACIBT",
+      "len": 2082225,
+      "sha256_prefix": "da12bda320f74a97"
+    },
+    {
+      "name": "ACIWIFI",
+      "len": 2466237,
+      "sha256_prefix": "cef84d73eda73d24"
+    },
+    {
+      "name": "ANE",
+      "len": 1743257,
+      "sha256_prefix": "900b6e4efd684c4b"
+    },
+    {
+      "name": "AOP",
+      "len": 1128857,
+      "sha256_prefix": "36aaabe3827a2407"
+    },
+    {
+      "name": "GFX",
+      "len": 1158825,
+      "sha256_prefix": "3a326ad7c3d6d2dc"
+    },
+    {
+      "name": "RestoreRTP",
+      "len": 905513,
+      "sha256_prefix": "eb0336232d1fcef1"
+    },
+    {
+      "name": "RestoreTrustCache",
+      "len": 13592,
+      "sha256_prefix": "fbe172854d7a5038"
+    },
+    {
+      "name": "SIO",
+      "len": 1143013,
+      "sha256_prefix": "3978a20d22f05be3"
+    },
+    {
+      "name": "RestoreRamDisk",
+      "len": 121641372,
+      "sha256_prefix": "ee20f1437a7a8b7c"
+    },
+    {
+      "name": "RestoreDeviceTree",
+      "len": 28448,
+      "sha256_prefix": "01f850191f40a4af"
+    },
+    {
+      "name": "RestoreSEP",
+      "len": 3545730,
+      "sha256_prefix": "6781f4839ca7cf90"
+    },
+    {
+      "name": "RestoreKernelCache",
+      "len": 18140717,
+      "sha256_prefix": "82ca3f1b0e52a124"
+    }
+  ],
+  "timing": 10.9867545,
+  "epistemik_2gb_limit": "not_documented",
+  "mode_note": "0x1281=iBoot upload path; 0x12AC=RestoreOS; restored=port62078",
+  "restored_data_types": [
+    "NORData",
+    "RootTicket"
+  ],
+  "restored_stop": "NORData",
+  "ssd_archive_ref": {
+    "path": "/Volumes/Install macOS Monterey/from_Desktop_2026-09-15/HomePod_Recovery_Research/artifacts/t8006_ramdisk_handoff_001/report_summary_merged.json",
+    "after_pid": "0x1281",
+    "note": "iBoot-13822.120.5 (still Recovery; no 0x12ac / restored)",
+    "ramdisk_runs_ok": true
+  }
+}

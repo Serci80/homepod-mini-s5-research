@@ -1,0 +1,107 @@
+{
+  "schema": "luna.mobile_restored_readonly.v2",
+  "utc": "2026-11-26T15:22:14.674518+00:00",
+  "start_restore_called": false,
+  "ecid": 8025344162611246,
+  "host_capability_catalog": {
+    "SUPPORTED_DATA_TYPES_true": [
+      "AuthInstallCACert",
+      "DeviceRestoreInfoPreflight",
+      "FirmwareUpdaterDataV3",
+      "FirmwareUpdaterPreflight",
+      "HostSystemTime",
+      "MessageUseStreamedImageFile",
+      "NitrogenFWData",
+      "OverlayRootDataForKey",
+      "OverlayRootDataForKeyIndex",
+      "PeppyFWData",
+      "PersonalizedData",
+      "RamdiskFWData",
+      "ReceiptManifest",
+      "RecoveryOSASRImage",
+      "RecoveryOSAppleLogo",
+      "RecoveryOSDeviceTree",
+      "RecoveryOSFileAssetImage",
+      "RecoveryOSIBEC",
+      "RecoveryOSIBootFWFilesImages",
+      "RecoveryOSImage",
+      "RecoveryOSKernelCache",
+      "RecoveryOSLocalPolicy",
+      "RecoveryOSRootTicketData",
+      "RecoveryOSStaticTrustCache",
+      "RecoveryOSVersionData",
+      "RestoreLocalPolicy",
+      "SourceBootObjectV5",
+      "URLAsset",
+      "UpdateVolumeOverlayRootDataCount"
+    ],
+    "SUPPORTED_MESSAGE_TYPES_true": [
+      "AsyncDataRequestMsg",
+      "AsyncWait",
+      "CheckpointMsg",
+      "CrashLog",
+      "RestoreAttestation",
+      "RestoreProtocol",
+      "RestoredCrash"
+    ]
+  },
+  "query_type": {
+    "SupportsBootedOSUSB": true,
+    "SerialNumber": "CVQY07RFVF",
+    "Type": "com.apple.mobile.restored",
+    "Result": "Success",
+    "HardwareModel": "B520AP",
+    "RestoreProtocolVersion": 15
+  },
+  "udid": "00008006-001C83020C03402E",
+  "hardware_info": {
+    "SecurityMode": true,
+    "ChipID": 32774,
+    "EffectiveProductionMode": true,
+    "EffectiveSecurityMode": true,
+    "BoardID": 34,
+    "SupportsImage4": true,
+    "UniqueChipID": 8025344162611246,
+    "SecurityDomain": 1,
+    "ProductionMode": true
+  },
+  "protocol_version": 15,
+  "query_values": {
+    "__all__": {
+      "error": "timeout"
+    },
+    "HardwareInfo": {
+      "HardwareInfo": {
+        "SecurityMode": true,
+        "ChipID": 32774,
+        "EffectiveProductionMode": true,
+        "EffectiveSecurityMode": true,
+        "BoardID": 34,
+        "SupportsImage4": true,
+        "UniqueChipID": 8025344162611246,
+        "SecurityDomain": 1,
+        "ProductionMode": true
+      }
+    },
+    "SavedDebugInfo": {
+      "SavedDebugInfo": {}
+    },
+    "BuildVersion": {},
+    "ProductType": {},
+    "ProductVersion": {},
+    "HardwareModel": {
+      "HardwareModel": "B520AP"
+    },
+    "UniqueChipID": {},
+    "ApParameters": {},
+    "PreflightInfo": {},
+    "FirmwarePreflightInfo": {},
+    "SupportedDevices": {},
+    "AllowUntetheredRestore": {},
+    "SupportsBootedOSUSB": {},
+    "RequiresNonceInSemiRestore": {},
+    "Nonce": {},
+    "IMG4Support": {}
+  },
+  "note": "One fresh USB session per QueryKey (restored drops follow-up on same socket)."
+}

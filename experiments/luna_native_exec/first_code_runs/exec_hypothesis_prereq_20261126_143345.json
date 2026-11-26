@@ -1,0 +1,71 @@
+{
+  "schema": "luna.exec_hypothesis_prereq.v1",
+  "utc": "2026-11-26T14:33:45.592725+00:00",
+  "hypotheses": {
+    "H_recovery_os_different_policy": {
+      "state_before": "ungepr\u00fcft_live",
+      "property_needed": "Recovery-RAMdisk mit schw\u00e4cherem AMFI oder installierbarem Staging",
+      "offline": {
+        "variant": "Recovery Customer Install",
+        "manifest_keys_count": 16,
+        "exec_related_components": [
+          "KernelCache",
+          "RestoreKernelCache",
+          "RestoreRamDisk",
+          "RestoreTrustCache"
+        ],
+        "has_ramdisk": true
+      },
+      "live_booted": {
+        "service": "com.apple.RestoreRemoteServices.restoreserviced",
+        "connect": "ok"
+      },
+      "return_strategy_prepared": {
+        "usb_recovery_pid": "0x1281",
+        "dfu_pid": "0x1227",
+        "documented_exit": "irecovery reboot / USB disconnect; kein Full-Erase ohne Freigabe",
+        "script_ref": "scripts/homepod_recovery_tools/t8006_restoreos_boot_001_attempt3.py"
+      }
+    },
+    "H_afc_downloads_consumer": {
+      "state_before": "ungepr\u00fcft_exec_link",
+      "property_needed": "Daemon l\u00e4dt/parst Dateien aus Media/Downloads",
+      "offline_strings_soundboard": {
+        "hit_count": 0,
+        "hits": []
+      },
+      "prior_usb_afc": "BLOCKIERT_pull_0B (phase3); listing zeigt Upload-Namen"
+    },
+    "H_temp_fsevents_consumer": {
+      "state_before": "ungepr\u00fcft",
+      "property_needed": "Nicht-Host-Prozess liest CoreDevice TEMPORARY nach Staging",
+      "measurement": {
+        "marker": "luna_fsevents_642e7e64.bin",
+        "events": [
+          {
+            "type": "created",
+            "path": "luna_fsevents_642e7e64.bin",
+            "domain": "Domain.TEMPORARY"
+          }
+        ],
+        "verdict_hint": "widerlegt_ohne_leser"
+      },
+      "state_after": "weiter_ungepr\u00fcft_leser_identifizieren"
+    },
+    "H_rsd_CoreDeviceProxy": {
+      "service": "com.apple.internal.devicecompute.CoreDeviceProxy",
+      "connect": "fail",
+      "error": "ConnectionTerminatedError: Connection was terminated abruptly."
+    },
+    "H_rsd_remote": {
+      "service": "com.apple.webinspector.shim.remote",
+      "connect": "fail",
+      "error": "ConnectionTerminatedError: Connection was terminated abruptly."
+    },
+    "H_rsd_dtservicehub": {
+      "service": "com.apple.instruments.dtservicehub",
+      "connect": "fail",
+      "error": "ConnectionTerminatedError: Connection was terminated abruptly."
+    }
+  }
+}

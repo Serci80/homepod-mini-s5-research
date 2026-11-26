@@ -1,0 +1,119 @@
+{
+  "schema": "luna.ix_provisioning_payload.v1",
+  "utc": "2026-11-26T13:57:07.164694+00:00",
+  "own_code_executed": "NEIN",
+  "epistemik": {
+    "hypothesis": "IX ProvisioningProfiles[] may parse profile before MIS devicectl path",
+    "beobachtung_prior": "ProvisioningProfiles: [] in install_attempt_20261126_111203"
+  },
+  "attempt_with_profile": {
+    "bundle": "com.luna.processwatch01",
+    "payload_bytes": 14193,
+    "profile_meta": {
+      "name": "iOS Team Provisioning Profile: at.gmx.corrado-vr6.USBLiter8Shell.share",
+      "platforms": [
+        "iOS",
+        "xrOS",
+        "visionOS"
+      ],
+      "uuid": "6a29d937-d79f-4ae3-84bd-312f6227a6bb"
+    },
+    "had_profile": true,
+    "error_hex_prefix": "62706c6973743030d4010203040506070a582476657273696f6e592461726368697665725424746f7058246f626a6563747312000186a05f100f4e534b657965644172636869766572d1080954726f6f748001af10190b0c1516262728292a2b2f303c3d3e3f40414243494c4d4e4f55246e756c6cd40d0e",
+    "error_plist": {
+      "$version": 100000,
+      "$archiver": "NSKeyedArchiver",
+      "$top": {
+        "root": "UID(1)"
+      },
+      "$objects": [
+        "$null",
+        {
+          "NSCode": 7,
+          "NSUserInfo": "UID(3)",
+          "NSDomain": "UID(2)",
+          "$class": "UID(20)"
+        },
+        "IXRemoteErrorDomain",
+        {
+          "NS.keys": [
+            "UID(4)",
+            "UID(5)",
+            "UID(6)",
+            "UID(7)",
+            "UID(8)"
+          ],
+          "NS.objects": [
+            "UID(9)",
+            "UID(21)",
+            "UID(22)",
+            "UID(23)",
+            "UID(24)"
+          ],
+          "$class": "UID(19)"
+        },
+        "NSUnderlyingError",
+        "NSLocalizedFailureReason",
+        "FunctionName",
+        "SourceFileLine",
+        "NSLocalizedDescription",
+        {
+          "NSCode": 7,
+          "NSUserInfo": "UID(11)",
+          "NSDomain": "UID(10)",
+          "$class": "UID(20)"
+        },
+        "IXRemoteErrorDomain",
+        {
+          "NS.keys": [
+            "UID(8)",
+            "UID(12)",
+            "UID(13)",
+            "UID(14)"
+          ],
+          "NS.objects": [
+            "UID(15)",
+            "UID(16)",
+            "UID(17)",
+            "UID(18)"
+          ],
+          "$class": "UID(19)"
+        },
+        "FunctionName",
+        "SourceFileLine",
+        "NSLocalizedFailureReason",
+        "Received EOF when trying to read() 510099 bytes",
+        "_ReadBytesFromFD",
+        357,
+        "Unhandled error domain IXRemoteErrorDomain, code 7",
+        {
+          "$classname": "NSDictionary",
+          "$classes": [
+            "NSDictionary",
+            "NSObject"
+          ]
+        },
+        {
+          "$classname": "NSError",
+          "$classes": [
+            "NSError",
+            "NSObject"
+          ]
+        },
+        "Unhandled error domain IXRemoteErrorDomain, code 7",
+        "+[IXSRemoteInstaller _cancelAppAssetPromise:withUnderlyingError:]",
+        558,
+        "Failed to stream the app asset from remote device"
+      ]
+    },
+    "timeout": true,
+    "response_count": 1,
+    "responses_tail": [
+      {
+        "ErrorData": "62706c6973743030d4010203040506070a582476657273696f6e592461726368697665725424746f7058246f626a6563747312000186a05f100f4e534b657965\u2026",
+        "InstallMessageType": 4,
+        "RequestType": 1
+      }
+    ]
+  }
+}

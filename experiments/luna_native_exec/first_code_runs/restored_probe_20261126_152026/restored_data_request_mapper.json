@@ -1,0 +1,327 @@
+{
+  "schema": "luna.restored_data_request_mapper.v2",
+  "allow_destructive": true,
+  "utc": "2026-11-26T15:22:14.408923+00:00",
+  "ecid": 8025344162611246,
+  "hardware_info": {
+    "SecurityMode": true,
+    "ChipID": 32774,
+    "EffectiveProductionMode": true,
+    "EffectiveSecurityMode": true,
+    "BoardID": 34,
+    "SupportsImage4": true,
+    "UniqueChipID": 8025344162611246,
+    "SecurityDomain": 1,
+    "ProductionMode": true
+  },
+  "ticket_bytes": 6513,
+  "ticket_path": "/Users/serci/homepod-mini-s5-research/experiments/luna_native_exec/first_code_runs/restored_probe_20261126_152026/restore_boot/ApImg4Ticket.der",
+  "build_variant": "Customer Erase Install (IPSW)",
+  "stop_reason": "NORData",
+  "timeline": [
+    {
+      "raw_keys": [
+        "CHECKPOINT_COMPLETE",
+        "CHECKPOINT_ID",
+        "CHECKPOINT_NAME",
+        "CHECKPOINT_RESULT",
+        "MsgType"
+      ],
+      "MsgType": "CheckpointMsg"
+    },
+    {
+      "raw_keys": [
+        "CHECKPOINT_COMPLETE",
+        "CHECKPOINT_ID",
+        "CHECKPOINT_NAME",
+        "CHECKPOINT_RESULT",
+        "MsgType"
+      ],
+      "MsgType": "CheckpointMsg"
+    },
+    {
+      "raw_keys": [
+        "CHECKPOINT_COMPLETE",
+        "CHECKPOINT_ID",
+        "CHECKPOINT_NAME",
+        "CHECKPOINT_RESULT",
+        "MsgType"
+      ],
+      "MsgType": "CheckpointMsg"
+    },
+    {
+      "raw_keys": [
+        "CHECKPOINT_COMPLETE",
+        "CHECKPOINT_ID",
+        "CHECKPOINT_NAME",
+        "CHECKPOINT_RESULT",
+        "MsgType"
+      ],
+      "MsgType": "CheckpointMsg"
+    },
+    {
+      "raw_keys": [
+        "CHECKPOINT_COMPLETE",
+        "CHECKPOINT_ID",
+        "CHECKPOINT_NAME",
+        "CHECKPOINT_RESULT",
+        "MsgType"
+      ],
+      "MsgType": "CheckpointMsg"
+    },
+    {
+      "raw_keys": [
+        "CHECKPOINT_COMPLETE",
+        "CHECKPOINT_ID",
+        "CHECKPOINT_NAME",
+        "CHECKPOINT_RESULT",
+        "MsgType"
+      ],
+      "MsgType": "CheckpointMsg"
+    },
+    {
+      "raw_keys": [
+        "CHECKPOINT_COMPLETE",
+        "CHECKPOINT_ID",
+        "CHECKPOINT_NAME",
+        "CHECKPOINT_RESULT",
+        "MsgType"
+      ],
+      "MsgType": "CheckpointMsg"
+    },
+    {
+      "raw_keys": [
+        "CHECKPOINT_COMPLETE",
+        "CHECKPOINT_ID",
+        "CHECKPOINT_NAME",
+        "CHECKPOINT_RESULT",
+        "MsgType"
+      ],
+      "MsgType": "CheckpointMsg"
+    },
+    {
+      "raw_keys": [
+        "CHECKPOINT_COMPLETE",
+        "CHECKPOINT_ID",
+        "CHECKPOINT_NAME",
+        "CHECKPOINT_RESULT",
+        "MsgType"
+      ],
+      "MsgType": "CheckpointMsg"
+    },
+    {
+      "raw_keys": [
+        "CHECKPOINT_COMPLETE",
+        "CHECKPOINT_ID",
+        "CHECKPOINT_NAME",
+        "CHECKPOINT_RESULT",
+        "MsgType"
+      ],
+      "MsgType": "CheckpointMsg"
+    },
+    {
+      "raw_keys": [
+        "DataType",
+        "MsgType"
+      ],
+      "MsgType": "DataRequestMsg",
+      "DataType": "RootTicket",
+      "Arguments": null,
+      "host_action": "answered_root_ticket"
+    },
+    {
+      "raw_keys": [
+        "CHECKPOINT_COMPLETE",
+        "CHECKPOINT_ID",
+        "CHECKPOINT_NAME",
+        "CHECKPOINT_RESULT",
+        "MsgType"
+      ],
+      "MsgType": "CheckpointMsg"
+    },
+    {
+      "raw_keys": [
+        "CHECKPOINT_COMPLETE",
+        "CHECKPOINT_ID",
+        "CHECKPOINT_NAME",
+        "CHECKPOINT_RESULT",
+        "MsgType"
+      ],
+      "MsgType": "CheckpointMsg"
+    },
+    {
+      "raw_keys": [
+        "MsgType",
+        "Operation",
+        "OperationWeights",
+        "Progress"
+      ],
+      "MsgType": "ProgressMsg"
+    },
+    {
+      "raw_keys": [
+        "CHECKPOINT_COMPLETE",
+        "CHECKPOINT_ID",
+        "CHECKPOINT_NAME",
+        "CHECKPOINT_RESULT",
+        "MsgType"
+      ],
+      "MsgType": "CheckpointMsg"
+    },
+    {
+      "raw_keys": [
+        "CHECKPOINT_COMPLETE",
+        "CHECKPOINT_ID",
+        "CHECKPOINT_NAME",
+        "CHECKPOINT_RESULT",
+        "MsgType"
+      ],
+      "MsgType": "CheckpointMsg"
+    },
+    {
+      "raw_keys": [
+        "MsgType",
+        "Operation",
+        "Progress"
+      ],
+      "MsgType": "ProgressMsg"
+    },
+    {
+      "raw_keys": [
+        "CHECKPOINT_COMPLETE",
+        "CHECKPOINT_ID",
+        "CHECKPOINT_NAME",
+        "CHECKPOINT_RESULT",
+        "MsgType"
+      ],
+      "MsgType": "CheckpointMsg"
+    },
+    {
+      "raw_keys": [
+        "CHECKPOINT_COMPLETE",
+        "CHECKPOINT_ID",
+        "CHECKPOINT_NAME",
+        "CHECKPOINT_RESULT",
+        "MsgType"
+      ],
+      "MsgType": "CheckpointMsg"
+    },
+    {
+      "raw_keys": [
+        "CHECKPOINT_COMPLETE",
+        "CHECKPOINT_ID",
+        "CHECKPOINT_NAME",
+        "CHECKPOINT_RESULT",
+        "MsgType"
+      ],
+      "MsgType": "CheckpointMsg"
+    },
+    {
+      "raw_keys": [
+        "CHECKPOINT_COMPLETE",
+        "CHECKPOINT_ID",
+        "CHECKPOINT_NAME",
+        "CHECKPOINT_RESULT",
+        "MsgType"
+      ],
+      "MsgType": "CheckpointMsg"
+    },
+    {
+      "raw_keys": [
+        "CHECKPOINT_COMPLETE",
+        "CHECKPOINT_ID",
+        "CHECKPOINT_NAME",
+        "CHECKPOINT_RESULT",
+        "MsgType"
+      ],
+      "MsgType": "CheckpointMsg"
+    },
+    {
+      "raw_keys": [
+        "CHECKPOINT_COMPLETE",
+        "CHECKPOINT_ID",
+        "CHECKPOINT_NAME",
+        "CHECKPOINT_RESULT",
+        "MsgType"
+      ],
+      "MsgType": "CheckpointMsg"
+    },
+    {
+      "raw_keys": [
+        "CHECKPOINT_COMPLETE",
+        "CHECKPOINT_ID",
+        "CHECKPOINT_NAME",
+        "CHECKPOINT_RESULT",
+        "MsgType"
+      ],
+      "MsgType": "CheckpointMsg"
+    },
+    {
+      "raw_keys": [
+        "CHECKPOINT_COMPLETE",
+        "CHECKPOINT_ID",
+        "CHECKPOINT_NAME",
+        "CHECKPOINT_RESULT",
+        "MsgType"
+      ],
+      "MsgType": "CheckpointMsg"
+    },
+    {
+      "raw_keys": [
+        "CHECKPOINT_COMPLETE",
+        "CHECKPOINT_ID",
+        "CHECKPOINT_NAME",
+        "CHECKPOINT_RESULT",
+        "MsgType"
+      ],
+      "MsgType": "CheckpointMsg"
+    },
+    {
+      "raw_keys": [
+        "CHECKPOINT_COMPLETE",
+        "CHECKPOINT_ID",
+        "CHECKPOINT_NAME",
+        "CHECKPOINT_RESULT",
+        "MsgType"
+      ],
+      "MsgType": "CheckpointMsg"
+    },
+    {
+      "raw_keys": [
+        "CHECKPOINT_COMPLETE",
+        "CHECKPOINT_ID",
+        "CHECKPOINT_NAME",
+        "CHECKPOINT_RESULT",
+        "MsgType"
+      ],
+      "MsgType": "CheckpointMsg"
+    },
+    {
+      "raw_keys": [
+        "CHECKPOINT_COMPLETE",
+        "CHECKPOINT_ID",
+        "CHECKPOINT_NAME",
+        "CHECKPOINT_RESULT",
+        "MsgType"
+      ],
+      "MsgType": "CheckpointMsg"
+    },
+    {
+      "raw_keys": [
+        "Arguments",
+        "DataType",
+        "MsgType"
+      ],
+      "MsgType": "DataRequestMsg",
+      "DataType": "NORData",
+      "Arguments": {
+        "FlashVersion1": "1"
+      },
+      "host_action": "destructive_not_implemented"
+    }
+  ],
+  "data_types_seen": [
+    "NORData",
+    "RootTicket"
+  ]
+}

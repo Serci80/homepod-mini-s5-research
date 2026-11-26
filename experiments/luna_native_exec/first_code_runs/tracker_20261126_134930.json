@@ -1,0 +1,23 @@
+{
+  "schema": "luna.first_code_autonomous.v1",
+  "utc": "2026-11-26T13:49:30.164441+00:00",
+  "own_code_executed": "NEIN",
+  "gates": {
+    "G0_tvos_profiles": {
+      "count": 0,
+      "udid_match": false,
+      "profiles": []
+    },
+    "G1_xcode_build": {
+      "rc": 65,
+      "build_ok": false,
+      "app": "/Users/serci/Library/Developer/Xcode/DerivedData/LunaTvOSProbe-gomydiuuqireahbgqqhgyigprawa/Build/Products/Debug-appletvsimulator/LunaTvOSProbe.app",
+      "errors": [
+        "/Users/serci/homepod-mini-s5-research/experiments/luna_native_exec/xcode_tvos_provisioning_lab/LunaTvOSProbe.xcodeproj: error: Communication with Apple failed: Your team has no devices from which to generate a provisioning profile. Connect a device to use or manually add device IDs in Certificates, Identifiers & Profiles. https://developer.apple.com/account/ (in target 'LunaTvOSProbe' from project 'LunaTvOSProbe')",
+        "/Users/serci/homepod-mini-s5-research/experiments/luna_native_exec/xcode_tvos_provisioning_lab/LunaTvOSProbe.xcodeproj: error: No profiles for 'com.luna.research.tvosprobe' were found: Xcode couldn't find any tvOS App Development provisioning profiles matching 'com.luna.research.tvosprobe'. (in target 'LunaTvOSProbe' from project 'LunaTvOSProbe')"
+      ]
+    }
+  },
+  "blocker": "PORTAL_OR_PROVISIONING",
+  "next_human_gate": "Developer Portal: Ger\u00e4t von iPod-Klasse l\u00f6schen und als Apple TV/tvOS neu registrieren (oder Apple Support). Danach dieses Skript erneut."
+}

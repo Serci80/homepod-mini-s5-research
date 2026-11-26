@@ -1,0 +1,115 @@
+{
+  "schema": "luna.projectset_install_probe.v1",
+  "utc": "2026-11-26T13:53:28.111812+00:00",
+  "own_code_executed": "NEIN",
+  "advertised_features": [
+    "com.apple.coredevice.feature.installroot",
+    "com.apple.coredevice.feature.listroots",
+    "com.apple.coredevice.feature.uninstallroot"
+  ],
+  "attempts": [
+    {
+      "feature": "com.apple.coredevice.feature.projectsetinstall",
+      "skipped": true,
+      "reason": "not_in_service_feature_list"
+    },
+    {
+      "feature": "com.apple.coredevice.action.projectsetinstall",
+      "stub_i": 0,
+      "args": {},
+      "ok": false,
+      "error": "device does not support feature 'com.apple.coredevice.action.projectsetinstall' (service 'com.apple.coredevice.appservice') (iOS 27.2.1)",
+      "classification": "OTHER"
+    },
+    {
+      "feature": "com.apple.coredevice.action.projectsetinstall",
+      "stub_i": 1,
+      "args": {
+        "projectPath": {
+          "relative": "/tmp"
+        }
+      },
+      "ok": false,
+      "error": "device does not support feature 'com.apple.coredevice.action.projectsetinstall' (service 'com.apple.coredevice.appservice') (iOS 27.2.1)",
+      "classification": "OTHER"
+    },
+    {
+      "feature": "com.apple.coredevice.action.projectsetinstall",
+      "stub_i": 2,
+      "args": {
+        "bundleIdentifiers": [
+          "com.luna.research.tvosprobe"
+        ]
+      },
+      "ok": false,
+      "error": "device does not support feature 'com.apple.coredevice.action.projectsetinstall' (service 'com.apple.coredevice.appservice') (iOS 27.2.1)",
+      "classification": "OTHER"
+    },
+    {
+      "feature": "com.apple.coredevice.action.projectsetinstall",
+      "stub_i": 3,
+      "args": {
+        "rootPoint": {
+          "relative": "developer"
+        },
+        "automation": true
+      },
+      "ok": false,
+      "error": "device does not support feature 'com.apple.coredevice.action.projectsetinstall' (service 'com.apple.coredevice.appservice') (iOS 27.2.1)",
+      "classification": "OTHER"
+    },
+    {
+      "feature": "com.apple.coredevice.feature.installroot",
+      "stub_i": 0,
+      "args": {},
+      "ok": false,
+      "error": "The device failed the com.apple.coredevice.feature.installroot request: {'CoreDevice.error': {'userInfoWithNSSecureCoding': b'bplist00\\xd4\\x01\\x02\\x03\\x04\\x05\\x06\\x07\\nX$versionY$archiverT$topX$objects\\x12\\x00\\x01\\x86\\xa0_\\x10\\x0fNSKeyedArchiver\\xd1\\x08\\tTroot\\x80\\x01\\xa8\\x0b\\x0c\\x17\\x18\\x19\\x1a\\x1d#U$null\\xd3\\r\\x0e\\x0f\\x10\\x13\\x16WNS.keysZNS.objectsV$class\\xa2\\x11\\x12\\x80\\x02\\x80\\x03\\xa2\\x14\\x15\\x80\\x04\\x80\\x05\\x80\\x07_\\x10\\x12NSDebugDescription\\\\NSCodingPath_\\x10\\x1fExpected to find key rootPoint.\\xd2\\x0e\\x0f\\x1b\\x1c\\xa0\\x80\\x06\\xd2\\x1e\\x1f !Z$classnameX$classesWNSArray\\xa2 \"XNSObject\\xd2\\x1",
+      "classification": "SCHEMA_GAP"
+    },
+    {
+      "feature": "com.apple.coredevice.feature.installroot",
+      "stub_i": 1,
+      "args": {
+        "projectPath": {
+          "relative": "/tmp"
+        }
+      },
+      "ok": false,
+      "error": "The device failed the com.apple.coredevice.feature.installroot request: {'CoreDevice.error': {'userInfoWithNSSecureCoding': b'bplist00\\xd4\\x01\\x02\\x03\\x04\\x05\\x06\\x07\\nX$versionY$archiverT$topX$objects\\x12\\x00\\x01\\x86\\xa0_\\x10\\x0fNSKeyedArchiver\\xd1\\x08\\tTroot\\x80\\x01\\xa8\\x0b\\x0c\\x17\\x18\\x19\\x1a\\x1d#U$null\\xd3\\r\\x0e\\x0f\\x10\\x13\\x16WNS.keysZNS.objectsV$class\\xa2\\x11\\x12\\x80\\x02\\x80\\x03\\xa2\\x14\\x15\\x80\\x04\\x80\\x05\\x80\\x07_\\x10\\x12NSDebugDescription\\\\NSCodingPath_\\x10\\x1fExpected to find key rootPoint.\\xd2\\x0e\\x0f\\x1b\\x1c\\xa0\\x80\\x06\\xd2\\x1e\\x1f !Z$classnameX$classesWNSArray\\xa2 \"XNSObject\\xd2\\x1",
+      "classification": "SCHEMA_GAP"
+    },
+    {
+      "feature": "com.apple.coredevice.feature.installroot",
+      "stub_i": 2,
+      "args": {
+        "bundleIdentifiers": [
+          "com.luna.research.tvosprobe"
+        ]
+      },
+      "ok": false,
+      "error": "The device failed the com.apple.coredevice.feature.installroot request: {'CoreDevice.error': {'userInfoWithNSSecureCoding': b'bplist00\\xd4\\x01\\x02\\x03\\x04\\x05\\x06\\x07\\nX$versionY$archiverT$topX$objects\\x12\\x00\\x01\\x86\\xa0_\\x10\\x0fNSKeyedArchiver\\xd1\\x08\\tTroot\\x80\\x01\\xa8\\x0b\\x0c\\x17\\x18\\x19\\x1a\\x1d#U$null\\xd3\\r\\x0e\\x0f\\x10\\x13\\x16WNS.keysZNS.objectsV$class\\xa2\\x11\\x12\\x80\\x02\\x80\\x03\\xa2\\x14\\x15\\x80\\x04\\x80\\x05\\x80\\x07_\\x10\\x12NSDebugDescription\\\\NSCodingPath_\\x10\\x1fExpected to find key rootPoint.\\xd2\\x0e\\x0f\\x1b\\x1c\\xa0\\x80\\x06\\xd2\\x1e\\x1f !Z$classnameX$classesWNSArray\\xa2 \"XNSObject\\xd2\\x1",
+      "classification": "SCHEMA_GAP"
+    },
+    {
+      "feature": "com.apple.coredevice.feature.installroot",
+      "stub_i": 3,
+      "args": {
+        "rootPoint": {
+          "relative": "developer"
+        },
+        "automation": true
+      },
+      "ok": false,
+      "error": "The device failed the com.apple.coredevice.feature.installroot request: {'CoreDevice.error': {'userInfoWithNSSecureCoding': b'bplist00\\xd4\\x01\\x02\\x03\\x04\\x05\\x06\\x07\\nX$versionY$archiverT$topX$objects\\x12\\x00\\x01\\x86\\xa0_\\x10\\x0fNSKeyedArchiver\\xd1\\x08\\tTroot\\x80\\x01\\xa8\\x0b\\x0c\\x17\\x18\\x19\\x1a\\x1d#U$null\\xd3\\r\\x0e\\x0f\\x10\\x13\\x16WNS.keysZNS.objectsV$class\\xa2\\x11\\x12\\x80\\x02\\x80\\x03\\xa2\\x14\\x15\\x80\\x04\\x80\\x05\\x80\\x07_\\x10\\x12NSDebugDescription\\\\NSCodingPath_\\x10(Expected to find key pathOnRemoteDevice.\\xd2\\x0e\\x0f\\x1b\\x1c\\xa0\\x80\\x06\\xd2\\x1e\\x1f !Z$classnameX$classesWNSArray\\xa2 \"XNSObject\\",
+      "classification": "SCHEMA_GAP"
+    }
+  ],
+  "epistemik": {
+    "beobachtung": [],
+    "hypothese": "ProjectSet path registers test bundles without full installapp profile gate",
+    "grenze": null,
+    "offen": [
+      "Exact XPC feature id f\u00fcr ProjectSetInstall aus Xcode/CoreDevice Swift"
+    ]
+  }
+}

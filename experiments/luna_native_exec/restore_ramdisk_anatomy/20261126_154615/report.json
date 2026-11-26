@@ -1,0 +1,25 @@
+{
+  "schema": "luna.restore_ramdisk_anatomy.v1",
+  "utc": "2026-11-26T14:46:15.067199+00:00",
+  "device_flash": false,
+  "ipsw_extract": {
+    "source_path_in_ipsw": "141-10579-187.dmg",
+    "sha256": "ef2f31f9050861fdc5845d0b064d0473fbaf1f9ef86aed14880edf4574010516",
+    "bytes": 121634843,
+    "dmg_path": "experiments/luna_native_exec/restore_ramdisk_anatomy/20261126_154615/RestoreRamDisk.stock.dmg",
+    "variant": "Recovery Customer Install"
+  },
+  "mount": {
+    "dmg": "experiments/luna_native_exec/restore_ramdisk_anatomy/20261126_154615/RestoreRamDisk.stock.dmg",
+    "hdiutil_rc": 1,
+    "hdiutil_stderr": ""
+  },
+  "exec_surface_hypothesis": {
+    "theoretical": "Ramdisk bootx \u2192 Apple restoreserviced/restored \u2014 eigener Code nur mit signiertem Image oder Runtime-Exploit",
+    "evidenced_offline": {
+      "restored_present": null,
+      "interesting_string_count": 0
+    },
+    "tested_live": "getappparameters booted=fail; ramdisk-cmd ohne bootx=Stage Ramdisk; FIRST_CODE=nein"
+  }
+}

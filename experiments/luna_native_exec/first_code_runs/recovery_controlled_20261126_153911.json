@@ -1,0 +1,185 @@
+{
+  "schema": "luna.recovery_controlled_test.v1",
+  "run_id": "95449180",
+  "udid": "00008006-001C83020C03402E",
+  "ecid_dec": 8025344162611246,
+  "excluded": [
+    "flash",
+    "erase",
+    "restore",
+    "ramdisk_upload",
+    "getnonces",
+    "ibec",
+    "ibss",
+    "bootx"
+  ],
+  "consent_enter": true,
+  "consent_exit": true,
+  "phases": {
+    "prepare_baseline": {
+      "utc": "2026-11-26T14:39:11.654325+00:00",
+      "phase": "baseline_booted",
+      "udid": "00008006-001C83020C03402E",
+      "usb": [],
+      "irecovery_q": {
+        "cmd": [
+          "irecovery",
+          "-q"
+        ],
+        "rc": 255,
+        "stdout_tail": "",
+        "stderr_tail": "ERROR: Unable to connect to device\n"
+      },
+      "rsd_catalog": {
+        "count": 80,
+        "interesting": [
+          "com.apple.RestoreRemoteServices.restoreserviced",
+          "com.apple.coredevice.appservice",
+          "com.apple.coredevice.debugserverproxy",
+          "com.apple.coredevice.fileservice.control",
+          "com.apple.coredevice.fileservice.data",
+          "com.apple.internal.dt.remote.debugproxy",
+          "com.apple.mobile.MCInstall.shim.remote",
+          "com.apple.mobile.installation_proxy.shim.remote",
+          "com.apple.remote.installcoordination_proxy",
+          "com.apple.security.cryptexd.remote"
+        ]
+      },
+      "restore_safe": {
+        "getpreflightinfo": {
+          "preflightinfo": {
+            "DeviceInfo": {
+              "Rose": {
+                "Rap,ECID": "b'\\xac/t\\\\T\\x02d\\x00'",
+                "Rap,SecurityDomain": "b'\\x01'",
+                "Rap,ChipRev": "b' \\x00'",
+                "Rap,ProductionMode": "b'\\x01'",
+                "Rap,SecurityMode": "b'\\x01'",
+                "Rap,RestoreBootNonce": "b\")>'\\x9d\\xa2\\xdd\\x92(\"",
+                "Rap,BoardID": "b'\\x10\\x00'",
+                "Rap,MinEpoch": "b'\\x01'",
+                "Rap,ChipID": "b'\\x06 '",
+                "Rap,Nonce": "b'\\xef6\\xe0k\\xb5\\x077T\\xc9\\x0fC\\t\\xb3J\\xea\\xa2\\xa5\\x8a\\xbc\\xd0\\x9aP\\xd3\\xadW\\xe3\\xf1l=\\xdb\\x1f\\x19'"
+              }
+            },
+            "ApParameters": {
+              "CertificateEpoch": 1
+            },
+            "DeviceInfoDisabled": {},
+            "DeviceInfoFailures": {}
+          },
+          "result": "preflightinfo"
+        }
+      }
+    },
+    "enter": {
+      "utc": "2026-11-26T14:39:18.264741+00:00",
+      "phase": "enter_recovery",
+      "enter": {
+        "ok": true
+      },
+      "usb_after": [],
+      "irecovery_q": {
+        "cmd": [
+          "irecovery",
+          "-q"
+        ],
+        "rc": 0,
+        "stdout_tail": "CPID: 0x8006\nCPRV: 0x11\nBDID: 0x22\nECID: 0x001c83020c03402e\nCPFM: 0x03\nSCEP: 0x01\nIBFL: 0x3d\nSRTG: N/A\nSRNM: CVQY07RFVF\nIMEI: N/A\nNONC: 3e46e216fb9bb63b6f578da920f0b089ad48e94f2f7571769f82fcb9f889adf9\nSNON: 1343618fe9b0370396a459441468f1303d8d2255\nMODE: Recovery\nPRODUCT: AudioAccessory5,1\nMODEL: b520ap\nNAME: HomePod mini\n",
+        "stderr_tail": ""
+      },
+      "irecovery_m": {
+        "cmd": [
+          "irecovery",
+          "-m"
+        ],
+        "rc": 0,
+        "stdout_tail": "Recovery Mode\n",
+        "stderr_tail": ""
+      }
+    },
+    "observe": {
+      "utc": "2026-11-26T14:39:45.684987+00:00",
+      "phase": "observe_recovery",
+      "usb": [],
+      "irecovery_q": {
+        "cmd": [
+          "irecovery",
+          "-q"
+        ],
+        "rc": 0,
+        "stdout_tail": "CPID: 0x8006\nCPRV: 0x11\nBDID: 0x22\nECID: 0x001c83020c03402e\nCPFM: 0x03\nSCEP: 0x01\nIBFL: 0x3d\nSRTG: N/A\nSRNM: CVQY07RFVF\nIMEI: N/A\nNONC: 3e46e216fb9bb63b6f578da920f0b089ad48e94f2f7571769f82fcb9f889adf9\nSNON: 1343618fe9b0370396a459441468f1303d8d2255\nMODE: Recovery\nPRODUCT: AudioAccessory5,1\nMODEL: b520ap\nNAME: HomePod mini\n",
+        "stderr_tail": ""
+      },
+      "irecovery_n_query_only": {
+        "cmd": [
+          "irecovery",
+          "-i",
+          "8025344162611246",
+          "-q"
+        ],
+        "rc": 0,
+        "stdout_tail": "CPID: 0x8006\nCPRV: 0x11\nBDID: 0x22\nECID: 0x001c83020c03402e\nCPFM: 0x03\nSCEP: 0x01\nIBFL: 0x3d\nSRTG: N/A\nSRNM: CVQY07RFVF\nIMEI: N/A\nNONC: 3e46e216fb9bb63b6f578da920f0b089ad48e94f2f7571769f82fcb9f889adf9\nSNON: 1343618fe9b0370396a459441468f1303d8d2255\nMODE: Recovery\nPRODUCT: AudioAccessory5,1\nMODEL: b520ap\nNAME: HomePod mini\n",
+        "stderr_tail": ""
+      },
+      "has_usb_recovery_pid_1281": false,
+      "tunnel_probe": {
+        "rsd_count": 0,
+        "homepod_udid_visible": false
+      }
+    },
+    "exit": {
+      "utc": "2026-11-26T14:40:12.768750+00:00",
+      "phase": "exit_recovery",
+      "steps": [
+        {
+          "cmd": [
+            "irecovery",
+            "-i",
+            "8025344162611246",
+            "-n"
+          ],
+          "rc": 0,
+          "stdout_tail": "",
+          "stderr_tail": ""
+        },
+        {
+          "wait_s": 20,
+          "usb": []
+        },
+        {
+          "cmd": [
+            "irecovery",
+            "-q"
+          ],
+          "rc": 255,
+          "stdout_tail": "",
+          "stderr_tail": "ERROR: Unable to connect to device\n"
+        }
+      ]
+    },
+    "post_exit": {
+      "utc": "2026-11-26T14:40:22.851220+00:00",
+      "phase": "post_exit_normal",
+      "tunnel_back_within_s": 120.0,
+      "tunnel_ok": true,
+      "usb": [],
+      "irecovery_q": {
+        "cmd": [
+          "irecovery",
+          "-q"
+        ],
+        "rc": 255,
+        "stdout_tail": "",
+        "stderr_tail": "ERROR: Unable to connect to device\n"
+      }
+    }
+  },
+  "return_path_verified_offline": {
+    "primary": "irecovery -i <ecid> -n",
+    "alt_doc": "pymobiledevice3/cli/restore.py leave Recovery (irecv.reboot)",
+    "manual": "USB-Trennung + Netzteil (Nutzer)",
+    "verify_normal": "tunneld RSD f\u00fcr UDID + devicectl bootState=booted",
+    "note_irecovery_booted": "irecovery -q im Normalbetrieb erwartbar FAIL (heute gemessen)"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "schema": "luna.tethered_preflight.v1",
+  "utc": "2026-11-26T14:46:15.953709+00:00",
+  "ipsw_build": "24K157",
+  "variant": "Customer Erase Install (IPSW)",
+  "updaters": [
+    "Rose"
+  ],
+  "device_flash": false,
+  "plain_getpreflightinfo_keys": [
+    "ApParameters",
+    "DeviceInfo",
+    "DeviceInfoDisabled",
+    "DeviceInfoFailures"
+  ],
+  "updater_Rose": {
+    "firmware_bytes_sent": 1352458,
+    "manifest_tags": [
+      "Rap,RTKitOS",
+      "Rap,SoftwareBinaryDsp1"
+    ],
+    "ok": true,
+    "failures": {}
+  },
+  "DeviceInfoRequests_summary": {
+    "Rose": {
+      "keys": [
+        "@Rap,Ticket",
+        "Rap,BoardID",
+        "Rap,ChipID",
+        "Rap,ECID",
+        "Rap,Nonce",
+        "Rap,ProductionMode",
+        "Rap,RTKitOS",
+        "Rap,SecurityDomain",
+        "Rap,SecurityMode",
+        "Rap,SoftwareBinaryDsp1"
+      ]
+    }
+  },
+  "DeviceInfoTags_summary": {
+    "Rose": {
+      "ResponseTags": [
+        "Rap,Ticket"
+      ],
+      "BuildIdentityTags": [
+        "Rap,ChipID",
+        "Rap,BoardID",
+        "Rap,SoftwareBinaryDsp1",
+        "Rap,RTKitOS",
+        "Rap,RestoreRTKitOS"
+      ]
+    }
+  },
+  "DeviceInfoFailures": {}
+}

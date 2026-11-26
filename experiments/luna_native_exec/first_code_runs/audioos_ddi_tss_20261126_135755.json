@@ -1,0 +1,44 @@
+{
+  "schema": "luna.audioos_ddi_tss_live.v1",
+  "utc": "2026-11-26T13:57:54.140320+00:00",
+  "own_code_executed": "NEIN",
+  "installed_cryptex_ids": [
+    "com.apple.MobileAsset.DDI"
+  ],
+  "img4_chip": {
+    "img4_chip_type": 3,
+    "img4_chip_rsch": 0,
+    "img4_chip_omit": 4096,
+    "img4_chip_cpro": 1,
+    "img4_chip_bord": 34,
+    "img4_chip_clas": 244,
+    "img4_chip_styp": 255,
+    "img4_chip_fchp": 65296,
+    "img4_chip_esdm": 0,
+    "img4_chip_chip": 32774,
+    "img4_chip_euou": 0,
+    "img4_chip_ecid": 8025344162611246,
+    "img4_chip_cepo": 1,
+    "img4_chip_fpgt": 0,
+    "img4_chip_esec": 1,
+    "img4_chip_sdom": 1,
+    "img4_chip_iuou": 0,
+    "img4_chip_epro": 1,
+    "img4_chip_csec": 1
+  },
+  "tss_rows": [
+    {
+      "label": "tvOS_reference",
+      "bm_path": "/Users/serci/homepod-mini-s5-research/experiments/luna_ddi/github_tvos_cryptex_27A9269/BuildManifest.plist",
+      "variant": "tvOS Customer Developer Disk Image Cryptex",
+      "tss_ok": true,
+      "ticket_len": 2977
+    },
+    {
+      "label": "audioOS_candidate",
+      "bm_path": "/Users/serci/homepod-mini-s5-research/experiments/luna_ddi/candidate_audioaccessory_b520_live/audioOS_DDI/Restore/BuildManifest.plist",
+      "outcome": "no_cryptex_identity",
+      "error": "no 'Developer Disk Image Cryptex' build identity in /Users/serci/homepod-mini-s5-research/experiments/luna_ddi/candidate_audioaccessory_b520_live/audioOS_DDI/Restore"
+    }
+  ]
+}
